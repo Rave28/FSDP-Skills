@@ -12,7 +12,8 @@ Develop useful, valid, original and transferable scientific, mathematical, engin
 - `docs/WORKFLOW.md`: contribution, validation, release and rollback.
 - `docs/ARCHITECTURE.md`: library structure and source authority.
 - `docs/SECURITY.md`: scope and protected evidence exclusions.
-- `docs/INITIAL_IMPORT.md`: exact seed, import procedure and remaining holds.
+- `docs/RECONCILIATION_ROADMAP.md`: current staged, source-bound workfront; replaces bulk initial import as the active route.
+- `docs/INITIAL_IMPORT.md`: historical seed and original bootstrap procedure (reference only).
 - `catalog/library.json`: authoritative inventory for this checked-out revision. `BOOTSTRAP_EMPTY` means infrastructure only; `IMPORTED` identifies the admitted trees, not native installation.
 
 ```bash

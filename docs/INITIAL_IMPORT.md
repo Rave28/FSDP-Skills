@@ -1,3 +1,5 @@
+> Historical bootstrap procedure. The owner subsequently selected per-Skill cumulative reconciliation before import. Follow [RECONCILIATION_ROADMAP.md](RECONCILIATION_ROADMAP.md); do not bulk-import over the admitted catalog.
+
 # Initial library import — 2026-12-01
 
 Use the exact local release artifacts below. The admitted seed combines the 99 selected cumulative owners (including six later replacements) and 64 retained additional owner snapshots. It contains 161 complete selected development trees, 2,141 Skill resource files and two explicit HOLD entries. This is not an assertion about every native installed version. No raw private transcript, historical archive or protected held-out fixture is part of the seed.
