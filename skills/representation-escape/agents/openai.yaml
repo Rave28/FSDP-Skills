@@ -1,0 +1,13 @@
+interface:
+  display_name: Representation Escape
+  short_description: Invent a lawful new operation when the old representation cannot
+    express the goal
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

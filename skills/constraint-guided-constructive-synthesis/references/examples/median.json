@@ -1,0 +1,277 @@
+{
+  "variables": [
+    "a",
+    "b",
+    "c"
+  ],
+  "constants": [],
+  "operators": [
+    "min",
+    "max"
+  ],
+  "rows": [
+    {
+      "id": "r000",
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r001",
+      "values": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "r010",
+      "values": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "r011",
+      "values": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "r100",
+      "values": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r101",
+      "values": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "r110",
+      "values": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "r111",
+      "values": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "r000_honest_01",
+      "terms": {
+        "r000": 1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "r000_honest_02",
+      "terms": {
+        "r000": 1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "r000_honest_12",
+      "terms": {
+        "r000": 1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "r001_honest_01",
+      "terms": {
+        "r001": 1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "r001_honest_02",
+      "terms": {
+        "r001": 1
+      },
+      "lower": 0,
+      "upper": 1
+    },
+    {
+      "id": "r001_honest_12",
+      "terms": {
+        "r001": 1
+      },
+      "lower": 0,
+      "upper": 1
+    },
+    {
+      "id": "r010_honest_01",
+      "terms": {
+        "r010": 1
+      },
+      "lower": 0,
+      "upper": 1
+    },
+    {
+      "id": "r010_honest_02",
+      "terms": {
+        "r010": 1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "r010_honest_12",
+      "terms": {
+        "r010": 1
+      },
+      "lower": 0,
+      "upper": 1
+    },
+    {
+      "id": "r011_honest_01",
+      "terms": {
+        "r011": 1
+      },
+      "lower": 0,
+      "upper": 1
+    },
+    {
+      "id": "r011_honest_02",
+      "terms": {
+        "r011": 1
+      },
+      "lower": 0,
+      "upper": 1
+    },
+    {
+      "id": "r011_honest_12",
+      "terms": {
+        "r011": 1
+      },
+      "lower": 1,
+      "upper": 1
+    },
+    {
+      "id": "r100_honest_01",
+      "terms": {
+        "r100": 1
+      },
+      "lower": 0,
+      "upper": 1
+    },
+    {
+      "id": "r100_honest_02",
+      "terms": {
+        "r100": 1
+      },
+      "lower": 0,
+      "upper": 1
+    },
+    {
+      "id": "r100_honest_12",
+      "terms": {
+        "r100": 1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "r101_honest_01",
+      "terms": {
+        "r101": 1
+      },
+      "lower": 0,
+      "upper": 1
+    },
+    {
+      "id": "r101_honest_02",
+      "terms": {
+        "r101": 1
+      },
+      "lower": 1,
+      "upper": 1
+    },
+    {
+      "id": "r101_honest_12",
+      "terms": {
+        "r101": 1
+      },
+      "lower": 0,
+      "upper": 1
+    },
+    {
+      "id": "r110_honest_01",
+      "terms": {
+        "r110": 1
+      },
+      "lower": 1,
+      "upper": 1
+    },
+    {
+      "id": "r110_honest_02",
+      "terms": {
+        "r110": 1
+      },
+      "lower": 0,
+      "upper": 1
+    },
+    {
+      "id": "r110_honest_12",
+      "terms": {
+        "r110": 1
+      },
+      "lower": 0,
+      "upper": 1
+    },
+    {
+      "id": "r111_honest_01",
+      "terms": {
+        "r111": 1
+      },
+      "lower": 1,
+      "upper": 1
+    },
+    {
+      "id": "r111_honest_02",
+      "terms": {
+        "r111": 1
+      },
+      "lower": 1,
+      "upper": 1
+    },
+    {
+      "id": "r111_honest_12",
+      "terms": {
+        "r111": 1
+      },
+      "lower": 1,
+      "upper": 1
+    }
+  ],
+  "initial_constraints": [
+    "r000_honest_01"
+  ],
+  "max_nodes": 9,
+  "max_attempts": 100000
+}

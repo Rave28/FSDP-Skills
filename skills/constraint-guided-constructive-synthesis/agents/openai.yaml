@@ -1,0 +1,12 @@
+interface:
+  display_name: Constraint-Guided Constructive Synthesis
+  short_description: Invent constructions from properties, constraints, and counterexamples.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

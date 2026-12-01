@@ -1,0 +1,94 @@
+{
+  "skill": "constraint-guided-constructive-synthesis",
+  "stage": "W03B.4",
+  "version": "1.3",
+  "state": "LOCAL_VALIDATED_REMOTE_INTEGRATION_PENDING",
+  "decision": "KEEP",
+  "base_main": "ef6120b3f142253c542986dfc30f6b8a0e8822f4",
+  "base_tree": "93dc21301375c2f938ac85ca4e2965c22814d6b2",
+  "baseline": {
+    "archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "member_prefix": "skills/constraint-guided-constructive-synthesis/",
+    "entry_sha256": "43a3411183f313a785199b405c183168a784574ec7df16b148f4ee3479b92d3f"
+  },
+  "historical_vault": {
+    "sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "identity": "Use indexed tree and archive digests; historical raw archives stay offline."
+  },
+  "historical_sources": [
+    {
+      "tree_sha256": "098c4ded4b61fb5705de2e0c98dffa0782a9ae58bc78069857777a932c6af99b",
+      "archive_sha256": "e58ba2f4411d03d2ed5b896aee95463000fbe01850a16a9a61aad6ee80c692ac",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "8be064f1da8c007083b0bafd63f4ef7f39999aef92b75a6be6df85fa4609b497",
+      "archive_sha256": "b1d28041e642e7e6daf23af9bee417bcd4bbfc17cc1448b0b2d25a90aef4b71d",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "bfdfef8ac482f319414ad8a515af717c61cde50fc4c3186e40ecfbb2278da1e7",
+      "archive_sha256": "f58babefb51f29cb0ec9a3259b3358da53dda0a0e726bf0df173a815e242d7ae",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "cdcd2abd4648cb44b7d7d95e902fcc0c481c0acd06c86c730f8d568cb9deb66f",
+      "archive_sha256": "966017639b85f2010726143aa6ac493005b325e2caa94112e6cee612e8c8d73d",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "f76928a79b64e52cf6c889b4dbf4ca1d289d0a688c98f41501b9cd83c1fdeadc",
+      "archive_sha256": "df8fa42baa3ceae80dd11f12dd0be0419620ffa13c8e03063b63bda6f5d70d77",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    }
+  ],
+  "selected_file_map": {
+    "SKILL.md": "43a3411183f313a785199b405c183168a784574ec7df16b148f4ee3479b92d3f",
+    "agents/openai.yaml": "bcb567daa7fbe07bba85d1e901a0a4e93bae38054f951b60390c705f32f5a0e7",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/constant-coordinates.json": "8955c5fbef386bd39f0e830212834acb3156cc41dea74bdc7cb83ff1238c72f3",
+    "examples/cyclic_pairs.json": "a2c894a6a805c19b75365f872ff281158616b94ffabcbe359de83fc63b396758",
+    "examples/hidden-coordinates.json": "fa332642cefb826b9505d27ed1254ea02f549e519c9a508ecfc4e2d73a1e060b",
+    "references/constructive-operations.md": "32ed71ab1c7f5ddc16f18b20c2e4958109b525a2c22b0b1332d16fc971b62157",
+    "references/coordinate-factorization-contract.md": "a0dd476d2457a0a0389791192eb128b6f9253c4ff1e21a37a0c28f13f3d02993",
+    "references/examples/bernstein-complement.json": "762e2494062deaf8685c9c87285903ad7932916cea540ee2d63ba9437f349ba0",
+    "references/examples/combined-certificates.json": "2300f318f080dbd6ca1973ac5a0c30d30079e84a568be890a19bff63a973bed6",
+    "references/examples/contrast.json": "22b36f83480d7ba7d3f573f47347b35680e604dd4a65c3caed560cc8fb0c5a1f",
+    "references/examples/difference-energy.json": "7ed553602a0baeed667b356260adad6014699849a8ad721b1f98a70a4a27958b",
+    "references/examples/median.json": "5f992d01cf3b4a50ea9f5f2b86a7f0ca3878bba5b7c408757d1a24c80c2a8459",
+    "references/representation-portfolio.md": "9474805cc7b7e08906686ff8978d3cfb2b0918cab9fa921573550a99b559e586",
+    "references/representation-sources.md": "bc9b8540a78fc24c9a054fa49a8ae6aafd00a1294763ddb68e730fc4520edf93",
+    "references/representation-tool-contract.md": "1095c541d1559a20608ee0ecfa8a53274734437495df97676c623718f2ef75ff",
+    "references/solver-contract.md": "5889015adf4208a80dee6bc3d6d62a0080c3bbefaa9a31e4e65753f3799ce528",
+    "references/sources.md": "daa379f392e1c375142a443e1f20f71de8196ca4b971de3aba0ad327cdd1fe94",
+    "references/symmetry-search.md": "caef488afadc4e31008d9a5aabb3ad21e125864ab6a47badd3c6106b3e8b0a78",
+    "references/worked-cases.md": "37e203d7627c40cf87861e536ffddb3b0ac0c424dca67bde20597e366b852a94",
+    "scripts/coordinate_factorization.py": "f8008617a4dd9a48f7a9572bf5751b0214e7e8c720147578d1efae36dd04383c",
+    "scripts/coordinate_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/representation_search.py": "d5074857e69e021166416159c6e5ea9223609e984478530170971691505b0517",
+    "scripts/symmetry_search.py": "c3643c6dfecc22e718a710129ee800b6243f22e250bd313445411e56590d006e",
+    "scripts/synthesize.py": "02c2da2032dc49fd48ad862dd76456350a5ba45d51072b8f1bda80009e82bb5d",
+    "tests/test_coordinate_factorization.py": "e9c002126313c34f80721afcde9b95ea702dc6e9bcd5bb3f5dd871a0b66064d8",
+    "tests/test_symmetry_search.py": "cd482d2498817f267b31175704b8ee9151cd5eacd26ef741d05438c54f542a72"
+  },
+  "selected_git_tree": "5ca225a427aec31edec2f9eca1c83e3b6255504c",
+  "package_sha256": "2a7e9ee513cb41f0a6ba4fe7661fcf2275d403ab65e96e0353d8165f5dbfe1b3",
+  "delta": "Retain exact twenty-seven-file owner backup. Preserve grammar search, relational counterexamples and sound constraint lifting, representation portfolio and sharp endpoint combination, certified symmetry/orbit multiplicities, exact minimal linear polynomial coordinates. Do not equate sample equality with identity or bounded exhaustion with general impossibility.",
+  "tests": {
+    "local_observed": "22 existing coordinate-factorization/symmetry tests and shared finite relational synthesis contrast: three-node witness 1-r and no solution within the one-node grammar.",
+    "composition_fixture": "tests/test_w03b_consumer_composition.py",
+    "composition_sha256": "008a391c7bfe299fb45ce9c2fcd32343145711e1b4174f6b6217473478a825f6",
+    "scope": "Exact declared finite/symbolic models, not model trials. Three selected trees and packages matched all local bytes; full repository CI pending."
+  },
+  "rollback": "Revert scoped admission commit; original backup and historical source packages remain unchanged.",
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "novelty": "UNVERIFIED",
+  "protected_studies": "UNCHANGED"
+}

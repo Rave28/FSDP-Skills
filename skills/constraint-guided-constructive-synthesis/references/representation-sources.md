@@ -1,0 +1,10 @@
+# Representation research sources (2026-11-26)
+
+Reviewed selective primary abstracts, author pages and documentation excerpts; not a systematic review. No external implementation imported or executed.
+
+- Tate, Stepp, Tatlock, Lerner, Equality Saturation: A New Approach To Optimization, POPL 2009, https://www.cs.cornell.edu/~lerner/papers/popl09.html ; DOI https://doi.org/10.1145/1480881.1480915 . Preserve old and transformed terms in a common equality representation, delay extraction until an objective is known. Adapted here to explicit finite identity portfolios and independently chosen bound certificates.
+- Willsey et al., egg: Fast and Extensible Equality Saturation, https://arxiv.org/abs/2004.03082 . E-graphs compactly represent congruence; e-class analyses integrate domain facts. The helper does not implement egg, congruence closure or saturation; it uses exact rational polynomial identities and explicit candidate recipes, suited to small declared problems. Do not claim general e-graph speed or completeness.
+- Herbie, project and tutorial, https://herbie.uwplse.org/ and https://herbie.uwplse.org/doc/latest/tutorial.html . Real-equivalent computations may have different floating-point accuracy; preserve a separate numerical contract. The helper's exact interval arithmetic is not Herbie's floating-point accuracy optimization or a measured speedup.
+- Garloff, Schabert, Smith, Bounds on the Range of Multivariate Rational Functions, https://doi.org/10.1002/pamm.201210313 . Bernstein polynomial expansion supports range enclosures on boxes. The helper uses the polynomial special case with exact rational coefficients, not the paper's general rational-function method. Local proof in representation-portfolio.md gives the coefficient identity and enclosure.
+
+The endpoint-intersection rule follows directly from set intersection on a shared domain, and the quadratic, shifted-Horner and Bernstein constructions use established mathematics. Their combination and example are reusable operational adaptations. No worldwide priority, empirical reasoning improvement, physical validation or comprehensive literature coverage is asserted.

@@ -1,0 +1,121 @@
+{
+  "skill": "mechanism-bridge-validator",
+  "stage": "W03B.5",
+  "version": "1.5",
+  "state": "LOCAL_VALIDATED_REMOTE_INTEGRATION_PENDING",
+  "decision": "RESTORE_MERGE",
+  "base_main": "ef6120b3f142253c542986dfc30f6b8a0e8822f4",
+  "base_tree": "93dc21301375c2f938ac85ca4e2965c22814d6b2",
+  "baseline": {
+    "archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "member_prefix": "skills/mechanism-bridge-validator/",
+    "entry_sha256": "8c3056d7436a8dce50e137d455f8b012e0cbc45047269fb384be4a14b484163f"
+  },
+  "historical_vault": {
+    "sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "identity": "Use indexed tree and archive digests; historical raw archives stay offline."
+  },
+  "historical_sources": [
+    {
+      "tree_sha256": "fbfca4f2168f9f83de6041745ebd1e24d8e471d7ece16988535bda2f8f65e3ca",
+      "archive_sha256": "4a497ba5805e675984124d37dd585183417a22e2c8417d897415bee1437d6bfa",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "88cbf91948ca25eaa4fc5e4b74d96fb06f9ebcf5026824d8aabaa4b190197d7e",
+      "archive_sha256": "6056709bfdf164054584bd1b0c300fc28977f82b2ef5b0aaf29700b2ed4727db",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "cd5d1cfabc056586275346882eb13a662d6b4e919261832ff12fb4e57e7672db",
+      "archive_sha256": "d6e72762fb754d4be9838fecb1458c93022ca89649e09ecc0285f74cbb3772a5",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "743b113e6fca25d8ef6a6a1f8f010aa9e464addc41dbc79de383a6253230aa73",
+      "archive_sha256": "24ac1d6cad95026a9480da18c12e7584d28219743047c4d40beb749551bd3b79",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "5ccb8829d23e20b37d2b2156fba0aef447ec09c8a50864cedead5fef29798a3c",
+      "archive_sha256": "51740fb9b456da3eb9e907ab9525ac74f12ebecc6a8a310b893545e440b4fdcd",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "4cd7248f24575743a2b5eda50d8ce9ed544522efb3a7c0e0b7d13abcc50b10f3",
+      "archive_sha256": "a126ba389351c566b61c0a52c5b4142a6cdc1700c9b8b887b9778e421d50d4b8",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "8c07956307006cd939fbb4cc2cad98df1f6df0788de0abee80abba486be6767f",
+      "archive_sha256": "cb31d04afa8440cea34bcf46e2712b9c759560c19b581f93ea808585813df84f",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "d224b68f7804e19b8ee56b83952589e46d781bdbc674307cd0a33900d8e21697",
+      "archive_sha256": "507d34027e60bd610ed4652a90deb8aade769fa719547c59974bc9ab09d66490",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "1c4e442bd0e8a7f797fab9dcc25d9e696d8e2caa5601627f4b4568c99a686b25",
+      "archive_sha256": "4e887131b9e50cceaad31a02f66c45d5921f900421812c10753e310466a73ba4",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "cddc7571815e02337aa0a814ce685d489bc3ae0b2c8d98681d2413c3eda61c52",
+      "archive_sha256": "d40c43eb781acbfdfbfd04bfbd72b1cfcd918fdff0dea1bdfd0628c44cd3cba9",
+      "coverage": "PARTIAL_RESOURCE_SNAPSHOT_UNAVAILABLE",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "e2f4a0c242b5365b6a5276b6f2468e6702a24458419b162e82fdd90efdb3449a",
+      "archive_sha256": "6f4f35d29f2568dc577243686bfb68510e1e7740e7275dbfcd6007f32e35eb0b",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    }
+  ],
+  "cumulative": {
+    "archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "member": "packages/mechanism-bridge-validator/skill.zip",
+    "member_sha256": "51740fb9b456da3eb9e907ab9525ac74f12ebecc6a8a310b893545e440b4fdcd"
+  },
+  "selected_file_map": {
+    "SKILL.md": "1822c7cf4b35fd109ee2bd186bdc450ff7454d78f735a6df3ebf0288d29286c0",
+    "agents/openai.yaml": "80839296a9b5247ae4fe645bb97f3d20311f6f7426ba9bdfd3c14d328fe55c16",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/bridge-common-lift.json": "840d55812648367b37766f930133d1c33016ff2c70e57223fe3fc3101657dbe6",
+    "examples/bridge-missing-lift.json": "cdddc94b6fec6310484e81ae5ed476b2eac5811c3a1e07cae6b4832d18a9cf20",
+    "references/bridge-directions.md": "a4d34ba9c7634cd7e15374bd885c896f518d6d0a4fc6937343559658be5348d4",
+    "references/finite-bridge.md": "831f7d131770c5f1f62ea735886a4a35dfa9a384458c70867b487340dae918bd",
+    "references/functional-reconstruction-cues.md": "0b73b81aebdeebe25ab87e8a8b01097c8676e4eead382c6e49ddef643592755b",
+    "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+    "references/transport-patterns.md": "a1a4eb1aee0fa0f7e32b749dab02a04cc412d9938f0e3ef1899d6e150890e48d",
+    "scripts/finite_bridge.py": "631b389c6f62df5b3e7450e3127c3bd00c6ade8937ff04208a16777adaf01ab3",
+    "scripts/w15_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "tests/test_finite_bridge.py": "e661a289685cfbd5f4b2e062e506346d406041fc2415d169c2a93ef76ce16b7a"
+  },
+  "selected_git_tree": "956ea424b285dd074f50435c8a71509cf7e75b28",
+  "package_sha256": "1094ef9f2e6293a48eb067698ebd42eb56bd63ba980943df3be7dc9534f35a87",
+  "delta": "Retain 11 exact unchanged backup paths, restore references/bridge-directions.md and the linked cumulative v1.5 entrypoint. Preserve finite trace and policy lift, FPMR canonical cues, semantic interoperability, and the newer backup icon. Cumulative package agrees on every path except the retained backup icon. One partial historical snapshot remains unavailable, not inferred empty or fully recovered.",
+  "tests": {
+    "local_observed": "9 finite bridge tests and shared timing and missing uniform-action lift contrasts; trace transfer stays true when policy lifting fails. No universal policy impossibility follows from sufficient-check failure.",
+    "composition_fixture": "tests/test_w03b_consumer_composition.py",
+    "composition_sha256": "008a391c7bfe299fb45ce9c2fcd32343145711e1b4174f6b6217473478a825f6",
+    "scope": "Exact declared finite/symbolic models, not model trials. Three selected trees and packages matched all local bytes; full repository CI pending."
+  },
+  "rollback": "Revert scoped admission commit; original backup and historical source packages remain unchanged.",
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "novelty": "UNVERIFIED",
+  "protected_studies": "UNCHANGED"
+}
