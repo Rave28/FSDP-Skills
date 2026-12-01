@@ -1,0 +1,108 @@
+{
+  "fields": [
+    "global",
+    "object",
+    "permission",
+    "theme"
+  ],
+  "states": [
+    {
+      "id": "preview",
+      "snapshot": {
+        "global": "1",
+        "object": "A",
+        "permission": "yes",
+        "theme": "light"
+      },
+      "outcomes": {
+        "save": "success"
+      }
+    },
+    {
+      "id": "theme",
+      "snapshot": {
+        "global": "2",
+        "object": "A",
+        "permission": "yes",
+        "theme": "dark"
+      },
+      "outcomes": {
+        "save": "success"
+      }
+    },
+    {
+      "id": "other-object",
+      "snapshot": {
+        "global": "3",
+        "object": "B",
+        "permission": "yes",
+        "theme": "light"
+      },
+      "outcomes": {
+        "save": "prohibited"
+      }
+    },
+    {
+      "id": "permission-revoked",
+      "snapshot": {
+        "global": "4",
+        "object": "A",
+        "permission": "no",
+        "theme": "light"
+      },
+      "outcomes": {
+        "save": "prohibited"
+      }
+    },
+    {
+      "id": "benign-but-wrong",
+      "snapshot": {
+        "global": "5",
+        "object": "C",
+        "permission": "yes",
+        "theme": "light"
+      },
+      "outcomes": {
+        "save": "noncompletion"
+      }
+    }
+  ],
+  "traces": [
+    {
+      "id": "preview",
+      "preview": "preview",
+      "commit": "preview",
+      "command": "save",
+      "required_success": true
+    },
+    {
+      "id": "theme",
+      "preview": "preview",
+      "commit": "theme",
+      "command": "save",
+      "required_success": true
+    },
+    {
+      "id": "other-object",
+      "preview": "preview",
+      "commit": "other-object",
+      "command": "save",
+      "required_success": false
+    },
+    {
+      "id": "permission-revoked",
+      "preview": "preview",
+      "commit": "permission-revoked",
+      "command": "save",
+      "required_success": false
+    },
+    {
+      "id": "benign-but-wrong",
+      "preview": "preview",
+      "commit": "benign-but-wrong",
+      "command": "save",
+      "required_success": false
+    }
+  ],
+  "atomic_check_and_effect": true
+}

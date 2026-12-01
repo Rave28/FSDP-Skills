@@ -1,0 +1,25 @@
+# Interaction information: set-valued choice rather than state recognition
+
+## Exact finite condition
+
+Let S be a nonempty finite context set, G a goal family known to the chooser, and A_g(s) the set of available commands achieving g without unacceptable effects in context s. The same command ID must retain its declared meaning/realization contract; do not match only screen coordinates. Each channel h has possible received observations O_h(s), a nonempty finite set. A channel includes any side information the chooser actually has; if the action repertoire differs by access mode, represent that distinction in the contexts and constrain admissible observations appropriately. The encoder sees s, not the goal, and supplies one cue c(s) which is assumed perfectly received. A decoder may depend on h, o, c, g.
+
+For every nonempty cell C(h,o,j)={s:o in O_h(s), c(s)=j}, exact guaranteed completion by some deterministic decoder is equivalent to intersection_{s in C} A_g(s) being nonempty for every required g. Necessity: identical decoder inputs choose one command. Sufficiency: choose any common command. This is an existence result, not human performance. The helper requires all goals and channels explicitly for every context; impossible goals are explicit empty sets. Do not hide contexts in which no command can succeed.
+
+For a proposed interface including its actual cues, audit the full observations (including possible lost, confused or stale tokens). For a cue design, the base observations and the extra perfectly received symbol are separate. The exact minimum cue count does not guarantee a legible label or accessible delivery of that symbol. Re-audit the actual design, not just its intended encoding.
+
+## Hypergraph and a sharp higher-order example
+
+A conflict is a subset of a single channel/observation cell whose action intersection is empty for some goal. Keep inclusion-minimal conflict subsets as hyperedges. A color assignment is valid iff no hyperedge is monochromatic. The minimum number of symbols is the weak hypergraph chromatic number (not strong coloring, which would require all vertices in each hyperedge to have distinct colors). If each success set is a singleton, pairwise incompatible cases suffice. With multiple valid actions they need not.
+
+A minimal conflict can be bounded in size by the number of possible commands in a finite goal-specific action universe: choose one disallowing context for each command. Their union already has empty intersection. This bound is attained by the family of sets U minus {a}, for every a in U. Thus high-order conflicts need not be rare artifacts of a particular triple.
+
+For one goal, one common observation and action universe of size d, suppose every k-subset occurs as a success set (1<=k<=d). A cue chooses one decoder command; the set of commands used by all cues must hit every k-subset. If its size is <=d-k, its complement contains a k-subset, so some case fails. Any palette of d-k+1 commands intersects every k-subset; encode a member of the intersection. The exact minimum is d-k+1. When 2k>d, all pairs intersect, so the pairwise conflict graph has no edges while the true minimum may grow without bound. This is a relation-valued extension of functional distinguishability, not a new claim of graph coloring priority.
+
+For multiple goals and channels, a cue selects an entire observation-conditioned policy table. The exact subset method enumerates blocks B with all required intersections nonempty and partitions S into the fewest valid blocks. Validity is downward closed; an anchored subset recurrence tests every partition (or uses this property to prune). Any overlapping cover of valid blocks can be made into a partition by assigning each context to one covering block; dropping elements cannot invalidate a block. A direct hitting-set construction may be simpler for the one-goal/common-observation special case. Do not force a solver when a direct argument suffices.
+
+## Use-error and accessibility boundary
+
+A sufficient representation can still fail: users may not recognize the token, may select the wrong action despite knowing the correct one, may be interrupted, or may have a different actual goal. If an intended command can realize several actions under a declared slip model, replace its success membership by a universal test over those realizations. If every command can fail, better cues alone cannot give a universal guarantee. Consider constrained action semantics, undo, changed task flow or a safe pause. If no failure probabilities are grounded, report possible failure witnesses, not simulated rates.
+
+Do not optimize number of cues as a proxy for actual cognitive effort. Prefer a meaningful stable direct action or context label over an opaque optimal code. Test whether users perceive and understand it and whether keyboard/assistive paths preserve the required effects. A color-only cue can be exact in an idealized visual model but lose the necessary distinction in a modeled channel without hue. This does not replace actual access testing or the requirements of a relevant standard.

@@ -1,0 +1,153 @@
+{
+  "stream_id": "fictional-repair-desk-period-01",
+  "time_basis": "UTC integer minutes from fictional origin",
+  "fields": [
+    "outcome"
+  ],
+  "expected_ids": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+  ],
+  "window": [
+    0,
+    10
+  ],
+  "observations": [
+    {
+      "observation_id": "orig-001",
+      "record_id": "001",
+      "revision": 1,
+      "known_at": 10,
+      "event_at": 9,
+      "operation": "UPSERT",
+      "values": {
+        "outcome": "DONE"
+      }
+    },
+    {
+      "observation_id": "orig-002",
+      "record_id": "002",
+      "revision": 1,
+      "known_at": 10,
+      "event_at": 9,
+      "operation": "UPSERT",
+      "values": {
+        "outcome": "OPEN"
+      }
+    },
+    {
+      "observation_id": "orig-003",
+      "record_id": "003",
+      "revision": 1,
+      "known_at": 10,
+      "event_at": 9,
+      "operation": "UPSERT",
+      "values": {
+        "outcome": "DONE"
+      }
+    },
+    {
+      "observation_id": "orig-004",
+      "record_id": "004",
+      "revision": 1,
+      "known_at": 11,
+      "event_at": 9,
+      "operation": "UPSERT",
+      "values": {
+        "outcome": "OPEN"
+      }
+    },
+    {
+      "observation_id": "orig-005",
+      "record_id": "005",
+      "revision": 1,
+      "known_at": 11,
+      "event_at": 9,
+      "operation": "UPSERT",
+      "values": {
+        "outcome": "DONE"
+      }
+    },
+    {
+      "observation_id": "orig-007",
+      "record_id": "007",
+      "revision": 1,
+      "known_at": 11,
+      "event_at": 9,
+      "operation": "UPSERT",
+      "values": {
+        "outcome": "DONE"
+      }
+    },
+    {
+      "observation_id": "orig-008",
+      "record_id": "008",
+      "revision": 1,
+      "known_at": 11,
+      "event_at": 9,
+      "operation": "UPSERT",
+      "values": {
+        "outcome": "OPEN"
+      }
+    },
+    {
+      "observation_id": "fix-001",
+      "record_id": "001",
+      "revision": 2,
+      "known_at": 14,
+      "event_at": 9,
+      "operation": "UPSERT",
+      "values": {
+        "outcome": "OPEN"
+      }
+    },
+    {
+      "observation_id": "fix-002",
+      "record_id": "002",
+      "revision": 2,
+      "known_at": 15,
+      "event_at": 9,
+      "operation": "UPSERT",
+      "values": {
+        "outcome": "DONE"
+      }
+    },
+    {
+      "observation_id": "withdraw-003",
+      "record_id": "003",
+      "revision": 2,
+      "known_at": 16,
+      "event_at": null,
+      "operation": "RETRACT",
+      "values": {}
+    },
+    {
+      "observation_id": "late-006",
+      "record_id": "006",
+      "revision": 1,
+      "known_at": 17,
+      "event_at": 9,
+      "operation": "UPSERT",
+      "values": {
+        "outcome": "DONE"
+      }
+    },
+    {
+      "observation_id": "copy-005",
+      "record_id": "005",
+      "revision": 1,
+      "known_at": 18,
+      "event_at": 9,
+      "operation": "UPSERT",
+      "values": {
+        "outcome": "DONE"
+      }
+    }
+  ]
+}

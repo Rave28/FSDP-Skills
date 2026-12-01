@@ -1,0 +1,283 @@
+{
+  "batch": "W04E",
+  "base_main": "c07c701f05c57b2b395fffebccfb3545a820807b",
+  "base_tree": "9975f5cea99e90334bc7ca20faf3b05c421c6202",
+  "source_capsule": "FSDP-RM1-W04B-20261202",
+  "local_state": "LOCAL_VERIFIED_REMOTE_CI_PENDING",
+  "owners": [
+    {
+      "name": "data-quality-and-integration",
+      "stage": "W04E.1",
+      "decision": "ENHANCE",
+      "selected_git_tree": "1f74dc0d197a8bfe3fbdf16697fef60f367cc6ff",
+      "package_sha256": "a59d3c8aaef9e2142b90945bbaefedc91fdfbfdccc32b3ba5531c602fa569ef9",
+      "local_test_methods": 51,
+      "source_binding": {
+        "backup_entry_sha256": "f46cfa528db851f25b76adab2607db053421ec3e88f19fe83ed6cbcaa8dfc6e8",
+        "backup_entrypoint": "skills/data-quality-and-integration/SKILL.md",
+        "backup_entry_pin_matched": false,
+        "backup_container_verified": false,
+        "seed_entry_sha256": "8717ad0cd2a5b7dbdefc18c53196f8ee3e5b616cd4458fa6aa4136a728a1f756",
+        "seed_entry_pin_matched": true,
+        "seed_container_verified": false,
+        "reader_body_sha256": "2cdd5f094fc077980e6c4e2378cfd589264452226dd5d5fcc13152b60f1c9f2c",
+        "reader_body_matches_mount": false,
+        "reader_matching_historical_tree": "e5d8a818930c1ded27c032ebeeec80aca810a8e6348758444b4cf2bd96d207ad",
+        "mounted_source_files": {
+          "SKILL.md": "e5d267b55d17d22a15bc23fe868743c6c6e1711c65d9b87c8e1160518d2ebbc9",
+          "agents/openai.yaml": "3c978cb869a4bccf86f05dc68ce343381401a77d87a0006640328c6f3765d50d",
+          "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+          "examples/invoices.json": "f08710aab1f849edad8d00ab778d7b7fe0c686d43869675be132ddd48420fbca",
+          "examples/revised-service-records.json": "3d5efb8ddf2af47f1910964308124fe24830b224cfcd1e36c341831137f6defa",
+          "references/exact-enrichment.md": "da2efc3cf7de10031e3a2cc92d635e116e056c80c518adbed3eff3324a3cc442",
+          "references/revision-bound-enrichment.md": "e3c1241eb9bee474cf1ad37fd443bef8046d4f2a6f79ae78b7f91a24ea7058b9",
+          "references/revision-projection.md": "68be574dd01107541d25253ce1202bdf2869ca00099336115c7aa3c58ad53efa",
+          "scripts/integrate.py": "76506b50b964f7204e71f2127ccbd97a16e4499a02c4f17a4ed729d59935bb24",
+          "scripts/revision_projection.py": "88bf0e8a503f3478ee91849f9ffa7457be00e30368b5ee40f1bd5c3deb4b823c",
+          "tests/test_integrate.py": "554319b06dc881eb5421839b32f2f64640918673dba4760f28ce3fd22e1cce75",
+          "tests/test_revision_enrichment.py": "07a35a6973291da6adec7148beaf2cb0789e812a816ec2e15ea1766f826a47fc",
+          "tests/test_revision_projection.py": "b9b6943053c754d605c1cc62c9992ebce570534e44b098438bf39a941ab3edc2"
+        },
+        "original_owner_container_sha256": [
+          "199b864600095ab908077517d5327a89529ecec80ca79b3f97fc5de87ea4c090",
+          "553c4e780dee594b62193f33540e4d4b1b0a02aa00d34e280f1504a2d7bdbbde",
+          "38cc61e121975f92f9ee46f594e3ebf9f0b97f12aaed79d544d1c1150db938e1",
+          "2a6499bdcf767e39ad5d92e3dbffd072ed4eb36d32b3d98189579c3eeeb2c64e",
+          "d36f2cab3533b741040e2cd4a368b0a4124b82bbc61c9f3fe0ccc4270e3340e8",
+          "f92bd5fb5434c5bb4345e03d5e258fd72c9185469d928702b21338563e55b19f"
+        ],
+        "historical_maps_inspected": 2,
+        "historical_maps_indexed": 2,
+        "historical_file_occurrences": 18,
+        "historical_trees": [
+          {
+            "tree_sha256": "14170c5e0bceca4781b3fa614eaf3fb6db057b633e7a75d7023542818c26337f",
+            "entry_sha256": "05e703ac0ab50627051f3d226cb0ade75b9f661c542e5675b9b908ea7a122376",
+            "file_count": 7,
+            "archive_sha256": "2a6499bdcf767e39ad5d92e3dbffd072ed4eb36d32b3d98189579c3eeeb2c64e"
+          },
+          {
+            "tree_sha256": "e5d8a818930c1ded27c032ebeeec80aca810a8e6348758444b4cf2bd96d207ad",
+            "entry_sha256": "8717ad0cd2a5b7dbdefc18c53196f8ee3e5b616cd4458fa6aa4136a728a1f756",
+            "file_count": 11,
+            "archive_sha256": "199b864600095ab908077517d5327a89529ecec80ca79b3f97fc5de87ea4c090"
+          }
+        ],
+        "handoff_locator": "FSDP-RM1-W04B-20261202:L1/W04E/SOURCE_BINDINGS.json:data-quality-and-integration",
+        "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+        "disposition": "PRIOR_EXACT_MOUNT_SEED_AND_NEWER_TREE; CURRENT_MOUNT_CANDIDATE_EXCEPT_ICON; READER_OLDER; EXACT_BACKUP_UNRESOLVED"
+      }
+    },
+    {
+      "name": "human-factors-and-usability-engineering",
+      "stage": "W04E.2",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "f68c55a847e2e752eecb92e92e90e1ce5b814d91",
+      "package_sha256": "6689cfbe9ef799628c70b44afe88183a79016263798eafbf0020dd409ce16b1e",
+      "local_test_methods": 11,
+      "source_binding": {
+        "backup_entry_sha256": "7796d4bdea932c2cc954ce36dff1e6df89464bec119fcad12ca35d57e48b8224",
+        "backup_entrypoint": "skills/human-factors-and-usability-engineering/SKILL.md",
+        "backup_entry_pin_matched": true,
+        "backup_container_verified": false,
+        "seed_entry_sha256": "c8012bc028e441a34037a3dcb23d6ea62452eb15dd9c3b019b112a66bbebb203",
+        "seed_entry_pin_matched": true,
+        "seed_container_verified": false,
+        "reader_body_sha256": "7cbea9cea8a63e380e040e0bd617c46e316b425bff6b3d3e7ca745b65a3e5d89",
+        "reader_body_matches_mount": true,
+        "reader_matching_historical_tree": "8a7e2d0322aa8380145a24c195ad07f430b4394b3605eb4d631ca082c5f9452b",
+        "mounted_source_files": {
+          "SKILL.md": "c8012bc028e441a34037a3dcb23d6ea62452eb15dd9c3b019b112a66bbebb203",
+          "agents/openai.yaml": "2f691b9c4c7467591f91515059fa677faab09d3ee00c96574b3428c6b1edfa79",
+          "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+          "examples/color-only.json": "b8a9c101c1b9c1e89194c0354672bcd88674a072f8c6a17c7310185c98b90e72",
+          "examples/missing-token.json": "d915d69368a0bc683e6c648f64606320f8d5aafcdf890d228f13fa82e08c1268",
+          "examples/required-benign-commit.json": "efe5568ddb62b0bb66afab7292d48f610756a69523ccc96a799fffcac50ce6cd",
+          "examples/selective-commit.json": "063a5ff9f70c494db3aab88c6f787e8973627f6c3719080ecf50dcfd18c5d505",
+          "examples/triangle.json": "3a2d1bd603b0a450e2bed455c01e757b2985c4b18ce810f7af48124ed03ed2ed",
+          "examples/undo.json": "d92727ae64131ddf9a20c8f60c0b56edc360ba102cb0e11afd6e3d20948b21b2",
+          "references/asynchronous-read-feedback.md": "4fbd839cdd365709903d5e5b98c94ee8cc9cdac241983e61b03001b44faa1216",
+          "references/evaluation-design.md": "60a90634c24718f8f5756fc35dac2a3cb503d8912fd6566b50a964f9fa46c0c9",
+          "references/helper-contract.md": "129dd45945249d39a9635911779119991af2aefe8f9bcfa8a7ef816385de547b",
+          "references/interaction-information.md": "4e81306624e4bb40daff7834e020de5d1ea5bcf4f47d762732ea8c61dfa0e333",
+          "references/selective-commit-guards.md": "48340f943b0461fd54ad4deefb6357c284e13e6592521af24adfd6b7cb41b413",
+          "references/sources.md": "80eac95f1adf27d214c45811aa95dd93c03fa0944b617f1d59435ed21f156d8d",
+          "references/timing-and-recovery.md": "c6826c21df01fa2939262af1fc34bebf73c1067a753396b326d0639fd722fd15",
+          "scripts/commit_guard.py": "b29117c70361bfe3b2c72ec6d72a1f8cb4d7ff304ac97090732fbbf547b9a119",
+          "scripts/interaction.py": "a82dcdb9d2f1df49e72141a21c48fb212cc3b8b8bc708ca32fd648fff98940bc",
+          "scripts/practical_exact.py": "1477a5836e30c772977bcf9c7da14926da3416b58e2ff2858d0a466d643f0084",
+          "tests/test_commit_guard.py": "f1447096ca626302e3b6928dc7ae06ef1411f5ad449945ab4779af87091028c0"
+        },
+        "original_owner_container_sha256": [
+          "82c52818a8cf189238cc5f5110e47f9b633ce1b19bc83c13062f0093df1f9a5d",
+          "e5a79413590750d05d555c5e99b03888f6187ffa5b5435829919740b05c0d166",
+          "abfadba88fb039923e926d4b134425aecc0de8b4daf9842f25a6d9695db5fd5a"
+        ],
+        "historical_maps_inspected": 3,
+        "historical_maps_indexed": 3,
+        "historical_file_occurrences": 51,
+        "historical_trees": [
+          {
+            "tree_sha256": "12b39ed734c5eccbe7f9211c2fc4dcd636f462d1ab37b41d09c1cf03c868dbe3",
+            "entry_sha256": "3fe23e2a2436588786027469ad1b3c9a8c234ab7321c3390fbafb7137cab3951",
+            "file_count": 12,
+            "archive_sha256": "abfadba88fb039923e926d4b134425aecc0de8b4daf9842f25a6d9695db5fd5a"
+          },
+          {
+            "tree_sha256": "3dd2dc4f50329eeafd72be58d816cea6788aa26e44168c3e51da68e347789998",
+            "entry_sha256": "7796d4bdea932c2cc954ce36dff1e6df89464bec119fcad12ca35d57e48b8224",
+            "file_count": 19,
+            "archive_sha256": "e5a79413590750d05d555c5e99b03888f6187ffa5b5435829919740b05c0d166"
+          },
+          {
+            "tree_sha256": "8a7e2d0322aa8380145a24c195ad07f430b4394b3605eb4d631ca082c5f9452b",
+            "entry_sha256": "c8012bc028e441a34037a3dcb23d6ea62452eb15dd9c3b019b112a66bbebb203",
+            "file_count": 20,
+            "archive_sha256": "82c52818a8cf189238cc5f5110e47f9b633ce1b19bc83c13062f0093df1f9a5d"
+          }
+        ],
+        "handoff_locator": "FSDP-RM1-W04B-20261202:L1/W04E/SOURCE_BINDINGS.json:human-factors-and-usability-engineering",
+        "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+        "disposition": "EXACT_CURRENT_READER_MOUNT_AND_SEED; OLDER_BACKUP_INDEXED"
+      }
+    },
+    {
+      "name": "recurring-workflow-design",
+      "stage": "W04E.3",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "84d6754c06b575b407e000dd0139309a38f51ba5",
+      "package_sha256": "ae77deace8e25f531041e6c2633fe9bad5dca968fa95d9db3f7b65e2aa127265",
+      "local_test_methods": 63,
+      "source_binding": {
+        "backup_entry_sha256": "28681cdb133590e2cfaf8b02d3b3a764db09b6e081e8cde55edc192c88ddea16",
+        "backup_entrypoint": "skills/recurring-workflow-design/SKILL.md",
+        "backup_entry_pin_matched": true,
+        "backup_container_verified": false,
+        "seed_entry_sha256": "7acf361a3b0970d7de2cd1d8b288dc3c2fc632908ce80eea7649470a136695fb",
+        "seed_entry_pin_matched": true,
+        "seed_container_verified": false,
+        "reader_body_sha256": "9590d6fe4eca6f0111a466f4914b453a77765d4591df43a8670c7cc892e89b5c",
+        "reader_body_matches_mount": true,
+        "reader_matching_historical_tree": "11b1d266bd0fb3334358581ee5bab3ada3ee8c9f2383a1143cc224be7a9e19c2",
+        "mounted_source_files": {
+          "SKILL.md": "28681cdb133590e2cfaf8b02d3b3a764db09b6e081e8cde55edc192c88ddea16",
+          "agents/openai.yaml": "e614015aee2a19a2aea4a38cccca9be6e55b89148d79d5a5471424f7613a83a6",
+          "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+          "examples/batch-revision.json": "1bf171d4eacc22056fa589d940bd9cfca8f6ecaad477805657277851b8391eff",
+          "examples/weekly-report.json": "7b8f5ad8a0df0bcaabd6bd3f204a2863529a2b0511eb8b6f6936875ec8f47e10",
+          "references/batch-revision-contract.md": "6f6c302985c264edbb039986c491ffab38e354eeaa7bd8be57df77bb7f75db4a",
+          "references/receipt-contract.md": "9e7675c0b4b1e8ba496ae65a456296ef406648990a6457933791641ca7333f45",
+          "scripts/batch_projection.py": "443710f9c55c73ed9f4035a27c33fc8820faf0d823ddfd99c4cc2743b2018104",
+          "scripts/replay.py": "7f7d3d7580acc1cd639d65c83d353282135fa18afd91137be5397537f708019b",
+          "tests/test_batch_projection.py": "87ddb31cff54b72f855e0281147e0317ddb3ce53d81a26a06fb48b31cb64e837",
+          "tests/test_replay.py": "26be973710433dccff2f8eec725a13f13464edd7f1ceb6e452a0c6bd57db90d5"
+        },
+        "original_owner_container_sha256": [
+          "76e157880a441c00da0ac28c59bad9486fff7d20d7d12bf1e4780ffdb3bcd4a7",
+          "7ed2d7ab09b88cebeac2c10d07391866a096f19196755a2783e13ab311348cfb",
+          "f89da2df3d78ce47cc4de57231fceba8982f8ea3ae0fd372047cf3804a4289aa",
+          "235e51f5592b9437d6450db0224efca3ae8dd0f324fbed134aa1e28a861ce22c",
+          "2bd24daa92a8fcebdca6e6cdecaa6e008cac8470d902956a9d9140622ae22587",
+          "10a1b00ae4b9b280dc4a6673960892234b3b002084a05925f0c3f0c52112a07e"
+        ],
+        "historical_maps_inspected": 2,
+        "historical_maps_indexed": 2,
+        "historical_file_occurrences": 25,
+        "historical_trees": [
+          {
+            "tree_sha256": "11b1d266bd0fb3334358581ee5bab3ada3ee8c9f2383a1143cc224be7a9e19c2",
+            "entry_sha256": "28681cdb133590e2cfaf8b02d3b3a764db09b6e081e8cde55edc192c88ddea16",
+            "file_count": 11,
+            "archive_sha256": "76e157880a441c00da0ac28c59bad9486fff7d20d7d12bf1e4780ffdb3bcd4a7"
+          },
+          {
+            "tree_sha256": "a79d173f60735608ab5a7c7a7f87ef7f5c8b229e093b642814de1f0b7269bc5d",
+            "entry_sha256": "7acf361a3b0970d7de2cd1d8b288dc3c2fc632908ce80eea7649470a136695fb",
+            "file_count": 14,
+            "archive_sha256": "7ed2d7ab09b88cebeac2c10d07391866a096f19196755a2783e13ab311348cfb"
+          }
+        ],
+        "handoff_locator": "FSDP-RM1-W04B-20261202:L1/W04E/SOURCE_BINDINGS.json:recurring-workflow-design",
+        "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+        "disposition": "EXACT_MOUNT_READER_BACKUP_V1_1; SELECT_NEWER_EXACT_HISTORICAL_SEED_V1_2_LOCAL"
+      }
+    },
+    {
+      "name": "documentation-and-adrs",
+      "stage": "W04E.4",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "d72d915db6ae8e32d4a06e20e4e7cf40d0e3d676",
+      "package_sha256": "68e856ea90915f316459ba9474220901e26ed4559e421af709b17f6470cc268d",
+      "local_test_methods": 0,
+      "source_binding": {
+        "backup_entry_sha256": "0c101818c0ec8c2a488f53890e6dd447b0c0ba2d4fc4382a4d6667350074e36c",
+        "backup_entrypoint": "skills/documentation-and-adrs/SKILL.md",
+        "backup_entry_pin_matched": true,
+        "backup_container_verified": false,
+        "seed_entry_sha256": null,
+        "seed_entry_pin_matched": false,
+        "seed_container_verified": false,
+        "reader_body_sha256": "b97ef39dd0c8aa2f9c53d9a167d3ed8594340798ae6b1b72402074720864dfe7",
+        "reader_body_matches_mount": false,
+        "reader_matching_historical_tree": "8ba1bf272318949e5d19f85d4f5ad60c3f03f85fb99890994c0b723657ffaa70",
+        "mounted_source_files": {
+          "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+          "SKILL.md": "17c7e8d99c6181179e0387036a71ad7698063622fbeab417c7810abd6ff7da48",
+          "agents/openai.yaml": "2ec46b2b766edbcc8917b23adca55319ffd33a3d92184dc6bef6a63e25953116",
+          "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        },
+        "original_owner_container_sha256": [
+          "c8b96538a8d7b0f6396e655d4e2b1e181dc9b59a82f88451f8409aef2a1d57ec"
+        ],
+        "historical_maps_inspected": 2,
+        "historical_maps_indexed": 2,
+        "historical_file_occurrences": 9,
+        "historical_trees": [
+          {
+            "tree_sha256": "76bd96a0783f2bde833db3ddf1b31036b033e71d06481bcbdeca561283fd865e",
+            "entry_sha256": "17c7e8d99c6181179e0387036a71ad7698063622fbeab417c7810abd6ff7da48",
+            "file_count": 4,
+            "archive_sha256": "aff8ab28aa39e237df7275b6a9d4c27441efcbf1d0b3649a38082f784d3024de"
+          },
+          {
+            "tree_sha256": "8ba1bf272318949e5d19f85d4f5ad60c3f03f85fb99890994c0b723657ffaa70",
+            "entry_sha256": "0c101818c0ec8c2a488f53890e6dd447b0c0ba2d4fc4382a4d6667350074e36c",
+            "file_count": 5,
+            "archive_sha256": "c8b96538a8d7b0f6396e655d4e2b1e181dc9b59a82f88451f8409aef2a1d57ec"
+          }
+        ],
+        "handoff_locator": "FSDP-RM1-W04B-20261202:L1/W04E/SOURCE_BINDINGS.json:documentation-and-adrs",
+        "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+        "disposition": "OLDER_NESTED_MOUNT_MATCHES_INDEXED_TREE; READER_AND_BACKUP_ENTRY_MATCH_NEWER_INDEXED_PACKAGE",
+        "unresolved_parent_origin_records": [
+          "aff8ab28aa39e237df7275b6a9d4c27441efcbf1d0b3649a38082f784d3024de",
+          "aff8ab28aa39e237df7275b6a9d4c27441efcbf1d0b3649a38082f784d3024de",
+          "fa16f615cbf40d1faa5ec377c0a674b57cdd9f031d015c46edb1d565baea095a",
+          "768959b68cb62179e92c9541a3df8e82477bf2e2b9d0febf1d142e8cb42331b6"
+        ]
+      }
+    }
+  ],
+  "source_counts": {
+    "indexed_maps": 9,
+    "historical_file_occurrences": 103,
+    "origin_records": 20,
+    "exact_original_owner_containers": 16,
+    "unresolved_parent_origin_records": 4,
+    "selected_files": 52
+  },
+  "tests": {
+    "owner_methods": 125,
+    "composition_methods": 5,
+    "total": 130,
+    "composition_test_git_blob": "45aa1f42bee9eadb610610da7469c4ab4601d92e",
+    "scope": "Executed local synthetic methods; all passed; Documentation instruction-only."
+  },
+  "notes": "docs/W04E_REVISION_COMPOSITION.md",
+  "limits": [
+    "Exact Data Quality backup entry remains unavailable; complete original backup and seed containers not rebound. Four Documentation origin records lack parent-container identities. Exact indexed member trees are independently sufficient for the selected candidates.",
+    "Actual Data Quality mount now has 13 files matching candidate except icon.svg; reader remains v1.1. Treat the newer local candidate, reader and mount as separate source surfaces; no installation inferred.",
+    "Local suites test declared synthetic contracts, not actual UI behavior, backend atomicity, distributed exactly-once delivery, or model performance. No live effects, protected replay, or native installation.",
+    "Container DNS cannot resolve github.com; full repository checkout and full repository regressions locally unavailable. Exact candidate tree checked using actual GitHub CI before closure."
+  ]
+}

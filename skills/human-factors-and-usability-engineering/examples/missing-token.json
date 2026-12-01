@@ -1,0 +1,34 @@
+{
+  "fields": [
+    "theme"
+  ],
+  "states": [
+    {
+      "id": "p",
+      "snapshot": {
+        "theme": "light"
+      },
+      "outcomes": {
+        "save": "success"
+      }
+    },
+    {
+      "id": "c",
+      "snapshot": {
+        "theme": "light"
+      },
+      "outcomes": {
+        "save": "prohibited"
+      }
+    }
+  ],
+  "traces": [
+    {
+      "id": "stale",
+      "preview": "p",
+      "commit": "c",
+      "command": "save"
+    }
+  ],
+  "atomic_check_and_effect": true
+}

@@ -1,0 +1,91 @@
+{
+  "base_main": "c07c701f05c57b2b395fffebccfb3545a820807b",
+  "base_tree": "9975f5cea99e90334bc7ca20faf3b05c421c6202",
+  "decision": "KEEP_NEWER",
+  "functional_delta": "Select exact seed-pinned historical v1.2-local over older current mount/reader v1.1; retain the three newer attempt-recovery resources and all ten prior non-entrypoint files.",
+  "limits": [
+    "Exact Data Quality backup entry remains unavailable; complete original backup and seed containers not rebound. Four Documentation origin records lack parent-container identities. Exact indexed member trees are independently sufficient for the selected candidates.",
+    "Actual Data Quality mount now has 13 files matching candidate except icon.svg; reader remains v1.1. Treat the newer local candidate, reader and mount as separate source surfaces; no installation inferred.",
+    "Local suites test declared synthetic contracts, not actual UI behavior, backend atomicity, distributed exactly-once delivery, or model performance. No live effects, protected replay, or native installation.",
+    "Container DNS cannot resolve github.com; full repository checkout and full repository regressions locally unavailable. Exact candidate tree checked using actual GitHub CI before closure."
+  ],
+  "local_test_methods": 63,
+  "name": "recurring-workflow-design",
+  "package_sha256": "ae77deace8e25f531041e6c2633fe9bad5dca968fa95d9db3f7b65e2aa127265",
+  "rollback": "Revert the scoped owner admission and dependent receipt updates through reviewed branch/PR; preserve original sources and do not alter installed copies.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "7acf361a3b0970d7de2cd1d8b288dc3c2fc632908ce80eea7649470a136695fb",
+    "agents/openai.yaml": "e614015aee2a19a2aea4a38cccca9be6e55b89148d79d5a5471424f7613a83a6",
+    "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+    "examples/batch-revision.json": "1bf171d4eacc22056fa589d940bd9cfca8f6ecaad477805657277851b8391eff",
+    "examples/weekly-report.json": "7b8f5ad8a0df0bcaabd6bd3f204a2863529a2b0511eb8b6f6936875ec8f47e10",
+    "references/attempt-recovery-contract.md": "4bd142d5f5271abc838f33dd10011b96e3d83a1764e264f52f91d2dd5f1b4f7d",
+    "references/batch-revision-contract.md": "6f6c302985c264edbb039986c491ffab38e354eeaa7bd8be57df77bb7f75db4a",
+    "references/receipt-contract.md": "9e7675c0b4b1e8ba496ae65a456296ef406648990a6457933791641ca7333f45",
+    "scripts/attempt_recovery.py": "1fbafa45158cd34f7eb2313e673369c2c491b3fa89798d0b13fe244656fcba3f",
+    "scripts/batch_projection.py": "443710f9c55c73ed9f4035a27c33fc8820faf0d823ddfd99c4cc2743b2018104",
+    "scripts/replay.py": "7f7d3d7580acc1cd639d65c83d353282135fa18afd91137be5397537f708019b",
+    "tests/test_attempt_recovery.py": "94beb242e6d0462cc74cd1c0f832d3152847bd7c8ca1b676385c8e91f240c859",
+    "tests/test_batch_projection.py": "87ddb31cff54b72f855e0281147e0317ddb3ce53d81a26a06fb48b31cb64e837",
+    "tests/test_replay.py": "26be973710433dccff2f8eec725a13f13464edd7f1ceb6e452a0c6bd57db90d5"
+  },
+  "selected_git_tree": "84d6754c06b575b407e000dd0139309a38f51ba5",
+  "source_binding": {
+    "backup_entry_sha256": "28681cdb133590e2cfaf8b02d3b3a764db09b6e081e8cde55edc192c88ddea16",
+    "backup_entrypoint": "skills/recurring-workflow-design/SKILL.md",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": "7acf361a3b0970d7de2cd1d8b288dc3c2fc632908ce80eea7649470a136695fb",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "9590d6fe4eca6f0111a466f4914b453a77765d4591df43a8670c7cc892e89b5c",
+    "reader_body_matches_mount": true,
+    "reader_matching_historical_tree": "11b1d266bd0fb3334358581ee5bab3ada3ee8c9f2383a1143cc224be7a9e19c2",
+    "mounted_source_files": {
+      "SKILL.md": "28681cdb133590e2cfaf8b02d3b3a764db09b6e081e8cde55edc192c88ddea16",
+      "agents/openai.yaml": "e614015aee2a19a2aea4a38cccca9be6e55b89148d79d5a5471424f7613a83a6",
+      "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+      "examples/batch-revision.json": "1bf171d4eacc22056fa589d940bd9cfca8f6ecaad477805657277851b8391eff",
+      "examples/weekly-report.json": "7b8f5ad8a0df0bcaabd6bd3f204a2863529a2b0511eb8b6f6936875ec8f47e10",
+      "references/batch-revision-contract.md": "6f6c302985c264edbb039986c491ffab38e354eeaa7bd8be57df77bb7f75db4a",
+      "references/receipt-contract.md": "9e7675c0b4b1e8ba496ae65a456296ef406648990a6457933791641ca7333f45",
+      "scripts/batch_projection.py": "443710f9c55c73ed9f4035a27c33fc8820faf0d823ddfd99c4cc2743b2018104",
+      "scripts/replay.py": "7f7d3d7580acc1cd639d65c83d353282135fa18afd91137be5397537f708019b",
+      "tests/test_batch_projection.py": "87ddb31cff54b72f855e0281147e0317ddb3ce53d81a26a06fb48b31cb64e837",
+      "tests/test_replay.py": "26be973710433dccff2f8eec725a13f13464edd7f1ceb6e452a0c6bd57db90d5"
+    },
+    "original_owner_container_sha256": [
+      "76e157880a441c00da0ac28c59bad9486fff7d20d7d12bf1e4780ffdb3bcd4a7",
+      "7ed2d7ab09b88cebeac2c10d07391866a096f19196755a2783e13ab311348cfb",
+      "f89da2df3d78ce47cc4de57231fceba8982f8ea3ae0fd372047cf3804a4289aa",
+      "235e51f5592b9437d6450db0224efca3ae8dd0f324fbed134aa1e28a861ce22c",
+      "2bd24daa92a8fcebdca6e6cdecaa6e008cac8470d902956a9d9140622ae22587",
+      "10a1b00ae4b9b280dc4a6673960892234b3b002084a05925f0c3f0c52112a07e"
+    ],
+    "historical_maps_inspected": 2,
+    "historical_maps_indexed": 2,
+    "historical_file_occurrences": 25,
+    "historical_trees": [
+      {
+        "tree_sha256": "11b1d266bd0fb3334358581ee5bab3ada3ee8c9f2383a1143cc224be7a9e19c2",
+        "entry_sha256": "28681cdb133590e2cfaf8b02d3b3a764db09b6e081e8cde55edc192c88ddea16",
+        "file_count": 11,
+        "archive_sha256": "76e157880a441c00da0ac28c59bad9486fff7d20d7d12bf1e4780ffdb3bcd4a7"
+      },
+      {
+        "tree_sha256": "a79d173f60735608ab5a7c7a7f87ef7f5c8b229e093b642814de1f0b7269bc5d",
+        "entry_sha256": "7acf361a3b0970d7de2cd1d8b288dc3c2fc632908ce80eea7649470a136695fb",
+        "file_count": 14,
+        "archive_sha256": "7ed2d7ab09b88cebeac2c10d07391866a096f19196755a2783e13ab311348cfb"
+      }
+    ],
+    "handoff_locator": "FSDP-RM1-W04B-20261202:L1/W04E/SOURCE_BINDINGS.json:recurring-workflow-design",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "disposition": "EXACT_MOUNT_READER_BACKUP_V1_1; SELECT_NEWER_EXACT_HISTORICAL_SEED_V1_2_LOCAL"
+  },
+  "stage": "W04E.3",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "validation": "Owner tests passed; exact package and selected Git tree verified; shared synthetic suite tests declared composition separately.",
+  "version": "1.2-local"
+}

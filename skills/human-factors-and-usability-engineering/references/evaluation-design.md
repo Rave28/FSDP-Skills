@@ -1,0 +1,21 @@
+# Human evidence and design evaluation
+
+## Analyze the real task
+
+Specify the users, outcomes, resources, access modes and physical/social/technical conditions. Record the actual user task and constraints before diagnosing a problem. Use supplied walkthroughs, observed actions, legitimate recordings, error messages, current interaction paths and available UI inspections. Separate participant statements, observed behavior, logs, and inferred mechanisms. A task failure may come from missing permissions or unavailable service, not a cognitive problem. An expert walkthrough is not a user test. Do not invent a persona's actual responses or use stereotypes as observations.
+
+Useful redesign moves: show the object and consequence before a consequential command, make selection state and mode changes perceptible, provide consistent named actions, remove unnecessary mode dependence, group by goal rather than backend subsystem, preserve work during interruption, make errors actionable, and provide discoverable exit/correction. Test existing direct means first. Do not impose prompts on every low-risk action or remove meaningful user control.
+
+## Proposed comparative study for the stage's benign document task
+
+Use synthetic documents in an isolated editor, with explicit target and permitted modifications. No real personal documents or external side effects. Compare a current generic action, an informative preview, an effect-bound action, and a stable explicit named action with equivalent safeguards. Where feasible factor message specificity and action semantics separately; otherwise document bundled design changes. Include normal operation, a controlled selection change, a controlled title revision, a cancel task, and an undo task. Keep intervention scripts and timing equal across alternatives. A deliberate state change in a lab is not an estimated field frequency.
+
+Counterbalance task/design order to limit practice and carryover; use equivalent but distinct document labels across trials. Recruit representative intended users only with appropriate permission and informed consent. Include actual keyboard and assistive-technology use in the relevant user groups, rather than claim to simulate a disability. Establish a reference record of intended task, original referent, permitted state changes, actual side effects and final state. Protect recordings and minimize identifying information.
+
+Measure separately: correct goal completion, unintended target modification, loss of concurrent work, successful cancellation, conflict blocks, correct recovery, time/effort conditional on completion, retries, task comprehension, and participant-reported experience if appropriate. Include unresolved/abandoned trials. A design that blocks everything may reduce wrong edits while failing the task. Use actual participant as a unit for inference; repeated tasks from one participant are not independent people. Select a sample size using pilot estimates or a declared precision/power target and account for clustering/multiple comparisons. Do not assign unsupported empirical probabilities to the abstract traces. Treat a participant's report as a report, not automatically a verified causal mechanism.
+
+The synthetic experiment and exact helper cover specific logical properties only. No comparative human usability, actual assistive-technology behavior, satisfaction or accessibility conformance was established in this stage.
+
+## Accessibility evidence
+
+Use WCAG 2.2 for relevant web accessibility checks, including keyboard operation, focus, meaningful labels/names/roles/states, status messages, use of color and error identification/recovery. Criterion 3.3.4 applies to its stated scope, not every button. Appropriate checks depend on actual product, version, content and user journey. Inspect actual rendered UI, keyboard order, accessibility tree and relevant assistive-technology output where available; supplement with representative users. A color projection is only a mathematical test of information loss. Do not claim compliance from this example or from a subset of automated tests. If no browser or assistive technology is available, return a design and explicit unverified tests rather than pretend inspection occurred.

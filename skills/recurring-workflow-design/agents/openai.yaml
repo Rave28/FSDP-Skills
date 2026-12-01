@@ -1,0 +1,14 @@
+interface:
+  display_name: Recurring Workflow Design
+  short_description: Design reliable recurring work and recovery across tools.
+  default_prompt: Design a recurring workflow with source cutoffs, change tracking,
+    safe retries and observed completion.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
