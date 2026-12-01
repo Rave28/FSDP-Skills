@@ -1,0 +1,31 @@
+---
+name: functional-analytic-operator-reasoning
+description: >-
+  Derive functional-analytic conclusions when topology, norm, completeness, weak versus strong convergence, compactness, spectrum, operator ranges, duality, or infinite-dimensional limits determine a result. Use for bounded/unbounded linear operators on declared normed/Hilbert spaces, target-specific stable recovery, nonclosed-range witnesses, bounded-state deterministic minimax target recovery, unbounded affine modes with bounded residuals, observation-conditioned sharp target intervals, and finite approximation versus uniform estimates. Separate injectivity, dense/closed range, continuous inverse, compactness and finite-dimensional evidence. Not routine linear algebra, numerical eigenvalue computation alone, ordinary PDE discretization, statistical estimation without an operator question, or treating a finite truncation as an infinite-dimensional proof.
+---
+
+# Functional-Analytic Operator Reasoning v1.3-local (conditional multi-target reference)
+
+Declare scalar field, spaces, norm/topology, domains of operators, completeness, and target. A dense domain or range is not the whole space, and weak convergence does not imply norm convergence. Track uniformity in truncation size/parameters.
+
+## Construct the relevant operator witness
+
+- Establish boundedness, compactness, injectivity, range closure or inverse regularity separately. For negative results construct a sequence with the required normalization or a limit outside the range. If using a theorem (closed graph, bounded inverse, uniform boundedness, Hahn-Banach/Riesz), verify its hypotheses and give the exact conclusion rather than applying its name.
+- For stable linear target recovery on Hilbert spaces, use the inequality |<g,x>|<=C||Tx||. Equivalently seek h with T* h=g. Test kernel ambiguity first; if the target is well-defined on ran T but no bounded representing functional exists, construct directions with diverging amplification. The minimum norm h is the one in closure(ran T) and gives the sharp constant. This is target-specific, not a bounded global inverse. See [operator witnesses](references/operator-witnesses.md).
+- When using finite truncations, show uniform estimates and an actual limit/lifting theorem or explicitly retain the infinite question. Compact operators on infinite-dimensional spaces need not have stable inverses. Track changes of norm or domain before transferring conclusions.
+
+## Verify and deliver
+
+Return a proved operator/target condition, witness or counterexample, and the boundary of the result. `python -B scripts/diagonal_target.py` checks finite rational diagonal certificates and saturating directions. Finite success does not establish infinite summability; prove that analytically. Use Certified Numerical Linear Algebra for a finite residual enclosure, Signal Inverse Operator Design for finite filter synthesis, and Continuum Field & Variational Mechanics for PDE weak-form construction. Do not force an infinite-dimensional framework on a straightforward finite task.
+
+## Optional bounded-state recovery when exact stability fails
+
+If the state lies in a justified centered Hilbert ball and errors have a justified norm bound, do not equate failure of a global Lipschitz inverse with useless measurement. For y=Tx+e, ||x||<=R, ||e||<=epsilon with R,epsilon>0, and target <g,x>, construct an upper witness h with error bound R||g-T*h||+epsilon||h|| and a lower witness z with ||z||<=R and ||Tz||<=epsilon. The paired states +/-z at identical observation zero give a worst-case lower bound |<g,z>|. Under these precise Hilbert-ball hypotheses the infimum upper bound equals the supremum lower bound, and an optimal linear decoder exists. Read [bounded-state recovery](references/bounded-state-recovery.md) for the proof, exact finite certificate and an infinite-dimensional rate example. If a witness is inadmissible or the norm/prior changes, restrict the guarantee or derive a new bound. Do not silently impose a state bound, call a conservative ball relaxation sharp, or claim stochastic confidence or field performance. Use only when the requested target or stability question actually needs it.
+
+## Optional free-mode and observation-conditioned recovery
+
+When a seminorm or energy bound leaves unrestricted modes, do not silently put the whole state in a bounded ball. For real Hilbert X, finite-dimensional Euclidean data, y=Tx+Ab+e and target <g,x>+c^T b with ||x||<=R, ||e||<=epsilon and unrestricted b, test c in ran A* first. A null mode of A with nonzero target coefficient makes recovery unbounded at any compatible record. Project onto (ran A)^perp to check record compatibility; inconsistency is not a target value. Under the declared two-ball model and compatibility, the exact endpoints are inf_{A*h=c}(h^T y+F(h)) and sup_{A*h=c}(h^T y-F(h)), where F(h)=R||g-T*h||+epsilon||h||. The global minimax radius is min F(h) with A*h=c. Conditional dual infima/suprema need not be attained; distinguish outer certificates and attaining primal witnesses. Retain shared budgets: a residual orthogonal to the target mode can constrain how much curvature/error remains available for the target. Read [free-mode conditional recovery](references/free-mode-conditional-recovery.md) for proof, beam slope/spacing, exact conditional sign witness and nonidentification from a calibration tilt. Metrology and Measurement Design owns physical calibration and admission of error/energy bounds. Do not infer bounds from the observed residual, use a box as a disk, impose this framework on routine finite recovery, or claim physical validation. If constraints differ, rederive or explicitly relax the result.
+
+## Optional common reference for two residual targets
+
+After exact compatible measurements reduce an admitted Hilbert ball to a residual ball, use [shared exact reference](references/shared-exact-reference.md) for the sharp simultaneous marginal radii of two unit residual targets under a new exact unit measurement. The signed bisector optimizes the worst of both radii over all directions; do not apply it to unequal targets, inaccessible directions, uneliminated free modes or noisy additional measurements. The existing free-mode and noisy single-target operations remain distinct.

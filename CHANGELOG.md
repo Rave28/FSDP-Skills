@@ -138,3 +138,9 @@
 
 - PR #20 merged at `ad52277a1f8f4b0eacc5bbb5482189f4e1f4321a`; PR CI 46582054712 and push CI 46582169315 both succeeded on the exact reviewed admission tree. All five W03B owner regressions and composition checks succeeded.
 - Close the three remaining workfront rows, preserve earlier receipts and record the source gap. 31 admitted/reconciled names, 208 pending, 16 special. W06A is the next scheduled window; no new Skill edits, installation or efficacy claim.
+
+## Reconciliation W06A (2026-12-01)
+
+- Admit five seed-only mathematical foundation owners after reading 12 indexed historical trees and their 24 origin records. Four exact mounted/cumulative v1.0 trees retained; restore Functional-Analytic Operator Reasoning v1.3 with the four W039 common-reference resources and cumulative entrypoint. Preserve all 31 selected files, existing mathematical contracts and current UI metadata. Seed archive itself unavailable locally; selected entry digests match WORKFRONT. No native install.
+- Add 11 exact constructive/bounded regression methods, retain 10 restored two-target reference tests, and record analytic proofs/counterexamples plus the restricted-accessible-subspace consequence in docs/W06A_PROOF_NOTES.md. Local checks: 21 passed; exact package closure and five entrypoint validations passed. No finite verification presented as an infinite proof; no independent model trials or protected study replay.
+- New workfront rows remain IN_PROGRESS until exact reviewed PR and main CI observed. No schedule/denominator changes.
