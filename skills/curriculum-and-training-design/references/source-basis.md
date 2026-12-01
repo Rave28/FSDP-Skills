@@ -1,0 +1,9 @@
+# Source basis and transfer limits
+
+Inspected public HTML search results on 2026-11-29 (no upstream code imported):
+
+- Institute of Education Sciences / What Works Clearinghouse, *Organizing Instruction and Study to Improve Student Learning* (2007), recommendations page: https://ies.ed.gov/ncee/wwc/PracticeGuide/1 . The page lists spaced study, interleaved examples and problem solving, graphics with verbal description, abstract/concrete correspondences, active retrieval and deep explanations, with varying evidence ratings. Adapt these as optional instructional moves and explicit delayed opportunities. No universal optimal delay or effect size is implied. The one-week delay in the illustrative workshop is a chosen design parameter, not a threshold from this guide.
+- CAST, UDL Guidelines v3.0 (2024), https://udlguidelines.cast.org/action-expression/expression-communication/ and https://udlguidelines.cast.org/ . Supports offering varied expression and communication media and supports for practice. Adapt the separate resource/locale route and common competency contract. A valid schedule or semantic HTML is not UDL or accessibility certification.
+- OpenAI Help Center, *Using study mode in ChatGPT*, https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt . The inspected page describes guided questions, layered explanations, answer feedback, working with uploaded materials, and availability in regular/Temporary Chat but not Projects, Work or custom GPTs. Use these as interaction patterns without requiring native Study mode or claiming that it is active here. Respect direct-answer requests and applicable educational AI rules.
+
+The helper is original local code for a bounded scheduling-and-distribution operation. It does not implement a validated pedagogy, psychometrics, actual native feature or research effect claim. Use source-driven checks when real curriculum standards or platform availability matter.

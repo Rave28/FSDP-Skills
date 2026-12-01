@@ -1,0 +1,4 @@
+# Bridge lesson: changed selection before unchanged aggregation
+Before summing, select versions known at the cutoff. The sequence must begin at version 1 and be contiguous without conflicting occurrences. Identical versions repeat evidence; a conflict or missing ancestor holds the record unresolved. Latest admitted version replaces the earlier one. RETRACT withdraws its value. After selection apply event window [0,10). Sum active values as the supported subtotal. Under the declared exhaustive-ID assumption the complete total is known only if all expected IDs are active or outside the window. Unresolved, withdrawn, or unobserved expected IDs prevent a complete total. Outside-window value is excluded, not recorded zero.
+
+Worked example: P v1 known at 2, event 3, value 4; P v2 known at 8, same event, value 1; Q expected but unobserved. At cutoffs 5 and 10, subtotals are 4 and 1, total unknown both. Keep the earlier report in its own information context.

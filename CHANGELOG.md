@@ -160,3 +160,10 @@
 
 - PR #24 merged at `c35ad81d53b7c334016471bcd345bef8997b9f61` with exact reviewed tree `4a19eb07034fd4e91a354e77fdb3f77a99f2eff8`; PR CI 46585384477 and main CI 46585488107 succeeded. All six owner admissions and new regressions verified.
 - Close six W02D rows; 42 reconciled, 197 pending and 16 special, denominator 255 unchanged. Record W05A.1 next run card. All Skill bytes and previous checkpoints preserved; no installation or efficacy claim.
+
+## Reconciliation W05A (2026-12-01)
+
+- Five source-bound learning, curriculum, localization, visual and writing owners admitted as one coupled batch candidate. Retain exact adaptive v1.6, multilingual v1.2 and visual v1.1. Curriculum v1.3 recovers all 15 workshop files from the pinned v1.1 backup alongside retained v1.2 resources and restores the source-change trigger clause. Human Writing Craft v1.3 recovers scoped author-correction guidance and the polarity contrast without losing manuscript integrity guidance.
+- Compare 18 indexed historical trees and 32 origin records, 17 exact containing archives plus one content-equivalent repacked historical tree (not the containing archive). All indexed member objects verified. 159 selected files and five validated exact packages. Full seed archive not locally available; retain pinned workfront entry identity. The private source vault stays offline.
+- Local deterministic tests: 162 adaptive learning, 30 curriculum, 7 localization, 5 visual, 7 new composition = 211. Writing static validation checks 24 proposed fixtures, not model responses. The initial composition failure compared Arabic withdrawal label literally with RETRACT; explicit canonical state mapping fixed the fixture only. See docs/W05A_LEARNING_DELIVERY_NOTES.md and W05A_LANGUAGE_SAMPLE.md. No measured learning, equivalence or writing-effect claim.
+- Transfer exact selected bytes through private Library file packets and GitHub connector after local DNS failure; all five staged Git tree IDs match local Git tree IDs. No private chat, raw source archive, protected study, native installation or previous owner changes. Workfront pending until PR/main CI.

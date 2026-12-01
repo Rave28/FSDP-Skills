@@ -1,0 +1,27 @@
+Training example — all records are fictional.
+
+From records to reliable decisions
+
+Independent application · F2 / r1
+
+Work independently with the given records. Blank paper, a calculator and assistive reading/writing tools are permitted. Explain your reasoning; no worked solution or answer-revealing hint is provided. You may use an oral or written response. Do not consult the instructor key.
+
+A maintenance team records one estimated-hours row per job and separate incremental labor entries. A complete log contains all labor entries for that job at the reporting cutoff. Prepare a reliable summary of the jobs and actual hours. The base table defines the jobs in this report; retain any unmatched log entry as an exception.
+
+
+Hours
+One row per case
+Case ID: J1; Planned amount: 5; Coverage at reporting cutoff: Complete
+Case ID: J2; Planned amount: 3; Coverage at reporting cutoff: Complete
+Case ID: J3; Planned amount: 2; Coverage at reporting cutoff: Unknown
+
+Recorded observations
+Case ID: J1; Record ID / time: L1; Recorded amount: 2
+Case ID: J1; Record ID / time: L2; Recorded amount: 1
+Case ID: J2; Record ID / time: L3; Recorded amount: 3
+Case ID: J9; Record ID / time: L4; Recorded amount: 4
+
+
+1. Describe the row meanings, identities and relationship of the two tables. Identify any unmatched or repeated record IDs that affect the report.
+2. Give the original planned total, explain the possible raw-join error and derive one correct reported value per case from the observations.
+3. Identify confirmed zero, if any, and unknown values. State the supported recorded subtotal and whether the complete total is known. Give a suitable next evidence check.

@@ -1,0 +1,124 @@
+{
+  "phase": "abstract_before_instruction",
+  "items": [
+    {
+      "id": "irrelevant",
+      "family": "detail",
+      "alphabet": [
+        "x",
+        "y"
+      ],
+      "exposure": "fresh",
+      "cost": "0"
+    },
+    {
+      "id": "relevant",
+      "family": "lesson",
+      "alphabet": [
+        "A",
+        "B"
+      ],
+      "exposure": "fresh",
+      "cost": "1/4"
+    },
+    {
+      "id": "full",
+      "family": "full",
+      "alphabet": [
+        "a1",
+        "a2",
+        "b1",
+        "b2"
+      ],
+      "exposure": "fresh",
+      "cost": "1"
+    }
+  ],
+  "actions": [
+    "A",
+    "B"
+  ],
+  "hypotheses": [
+    {
+      "id": "a1",
+      "target": "lesson_A",
+      "budget": 0,
+      "responses": {
+        "irrelevant": [
+          "x"
+        ],
+        "relevant": [
+          "A"
+        ],
+        "full": [
+          "a1"
+        ]
+      },
+      "loss": {
+        "A": 0,
+        "B": 3
+      }
+    },
+    {
+      "id": "a2",
+      "target": "lesson_A",
+      "budget": 0,
+      "responses": {
+        "irrelevant": [
+          "y"
+        ],
+        "relevant": [
+          "A"
+        ],
+        "full": [
+          "a2"
+        ]
+      },
+      "loss": {
+        "A": 0,
+        "B": 3
+      }
+    },
+    {
+      "id": "b1",
+      "target": "lesson_B",
+      "budget": 0,
+      "responses": {
+        "irrelevant": [
+          "x"
+        ],
+        "relevant": [
+          "B"
+        ],
+        "full": [
+          "b1"
+        ]
+      },
+      "loss": {
+        "A": 3,
+        "B": 0
+      }
+    },
+    {
+      "id": "b2",
+      "target": "lesson_B",
+      "budget": 0,
+      "responses": {
+        "irrelevant": [
+          "y"
+        ],
+        "relevant": [
+          "B"
+        ],
+        "full": [
+          "b2"
+        ]
+      },
+      "loss": {
+        "A": 3,
+        "B": 0
+      }
+    }
+  ],
+  "attempts": []
+}

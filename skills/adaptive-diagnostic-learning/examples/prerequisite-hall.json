@@ -1,0 +1,50 @@
+{
+  "concepts": [
+    "a",
+    "b",
+    "c"
+  ],
+  "prerequisites": [
+    [
+      "a",
+      "c"
+    ],
+    [
+      "b",
+      "c"
+    ]
+  ],
+  "targets": [
+    "a",
+    "c"
+  ],
+  "budget": 0,
+  "items": [
+    {
+      "id": "qa",
+      "family": "shared",
+      "exposure": "fresh",
+      "requires": [
+        "a"
+      ]
+    },
+    {
+      "id": "qc",
+      "family": "shared",
+      "exposure": "fresh",
+      "requires": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "id": "qb",
+      "family": "other",
+      "exposure": "fresh",
+      "requires": [
+        "b"
+      ]
+    }
+  ]
+}

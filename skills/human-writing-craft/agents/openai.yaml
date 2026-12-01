@@ -1,0 +1,15 @@
+interface:
+  display_name: Human Writing Craft
+  short_description: Natural, precise, genre-aware writing with Arabic and multilingual
+    style control.
+  icon: pen-line
+  brand_color: '#1F2937'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

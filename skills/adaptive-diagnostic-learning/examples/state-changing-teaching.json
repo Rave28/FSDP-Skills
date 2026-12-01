@@ -1,0 +1,100 @@
+{
+  "states": [
+    "A",
+    "B",
+    "M"
+  ],
+  "initial": [
+    "A",
+    "B"
+  ],
+  "target_states": [
+    "M"
+  ],
+  "actions": [
+    {
+      "id": "diagnose",
+      "kind": "probe",
+      "outcomes": {
+        "A": [
+          {
+            "response": "a",
+            "next": "A"
+          }
+        ],
+        "B": [
+          {
+            "response": "b",
+            "next": "B"
+          }
+        ],
+        "M": [
+          {
+            "response": "a",
+            "next": "M"
+          }
+        ]
+      },
+      "family": "route"
+    },
+    {
+      "id": "repair-a",
+      "kind": "lesson",
+      "outcomes": {
+        "A": [
+          {
+            "response": "done",
+            "next": "M"
+          }
+        ]
+      },
+      "exposes": [
+        "route"
+      ]
+    },
+    {
+      "id": "repair-b",
+      "kind": "lesson",
+      "outcomes": {
+        "B": [
+          {
+            "response": "done",
+            "next": "M"
+          }
+        ]
+      },
+      "exposes": [
+        "route"
+      ]
+    },
+    {
+      "id": "transfer",
+      "kind": "probe",
+      "outcomes": {
+        "A": [
+          {
+            "response": "fail",
+            "next": "A"
+          }
+        ],
+        "B": [
+          {
+            "response": "fail",
+            "next": "B"
+          }
+        ],
+        "M": [
+          {
+            "response": "pass",
+            "next": "M"
+          }
+        ]
+      },
+      "family": "new-context",
+      "qualifying_responses": [
+        "pass"
+      ]
+    }
+  ],
+  "horizon": 4
+}

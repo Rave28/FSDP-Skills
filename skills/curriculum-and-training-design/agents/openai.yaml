@@ -1,0 +1,13 @@
+interface:
+  display_name: Curriculum and Training Design
+  short_description: Build practical curricula, differentiated lesson routes and phase-separated
+    assessments.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

@@ -1,0 +1,26 @@
+Training example — all records are fictional.
+
+From records to reliable decisions
+
+Later independent application · F3 / r1
+
+Work independently with the given records. Blank paper, a calculator and assistive reading/writing tools are permitted. Explain your reasoning; no worked solution or answer-revealing hint is provided. You may use an oral or written response. Do not consult the instructor key.
+
+A library records one planned borrowing-count row per batch. The second table gives the cumulative number returned as of each indicated time. The report is for time t2. Complete means the return record is verified at that cutoff. Prepare the report.
+
+
+Books
+One row per case
+Case ID: B1; Planned amount: 7; Coverage at reporting cutoff: Complete
+Case ID: B2; Planned amount: 4; Coverage at reporting cutoff: Complete
+Case ID: B3; Planned amount: 3; Coverage at reporting cutoff: Unknown
+
+Recorded observations
+Case ID: B1; Record ID / time: t1; Recorded amount: 2
+Case ID: B1; Record ID / time: t2; Recorded amount: 5
+Case ID: B2; Record ID / time: t2; Recorded amount: 0
+
+
+1. Describe the row meanings, identities and relationship of the two tables. Identify any unmatched or repeated record IDs that affect the report.
+2. Give the original planned total, explain the possible raw-join error and derive one correct reported value per case from the observations.
+3. Identify confirmed zero, if any, and unknown values. State the supported recorded subtotal and whether the complete total is known. Give a suitable next evidence check.

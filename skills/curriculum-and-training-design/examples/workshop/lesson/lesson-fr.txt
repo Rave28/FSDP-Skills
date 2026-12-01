@@ -1,0 +1,59 @@
+Exemple de formation — toutes les données sont fictives.
+
+Des données aux décisions fiables
+
+Apprendre et s’exercer
+
+Travaillez avec les tableaux ou la version ligne par ligne. Vous pouvez expliquer votre démarche à l’oral ou à l’écrit. Les trois objectifs restent les mêmes.
+
+- Identifier ce que représente une ligne et sa clé.
+- Préserver le total prévu initial et choisir la bonne opération pour les enregistrements associés.
+- Distinguer un zéro confirmé d’une information manquante et préciser ce qui peut être rapporté.
+
+G · Une ligne, une signification
+
+Une commande figure une seule fois dans la table des commandes. Chaque paiement représente un montant distinct reçu pour une commande. L’identifiant de commande identifie la commande ; celui du paiement identifie un paiement. La répétition d’un identifiant de commande dans les paiements est normale. Avant la jointure, précisez le sens de chaque ligne et le total qui appartient à la table des commandes.
+
+Exemple résolu : commandes et paiements (unités monétaires)
+
+
+Unités monétaires
+Une ligne par cas
+ID du cas: O1; Quantité prévue: 60; Couverture à la date de référence: Complète
+ID du cas: O2; Quantité prévue: 40; Couverture à la date de référence: Complète
+ID du cas: O3; Quantité prévue: 30; Couverture à la date de référence: Inconnue
+
+Observations enregistrées
+ID du cas: O1; ID du relevé / date: P1; Quantité enregistrée: 20
+ID du cas: O1; ID du relevé / date: P2; Quantité enregistrée: 40
+ID du cas: O2; ID du relevé / date: P3; Quantité enregistrée: 10
+
+
+J · Éviter la multiplication accidentelle
+
+La somme des trois commandes est de 130. La jointure gauche avec les paiements bruts répète O1 deux fois : la somme des montants des commandes devient 190, et non 130. Résumez d’abord les paiements additionnels par commande (O1 : 60 ; O2 : 10), puis rattachez une ligne de synthèse à chaque commande. Pour un relevé cumulatif à une date donnée, utilisez le relevé applicable le plus récent, et non la somme des relevés. En cas de contradiction ou de date de référence incertaine, recherchez l’enregistrement qui permet de trancher. Conservez les enregistrements sans correspondance dans une liste d’exceptions, hors du sous-total des cas appariés. Vérifiez les identifiants de relevés répétés : une copie du même enregistrement n’est pas un nouvel ajout.
+
+Distinguez un enregistrement additionnel d’un relevé cumulatif.
+
+U · Rapporter uniquement ce que les données permettent
+
+Un journal de paiements complet sans paiement indique zéro ; un journal incomplet ou non vérifié sans paiement indique une valeur inconnue. O3 est inconnue, pas nulle. Les paiements confirmés des commandes couvertes totalisent 70 ; le total complet n’est pas établi. Conservez le sous-total connu et la ligne non résolue. Ne remplacez pas un solde inconnu par zéro.
+
+Une valeur inconnue n’est pas un zéro confirmé.
+
+Exercice : heures prévues et travail enregistré
+
+Avant de lire le corrigé, trouvez le total prévu et les heures enregistrées pour chaque cas. Les deux journaux sont explicitement complets ; les enregistrements sont additionnels. Que produirait une jointure gauche brute sur le total prévu ?
+
+
+Heures
+Une ligne par cas
+ID du cas: R1; Quantité prévue: 8; Couverture à la date de référence: Complète
+ID du cas: R2; Quantité prévue: 6; Couverture à la date de référence: Complète
+
+Observations enregistrées
+ID du cas: R1; ID du relevé / date: E1; Quantité enregistrée: 2
+ID du cas: R1; ID du relevé / date: E2; Quantité enregistrée: 3
+
+
+Corrigé : 14 heures prévues. R1 compte 5 heures enregistrées ; R2 présente un zéro confirmé. Une jointure gauche brute répète R1 et donne 22 heures prévues. Résumer les enregistrements additionnels par cas avant la jointure préserve le total. Si la couverture de R2 était inconnue, ses heures enregistrées seraient inconnues.

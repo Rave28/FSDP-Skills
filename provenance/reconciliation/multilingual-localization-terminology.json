@@ -1,0 +1,144 @@
+{
+  "skill": "multilingual-localization-terminology",
+  "stage": "W05A.3",
+  "version": "1.2",
+  "decision": "KEEP",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "base_main": "e6e2cb6403d41830a8fb8884972d5060ecbcdeea",
+  "base_tree": "b23cd3111c0feb8dc291630dcd1d5eacfd0f1155",
+  "source_binding": {
+    "source_sha256": {
+      "SKILL_DEVELOPMENT_SOURCE_VAULT_20261201(2).zip": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+      "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130(3).zip": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+      "INSTALLED_SKILLS_BACKUP_2026-12-01(3).zip": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+      "SKILL_DEVELOPMENT_SOURCES_2026-12-01(1).zip": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+      "FSDP_DYNAMIC_ROADMAP_RM1_20261201(2).zip": "8ee78fa03a88f37b4d63dce2b9b2146ac9e4cf339f2dbe7d032ce555d88cc923"
+    },
+    "backup_prefix": "skills/multilingual-localization-terminology/",
+    "backup_file_map": {
+      "SKILL.md": "0e5967871e520fdcf94ae4386bb4ae633d0916c27bfe8236d3c0633c3d0a0994",
+      "agents/openai.yaml": "8567c0ed0c4b725d1fcc9dd259217c5f0939f8ee49617856da94dfc4f4758af1",
+      "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+      "examples/educational-termbank.json": "f3ec4c4bcf19ef10389841ce324496bbc7fe33cb41c802e5bea1f06c718f7f35",
+      "examples/reservation.json": "18e8f0f1590776b3dd04e8c6e200d242893fead858dcbd2903ac588f46209065",
+      "references/cross-medium-locale.md": "2236d75b8eefef61b521518d8aeb4b413fe2d93ff387139f6db3890aabfbd4b8",
+      "references/educational-localization.md": "04c58c78a07e80ce366f75f98201699a4474fcb347ca30c7adc885968059f66f",
+      "references/localization-contract.md": "29c2841e70dca827e622a81eeb821f176f0b66d1952702d2c2721fd0f762e0d8",
+      "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+      "scripts/localize.py": "3325d999573bb6f067477e24ef843a1bb198774790c4aaac9562a2060a554c4f",
+      "tests/test_localize.py": "22de1fb8f7473a4c1c690da22833f7e343a3ab040e5e4c6163fead1b93adb27b"
+    },
+    "mount_file_map": {
+      "SKILL.md": "0e5967871e520fdcf94ae4386bb4ae633d0916c27bfe8236d3c0633c3d0a0994",
+      "agents/openai.yaml": "8567c0ed0c4b725d1fcc9dd259217c5f0939f8ee49617856da94dfc4f4758af1",
+      "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+      "examples/educational-termbank.json": "f3ec4c4bcf19ef10389841ce324496bbc7fe33cb41c802e5bea1f06c718f7f35",
+      "examples/reservation.json": "18e8f0f1590776b3dd04e8c6e200d242893fead858dcbd2903ac588f46209065",
+      "references/cross-medium-locale.md": "2236d75b8eefef61b521518d8aeb4b413fe2d93ff387139f6db3890aabfbd4b8",
+      "references/educational-localization.md": "04c58c78a07e80ce366f75f98201699a4474fcb347ca30c7adc885968059f66f",
+      "references/localization-contract.md": "29c2841e70dca827e622a81eeb821f176f0b66d1952702d2c2721fd0f762e0d8",
+      "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+      "scripts/localize.py": "3325d999573bb6f067477e24ef843a1bb198774790c4aaac9562a2060a554c4f",
+      "tests/test_localize.py": "22de1fb8f7473a4c1c690da22833f7e343a3ab040e5e4c6163fead1b93adb27b"
+    },
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned workfront entry retained as historical locator",
+    "pinned_workfront_row": {
+      "name": "multilingual-localization-terminology",
+      "phase": "W05_APPLICATION_AND_DELIVERY",
+      "status": "REVIEW_PENDING",
+      "backup_entrypoints": "skills/multilingual-localization-terminology/SKILL.md",
+      "backup_entry_sha256": "0e5967871e520fdcf94ae4386bb4ae633d0916c27bfe8236d3c0633c3d0a0994",
+      "seed_entry_sha256": "0e5967871e520fdcf94ae4386bb4ae633d0916c27bfe8236d3c0633c3d0a0994",
+      "historical_tree_candidates": "2",
+      "note": "Review applied functionality and authoring scope; platform-owned skills are comparison only.",
+      "batch_id": "W05A",
+      "default_batch_rank": "9",
+      "member_order": "3",
+      "route_class": "NORMAL",
+      "evidence_ref": ""
+    },
+    "cumulative": null,
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_count": 2,
+    "crosswalk": [
+      {
+        "current_skill": "multilingual-localization-terminology",
+        "entrypoint_sha256": "0e5967871e520fdcf94ae4386bb4ae633d0916c27bfe8236d3c0633c3d0a0994",
+        "historical_91_exact_name_ids": "",
+        "literal_name_mentions": "",
+        "family_level_pointer": "",
+        "status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE"
+      }
+    ]
+  },
+  "historical_sources": [
+    {
+      "tree_sha256": "e89d52ff067507294f144df05c657850a1f9a019e862e7322b84c4ed1dda1d1c",
+      "entry_sha256": "a9bcc12b1e3be9c461b8daec5dc5aa3fd3a87c97b3b6079baef559fb57574d41",
+      "archive_sha256": "0716fe8816732bddb9bf387177f240bda73138ff09fe7b33ee21cf6cf8f4271e",
+      "tree_root": "multilingual-localization-terminology",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "file_count": "7",
+      "exact_original_package": "objects/07/0716fe8816732bddb9bf387177f240bda73138ff09fe7b33ee21cf6cf8f4271e.zip",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "recovered_package": null
+    },
+    {
+      "tree_sha256": "2c64621cac10f77d429f047c453d0f2aca9a105b447854a50c6ad8e193ad3f40",
+      "entry_sha256": "0e5967871e520fdcf94ae4386bb4ae633d0916c27bfe8236d3c0633c3d0a0994",
+      "archive_sha256": "e8026e11c816767324d9c4a21a669fe9fffd02ae4b88181e0e15984bb55cf003",
+      "tree_root": "multilingual-localization-terminology",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "file_count": "11",
+      "exact_original_package": "objects/e8/e8026e11c816767324d9c4a21a669fe9fffd02ae4b88181e0e15984bb55cf003.zip",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "recovered_package": null
+    }
+  ],
+  "selected_file_map": {
+    "SKILL.md": "0e5967871e520fdcf94ae4386bb4ae633d0916c27bfe8236d3c0633c3d0a0994",
+    "agents/openai.yaml": "8567c0ed0c4b725d1fcc9dd259217c5f0939f8ee49617856da94dfc4f4758af1",
+    "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+    "examples/educational-termbank.json": "f3ec4c4bcf19ef10389841ce324496bbc7fe33cb41c802e5bea1f06c718f7f35",
+    "examples/reservation.json": "18e8f0f1590776b3dd04e8c6e200d242893fead858dcbd2903ac588f46209065",
+    "references/cross-medium-locale.md": "2236d75b8eefef61b521518d8aeb4b413fe2d93ff387139f6db3890aabfbd4b8",
+    "references/educational-localization.md": "04c58c78a07e80ce366f75f98201699a4474fcb347ca30c7adc885968059f66f",
+    "references/localization-contract.md": "29c2841e70dca827e622a81eeb821f176f0b66d1952702d2c2721fd0f762e0d8",
+    "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+    "scripts/localize.py": "3325d999573bb6f067477e24ef843a1bb198774790c4aaac9562a2060a554c4f",
+    "tests/test_localize.py": "22de1fb8f7473a4c1c690da22833f7e343a3ab040e5e4c6163fead1b93adb27b"
+  },
+  "selected_git_tree": "bb6d5c3c2f69102146d4e6a0b3a6d745057980cf",
+  "package_sha256": "ca63ed44644e1561e5bcc980b0c39e3b1cd0a8242cc096401f1cc0351d656709",
+  "delta": "Keep exact mounted v1.2; backup differs only in icon. No cumulative release-index entry; source-bound via backup and indexed historical tree. Preserve educational equivalence, token checks, cross-medium qualifiers.",
+  "delta_paths": [],
+  "tests": {
+    "owner_test_counts": 7,
+    "writing_static_fixture_count": 0,
+    "batch_composition_methods": 7,
+    "scope": "Deterministic local checks; no observed learning, model trials, semantic equivalence certification, or installation.",
+    "fixture_and_notes_sha256": {
+      "tests/test_w05a_learning_delivery.py": "00e7351b5da10eb5869b0c95d0ef634fc819495bd53d685ebda8ba336cf6c6e8",
+      "docs/W05A_LEARNING_DELIVERY_NOTES.md": "37684c1a26e8f3dc716eff26088bdbd13a6823d8c07ff9a492618c884a0985fd",
+      "docs/W05A_LANGUAGE_SAMPLE.md": "e99aecc5d8a69376a947f3d86aa05fc3cebc8c8581ecdcd45f45bde7f5944d85"
+    },
+    "log_sha256": {
+      "visual-explanation-and-info-design-tests.log": "a78fc09f1b00c613a83eb638a8ac84add1bb769c19d88f5758b99218b4c6ade0",
+      "curriculum-and-training-design-tests.log": "85a3f320b14d4cceb3a09247a34e35db52c5b4899e58999ae4d4cb88a3a60f3c",
+      "adaptive-diagnostic-learning-tests.log": "19271ffd1672b832a02cf18f986ec6e44e8f44e7e32d22387537a6ea0b8f5c92",
+      "multilingual-localization-terminology-tests.log": "8562b402547f8a2eedb96f9c8ac47f8604c58430495a75b621319bd61bab211d",
+      "composition.log": "683ebd8aab3f7cdd4dd3b5a18d311bf0d080a2961dcf59192462c44d2a62b206",
+      "composition_initial.log": "664c0d28c129c1bcde44992d5881672102f7e6e62c7118d2d40f215ea585cf70"
+    }
+  },
+  "rollback": "Retain pinned backup, historical and current mounted file identities; revert scoped repo admission.",
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED"
+}

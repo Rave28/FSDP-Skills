@@ -1,0 +1,217 @@
+{
+  "scope": "synthetic",
+  "history_complete": true,
+  "min_delay": 10080,
+  "items": [
+    {
+      "id": "F1-en",
+      "revision": "r1",
+      "family": "F1",
+      "target": "audit-joined-report",
+      "rubric_revision": "r1",
+      "criteria": [
+        "G",
+        "J",
+        "U"
+      ],
+      "allowed_supports": [
+        "blank-paper",
+        "calculator",
+        "assistive-reading",
+        "assistive-writing"
+      ]
+    },
+    {
+      "id": "F1-fr",
+      "revision": "r1",
+      "family": "F1",
+      "target": "audit-joined-report",
+      "rubric_revision": "r1",
+      "criteria": [
+        "G",
+        "J",
+        "U"
+      ],
+      "allowed_supports": [
+        "blank-paper",
+        "calculator",
+        "assistive-reading",
+        "assistive-writing"
+      ]
+    },
+    {
+      "id": "F1-ar",
+      "revision": "r1",
+      "family": "F1",
+      "target": "audit-joined-report",
+      "rubric_revision": "r1",
+      "criteria": [
+        "G",
+        "J",
+        "U"
+      ],
+      "allowed_supports": [
+        "blank-paper",
+        "calculator",
+        "assistive-reading",
+        "assistive-writing"
+      ]
+    },
+    {
+      "id": "F2-en",
+      "revision": "r1",
+      "family": "F2",
+      "target": "audit-joined-report",
+      "rubric_revision": "r1",
+      "criteria": [
+        "G",
+        "J",
+        "U"
+      ],
+      "allowed_supports": [
+        "blank-paper",
+        "calculator",
+        "assistive-reading",
+        "assistive-writing"
+      ]
+    },
+    {
+      "id": "F2-fr",
+      "revision": "r1",
+      "family": "F2",
+      "target": "audit-joined-report",
+      "rubric_revision": "r1",
+      "criteria": [
+        "G",
+        "J",
+        "U"
+      ],
+      "allowed_supports": [
+        "blank-paper",
+        "calculator",
+        "assistive-reading",
+        "assistive-writing"
+      ]
+    },
+    {
+      "id": "F2-ar",
+      "revision": "r1",
+      "family": "F2",
+      "target": "audit-joined-report",
+      "rubric_revision": "r1",
+      "criteria": [
+        "G",
+        "J",
+        "U"
+      ],
+      "allowed_supports": [
+        "blank-paper",
+        "calculator",
+        "assistive-reading",
+        "assistive-writing"
+      ]
+    },
+    {
+      "id": "F3-en",
+      "revision": "r1",
+      "family": "F3",
+      "target": "audit-joined-report",
+      "rubric_revision": "r1",
+      "criteria": [
+        "G",
+        "J",
+        "U"
+      ],
+      "allowed_supports": [
+        "blank-paper",
+        "calculator",
+        "assistive-reading",
+        "assistive-writing"
+      ]
+    },
+    {
+      "id": "F3-fr",
+      "revision": "r1",
+      "family": "F3",
+      "target": "audit-joined-report",
+      "rubric_revision": "r1",
+      "criteria": [
+        "G",
+        "J",
+        "U"
+      ],
+      "allowed_supports": [
+        "blank-paper",
+        "calculator",
+        "assistive-reading",
+        "assistive-writing"
+      ]
+    },
+    {
+      "id": "F3-ar",
+      "revision": "r1",
+      "family": "F3",
+      "target": "audit-joined-report",
+      "rubric_revision": "r1",
+      "criteria": [
+        "G",
+        "J",
+        "U"
+      ],
+      "allowed_supports": [
+        "blank-paper",
+        "calculator",
+        "assistive-reading",
+        "assistive-writing"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "instruction",
+      "time": 46,
+      "target": "audit-joined-report",
+      "families": [
+        "W",
+        "P"
+      ],
+      "evidence_ref": "synthetic-workshop"
+    },
+    {
+      "kind": "attempt",
+      "time": 56,
+      "item": "F2-en",
+      "revision": "r1",
+      "rubric_revision": "r1",
+      "phase": "immediate",
+      "response_ref": "synthetic-response-F2-en",
+      "supports": [
+        "calculator",
+        "assistive-reading"
+      ],
+      "results": {
+        "G": "PASS",
+        "J": "PASS",
+        "U": "PASS"
+      }
+    },
+    {
+      "kind": "attempt",
+      "time": 10165,
+      "item": "F3-ar",
+      "revision": "r1",
+      "rubric_revision": "r1",
+      "phase": "delayed",
+      "response_ref": "synthetic-response-F3-ar",
+      "supports": [
+        "calculator",
+        "assistive-reading"
+      ],
+      "results": {
+        "G": "PASS",
+        "J": "PASS",
+        "U": "PASS"
+      }
+    }
+  ]
+}
