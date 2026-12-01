@@ -1,0 +1,271 @@
+{
+  "batch": "W04B",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "scope_record": "provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json",
+  "baseline_members": 5,
+  "active_members": 5,
+  "excluded_members": 0,
+  "active_completed": 5,
+  "base_before_admission": "2189c37f18c7819cd858ac77fe3b9aea4a2443f5",
+  "observed_admission": {
+    "pr": 54,
+    "pr_head": "07f3d38f990f44235859df988c9359d9944cbd91",
+    "pr_ci": 46755355652,
+    "pr_ci_conclusion": "success",
+    "merge": "81d3005a22dc98c22078b6d1570efd96b261d8d5",
+    "reviewed_repository_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+    "observed_main_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+    "main_ci": 46759718337,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Five exact selected owner trees, verified nested backup entrypoint pins and reader bodies, one shared synthetic regression suite and actual repository CI. No observed production defect, native installation, independent agent run, or measured model improvement."
+  },
+  "owners": [
+    {
+      "name": "test-driven-development",
+      "stage": "W04B.1",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "5901ffa5e1715d74c23f295978f323b4f2ff581f",
+      "selected_files": 6,
+      "package_sha256": "b08e319367dccf915d183ae0946247645ebb385949d9ec157e34215c395f2fc9",
+      "evidence_ref": "provenance/reconciliation/test-driven-development.json",
+      "historical_tree_count": 0,
+      "backup_entry_pin_matched": true,
+      "reader_body_matches_mount": true,
+      "local_test_methods": 0,
+      "shared_suite_ref": "skills/debugging-and-error-recovery/tests",
+      "admission": {
+        "pr": 54,
+        "pr_head": "07f3d38f990f44235859df988c9359d9944cbd91",
+        "pr_ci": 46755355652,
+        "pr_ci_conclusion": "success",
+        "merge": "81d3005a22dc98c22078b6d1570efd96b261d8d5",
+        "reviewed_repository_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+        "observed_main_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+        "main_ci": 46759718337,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Five exact selected owner trees, verified nested backup entrypoint pins and reader bodies, one shared synthetic regression suite and actual repository CI. No observed production defect, native installation, independent agent run, or measured model improvement."
+      }
+    },
+    {
+      "name": "incremental-implementation",
+      "stage": "W04B.2",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "93182e6c6e39311b58a9bd6764630f95778ba9d4",
+      "selected_files": 5,
+      "package_sha256": "97db4e708896c79ac6ea1af5d3510ebf8782098679e76c8e766ca6ed52bf5d5d",
+      "evidence_ref": "provenance/reconciliation/incremental-implementation.json",
+      "historical_tree_count": 0,
+      "backup_entry_pin_matched": true,
+      "reader_body_matches_mount": true,
+      "local_test_methods": 0,
+      "shared_suite_ref": "skills/debugging-and-error-recovery/tests",
+      "admission": {
+        "pr": 54,
+        "pr_head": "07f3d38f990f44235859df988c9359d9944cbd91",
+        "pr_ci": 46755355652,
+        "pr_ci_conclusion": "success",
+        "merge": "81d3005a22dc98c22078b6d1570efd96b261d8d5",
+        "reviewed_repository_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+        "observed_main_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+        "main_ci": 46759718337,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Five exact selected owner trees, verified nested backup entrypoint pins and reader bodies, one shared synthetic regression suite and actual repository CI. No observed production defect, native installation, independent agent run, or measured model improvement."
+      }
+    },
+    {
+      "name": "debugging-and-error-recovery",
+      "stage": "W04B.3",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "1d6af41d90857cd41fff44b17baf720aa8066f81",
+      "selected_files": 9,
+      "package_sha256": "2113ecb1097d59f276f5a499b14c2750d7bcf1f6f8289f9c7e1aca193eb31c75",
+      "evidence_ref": "provenance/reconciliation/debugging-and-error-recovery.json",
+      "historical_tree_count": 0,
+      "backup_entry_pin_matched": true,
+      "reader_body_matches_mount": true,
+      "local_test_methods": 18,
+      "shared_suite_ref": "skills/debugging-and-error-recovery/tests",
+      "admission": {
+        "pr": 54,
+        "pr_head": "07f3d38f990f44235859df988c9359d9944cbd91",
+        "pr_ci": 46755355652,
+        "pr_ci_conclusion": "success",
+        "merge": "81d3005a22dc98c22078b6d1570efd96b261d8d5",
+        "reviewed_repository_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+        "observed_main_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+        "main_ci": 46759718337,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Five exact selected owner trees, verified nested backup entrypoint pins and reader bodies, one shared synthetic regression suite and actual repository CI. No observed production defect, native installation, independent agent run, or measured model improvement."
+      }
+    },
+    {
+      "name": "api-and-interface-design",
+      "stage": "W04B.4",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "90e2bc12637d5d827fe6b597be3df089f306996b",
+      "selected_files": 4,
+      "package_sha256": "de620e7063c5fb7f2a6a21f2d0a3360c672bbbad9b5371c668429eb842da5020",
+      "evidence_ref": "provenance/reconciliation/api-and-interface-design.json",
+      "historical_tree_count": 0,
+      "backup_entry_pin_matched": true,
+      "reader_body_matches_mount": true,
+      "local_test_methods": 0,
+      "shared_suite_ref": "skills/debugging-and-error-recovery/tests",
+      "admission": {
+        "pr": 54,
+        "pr_head": "07f3d38f990f44235859df988c9359d9944cbd91",
+        "pr_ci": 46755355652,
+        "pr_ci_conclusion": "success",
+        "merge": "81d3005a22dc98c22078b6d1570efd96b261d8d5",
+        "reviewed_repository_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+        "observed_main_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+        "main_ci": 46759718337,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Five exact selected owner trees, verified nested backup entrypoint pins and reader bodies, one shared synthetic regression suite and actual repository CI. No observed production defect, native installation, independent agent run, or measured model improvement."
+      }
+    },
+    {
+      "name": "code-review-and-quality",
+      "stage": "W04B.5",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "4ace303998d46d82608cfaf88295f312f8750e5e",
+      "selected_files": 6,
+      "package_sha256": "ef5f3695c6f5e513266e63233c2d8af0ce8ce9be75de71509f6cde15206efe89",
+      "evidence_ref": "provenance/reconciliation/code-review-and-quality.json",
+      "historical_tree_count": 0,
+      "backup_entry_pin_matched": true,
+      "reader_body_matches_mount": true,
+      "local_test_methods": 0,
+      "shared_suite_ref": "skills/debugging-and-error-recovery/tests",
+      "admission": {
+        "pr": 54,
+        "pr_head": "07f3d38f990f44235859df988c9359d9944cbd91",
+        "pr_ci": 46755355652,
+        "pr_ci_conclusion": "success",
+        "merge": "81d3005a22dc98c22078b6d1570efd96b261d8d5",
+        "reviewed_repository_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+        "observed_main_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+        "main_ci": 46759718337,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Five exact selected owner trees, verified nested backup entrypoint pins and reader bodies, one shared synthetic regression suite and actual repository CI. No observed production defect, native installation, independent agent run, or measured model improvement."
+      }
+    }
+  ],
+  "source_evidence": {
+    "evidence_ref": "provenance/reconciliation/W04B_LOCAL_EVIDENCE.json",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "historical_maps_indexed": 0,
+    "historical_maps_inspected": 0,
+    "backup_entry_pins_matched": 5,
+    "reader_body_matches": 5,
+    "mounted_files": 24,
+    "unchanged_mounted_files": 19,
+    "modified_entrypoints": 5,
+    "added_resources": 6,
+    "full_backup_container_verified": false,
+    "full_seed_container_verified": false
+  },
+  "local_evidence": {
+    "evidence_ref": "provenance/reconciliation/W04B_LOCAL_EVIDENCE.json",
+    "added_resources": 6,
+    "backup_entry_pins_matched": 5,
+    "baseline_methods": 0,
+    "distinct_local_methods": 18,
+    "exact_packages": 5,
+    "historical_maps_indexed": 0,
+    "historical_maps_inspected": 0,
+    "modified_entrypoints": 5,
+    "mounted_files": 24,
+    "owners": 5,
+    "reader_body_matches": 5,
+    "selected_files": 30,
+    "unchanged_mounted_files": 19,
+    "local_tests": {
+      "command": "python -B -m unittest discover -s tests -v (from debugging-and-error-recovery)",
+      "example": {
+        "corrected_codes": [
+          200,
+          422,
+          200
+        ],
+        "known_bad_codes": [
+          200,
+          422,
+          422
+        ],
+        "original_events": 7,
+        "probe_calls": 51,
+        "selected_zero_based_indices": [
+          1,
+          3,
+          5
+        ],
+        "status": "SHORTEST_IN_SUBSEQUENCES",
+        "unresolved_shorter": 0
+      },
+      "final_log_sha256": "6caa3a6207a63857b014606cd7c017e1a26409b202cf43ddc4ffa86eeb874211",
+      "green_log_sha256": "fe944ddc4e48545d6054ba78b92c481b859485fa3480d94dd2c9f4cd59cf194d",
+      "known_bad_reproduction": "REJECTION_MUTATED_STATE",
+      "observed_passed": 18,
+      "red_log_sha256": "036c3714ff87ded074a1099aba2b87ca8d7b8ae0b67f024782fd67ecf49ff18a"
+    },
+    "scope": "One shared synthetic executable suite, 18 distinct methods, not five independent runs. Prior executed local tests and observed exact-tree CI; unchanged owner code not rerun locally during closure."
+  },
+  "acceptance": {
+    "test_driven_development": "Same frozen assertion fails with intended REJECTION_MUTATED_STATE signature on known-bad fixture and passes on corrected fixture; status-only oracle accepts both.",
+    "incremental_implementation": "Publish only after validation of candidate invariant; preserve legitimate next operation.",
+    "debugging": "Exact bounded order-preserving subsequence reduction, seven to three events, 51 probes, no unknown shorter candidates; different failure does not qualify.",
+    "api_design": "Preserve omitted fields and response/effect semantics, invalid patch does not mutate protected state; valid follow-on succeeds.",
+    "review": "Separate actual regression evidence from surface status; preserve existing procedures and direct reasoning."
+  },
+  "limits": [
+    "All five exact nested converted-source entrypoint pins and current reader bodies matched; full backup and seed containers not recovered. The pinned vault has zero indexed standalone historical tree candidates for these owners; no claim of exhaustive account history.",
+    "Five package byte maps checked; no native installation, runtime routing or measured model-performance claim. The 18 executable tests are a single synthetic local suite, not five separate validation runs.",
+    "The known bad and corrected range fixtures are constructed examples, not an observed defect in an external production service. The shortest claim is over order-preserving subsequences under the specified deterministic probe, not general causality or production transaction safety.",
+    "Repository-wide check delegated to actual exact-tree CI; local work was scoped to the selected packages.",
+    "Receipt-only closure preserves all Skill, catalog, local evidence, scope, schedule and workflow bytes."
+  ],
+  "workfront_after_closure": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 98,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "EXCLUDED_OWNER_SCOPE": 48,
+    "REVIEW_PENDING": 93,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  },
+  "effective_scope": {
+    "names": 207,
+    "excluded": 48,
+    "batches": 48,
+    "excluded_batches": 9,
+    "closed_active_batches": 20,
+    "closed_active_names": 98
+  },
+  "next": {
+    "batch": "W04E",
+    "rank": 22,
+    "first_owner": "data-quality-and-integration",
+    "action": "W04E_01_DATA_QUALITY_AND_INTEGRATION_CUMULATIVE_RECONCILIATION",
+    "members": [
+      "data-quality-and-integration",
+      "human-factors-and-usability-engineering",
+      "recurring-workflow-design",
+      "documentation-and-adrs"
+    ],
+    "deferred_protected_batch": "W02H",
+    "scope": "Data integration, user-interface state identity, recurring workflow effects and source-bound architectural decisions. Preserve exact row grain and keys, stale-preview semantics, replay/dedup and uncertain effects; construct a joint receipt or stale-selection case and revision-bound decision documentation. No protected replay, installation or measured model-uplift claim. Not started."
+  }
+}

@@ -47,7 +47,24 @@
     "seed_entry_sha256": null
   },
   "stage": "W04B.3",
-  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
   "validation": "18-test shared executable stateful contract and trace-reduction suite owned by debugging; other owners are instruction extensions and package/preservation checks, not independently measured model behavior.",
-  "version": "1.1-local"
+  "version": "1.1-local",
+  "local_state_before_remote_admission": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "selected_git_tree": "1d6af41d90857cd41fff44b17baf720aa8066f81",
+  "observed_remote_admission": {
+    "pr": 54,
+    "pr_head": "07f3d38f990f44235859df988c9359d9944cbd91",
+    "pr_ci": 46755355652,
+    "pr_ci_conclusion": "success",
+    "merge": "81d3005a22dc98c22078b6d1570efd96b261d8d5",
+    "reviewed_repository_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+    "observed_main_tree": "cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73",
+    "main_ci": 46759718337,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Five exact selected owner trees, verified nested backup entrypoint pins and reader bodies, one shared synthetic regression suite and actual repository CI. No observed production defect, native installation, independent agent run, or measured model improvement."
+  },
+  "admission_scope": "Exact nested backup entrypoint and actual reader body matched; no standalone historical maps indexed; original parent container identities remain unverified. Shared synthetic suite and actual CI; no native activation or measured efficacy.",
+  "next": "Reopen only on a material new historical source, demonstrated consumer/functional defect, or unsupported claim. Preserve original source-identity limits."
 }
