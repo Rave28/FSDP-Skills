@@ -1,0 +1,13 @@
+# Experimental BC-4.1+ evidence-first research screening
+
+Activate only after a scientific idea or serious engineering proposal has enough formal content to check. Screening does not generate more ideas by itself; assess its *incremental* decision value against a simple direct research route on a frozen total budget. Never make the user wait for verification on ordinary creative prose.
+
+**Sequence:** create a structurally different mechanism first; formalize quantifiers, variables, scope, units, null and decisive observable; cheaply test an exact result or find a valid counterexample; search strongest prior work and direct contrary results; keep the smallest valid proposition; then budget an actual physical test. Source-reported novelty and self-scored originality do not justify claims of new science.
+
+**Conditional physical gate:** for numerical thermodynamics examples with justified interval enclosures, the separately installed `adaptive-frontier-orchestrator/scripts/conditional_gate.py` supports safe **conditional** interval checks. Do not reference that script if unavailable; use analytic derivation or a known tool instead. A conditional contradiction flags `REVIEW_PREMISES_AND_SOURCE`, never an automatic idea rejection. A measurement CI is not a mathematical enclosure by default. Physics outside the implemented two laws is not assessed; a nonrejection is not approval.
+
+**Novelty gate:** check the source really exists; compare problem, operation, assumptions, result and observable; cite the closest work. A weak title match or LLM judge score cannot decide novelty. If novel contribution is uncertain, narrow or pivot the hypothesis while preserving coherent explorations and instrument-building paths. Use abstention or request external reviewer. Retain source differences and dates.
+
+**Why conditional?** NIST describes rigorous enclosure arithmetic, and the Ai2 October 2026 novelty evaluation finds major prompt sensitivity. The frozen local 120-case arithmetic fixture showed an improvement in *model-conditional coverage* from 0 to 54; it does not establish better generative creativity, better forecasts, scientific originality or verified sensor data. User forum experiences about skill bloat and silent tool errors motivate progressive loading and tool-result checks, but are not scientific performance data.
+
+**Next confirmation:** matched-budget fresh tasks, isolated A (strong model), B (frozen BC-4.1), C (integrated candidate), human/domain blinded adjudication. Count source verification, false early rejection, measured runtime and all aborts. The original BC-3.0 comparison remains frozen and must not be retuned.

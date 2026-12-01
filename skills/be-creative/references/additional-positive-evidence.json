@@ -1,0 +1,26 @@
+[
+  {
+    "id": "P18",
+    "title": "Partnering with Generative AI: Experimental Evaluation of Human-Led and Model-Led Interaction in Human-AI Co-Creation",
+    "url": "https://arxiv.org/abs/2510.23324",
+    "status": "CHI 2026; arXiv v3 inspected",
+    "finding": "Across two co-creation experiments the reflective question-led mode improved rated idea quality while better preserving diversity and ownership; suggestion-only mode did not show equivalent benefits.",
+    "boundary": "Main N=486, validation N=640 in the same research programme; not independent-lab replication; human-led interaction only. Do not pool question- and suggestion-mode effects."
+  },
+  {
+    "id": "P19",
+    "title": "Timing Matters: How Using LLMs at Different Timings Influences Writers’ Perceptions and Ideation Outcomes",
+    "url": "https://arxiv.org/abs/2502.06197",
+    "status": "CHI 2025; primary abstract reviewed",
+    "finding": "In a 60-participant writing study, introducing AI after independent ideation was associated with better ideation outcomes than introducing it immediately.",
+    "boundary": "A human timing intervention, not proof that delayed examples improve a model generating alone."
+  },
+  {
+    "id": "P20",
+    "title": "Artificial intelligence and its impact on creativity and diversity: An empirical study of large language model-generated product ideas",
+    "url": "https://journals.sagepub.com/doi/10.1177/10591478261474243",
+    "status": "2026 journal primary text inspected; broad mitigation findings mainly abstract-level",
+    "finding": "The authors report increased product-idea diversity from heterogeneous prompts/constraints, vendor pooling and broader exploration.",
+    "boundary": "Do not equate set diversity with usefulness or profit. Detailed source presentation has section/abstract granularity differences; no precise effect size or universal prescription is imported."
+  }
+]
