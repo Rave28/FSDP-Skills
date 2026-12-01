@@ -1,0 +1,1 @@
+{"mode":"classify","model":{"signals":[[1,4],[2,5],[4,1]],"targets":["up","up","down"],"gain":[1,2],"offset":[-2,2],"epsilon":["1/10","1/10"]},"reading":{"0":1,"1":4}}

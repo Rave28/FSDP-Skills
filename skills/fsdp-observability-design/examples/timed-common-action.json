@@ -1,0 +1,50 @@
+{
+  "deadline": 2,
+  "measurements": {
+    "gate": {
+      "duration": 1,
+      "outcomes": {
+        "L0": "L",
+        "L1": "L",
+        "R0": "R",
+        "R1": "R"
+      }
+    },
+    "right": {
+      "duration": 1,
+      "outcomes": {
+        "R0": 0,
+        "R1": 1
+      }
+    }
+  },
+  "models": [
+    {
+      "acceptable_actions": [
+        "a",
+        "b"
+      ],
+      "id": "L0"
+    },
+    {
+      "acceptable_actions": [
+        "b",
+        "c"
+      ],
+      "id": "L1"
+    },
+    {
+      "acceptable_actions": [
+        "a"
+      ],
+      "id": "R0"
+    },
+    {
+      "acceptable_actions": [
+        "c"
+      ],
+      "id": "R1"
+    }
+  ],
+  "start_time": 0
+}
