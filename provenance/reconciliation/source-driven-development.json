@@ -3,7 +3,7 @@
   "stage": "W04A.1",
   "version": "1.4",
   "version_basis": "selected exact source heading v1.4-local candidate",
-  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "decision": "KEEP_NEWER",
   "base_main": "fb8ba5e7fce087421d52e58ceb2845011280d76e",
   "base_tree": "93cdc2e3cea7a2f686b765fe9cf18083a3629a64",
@@ -240,5 +240,19 @@
     "SQLite fixture models a single local storage transaction and legacy/new adapter, not distributed atomicity, process-kill durability, external effects, or production deployment.",
     "No model comparisons, new theorem, native installation, protected assets, paid calls or publication."
   ],
-  "rollback": "Ordinary reviewed revert of this owner admission (selected files, catalog, CI, fixture and owner record); preserve unrelated trees and later changes; do not overwrite mounted Skill."
+  "rollback": "Ordinary reviewed revert of this owner admission (selected files, catalog, CI, fixture and owner record); preserve unrelated trees and later changes; do not overwrite mounted Skill.",
+  "local_state_before_remote_admission": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "pr": 34,
+    "pr_head": "e15c4579b62ef6ae13ad3783609f1592276455a1",
+    "pr_ci": 46645399098,
+    "pr_ci_conclusion": "success",
+    "merge": "81f01d5b814940f792797eef4245cf958c5b8e0b",
+    "reviewed_repository_tree": "8b2c57738db5ac6bf2edcb1c644aa162e869982c",
+    "observed_main_tree": "8b2c57738db5ac6bf2edcb1c644aa162e869982c",
+    "main_ci": 46645579892,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "One owner admitted; exact reviewed tree; no native installation or efficacy claim."
+  }
 }

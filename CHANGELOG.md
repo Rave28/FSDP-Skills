@@ -214,3 +214,12 @@
 - Select Source-Driven Development 1.4 KEEP_NEWER, exact 18-file tree; preserve earlier version-contract, runtime-path and mixed-version resources and coupled atomic compatibility. All six indexed historical trees considered; one original containing archive unavailable, equivalent owner tree verified. No Skill code changes or version inflation.
 - Add a public synthetic SQLite integration fixture for source-bound migration, old-client compatibility, atomic multi-record updates, interruption rollback, stale intents and recovery. 80 original and 6 integration tests passed locally; the integration suite was rechecked at continuation. A simple mechanical edit remains a direct-action nontrigger, not a measured routing result.
 - Admit only this owner. WORKFRONT remains IN_PROGRESS until observed exact-tree PR and main CI. No native installation, model-performance claim or protected study changes.
+
+## Reconciliation W04A.1 — verified closure
+
+- PR #34 merged at `81f01d5b814940f792797eef4245cf958c5b8e0b`, exact reviewed tree `8b2c57738db5ac6bf2edcb1c644aa162e869982c`; PR CI 46645399098 and main CI 46645579892 succeeded. Close only the verified owner row.
+
+## Reconciliation W04A.2 (2026-12-01) — admission candidate
+
+- Restore Doubt-Driven Development 1.2 from the current unversioned cumulative owner and two missing exact W4d references. Keep eight current non-entrypoint files unchanged; clarify shared-premise challenge, conditional semantic transfer, egress/credential boundaries and escalation without waiving necessary checks. Review four historical trees and eight origin records; preserve the unavailable-container boundary.
+- Add a six-case public synthetic SQLite worker/receiver fixture. Local checks can agree despite a duplicated receiver effect after lost acknowledgement; atomic receiver-local deduplication and effect plus payload binding prevent duplication in the tested traces. No independent model review, production guarantee, native installation or measured efficacy. W04A.2 remains IN_PROGRESS pending CI and observed admission.
