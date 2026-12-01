@@ -220,6 +220,36 @@
     },
     {
       "files": {
+        "SKILL.md": "fef3cc3efcc6b309ca3993623c99d18e5ea34251cf5e1ffd536a8dc7b507b202",
+        "agents/openai.yaml": "e04547587f1c259e32b20c0dbc0ec39ecfdb2bdf5733c9c698e6e24409a863ab",
+        "assets/example_capabilities.json": "ce78671316d6517d860649ce5d5f91f983a3104405b48652550e8fce22478e2b",
+        "assets/example_event.json": "f40e6af071e43641d5e4bd878f6f1add3d34ba966a1fbbb32825aee7282ada65",
+        "assets/example_snapshot.json": "3e3fbc73f901d2dff3a3fc1809ac1fe9a32a465d0820866080c8be10587c5825",
+        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "examples/convergence.json": "e65a48b34ad512371fbda1f53db37466ba6f9271baecb4f53553ba2a3fdc0393",
+        "references/convergence-review.md": "867cbf9d91770aaccee6acb4d2cbc7c3e8fc6f14b8120624b9b08d46e1934f54",
+        "references/cross-surface-functional-convergence.md": "e77e7e26e2ab6594060e790802c04fefa075ad6b32ebd3cc6736bf0d650d7a72",
+        "references/cumulative-functional-closure.md": "5bb2849d026c2529aba7ae60f8179f8ccb4058ef8ee1358b082ee0d908f542e1",
+        "references/deployment-identity-w4f.md": "4993bb82be6378336f8d638335edbbc36bb465ddbc3d14825583904e996644c9",
+        "references/dynamic-change-and-rollback.md": "0b6b404727ff6c7688165ddfcc59d38581696780f2acfb99fa29d9b200e7ee52",
+        "references/portfolio-coverage-and-integration.md": "66f59c8f3378fe34fd04ad76fcf3fa8830d425233e9545b1e60a11729f20f325",
+        "references/qualified-record-reconciliation.md": "bf91544511c8280c16763ef5a6d1f4c942ce58b8d5e9c8ef96f7db0cf3ad9361",
+        "references/trigger-cases.md": "8ba86bdf266bd25ebf4debc334f0aa4533936d3edcc3cd95f98e3af5b398f4b0",
+        "scripts/convergence.py": "8d638b68f378e463e22a781d9c210e62d8bac60f04a59e122a2891a00c267b88",
+        "scripts/impact_map.py": "a9a0d4b3ee06509cf9525ffe527f56ee8d5df7fad1dcddd53c520325300944d7",
+        "scripts/snapshot_reconcile.py": "468fbccc3c6a52f37c9dab84f2658ad9dc78b10472935996c5c50198ce711556",
+        "tests/test_convergence.py": "59bb892f801b4dabf22200a2f0a2c13965e216d84506ab9c772d7bad01942baa",
+        "tests/test_snapshot_reconcile.py": "6d7ee847c26db0e129ed4eebe3c45a3fa2ad41d7babda6a032cb88fb983d4514"
+      },
+      "last_change_note": "Retain cumulative closure and cross-surface convergence; restore deployment identity reference, DIRECT decision and consumer-specific dependency review.",
+      "name": "skill-library-governor",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/skill-library-governor.json",
+      "status": "ADMITTED",
+      "version": "1.4"
+    },
+    {
+      "files": {
         "SKILL.md": "7397f16177ee73b0e31dd6b099beed8bc9942f0f2e69ed43cb3234860151e71d",
         "agents/openai.yaml": "21b703878b7d65f457356f2a14a92d4f600359f87c84fb70a00d1dd2b0e91eff",
         "assets/demo_bad_trace.json": "ea75201a59e82b14ee0c717ae64e2f227a70aaa70f8e13df49c462fb978e2729",

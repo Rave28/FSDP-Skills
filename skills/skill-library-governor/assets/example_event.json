@@ -1,0 +1,5 @@
+{
+  "event_type": "source_updated",
+  "affected": ["GP04"],
+  "source": "EXAMPLE ONLY: changed source collection version"
+}

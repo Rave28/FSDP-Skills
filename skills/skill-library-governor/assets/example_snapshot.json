@@ -1,0 +1,35 @@
+{
+  "scope": "synthetic-account-picker",
+  "coverage": "partial",
+  "expected": [
+    {
+      "origin": "synthetic-host",
+      "record_id": "new",
+      "name": "synthetic-review",
+      "manifest": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ff30d39004276b57064a551b6da1f989479bcf4e54f0eb32093327c3572fea1c",
+          "size": 58
+        }
+      ],
+      "require_unique_name": true
+    }
+  ],
+  "observed": [
+    {
+      "origin": "synthetic-host",
+      "record_id": "new",
+      "name": "synthetic-review",
+      "manifest": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ff30d39004276b57064a551b6da1f989479bcf4e54f0eb32093327c3572fea1c",
+          "size": 58
+        }
+      ],
+      "state": "active",
+      "manifest_complete": true
+    }
+  ]
+}
