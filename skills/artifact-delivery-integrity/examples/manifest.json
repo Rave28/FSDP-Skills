@@ -1,0 +1,20 @@
+[
+  {
+    "id": "master",
+    "path": "master.txt",
+    "format": "txt",
+    "sha256": "b8616fc1dc05cfcc53008868d8ff29b00ec8aa513a0d245c75d2c06529ccd7a9",
+    "parents": {},
+    "qa_sha256": null
+  },
+  {
+    "id": "export",
+    "path": "export.txt",
+    "format": "txt",
+    "sha256": "887af87b41e83a1b89410853f976e536f5272b7d18832591ab2e3e01f7c17e48",
+    "parents": {
+      "master": "b8616fc1dc05cfcc53008868d8ff29b00ec8aa513a0d245c75d2c06529ccd7a9"
+    },
+    "qa_sha256": null
+  }
+]

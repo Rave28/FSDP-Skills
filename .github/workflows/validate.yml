@@ -95,3 +95,7 @@ jobs:
         run: python3 -B -m unittest discover -s skills/functional-analytic-operator-reasoning/tests -v
       - name: W06A mathematical foundation contract regressions
         run: python3 -B -m unittest discover -s tests -p 'test_w06a_mathematical_foundations.py' -v
+      - name: W02D delivery manifest contract regressions
+        run: python3 -B -m unittest discover -s skills/artifact-delivery-integrity/tests -v
+      - name: W02D revision and preservation composition regressions
+        run: python3 -B -m unittest discover -s tests -p 'test_w02d_revision_composition.py' -v

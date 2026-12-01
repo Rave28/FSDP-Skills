@@ -1,0 +1,88 @@
+{
+  "skill": "assumption-change-impact",
+  "stage": "W02D.2",
+  "version": "unversioned",
+  "version_basis": "No numeric version in selected source; retain source label and exact digest",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "KEEP",
+  "base_main": "b47356a79eefcc122ef3e917d65b23eb814faf68",
+  "base_tree": "7402929cf89cd36f46f8b5ed791327c991085f96",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/assumption-change-impact/",
+    "backup_entry_sha256": "65d98ce981e7743a66851b8d9688cf43c93de4ccd7e36fec6a4a3063b2a5d1ca",
+    "mount_matches_backup": true,
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/assumption-change-impact/skill.zip",
+    "cumulative_member_sha256": "296039213d30dac8eac07b26f0115545de160b4edabcd656c1188f857b8635da",
+    "seed_entry_sha256": "65d98ce981e7743a66851b8d9688cf43c93de4ccd7e36fec6a4a3063b2a5d1ca",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned entry digest matched",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "crosswalk_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_records_count": 6
+  },
+  "historical_sources": [
+    {
+      "tree_sha256": "4f47b4cda5648a84bb561009458ddae6705ffca17ff0fb2c42787efe3de12e10",
+      "archive_sha256": "296039213d30dac8eac07b26f0115545de160b4edabcd656c1188f857b8635da",
+      "entry_sha256": "65d98ce981e7743a66851b8d9688cf43c93de4ccd7e36fec6a4a3063b2a5d1ca",
+      "indexed_file_count": 5,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "86a82f575e5e66c76ef769999b2fda27cd9dcd0d6aac0e4214a6546e345592de",
+      "archive_sha256": "d02100353e25a3075bdd8734cb2569b6ba4bbd6146907e112e36f7c0f3b80658",
+      "entry_sha256": "65d98ce981e7743a66851b8d9688cf43c93de4ccd7e36fec6a4a3063b2a5d1ca",
+      "indexed_file_count": 4,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    }
+  ],
+  "baseline_file_map": {
+    "SKILL.md": "65d98ce981e7743a66851b8d9688cf43c93de4ccd7e36fec6a4a3063b2a5d1ca",
+    "agents/openai.yaml": "b761e4039f84260fd288b0b34a40910b05bc3755f4df6dfa99493ca51385b927",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/premise-change-example.md": "ce789f4576810abdd58ed8c6e82d294319251b04b0c79ae685f63a597a486791",
+    "references/routing-cases.md": "a5dcaed7c6acaad32f0405548142381cc9a3605f03440a555c63c6c88bc2568f"
+  },
+  "selected_file_map": {
+    "SKILL.md": "65d98ce981e7743a66851b8d9688cf43c93de4ccd7e36fec6a4a3063b2a5d1ca",
+    "agents/openai.yaml": "b761e4039f84260fd288b0b34a40910b05bc3755f4df6dfa99493ca51385b927",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/premise-change-example.md": "ce789f4576810abdd58ed8c6e82d294319251b04b0c79ae685f63a597a486791",
+    "references/routing-cases.md": "a5dcaed7c6acaad32f0405548142381cc9a3605f03440a555c63c6c88bc2568f"
+  },
+  "selected_git_tree": "d5c02ca4cb1f03b63029ea784851c2c9a4347188",
+  "package_sha256": "296039213d30dac8eac07b26f0115545de160b4edabcd656c1188f857b8635da",
+  "delta_paths": [],
+  "delta": "Exact backup, mount and cumulative package match. Preserve premise scope, actual dependency evidence, survives/rederive/counterexample/unresolved distinctions and domain routing. Historical functional bytes retained.",
+  "tests": {
+    "legacy_delivery_test_methods": 15,
+    "composition_test_methods": 9,
+    "scope": "Batch counts not per-owner tests or model trials; six quick_validate checks and exact package closure. Synthetic exact predicates and observed local files. No claim of remote receipt authentication or semantic checker guarantee.",
+    "fixture": "tests/test_w02d_revision_composition.py",
+    "fixture_sha256": "5dcbae63896f3e48d4e877674ebd059007bb41d0956d125dfd219abdb7d5606c",
+    "fixture_git_blob": "f17c52e9d4a123d69c91fe8336a9da4bad63aa78",
+    "legacy_test_log_sha256": "000e587d84c919d8a85d71d93c18d61f535792296cc6dd0b3cc5a5f4712dd74f",
+    "composition_test_log_sha256": "5d48072d926281552915b4a1306d93a0148c60fe5546b1506f5ebc250063ede5"
+  },
+  "rollback": {
+    "baseline_package_sha256": "296039213d30dac8eac07b26f0115545de160b4edabcd656c1188f857b8635da",
+    "baseline_member": "packages/assumption-change-impact/skill.zip in cumulative archive",
+    "repo": "ordinary scoped revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED"
+}
