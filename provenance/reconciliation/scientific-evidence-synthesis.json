@@ -114,7 +114,7 @@
           "references/tool-contract.md": "f5cb8dabea25b0d9d5a84d54a4e606020a5fa7d81b302549c91a3b328d54a431",
           "scripts/synthesize_evidence.py": "ec63d5cce34b3be615213287d597d9154b0a4baf55ab93c0f6d92e69d84908c1"
         },
-        "heading": "Scientific Evidence Synthesis \u2014 v1.0",
+        "heading": "Scientific Evidence Synthesis — v1.0",
         "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LOCAL/awesome_ai_apps_capability_expansion_013/packages/scientific-evidence-synthesis/skill.zip!/scientific-evidence-synthesis/",
         "skill": "scientific-evidence-synthesis",
         "tree_root": "scientific-evidence-synthesis",
@@ -147,7 +147,7 @@
         "exact_original_package": "objects/87/87c1b49bdf228a9f286621f00c64a961c7a81218a55efb2c7fd12879d8c30c81.zip",
         "expected_members": "13",
         "file_count": "13",
-        "heading": "Scientific Evidence Synthesis \u2014 v1.0",
+        "heading": "Scientific Evidence Synthesis — v1.0",
         "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LOCAL/awesome_ai_apps_capability_expansion_013/packages/scientific-evidence-synthesis/skill.zip!/scientific-evidence-synthesis/",
         "original_container_identity_matched": true,
         "owner_tree_content_matched_in_container": true,
@@ -165,6 +165,22 @@
     "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
   },
   "stage": "W06C1.4",
-  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
-  "version": "1.2-local"
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
+  "version": "1.2-local",
+  "local_state_before_remote_admission": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "selected_git_tree": "1b157729e7d058fc4977a960bf562445df226b78",
+  "observed_remote_admission": {
+    "pr": 52,
+    "pr_head": "ee4540a2c236f6328032361204f586c9cc3f3a72",
+    "pr_ci": 46752040191,
+    "pr_ci_conclusion": "success",
+    "merge": "33256fd96f5844fb61543017a539d4ad1dd2918b",
+    "reviewed_repository_tree": "8ce82cb9526ff456ed2a0e55605baa76f9d210f8",
+    "observed_main_tree": "8ce82cb9526ff456ed2a0e55605baa76f9d210f8",
+    "main_ci": 46752226179,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact four selected owner trees, historical reconciliation and deterministic local/CI evidence only. No native installation, actual causal experiment, field result or measured model uplift."
+  },
+  "next": "Reopen only on material new source, demonstrated consumer/functional defect or false scientific claim. Preserve source identity limits."
 }
