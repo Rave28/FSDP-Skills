@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W03E complete within corrected owner scope
+
+W03E rank 15: four in-scope owners reconciled via PR #44 at `805815d5388ee82f05e0bf1c7ea325b79203895e`, exact reviewed/main tree `e456defaf96f4e01492001daa75c53c1c933241b`; PR CI 46710967626 and main CI 46711150508 successful. FSDP Skill Evaluation 3.5 ENHANCE, FSDP Causal Discovery 2.2-local KEEP_NEWER, Experiment Comparison Contract 1.1 ENHANCE, Dry-Lab 3.1 RESTORE_NEWER. All 24 indexed historical trees and 218 file occurrences exact; 46 origins with 21 matching original containers and one exact alternate owner package. Full backup/seed and other original origin containers not verified. Four validated packages, 53 files, 36 distinct local deterministic methods (18 evaluation, 13 arithmetic, five cross-owner); 81 partial score patterns checked. New exact conditional fixed-cohort missingness bounds preserve existing scores/statuses; prospective denominator and evaluator frames retained; exact Dry-Lab two resources restored and finance scope separated. See `provenance/reconciliation/W03E_RESULT.json`. No protected replay, actual model trial or native installation.
+
+Owner scope unchanged: 75 active reconciled, 116 ordinary pending, 16 special, 48 excluded; no blocked/in-progress rows. 15/48 active batches complete. Preserve original 255 rows and 57 batches, nine excluded entire batches, and historical excluded guard entry outside active counts. No excluded-owner work or financial ranking of pure science.
+
+## Next exact run card — W05E.1 (not started)
+
+`W05E_01_RESEARCH_TO_APPLICATION_COMPILER_CUMULATIVE_RECONCILIATION`
+
+Follow W05E rank 16 in scheduled member order: research-to-application-compiler, physical-prototyping-fabrication, procedural-craft-and-pattern-design, multi-format-deliverable-production, csv-data-summarizer. Compare actual mounted/reader and pinned source trees. Preserve fiducial-instrument calibration contracts, practical realization, source/model vs actual physical observation, and editable multi-format consistency with exact identities and units. Distinguish general application Skills from excluded project-specific Skills. No excluded-owner or frozen study work. Do not start until requested.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W03E admission candidate
 
 W03D closure PR #43 merged at `6cbd3db5c4a7370e5045502dbfdf342a41cb201f`; exact-tree final main CI 46708452168 succeeded. Owner scope amendment remains binding: 207 active names, 48 effective batches, 48 excluded names, nine excluded entire batches. No excluded project Skill development or adoption.
