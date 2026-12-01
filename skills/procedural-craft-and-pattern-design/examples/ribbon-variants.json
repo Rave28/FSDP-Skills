@@ -1,0 +1,15 @@
+{
+  "size": [
+    4,
+    4
+  ],
+  "inventory": {
+    "turn": 8,
+    "straight": 8,
+    "blank": 0
+  },
+  "loop_counts": [
+    1,
+    2
+  ]
+}

@@ -1,0 +1,686 @@
+{
+  "caption_ar": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {
+      "caveat": {
+        "locator": "captions_ar.srt cues 1-2",
+        "value": {
+          "state": "qualification",
+          "value": "unresolved_not_failed"
+        }
+      },
+      "confirmed": {
+        "locator": "captions_ar.srt cues 1-2",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed complete",
+          "unit": "cases",
+          "value": 12
+        }
+      },
+      "evidence": {
+        "locator": "captions_ar.srt cues 1-2",
+        "value": {
+          "state": "source class",
+          "value": "synthetic"
+        }
+      },
+      "reviewed": {
+        "locator": "captions_ar.srt cues 1-2",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "denominator",
+          "unit": "cases",
+          "value": 20
+        }
+      }
+    },
+    "parents": {
+      "transcript_ar": "c85e18f1324809577436b6e1b65cb830cabf4d5dff82944043ce526221a30048"
+    },
+    "sha256": "3f8bbc2dfbcb1d5aa76311f5fb5ee3c897b875f85e6c71f1137512d72c436a26"
+  },
+  "caption_en": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {
+      "caveat": {
+        "locator": "captions_en.srt cues 1-2",
+        "value": {
+          "state": "qualification",
+          "value": "unresolved_not_failed"
+        }
+      },
+      "confirmed": {
+        "locator": "captions_en.srt cues 1-2",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed complete",
+          "unit": "cases",
+          "value": 12
+        }
+      },
+      "evidence": {
+        "locator": "captions_en.srt cues 1-2",
+        "value": {
+          "state": "source class",
+          "value": "synthetic"
+        }
+      },
+      "reviewed": {
+        "locator": "captions_en.srt cues 1-2",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "denominator",
+          "unit": "cases",
+          "value": 20
+        }
+      }
+    },
+    "parents": {
+      "transcript_en": "c0cb70c84ff358d3731de6a3442779a5d99c4903ee33c50a143f0517bb165e4c"
+    },
+    "sha256": "81bced3a4cf1280eddb725a0e6f25371619e071f4ccda258a3e993565f9dad2d"
+  },
+  "caption_fr": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {
+      "caveat": {
+        "locator": "captions_fr.srt cues 1-2",
+        "value": {
+          "state": "qualification",
+          "value": "unresolved_not_failed"
+        }
+      },
+      "confirmed": {
+        "locator": "captions_fr.srt cues 1-2",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed complete",
+          "unit": "cases",
+          "value": 12
+        }
+      },
+      "evidence": {
+        "locator": "captions_fr.srt cues 1-2",
+        "value": {
+          "state": "source class",
+          "value": "synthetic"
+        }
+      },
+      "reviewed": {
+        "locator": "captions_fr.srt cues 1-2",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "denominator",
+          "unit": "cases",
+          "value": 20
+        }
+      }
+    },
+    "parents": {
+      "transcript_fr": "29fc889230bd4b1a4653f4c9b23c01e146f9dba5c5202573e394ff06f313c54d"
+    },
+    "sha256": "a17f277d58be9feeb07a20aa49adb33bcf13d55c90136e330b1c71202f27174f"
+  },
+  "cue_en_1": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {},
+    "parents": {
+      "transcript_en": "c0cb70c84ff358d3731de6a3442779a5d99c4903ee33c50a143f0517bb165e4c"
+    },
+    "sha256": "112f8ab1ab7a7b3c02b8e548f5954dedc9d91f0ea6f9e8b6bcd000b211d2d092"
+  },
+  "cue_en_2": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {},
+    "parents": {
+      "transcript_en": "c0cb70c84ff358d3731de6a3442779a5d99c4903ee33c50a143f0517bb165e4c"
+    },
+    "sha256": "17d3bffc7e967bf2293426e0eafc027678c6d46053b3c475ad3cb947b869a81b"
+  },
+  "cue_fr_1": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {},
+    "parents": {
+      "transcript_fr": "29fc889230bd4b1a4653f4c9b23c01e146f9dba5c5202573e394ff06f313c54d"
+    },
+    "sha256": "863910972a6a445fae1df15ed9a706bae5d55fd3c9b7a365ec679a46de3d9ab0"
+  },
+  "cue_fr_2": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {},
+    "parents": {
+      "transcript_fr": "29fc889230bd4b1a4653f4c9b23c01e146f9dba5c5202573e394ff06f313c54d"
+    },
+    "sha256": "d49a67e3d9ebe757b37485944582314c0bf87915600079c662e763e7bfe152a1"
+  },
+  "deck": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c",
+      "share": "9cb6eddc0ed7b1af124e02af5a8a6e63f7342ef3b26694ef2a4363f215026830"
+    },
+    "observations": {
+      "caveat": {
+        "locator": "briefing.pptx slide 1 native text and chart shapes",
+        "value": {
+          "state": "qualification",
+          "value": "unresolved_not_failed"
+        }
+      },
+      "confirmed": {
+        "locator": "briefing.pptx slide 1 native text and chart shapes",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed complete",
+          "unit": "cases",
+          "value": 12
+        }
+      },
+      "evidence": {
+        "locator": "briefing.pptx slide 1 native text and chart shapes",
+        "value": {
+          "state": "source class",
+          "value": "synthetic"
+        }
+      },
+      "reviewed": {
+        "locator": "briefing.pptx slide 1 native text and chart shapes",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "denominator",
+          "unit": "cases",
+          "value": 20
+        }
+      },
+      "share": {
+        "locator": "briefing.pptx slide 1 native text and chart shapes",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed share",
+          "unit": "fraction",
+          "value": "3/5"
+        }
+      }
+    },
+    "parents": {
+      "workbook": "8102b26c0fb27a6bcb75973ef203cddbbf1e49eba6575a6577705c7e2e1685d4"
+    },
+    "sha256": "2a6bbec074c47bbffaf02d0e6984f8889d32e57f911debb4bbe1d198f1198f98"
+  },
+  "figure": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c",
+      "share": "9cb6eddc0ed7b1af124e02af5a8a6e63f7342ef3b26694ef2a4363f215026830"
+    },
+    "observations": {
+      "caveat": {
+        "locator": "figure.svg visible text; bar segments",
+        "value": {
+          "state": "qualification",
+          "value": "unresolved_not_failed"
+        }
+      },
+      "confirmed": {
+        "locator": "figure.svg visible text; bar segments",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed complete",
+          "unit": "cases",
+          "value": 12
+        }
+      },
+      "evidence": {
+        "locator": "figure.svg visible text; bar segments",
+        "value": {
+          "state": "source class",
+          "value": "synthetic"
+        }
+      },
+      "reviewed": {
+        "locator": "figure.svg visible text; bar segments",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "denominator",
+          "unit": "cases",
+          "value": 20
+        }
+      },
+      "share": {
+        "locator": "figure.svg visible text; bar segments",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed share",
+          "unit": "fraction",
+          "value": "3/5"
+        }
+      }
+    },
+    "parents": {
+      "workbook": "8102b26c0fb27a6bcb75973ef203cddbbf1e49eba6575a6577705c7e2e1685d4"
+    },
+    "sha256": "627ce62b6165fbe0a6776b85e3e9e37be106ac5013a08ff15aba0242687d9fe9"
+  },
+  "figure_png": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c",
+      "share": "9cb6eddc0ed7b1af124e02af5a8a6e63f7342ef3b26694ef2a4363f215026830"
+    },
+    "observations": {},
+    "parents": {
+      "figure": "627ce62b6165fbe0a6776b85e3e9e37be106ac5013a08ff15aba0242687d9fe9"
+    },
+    "sha256": "8b251bd0ff04338e7ff701d19955aa444a1c59a1a3892e587f49025eb8d654eb"
+  },
+  "narration_en": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {},
+    "parents": {
+      "cue_en_1": "112f8ab1ab7a7b3c02b8e548f5954dedc9d91f0ea6f9e8b6bcd000b211d2d092",
+      "cue_en_2": "17d3bffc7e967bf2293426e0eafc027678c6d46053b3c475ad3cb947b869a81b",
+      "timing": "2c8a81ada97329eabbee43f94f7d5d3ee7e317dd5785e182f53c84d48a2c0918"
+    },
+    "sha256": "365f73ef1a0ebc088cabcdbdb877f6fd6c283f9fcef6c212f6e379b63d423845"
+  },
+  "narration_fr": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {},
+    "parents": {
+      "cue_fr_1": "863910972a6a445fae1df15ed9a706bae5d55fd3c9b7a365ec679a46de3d9ab0",
+      "cue_fr_2": "d49a67e3d9ebe757b37485944582314c0bf87915600079c662e763e7bfe152a1",
+      "timing": "2c8a81ada97329eabbee43f94f7d5d3ee7e317dd5785e182f53c84d48a2c0918"
+    },
+    "sha256": "f76edbc5b167d3ffaa52315a2ca20ca5c59c0164a50c54b846c55810926e8d48"
+  },
+  "notice": {
+    "inputs": {
+      "hours": "963db8d04d80bcfbd2fe3c06cb283b0aa2e43d0d1bdabd83076a74b89fbc27ba"
+    },
+    "observations": {
+      "hours": {
+        "locator": "notice.txt line 1",
+        "value": {
+          "state": "instruction",
+          "value": "09:00-12:00"
+        }
+      }
+    },
+    "parents": {},
+    "sha256": "a53865a2b3ddb64971af2f4077ffedde63a0b1a4232509c1de8a86945873a401"
+  },
+  "pdf": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c",
+      "share": "9cb6eddc0ed7b1af124e02af5a8a6e63f7342ef3b26694ef2a4363f215026830"
+    },
+    "observations": {
+      "caveat": {
+        "locator": "report.pdf page 1 selectable decision summary, qualification and source",
+        "value": {
+          "state": "qualification",
+          "value": "unresolved_not_failed"
+        }
+      },
+      "confirmed": {
+        "locator": "report.pdf page 1 selectable decision summary, qualification and source",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed complete",
+          "unit": "cases",
+          "value": 12
+        }
+      },
+      "evidence": {
+        "locator": "report.pdf page 1 selectable decision summary, qualification and source",
+        "value": {
+          "state": "source class",
+          "value": "synthetic"
+        }
+      },
+      "reviewed": {
+        "locator": "report.pdf page 1 selectable decision summary, qualification and source",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "denominator",
+          "unit": "cases",
+          "value": 20
+        }
+      },
+      "share": {
+        "locator": "report.pdf page 1 selectable decision summary, qualification and source",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed share",
+          "unit": "fraction",
+          "value": "3/5"
+        }
+      }
+    },
+    "parents": {
+      "report": "a9558b0ebbf4c67109b57aefc0c6cabb34f08cd8a54c8a0b089ae0842d57a1f9"
+    },
+    "sha256": "b0b16b9eaf100d76ec3e5184c96c6a389f9ba3c4b472deb69a7097c5c6539294"
+  },
+  "report": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c",
+      "share": "9cb6eddc0ed7b1af124e02af5a8a6e63f7342ef3b26694ef2a4363f215026830"
+    },
+    "observations": {
+      "caveat": {
+        "locator": "report.docx decision summary and source paragraphs",
+        "value": {
+          "state": "qualification",
+          "value": "unresolved_not_failed"
+        }
+      },
+      "confirmed": {
+        "locator": "report.docx decision summary and source paragraphs",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed complete",
+          "unit": "cases",
+          "value": 12
+        }
+      },
+      "evidence": {
+        "locator": "report.docx decision summary and source paragraphs",
+        "value": {
+          "state": "source class",
+          "value": "synthetic"
+        }
+      },
+      "reviewed": {
+        "locator": "report.docx decision summary and source paragraphs",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "denominator",
+          "unit": "cases",
+          "value": 20
+        }
+      },
+      "share": {
+        "locator": "report.docx decision summary and source paragraphs",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed share",
+          "unit": "fraction",
+          "value": "3/5"
+        }
+      }
+    },
+    "parents": {
+      "figure_png": "8b251bd0ff04338e7ff701d19955aa444a1c59a1a3892e587f49025eb8d654eb",
+      "workbook": "8102b26c0fb27a6bcb75973ef203cddbbf1e49eba6575a6577705c7e2e1685d4"
+    },
+    "sha256": "a9558b0ebbf4c67109b57aefc0c6cabb34f08cd8a54c8a0b089ae0842d57a1f9"
+  },
+  "timing": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {},
+    "parents": {
+      "cue_en_1": "112f8ab1ab7a7b3c02b8e548f5954dedc9d91f0ea6f9e8b6bcd000b211d2d092",
+      "cue_en_2": "17d3bffc7e967bf2293426e0eafc027678c6d46053b3c475ad3cb947b869a81b",
+      "cue_fr_1": "863910972a6a445fae1df15ed9a706bae5d55fd3c9b7a365ec679a46de3d9ab0",
+      "cue_fr_2": "d49a67e3d9ebe757b37485944582314c0bf87915600079c662e763e7bfe152a1",
+      "transcript_ar": "c85e18f1324809577436b6e1b65cb830cabf4d5dff82944043ce526221a30048"
+    },
+    "sha256": "2c8a81ada97329eabbee43f94f7d5d3ee7e317dd5785e182f53c84d48a2c0918"
+  },
+  "transcript_ar": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {
+      "caveat": {
+        "locator": "transcript_ar.txt lines 1-2",
+        "value": {
+          "state": "qualification",
+          "value": "unresolved_not_failed"
+        }
+      },
+      "confirmed": {
+        "locator": "transcript_ar.txt lines 1-2",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed complete",
+          "unit": "cases",
+          "value": 12
+        }
+      },
+      "evidence": {
+        "locator": "transcript_ar.txt lines 1-2",
+        "value": {
+          "state": "source class",
+          "value": "synthetic"
+        }
+      },
+      "reviewed": {
+        "locator": "transcript_ar.txt lines 1-2",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "denominator",
+          "unit": "cases",
+          "value": 20
+        }
+      }
+    },
+    "parents": {
+      "workbook": "8102b26c0fb27a6bcb75973ef203cddbbf1e49eba6575a6577705c7e2e1685d4"
+    },
+    "sha256": "c85e18f1324809577436b6e1b65cb830cabf4d5dff82944043ce526221a30048"
+  },
+  "transcript_en": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {
+      "caveat": {
+        "locator": "transcript_en.txt lines 1-2",
+        "value": {
+          "state": "qualification",
+          "value": "unresolved_not_failed"
+        }
+      },
+      "confirmed": {
+        "locator": "transcript_en.txt lines 1-2",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed complete",
+          "unit": "cases",
+          "value": 12
+        }
+      },
+      "evidence": {
+        "locator": "transcript_en.txt lines 1-2",
+        "value": {
+          "state": "source class",
+          "value": "synthetic"
+        }
+      },
+      "reviewed": {
+        "locator": "transcript_en.txt lines 1-2",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "denominator",
+          "unit": "cases",
+          "value": 20
+        }
+      }
+    },
+    "parents": {
+      "workbook": "8102b26c0fb27a6bcb75973ef203cddbbf1e49eba6575a6577705c7e2e1685d4"
+    },
+    "sha256": "c0cb70c84ff358d3731de6a3442779a5d99c4903ee33c50a143f0517bb165e4c"
+  },
+  "transcript_fr": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c"
+    },
+    "observations": {
+      "caveat": {
+        "locator": "transcript_fr.txt lines 1-2",
+        "value": {
+          "state": "qualification",
+          "value": "unresolved_not_failed"
+        }
+      },
+      "confirmed": {
+        "locator": "transcript_fr.txt lines 1-2",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed complete",
+          "unit": "cases",
+          "value": 12
+        }
+      },
+      "evidence": {
+        "locator": "transcript_fr.txt lines 1-2",
+        "value": {
+          "state": "source class",
+          "value": "synthetic"
+        }
+      },
+      "reviewed": {
+        "locator": "transcript_fr.txt lines 1-2",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "denominator",
+          "unit": "cases",
+          "value": 20
+        }
+      }
+    },
+    "parents": {
+      "workbook": "8102b26c0fb27a6bcb75973ef203cddbbf1e49eba6575a6577705c7e2e1685d4"
+    },
+    "sha256": "29fc889230bd4b1a4653f4c9b23c01e146f9dba5c5202573e394ff06f313c54d"
+  },
+  "workbook": {
+    "inputs": {
+      "caveat": "e19bd9b9c2c31c24463925349fb9b08a8d5717c0d36769301aabcb3fe1781dac",
+      "confirmed": "3262d12420873b141d6b59d0fb34e47bfc4deacf2b67a350b57724ff749a628d",
+      "evidence": "afe4969f14d5d2e88c3bb25630d4f251cd35b7825445a6ea32a15a074bff4372",
+      "reviewed": "72367df7d9b6a4676d19567a7d9ff4effceb7a04774dcd9c7bd66c61c590e96c",
+      "share": "9cb6eddc0ed7b1af124e02af5a8a6e63f7342ef3b26694ef2a4363f215026830"
+    },
+    "observations": {
+      "caveat": {
+        "locator": "Summary!A8:B9",
+        "value": {
+          "state": "qualification",
+          "value": "unresolved_not_failed"
+        }
+      },
+      "confirmed": {
+        "locator": "Summary!A4:B4",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed complete",
+          "unit": "cases",
+          "value": 12
+        }
+      },
+      "evidence": {
+        "locator": "Summary!A11",
+        "value": {
+          "state": "source class",
+          "value": "synthetic"
+        }
+      },
+      "reviewed": {
+        "locator": "Summary!A3:B3",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "denominator",
+          "unit": "cases",
+          "value": 20
+        }
+      },
+      "share": {
+        "locator": "Summary!A6:B6; formula + cached value",
+        "value": {
+          "scope": "reviewed cases",
+          "state": "confirmed share",
+          "unit": "fraction",
+          "value": "3/5"
+        }
+      }
+    },
+    "parents": {},
+    "sha256": "8102b26c0fb27a6bcb75973ef203cddbbf1e49eba6575a6577705c7e2e1685d4"
+  }
+}

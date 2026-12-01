@@ -1,0 +1,33 @@
+{
+  "configuration": "ribbon-holder-v1",
+  "capture": "synthetic-frame-01",
+  "unit": "mm",
+  "reference_length": 40,
+  "target_band": [
+    "199/10",
+    "201/10"
+  ],
+  "readings": [
+    {
+      "id": "zero",
+      "configuration": "ribbon-holder-v1",
+      "capture": "synthetic-frame-01",
+      "value": 100,
+      "error_radius": 1
+    },
+    {
+      "id": "reference",
+      "configuration": "ribbon-holder-v1",
+      "capture": "synthetic-frame-01",
+      "value": 500,
+      "error_radius": 1
+    },
+    {
+      "id": "target",
+      "configuration": "ribbon-holder-v1",
+      "capture": "synthetic-frame-01",
+      "value": 300,
+      "error_radius": 1
+    }
+  ]
+}

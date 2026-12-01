@@ -1,0 +1,13 @@
+interface:
+  display_name: csv data summarizer
+  short_description: Analyzes CSV files, generates summary stats, and plots quick
+    visualizations using Python and pandas.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

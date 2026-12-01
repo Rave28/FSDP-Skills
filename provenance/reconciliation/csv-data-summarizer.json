@@ -1,0 +1,195 @@
+{
+  "admission_scope": "Scoped functional reconciliation of available exact indexed files and observed mounted/reader content. Partial historical maps and unresolved full backup/container identity remain explicit; reopen only on material new source or defect. No protected replay, excluded owner activity or model trial.",
+  "decision": "ENHANCE",
+  "functional_delta": "Preserve explicit schema and lexical profiling; add optional numeric unit_column to reject missing or incompatible unit labels for observed values before aggregation. Preserve missingness and raw identifiers. Older implicit numeric/chart behavior superseded; justified on-demand analysis remains available. Retain attribution and private-library license limitation.",
+  "historical_file_dispositions": {
+    "54b1da356e4d17f5fbf2b5e087bf5f5b7e9843b80353bf56d3d699f181f15bfd": {
+      "README.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "SKILL.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "agents/openai.yaml": "EXACT_RETAINED",
+      "analyze.py": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "assets/icon.svg": "EXACT_RETAINED",
+      "examples/showcase_financial_pl_data.csv": "EXACT_RETAINED",
+      "references/lexical-and-grain-contract.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "requirements.txt": "EXACT_RETAINED",
+      "resources/README.md": "EXACT_RETAINED",
+      "resources/sample.csv": "EXACT_RETAINED"
+    },
+    "d5a2c27a1dfe4b25f9e553cb343e4fef7db575f35d91e7a1da8d51326b035cea": {
+      "README.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "SKILL.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "agents/openai.yaml": "EXACT_RETAINED",
+      "analyze.py": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "assets/icon.svg": "EXACT_RETAINED",
+      "examples/showcase_financial_pl_data.csv": "EXACT_RETAINED",
+      "requirements.txt": "EXACT_RETAINED",
+      "resources/README.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "resources/sample.csv": "EXACT_RETAINED"
+    }
+  },
+  "next": "Observe exact PR/main CI and record W05E scoped closure.",
+  "package_sha256": "f14b41ea25b37af6b36fbe858100c61c08c0f18a0893adca483cb6d4c032275d",
+  "rollback": "Restore exact pre-admission catalog/workfront and owner selection by reviewed branch/PR if a concrete regression appears; preserve evidence and historical receipts.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "README.md": "18b94ecff49f0fb68498e26f02f2c0a5d12a9719b8e429b224246393edae9a99",
+    "SKILL.md": "83235f5322bd3a71dfe6bcb3a0ebf720dcba3880823912d104ed4eaef2098ea4",
+    "agents/openai.yaml": "fd2ed833fdbb55b52c9c50fa687ff09d3cd98ce08b45c3293ecf11d80ed1db9e",
+    "analyze.py": "34fc794801737f5612d627caa4a50373b8e7d2a7fb464a050ed7bb2ace09fb60",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/showcase_financial_pl_data.csv": "9f66564f5554040c48d21e5da4a2883cdf131a4754668162bf5ec07944e89fdd",
+    "references/lexical-and-grain-contract.md": "8773634817f572622a0fba6ee91b1f6ad4c2e788fa8a502067290fcc088750a3",
+    "requirements.txt": "3787888dbf39eb94483edf69a8009040a4dfd4222a0d57ec01faff8934bacdb9",
+    "resources/README.md": "0265bb0898ae89ec48701fb246d465e8ae28a97e7272ef9314b7d579a2632db5",
+    "resources/sample.csv": "933c90569ff586255b639b0b1caee9bcbf9ecd7ca088d60a2e6be1383c6b6ab3",
+    "tests/test_declared_units.py": "ea3acd95cfa272e1609063afc294c4bbd563342f0a42740b26c5e38ee6acab01"
+  },
+  "selected_git_tree": "40c681fdb5741acb0b27321e27a1072224531b9d",
+  "skill": "csv-data-summarizer",
+  "source_binding": {
+    "backup_entry_binding": {
+      "matches_indexed_entry": true,
+      "matches_mounted_entry": true
+    },
+    "complete_history_trees": 2,
+    "full_backup_and_seed_container_verified": false,
+    "historical_file_occurrences": 19,
+    "historical_tree_count": 2,
+    "historical_trees": [
+      {
+        "archive_sha256": "e9688e1895338dc86f7a3bf0acb8c908675e7102d78985051b193aecf206d16e",
+        "complete_tree": true,
+        "entry_sha256": "2d322326bfd2892f7aca63e3b7eababf146d717728c44296638f2ba35670292d",
+        "exact_original_package": "objects/e9/e9688e1895338dc86f7a3bf0acb8c908675e7102d78985051b193aecf206d16e.zip",
+        "expected_members": "9",
+        "file_count": "9",
+        "file_sha256": {
+          "README.md": "8e030cda3fa0af5165beeffd9db7b5d5f6166f93f37b53384bd52c9db1b392be",
+          "SKILL.md": "2d322326bfd2892f7aca63e3b7eababf146d717728c44296638f2ba35670292d",
+          "agents/openai.yaml": "fd2ed833fdbb55b52c9c50fa687ff09d3cd98ce08b45c3293ecf11d80ed1db9e",
+          "analyze.py": "fa217db952541d593d249f02db3693a97d520539f9e8c80764ef656b2140422e",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/showcase_financial_pl_data.csv": "9f66564f5554040c48d21e5da4a2883cdf131a4754668162bf5ec07944e89fdd",
+          "requirements.txt": "3787888dbf39eb94483edf69a8009040a4dfd4222a0d57ec01faff8934bacdb9",
+          "resources/README.md": "ab21208d0656e708ba601fd8ca45105c3c465cd2063a519cb031c9ac303719b2",
+          "resources/sample.csv": "933c90569ff586255b639b0b1caee9bcbf9ecd7ca088d60a2e6be1383c6b6ab3"
+        },
+        "heading": "CSV Data Summarizer",
+        "indexed_content_exact": true,
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V2.zip!/originals/FSDP_EXPANDED_INTERACTIONS_008_20261125.zip!/verification/BASELINE_CSV_SKILL.zip!/csv-data-summarizer/",
+        "skill": "csv-data-summarizer",
+        "tree_root": "csv-data-summarizer",
+        "tree_sha256": "d5a2c27a1dfe4b25f9e553cb343e4fef7db575f35d91e7a1da8d51326b035cea",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "f7141dfb9e6d98391b1f8a3a0e12b1cc196e479d6d22963a9f0115991b17780b",
+        "complete_tree": true,
+        "entry_sha256": "227e5a337449f1913d3ee9c493eb640d624d39d1d708fa8923d6c4bf22b03885",
+        "exact_original_package": "objects/f7/f7141dfb9e6d98391b1f8a3a0e12b1cc196e479d6d22963a9f0115991b17780b.zip",
+        "expected_members": "10",
+        "file_count": "10",
+        "file_sha256": {
+          "README.md": "e25d39c9d97c76b6390a35189faf1a0567912f068a26cc3fe34fc18dc1a1d5c0",
+          "SKILL.md": "227e5a337449f1913d3ee9c493eb640d624d39d1d708fa8923d6c4bf22b03885",
+          "agents/openai.yaml": "fd2ed833fdbb55b52c9c50fa687ff09d3cd98ce08b45c3293ecf11d80ed1db9e",
+          "analyze.py": "e63a3ad38e60e0c7f0111747a94058d0f88e9964da4b6755182678a0343db8ad",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/showcase_financial_pl_data.csv": "9f66564f5554040c48d21e5da4a2883cdf131a4754668162bf5ec07944e89fdd",
+          "references/lexical-and-grain-contract.md": "792e887faaec79dfbbecc761875a2bbeec82649c73cb81ac6f864f0be84fa6a3",
+          "requirements.txt": "3787888dbf39eb94483edf69a8009040a4dfd4222a0d57ec01faff8934bacdb9",
+          "resources/README.md": "0265bb0898ae89ec48701fb246d465e8ae28a97e7272ef9314b7d579a2632db5",
+          "resources/sample.csv": "933c90569ff586255b639b0b1caee9bcbf9ecd7ca088d60a2e6be1383c6b6ab3"
+        },
+        "heading": "CSV Data Summarizer — v2.2 local candidate",
+        "indexed_content_exact": true,
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V2.zip!/originals/FSDP_EXPANDED_INTERACTIONS_008_20261125.zip!/install/csv-data-summarizer/skill.zip!/csv-data-summarizer/",
+        "skill": "csv-data-summarizer",
+        "tree_root": "csv-data-summarizer",
+        "tree_sha256": "54b1da356e4d17f5fbf2b5e087bf5f5b7e9843b80353bf56d3d699f181f15bfd",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "missing_historical_member_limit": null,
+    "mounted_file_map": {
+      "README.md": "e25d39c9d97c76b6390a35189faf1a0567912f068a26cc3fe34fc18dc1a1d5c0",
+      "SKILL.md": "227e5a337449f1913d3ee9c493eb640d624d39d1d708fa8923d6c4bf22b03885",
+      "agents/openai.yaml": "fd2ed833fdbb55b52c9c50fa687ff09d3cd98ce08b45c3293ecf11d80ed1db9e",
+      "analyze.py": "e63a3ad38e60e0c7f0111747a94058d0f88e9964da4b6755182678a0343db8ad",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/showcase_financial_pl_data.csv": "9f66564f5554040c48d21e5da4a2883cdf131a4754668162bf5ec07944e89fdd",
+      "references/lexical-and-grain-contract.md": "792e887faaec79dfbbecc761875a2bbeec82649c73cb81ac6f864f0be84fa6a3",
+      "requirements.txt": "3787888dbf39eb94483edf69a8009040a4dfd4222a0d57ec01faff8934bacdb9",
+      "resources/README.md": "0265bb0898ae89ec48701fb246d465e8ae28a97e7272ef9314b7d579a2632db5",
+      "resources/sample.csv": "933c90569ff586255b639b0b1caee9bcbf9ecd7ca088d60a2e6be1383c6b6ab3"
+    },
+    "origin_containers_verified": 2,
+    "origin_records": [
+      {
+        "archive_sha256": "f7141dfb9e6d98391b1f8a3a0e12b1cc196e479d6d22963a9f0115991b17780b",
+        "entry_sha256": "227e5a337449f1913d3ee9c493eb640d624d39d1d708fa8923d6c4bf22b03885",
+        "exact_original_package": "objects/f7/f7141dfb9e6d98391b1f8a3a0e12b1cc196e479d6d22963a9f0115991b17780b.zip",
+        "expected_members": "10",
+        "file_count": "10",
+        "heading": "CSV Data Summarizer — v2.2 local candidate",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V2.zip!/originals/FSDP_EXPANDED_INTERACTIONS_008_20261125.zip!/install/csv-data-summarizer/skill.zip!/csv-data-summarizer/",
+        "observed_container_exact": true,
+        "skill": "csv-data-summarizer",
+        "tree_root": "csv-data-summarizer",
+        "tree_sha256": "54b1da356e4d17f5fbf2b5e087bf5f5b7e9843b80353bf56d3d699f181f15bfd",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "e9688e1895338dc86f7a3bf0acb8c908675e7102d78985051b193aecf206d16e",
+        "entry_sha256": "2d322326bfd2892f7aca63e3b7eababf146d717728c44296638f2ba35670292d",
+        "exact_original_package": "objects/e9/e9688e1895338dc86f7a3bf0acb8c908675e7102d78985051b193aecf206d16e.zip",
+        "expected_members": "9",
+        "file_count": "9",
+        "heading": "CSV Data Summarizer",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V2.zip!/originals/FSDP_EXPANDED_INTERACTIONS_008_20261125.zip!/verification/BASELINE_CSV_SKILL.zip!/csv-data-summarizer/",
+        "observed_container_exact": true,
+        "skill": "csv-data-summarizer",
+        "tree_root": "csv-data-summarizer",
+        "tree_sha256": "d5a2c27a1dfe4b25f9e553cb343e4fef7db575f35d91e7a1da8d51326b035cea",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "a6491eb0aee10837226ad694ce463bd050fac3072771bdaae32d936d52e50f43",
+        "entry_sha256": "227e5a337449f1913d3ee9c493eb640d624d39d1d708fa8923d6c4bf22b03885",
+        "exact_original_package": "",
+        "expected_members": "10",
+        "file_count": "10",
+        "heading": "CSV Data Summarizer — v2.2 local candidate",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V2.zip!/originals/FSDP_EXPANDED_INTERACTIONS_008_20261125.zip!/candidates/csv-data-summarizer/",
+        "observed_container_exact": false,
+        "skill": "csv-data-summarizer",
+        "tree_root": "candidates/csv-data-summarizer",
+        "tree_sha256": "54b1da356e4d17f5fbf2b5e087bf5f5b7e9843b80353bf56d3d699f181f15bfd",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "partial_history_trees": 0,
+    "pinned_backup_entry_sha256": "227e5a337449f1913d3ee9c493eb640d624d39d1d708fa8923d6c4bf22b03885",
+    "pinned_seed_entry_sha256": null,
+    "pinned_source_vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "reader_mount_observation": {
+      "mounted": "2.2 local candidate",
+      "reader": "2.2 local candidate"
+    },
+    "seed_entry_binding": null
+  },
+  "stage": "W05E.5",
+  "state": "LOCAL_VALIDATED_INDEXED_AND_CURRENT_READER_SOURCE_ADMISSION_PENDING",
+  "validation": {
+    "cross_owner_fixture": "5/5 public synthetic methods shared; not counted separately for each owner",
+    "model_trials": 0,
+    "native_installation": "NOT_VERIFIED",
+    "new": 8,
+    "package": "PASS: skill-creator packager, exact archive member digests, CRC and entrypoint reference closure",
+    "passed": 8,
+    "red_errors": 4,
+    "red_failures": 2,
+    "red_passed": 2
+  },
+  "version": "2.3"
+}

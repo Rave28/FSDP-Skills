@@ -1,0 +1,200 @@
+{
+  "parts": [
+    {
+      "id": "base",
+      "mass": 100
+    },
+    {
+      "id": "cover",
+      "mass": 20
+    },
+    {
+      "id": "card",
+      "mass": 5
+    }
+  ],
+  "mass_unit": "g",
+  "functional_unit": "Five equal display-service intervals with four declared card replacement events; conditional full function restored after each event.",
+  "failures": [
+    "card",
+    "card",
+    "card",
+    "card"
+  ],
+  "designs": [
+    {
+      "id": "modular",
+      "rules": {
+        "base": {
+          "replace": [
+            "base"
+          ],
+          "recovery": {
+            "base": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            }
+          }
+        },
+        "cover": {
+          "replace": [
+            "cover"
+          ],
+          "recovery": {
+            "cover": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            }
+          }
+        },
+        "card": {
+          "replace": [
+            "card"
+          ],
+          "recovery": {
+            "card": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "sealed",
+      "rules": {
+        "base": {
+          "replace": [
+            "base",
+            "cover",
+            "card"
+          ],
+          "recovery": {
+            "base": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            },
+            "cover": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            },
+            "card": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            }
+          }
+        },
+        "cover": {
+          "replace": [
+            "base",
+            "cover",
+            "card"
+          ],
+          "recovery": {
+            "base": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            },
+            "cover": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            },
+            "card": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            }
+          }
+        },
+        "card": {
+          "replace": [
+            "base",
+            "cover",
+            "card"
+          ],
+          "recovery": {
+            "base": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            },
+            "cover": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            },
+            "card": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "inspected-takeback",
+      "rules": {
+        "base": {
+          "replace": [
+            "base",
+            "cover",
+            "card"
+          ],
+          "recovery": {
+            "base": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            },
+            "cover": {
+              "reuse": true,
+              "recycle_fraction": 0
+            },
+            "card": {
+              "reuse": true,
+              "recycle_fraction": 0
+            }
+          }
+        },
+        "cover": {
+          "replace": [
+            "base",
+            "cover",
+            "card"
+          ],
+          "recovery": {
+            "base": {
+              "reuse": true,
+              "recycle_fraction": 0
+            },
+            "cover": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            },
+            "card": {
+              "reuse": true,
+              "recycle_fraction": 0
+            }
+          }
+        },
+        "card": {
+          "replace": [
+            "base",
+            "cover",
+            "card"
+          ],
+          "recovery": {
+            "base": {
+              "reuse": true,
+              "recycle_fraction": 0
+            },
+            "cover": {
+              "reuse": true,
+              "recycle_fraction": 0
+            },
+            "card": {
+              "reuse": false,
+              "recycle_fraction": "1/2"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

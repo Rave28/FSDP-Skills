@@ -1,0 +1,157 @@
+{
+  "admission_scope": "Scoped functional reconciliation of available exact indexed files and observed mounted/reader content. Partial historical maps and unresolved full backup/container identity remain explicit; reopen only on material new source or defect. No protected replay, excluded owner activity or model trial.",
+  "decision": "KEEP",
+  "functional_delta": "Keep current full mounted 1.1 package; anchor/parent revision binding, audience partitions and reviewed artifact snapshots. Earlier icon differs only; no functional rewrite.",
+  "historical_file_dispositions": {
+    "bda7f029c5f9149fa851916da30906a2f25ad061c66c29c92aedb41ccad4afb2": {
+      "SKILL.md": "EXACT_RETAINED",
+      "agents/openai.yaml": "EXACT_RETAINED",
+      "assets/icon.svg": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "examples/audience-contract.json": "EXACT_RETAINED",
+      "examples/audience-source/assessment.txt": "EXACT_RETAINED",
+      "examples/audience-source/delayed.txt": "EXACT_RETAINED",
+      "examples/audience-source/key.txt": "EXACT_RETAINED",
+      "examples/audience-source/lesson.txt": "EXACT_RETAINED",
+      "examples/contract.json": "EXACT_RETAINED",
+      "examples/receipts.json": "EXACT_RETAINED",
+      "examples/revised-anchors.json": "EXACT_RETAINED",
+      "references/audience-views.md": "EXACT_RETAINED",
+      "references/production-contract.md": "EXACT_RETAINED",
+      "scripts/audience_views.py": "EXACT_RETAINED",
+      "scripts/production.py": "EXACT_RETAINED",
+      "tests/test_audience_views.py": "EXACT_RETAINED",
+      "tests/test_production.py": "EXACT_RETAINED"
+    }
+  },
+  "next": "Observe exact PR/main CI and record W05E scoped closure.",
+  "package_sha256": "f32a7bdca17c68ef5ab62a956fc0c0762f7566b2853e121925451c684392357f",
+  "rollback": "Restore exact pre-admission catalog/workfront and owner selection by reviewed branch/PR if a concrete regression appears; preserve evidence and historical receipts.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "98234a9f69cc68c75458bb7103e0ffdf0b8bccddcc638b116410d4c71f8f8713",
+    "agents/openai.yaml": "05bb8756d688c5edcfea05c8863669240b3224df4e66694ffcf98a69ac1d901f",
+    "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+    "examples/audience-contract.json": "77de37266c1e9e16f0034cd3b8ab5e5e2e5d41cb8b040ad826923447fdabcbd0",
+    "examples/audience-source/assessment.txt": "b343c456f35f80cb156f4ebdb935691c1f5ddab7a34a4806095c7691c327cf16",
+    "examples/audience-source/delayed.txt": "7ff7600550e029b20bd59b1e6779de8383a5fcf8f2ae68d26d82cb73814cba67",
+    "examples/audience-source/key.txt": "5567697d3c30efa6d33d81337c50a699344238c61abfdf085216480fbd108e51",
+    "examples/audience-source/lesson.txt": "f776dd14d6b2a24781ba95e4fd39e3fbdc869ef02adedb191c0f82bd8db88866",
+    "examples/contract.json": "f54ad47cd14abae5f26416ca3cc740d7700a014ba8233494f688bb97ea05b8f8",
+    "examples/receipts.json": "ab6101420b0b56659199300763b9a1837e2cb0ccb14cefbbb85a415f01437f0e",
+    "examples/revised-anchors.json": "a27f09f85ff96f6e24ee26aeef6bc5e496f128c16456a37987186dfe2c8646e7",
+    "references/audience-views.md": "74854b3f11e100a01f6c373c75238c7b290d966d3986a3b7bd0a00adcb5c3128",
+    "references/production-contract.md": "848f2981a5ac67f587b8bcf5445c44920ed5a65b64a35f47d42ddb85279dc296",
+    "scripts/audience_views.py": "a2ab4b0f77a7318e9c6f08fbd2866ac5ca77dc2e09804ac0fb844b46687e75b7",
+    "scripts/production.py": "61d046e117ae2a71df52e9c5d1537fb8dc892245c156083ef0aea6e8d00c50af",
+    "tests/test_audience_views.py": "028e5b5d0d11408f8189f402b16993bb493fe7a15da04878fe4478627e9606f9",
+    "tests/test_production.py": "1cebbbb135ca46ee584d6240af8eac879acdbe1506ea62ebb0fb68a8ec9502f0"
+  },
+  "selected_git_tree": "bde1c1822c98c94a2a246d233206a13805167d8b",
+  "skill": "multi-format-deliverable-production",
+  "source_binding": {
+    "backup_entry_binding": {
+      "matches_indexed_entry": true,
+      "matches_mounted_entry": true
+    },
+    "complete_history_trees": 1,
+    "full_backup_and_seed_container_verified": false,
+    "historical_file_occurrences": 17,
+    "historical_tree_count": 1,
+    "historical_trees": [
+      {
+        "archive_sha256": "e4dcc8aaea700432a93aff4600a1870648baa427e75a1f8acf06f677ad54a6ed",
+        "complete_tree": true,
+        "entry_sha256": "98234a9f69cc68c75458bb7103e0ffdf0b8bccddcc638b116410d4c71f8f8713",
+        "exact_original_package": "objects/e4/e4dcc8aaea700432a93aff4600a1870648baa427e75a1f8acf06f677ad54a6ed.zip",
+        "expected_members": "17",
+        "file_count": "17",
+        "file_sha256": {
+          "SKILL.md": "98234a9f69cc68c75458bb7103e0ffdf0b8bccddcc638b116410d4c71f8f8713",
+          "agents/openai.yaml": "05bb8756d688c5edcfea05c8863669240b3224df4e66694ffcf98a69ac1d901f",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/audience-contract.json": "77de37266c1e9e16f0034cd3b8ab5e5e2e5d41cb8b040ad826923447fdabcbd0",
+          "examples/audience-source/assessment.txt": "b343c456f35f80cb156f4ebdb935691c1f5ddab7a34a4806095c7691c327cf16",
+          "examples/audience-source/delayed.txt": "7ff7600550e029b20bd59b1e6779de8383a5fcf8f2ae68d26d82cb73814cba67",
+          "examples/audience-source/key.txt": "5567697d3c30efa6d33d81337c50a699344238c61abfdf085216480fbd108e51",
+          "examples/audience-source/lesson.txt": "f776dd14d6b2a24781ba95e4fd39e3fbdc869ef02adedb191c0f82bd8db88866",
+          "examples/contract.json": "f54ad47cd14abae5f26416ca3cc740d7700a014ba8233494f688bb97ea05b8f8",
+          "examples/receipts.json": "ab6101420b0b56659199300763b9a1837e2cb0ccb14cefbbb85a415f01437f0e",
+          "examples/revised-anchors.json": "a27f09f85ff96f6e24ee26aeef6bc5e496f128c16456a37987186dfe2c8646e7",
+          "references/audience-views.md": "74854b3f11e100a01f6c373c75238c7b290d966d3986a3b7bd0a00adcb5c3128",
+          "references/production-contract.md": "848f2981a5ac67f587b8bcf5445c44920ed5a65b64a35f47d42ddb85279dc296",
+          "scripts/audience_views.py": "a2ab4b0f77a7318e9c6f08fbd2866ac5ca77dc2e09804ac0fb844b46687e75b7",
+          "scripts/production.py": "61d046e117ae2a71df52e9c5d1537fb8dc892245c156083ef0aea6e8d00c50af",
+          "tests/test_audience_views.py": "028e5b5d0d11408f8189f402b16993bb493fe7a15da04878fe4478627e9606f9",
+          "tests/test_production.py": "1cebbbb135ca46ee584d6240af8eac879acdbe1506ea62ebb0fb68a8ec9502f0"
+        },
+        "heading": "Multi-Format Deliverable Production v1.1 (audience and phase views)",
+        "indexed_content_exact": true,
+        "locator": "New folder (3).zip!/skill (181).zip!/multi-format-deliverable-production/",
+        "skill": "multi-format-deliverable-production",
+        "tree_root": "multi-format-deliverable-production",
+        "tree_sha256": "bda7f029c5f9149fa851916da30906a2f25ad061c66c29c92aedb41ccad4afb2",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "missing_historical_member_limit": null,
+    "mounted_file_map": {
+      "SKILL.md": "98234a9f69cc68c75458bb7103e0ffdf0b8bccddcc638b116410d4c71f8f8713",
+      "agents/openai.yaml": "05bb8756d688c5edcfea05c8863669240b3224df4e66694ffcf98a69ac1d901f",
+      "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+      "examples/audience-contract.json": "77de37266c1e9e16f0034cd3b8ab5e5e2e5d41cb8b040ad826923447fdabcbd0",
+      "examples/audience-source/assessment.txt": "b343c456f35f80cb156f4ebdb935691c1f5ddab7a34a4806095c7691c327cf16",
+      "examples/audience-source/delayed.txt": "7ff7600550e029b20bd59b1e6779de8383a5fcf8f2ae68d26d82cb73814cba67",
+      "examples/audience-source/key.txt": "5567697d3c30efa6d33d81337c50a699344238c61abfdf085216480fbd108e51",
+      "examples/audience-source/lesson.txt": "f776dd14d6b2a24781ba95e4fd39e3fbdc869ef02adedb191c0f82bd8db88866",
+      "examples/contract.json": "f54ad47cd14abae5f26416ca3cc740d7700a014ba8233494f688bb97ea05b8f8",
+      "examples/receipts.json": "ab6101420b0b56659199300763b9a1837e2cb0ccb14cefbbb85a415f01437f0e",
+      "examples/revised-anchors.json": "a27f09f85ff96f6e24ee26aeef6bc5e496f128c16456a37987186dfe2c8646e7",
+      "references/audience-views.md": "74854b3f11e100a01f6c373c75238c7b290d966d3986a3b7bd0a00adcb5c3128",
+      "references/production-contract.md": "848f2981a5ac67f587b8bcf5445c44920ed5a65b64a35f47d42ddb85279dc296",
+      "scripts/audience_views.py": "a2ab4b0f77a7318e9c6f08fbd2866ac5ca77dc2e09804ac0fb844b46687e75b7",
+      "scripts/production.py": "61d046e117ae2a71df52e9c5d1537fb8dc892245c156083ef0aea6e8d00c50af",
+      "tests/test_audience_views.py": "028e5b5d0d11408f8189f402b16993bb493fe7a15da04878fe4478627e9606f9",
+      "tests/test_production.py": "1cebbbb135ca46ee584d6240af8eac879acdbe1506ea62ebb0fb68a8ec9502f0"
+    },
+    "origin_containers_verified": 1,
+    "origin_records": [
+      {
+        "archive_sha256": "e4dcc8aaea700432a93aff4600a1870648baa427e75a1f8acf06f677ad54a6ed",
+        "entry_sha256": "98234a9f69cc68c75458bb7103e0ffdf0b8bccddcc638b116410d4c71f8f8713",
+        "exact_original_package": "objects/e4/e4dcc8aaea700432a93aff4600a1870648baa427e75a1f8acf06f677ad54a6ed.zip",
+        "expected_members": "17",
+        "file_count": "17",
+        "heading": "Multi-Format Deliverable Production v1.1 (audience and phase views)",
+        "locator": "New folder (3).zip!/skill (181).zip!/multi-format-deliverable-production/",
+        "observed_container_exact": true,
+        "skill": "multi-format-deliverable-production",
+        "tree_root": "multi-format-deliverable-production",
+        "tree_sha256": "bda7f029c5f9149fa851916da30906a2f25ad061c66c29c92aedb41ccad4afb2",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "partial_history_trees": 0,
+    "pinned_backup_entry_sha256": "98234a9f69cc68c75458bb7103e0ffdf0b8bccddcc638b116410d4c71f8f8713",
+    "pinned_seed_entry_sha256": "98234a9f69cc68c75458bb7103e0ffdf0b8bccddcc638b116410d4c71f8f8713",
+    "pinned_source_vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "reader_mount_observation": {
+      "mounted": "1.1",
+      "reader": "1.1 audience and phase views"
+    },
+    "seed_entry_binding": {
+      "matches_indexed_entry": true,
+      "matches_mounted_entry": true
+    }
+  },
+  "stage": "W05E.4",
+  "state": "LOCAL_VALIDATED_INDEXED_AND_CURRENT_READER_SOURCE_ADMISSION_PENDING",
+  "validation": {
+    "cross_owner_fixture": "5/5 public synthetic methods shared; not counted separately for each owner",
+    "model_trials": 0,
+    "native_installation": "NOT_VERIFIED",
+    "package": "PASS: skill-creator packager, exact archive member digests, CRC and entrypoint reference closure",
+    "passed": 37,
+    "unchanged_mounted_suite": 37
+  },
+  "version": "1.1"
+}

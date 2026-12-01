@@ -135,3 +135,13 @@ jobs:
         run: python3 -B -m unittest discover -s skills/fsdp-skill-evaluation/tests -v
       - name: W03E historical commercial arithmetic contract regressions
         run: python3 -B skills/dry-lab-breakthrough-and-cfo-auditor/scripts/test_audit_tools.py
+      - name: W05E instrument and application regressions
+        run: python3 -B -m unittest discover -s skills/research-to-application-compiler/tests -v
+      - name: W05E physical prototype and repair regressions
+        run: python3 -B -m unittest discover -s skills/physical-prototyping-fabrication/tests -v
+      - name: W05E pattern and multi-format regressions
+        run: |
+          python3 -B -m unittest discover -s skills/procedural-craft-and-pattern-design/tests -v
+          python3 -B -m unittest discover -s skills/multi-format-deliverable-production/tests -v
+      - name: W05E CSV declared unit regressions
+        run: python3 -B -m unittest discover -s skills/csv-data-summarizer/tests -v

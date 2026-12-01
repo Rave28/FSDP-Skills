@@ -1,0 +1,277 @@
+{
+  "access": {
+    "operations": [
+      {
+        "absent": [],
+        "id": "remove-scale",
+        "kind": "remove",
+        "part": "scale",
+        "present": [
+          "carrier"
+        ],
+        "tools": [
+          "clip"
+        ]
+      },
+      {
+        "absent": [],
+        "id": "install-scale",
+        "kind": "install",
+        "part": "scale",
+        "present": [
+          "carrier"
+        ],
+        "tools": [
+          "clip"
+        ]
+      },
+      {
+        "absent": [],
+        "id": "remove-tag",
+        "kind": "remove",
+        "part": "tag",
+        "present": [
+          "carrier"
+        ],
+        "tools": [
+          "clip"
+        ]
+      },
+      {
+        "absent": [],
+        "id": "install-tag",
+        "kind": "install",
+        "part": "tag",
+        "present": [
+          "carrier"
+        ],
+        "tools": [
+          "clip"
+        ]
+      }
+    ],
+    "step_ticks": 1,
+    "tools": [
+      "clip"
+    ]
+  },
+  "design": {
+    "checks": [
+      {
+        "criterion": "Compare printed distance and datum against admitted reference.",
+        "depends_on": [
+          "scale",
+          "carrier"
+        ],
+        "id": "scale-check"
+      },
+      {
+        "criterion": "Inspect blank tag legibility and independent clip access. Verify actual station assignment separately on the field card.",
+        "depends_on": [
+          "tag"
+        ],
+        "id": "tag-check"
+      }
+    ],
+    "design_id": "garden-paper-kit",
+    "fit_pairs": [
+      {
+        "alignment": "BOTTOM_ALIGNED",
+        "carrier": "carrier",
+        "insert": "scale"
+      }
+    ],
+    "goal": [
+      "carrier",
+      "scale",
+      "tag"
+    ],
+    "parts": [
+      {
+        "datum_from_bottom_mm": 10,
+        "id": "carrier",
+        "label": "Carrier",
+        "material": "paper card",
+        "rect_mm": [
+          12,
+          34,
+          45,
+          150
+        ],
+        "revision": "a"
+      },
+      {
+        "graduation": {
+          "range_mm": 100,
+          "step_mm": 10,
+          "zero_from_bottom_mm": 10
+        },
+        "id": "scale",
+        "label": "Scale",
+        "material": "paper",
+        "rect_mm": [
+          68,
+          34,
+          35,
+          130
+        ],
+        "revision": "a"
+      },
+      {
+        "id": "tag",
+        "label": "Write station ID",
+        "material": "paper",
+        "rect_mm": [
+          115,
+          34,
+          75,
+          30
+        ],
+        "revision": "a"
+      }
+    ],
+    "revision": "r1",
+    "steps": [
+      {
+        "absent": [],
+        "action": "install",
+        "id": "s1",
+        "instruction": "Lay carrier on table.",
+        "part": "carrier",
+        "present": []
+      },
+      {
+        "absent": [],
+        "action": "install",
+        "id": "s2",
+        "instruction": "Align the bottom edges and both zero marks; use a removable paper clip. Check fit on the table.",
+        "part": "scale",
+        "present": [
+          "carrier"
+        ]
+      },
+      {
+        "absent": [],
+        "action": "install",
+        "id": "s3",
+        "instruction": "Attach the station label separately to the carrier with a second removable clip.",
+        "part": "tag",
+        "present": [
+          "carrier",
+          "scale"
+        ]
+      }
+    ]
+  },
+  "history": [],
+  "horizon": 5,
+  "initial_evidence": [
+    {
+      "binding": "621984e316504b48e1e7ed3ad7e387939c66e1a7d72260971a03d3ecb8f4e636",
+      "check": "tag-check",
+      "id": "A-tag-check",
+      "kit": "A",
+      "result": "PASS",
+      "source": "synthetic initial bench record"
+    },
+    {
+      "binding": "d6a09d8887fe55bcd93357a6feed64de7981534cc4bfd4f2f96f7889b4cfbacb",
+      "check": "tag-check",
+      "id": "B-tag-check",
+      "kit": "B",
+      "result": "PASS",
+      "source": "synthetic initial bench record"
+    },
+    {
+      "binding": "595776c3ab7bd32b6f3d505d30f1dff4a19076ea5720db05ad081bbeb27a961a",
+      "check": "tag-check",
+      "id": "C-tag-check",
+      "kit": "C",
+      "result": "PASS",
+      "source": "synthetic initial bench record"
+    },
+    {
+      "binding": "9e98878b8298ce771a8bf2a30e74698c1e4b7f22c476985f566706e524ed6a56",
+      "check": "scale-check",
+      "id": "C-scale-check",
+      "kit": "C",
+      "result": "PASS",
+      "source": "synthetic initial bench record"
+    }
+  ],
+  "inspection_ticks": 1,
+  "kits": [
+    {
+      "id": "A",
+      "installed": {
+        "carrier": "A-carrier",
+        "scale": "A-scale",
+        "tag": "A-tag"
+      },
+      "protect": [
+        "tag-check"
+      ]
+    },
+    {
+      "id": "B",
+      "installed": {
+        "carrier": "B-carrier",
+        "scale": "B-scale",
+        "tag": "B-tag"
+      },
+      "protect": [
+        "tag-check"
+      ]
+    },
+    {
+      "id": "C",
+      "installed": {
+        "carrier": "C-carrier",
+        "scale": "C-scale",
+        "tag": "C-tag"
+      },
+      "protect": [
+        "tag-check",
+        "scale-check"
+      ]
+    }
+  ],
+  "mode": "SYNTHETIC_TABLETOP",
+  "received_now": [
+    "S1"
+  ],
+  "spares": [
+    {
+      "kits": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part": "scale",
+      "part_signature": "d3c4e32f4c7338dfa3d1978a11e17a072170ee0c1e1f9d596646a83f46d78741",
+      "serial": "S1"
+    }
+  ],
+  "worlds": [
+    {
+      "arrivals": {
+        "S1": 0
+      },
+      "bad_serials": [
+        "A-scale"
+      ],
+      "id": "A-fault",
+      "inconclusive_checks": []
+    },
+    {
+      "arrivals": {
+        "S1": 0
+      },
+      "bad_serials": [
+        "B-scale"
+      ],
+      "id": "B-fault",
+      "inconclusive_checks": []
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "parts": [
+    "base",
+    "card",
+    "cover"
+  ],
+  "tools": [
+    "hand"
+  ],
+  "initial": [
+    "base"
+  ],
+  "goal": [
+    "base",
+    "card",
+    "cover"
+  ],
+  "service": {
+    "remove": "card",
+    "retain": [
+      "base"
+    ]
+  },
+  "operations": [
+    {
+      "id": "slide-card",
+      "part": "card",
+      "kind": "install",
+      "present": [
+        "base"
+      ],
+      "absent": [
+        "cover"
+      ],
+      "tools": []
+    },
+    {
+      "id": "withdraw-card",
+      "part": "card",
+      "kind": "remove",
+      "present": [
+        "base"
+      ],
+      "absent": [
+        "cover"
+      ],
+      "tools": []
+    },
+    {
+      "id": "snap-cover",
+      "part": "cover",
+      "kind": "install",
+      "present": [
+        "base",
+        "card"
+      ],
+      "absent": [],
+      "tools": []
+    },
+    {
+      "id": "release-cover",
+      "part": "cover",
+      "kind": "remove",
+      "present": [
+        "base"
+      ],
+      "absent": [],
+      "tools": [
+        "hand"
+      ]
+    }
+  ]
+}
