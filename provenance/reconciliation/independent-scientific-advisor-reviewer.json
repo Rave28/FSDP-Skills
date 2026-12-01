@@ -1,20 +1,19 @@
 {
-  "admission_scope": "Not admitted. Cumulative closure blocked by inaccessible indexed historical trees. Local candidate available, not installed.",
+  "admission_scope": "All four indexed historical trees verified against exact pinned uploaded vault; three of seven origin containers verified, four unavailable. Restore original W4c reference; preserve ledger fix and cumulative operations. No excluded owner mutation or native install.",
   "base_main_observed": "d4ca6da34dba288512090a4f1c9311be56bdd687",
-  "decision": "RESTORE_ENHANCE_CANDIDATE",
+  "decision": "RESTORE_ENHANCE",
   "limits": [
-    "Mount/reader are distinct surfaces; native activation not verified.",
-    "Backup resource bytes and inaccessible original archives not verified.",
-    "No protected task/answer/checker or actual historic receiver run used.",
-    "Synthetic tests do not certify priority, external publication chronology, real receiver learning or model uplift."
+    "Complete pinned backup and four origin containers unavailable; indexed source contents exact.",
+    "No protected replay, native installation, actual model trial or performance claim.",
+    "Excluded project histories and bytes preserved."
   ],
-  "next": "Recover remaining three indexed reviewer trees (v3.0, v3.1 W4c, cumulative) and compare missing historical resources. Existing rollback tree recovered exactly; candidate unchanged.",
+  "next": "Observe exact PR and main CI, then close reviewer and the effective W03D batch.",
   "operations": [
     "Reader-derived adaptive v3.2 candidate, W4c reconstructed guidance not claimed exact original bytes; shared interoperability from W04A.2 exact selected local reference; preserve all existing mounted paths.",
     "Scope financial historic contract to current authorized commercial work.",
     "Accept SOURCE-REPORTED and preserve AUTHOR-REPORTED; malformed fields report issues; six local tests pass."
   ],
-  "package_sha256": "5ce8a8b93432cbd7934c61d68a5bbe9e1a6d296850503eafd51eda3788a12e6e",
+  "package_sha256": "c3cc5e78dca20f6e52d6a1e67371a94def56c4d4ed6c12448f14c32f97697da6",
   "preservation": {
     "added": [
       "references/constructive-review-w4c.md",
@@ -41,10 +40,10 @@
   },
   "rollback": "Retain exact mounted source map, previous main and local package; revert scoped candidate if recovered historical functions conflict.",
   "selected_files": {
-    "SKILL.md": "86f570630a69a3230d509d962e586345b80ce12b8956c8d1f4120db1e5befe21",
-    "agents/openai.yaml": "8e5b0ce852240c4de82b3fbee9b64b77bd8d09d367a5da5f72a302036883e54a",
+    "SKILL.md": "96bc8fa176eae81b23435ced5e2d078925a8a3294c753ad4e8c9f7ae980e2094",
+    "agents/openai.yaml": "157871fde2e924f8f6ecaf465144c5a57e246c25b85568d8f8c960e40c9d22cc",
     "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
-    "references/constructive-review-w4c.md": "1228e1ba50de2197b47bc05937f1be24a510b6c264bb789a53f92bf7e7cb93d1",
+    "references/constructive-review-w4c.md": "3318a267a74e758ed11f1056b01190fd0839e0fdb99d940894791d1c2d79f1bb",
     "references/domain-audit-checklists.md": "ae4427edd5612e5280f9b530be7771afcdd9c82f5715d764b9c78d421af14eb7",
     "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
     "references/failure-patterns.md": "ec4c4a46e9b3eb4762ee425568e24f3de29c2044b3a2d71b4accaea094d7f4a1",
@@ -89,7 +88,7 @@
     "source_vault_sha256_recorded_in_handoff": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
   },
   "stage": "W03D.1",
-  "state": "BLOCKED_HISTORICAL_SOURCE_LOCAL_CANDIDATE_VALIDATED",
+  "state": "LOCAL_VALIDATED_INDEXED_SOURCE_RECOVERED_ADMISSION_PENDING",
   "validation": {
     "common_public_semantic_methods": 8,
     "finite_map_subset_comparisons": 3584,
@@ -98,39 +97,151 @@
     "observed_model_trials": 0,
     "package": "PASS: exact member digests and CRC; validator passed",
     "reviewer_ledger_methods": 6,
-    "runtime": "Python 3.13.5; PyMuPDF 1.26.7 for guard"
+    "runtime": "Python 3.13.5; PyMuPDF 1.26.7 for guard",
+    "reentry": "Six local structural tests passed; exact 15-file package and reference closure verified.",
+    "historical_tree_contents": 4,
+    "origin_records": 7,
+    "original_container_observations": 3
   },
-  "version": "3.2-local",
+  "version": "3.2",
   "recovery_observation": {
-    "source": "provenance/reconciliation/W03D_SOURCE_RECOVERY.json",
-    "source_git_blob": "73cf1e99b9f70a188cf746abe189a235556f9266",
-    "indexed_tree_count": 4,
-    "recovered_exact_tree_count": 1,
-    "recovered_tree_sha256": [
-      "ba38074f8e0b44f4f1faf5f9526f51c6ae733233ddf3aa2967c752b5d25d9a07"
-    ],
-    "original_containing_archives_verified": 0,
-    "selected_git_tree": "90079ff16713f5ad97c8e7a5c04f71a2347282cc",
-    "selected_package_unchanged": true,
-    "actual_mounted_map": {
-      "SKILL.md": "ea98fa27382bb30d92e32a29b1e212c10c97f5ffbffc874b993edd90f31ce4ef",
+    "source": "provenance/reconciliation/W03D_REVIEWER_SOURCE_MAPS.json",
+    "source_git_blob": "ee34c0addb76822797b2b7b7eff26c1579a0d1eb",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "tree_count": 4,
+    "origin_records": 7,
+    "original_containers_verified": 3,
+    "remaining_original_container_records": 4,
+    "all_historical_file_dispositions": {
+      "0a97a0bd7df311307010dfb5e99f300df6dafcb0c7083d9a3bb939a79c9a185f": {
+        "SKILL.md": "SUPERSEDED_WITH_PRESERVATION",
+        "agents/openai.yaml": "SUPERSEDED_WITH_PRESERVATION",
+        "assets/icon.svg": "SUPERSEDED_WITH_PRESERVATION",
+        "references/domain-audit-checklists.md": "EXACT_RETAINED",
+        "references/experience-lessons.md": "EXACT_RETAINED",
+        "references/failure-patterns.md": "EXACT_RETAINED",
+        "references/reproducibility-and-statistics.md": "EXACT_RETAINED",
+        "references/research-contract.md": "EXACT_RETAINED",
+        "references/review-report-and-ledger.md": "EXACT_RETAINED",
+        "references/source-grounding.md": "EXACT_RETAINED",
+        "scripts/validate_claim_ledger.py": "SUPERSEDED_WITH_PRESERVATION",
+        "tests/acceptance-prompts.md": "EXACT_RETAINED"
+      },
+      "235fbccbf9c31c970172ca1ad2c55691f7858bbe0d8918cbb2d87c5c0a8097d5": {
+        "SKILL.md": "SUPERSEDED_WITH_PRESERVATION",
+        "agents/openai.yaml": "SUPERSEDED_WITH_PRESERVATION",
+        "assets/icon.svg": "SUPERSEDED_WITH_PRESERVATION",
+        "references/constructive-review-w4c.md": "EXACT_RETAINED",
+        "references/domain-audit-checklists.md": "EXACT_RETAINED",
+        "references/experience-lessons.md": "EXACT_RETAINED",
+        "references/failure-patterns.md": "EXACT_RETAINED",
+        "references/reproducibility-and-statistics.md": "EXACT_RETAINED",
+        "references/research-contract.md": "EXACT_RETAINED",
+        "references/review-report-and-ledger.md": "EXACT_RETAINED",
+        "references/semantic-interoperability.md": "EXACT_RETAINED",
+        "references/source-grounding.md": "EXACT_RETAINED",
+        "scripts/validate_claim_ledger.py": "SUPERSEDED_WITH_PRESERVATION",
+        "tests/acceptance-prompts.md": "EXACT_RETAINED"
+      },
+      "ba38074f8e0b44f4f1faf5f9526f51c6ae733233ddf3aa2967c752b5d25d9a07": {
+        "SKILL.md": "SUPERSEDED_WITH_PRESERVATION",
+        "agents/openai.yaml": "SUPERSEDED_WITH_PRESERVATION",
+        "assets/icon.svg": "EXACT_RETAINED",
+        "references/domain-audit-checklists.md": "EXACT_RETAINED",
+        "references/experience-lessons.md": "EXACT_RETAINED",
+        "references/failure-patterns.md": "EXACT_RETAINED",
+        "references/reproducibility-and-statistics.md": "EXACT_RETAINED",
+        "references/research-contract.md": "EXACT_RETAINED",
+        "references/review-report-and-ledger.md": "EXACT_RETAINED",
+        "references/source-grounding.md": "EXACT_RETAINED",
+        "scripts/validate_claim_ledger.py": "SUPERSEDED_WITH_PRESERVATION",
+        "tests/acceptance-prompts.md": "EXACT_RETAINED"
+      },
+      "dae76f44e6d70b3e3b74d50055ffe6542e6e57f1f7d7071ccc86343eb0438f8a": {
+        "SKILL.md": "SUPERSEDED_WITH_PRESERVATION",
+        "agents/openai.yaml": "SUPERSEDED_WITH_PRESERVATION",
+        "assets/icon.svg": "EXACT_RETAINED",
+        "references/domain-audit-checklists.md": "EXACT_RETAINED",
+        "references/experience-lessons.md": "EXACT_RETAINED",
+        "references/failure-patterns.md": "EXACT_RETAINED",
+        "references/reproducibility-and-statistics.md": "EXACT_RETAINED",
+        "references/research-contract.md": "EXACT_RETAINED",
+        "references/review-report-and-ledger.md": "EXACT_RETAINED",
+        "references/source-grounding.md": "EXACT_RETAINED",
+        "scripts/validate_claim_ledger.py": "SUPERSEDED_WITH_PRESERVATION",
+        "tests/acceptance-prompts.md": "EXACT_RETAINED"
+      }
+    },
+    "selected_file_count": 15,
+    "changes_from_prior_candidate": {
+      "SKILL.md": {
+        "new": "96bc8fa176eae81b23435ced5e2d078925a8a3294c753ad4e8c9f7ae980e2094",
+        "old": "86f570630a69a3230d509d962e586345b80ce12b8956c8d1f4120db1e5befe21"
+      },
+      "agents/openai.yaml": {
+        "new": "157871fde2e924f8f6ecaf465144c5a57e246c25b85568d8f8c960e40c9d22cc",
+        "old": "8e5b0ce852240c4de82b3fbee9b64b77bd8d09d367a5da5f72a302036883e54a"
+      },
+      "references/constructive-review-w4c.md": {
+        "new": "3318a267a74e758ed11f1056b01190fd0839e0fdb99d940894791d1c2d79f1bb",
+        "old": "1228e1ba50de2197b47bc05937f1be24a510b6c264bb789a53f92bf7e7cb93d1"
+      }
+    }
+  },
+  "prior_local_candidate": {
+    "state": "BLOCKED_HISTORICAL_SOURCE_LOCAL_CANDIDATE_VALIDATED",
+    "decision": "RESTORE_ENHANCE_CANDIDATE",
+    "version": "3.2-local",
+    "selected_files": {
+      "SKILL.md": "86f570630a69a3230d509d962e586345b80ce12b8956c8d1f4120db1e5befe21",
       "agents/openai.yaml": "8e5b0ce852240c4de82b3fbee9b64b77bd8d09d367a5da5f72a302036883e54a",
       "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+      "references/constructive-review-w4c.md": "1228e1ba50de2197b47bc05937f1be24a510b6c264bb789a53f92bf7e7cb93d1",
       "references/domain-audit-checklists.md": "ae4427edd5612e5280f9b530be7771afcdd9c82f5715d764b9c78d421af14eb7",
       "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
       "references/failure-patterns.md": "ec4c4a46e9b3eb4762ee425568e24f3de29c2044b3a2d71b4accaea094d7f4a1",
       "references/reproducibility-and-statistics.md": "3de75fd553a82531b50c01c77bf19d7a5f4fefb91cde16454777d392da346d18",
       "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
       "references/review-report-and-ledger.md": "319547042b7ebe0b9b5cdbca6b8a34c00f3db9d6a520eb56fbd8810acedfc891",
+      "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
       "references/source-grounding.md": "a8f45e6b8b35efc11320efee17382eb04b105df7ec2f0625c1baadb217a504a3",
-      "scripts/validate_claim_ledger.py": "3111a565d07b795fae354739d163308170a8c916bce1a3d6f6b5cba65a1c7176",
-      "tests/acceptance-prompts.md": "5c2b836fbc00ee5de94f0c1179761e6b6952cfd734d56912eea6ba7197b2a842"
+      "scripts/validate_claim_ledger.py": "a59f5881288d5951913f59376bc332d7ab55e75aee5ceacff2d768731b908505",
+      "tests/acceptance-prompts.md": "5c2b836fbc00ee5de94f0c1179761e6b6952cfd734d56912eea6ba7197b2a842",
+      "tests/test_ledger_boundary.py": "753f8518b62f0b2264dfcbc009a06beddd2e0180eb580a3d5df7ce8d4b16f899"
     },
-    "method": "Content identity against exact indexed tree digest; compact sorted path/hash serialization reproduced on 14 prior W04A pairs. Original ZIP and complete pinned backup container not reverified.",
-    "remaining": [
-      "0a97a0bd7df311307010dfb5e99f300df6dafcb0c7083d9a3bb939a79c9a185f",
-      "235fbccbf9c31c970172ca1ad2c55691f7858bbe0d8918cbb2d87c5c0a8097d5",
-      "dae76f44e6d70b3e3b74d50055ffe6542e6e57f1f7d7071ccc86343eb0438f8a"
-    ]
-  }
+    "package_sha256": "5ce8a8b93432cbd7934c61d68a5bbe9e1a6d296850503eafd51eda3788a12e6e",
+    "prior_recovery_observation": {
+      "source": "provenance/reconciliation/W03D_SOURCE_RECOVERY.json",
+      "source_git_blob": "73cf1e99b9f70a188cf746abe189a235556f9266",
+      "indexed_tree_count": 4,
+      "recovered_exact_tree_count": 1,
+      "recovered_tree_sha256": [
+        "ba38074f8e0b44f4f1faf5f9526f51c6ae733233ddf3aa2967c752b5d25d9a07"
+      ],
+      "original_containing_archives_verified": 0,
+      "selected_git_tree": "90079ff16713f5ad97c8e7a5c04f71a2347282cc",
+      "selected_package_unchanged": true,
+      "actual_mounted_map": {
+        "SKILL.md": "ea98fa27382bb30d92e32a29b1e212c10c97f5ffbffc874b993edd90f31ce4ef",
+        "agents/openai.yaml": "8e5b0ce852240c4de82b3fbee9b64b77bd8d09d367a5da5f72a302036883e54a",
+        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "references/domain-audit-checklists.md": "ae4427edd5612e5280f9b530be7771afcdd9c82f5715d764b9c78d421af14eb7",
+        "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
+        "references/failure-patterns.md": "ec4c4a46e9b3eb4762ee425568e24f3de29c2044b3a2d71b4accaea094d7f4a1",
+        "references/reproducibility-and-statistics.md": "3de75fd553a82531b50c01c77bf19d7a5f4fefb91cde16454777d392da346d18",
+        "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
+        "references/review-report-and-ledger.md": "319547042b7ebe0b9b5cdbca6b8a34c00f3db9d6a520eb56fbd8810acedfc891",
+        "references/source-grounding.md": "a8f45e6b8b35efc11320efee17382eb04b105df7ec2f0625c1baadb217a504a3",
+        "scripts/validate_claim_ledger.py": "3111a565d07b795fae354739d163308170a8c916bce1a3d6f6b5cba65a1c7176",
+        "tests/acceptance-prompts.md": "5c2b836fbc00ee5de94f0c1179761e6b6952cfd734d56912eea6ba7197b2a842"
+      },
+      "method": "Content identity against exact indexed tree digest; compact sorted path/hash serialization reproduced on 14 prior W04A pairs. Original ZIP and complete pinned backup container not reverified.",
+      "remaining": [
+        "0a97a0bd7df311307010dfb5e99f300df6dafcb0c7083d9a3bb939a79c9a185f",
+        "235fbccbf9c31c970172ca1ad2c55691f7858bbe0d8918cbb2d87c5c0a8097d5",
+        "dae76f44e6d70b3e3b74d50055ffe6542e6e57f1f7d7071ccc86343eb0438f8a"
+      ]
+    }
+  },
+  "selected_git_tree": "da1f4479d30e47553524da02b1b61c519edd5e6c"
 }

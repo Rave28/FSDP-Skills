@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — owner scope corrected; W03D.1 admission candidate
+
+Owner excludes six project Skill families; 48 exact names in `provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json`, nine entire W07 batches, W03D effective members 2 and W06D1 effective members 3. Preserve 255 baseline rows and 57 batches, effective denominator 207 names and 48 batches. WTD/SERAG mapped conservatively to water-network-sensor-research/scientific-reference-guard. Prior guard admission is historical only; no further excluded project work. PR #41 receipt CI 46701769359 succeeded.
+
+Uploaded pinned source vault SHA-256 `e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4` verified. Reviewer four indexed historical trees and 50 file occurrences exact; seven origin records, three original containers verified, four unavailable. Restore original W4c reference, preserve repaired ledger and adaptive review; 15-file v3.2 package, six local tests pass. Reviewer IN_PROGRESS, W03D.2 closed, W03D.3/4 excluded. 70 in-scope reconciled, 120 ordinary pending, one in progress, 16 special, 48 excluded. No in-scope blocker. Native adoption and method benefit unverified.
+
+## Next exact run card — W03D.1 admission and scope-aware closure
+
+`W03D_01_EXACT_TREE_ADMISSION_AND_SCOPE_AWARE_BATCH_CLOSURE`
+
+Observe reviewer PR and main CI, close W03D with 2/2 in-scope owners and two excluded. No further 3LM/SERAG work. Preserve schedule and previous results; W03E next, not started here.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W03D.2 complete within recovered indexed-source scope; two blocked owners
 
 Source Provenance ENHANCE admitted unchanged from the validated five-file candidate, PR #40 at `e2ccf444023ea9a818c80531201f56803aa79d63`, exact reviewed and main tree `fb24e43e0c14c303bf3250f84f31dd8ad94cb043`, PR CI 46701024565 and main CI 46701240519 successful. Three indexed historical trees matched exactly, including pinned backup/seed entry and complete five-file baseline. Original ZIP identities and full backup container unverified. Scientific Reference Guard scoped closure remains valid; PR #39 receipt CI 46653079918 succeeded. Recovery evidence: `provenance/reconciliation/W03D_SOURCE_RECOVERY.json`. Reviewer rollback tree 1/4 and 3LM cumulative tree 1/2 content-exact; remaining four indexed trees still unavailable. No protected replay, native installation, measured method benefit, or W03D full closure.

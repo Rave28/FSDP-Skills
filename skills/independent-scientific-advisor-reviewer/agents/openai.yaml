@@ -1,0 +1,14 @@
+interface:
+  display_name: Independent Scientific Advisor & Reviewer
+  short_description: Review scientific claims and develop useful corrections
+  default_prompt: Use $independent-scientific-advisor-reviewer to assess this claim,
+    preserve what holds, and develop a correction only if it improves the work.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

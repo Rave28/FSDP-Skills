@@ -1107,6 +1107,31 @@
     },
     {
       "files": {
+        "SKILL.md": "96bc8fa176eae81b23435ced5e2d078925a8a3294c753ad4e8c9f7ae980e2094",
+        "agents/openai.yaml": "157871fde2e924f8f6ecaf465144c5a57e246c25b85568d8f8c960e40c9d22cc",
+        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "references/constructive-review-w4c.md": "3318a267a74e758ed11f1056b01190fd0839e0fdb99d940894791d1c2d79f1bb",
+        "references/domain-audit-checklists.md": "ae4427edd5612e5280f9b530be7771afcdd9c82f5715d764b9c78d421af14eb7",
+        "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
+        "references/failure-patterns.md": "ec4c4a46e9b3eb4762ee425568e24f3de29c2044b3a2d71b4accaea094d7f4a1",
+        "references/reproducibility-and-statistics.md": "3de75fd553a82531b50c01c77bf19d7a5f4fefb91cde16454777d392da346d18",
+        "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
+        "references/review-report-and-ledger.md": "319547042b7ebe0b9b5cdbca6b8a34c00f3db9d6a520eb56fbd8810acedfc891",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "references/source-grounding.md": "a8f45e6b8b35efc11320efee17382eb04b105df7ec2f0625c1baadb217a504a3",
+        "scripts/validate_claim_ledger.py": "a59f5881288d5951913f59376bc332d7ab55e75aee5ceacff2d768731b908505",
+        "tests/acceptance-prompts.md": "5c2b836fbc00ee5de94f0c1179761e6b6952cfd734d56912eea6ba7197b2a842",
+        "tests/test_ledger_boundary.py": "753f8518b62f0b2264dfcbc009a06beddd2e0180eb580a3d5df7ce8d4b16f899"
+      },
+      "last_change_note": "RESTORE_ENHANCE v3.2; four indexed historical trees exact; restore W4c resource, preserve cumulative operations and repaired ledger, adaptive UI; six public structural tests.",
+      "name": "independent-scientific-advisor-reviewer",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/independent-scientific-advisor-reviewer.json",
+      "status": "ADMITTED",
+      "version": "3.2"
+    },
+    {
+      "files": {
         "SKILL.md": "6c0c11a92b3a53ed77430ff9ad7c12d827f9eae6a4399a17f9a0e993c5dc254d",
         "agents/openai.yaml": "7dbdebc94bfbd70481109f5463e96670c4e595e405d75e9afc8ecb97d47fdf99",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -1380,7 +1405,9 @@
       "native_installation": "NOT_VERIFIED",
       "source": "provenance/reconciliation/scientific-reference-guard.json",
       "status": "ADMITTED",
-      "version": "1.1"
+      "version": "1.1",
+      "rm1_scope": "EXCLUDED_OWNER_SCOPE",
+      "rm1_scope_record": "provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json"
     },
     {
       "files": {

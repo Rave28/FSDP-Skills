@@ -1,0 +1,444 @@
+{
+  "id": "RM1_OWNER_SCOPE_20261201",
+  "date": "2026-12-01",
+  "authority": "Explicit owner correction: exclude RaSeen, FET, WTD, 3LM, SERAG, REFLEX project Skill families.",
+  "base_main": "10ac5bfab92385ae6a08bad6ad2f0921653f1e70",
+  "original_inventory_names": 255,
+  "original_schedule_batches": 57,
+  "baseline_schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+  "excluded_names": 48,
+  "active_inventory_names": 207,
+  "active_batches": 48,
+  "excluded_families": {
+    "SERAG": 1,
+    "3LM": 1,
+    "WTD": 1,
+    "RaSeen": 37,
+    "FET": 5,
+    "REFLEX": 3
+  },
+  "excluded_batches": [
+    "W07A",
+    "W07B",
+    "W07C",
+    "W07D",
+    "W07E",
+    "W07F1",
+    "W07F2",
+    "W07G",
+    "W07H"
+  ],
+  "partial_batches": [
+    {
+      "batch": "W03D",
+      "baseline_members": 4,
+      "active_members": 2
+    },
+    {
+      "batch": "W06D1",
+      "baseline_members": 4,
+      "active_members": 3
+    }
+  ],
+  "excluded_rows": [
+    {
+      "name": "scientific-reference-guard",
+      "family": "SERAG",
+      "prior_status": "RECONCILED_MERGED",
+      "prior_workfront_row": "scientific-reference-guard,W03_CREATIVE_RESEARCH,RECONCILED_MERGED,skills/scientific-reference-guard/SKILL.md,a155020e4ee8560626c1d2a9c8aa969e0d98338d030b6cceafaf526e37206eec,,0,\"W03D.3 1.1 ENHANCE, scoped current-source repair; PR #38 exact-tree merge 99e6bf90cc73e4d3ec2c54adc839fb4f87ef17b8; PR CI 46652482799 and main CI 46652621477 succeeded. Full backup resource identity remains open.\",W03D,14,3,NORMAL,provenance/reconciliation/scientific-reference-guard.json",
+      "mapping_status": "CONSERVATIVE_PROJECT_ASSOCIATION",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "three-layer-semantic-learnability",
+      "family": "3LM",
+      "prior_status": "BLOCKED",
+      "prior_workfront_row": "three-layer-semantic-learnability,W03_CREATIVE_RESEARCH,BLOCKED,skills/three-layer-semantic-learnability/SKILL.md,217831d2dfb0462c5b285bcc5901876679b3809b78a2146185f631b0083ef604,217831d2dfb0462c5b285bcc5901876679b3809b78a2146185f631b0083ef604,2,\"W03D.4 BLOCKED: 1/2 historical trees content-exact; second tree remains unavailable; existing validated candidate unchanged.\",W03D,14,4,NORMAL,provenance/reconciliation/three-layer-semantic-learnability.json",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "water-network-sensor-research",
+      "family": "WTD",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "water-network-sensor-research,W06_DOMAIN_SCIENCE,REVIEW_PENDING,skills/water-network-sensor-research/SKILL.md,77dd1ca1c2eeae97c55326f39912a613cd641c7ccdb74575b3beed9f9b165155,c48b8b2daf788c5fb4665d4dd4011c0597a3c4e923d7644440e641e3fd3f5c26,4,\"Review domain operations, validity conditions and examples; no automatic activation.\",W06D1,18,3,NORMAL,",
+      "mapping_status": "CONSERVATIVE_PROJECT_ASSOCIATION",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "action-register-updater",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "action-register-updater,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/action-register-updater/SKILL.md,10d0da642fa6e708b5971b30c60024a277b039c102934fdf97e77c40437dc2e6,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07F2,53,1,LEGACY_REVIEW,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "boundary-adversary",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "boundary-adversary,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/boundary-adversary/SKILL.md,35f50b5cc596711f4845988bf33a4d5b19cb47630b96c504f2c27495374d8a05,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07F1,52,1,LEGACY_REVIEW,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "closure-roadmap-synthesizer",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "closure-roadmap-synthesizer,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/closure-roadmap-synthesizer/SKILL.md,d2dfa695d5ab1d75871bd090861a00a3ac9097268e265ae24fd96ecd759eddc9,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07F2,53,2,LEGACY_REVIEW,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "fet-constraint-interaction-auditor",
+      "family": "FET",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "fet-constraint-interaction-auditor,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/fet-constraint-interaction-auditor/SKILL.md,46cd4ff853c7650c3dcb18a68016ead81516a1a1cc1dfe38c59036c3f9f8b101,,2,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07H,51,2,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "fet-continuity-handoff",
+      "family": "FET",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "fet-continuity-handoff,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/fet-continuity-handoff/SKILL.md,f6a491326acdb8457e087edb2447a8ef5b63bc0bb71bb16bc7921d428e7550f6,,2,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07H,51,5,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "fet-timetable-closure-engineer",
+      "family": "FET",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "fet-timetable-closure-engineer,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/fet-timetable-closure-engineer/SKILL.md,ddc409d28445740b2b8e828ac49e72ce998d2e12814efb0caf111fb01586dabc,,2,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07H,51,3,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "fet-timetable-engineer",
+      "family": "FET",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "fet-timetable-engineer,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/fet-timetable-engineer/SKILL.md,179d486e0564bc12a8fcf731b0e4c8bf756073592171fa8c1c7f00bd1e1396fe,,2,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07H,51,1,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "fet-universal-closure-verifier",
+      "family": "FET",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "fet-universal-closure-verifier,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/fet-universal-closure-verifier/SKILL.md,dc2a0b45217155fb3876f38aa7064472f3246789ad55dd27ed27cfee92ec4dfc,,4,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07H,51,4,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "layer-b-contract-lock",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "layer-b-contract-lock,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/layer-b-contract-lock/SKILL.md,c43ae06ff1f82f51441507ad87cb9b079bf50386a7686221220befdab46801c5,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07F1,52,2,LEGACY_REVIEW,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "managed-pilot-package-reviewer",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "managed-pilot-package-reviewer,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/managed-pilot-package-reviewer/SKILL.md,c2d72c25173dd5754115290ae3a6810b20130cd6e0deb74f8b2b790d82362fc1,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07F2,53,3,LEGACY_REVIEW,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "narrative-identity-discipline",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "narrative-identity-discipline,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/narrative-identity-discipline/SKILL.md,c81214a4e853eb129c26aa017fad4a6f5e57a3669922b77f1677d93969c0bdd9,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07F2,53,4,LEGACY_REVIEW,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-autonomous-executor",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-autonomous-executor,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-autonomous-executor/SKILL.md,fb430271514c1521ee7c3a78ef35d6192b1ba84966cfa950de4f119cfa814329,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07C,47,5,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-closure-audit",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-closure-audit,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-closure-audit/SKILL.md,b09000d2743c723390d5eec940909100d93aa52c1e377076da067cf11ad84c1d,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07D,48,1,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-codex-governed-executor",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-codex-governed-executor,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-codex-governed-executor/SKILL.md,98e881261603a77ab12e4c86dd2ccdab4ae60c058989f931fa42ebd248d9d777,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07C,47,1,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-codex-orchestrator",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-codex-orchestrator,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-codex-orchestrator/SKILL.md,1f3efe98cb53e468cb96c45b4adca47d1399254dbe738c2d83d84f52147a8947,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07C,47,3,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-conversation-and-continuity-auditor",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-conversation-and-continuity-auditor,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-conversation-and-continuity-auditor/SKILL.md,9232460d62b74643775144e7db668bf341dc333ed3e2ae3671d76748e09be4be,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07E,49,3,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-finding-to-use-gate",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-finding-to-use-gate,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-finding-to-use-gate/SKILL.md,0153ee21f95975a6e4a80562d96b7b31c8845b544c35c91304ae1812659fb702,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07A,45,5,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-founder-lane-handoff",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-founder-lane-handoff,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-founder-lane-handoff/SKILL.md,fe19c6b337adcc52496c65551151abc9b271244f76e3b46e73978e11e2792a30,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07C,47,2,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-governance-gap-finder",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-governance-gap-finder,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-governance-gap-finder/SKILL.md,a54e05c23d80a9cc4a1174b7d305f4f132b71e297985bad0ed9088cc86954e7c,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07B,46,3,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-human-writing-flow",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-human-writing-flow,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-human-writing-flow/SKILL.md,f07944b04551a56a4075b08606e930062cd83b94590ce1b550a0f2d24375607d,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07A,45,3,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-human-writing-guard",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-human-writing-guard,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-human-writing-guard/SKILL.md,7aaa17e02737c9a81eb1827d43c74dad27c73c3bf58b1bee7eabe8c6ea63bf31,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07A,45,4,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-performance-guard",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-performance-guard,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-performance-guard/SKILL.md,f4c1396cea343d875646f5abddde8d3c65684ad85028a6c584fae7f924115f13,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07E,49,1,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-pilot-readiness-executor",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-pilot-readiness-executor,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-pilot-readiness-executor/SKILL.md,f4c75cc5803c34efc969aa696d734e906da6a575533ae088d174ead0bc0770ae,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07D,48,3,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-pr-positioning-memory",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-pr-positioning-memory,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-pr-positioning-memory/SKILL.md,0f34f4dfb38ead8d3bc9a60edfe1a847f40cb1d831e6c7f769f20befdc69da50,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07A,45,2,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-premortem",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-premortem,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-premortem/SKILL.md,7c13c4ce9c87a949a421cb55065a0a9ec87245adfe0a0f12c9dc5cd53de30586,,4,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07A,45,6,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-preserve-audit",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-preserve-audit,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-preserve-audit/SKILL.md,badad0e654cc1ff523e93ac5ce5ef148c40a9a50f99241d249a3e91461e50005,,4,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07D,48,5,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-release-truth-auditor",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-release-truth-auditor,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-release-truth-auditor/SKILL.md,4ec9c8c14a71c5a34cbc67472e0b7f317dd9847ac833a192371c71349bdba8b7,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07D,48,4,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-research-quarantine-orchestrator",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-research-quarantine-orchestrator,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-research-quarantine-orchestrator/SKILL.md,840c686dbedc8af20fdb254ebb8a0cad25156d36301623ae1f1a2ae92a791523,,4,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07B,46,1,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-roadmap-execution",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-roadmap-execution,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-roadmap-execution/SKILL.md,7360e06b3c2ebe6d2f13ed461b1916bd95ebd8245553ca48276c9ed4fb9b7ca9,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07E,49,4,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-same-tree-executor",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-same-tree-executor,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-same-tree-executor/SKILL.md,d870a45ac40d07fba2b328bebd23b749f15a3601d37655ae5ffc39910c099f46,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07C,47,4,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-simulation-design-lab",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-simulation-design-lab,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-simulation-design-lab/SKILL.md,22a4aae129c6ce8fe04e5f6d6c6c7fbb6e3ed3c05c99437da5fd2b125139aeb2,,3,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07B,46,4,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-skill-freshness-auditor",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-skill-freshness-auditor,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-skill-freshness-auditor/SKILL.md,d3d1dc471bbf6fa7082c76e86f0fc28a40bc5580ca822a3f7ddf6230b42f769e,,4,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07E,49,2,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-skill-orchestrator",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-skill-orchestrator,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-skill-orchestrator/SKILL.md,ecde9bceb27aefd88ef9b25a2a21cfdc056c71b9e8c8be3d37d4ae42f83e4bc2,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07E,49,5,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-source-mining-governor",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-source-mining-governor,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-source-mining-governor/SKILL.md,e16812e8c11969a07e56ce12fe9387cec1ad18db74ff1b498073c54d97f94dab,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07B,46,2,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-strategy-common-guard",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-strategy-common-guard,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-strategy-common-guard/SKILL.md,8e5e71777d1cfd0caad474f34ede9dfd1d6b8901072a0ffc475bbbdb166eb718,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07A,45,1,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-tranche-gatekeeper",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-tranche-gatekeeper,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-tranche-gatekeeper/SKILL.md,3125bd0404e95775516273a8246770dc5eaad61c546bfa73d48b06d6d633720d,,1,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07D,48,2,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "raseen-universal-audit-orchestrator",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "raseen-universal-audit-orchestrator,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/raseen-universal-audit-orchestrator/SKILL.md,f72ecc0648c8cd9a034a740e81cd2737765e8e0c7003f8d709c2dd3d04088b02,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07D,48,6,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "reflex-dynamic-systems-research",
+      "family": "REFLEX",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "reflex-dynamic-systems-research,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/reflex-dynamic-systems-research/SKILL.md,9781e19ef0714c75b99efb89cdb7c3999d84f50151d5ba16e3bf9cb990ff434a,,3,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07G,50,1,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "reflex-project-orchestrator",
+      "family": "REFLEX",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "reflex-project-orchestrator,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/reflex-project-orchestrator/SKILL.md,095f574ff1109b6de48a84833ada307d83b9bc89842f4bafeb520079b03b9748,,4,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07G,50,2,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "reflex-vintage-provenance-guard",
+      "family": "REFLEX",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "reflex-vintage-provenance-guard,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/reflex-vintage-provenance-guard/SKILL.md,6ad1e922be5270e9b59eb99b3b8f4c9238fd55dee0ace4150ee1e3e5d7953433,,3,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07G,50,3,PROJECT_SCOPED,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "release-truth-certifier",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "release-truth-certifier,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/release-truth-certifier/SKILL.md,eeffeb00ffb230f8aae4fbf4ccf50ba8b1d10695771323a4d7fe1574d1a419b0,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07F1,52,4,LEGACY_REVIEW,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "runtime-path-auditor",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "runtime-path-auditor,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/runtime-path-auditor/SKILL.md,45cd65269ac306b09b5029ef1e92e4a7e6a02ab7f18852ff71e063fd0cddd61d,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07F1,52,3,LEGACY_REVIEW,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "shell-convergence-refactor",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "shell-convergence-refactor,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/shell-convergence-refactor/SKILL.md,7aa54bd1d760903dcc4b8dafd0e9ad5828081ec850fa0bf7b2db248608ec11c8,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07F2,53,5,LEGACY_REVIEW,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "stop-ship-go-no-go",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "stop-ship-go-no-go,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/stop-ship-go-no-go/SKILL.md,c3c9aeeba90b44086384b016cdf87577ad1a7e22772a6222913781cc443b78d2,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07F1,52,5,LEGACY_REVIEW,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "weekly-board-driver",
+      "family": "RaSeen",
+      "prior_status": "REVIEW_PENDING",
+      "prior_workfront_row": "weekly-board-driver,W07_PROJECT_OVERLAYS,REVIEW_PENDING,skills/weekly-board-driver/SKILL.md,4cc5bcc6c06eb97abb1788baf2a43fcafc4c97ba51ec2f398ac867f9406aa207,,0,\"Separate domain/project authority; inspect own source basis, preserve project scope and historical-only triggers.\",W07F2,53,6,LEGACY_REVIEW,",
+      "mapping_status": "EXPLICIT_PROJECT_OWNER",
+      "new_status": "EXCLUDED_OWNER_SCOPE"
+    }
+  ],
+  "scope_rules": [
+    "EXCLUDED_OWNER_SCOPE is the current per-name disposition, neither completed nor pending nor an adoption target. No further active reconciliation, development, dedicated validation or installation of excluded owners. Preserve previous admitted bytes and historical receipts.",
+    "WTD and SERAG conservatively mapped to water-network-sensor-research and scientific-reference-guard. General-purpose Skills remain in scope even when used in those projects. Revisit mappings only on a more precise owner identification.",
+    "Preserve original rows and batch schedule. Derive effective membership from WORKFRONT. Mixed-batch acceptance covers active members only. Entirely excluded batches are out of scope, not complete. Do not touch separate projects or protected studies."
+  ],
+  "counts_at_candidate": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 70,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "REVIEW_PENDING": 120,
+    "IN_PROGRESS": 1,
+    "EXCLUDED_OWNER_SCOPE": 48,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  }
+}
