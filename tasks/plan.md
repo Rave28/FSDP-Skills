@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W04E complete within corrected owner scope
+
+W04E rank 22: four in-scope owners reconciled via PR #56 at `86be508ba7a892c742340cd56f5183eae6526e14`, reviewed/main tree `b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6`; PR CI 46773576020 and main CI 46773751520 successful. Data Quality and Integration 1.2-local ENHANCE, Human Factors and Usability Engineering 1.2 KEEP_NEWER, Recurring Workflow Design 1.2-local KEEP_NEWER, Documentation and ADRs 1.1 KEEP_NEWER. Nine exact indexed member maps, 103 historical file occurrences and 16/20 exact original owner-container records checked; exact Data Quality backup entry and four Documentation parent-origin records unresolved. 52 selected files, four exact packages, 130 distinct local deterministic methods (125 owner plus five composition) and ten original CLI examples. Retain exact grain/revision/evidence semantics, selective stale-action guard, uncertain effect reconciliation, current local attempt publication and scoped decision records. No native installation, actual service effect, protected replay or measured model benefit. See `provenance/reconciliation/W04E_RESULT.json`, owner receipts, and `docs/W04E_REVISION_COMPOSITION.md`.
+
+102 active reconciled, 89 ordinary pending, 16 special, 48 excluded; no blocked/in-progress rows. 21/48 active batches complete. Preserve original 255/57 and effective 207/48; W02H remains protected.
+
+## Next exact run card — W04C.1 (not started)
+
+`W04C_01_SECURITY_AND_HARDENING_CUMULATIVE_RECONCILIATION`
+
+Follow W04C rank 23 in scheduled member order: security-and-hardening, ci-cd-and-automation, observability-and-instrumentation, shipping-and-launch, deprecation-and-migration. Rebind actual current main and exact mounted/reader/historical source trees; reconcile scoped authorization/denial, CI evidence, observed telemetry, version migration and release/rollback contracts. Use safe public or synthetic fixture checks where they discriminate; no paid run, production deployment, automatic policy change, installation or protected replay. Do not start until requested.
+
+## Previous checkpoints and planning record (retained for provenance; superseded where stated)
+
 ## Current checkpoint — W04E all four locally verified; exact repository admission pending
 
 Data Quality and Integration 1.2-local ENHANCE; Human Factors and Usability Engineering 1.2 KEEP_NEWER; Recurring Workflow Design 1.2-local KEEP_NEWER; Documentation and ADRs 1.1 KEEP_NEWER. Nine historical trees, 103 historical file occurrences, 20 origin records (16 exact original owner containers), 52 selected files and four complete validated packages. Local 125 owner and five shared synthetic methods passed; no executable Documentation owner suite. Exact Data Quality backup entry and four Documentation parent-origin identities remain unresolved; source surface divergence retained. All four owner Git trees match selected candidates. See `provenance/reconciliation/W04E_LOCAL_EVIDENCE.json` and `docs/W04E_REVISION_COMPOSITION.md`.
