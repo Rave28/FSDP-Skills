@@ -25,7 +25,7 @@
       "references/comparison-fields.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION"
     }
   },
-  "next": "Observe exact PR and main CI and record W03E closure.",
+  "next": "Reopen only if a materially new source, consumer contract or verified defect changes this admitted owner.",
   "package_sha256": "09a4fb7de8fe786b0189da3d58479477dd3ed21174c2b78d04965fb6147b7153",
   "rollback": "Restore exact pre-admission catalog/workfront and selected owner base by reviewed branch/PR if a concrete regression is demonstrated; preserve evidence and historical receipts.",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -249,7 +249,7 @@
     "reader_mount_observation": "unversioned reader versus mounted evaluator-frame candidate 004"
   },
   "stage": "W03E.3",
-  "state": "LOCAL_VALIDATED_INDEXED_SOURCE_RECOVERED_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_INDEXED_SOURCE_RECOVERY_MAIN_CI_SUCCESS",
   "validation": {
     "cross_owner_fixture": "5/5 public synthetic methods; shared, not counted separately for each owner",
     "local_executable_methods": 0,
@@ -258,5 +258,19 @@
     "package": "PASS: skill-creator packager, exact archive member digests, CRC and entrypoint reference closure",
     "review": "Preserved prior frame/interaction fields; reviewed full-cohort proof and five shared synthetic contrasts."
   },
-  "version": "1.1"
+  "version": "1.1",
+  "local_state_before_remote_admission": "LOCAL_VALIDATED_INDEXED_SOURCE_RECOVERED_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "pr": 44,
+    "pr_head": "606ddaa25a6e322e9edad796162794b0e1552e2b",
+    "pr_ci": 46710967626,
+    "pr_ci_conclusion": "success",
+    "merge": "805815d5388ee82f05e0bf1c7ea325b79203895e",
+    "reviewed_repository_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+    "observed_main_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+    "main_ci": 46711150508,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact selected four owner trees, corrected scope and original study boundaries; no native installation, actual model trial or measured efficacy."
+  }
 }

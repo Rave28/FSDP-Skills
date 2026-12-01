@@ -33,7 +33,7 @@
       "references/scoped-study-history.md": "EXACT_RETAINED"
     }
   },
-  "next": "Observe exact PR and main CI and record W03E closure.",
+  "next": "Reopen only if a materially new source, consumer contract or verified defect changes this admitted owner.",
   "package_sha256": "2b250b39019ec46eb8a09f20f021d3ef488f0dc9c4201141df8bfd7dd340a58f",
   "rollback": "Restore exact pre-admission catalog/workfront and selected owner base by reviewed branch/PR if a concrete regression is demonstrated; preserve evidence and historical receipts.",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -263,7 +263,7 @@
     "reader_mount_observation": "v2.1 (reader) versus mounted 2.2-local"
   },
   "stage": "W03E.2",
-  "state": "LOCAL_VALIDATED_INDEXED_SOURCE_RECOVERED_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_INDEXED_SOURCE_RECOVERY_MAIN_CI_SUCCESS",
   "validation": {
     "cross_owner_fixture": "5/5 public synthetic methods; shared, not counted separately for each owner",
     "local_executable_methods": 0,
@@ -273,5 +273,19 @@
     "review": "Preserved prior source/checker references; general synthetic cross-owner cases, not observed routing.",
     "selected_tree_unchanged": true
   },
-  "version": "2.2-local"
+  "version": "2.2-local",
+  "local_state_before_remote_admission": "LOCAL_VALIDATED_INDEXED_SOURCE_RECOVERED_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "pr": 44,
+    "pr_head": "606ddaa25a6e322e9edad796162794b0e1552e2b",
+    "pr_ci": 46710967626,
+    "pr_ci_conclusion": "success",
+    "merge": "805815d5388ee82f05e0bf1c7ea325b79203895e",
+    "reviewed_repository_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+    "observed_main_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+    "main_ci": 46711150508,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact selected four owner trees, corrected scope and original study boundaries; no native installation, actual model trial or measured efficacy."
+  }
 }

@@ -1,0 +1,192 @@
+{
+  "batch": "W03E",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "scope_record": "provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json",
+  "baseline_members": 4,
+  "active_members": 4,
+  "excluded_members": 0,
+  "active_completed": 4,
+  "base_before_admission": "6cbd3db5c4a7370e5045502dbfdf342a41cb201f",
+  "observed_admission": {
+    "pr": 44,
+    "pr_head": "606ddaa25a6e322e9edad796162794b0e1552e2b",
+    "pr_ci": 46710967626,
+    "pr_ci_conclusion": "success",
+    "merge": "805815d5388ee82f05e0bf1c7ea325b79203895e",
+    "reviewed_repository_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+    "observed_main_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+    "main_ci": 46711150508,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact selected four owner trees, corrected scope and original study boundaries; no native installation, actual model trial or measured efficacy."
+  },
+  "owners": [
+    {
+      "name": "fsdp-skill-evaluation",
+      "stage": "W03E.1",
+      "version": "3.5",
+      "decision": "ENHANCE",
+      "selected_git_tree": "c7eb6c25835499af3d9bbdf77a278d1aac41b156",
+      "selected_files": 25,
+      "package_sha256": "7b060ff0dff6227b2c488246a5a17d59a27356c1c981f35ce1609d70f95e291c",
+      "evidence_ref": "provenance/reconciliation/fsdp-skill-evaluation.json",
+      "historical_tree_count": 12,
+      "origin_records": 24,
+      "origin_containers_verified": 11,
+      "admission": {
+        "pr": 44,
+        "pr_head": "606ddaa25a6e322e9edad796162794b0e1552e2b",
+        "pr_ci": 46710967626,
+        "pr_ci_conclusion": "success",
+        "merge": "805815d5388ee82f05e0bf1c7ea325b79203895e",
+        "reviewed_repository_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+        "observed_main_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+        "main_ci": 46711150508,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Exact selected four owner trees, corrected scope and original study boundaries; no native installation, actual model trial or measured efficacy."
+      }
+    },
+    {
+      "name": "fsdp-causal-discovery",
+      "stage": "W03E.2",
+      "version": "2.2-local",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "435fe7e4d66c468d95f99668fddc2ed64800581f",
+      "selected_files": 10,
+      "package_sha256": "2b250b39019ec46eb8a09f20f021d3ef488f0dc9c4201141df8bfd7dd340a58f",
+      "evidence_ref": "provenance/reconciliation/fsdp-causal-discovery.json",
+      "historical_tree_count": 4,
+      "origin_records": 7,
+      "origin_containers_verified": 3,
+      "admission": {
+        "pr": 44,
+        "pr_head": "606ddaa25a6e322e9edad796162794b0e1552e2b",
+        "pr_ci": 46710967626,
+        "pr_ci_conclusion": "success",
+        "merge": "805815d5388ee82f05e0bf1c7ea325b79203895e",
+        "reviewed_repository_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+        "observed_main_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+        "main_ci": 46711150508,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Exact selected four owner trees, corrected scope and original study boundaries; no native installation, actual model trial or measured efficacy."
+      }
+    },
+    {
+      "name": "experiment-comparison-contract",
+      "stage": "W03E.3",
+      "version": "1.1",
+      "decision": "ENHANCE",
+      "selected_git_tree": "ca7bb507d5d3315c24f44095de47f346f697d1f9",
+      "selected_files": 4,
+      "package_sha256": "09a4fb7de8fe786b0189da3d58479477dd3ed21174c2b78d04965fb6147b7153",
+      "evidence_ref": "provenance/reconciliation/experiment-comparison-contract.json",
+      "historical_tree_count": 4,
+      "origin_records": 8,
+      "origin_containers_verified": 4,
+      "admission": {
+        "pr": 44,
+        "pr_head": "606ddaa25a6e322e9edad796162794b0e1552e2b",
+        "pr_ci": 46710967626,
+        "pr_ci_conclusion": "success",
+        "merge": "805815d5388ee82f05e0bf1c7ea325b79203895e",
+        "reviewed_repository_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+        "observed_main_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+        "main_ci": 46711150508,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Exact selected four owner trees, corrected scope and original study boundaries; no native installation, actual model trial or measured efficacy."
+      }
+    },
+    {
+      "name": "dry-lab-breakthrough-and-cfo-auditor",
+      "stage": "W03E.4",
+      "version": "3.1",
+      "decision": "RESTORE_NEWER",
+      "selected_git_tree": "8d2dc16c7b2e773c9894556b087ba8b64c43d885",
+      "selected_files": 14,
+      "package_sha256": "c6a64992ec76b45ad07d5a1363edb32240faa3d499e9fbc1d9bf7d1d86bc2c78",
+      "evidence_ref": "provenance/reconciliation/dry-lab-breakthrough-and-cfo-auditor.json",
+      "historical_tree_count": 4,
+      "origin_records": 7,
+      "origin_containers_verified": 3,
+      "admission": {
+        "pr": 44,
+        "pr_head": "606ddaa25a6e322e9edad796162794b0e1552e2b",
+        "pr_ci": 46710967626,
+        "pr_ci_conclusion": "success",
+        "merge": "805815d5388ee82f05e0bf1c7ea325b79203895e",
+        "reviewed_repository_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+        "observed_main_tree": "e456defaf96f4e01492001daa75c53c1c933241b",
+        "main_ci": 46711150508,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Exact selected four owner trees, corrected scope and original study boundaries; no native installation, actual model trial or measured efficacy."
+      }
+    }
+  ],
+  "local_evidence": {
+    "historical_indexed_trees": 24,
+    "historical_file_occurrences": 218,
+    "origin_records": 46,
+    "matching_original_containers": 21,
+    "alternate_exact_owner_package": 1,
+    "pinned_source_vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "selected_files": 53,
+    "exact_validated_packages": 4,
+    "evaluation_methods": 18,
+    "original_evaluation_methods": 10,
+    "new_evaluation_methods": 8,
+    "baseline_missing_bounds_failures": 8,
+    "exhaustive_partial_score_patterns": 81,
+    "arithmetic_regression_methods": 13,
+    "cross_owner_synthetic_methods": 5,
+    "distinct_local_methods": 36,
+    "scope": "The finite exact grading helper, commercial arithmetic checks and synthetic counterexamples are not model trials. Exposed historical development projection checked only as a preserved deterministic receipt fixture."
+  },
+  "acceptance": {
+    "evaluation": "Fixed-cohort score bounds conditional on admitted binary scores, missingness and unconstrained completions; preserve old statuses and protected loss evidence.",
+    "causal": "Keep exact newer owner and strong direct A*, matched opportunity, separate generation/selection, no attribution or protected replay.",
+    "comparison_contract": "Prospective denominator and full-cohort vs complete-case target, preserved evaluator frames and information schedules.",
+    "dry_lab": "Restore exact v3.1 and two missing resources. Historical financial gates only under actual investment contract; pure science unaffected. Existing arithmetic passes.",
+    "cross_owner": "Public synthetic contrasts distinguish valid result from absent method trial, question selection from solving, frame effect from generator change, bundle from synergy, and commercial gate from science."
+  },
+  "limits": [
+    "All indexed historical file contents exact, but full pinned backup and seed containers unavailable; 21 of 46 origin containers verified and one alternate owner package matches tree, not original container. Reader/mount differences recorded.",
+    "Initial tree digest serialization and containing/archive binding checks corrected; one alternate package content exact. New bound tests failed on baseline missing field and pass after additive repair.",
+    "No protected 00-04, M1, v8, private answer or excluded-project replay, native installation, external research evaluation, financial prioritization of science or measured model uplift."
+  ],
+  "workfront_after_closure": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 75,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "EXCLUDED_OWNER_SCOPE": 48,
+    "REVIEW_PENDING": 116,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  },
+  "effective_scope": {
+    "names": 207,
+    "excluded": 48,
+    "batches": 48,
+    "excluded_batches": 9,
+    "closed_active_batches": 15,
+    "closed_active_names": 75
+  },
+  "next": {
+    "batch": "W05E",
+    "rank": 16,
+    "first_owner": "research-to-application-compiler",
+    "action": "W05E_01_RESEARCH_TO_APPLICATION_COMPILER_CUMULATIVE_RECONCILIATION",
+    "members": [
+      "research-to-application-compiler",
+      "physical-prototyping-fabrication",
+      "procedural-craft-and-pattern-design",
+      "multi-format-deliverable-production",
+      "csv-data-summarizer"
+    ],
+    "scope": "Research applications and durable deliverables; preserve exact source-bound calibration/model assumptions, engineering realization and multi-format consistency. Not started."
+  }
+}
