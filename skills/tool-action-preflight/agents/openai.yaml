@@ -1,0 +1,12 @@
+interface:
+  display_name: Tool Action Preflight
+  short_description: Check whether a scoped tool action is actually feasible
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

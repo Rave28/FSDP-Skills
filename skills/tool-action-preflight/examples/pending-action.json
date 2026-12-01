@@ -1,0 +1,49 @@
+{
+  "now": 10,
+  "pending": {
+    "call_id": "call-1",
+    "host": "fixture",
+    "account": "clinic",
+    "tool": "reserve",
+    "resource": "quote-C",
+    "operation": "purchase",
+    "args": {
+      "amount_minor": 7800,
+      "currency": "DZD"
+    },
+    "facts": {
+      "quote": "q1",
+      "plan": "p1"
+    },
+    "expires": 30
+  },
+  "current": {
+    "call_id": "call-1",
+    "host": "fixture",
+    "account": "clinic",
+    "tool": "reserve",
+    "resource": "quote-C",
+    "operation": "purchase",
+    "args": {
+      "amount_minor": 7800,
+      "currency": "DZD"
+    },
+    "facts": {
+      "quote": "q1",
+      "plan": "p1"
+    },
+    "expires": 30
+  },
+  "approval": {
+    "status": "approved",
+    "digest": "5baa1ecf0209cb38cffed0cea5eeb5f7888e1aea8bc397bee53aa7f506a819a3"
+  },
+  "capability": {
+    "exposed": true,
+    "authenticated": true,
+    "permitted": true
+  },
+  "facts_current": true,
+  "effect_state": "not_attempted",
+  "effect_digest": "5baa1ecf0209cb38cffed0cea5eeb5f7888e1aea8bc397bee53aa7f506a819a3"
+}

@@ -350,6 +350,25 @@
       "source": "provenance/reconciliation/source-mining-and-transfer.json",
       "status": "ADMITTED",
       "version": "3.12"
+    },
+    {
+      "files": {
+        "SKILL.md": "135aadfb8e85c7c4bcfa4a1ff7edad449b15d1198c6fc8737d64397430ffd3cb",
+        "agents/openai.yaml": "dcf29b91a797b0accec49a5d7a47aa9fab57c22b87c08887b269b123e6aa07e7",
+        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "examples/pending-action.json": "225bed475cd6662b0148b361250b5810eb40a8e56fbc02547b07d28723a1e768",
+        "references/action-feasibility-cases.md": "b165897efb7c3a28fa92c537e48c1926bd362c4a271455b9cbe43ac803471023",
+        "references/revision-bound-action.md": "6c0b0429d6e5deac214ca5c81c0f0e6d098c7071863abac8290604b7eb16ef8e",
+        "scripts/action_binding.py": "c7c24066de697ca6b218e62c32646e4b9514f728c82708ec06b4c4da5f7f0ed8",
+        "tests/test_action_binding.py": "1fc69720ad519ecfa966119840e7d7deacf27c9d8502ecb53cda42d8322a0ddd",
+        "tests/test_attempt_binding.py": "addbd8a9e0bb131ba010363f9ad1271c7cc9b2bf031d734d8cbc2a5c67d9183b"
+      },
+      "last_change_note": "Preserve revision-bound action checks and add current attempt-bound observations; 30 local tests passed.",
+      "name": "tool-action-preflight",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/tool-action-preflight.json",
+      "status": "ADMITTED",
+      "version": "1.2"
     }
   ],
   "state": "IMPORTED"
