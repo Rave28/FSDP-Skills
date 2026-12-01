@@ -1,0 +1,14 @@
+interface:
+  display_name: Project Discovery
+  short_description: Turn sources and past work into ideas a project can use
+  default_prompt: Use $discover-project-ideas to find and develop an idea from accessible
+    sources that could improve this project or the question it is asking.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

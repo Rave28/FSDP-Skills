@@ -1,0 +1,283 @@
+{
+  "skill": "gap-to-innovation",
+  "stage": "W03C.4",
+  "version": "3.6",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "RESTORE_ENHANCE",
+  "base_main": "47e90bf1445d6afd39c475c728fd25c50e78846c",
+  "base_tree": "10bb3fb15508cf2c05d37f73b85bb9556ca8dce1",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/gap-to-innovation/",
+    "backup_file_map": {
+      "SKILL.md": "7bb8f9fa394cd6fe77870597c824c5ae4085f12a6a4ad71438312a486b7fe974",
+      "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
+      "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+      "examples/continuous-readiness.json": "827c3ec68af0e726b7fb4609757fc3fecf2b6c6980df9c1f00fecb8f632259c5",
+      "examples/expensive-start.json": "6177631e828549d317ae5341108506417ace19f69c51ff464907eef7ff939210",
+      "examples/limited-peak.json": "546859c21dc812e4f3eaa2684693216ae22c4e8909be28a0b1051c9e7b2dcc19",
+      "examples/sampled-readiness.json": "cc8b200866334899bbc13bce29963b15a6a5f73d139e2c8b8991460b1dd6f990",
+      "references/functional-design-sources.md": "bbc0a5546787c1c1afcddc4e32c4fa7d0f32641583aa1fd1ae5e9e33da02e91d",
+      "references/functional-separation.md": "e6c365c85a292536d351906e8ef5ce51fa71d062918e3b7013dd8701d1acb12c",
+      "references/gap-lenses.md": "39fbef76b3a48b1ed6bd653057067f651986b682408f7272203b3e8ff51ff666",
+      "references/inventive-operators.md": "4e62c46c436b1ca5136a19917ecde683b67adc5436c51c7faef8d2ea2d66516e",
+      "references/morphological-composition.md": "c861c336cd50add1f2be413836951ae46d8275199fa9ed0025144d7694f4dbf8",
+      "scripts/functional_split.py": "f8ab6501043512f1774d8b9f5aa8f12be940e6bb957e14f50b795b4c27c62b33"
+    },
+    "mount_file_map": {
+      "SKILL.md": "7bb8f9fa394cd6fe77870597c824c5ae4085f12a6a4ad71438312a486b7fe974",
+      "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
+      "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+      "examples/continuous-readiness.json": "827c3ec68af0e726b7fb4609757fc3fecf2b6c6980df9c1f00fecb8f632259c5",
+      "examples/expensive-start.json": "6177631e828549d317ae5341108506417ace19f69c51ff464907eef7ff939210",
+      "examples/limited-peak.json": "546859c21dc812e4f3eaa2684693216ae22c4e8909be28a0b1051c9e7b2dcc19",
+      "examples/sampled-readiness.json": "cc8b200866334899bbc13bce29963b15a6a5f73d139e2c8b8991460b1dd6f990",
+      "references/functional-design-sources.md": "bbc0a5546787c1c1afcddc4e32c4fa7d0f32641583aa1fd1ae5e9e33da02e91d",
+      "references/functional-separation.md": "e6c365c85a292536d351906e8ef5ce51fa71d062918e3b7013dd8701d1acb12c",
+      "references/gap-lenses.md": "39fbef76b3a48b1ed6bd653057067f651986b682408f7272203b3e8ff51ff666",
+      "references/inventive-operators.md": "4e62c46c436b1ca5136a19917ecde683b67adc5436c51c7faef8d2ea2d66516e",
+      "references/morphological-composition.md": "c861c336cd50add1f2be413836951ae46d8275199fa9ed0025144d7694f4dbf8",
+      "scripts/functional_split.py": "f8ab6501043512f1774d8b9f5aa8f12be940e6bb957e14f50b795b4c27c62b33"
+    },
+    "seed_archive_sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b",
+    "seed_entry_sha256": null,
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; compare pinned WORKFRONT entry",
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": null,
+    "cumulative_member_sha256": null,
+    "cumulative_file_map": {},
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_count": 11
+  },
+  "historical_sources": [
+    {
+      "heading": "Gap to Innovation — v1.0 candidate",
+      "tree_sha256": "01dedcb47548cfbc5629171588862f58d165b4c3f86c5a4a7a7000d9938a85a9",
+      "entry_sha256": "eb69694007f73ef05d2b21e40ff644b21dc076d0b27b5f1898c93544643ba6b7",
+      "file_count": "3",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "e91b05b01742bf32aa0619b80fbcc9787c9ea87ba1134ecbbfbd104ab8124a38",
+      "tree_root": "gap-to-innovation",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "eb69694007f73ef05d2b21e40ff644b21dc076d0b27b5f1898c93544643ba6b7",
+        "agents/openai.yaml": "04be146948f129195c6a57922c5ba26ff490da4df7288449de90ffa319123031",
+        "references/gap-lenses.md": "8faf55d1bf1c796d2e52310759b3fd3f4651b8898559e70ac48b278d6fd3348b"
+      }
+    },
+    {
+      "heading": "Gap to Innovation — v2.0 development candidate",
+      "tree_sha256": "bdc11af007587d4a556caf8d86b732c8746d0ec8e921b4da113fe4fc7d1667d6",
+      "entry_sha256": "915e5b989fd6dac61d67ae504099f71e666ee2ecfbc9812dd6854ef2cd11bc8c",
+      "file_count": "3",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "8d7d204f19d9b9c3cc5f90b552f07e31cc36863e2c7b42704b2cc4551ca3619e",
+      "tree_root": "gap-to-innovation",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "915e5b989fd6dac61d67ae504099f71e666ee2ecfbc9812dd6854ef2cd11bc8c",
+        "agents/openai.yaml": "04be146948f129195c6a57922c5ba26ff490da4df7288449de90ffa319123031",
+        "references/gap-lenses.md": "39fbef76b3a48b1ed6bd653057067f651986b682408f7272203b3e8ff51ff666"
+      }
+    },
+    {
+      "heading": "Gap to Innovation — v3.0 research candidate",
+      "tree_sha256": "093d38bf71ce9bbf90b84855a218df031e237c747aefcd34a278cdb15a4f5639",
+      "entry_sha256": "aed1eecf0510104d22173c16f13ff8ecd64d6eb7335b1261a6442445473367c9",
+      "file_count": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "9e59c6ea59b6a064c5b8bf15eccd4e59266fb51c442a2cfc47b71421bb311aa9",
+      "tree_root": "gap-to-innovation",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "aed1eecf0510104d22173c16f13ff8ecd64d6eb7335b1261a6442445473367c9",
+        "agents/openai.yaml": "04be146948f129195c6a57922c5ba26ff490da4df7288449de90ffa319123031",
+        "references/gap-lenses.md": "39fbef76b3a48b1ed6bd653057067f651986b682408f7272203b3e8ff51ff666",
+        "references/inventive-operators.md": "368208fcfc053d641df8149acd396e23fb090fcc9bfb7823758129e1d568b89e"
+      }
+    },
+    {
+      "heading": "Gap to Innovation — v3.1 local development candidate",
+      "tree_sha256": "d73d1f3608f36ba8fe34d29827ac8d1226401578e8d2234442ada5b0ff89b02a",
+      "entry_sha256": "3813a1b74a44eb9d83e5548a44cf294fb718c3f244dc65e757b54ae70665ae68",
+      "file_count": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "877cd02ca45b77d695a2ac714d8251b2b128de64d8ca3b8b5b8937de47d0aa65",
+      "tree_root": "gap-to-innovation",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "3813a1b74a44eb9d83e5548a44cf294fb718c3f244dc65e757b54ae70665ae68",
+        "agents/openai.yaml": "04be146948f129195c6a57922c5ba26ff490da4df7288449de90ffa319123031",
+        "references/gap-lenses.md": "39fbef76b3a48b1ed6bd653057067f651986b682408f7272203b3e8ff51ff666",
+        "references/inventive-operators.md": "b0591f5db0d13c0b9901af1700a3f43665a75c54d78b42154faebb151abcd4cb"
+      }
+    },
+    {
+      "heading": "Gap to Innovation — v3.2 local development candidate",
+      "tree_sha256": "ee2b9988207f87bed4af55656bca90f9e5d6ac831c30543e6ef690ec424dec01",
+      "entry_sha256": "62ee41307392d7b82dff0a0f4ad00f39772495a2d64632f2855813b94deae702",
+      "file_count": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "0af267d66cb65c18445a5ede2db9a87daf46a5c04bf0291997b52156976b3d42",
+      "tree_root": "gap-to-innovation",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "62ee41307392d7b82dff0a0f4ad00f39772495a2d64632f2855813b94deae702",
+        "agents/openai.yaml": "04be146948f129195c6a57922c5ba26ff490da4df7288449de90ffa319123031",
+        "references/gap-lenses.md": "39fbef76b3a48b1ed6bd653057067f651986b682408f7272203b3e8ff51ff666",
+        "references/inventive-operators.md": "621a4784d56e862d382d456bcec9a21beb93d400d24c35be1e73ec37ea1be52a"
+      }
+    },
+    {
+      "heading": "Gap to Innovation — v3.3 local development candidate",
+      "tree_sha256": "8a5aefa8d43001d2a773970f7308b39a67f944eed2b2004bf50694f490bc33aa",
+      "entry_sha256": "437487022100a3b61dd2f9afc77a3648680bb58e84c199516b07c6dfe11f1c06",
+      "file_count": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "a45a24074803ac5df307f780560ef8f49dc24a9988e75859904b06e40fd07f3e",
+      "tree_root": "gap-to-innovation",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "437487022100a3b61dd2f9afc77a3648680bb58e84c199516b07c6dfe11f1c06",
+        "agents/openai.yaml": "04be146948f129195c6a57922c5ba26ff490da4df7288449de90ffa319123031",
+        "references/gap-lenses.md": "39fbef76b3a48b1ed6bd653057067f651986b682408f7272203b3e8ff51ff666",
+        "references/inventive-operators.md": "da2bc9f70aebeca5f1a363d287454da16d12413bc151526ed1571e12ce94e2d2"
+      }
+    },
+    {
+      "heading": "Gap to Innovation — v3.4 local development candidate",
+      "tree_sha256": "0153cfd1f12db76f9e59ddde489cb941ca35e1bdd95c87c1fe3ef247c2a07155",
+      "entry_sha256": "a3f94b0c68214c91aa45901d2d8a4bef0b79ee42056d98cb66ccb9da328b22da",
+      "file_count": "5",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "b9dad529e4d32523b20a3e45d6d45a97a34e918ec41ceac0cf2837cc607fb5a5",
+      "tree_root": "gap-to-innovation",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "a3f94b0c68214c91aa45901d2d8a4bef0b79ee42056d98cb66ccb9da328b22da",
+        "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
+        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "references/gap-lenses.md": "39fbef76b3a48b1ed6bd653057067f651986b682408f7272203b3e8ff51ff666",
+        "references/inventive-operators.md": "4e62c46c436b1ca5136a19917ecde683b67adc5436c51c7faef8d2ea2d66516e"
+      }
+    },
+    {
+      "heading": "Gap to Innovation — v3.4 local development candidate",
+      "tree_sha256": "e351ede602b8d7c4687afd0f1246b3e2caf1396b675b1eaddc2969868bc93139",
+      "entry_sha256": "a3f94b0c68214c91aa45901d2d8a4bef0b79ee42056d98cb66ccb9da328b22da",
+      "file_count": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "c347b5abda81cacbfd9f71057be96cfcd00309d26f8cdebb1711405110e685cb",
+      "tree_root": "gap-to-innovation",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "a3f94b0c68214c91aa45901d2d8a4bef0b79ee42056d98cb66ccb9da328b22da",
+        "agents/openai.yaml": "04be146948f129195c6a57922c5ba26ff490da4df7288449de90ffa319123031",
+        "references/gap-lenses.md": "39fbef76b3a48b1ed6bd653057067f651986b682408f7272203b3e8ff51ff666",
+        "references/inventive-operators.md": "4e62c46c436b1ca5136a19917ecde683b67adc5436c51c7faef8d2ea2d66516e"
+      }
+    },
+    {
+      "heading": "Gap to Innovation — v3.5 local development candidate",
+      "tree_sha256": "99d6eb8da59c23437901e9a5391adcbd851a28440fc12a55aa3d914e908296b8",
+      "entry_sha256": "7bb8f9fa394cd6fe77870597c824c5ae4085f12a6a4ad71438312a486b7fe974",
+      "file_count": "13",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "48071b4c70d50b89259cd5ff8fabd4240c9747d85ebc297d8dfcfe7d2ff317c7",
+      "tree_root": "gap-to-innovation",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "7bb8f9fa394cd6fe77870597c824c5ae4085f12a6a4ad71438312a486b7fe974",
+        "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
+        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "examples/continuous-readiness.json": "827c3ec68af0e726b7fb4609757fc3fecf2b6c6980df9c1f00fecb8f632259c5",
+        "examples/expensive-start.json": "6177631e828549d317ae5341108506417ace19f69c51ff464907eef7ff939210",
+        "examples/limited-peak.json": "546859c21dc812e4f3eaa2684693216ae22c4e8909be28a0b1051c9e7b2dcc19",
+        "examples/sampled-readiness.json": "cc8b200866334899bbc13bce29963b15a6a5f73d139e2c8b8991460b1dd6f990",
+        "references/functional-design-sources.md": "bbc0a5546787c1c1afcddc4e32c4fa7d0f32641583aa1fd1ae5e9e33da02e91d",
+        "references/functional-separation.md": "e6c365c85a292536d351906e8ef5ce51fa71d062918e3b7013dd8701d1acb12c",
+        "references/gap-lenses.md": "39fbef76b3a48b1ed6bd653057067f651986b682408f7272203b3e8ff51ff666",
+        "references/inventive-operators.md": "4e62c46c436b1ca5136a19917ecde683b67adc5436c51c7faef8d2ea2d66516e",
+        "references/morphological-composition.md": "c861c336cd50add1f2be413836951ae46d8275199fa9ed0025144d7694f4dbf8",
+        "scripts/functional_split.py": "f8ab6501043512f1774d8b9f5aa8f12be940e6bb957e14f50b795b4c27c62b33"
+      }
+    }
+  ],
+  "selected_baseline_map": {
+    "SKILL.md": "7bb8f9fa394cd6fe77870597c824c5ae4085f12a6a4ad71438312a486b7fe974",
+    "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
+    "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+    "examples/continuous-readiness.json": "827c3ec68af0e726b7fb4609757fc3fecf2b6c6980df9c1f00fecb8f632259c5",
+    "examples/expensive-start.json": "6177631e828549d317ae5341108506417ace19f69c51ff464907eef7ff939210",
+    "examples/limited-peak.json": "546859c21dc812e4f3eaa2684693216ae22c4e8909be28a0b1051c9e7b2dcc19",
+    "examples/sampled-readiness.json": "cc8b200866334899bbc13bce29963b15a6a5f73d139e2c8b8991460b1dd6f990",
+    "references/functional-design-sources.md": "bbc0a5546787c1c1afcddc4e32c4fa7d0f32641583aa1fd1ae5e9e33da02e91d",
+    "references/functional-separation.md": "e6c365c85a292536d351906e8ef5ce51fa71d062918e3b7013dd8701d1acb12c",
+    "references/gap-lenses.md": "39fbef76b3a48b1ed6bd653057067f651986b682408f7272203b3e8ff51ff666",
+    "references/inventive-operators.md": "4e62c46c436b1ca5136a19917ecde683b67adc5436c51c7faef8d2ea2d66516e",
+    "references/morphological-composition.md": "c861c336cd50add1f2be413836951ae46d8275199fa9ed0025144d7694f4dbf8",
+    "scripts/functional_split.py": "f8ab6501043512f1774d8b9f5aa8f12be940e6bb957e14f50b795b4c27c62b33"
+  },
+  "selected_file_map": {
+    "SKILL.md": "013ddc9a635e0c5daeba92ef603f3d25701fe05eb5c664544b45c19b36c933e3",
+    "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
+    "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+    "examples/continuous-readiness.json": "827c3ec68af0e726b7fb4609757fc3fecf2b6c6980df9c1f00fecb8f632259c5",
+    "examples/expensive-start.json": "6177631e828549d317ae5341108506417ace19f69c51ff464907eef7ff939210",
+    "examples/limited-peak.json": "546859c21dc812e4f3eaa2684693216ae22c4e8909be28a0b1051c9e7b2dcc19",
+    "examples/sampled-readiness.json": "cc8b200866334899bbc13bce29963b15a6a5f73d139e2c8b8991460b1dd6f990",
+    "references/functional-design-sources.md": "bbc0a5546787c1c1afcddc4e32c4fa7d0f32641583aa1fd1ae5e9e33da02e91d",
+    "references/functional-separation.md": "e6c365c85a292536d351906e8ef5ce51fa71d062918e3b7013dd8701d1acb12c",
+    "references/gap-lenses.md": "ab7f5af592391486e80b1d5cf9f409eb15e42db7d10a6236e0eea97720777574",
+    "references/inventive-operators.md": "4e62c46c436b1ca5136a19917ecde683b67adc5436c51c7faef8d2ea2d66516e",
+    "references/morphological-composition.md": "c861c336cd50add1f2be413836951ae46d8275199fa9ed0025144d7694f4dbf8",
+    "scripts/functional_split.py": "f8ab6501043512f1774d8b9f5aa8f12be940e6bb957e14f50b795b4c27c62b33"
+  },
+  "selected_git_tree": "a70cf3b51fe8a95d36968629d3db5d41bc313df8",
+  "package_sha256": "3c5c32385ab838ab1e71d4b0b7c4cfe86b821e3bdff1cc8fdfdba43640bd7518",
+  "intentional_changes": [
+    "SKILL.md",
+    "references/gap-lenses.md"
+  ],
+  "delta": "Retain v3.5 mount/backup; append recovered historical scheduling missing-evidence contrast to gap-lenses and advance heading. Preserve temporal separation, structural design, real failure domains and selective guarantees.",
+  "tests": {
+    "existing_cgo_methods": 37,
+    "new_weighted_methods": 8,
+    "cross_owner_methods": 8,
+    "total_methods": 53,
+    "exhaustive_weight_family": 81,
+    "fixture_sha256": "745559fc724570031881f04563e598590df9e3b5542ed27bca2e6fd2125d20eb",
+    "notes_sha256": "1bcf346b84f0aa3f8ae8c10b203020a9b1b901e3f144df27e11bea2cdfe8150f",
+    "cgo_log_sha256": "2cd9a85f994fe4223487ee7b7017721be72c1b18a6ff8e770d9660e3442570f6",
+    "composition_log_sha256": "23aba13a6c1b1da3aaa5f476bd119906ca3c77c4ee2df80b2ee020c5f9c719fc",
+    "scope": "Deterministic exact model and source-preservation checks, not measured LLM creativity or physical validity."
+  },
+  "rollback": {
+    "repo": "scoped revert",
+    "source": "Pinned mount/backup/cumulative maps above; raw source retained offline"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "novelty": "UNVERIFIED",
+  "protected_studies": "UNCHANGED",
+  "restored_example_source": {
+    "tree_sha256": "01dedcb47548cfbc5629171588862f58d165b4c3f86c5a4a7a7000d9938a85a9",
+    "path": "references/gap-lenses.md",
+    "scope": "illustrative diagnostic paragraph restored; later design rules retained"
+  }
+}

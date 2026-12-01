@@ -1,0 +1,177 @@
+{
+  "skill": "discover-project-ideas",
+  "stage": "W03C.3",
+  "version": "1.3",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "RESTORE",
+  "base_main": "47e90bf1445d6afd39c475c728fd25c50e78846c",
+  "base_tree": "10bb3fb15508cf2c05d37f73b85bb9556ca8dce1",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/discover-project-ideas/",
+    "backup_file_map": {
+      "SKILL.md": "d35200aebfbfc841f92b5bc7a79653c8ea3353268fc89ff198b3381bb17eea77",
+      "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
+      "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+      "references/discovery-moves.md": "0602bd7dab6b2a37c726ffdf742caee2ce9a4cf78006ae36c1b89f8a26e1a0f6",
+      "references/latent-opportunity-mining-w4b.md": "d943b5ec5076e2ea1a6930a19a464a9e7bdf43d567648485f85ee4a5da1b9d8c"
+    },
+    "mount_file_map": {
+      "SKILL.md": "22888a7793803ac832a1975f74a5a87708a765e8a0c166e517d34bb3eae10173",
+      "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
+      "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+      "references/discovery-moves.md": "0602bd7dab6b2a37c726ffdf742caee2ce9a4cf78006ae36c1b89f8a26e1a0f6",
+      "references/latent-opportunity-mining-w4b.md": "836f968feae2d3780d030d98c0eaa15070a4242eaa76c92575b250993208af3e"
+    },
+    "seed_archive_sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b",
+    "seed_entry_sha256": "5a4162a0fc4ba21c87592b888b231ce06910abfaf51698cc542d209c430a100c",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; compare pinned WORKFRONT entry",
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/discover-project-ideas/skill.zip",
+    "cumulative_member_sha256": "889c7a9f0a62e86d457d00a098bc7326f26ff09dd9ba2d81fff168349f288614",
+    "cumulative_file_map": {
+      "SKILL.md": "5a4162a0fc4ba21c87592b888b231ce06910abfaf51698cc542d209c430a100c",
+      "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
+      "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+      "references/discovery-moves.md": "0602bd7dab6b2a37c726ffdf742caee2ce9a4cf78006ae36c1b89f8a26e1a0f6",
+      "references/latent-opportunity-mining-w4b.md": "836f968feae2d3780d030d98c0eaa15070a4242eaa76c92575b250993208af3e"
+    },
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_count": 9
+  },
+  "historical_sources": [
+    {
+      "heading": "Project Discovery",
+      "tree_sha256": "d42062422e9f6f327f06b889639f313605bf1f50b631664fa52fe182901787dd",
+      "entry_sha256": "4ad2f3b0550a7aaa042dd63366d7b7c74f1a5f4a37d734330a73570630e29dd1",
+      "file_count": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "60235ec3462824d7a16731776507829f018e2dfad9c45b1bf0e4785e0e000415",
+      "tree_root": "FSDP_GP_V7_W4B_GENERAL_EVOLUTION_20261124/baseline/discover-project-ideas",
+      "indexed_files_verified": true,
+      "containing_archive_verified": false,
+      "file_sha256": {
+        "SKILL.md": "4ad2f3b0550a7aaa042dd63366d7b7c74f1a5f4a37d734330a73570630e29dd1",
+        "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
+        "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+        "references/discovery-moves.md": "0602bd7dab6b2a37c726ffdf742caee2ce9a4cf78006ae36c1b89f8a26e1a0f6"
+      }
+    },
+    {
+      "heading": "Project Discovery - v1.3-local actionable relational discovery candidate",
+      "tree_sha256": "11280acbae4baa660727201d7b613f9305d6956c026b558f7fa89f2893f7bda9",
+      "entry_sha256": "5a4162a0fc4ba21c87592b888b231ce06910abfaf51698cc542d209c430a100c",
+      "file_count": "5",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "889c7a9f0a62e86d457d00a098bc7326f26ff09dd9ba2d81fff168349f288614",
+      "tree_root": "discover-project-ideas",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "5a4162a0fc4ba21c87592b888b231ce06910abfaf51698cc542d209c430a100c",
+        "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
+        "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "references/discovery-moves.md": "0602bd7dab6b2a37c726ffdf742caee2ce9a4cf78006ae36c1b89f8a26e1a0f6",
+        "references/latent-opportunity-mining-w4b.md": "836f968feae2d3780d030d98c0eaa15070a4242eaa76c92575b250993208af3e"
+      }
+    },
+    {
+      "heading": "Project Discovery — v1.1 candidate, 24 November 2026",
+      "tree_sha256": "778f54d22d4cbb977d17b3db2e4a77573b4771a9aa70ce5256b2812a0c949caf",
+      "entry_sha256": "d35200aebfbfc841f92b5bc7a79653c8ea3353268fc89ff198b3381bb17eea77",
+      "file_count": "5",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "fa16f615cbf40d1faa5ec377c0a674b57cdd9f031d015c46edb1d565baea095a",
+      "tree_root": "FSDP_GP_V7_W5A_CANDIDATE_DEPLOYMENT_20261124/mounted-variants/discover-project-ideas",
+      "indexed_files_verified": true,
+      "containing_archive_verified": false,
+      "file_sha256": {
+        "SKILL.md": "d35200aebfbfc841f92b5bc7a79653c8ea3353268fc89ff198b3381bb17eea77",
+        "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
+        "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "references/discovery-moves.md": "0602bd7dab6b2a37c726ffdf742caee2ce9a4cf78006ae36c1b89f8a26e1a0f6",
+        "references/latent-opportunity-mining-w4b.md": "d943b5ec5076e2ea1a6930a19a464a9e7bdf43d567648485f85ee4a5da1b9d8c"
+      }
+    },
+    {
+      "heading": "Project Discovery — v1.1 candidate, 24 November 2026",
+      "tree_sha256": "cfbafcf225b36ad09033ab13d745387ee41f327ab877d3dd223a7d7afc0f7a75",
+      "entry_sha256": "d35200aebfbfc841f92b5bc7a79653c8ea3353268fc89ff198b3381bb17eea77",
+      "file_count": "5",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "d69476a0a55a94cfe7feca66d8bae3477558b89651ad9b3c9249c89aea61c6f9",
+      "tree_root": "discover-project-ideas",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "d35200aebfbfc841f92b5bc7a79653c8ea3353268fc89ff198b3381bb17eea77",
+        "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
+        "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+        "references/discovery-moves.md": "0602bd7dab6b2a37c726ffdf742caee2ce9a4cf78006ae36c1b89f8a26e1a0f6",
+        "references/latent-opportunity-mining-w4b.md": "d943b5ec5076e2ea1a6930a19a464a9e7bdf43d567648485f85ee4a5da1b9d8c"
+      }
+    },
+    {
+      "heading": "Project Discovery — v1.2 relational discovery candidate, 26 November 2026",
+      "tree_sha256": "b0bf9f6b446bedab5a89fddfda250aa72ebef2d64b23d3a6959bfbecce6ecc44",
+      "entry_sha256": "22888a7793803ac832a1975f74a5a87708a765e8a0c166e517d34bb3eae10173",
+      "file_count": "5",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "c351fd00c590fb488fa24f5cff94e4590f1a3e9af35d798e3306a553749915e5",
+      "tree_root": "discover-project-ideas",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "22888a7793803ac832a1975f74a5a87708a765e8a0c166e517d34bb3eae10173",
+        "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
+        "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "references/discovery-moves.md": "0602bd7dab6b2a37c726ffdf742caee2ce9a4cf78006ae36c1b89f8a26e1a0f6",
+        "references/latent-opportunity-mining-w4b.md": "836f968feae2d3780d030d98c0eaa15070a4242eaa76c92575b250993208af3e"
+      }
+    }
+  ],
+  "selected_baseline_map": {
+    "SKILL.md": "5a4162a0fc4ba21c87592b888b231ce06910abfaf51698cc542d209c430a100c",
+    "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
+    "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+    "references/discovery-moves.md": "0602bd7dab6b2a37c726ffdf742caee2ce9a4cf78006ae36c1b89f8a26e1a0f6",
+    "references/latent-opportunity-mining-w4b.md": "836f968feae2d3780d030d98c0eaa15070a4242eaa76c92575b250993208af3e"
+  },
+  "selected_file_map": {
+    "SKILL.md": "5a4162a0fc4ba21c87592b888b231ce06910abfaf51698cc542d209c430a100c",
+    "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
+    "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+    "references/discovery-moves.md": "0602bd7dab6b2a37c726ffdf742caee2ce9a4cf78006ae36c1b89f8a26e1a0f6",
+    "references/latent-opportunity-mining-w4b.md": "836f968feae2d3780d030d98c0eaa15070a4242eaa76c92575b250993208af3e"
+  },
+  "selected_git_tree": "109e89acaa0790c130082bd05fec8b7411ae813d",
+  "package_sha256": "d965dab979466bc97b1e59df1c513b81cc761aaa542ec009073a913523b59a04",
+  "intentional_changes": [],
+  "delta": "Restore exact cumulative v1.3 result-to-use handoff over mounted v1.2 and backup v1.1; preserve all resources and relation-directed discovery.",
+  "tests": {
+    "existing_cgo_methods": 37,
+    "new_weighted_methods": 8,
+    "cross_owner_methods": 8,
+    "total_methods": 53,
+    "exhaustive_weight_family": 81,
+    "fixture_sha256": "745559fc724570031881f04563e598590df9e3b5542ed27bca2e6fd2125d20eb",
+    "notes_sha256": "1bcf346b84f0aa3f8ae8c10b203020a9b1b901e3f144df27e11bea2cdfe8150f",
+    "cgo_log_sha256": "2cd9a85f994fe4223487ee7b7017721be72c1b18a6ff8e770d9660e3442570f6",
+    "composition_log_sha256": "23aba13a6c1b1da3aaa5f476bd119906ca3c77c4ee2df80b2ee020c5f9c719fc",
+    "scope": "Deterministic exact model and source-preservation checks, not measured LLM creativity or physical validity."
+  },
+  "rollback": {
+    "repo": "scoped revert",
+    "source": "Pinned mount/backup/cumulative maps above; raw source retained offline"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "novelty": "UNVERIFIED",
+  "protected_studies": "UNCHANGED"
+}

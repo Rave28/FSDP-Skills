@@ -1,0 +1,150 @@
+{
+  "skill": "research-frontier-selector",
+  "stage": "W03C.5",
+  "version": "1.1",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "KEEP",
+  "base_main": "47e90bf1445d6afd39c475c728fd25c50e78846c",
+  "base_tree": "10bb3fb15508cf2c05d37f73b85bb9556ca8dce1",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/research-frontier-selector/",
+    "backup_file_map": {
+      "SKILL.md": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
+      "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
+      "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+      "references/frontier-contrasts.md": "f7ae8ed079e5cf782e487e066a760b0f1355047f9139d587f29f1ce2879bc196"
+    },
+    "mount_file_map": {
+      "SKILL.md": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
+      "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/frontier-contrasts.md": "f7ae8ed079e5cf782e487e066a760b0f1355047f9139d587f29f1ce2879bc196"
+    },
+    "seed_archive_sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b",
+    "seed_entry_sha256": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; compare pinned WORKFRONT entry",
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/research-frontier-selector/skill.zip",
+    "cumulative_member_sha256": "6b54000eb86f9285b541512fcebe80a837fc273e9ecb7f582413a3f4f584a730",
+    "cumulative_file_map": {
+      "SKILL.md": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
+      "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/frontier-contrasts.md": "f7ae8ed079e5cf782e487e066a760b0f1355047f9139d587f29f1ce2879bc196"
+    },
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_count": 8
+  },
+  "historical_sources": [
+    {
+      "heading": "Research Frontier Selector",
+      "tree_sha256": "2c6ab7983d0261507cf6448a3a8e9c66a11cb7e1ec5aaa5c30e700b0e8e6756f",
+      "entry_sha256": "db871d3c3a2fa9a9275da655ba1ffd42feff22b5008af0f1aa6008a473e8d76a",
+      "file_count": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "067e95f41f724228cad842916d191c6340e940dcafcda291b3ff0a7d3cdcf17a",
+      "tree_root": "research-frontier-selector",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "db871d3c3a2fa9a9275da655ba1ffd42feff22b5008af0f1aa6008a473e8d76a",
+        "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
+        "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "references/frontier-contrasts.md": "5da9a09eaf6e42d8bfde41faf1fb2bd1dc6eb3739771721bd17a23297022f7f7"
+      }
+    },
+    {
+      "heading": "Research Frontier Selector",
+      "tree_sha256": "7a3e608d911440144d228f6610c0dbba73eaf0dd5ed2765393df6c8207f82735",
+      "entry_sha256": "db871d3c3a2fa9a9275da655ba1ffd42feff22b5008af0f1aa6008a473e8d76a",
+      "file_count": "3",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "1581a3000aa3dceee655e30e3deea7792c9fa6c0f7e30219ec91a5dc5d0db824",
+      "tree_root": "research-frontier-selector",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "db871d3c3a2fa9a9275da655ba1ffd42feff22b5008af0f1aa6008a473e8d76a",
+        "agents/openai.yaml": "ec19bb165202641306cc5851974fbc5de457f2c58b272e424ecd4d60f30f2361",
+        "references/frontier-contrasts.md": "5da9a09eaf6e42d8bfde41faf1fb2bd1dc6eb3739771721bd17a23297022f7f7"
+      }
+    },
+    {
+      "heading": "Research Frontier Selector - v1.1 candidate (2026-11-26)",
+      "tree_sha256": "561e6f754f01eb18e84419c441380b11158c62a5cd9f00ff2fbbf673a13bde11",
+      "entry_sha256": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
+      "file_count": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "cf9cabfb4f36bf8d13b97cbe19aa4570a82ffbc9dbcb1f1ce23eadb1e828d530",
+      "tree_root": "research-frontier-selector",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
+        "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
+        "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "references/frontier-contrasts.md": "f7ae8ed079e5cf782e487e066a760b0f1355047f9139d587f29f1ce2879bc196"
+      }
+    },
+    {
+      "heading": "Research Frontier Selector - v1.1 candidate (2026-11-26)",
+      "tree_sha256": "fd90e52e819122365d080581fa1d82c83f9a6932ac91d4df833c2d8acfd866a4",
+      "entry_sha256": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
+      "file_count": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "6b54000eb86f9285b541512fcebe80a837fc273e9ecb7f582413a3f4f584a730",
+      "tree_root": "research-frontier-selector",
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
+        "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/frontier-contrasts.md": "f7ae8ed079e5cf782e487e066a760b0f1355047f9139d587f29f1ce2879bc196"
+      }
+    }
+  ],
+  "selected_baseline_map": {
+    "SKILL.md": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
+    "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/frontier-contrasts.md": "f7ae8ed079e5cf782e487e066a760b0f1355047f9139d587f29f1ce2879bc196"
+  },
+  "selected_file_map": {
+    "SKILL.md": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
+    "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/frontier-contrasts.md": "f7ae8ed079e5cf782e487e066a760b0f1355047f9139d587f29f1ce2879bc196"
+  },
+  "selected_git_tree": "aa95f36e0b7e58a0ebd42f4aa0bf170e6e31d668",
+  "package_sha256": "bb2bac1d1711630c13baf2a9ab8ea1de9588ed4fd0e1ff019a96a77722162085",
+  "intentional_changes": [],
+  "delta": "Exact mount/backup/cumulative match. Retain answer-conditioned downstream consequence comparison, complementary branches and distinction between validity, novelty, scientific and practical value.",
+  "tests": {
+    "existing_cgo_methods": 37,
+    "new_weighted_methods": 8,
+    "cross_owner_methods": 8,
+    "total_methods": 53,
+    "exhaustive_weight_family": 81,
+    "fixture_sha256": "745559fc724570031881f04563e598590df9e3b5542ed27bca2e6fd2125d20eb",
+    "notes_sha256": "1bcf346b84f0aa3f8ae8c10b203020a9b1b901e3f144df27e11bea2cdfe8150f",
+    "cgo_log_sha256": "2cd9a85f994fe4223487ee7b7017721be72c1b18a6ff8e770d9660e3442570f6",
+    "composition_log_sha256": "23aba13a6c1b1da3aaa5f476bd119906ca3c77c4ee2df80b2ee020c5f9c719fc",
+    "scope": "Deterministic exact model and source-preservation checks, not measured LLM creativity or physical validity."
+  },
+  "rollback": {
+    "repo": "scoped revert",
+    "source": "Pinned mount/backup/cumulative maps above; raw source retained offline"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "novelty": "UNVERIFIED",
+  "protected_studies": "UNCHANGED"
+}

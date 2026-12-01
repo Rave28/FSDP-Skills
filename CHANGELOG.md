@@ -172,3 +172,10 @@
 
 - PR #26 merged at `ade728b7c37f815fb69b8ccb16d3bdee39677908` with exact reviewed tree `c429918a9aa7c3b77d34edb69222d9bb0a73b02f`; PR CI 46587048439 and main CI 46587242191 succeeded. Five owner admissions and new cross-owner regressions verified.
 - Close five W05A rows; 47 reconciled, 192 pending, 16 special, denominator 255 unchanged. Record W03C.1 next run card. All Skill bytes and previous checkpoints preserved; no native installation or efficacy claim.
+
+## Reconciliation W03C (2026-12-01)
+
+- Reconcile five generative research owners. Certified Generative Observer v1.6 restores v1.5 conditional normalization and adds a proved finite weighted-path invariant generator, exact helper, two examples and adverse signed/zero-weight cases. Project Discovery v1.3 restores result-to-use handoff. Gap to Innovation v3.6 restores the historical missing-evidence scheduling example, retaining v3.5. Idea Refine v2.2 and Research Frontier Selector v1.1 remain exact KEEP trees.
+- All 70 selected files in five exact validated packages; 32 indexed historical trees and 56 origin records, 29 containing archives verified and three unavailable with all indexed objects recovered. Seed archive absent locally; four pinned seed entry hashes match and Gap has no seed entry. No private corpus or protected studies committed.
+- 53 local deterministic tests passed: 37 prior observer tests, eight new weighted-path tests (81 exact weight combinations in one method), eight composition tests. Analytic proof and original-history witnesses; no model-performance or novelty claim. Preserve all 47 prior owners. See docs/W03C_GENERATIVE_NOTES.md.
+- Exact local/remote trees transferred through private Library file packets and GitHub connector; five workfront rows remain IN_PROGRESS until reviewed PR and main CI are observed. No native installation.

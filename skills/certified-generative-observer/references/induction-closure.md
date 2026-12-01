@@ -1,0 +1,31 @@
+# Exact induction closure for affine polynomial systems
+
+## Contract and representation
+
+Let x be an original state in R^n (or Q^n), let I be a nonempty finite set of specified initial states, and let the allowed operations be total affine maps T_a(x)=A_a x+b_a, every finite word of operations legal. Let P_d be the space of polynomials of total degree <=d, with feature vector phi_d(x) listing every monomial including 1. Its dimension is M=binomial(n+d,d). Affine substitution preserves total degree, so expand each monomial algebraically to obtain M_a satisfying phi(T_a(x))=M_a phi(x) for every x. This identity is the original-semantics bridge. Do not assume an arbitrary matrix on features admits a realization as an original transition.
+
+Let target polynomial equalities be r_j phi(x)=0, with rows r_j. The question is whether these hold for every initial state and every finite legal word. No sampling, distributions or numerical convergence are assumed.
+
+## Backward: synthesize a common strengthening
+
+Start W_0=span{r_j}. Iterate W_(i+1)=W_i+sum_a W_i M_a until equality. It stops after at most M-rank(W_0) strict dimension increases. If W_0=0, it is already closed. An independent basis can be built by queuing original pullbacks only, pruning a row if it is in the current span. Its future pullbacks are combinations of pullbacks of the retained basis, so pruning is sound. Keep each basis row's target origin and chronological word; appending M_a on the right prepends operation a to that word.
+
+The resulting W is precisely span{r_j M_(a_k)...M_(a_1): all words}. Inclusion one way follows by construction, the other by invariance. It is the **smallest linear subspace of P_d** containing the targets and closed under every pullback. This is not a claim of minimum length of arbitrary logical proofs or minimum number of nonlinear generators. Every state satisfying all rows in W continues satisfying them after any allowed operation. Moreover every state whose full future satisfies the goals must annihilate W. Thus
+
+    {x: for every word, every target holds} = {x: W phi(x)=0}.
+
+This is an exact precondition on original x, not an assertion that every vector in ker(W) is an admissible monomial feature vector. In particular, the target family holds for all words from I iff each basis row vanishes on every initial feature phi(x). A failed base of a pullback row yields an actual failing initial state and word for its originating target. For a proof, show the base equalities, express every target as a combination of the basis, and express every basis pullback as a combination of the same basis. These identities prove induction on arbitrary word length, not just tested lengths.
+
+## Forward: discover every bounded-degree equality
+
+Construct V=span{phi(x): x reachable from I}. Start with the initial features and add M_a v for every retained independent vector until the span stops growing. Each retained vector is the feature of a **concrete reached state**, with a seed/word witness; dependent vectors need not be expanded, by linearity. Invariance of the resulting V implies it contains every reachable feature; its basis construction proves the reverse span inclusion. Hence the annihilator V^perp is exactly the vector space of all polynomial identities of degree <=d holding on all reachable original states. A nullspace basis generates that space by linear combinations. This is complete in the declared polynomial space, not a complete algebraic description of reachability or a complete invariant ideal of unbounded degree. The reachable feature span may contain mixtures that no real x realizes, and polynomial zero sets may admit inaccessible states.
+
+Check individual goals by orthogonality to V. If a goal fails, a concrete basis state has a nonzero residual; replay its original maps and verify the target. Since the implementation explores basis states breadth-first, a violation at a shorter depth cannot be hidden solely in discarded dependent vectors, which are combinations of states of no larger depth. The returned counterexample has minimum word length among supplied seeds and maps (ties need not be unique). If all targets hold, W is contained in V^perp. Extend W to a basis of V^perp to obtain linearly independent additional equalities. They may be polynomial multiples, consequences, or redundant on the actual reachable set; **linear independence is not logical novelty**. Select offspring by their actual inferential role and prove their separate bridges.
+
+## Finite proof horizon versus empirical agreement
+
+Each nonempty seed feature has constant component 1, so its initial span dimension is at least one. If an entire breadth layer adds no dimension, the span is closed under all maps; otherwise dimension increases. All words of length <=M-1 suffice to span V. The analogous backward bound holds for nonzero targets. This horizon is a consequence of exact finite-dimensional closure, not a generic guarantee about testing. It depends critically on the affine degree-preservation bridge and all words being legal. For restricted legal words, add exact control-state semantics or use a sound overapproximation for universal claims; an overapproximate violation may be spurious. For nonlinear maps degree may grow indefinitely, so a fixed feature lift cannot be assumed closed. For infinite I require a justified span of all initial features or a separate base proof. A numerical tolerance must not be treated as an exact equality.
+
+## Certificates and use
+
+The helper emits raw independent rows, origin words, exact coefficients expressing targets and pullbacks in W, base residuals, concrete forward basis witnesses and closure coefficients for V. An independent checker may recompute substitution symbolically or evaluate differences on the Cartesian grid {0,...,d}^n: a polynomial of degree <=d in each variable vanishing on this full grid is identically zero by repeated univariate interpolation. The polynomial degree bound must already be established. Compare dimensions by independent rank calculation. An induction certificate proves the original assertions only if the actual transition and initial semantics match the contract. No formal proof assistant was invoked by this helper.

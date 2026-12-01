@@ -1,0 +1,12 @@
+interface:
+  display_name: Gap to Innovation
+  short_description: Turn demonstrated gaps into defensible new designs.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

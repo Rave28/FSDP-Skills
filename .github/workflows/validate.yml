@@ -110,3 +110,7 @@ jobs:
           python3 -B skills/human-writing-craft/scripts/verify_package.py
       - name: W05A cross-owner learning delivery regressions
         run: python3 -B -m unittest discover -s tests -p 'test_w05a_learning_delivery.py' -v
+      - name: W03C generative observer contract regressions
+        run: python3 -B -m unittest discover -s skills/certified-generative-observer/tests -v
+      - name: W03C cross-owner generative composition regressions
+        run: python3 -B -m unittest discover -s tests -p 'test_w03c_generative_composition.py' -v
