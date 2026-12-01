@@ -1,0 +1,187 @@
+{
+  "skill": "obligation-graph-router",
+  "stage": "W02E.3",
+  "version": "1.2",
+  "decision": "RESTORE_ENHANCE",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "base_main": "598e8553aefd5b390a7cc295b5e24c53dba032b3",
+  "base_tree": "d1360e544c7869daae60d48981ebe0338ced2bfb",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_file_map": {
+      "SKILL.md": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+      "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
+      "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+      "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
+    },
+    "mount_file_map": {
+      "SKILL.md": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
+      "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
+    },
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/obligation-graph-router/skill.zip",
+    "cumulative_member_sha256": "3c000eebf642e33888689381afd79acc3d076ae5b539a1bda5b5fa06b42d7c48",
+    "cumulative_file_map": {
+      "SKILL.md": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
+      "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
+    },
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "origin_count": 11,
+    "backup_prefix": "skills/obligation-graph-router/",
+    "seed_entry_sha256": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+    "seed_archive_sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned seed entry matches observed mount",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "crosswalk_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE"
+  },
+  "historical_sources": [
+    {
+      "heading": "Obligation Graph Router",
+      "tree_sha256": "70b28fee3bf27e23530ff3ad99b3f000452392d42babea3c79cf9c0430d43968",
+      "entry_sha256": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "3c000eebf642e33888689381afd79acc3d076ae5b539a1bda5b5fa06b42d7c48",
+      "tree_root": "obligation-graph-router",
+      "file_count": 4,
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+        "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
+      }
+    },
+    {
+      "heading": "Obligation Graph Router",
+      "tree_sha256": "8810e1d7135cc885e52367866e233efc134f8ce3f96d19b05758f5d4ed33aace",
+      "entry_sha256": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "028016944b713b77b95cdaf31fd2cebee9af1f12f4377b5c60abf508e8c62572",
+      "tree_root": "obligation-graph-router",
+      "file_count": 3,
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+        "agents/openai.yaml": "4bad61ec0985029b1f1fb1293af2c6b56f7471111b956664a914cf9277a03e7c",
+        "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
+      }
+    },
+    {
+      "heading": "Obligation Graph Router",
+      "tree_sha256": "a7d221a2559ae712403a75f2da00ec992e2bed6b4a9d7c0fe8d25c3bc06db9df",
+      "entry_sha256": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+      "tree_status": "ENTRYPOINT_ONLY",
+      "archive_sha256": "9106868a6a29819f8bc8520ae293a1c9086ad64cbb5687b31f6773fa410560a8",
+      "tree_root": "FSDP_GP_V7_W4H_DOMAIN_EVIDENCE_RECONCILIATION_20261124/source-review/obligation-graph-router",
+      "file_count": 1,
+      "indexed_files_verified": true,
+      "containing_archive_verified": false,
+      "file_sha256": {
+        "SKILL.md": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de"
+      }
+    },
+    {
+      "heading": "Obligation Graph Router",
+      "tree_sha256": "a8ed6d0cb4bc7ba6f8680ac7782837f93caa43e259418e7062da0f03bfd69f3b",
+      "entry_sha256": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "9106868a6a29819f8bc8520ae293a1c9086ad64cbb5687b31f6773fa410560a8",
+      "tree_root": "FSDP_GP_V7_W4H_DOMAIN_EVIDENCE_RECONCILIATION_20261124/originals/obligation-graph-router",
+      "file_count": 4,
+      "indexed_files_verified": true,
+      "containing_archive_verified": false,
+      "file_sha256": {
+        "SKILL.md": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+        "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
+        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
+      }
+    },
+    {
+      "heading": "Obligation Graph Router \u2014 W4h candidate v1.1 (2026-11-24)",
+      "tree_sha256": "aa8f894113de4f1e5295753813810bfbecdec0e4e4cb57e6ebd04dd3608ba97a",
+      "entry_sha256": "89178e19f60d2802b6fbf3eec4b5d0c20148e7938d15d66ea0f394e8c84ccf32",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "cd7ba0ec879a2313f167dca254cf7e19136a04f3a3d6d75839d24a3744e1d61b",
+      "tree_root": "obligation-graph-router",
+      "file_count": 5,
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "89178e19f60d2802b6fbf3eec4b5d0c20148e7938d15d66ea0f394e8c84ccf32",
+        "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
+        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "references/joint-obligations-w4h.md": "32675ce459a80bec2d31638d9d17ba606c34fc94c8580b6094831c06ffbb98a6",
+        "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
+      }
+    }
+  ],
+  "selected_baseline_map": {
+    "SKILL.md": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
+    "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
+  },
+  "selected_file_map": {
+    "SKILL.md": "48cb46d24836aec39cb626f3029a820977358a4dc62683d091c2f671a009fb32",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
+    "references/joint-obligations-w4h.md": "33cbd4c96ee8d5729a6ef5c16663545fa2480f1fb8de4796d980ff9285344620",
+    "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
+  },
+  "selected_git_tree": "df2370e4c486fa15572ccd802a059c6bc07765d4",
+  "package_sha256": "5b1163f0adf0e6d75c7ce3bcbedbee8404b667ff9ceb9468292640ed23cfe60d",
+  "intentional_changes": [
+    "SKILL.md",
+    "references/joint-obligations-w4h.md"
+  ],
+  "delta": "Restore W4h v1.1 shared-realization clause and reference, preserve original reference prefix and current trigger/icon; add optional finite minimal-conflict characterization for decision-sufficient passive observations. No new generic controller.",
+  "tests": {
+    "existing_ace_methods": 34,
+    "existing_monitor_methods": 11,
+    "composition_methods": 9,
+    "total_methods": 54,
+    "finite_decoder_instances": 18944,
+    "fixture": "tests/test_w02e_effort_composition.py",
+    "fixture_sha256": "4abca0842c9555f575f51e605aa273d7f421392c738d50c35facfee03b3bd960",
+    "notes": "docs/W02E_REASONING_PROGRESSION_NOTES.md",
+    "notes_sha256": "3de8235f3a8de69e90dfb622a3ab35a94c22948abd2d1c7efea1c77d1c3ad408",
+    "logs": {
+      "ACE_TESTS.txt": "28e2d6a7693cfc2ce4e8272adcbd849d48e18aa7eca8e77a0660d91dd80fd124",
+      "MONITOR_TESTS.txt": "4bf9b3a1d0222185a3d98e792faab5bacef2f779531b57460c743472abae8ba5",
+      "COMPOSITION_TESTS.txt": "22778764d2de449251f4732439017966c0d27a39cee85672e22b3dd40f165c50",
+      "RED.txt": "443de95a5aa6e4ca6132656383e095d36b8ef2c7ec07f845d50742d76a1300bf"
+    },
+    "scope": "Batch counts; existing utilities, finite logical contracts and reference closure only; no model trials"
+  },
+  "rollback": {
+    "package_sha256": "46709e9b9a0ce73b7156a3477ffe3b058196edfa4e7dde605e984e42e85652f3",
+    "baseline_file_map": {
+      "SKILL.md": "f92d40261a756c5a0104f0dc524a9c3da1ac0f87541d59811cd7e2f7b9f8c9de",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
+      "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
+    },
+    "repo": "ordinary scoped revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED",
+  "novelty": "UNVERIFIED",
+  "restoration": {
+    "tree_sha256": "aa8f894113de4f1e5295753813810bfbecdec0e4e4cb57e6ebd04dd3608ba97a",
+    "original_reference_sha256": "32675ce459a80bec2d31638d9d17ba606c34fc94c8580b6094831c06ffbb98a6",
+    "reference_original_prefix_preserved": true
+  }
+}

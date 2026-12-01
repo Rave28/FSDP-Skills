@@ -1,0 +1,12 @@
+interface:
+  display_name: Obligation Graph Router
+  short_description: Map AND/OR obligations, alternatives and blockers
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

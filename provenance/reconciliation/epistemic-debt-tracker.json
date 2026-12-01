@@ -1,0 +1,137 @@
+{
+  "skill": "epistemic-debt-tracker",
+  "stage": "W02E.4",
+  "version": "unversioned",
+  "decision": "KEEP",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "base_main": "598e8553aefd5b390a7cc295b5e24c53dba032b3",
+  "base_tree": "d1360e544c7869daae60d48981ebe0338ced2bfb",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_file_map": {
+      "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
+      "agents/openai.yaml": "89297c79ed4c3be55f7394e14e662bdfd8e72b5fef1561da0ae1633501f63fbc",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/routing-cases.md": "d4724502bcadbdfe70ec747ee867b69eab0c4c0889329d74cb8212d0f3d5f85c",
+      "references/unknown-register-contract.md": "794ad8d35590ebc870a57c69c7bb72b1ac0cb322e791229e99a7707cce435d7e"
+    },
+    "mount_file_map": {
+      "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "agents/openai.yaml": "89297c79ed4c3be55f7394e14e662bdfd8e72b5fef1561da0ae1633501f63fbc",
+      "references/routing-cases.md": "d4724502bcadbdfe70ec747ee867b69eab0c4c0889329d74cb8212d0f3d5f85c",
+      "references/unknown-register-contract.md": "794ad8d35590ebc870a57c69c7bb72b1ac0cb322e791229e99a7707cce435d7e"
+    },
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/epistemic-debt-tracker/skill.zip",
+    "cumulative_member_sha256": "7675533eb906b2811129cc931e64b1faae1f908b8ea13d5231f72cbc31427523",
+    "cumulative_file_map": {
+      "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "agents/openai.yaml": "89297c79ed4c3be55f7394e14e662bdfd8e72b5fef1561da0ae1633501f63fbc",
+      "references/routing-cases.md": "d4724502bcadbdfe70ec747ee867b69eab0c4c0889329d74cb8212d0f3d5f85c",
+      "references/unknown-register-contract.md": "794ad8d35590ebc870a57c69c7bb72b1ac0cb322e791229e99a7707cce435d7e"
+    },
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "origin_count": 6,
+    "backup_prefix": "skills/epistemic-debt-tracker/",
+    "seed_entry_sha256": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
+    "seed_archive_sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned seed entry matches observed mount",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "crosswalk_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE"
+  },
+  "historical_sources": [
+    {
+      "heading": "Epistemic Debt Tracker",
+      "tree_sha256": "f4492aca5c5c24241c729468bdcb9e4e8724a56b6e5e0989b7c10b94b98b3f55",
+      "entry_sha256": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "7675533eb906b2811129cc931e64b1faae1f908b8ea13d5231f72cbc31427523",
+      "tree_root": "epistemic-debt-tracker",
+      "file_count": 5,
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
+        "agents/openai.yaml": "89297c79ed4c3be55f7394e14e662bdfd8e72b5fef1561da0ae1633501f63fbc",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/routing-cases.md": "d4724502bcadbdfe70ec747ee867b69eab0c4c0889329d74cb8212d0f3d5f85c",
+        "references/unknown-register-contract.md": "794ad8d35590ebc870a57c69c7bb72b1ac0cb322e791229e99a7707cce435d7e"
+      }
+    },
+    {
+      "heading": "Epistemic Debt Tracker",
+      "tree_sha256": "fb3f49086f9308b4c18d38ad3103d8526be840d913fb1a0e2a664ccf6e10084b",
+      "entry_sha256": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "63fb15a8eb87239dfdbc202f3daf1a5ba3dd5b21126bfbc52cb94d1231e05881",
+      "tree_root": "epistemic-debt-tracker",
+      "file_count": 4,
+      "indexed_files_verified": true,
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
+        "agents/openai.yaml": "fac3860d4741a10c77254574763c587ee5211e4a43621dfdbd01d6fc469ee71c",
+        "references/routing-cases.md": "d4724502bcadbdfe70ec747ee867b69eab0c4c0889329d74cb8212d0f3d5f85c",
+        "references/unknown-register-contract.md": "794ad8d35590ebc870a57c69c7bb72b1ac0cb322e791229e99a7707cce435d7e"
+      }
+    }
+  ],
+  "selected_baseline_map": {
+    "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "agents/openai.yaml": "89297c79ed4c3be55f7394e14e662bdfd8e72b5fef1561da0ae1633501f63fbc",
+    "references/routing-cases.md": "d4724502bcadbdfe70ec747ee867b69eab0c4c0889329d74cb8212d0f3d5f85c",
+    "references/unknown-register-contract.md": "794ad8d35590ebc870a57c69c7bb72b1ac0cb322e791229e99a7707cce435d7e"
+  },
+  "selected_file_map": {
+    "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "agents/openai.yaml": "89297c79ed4c3be55f7394e14e662bdfd8e72b5fef1561da0ae1633501f63fbc",
+    "references/routing-cases.md": "d4724502bcadbdfe70ec747ee867b69eab0c4c0889329d74cb8212d0f3d5f85c",
+    "references/unknown-register-contract.md": "794ad8d35590ebc870a57c69c7bb72b1ac0cb322e791229e99a7707cce435d7e"
+  },
+  "selected_git_tree": "dfb4cddf80c18bb677ef4621f34f68569e11862d",
+  "package_sha256": "ff48b1e897aa4d31ca33d36817bb80b7f1f1bf925a3e35cc857826b4dee0c4d0",
+  "intentional_changes": [],
+  "delta": "Keep exact current tree; distinguish knowledge dependencies from authority, variation and pending execution; uncertainty can be nonblocking for one target but material to another.",
+  "tests": {
+    "existing_ace_methods": 34,
+    "existing_monitor_methods": 11,
+    "composition_methods": 9,
+    "total_methods": 54,
+    "finite_decoder_instances": 18944,
+    "fixture": "tests/test_w02e_effort_composition.py",
+    "fixture_sha256": "4abca0842c9555f575f51e605aa273d7f421392c738d50c35facfee03b3bd960",
+    "notes": "docs/W02E_REASONING_PROGRESSION_NOTES.md",
+    "notes_sha256": "3de8235f3a8de69e90dfb622a3ab35a94c22948abd2d1c7efea1c77d1c3ad408",
+    "logs": {
+      "ACE_TESTS.txt": "28e2d6a7693cfc2ce4e8272adcbd849d48e18aa7eca8e77a0660d91dd80fd124",
+      "MONITOR_TESTS.txt": "4bf9b3a1d0222185a3d98e792faab5bacef2f779531b57460c743472abae8ba5",
+      "COMPOSITION_TESTS.txt": "22778764d2de449251f4732439017966c0d27a39cee85672e22b3dd40f165c50",
+      "RED.txt": "443de95a5aa6e4ca6132656383e095d36b8ef2c7ec07f845d50742d76a1300bf"
+    },
+    "scope": "Batch counts; existing utilities, finite logical contracts and reference closure only; no model trials"
+  },
+  "rollback": {
+    "package_sha256": "e9884a0812036414895213496128550bd0cf1613df907097250eee05a2b9a540",
+    "baseline_file_map": {
+      "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "agents/openai.yaml": "89297c79ed4c3be55f7394e14e662bdfd8e72b5fef1561da0ae1633501f63fbc",
+      "references/routing-cases.md": "d4724502bcadbdfe70ec747ee867b69eab0c4c0889329d74cb8212d0f3d5f85c",
+      "references/unknown-register-contract.md": "794ad8d35590ebc870a57c69c7bb72b1ac0cb322e791229e99a7707cce435d7e"
+    },
+    "repo": "ordinary scoped revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED",
+  "novelty": "UNVERIFIED"
+}
