@@ -39,4 +39,5 @@
 
 - Admit Tool Contract Drift Diff 1.3, Authorization Scope Ledger 1.1, Agent Collaboration Boundary 1.1 and Untrusted Source Boundary 1.1 with exact independent source provenance. Preserve prior admitted trees.
 - Validate protected semantic distinctions, selective authorization support, attempt/effect/result identity, and transitive source-bound data projection. These are separate optional mechanisms, not a mandatory dispatcher or authority engine.
-- Fresh exact-package checks: 251 owner test methods plus 15 cross-owner tests over the six owners. Record W02B.2 merge and main CI 46562242757. Native installation, actual cooperation, security enforcement and model efficacy remain unverified.
+- Fresh exact-package checks: 251 owner test methods plus 17 cross-owner tests over the six owners. Record W02B.2 merge and main CI 46562242757. Native installation, actual cooperation, security enforcement and model efficacy remain unverified.
+- Two additional adversarial integration tests exposed and repaired missing receiving-context identity checks in the synthetic composition fixture. Individual owner packages unchanged.

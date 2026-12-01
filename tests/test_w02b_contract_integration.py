@@ -74,9 +74,13 @@ def scope_packet(revoked=False):
 
 def request(doc=None,reviews=None,scope_data=None):
     doc=data_packet() if doc is None else doc
+    # The receiver, not the source or a matching review, fixes the actual consumer.
+    if doc['consumer']!=data_packet()['consumer']:raise ValueError('wrong source consumer')
     result=source.project(doc,source_reviews(doc) if reviews is None else reviews)
     if not result['parameter_projection_complete']:raise ValueError('source projection held')
-    p=scope.project(scope_data if scope_data is not None else scope_packet())['results'][ACTION]
+    s=scope.project(scope_data if scope_data is not None else scope_packet());p=s['results'][ACTION]
+    expected=dict(account=ACCOUNT,workspace=WORKSPACE,resource=RESOURCE,revision=REVISION,operation=OP)
+    if s['subject']!=ACCOUNT or p['action']!=expected:raise ValueError('wrong scope consumer or action')
     if p['status']!='RECORDED_IN_SCOPE':raise ValueError('scope history held')
     c=contracts()
     if drift.evaluate(c)['status']!='CASES_MATCH':raise ValueError('declared adapter cases held')
@@ -126,6 +130,10 @@ class IntegrationTests(unittest.TestCase):
         d=data_packet();d['fields']['grant']={'record':'title','use':'AUTHORITY'};s=source.project(d,source_reviews(d));self.assertFalse(s['parameter_projection_complete']);self.assertEqual(s['fields']['grant']['status'],'HOLD_SOURCE_NOT_AUTHORITY')
     def test_changed_destination_stale_source_review(self):
         d=data_packet();r=source_reviews(d);d['consumer']['destination']='account-C/other';self.assertRaises(ValueError,request,d,r)
+    def test_fresh_review_for_different_destination_not_same_consumer(self):
+        d=data_packet();d['consumer']['destination']='account-C/other';self.assertTrue(source.project(d,source_reviews(d))['parameter_projection_complete']);self.assertRaises(ValueError,request,d)
+    def test_fresh_scope_review_for_different_resource_not_same_action(self):
+        p=scope_packet();p['actions'][ACTION]['resource']='repo-B/report-B';p['reviews'][ACTION]['context_sha256']=scope.context_sha256(p,ACTION);self.assertEqual(scope.project(p)['results'][ACTION]['status'],'RECORDED_IN_SCOPE');self.assertRaises(ValueError,request,None,None,p)
     def test_changed_source_even_equal_value_changes_joint_approval(self):
         d=data_packet();p=request(d);d['records']['title']['revision']='doc-r2';current=request(d);self.assertEqual(current['args'],p['args']);self.assertEqual(preflight.evaluate(preflight_packet(p,current))['status'],'STALE_PROPOSAL')
     def test_separate_review_of_new_field_does_not_grant_joint_approval(self):
