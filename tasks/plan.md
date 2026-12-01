@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W04A.1 complete; W04A.2 admission candidate
+
+Source-Driven Development v1.4 KEEP_NEWER admitted through PR #34 at `81f01d5b814940f792797eef4245cf958c5b8e0b`; exact reviewed and main tree `8b2c57738db5ac6bf2edcb1c644aa162e869982c`; PR CI 46645399098 and main CI 46645579892 successful. Preserve all 18 selected files, 80 existing tests and six public SQLite integration tests. Local evidence and remote admission remain distinguished in the owner record. W02F remains closed.
+
+Doubt-Driven Development v1.2 candidate restores two exact W4d references and retains the current owner, with eight current non-entrypoint files unchanged and six local receiver/worker premise tests. Its workfront row remains IN_PROGRESS until exact PR/main CI is observed. There are 65 reconciled names, 173 ordinary review-pending and one in progress, 16 special; denominator 255 and schedule 57 unchanged.
+
+## Next exact run card — W04A.2 admission and remaining W04A members
+
+`W04A_02_DOUBT_DRIVEN_DEVELOPMENT_CUMULATIVE_RECONCILIATION`
+
+Complete observed exact-tree admission and closure for W04A.2; then follow scheduled member order: premortem, spec-driven-development, planning-and-task-breakdown. Preserve local source identity, W04A acceptance and direct mechanical-edit nontrigger; do not restart W04A.1 or earlier closed batches. No W03D execution before W04A closure absent a real independent-work decision.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W02F complete
 
 All seven W02F owners are admitted. PR #32 merged at `c819a8a980e485557602afa70b87bbd5e9ff0a14`, exact reviewed tree `369b9e11b3ba84ec92edfbe9347c4682f1c31f01`; PR CI 46621831870 and main CI 46621975825 succeeded. See `provenance/reconciliation/W02F_RESULT.json` and live WORKFRONT. Five exact KEEP/KEEP_NEWER owners preserved. Skill Optimizer v1.2 restores the historical W4f diagnostic reference; Adaptive Semantic Compiler v1.1 restores two original v1.0 references and adds the optional finite shared semantic supplement theorem. 63 selected files, seven validated packages, 71 deterministic tests and 4607 direct finite decoder comparisons. All indexed objects of 34 historical tree records and 66 origin records verified; four records refer to three unavailable containing archives. Reader/mount divergence on three owners remains a surface-specific observation. Native installation, scientific priority, actual receiver behavior and measured model benefit remain distinct.
