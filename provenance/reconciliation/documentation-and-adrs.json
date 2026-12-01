@@ -70,7 +70,24 @@
     ]
   },
   "stage": "W04E.4",
-  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "validation": "Exact package and documentary consumer contract; no executable owner suite; shared revision composition provides supporting model examples, not automated ADR correctness.",
-  "version": "1.1"
+  "version": "1.1",
+  "local_state_before_remote_admission": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 56,
+    "pr_head": "833985bff2a08496fbc195671ce55a1ad71af29b",
+    "pr_ci": 46773576020,
+    "pr_ci_conclusion": "success",
+    "merge": "86be508ba7a892c742340cd56f5183eae6526e14",
+    "reviewed_repository_tree": "b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6",
+    "observed_main_tree": "b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6",
+    "main_ci": 46773751520,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact four selected owner trees; locally executed public synthetic contract tests and actual repository CI. No native installation, actual UI behavior, external effects, or measured model uplift."
+  },
+  "admission_scope": "Exact source-bound selected owner tree; newer exact indexed source matches reader and backup entrypoint; four parent-origin records remain unresolved. No native activation or causal model claim.",
+  "next": "Reopen only on a material new source, observed consumer/functional defect, or unsupported claim. Preserve historical identities.",
+  "local_cli_examples_executed": 0
 }

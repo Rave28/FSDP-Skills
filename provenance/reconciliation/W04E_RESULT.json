@@ -1,0 +1,185 @@
+{
+  "batch": "W04E",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "scope_record": "provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json",
+  "baseline_members": 4,
+  "active_members": 4,
+  "excluded_members": [],
+  "active_completed": 4,
+  "base_before_admission": "c07c701f05c57b2b395fffebccfb3545a820807b",
+  "observed_admission": {
+    "pr": 56,
+    "pr_head": "833985bff2a08496fbc195671ce55a1ad71af29b",
+    "pr_ci": 46773576020,
+    "pr_ci_conclusion": "success",
+    "merge": "86be508ba7a892c742340cd56f5183eae6526e14",
+    "reviewed_repository_tree": "b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6",
+    "observed_main_tree": "b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6",
+    "main_ci": 46773751520,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact four selected owner trees; locally executed public synthetic contract tests and actual repository CI. No native installation, actual UI behavior, external effects, or measured model uplift."
+  },
+  "owners": [
+    {
+      "name": "data-quality-and-integration",
+      "stage": "W04E.1",
+      "version": "1.2-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "1f74dc0d197a8bfe3fbdf16697fef60f367cc6ff",
+      "selected_files": 13,
+      "package_sha256": "a59d3c8aaef9e2142b90945bbaefedc91fdfbfdccc32b3ba5531c602fa569ef9",
+      "evidence_ref": "provenance/reconciliation/data-quality-and-integration.json",
+      "historical_tree_count": 2,
+      "local_test_methods": 51,
+      "local_cli_examples_executed": 2,
+      "admission": {
+        "pr": 56,
+        "pr_head": "833985bff2a08496fbc195671ce55a1ad71af29b",
+        "pr_ci": 46773576020,
+        "pr_ci_conclusion": "success",
+        "merge": "86be508ba7a892c742340cd56f5183eae6526e14",
+        "reviewed_repository_tree": "b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6",
+        "observed_main_tree": "b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6",
+        "main_ci": 46773751520,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Exact four selected owner trees; locally executed public synthetic contract tests and actual repository CI. No native installation, actual UI behavior, external effects, or measured model uplift."
+      }
+    },
+    {
+      "name": "human-factors-and-usability-engineering",
+      "stage": "W04E.2",
+      "version": "1.2",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "f68c55a847e2e752eecb92e92e90e1ce5b814d91",
+      "selected_files": 20,
+      "package_sha256": "6689cfbe9ef799628c70b44afe88183a79016263798eafbf0020dd409ce16b1e",
+      "evidence_ref": "provenance/reconciliation/human-factors-and-usability-engineering.json",
+      "historical_tree_count": 3,
+      "local_test_methods": 11,
+      "local_cli_examples_executed": 6,
+      "admission": {
+        "pr": 56,
+        "pr_head": "833985bff2a08496fbc195671ce55a1ad71af29b",
+        "pr_ci": 46773576020,
+        "pr_ci_conclusion": "success",
+        "merge": "86be508ba7a892c742340cd56f5183eae6526e14",
+        "reviewed_repository_tree": "b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6",
+        "observed_main_tree": "b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6",
+        "main_ci": 46773751520,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Exact four selected owner trees; locally executed public synthetic contract tests and actual repository CI. No native installation, actual UI behavior, external effects, or measured model uplift."
+      }
+    },
+    {
+      "name": "recurring-workflow-design",
+      "stage": "W04E.3",
+      "version": "1.2-local",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "84d6754c06b575b407e000dd0139309a38f51ba5",
+      "selected_files": 14,
+      "package_sha256": "ae77deace8e25f531041e6c2633fe9bad5dca968fa95d9db3f7b65e2aa127265",
+      "evidence_ref": "provenance/reconciliation/recurring-workflow-design.json",
+      "historical_tree_count": 2,
+      "local_test_methods": 63,
+      "local_cli_examples_executed": 2,
+      "admission": {
+        "pr": 56,
+        "pr_head": "833985bff2a08496fbc195671ce55a1ad71af29b",
+        "pr_ci": 46773576020,
+        "pr_ci_conclusion": "success",
+        "merge": "86be508ba7a892c742340cd56f5183eae6526e14",
+        "reviewed_repository_tree": "b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6",
+        "observed_main_tree": "b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6",
+        "main_ci": 46773751520,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Exact four selected owner trees; locally executed public synthetic contract tests and actual repository CI. No native installation, actual UI behavior, external effects, or measured model uplift."
+      }
+    },
+    {
+      "name": "documentation-and-adrs",
+      "stage": "W04E.4",
+      "version": "1.1",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "d72d915db6ae8e32d4a06e20e4e7cf40d0e3d676",
+      "selected_files": 5,
+      "package_sha256": "68e856ea90915f316459ba9474220901e26ed4559e421af709b17f6470cc268d",
+      "evidence_ref": "provenance/reconciliation/documentation-and-adrs.json",
+      "historical_tree_count": 2,
+      "local_test_methods": 0,
+      "local_cli_examples_executed": 0,
+      "admission": {
+        "pr": 56,
+        "pr_head": "833985bff2a08496fbc195671ce55a1ad71af29b",
+        "pr_ci": 46773576020,
+        "pr_ci_conclusion": "success",
+        "merge": "86be508ba7a892c742340cd56f5183eae6526e14",
+        "reviewed_repository_tree": "b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6",
+        "observed_main_tree": "b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6",
+        "main_ci": 46773751520,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Exact four selected owner trees; locally executed public synthetic contract tests and actual repository CI. No native installation, actual UI behavior, external effects, or measured model uplift."
+      }
+    }
+  ],
+  "source_evidence": {
+    "indexed_maps": 9,
+    "historical_file_occurrences": 103,
+    "origin_records": 20,
+    "exact_original_owner_containers": 16,
+    "unresolved_parent_origin_records": 4,
+    "selected_files": 52,
+    "local_evidence_ref": "provenance/reconciliation/W04E_LOCAL_EVIDENCE.json",
+    "unresolved": [
+      "Exact Data Quality backup entrypoint",
+      "Four Documentation and ADRs parent-origin records",
+      "Full original backup and seed containers"
+    ],
+    "source_surface_limits": "Reader and mount can expose different sources; not native installation evidence."
+  },
+  "local_evidence": {
+    "selected_files": 52,
+    "validated_packages": 4,
+    "owner_test_methods": 125,
+    "shared_test_methods": 5,
+    "total_distinct_methods": 130,
+    "original_cli_examples_executed": 10,
+    "composition_test_git_blob": "45aa1f42bee9eadb610610da7469c4ab4601d92e",
+    "shared_suite": "tests/w04e",
+    "notes": "docs/W04E_REVISION_COMPOSITION.md",
+    "scope": "Local synthetic checks only; no real service or agent trials."
+  },
+  "acceptance": {
+    "joint_receipt_or_stale_selection": "Revision-specific receipt and equal-value correction; explicit audit population; visible-value action collision; selective record revision and permission guard.",
+    "uncertain_effect_recovery": "Uncertain old effect reconciles, dependent close waits, independent draft remains available; captured old local result cannot publish as current.",
+    "revision_bound_decision_documentation": "W04E-SYNTH-01 in docs/W04E_REVISION_COMPOSITION.md; hypothetical authority and implementation scope kept separate.",
+    "preservation": "Four exact owner trees, 99 previously admitted owner trees unchanged; no new runtime dependencies."
+  },
+  "limits": [
+    "Exact Data Quality backup entry remains unavailable; complete original backup and seed containers not rebound. Four Documentation origin records lack parent-container identities. Exact indexed member trees are independently sufficient for the selected candidates.",
+    "Actual Data Quality mount now has 13 files matching candidate except icon.svg; reader remains v1.1. Treat the newer local candidate, reader and mount as separate source surfaces; no installation inferred.",
+    "Local suites test declared synthetic contracts, not actual UI behavior, backend atomicity, distributed exactly-once delivery, or model performance. No live effects, protected replay, or native installation.",
+    "Container DNS cannot resolve github.com; full repository checkout and full repository regressions locally unavailable. Exact candidate tree checked using actual GitHub CI before closure."
+  ],
+  "workfront_after_closure": {
+    "active_reconciled": 102,
+    "ordinary_pending": 89,
+    "special": 16,
+    "excluded": 48,
+    "in_progress": 0,
+    "blocked": 0
+  },
+  "effective_scope": {
+    "original_names": 255,
+    "original_batches": 57,
+    "active_names": 207,
+    "active_batches": 48,
+    "active_batches_closed": 21
+  },
+  "next": "W04C_01_SECURITY_AND_HARDENING_CUMULATIVE_RECONCILIATION"
+}
