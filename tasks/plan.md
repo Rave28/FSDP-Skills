@@ -1,0 +1,51 @@
+# RM1 implementation plan and next run card
+
+This is a planning-only change. The owner requested a dynamic schedule before the next reconciliation step. It does not execute W02A, change Skill instructions or resources, install Skills, run protected studies or change external project repositories.
+
+## Baseline and governing artifacts
+
+Use current main, then `provenance/reconciliation/WORKFRONT.csv` and `BATCH_SCHEDULE.json`. The latter specifies 57 scheduling windows, 255 distinct names, batch-specific focus/acceptance and explicit modes. `docs/RECONCILIATION_ROADMAP.md` defines replan, admission and closure rules; `tasks/todo.md` is a readable snapshot, not independent authority. W01 is observed merged on 45e4602943b6a48f030e0d1277573aacae212775, exact tree f9ba2f003b196a312da76708ab050fdcadf1b011, CI runs 46548346889 and 46548445295 successful. Refresh actual head on next turn; do not assume native installs.
+
+## Execution units
+
+Each task is one owner or a genuinely coupled operation. A batch may span several focused sessions; it is not a mandatory number of hours, commits or agents. Run independent source review in parallel only if available; serialize integration of shared catalog/workfront. Do not wait on held sources when an independent task is ready. Checkpoint at each verified owner merge and at meaningful batch transitions, not after an arbitrary count of audits.
+
+## W02A_CONTEXT_GOAL_AND_EXECUTION_RECONCILIATION
+
+**Inputs to bind (actual archives locally available at RM1):**
+
+- `INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip`, exact member paths and entry SHA-256 in WORKFRONT; preserve as owner-supplied observed baseline.
+- `SKILL_DEVELOPMENT_SOURCES_2026-12-01 (1).zip`, `03_RECOVERED_HISTORY/DEVELOPMENT_HISTORY_EN.md`, `04_INDEXES/CURRENT_241_SKILL_SOURCE_CROSSWALK.csv`, and relevant evidence/state documents. History notes are derived; source registers include denied/unopened entries.
+- `FSDP_SKILLS_REPOSITORY_SEED_20261201.zip`, `FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip`, `FSDP_FUNCTIONAL_RECOVERY_UPDATE_20261201.zip`, `FSDP_SKILL_ENRICHMENT_V1_4a_20261130.zip`, `FSDP_BALANCED_LIBRARY_R3_COMPLETE_LOCAL_20261130.zip` as candidate resource closures, not automatic authority. Inspect relevant members rather than rerunning full archive audits.
+- `SKILL_DEVELOPMENT_SOURCE_VAULT_20261201.zip` / `SKILL_DEVELOPMENT_SOURCE_INDEX_20261201.zip`, `SKILL_VERSIONS.csv`, `SKILL_VERSION_ORIGINS.csv`, `CURATED_DEVELOPMENT_TRAILS.csv`; select per-owner source trees and exact evidence. Do not commit raw historical conversation data or protected fixtures.
+- Current GitHub W01 Context Continuity 1.6, Feedback to Method Memory 1.4, Source Mining and Transfer 3.12, SkillCoach 1.3. Current mount and actual Skill reader checked separately where they change preservation/routing.
+
+| Task | Owner | Candidate-tree leads at RM1 | Focus and acceptance | A discriminating check |
+|---|---|---:|---|---|
+| W02A.1 | context-engineering | 16 | Retain evolving context and lineage, consumer-specific dependency binding, selective exploration views and changed premise handling; reconcile actual source revisions. | Fork/changed-goal example retains relevant old facts without inheriting later sibling writes; simple task avoids unnecessary context ceremony. |
+| W02A.2 | conversation-context-recovery | 6 | Preserve actual branch recovery, partial-history gaps, scoped original retrieval and full-slot replacement semantics; consume W01 source retrieval correctly. | Missing inherited write remains unresolved until a valid later replacement; retain independently supported immutable results. |
+| W02A.3 | long-horizon-executor | 16 | Preserve workfront/trajectory, conditional reuse, goal-bound consumer checks and partial progress on blocked branches. | A stale result cannot discharge a changed requirement; an independent ready task still proceeds; no fabricated background work. |
+| W02A.4 | goal-continuation-sentinel | 6 | Restore governing goal, detour purpose/exit/return, and conditional next-action comparison. | Compare a meaningful main-roadmap alternative with useful continuation; no forced branch rotation or repeated control on routine work. |
+| W02A.5 | skill-library-governor | 8 | Reconcile cumulative functional closure and independent revision preservation without mandatory supervisor or newest-wins; respect authoring/installation authority. | Same-name independent improvements survive; actual newer function not overwritten; special holds and nontriggers preserved. |
+
+These 52 tree leads are not 52 distinct successful releases; inspect the actual indexed candidates and material missing resources. The named focus is a recovery target, not a claim that the incumbent lacks every item. KEEP if the actual complete owner already subsumes the useful function. Do not modify W01 or another owner unless a concrete dependency conflict is established.
+
+### Per-owner deliverable and verification
+
+- A complete, source-bound selected tree or explicit KEEP/HOLD/REFERENCE decision; a material operation-level comparison that addresses actual retained and missing functions, not line count alone.
+- If improved, a concise functional delta with exact affected resources, a useful example, adverse boundary and locally checked regression(s); preserve other valid resources and rollback source identity. Full source and behavior checks as applicable. No frozen studies or unrelated code execution.
+- A per-owner provenance record, relevant catalog/WORKFRONT/changelog updates, reviewed branch/PR and exact remote tree/CI before marking merged. Native installation remains separate.
+
+After enough owners are selected, check an actual shared context-to-execution handoff: admitted source identity and branch context -> relevant constraints/goal -> valid task decision -> evidence-bound completion/blocked alternative. Retain an intentionally simple direct task as nontrigger. No new generic controller if existing owners suffice. If a required source cannot be reached, record a precise blocker and move to another owner or W02B/W03A where independent. W02A.5 is a governor review, not self-authorization to install itself.
+
+## Later phases
+
+Follow the explicit per-batch acceptance and mode in BATCH_SCHEDULE. Prefer the current default order but permit a source-backed change under the roadmap rules. W08 is a bounded baseline coverage/functional synthesis, not a mandatory new test campaign. If all requested source review is complete, report exact remaining holds and native adoption without inventing a new administrative lane.
+
+## Risks and mitigations
+
+- Same label, different bytes: compare operations and complete resource closure; preserve variants and selective rollback.
+- Private/frozen source leakage: keep original source archives outside GitHub, safe per-owner provenance only.
+- False completion from green CI: require actual changed operation and correct scope; separate native read/invocation and causal benefit.
+- Global stall from one missing source: use exact blocker and re-entry trigger, continue independent tasks; don't weaken gates.
+- Plan becomes an end in itself: next turn starts the useful W02A owner comparison, not another full roadmap audit unless a material source/event changes it.

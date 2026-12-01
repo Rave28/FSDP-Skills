@@ -14,3 +14,5 @@ The current checked-out revision and user-authorized task control implementation
 Keep progress substantive. Fix actual missing functions and stop repeating audits without new evidence. Continue independent useful work when a dependency is blocked. Preserve a short source-linked status for consequential incomplete work.
 
 For initial library population follow `docs/RECONCILIATION_ROADMAP.md`, not wholesale seed import. Admit only individually reconciled owners or genuinely coupled clusters. Use the supplied backup as observed baseline and preserve all source-linked improvements; source archive presence is not semantic admission.
+
+For scheduling use `provenance/reconciliation/WORKFRONT.csv` as live per-name disposition and `BATCH_SCHEDULE.json` for the batch contract. `tasks/plan.md` gives the next exact run card; `tasks/todo.md` is a baseline view, not a separate authority. Default ranks are advisory, holds cannot authorize execution, and an observed owner-specific blocker must not stop independent useful work. Update only affected rows/dependencies on a material change. Never equate 255 names with 255 required installations.
