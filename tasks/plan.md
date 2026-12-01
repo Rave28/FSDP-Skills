@@ -1,5 +1,21 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W03E admission candidate
+
+W03D closure PR #43 merged at `6cbd3db5c4a7370e5045502dbfdf342a41cb201f`; exact-tree final main CI 46708452168 succeeded. Owner scope amendment remains binding: 207 active names, 48 effective batches, 48 excluded names, nine excluded entire batches. No excluded project Skill development or adoption.
+
+W03E rank 15: four coupled comparison/research governance owners locally reconciled from the exact supplied pinned source vault. All 24 indexed historical trees and 218 file occurrences matched; 46 origins, 21 matching original containers, one alternate exact owner package whose original containing archive remains unverified. Full pinned backup/seed containers unavailable, pinned entries recovered. Reader/mount differences recorded. Select fsdp-skill-evaluation 3.5 ENHANCE (25 files), fsdp-causal-discovery 2.2-local KEEP_NEWER (10), experiment-comparison-contract 1.1 ENHANCE (4), dry-lab-breakthrough-and-cfo-auditor 3.1 RESTORE_NEWER (14). Four exact packages; 53 files. Add sharp conditional full planned-cohort binary score bounds, preserve prior regrader statuses, add prospective denominator/estimand distinction and restore two Dry-Lab resources without finance gates for pure science. 18 evaluation methods (10 existing, eight new; all 81 two-pair patterns checked), 13 existing arithmetic methods, five shared public synthetic contrasts. 36 total local methods, not model trials. No protected replay or native installation. See docs/W03E_COMPARISON_NOTES.md and per-owner source records.
+
+71 active reconciled, 116 ordinary pending, four IN_PROGRESS, 16 special; 48 excluded. Original 255/57 unchanged. W03E closure awaits exact PR/main CI and a receipt-only update.
+
+## Next exact run card — W03E exact-tree admission and closure
+
+`W03E_01_04_EXACT_TREE_ADMISSION_AND_BATCH_CLOSURE`
+
+Observe PR/main CI for all four selected owners, verify catalog and workfront scope, record W03E closure and set W05E.1 as next without starting it here. No protected experiments, excluded-owner work, installation, or causal uplift claim.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W03D complete within corrected owner scope
 
 Owner excludes RaSeen/AEGIS (active and legacy), FET, WTD, 3LM, SERAG and REFLEX. See `provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json`; 48 exact names, nine whole batches excluded, W03D and W06D1 reduced. Preserve original 255 rows and 57 batches; current effective denominator 207 names, 48 batches. WTD/SERAG associations conservative. No further excluded project work, no deletion or installation.

@@ -131,3 +131,7 @@ jobs:
       # Prior guard regression receipts preserved; excluded SERAG has no active dedicated suite.
       - name: W03D independent scientific advisor ledger regressions
         run: python3 -B -m unittest discover -s skills/independent-scientific-advisor-reviewer/tests -v
+      - name: W03E exact local comparison regressions
+        run: python3 -B -m unittest discover -s skills/fsdp-skill-evaluation/tests -v
+      - name: W03E historical commercial arithmetic contract regressions
+        run: python3 -B skills/dry-lab-breakthrough-and-cfo-auditor/scripts/test_audit_tools.py

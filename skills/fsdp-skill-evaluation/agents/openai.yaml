@@ -1,0 +1,14 @@
+interface:
+  display_name: FSDP Skill Evaluation
+  short_description: Assess meaningful skill changes and proportional evidence
+  default_prompt: Use $fsdp-skill-evaluation to evaluate this proposed skill improvement
+    using evidence appropriate to the claim.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

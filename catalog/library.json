@@ -675,6 +675,30 @@
     },
     {
       "files": {
+        "SKILL.md": "3b9c0e40bc275e21d2b56e88c02fe854e35e7bd535b3f95ce114bea7ed79a4bb",
+        "agents/openai.yaml": "cb3834a38e5db4e34d1a524c9dd6c3fd47c9a01315ca89d7f21f70537a838d71",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/acceptance-cases.md": "da7e41d0514a7298abef731ef064c2f650357d0b59ae627a2b03a6fe59f5d9ca",
+        "references/agent-commercial-validation.md": "a6a66bd817a9fc409c52bd97e640ba95576a03d1d55f95768bcd319605e02b47",
+        "references/application-and-evidence-w4c.md": "83d1ef8b42eedbdfbebd07f9184d2925080d3b87d84fa0ba413a314e9033a7b5",
+        "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
+        "references/finance-input-example.json": "0d221e80632a736539b92c713448a9f9f58bedee13ab7c87df0800ecde091b7d",
+        "references/finance-model.md": "eea51351219a6fff4753e39d23d6ee6b64fd10f59b389cc6b187151dde239a66",
+        "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "scripts/compare_metrics.py": "1f19f0c253ce949a87b33a82c2bdb894e3a134b78f89b40ad5e9afd234ef1951",
+        "scripts/finance_engine.py": "d81afc1d1501b47adc42d270101971492151b8d9dc03b4530f24a4659a64e538",
+        "scripts/test_audit_tools.py": "b1dac5478bd37c7c835e9e8fc8a61797dcfbd1ed39d0a1a997e485a308370bd2"
+      },
+      "last_change_note": "Restore exact v3.1 tree matching pinned backup entry, including two omitted W4c references. Preserve arithmetic scripts and older resources; historical financial thresholds apply only to adopted investment contract, not scientific ranking.",
+      "name": "dry-lab-breakthrough-and-cfo-auditor",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/dry-lab-breakthrough-and-cfo-auditor.json",
+      "status": "ADMITTED",
+      "version": "3.1"
+    },
+    {
+      "files": {
         "SKILL.md": "75d670006373a5c362aa8a490b268f330b6c9738a66bd77daf588664fa753a3d",
         "agents/openai.yaml": "62e2301b5498ac70df4a1d994ced50e0821e09fec24c58009f9c0f087a7b28b5",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -753,6 +777,20 @@
     },
     {
       "files": {
+        "SKILL.md": "62f6b517e5df6c693eef08c28c7436a89b5e17c5fd950d49990daace684f5322",
+        "agents/openai.yaml": "67742b4e31986bc9575c62e02688c8f959338adcaccac640c03b6075f9727861",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/comparison-fields.md": "b1090679e2a3c419083b97f71c09020b236893460cfae38e1306ead1c0b995d5"
+      },
+      "last_change_note": "Preserve evaluator frame and information schedule guidance from candidate 004. Add prospective planned denominator, missing outcome interval, and complete-case versus fixed-cohort estimand distinction.",
+      "name": "experiment-comparison-contract",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/experiment-comparison-contract.json",
+      "status": "ADMITTED",
+      "version": "1.1"
+    },
+    {
+      "files": {
         "SKILL.md": "d57caf22a5ad14e5c62474645a5dac25498982b2963c1a6e90e4820aede1119e",
         "agents/openai.yaml": "ee6389ee63c8e974d4abf1a249cd8ceea765b53c5cb9d9f7998044ff7a92e632",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -825,6 +863,26 @@
       "source": "provenance/reconciliation/frontier-scientific-discovery-protocol.json",
       "status": "ADMITTED",
       "version": "3.2"
+    },
+    {
+      "files": {
+        "SKILL.md": "281420684175193e4428e0015a7fb10aec5f929c8dddb686c1e70e1cb259accc",
+        "agents/openai.yaml": "0658c49cbce89849db4e65b3dc85d71bfe74087e7e9742dd5546d54784fee7c8",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/adversarial-review.md": "327c360fc6efbc50ed7b84b3c6ff8e79268525b8b6e569b487fc8f94f89d80a3",
+        "references/checker-audit-card.md": "05e9e317d081f884f92cd9c8ae049086041d065df1e8c0e7056b90460ad4f6b9",
+        "references/m1-contract.md": "7d43ff6b99c878f54098d678045baa5547ce969dee2a5cfe3ce9676939fbf73a",
+        "references/mechanism-divergence.md": "2c17249dc6734327a1bec8ad5f8c66355da82ea86aed1e787d68e77a125bc92a",
+        "references/project-authority.md": "dece4c4865756b77afd6ff4890ccdf85c7866f3113bbf621d16002985b8344aa",
+        "references/result-first-causal-addendum-v12.md": "f6ee6f94f60f29cea4f50f92033b56c25c10c0ac5c50f2953b938ebd0d439eb5",
+        "references/scoped-study-history.md": "26d1216bb5d3640f67d3b13a260eedbf08d846bf37187dd1e423793c956edebe"
+      },
+      "last_change_note": "Keep exact newer 2.2-local tree, preserving scoped historical checker contracts and matched opportunities. No frozen study replay or forced external review.",
+      "name": "fsdp-causal-discovery",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/fsdp-causal-discovery.json",
+      "status": "ADMITTED",
+      "version": "2.2-local"
     },
     {
       "files": {
@@ -952,6 +1010,41 @@
       "source": "provenance/reconciliation/fsdp-observability-design.json",
       "status": "ADMITTED",
       "version": "2.14"
+    },
+    {
+      "files": {
+        "SKILL.md": "a6b073a1f3762bfc2681a62f88be482efe6b835bc775f0a2f20ca65813bc4400",
+        "agents/openai.yaml": "e2bb917d097955f3f654477165c10f67e65e6d39f1e5d6e34bc8874c74ebd9f0",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/ev03-development-contract.json": "2caf69b74a7e0e539e68a0d3bc049337b7bbd18336c92dde409f022a39a2594e",
+        "examples/ev03-development-pin.txt": "f5f7967654c8e28e3066527e6a85cebf204f8105ddca5c2f2f288915e772b174",
+        "examples/ev03-development-rows.json": "c5a42f9949d760d9b401210d45673efa415a9212febdd261e4a6a967a8039fbf",
+        "references/causal-effect-and-nontrigger-v12.md": "1d673a5844aef3eb609f62e9049eb618b28531e74831fa34952a62891e794f46",
+        "references/combined-lab-protocol.md": "646a57507d4d613c67c33743a2ab8ea88e9134b3e3070b9f71c2c6c27eb2cf9d",
+        "references/cumulative-discovery-evaluation.md": "8206f6604254c23d3b508067e84b19e8f302ed37b1776793573f3504fbc18575",
+        "references/decision-preservation-guard-v15.md": "033e818f1d0e1d8dc7e7b89a1aacc180c062a95e3b0682612e34f07db16dcbef",
+        "references/eval-plan.md": "da207e9f043905949c3dd1e37ce685f8525f349dade7ad72919810656387a4f1",
+        "references/evaluation-cases.md": "63e5a0137e821b9d8c7dcd21f136f465dc3001004b32ec693d681284424cb040",
+        "references/evaluation-design-w4a.md": "7a457d4206a55a68b421321a766ae66625ddcedac6e5fbcf0390ce9e36ee3ad8",
+        "references/forward-checks-20261115.md": "ee9b0bf3e51af808bfd1a83bf30eb511077707079f219c5e5951c06ac079cece",
+        "references/interrupted-agent-pilot-v14.md": "8829f505fa8cd4f7970179c9878c7397b52ada7b644ccc8cc496cc5e144223f2",
+        "references/legacy-v3-candidates.md": "1d6c88c9f5027f67ffb0cc72a543f6781fe019675ad4700ea344d10fb6909240",
+        "references/planned-cohort-bounds.md": "cd9fb927c5e01ae407d8d921c5c1c69ccb61700961629f44df9d18eb409bb53f",
+        "references/prompt-scaffolding-study-v22.md": "f6a05143ea9ba896044d821b9175b73d773d9499d5595001fb9b786d21b5c3a3",
+        "references/raw-receipt-regrading.md": "040a76aa6d12303b00cc49484196a63c1508de5e8732e83bc719c87e75ec439c",
+        "references/scoped-promotion-and-regression-v21.md": "0b85ef233551590d411ccc4b8b922fa7a65efc467e6b38a7129873e96aa65f88",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "references/upgrade-regression-v13.md": "9efb12c7927ba4b3b684c0b8e69330a374ff68dc2ac1720fb99b922d2e532ed7",
+        "scripts/regrade_local_pairs.py": "6e7d4039261ec25f19e7d2a82c34f4d8f12e962b9285d09bf3c6ce5d3b2458a5",
+        "tests/test_planned_contrast_bounds.py": "10138a01473dc2b83ee0b51e9cc655d17ea8566f1ae2dd833b376138ee028961",
+        "tests/test_regrade_local_pairs.py": "ad591ddf959e633d4619ac421a103a5d74577ce29afa9f6baf8f70ce76bf0339"
+      },
+      "last_change_note": "Preserve cumulative v3.4 and all earlier resource bytes except entrypoint and additive regrader change. Add optional exact full planned cohort bounds, unknown-arm counts and possible unresolved protected losses, with eight public synthetic tests. Existing statuses, raw receipt checks and ten original tests preserved.",
+      "name": "fsdp-skill-evaluation",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/fsdp-skill-evaluation.json",
+      "status": "ADMITTED",
+      "version": "3.5"
     },
     {
       "files": {

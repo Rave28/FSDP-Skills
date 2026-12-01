@@ -1,0 +1,262 @@
+{
+  "admission_scope": "All indexed owner tree contents matched; preserve history and all admitted prior owners; original containing archive and native identity limitations remain. No excluded-owner activity, no protected replay or new model trial.",
+  "decision": "ENHANCE",
+  "functional_delta": "Preserve evaluator frame and information schedule guidance from candidate 004. Add prospective planned denominator, missing outcome interval, and complete-case versus fixed-cohort estimand distinction.",
+  "historical_file_dispositions": {
+    "26a90eba9aac07848070c8b83333376d223036ec866309543ee84a56546e7444": {
+      "SKILL.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "references/comparison-fields.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION"
+    },
+    "8fe046a38bfd402164d4337ce140352568ced340cf00011b096a17df78541d9b": {
+      "SKILL.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "agents/openai.yaml": "EXACT_RETAINED",
+      "assets/icon.svg": "EXACT_RETAINED",
+      "references/comparison-fields.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION"
+    },
+    "96f68eab14087eae584c4b757914a3d22e3aaa6928c64cc664804b59700cf229": {
+      "SKILL.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "agents/openai.yaml": "EXACT_RETAINED",
+      "assets/icon.svg": "EXACT_RETAINED",
+      "references/comparison-fields.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION"
+    },
+    "c8cb3c76564ce743abd0a645829121de52f536bcdcaaecb8b37581dccedba2a8": {
+      "SKILL.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "agents/openai.yaml": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION",
+      "references/comparison-fields.md": "SUPERSEDED_WITH_REVIEWED_FUNCTION_PRESERVATION"
+    }
+  },
+  "next": "Observe exact PR and main CI and record W03E closure.",
+  "package_sha256": "09a4fb7de8fe786b0189da3d58479477dd3ed21174c2b78d04965fb6147b7153",
+  "rollback": "Restore exact pre-admission catalog/workfront and selected owner base by reviewed branch/PR if a concrete regression is demonstrated; preserve evidence and historical receipts.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "62f6b517e5df6c693eef08c28c7436a89b5e17c5fd950d49990daace684f5322",
+    "agents/openai.yaml": "67742b4e31986bc9575c62e02688c8f959338adcaccac640c03b6075f9727861",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/comparison-fields.md": "b1090679e2a3c419083b97f71c09020b236893460cfae38e1306ead1c0b995d5"
+  },
+  "selected_git_tree": "ca7bb507d5d3315c24f44095de47f346f697d1f9",
+  "skill": "experiment-comparison-contract",
+  "source_binding": {
+    "alternate_exact_owner_packages": 0,
+    "backup_seed_entries_found_in_exact_indexed_trees": true,
+    "full_backup_and_seed_container_verified": false,
+    "historical_file_occurrences": 13,
+    "historical_tree_count": 4,
+    "historical_trees": [
+      {
+        "archive_sha256": "cc388133b37993c93ddd1aa7fde7441647a893af0f4d774afa4b3e0af2299b1e",
+        "content_exact": true,
+        "entry_sha256": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+        "exact_original_package": "",
+        "expected_members": "2",
+        "file_count": "2",
+        "file_sha256": {
+          "SKILL.md": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+          "references/comparison-fields.md": "a0f6e38c7321c257a26c6809380563b134e5c407bf979f7c7ef2453c1f9d0160"
+        },
+        "heading": "Experiment Comparison Contract",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/NATIVE_MOUNT_VARIANTS/experiment-comparison-contract/",
+        "skill": "experiment-comparison-contract",
+        "tree_root": "90_PRESERVED_ORIGINALS/NATIVE_MOUNT_VARIANTS/experiment-comparison-contract",
+        "tree_sha256": "26a90eba9aac07848070c8b83333376d223036ec866309543ee84a56546e7444",
+        "tree_status": "PARTIAL_RESOURCE_SNAPSHOT"
+      },
+      {
+        "archive_sha256": "7d6c7709eb6287e704e453523436bda540ee94d877c1885e2b93eb87e7d2e318",
+        "content_exact": true,
+        "entry_sha256": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+        "exact_original_package": "objects/7d/7d6c7709eb6287e704e453523436bda540ee94d877c1885e2b93eb87e7d2e318.zip",
+        "expected_members": "4",
+        "file_count": "4",
+        "file_sha256": {
+          "SKILL.md": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+          "agents/openai.yaml": "67742b4e31986bc9575c62e02688c8f959338adcaccac640c03b6075f9727861",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "references/comparison-fields.md": "a0f6e38c7321c257a26c6809380563b134e5c407bf979f7c7ef2453c1f9d0160"
+        },
+        "heading": "Experiment Comparison Contract",
+        "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_37_SKILLS_PORTFOLIO_20261124.zip!/skills/experiment-comparison-contract/skill.zip!/experiment-comparison-contract/",
+        "skill": "experiment-comparison-contract",
+        "tree_root": "experiment-comparison-contract",
+        "tree_sha256": "96f68eab14087eae584c4b757914a3d22e3aaa6928c64cc664804b59700cf229",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "4ff9046183076039736d1a4db871c9e329360ff6144bb841496990e2c373608a",
+        "content_exact": true,
+        "entry_sha256": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+        "exact_original_package": "objects/4f/4ff9046183076039736d1a4db871c9e329360ff6144bb841496990e2c373608a.zip",
+        "expected_members": "3",
+        "file_count": "3",
+        "file_sha256": {
+          "SKILL.md": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+          "agents/openai.yaml": "138e7ee3b5f39acf09714dd477f575525c2559042ea1788f8559cad25df4fbe7",
+          "references/comparison-fields.md": "a0f6e38c7321c257a26c6809380563b134e5c407bf979f7c7ef2453c1f9d0160"
+        },
+        "heading": "Experiment Comparison Contract",
+        "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILLS_STAGE_J2_MULTI_20261124.zip!/FSDP_GP_STAGE_J2_BATCH_20261124/packages/experiment-comparison-contract/skill.zip!/experiment-comparison-contract/",
+        "skill": "experiment-comparison-contract",
+        "tree_root": "experiment-comparison-contract",
+        "tree_sha256": "c8cb3c76564ce743abd0a645829121de52f536bcdcaaecb8b37581dccedba2a8",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "73b4717d3415e962ba5b7457320268daefcadee1545e465365f97dc88d1bcb74",
+        "content_exact": true,
+        "entry_sha256": "5ce3e17e02640c72c6f978298849bb78fefaab497e876e7c0cade3f74b62cc0d",
+        "exact_original_package": "objects/73/73b4717d3415e962ba5b7457320268daefcadee1545e465365f97dc88d1bcb74.zip",
+        "expected_members": "4",
+        "file_count": "4",
+        "file_sha256": {
+          "SKILL.md": "5ce3e17e02640c72c6f978298849bb78fefaab497e876e7c0cade3f74b62cc0d",
+          "agents/openai.yaml": "67742b4e31986bc9575c62e02688c8f959338adcaccac640c03b6075f9727861",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "references/comparison-fields.md": "e78c8b4834c182dc9de57bfc3b0e1f5b220181b39f184aa7d18d2a305d36a2b9"
+        },
+        "heading": "Experiment Comparison Contract — evaluator-frame candidate 004 (2026-11-26)",
+        "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/experiment-comparison-contract/skill.zip!/experiment-comparison-contract/",
+        "skill": "experiment-comparison-contract",
+        "tree_root": "experiment-comparison-contract",
+        "tree_sha256": "8fe046a38bfd402164d4337ce140352568ced340cf00011b096a17df78541d9b",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "mounted_file_map": {
+      "SKILL.md": "5ce3e17e02640c72c6f978298849bb78fefaab497e876e7c0cade3f74b62cc0d",
+      "agents/openai.yaml": "67742b4e31986bc9575c62e02688c8f959338adcaccac640c03b6075f9727861",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/comparison-fields.md": "e78c8b4834c182dc9de57bfc3b0e1f5b220181b39f184aa7d18d2a305d36a2b9"
+    },
+    "origin_containers_verified": 4,
+    "origin_records": [
+      {
+        "archive_sha256": "73b4717d3415e962ba5b7457320268daefcadee1545e465365f97dc88d1bcb74",
+        "entry_sha256": "5ce3e17e02640c72c6f978298849bb78fefaab497e876e7c0cade3f74b62cc0d",
+        "exact_original_package": "objects/73/73b4717d3415e962ba5b7457320268daefcadee1545e465365f97dc88d1bcb74.zip",
+        "expected_members": "4",
+        "file_count": "4",
+        "heading": "Experiment Comparison Contract — evaluator-frame candidate 004 (2026-11-26)",
+        "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/experiment-comparison-contract/skill.zip!/experiment-comparison-contract/",
+        "observed_container_exact": true,
+        "skill": "experiment-comparison-contract",
+        "tree_root": "experiment-comparison-contract",
+        "tree_sha256": "8fe046a38bfd402164d4337ce140352568ced340cf00011b096a17df78541d9b",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "7d6c7709eb6287e704e453523436bda540ee94d877c1885e2b93eb87e7d2e318",
+        "entry_sha256": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+        "exact_original_package": "objects/7d/7d6c7709eb6287e704e453523436bda540ee94d877c1885e2b93eb87e7d2e318.zip",
+        "expected_members": "4",
+        "file_count": "4",
+        "heading": "Experiment Comparison Contract",
+        "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_37_SKILLS_PORTFOLIO_20261124.zip!/skills/experiment-comparison-contract/skill.zip!/experiment-comparison-contract/",
+        "observed_container_exact": true,
+        "skill": "experiment-comparison-contract",
+        "tree_root": "experiment-comparison-contract",
+        "tree_sha256": "96f68eab14087eae584c4b757914a3d22e3aaa6928c64cc664804b59700cf229",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "7440d437ca207c0fc49306b6a3a24b9c66b60b58d0e2ab2940ca6a1ac38eab73",
+        "entry_sha256": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+        "exact_original_package": "",
+        "expected_members": "4",
+        "file_count": "4",
+        "heading": "Experiment Comparison Contract",
+        "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_37_SKILLS_PORTFOLIO_20261124.zip!/sources/experiment-comparison-contract/",
+        "observed_container_exact": false,
+        "skill": "experiment-comparison-contract",
+        "tree_root": "sources/experiment-comparison-contract",
+        "tree_sha256": "96f68eab14087eae584c4b757914a3d22e3aaa6928c64cc664804b59700cf229",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "4ff9046183076039736d1a4db871c9e329360ff6144bb841496990e2c373608a",
+        "entry_sha256": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+        "exact_original_package": "objects/4f/4ff9046183076039736d1a4db871c9e329360ff6144bb841496990e2c373608a.zip",
+        "expected_members": "3",
+        "file_count": "3",
+        "heading": "Experiment Comparison Contract",
+        "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILLS_STAGE_J2_MULTI_20261124.zip!/FSDP_GP_STAGE_J2_BATCH_20261124/packages/experiment-comparison-contract/skill.zip!/experiment-comparison-contract/",
+        "observed_container_exact": true,
+        "skill": "experiment-comparison-contract",
+        "tree_root": "experiment-comparison-contract",
+        "tree_sha256": "c8cb3c76564ce743abd0a645829121de52f536bcdcaaecb8b37581dccedba2a8",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "42df887358aa51d8f198fcef62d966d5ce404b5080e9159544e3935df2a16cd3",
+        "entry_sha256": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+        "exact_original_package": "",
+        "expected_members": "3",
+        "file_count": "3",
+        "heading": "Experiment Comparison Contract",
+        "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILLS_STAGE_J2_MULTI_20261124.zip!/FSDP_GP_STAGE_J2_BATCH_20261124/skills/experiment-comparison-contract/",
+        "observed_container_exact": false,
+        "skill": "experiment-comparison-contract",
+        "tree_root": "FSDP_GP_STAGE_J2_BATCH_20261124/skills/experiment-comparison-contract",
+        "tree_sha256": "c8cb3c76564ce743abd0a645829121de52f536bcdcaaecb8b37581dccedba2a8",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "e9ced311188e4df5829268e7c5fb4d03c4a416aa92ffa87ca0de132d0a155a31",
+        "entry_sha256": "5ce3e17e02640c72c6f978298849bb78fefaab497e876e7c0cade3f74b62cc0d",
+        "exact_original_package": "objects/e9/e9ced311188e4df5829268e7c5fb4d03c4a416aa92ffa87ca0de132d0a155a31.zip",
+        "expected_members": "4",
+        "file_count": "4",
+        "heading": "Experiment Comparison Contract — evaluator-frame candidate 004 (2026-11-26)",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LIBRARY_RECOVERY/PRE_SKILLS_B/skill(20261126-015401).zip!/experiment-comparison-contract/",
+        "observed_container_exact": true,
+        "skill": "experiment-comparison-contract",
+        "tree_root": "experiment-comparison-contract",
+        "tree_sha256": "8fe046a38bfd402164d4337ce140352568ced340cf00011b096a17df78541d9b",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "cc388133b37993c93ddd1aa7fde7441647a893af0f4d774afa4b3e0af2299b1e",
+        "entry_sha256": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+        "exact_original_package": "",
+        "expected_members": "2",
+        "file_count": "2",
+        "heading": "Experiment Comparison Contract",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/NATIVE_MOUNT_VARIANTS/experiment-comparison-contract/",
+        "observed_container_exact": false,
+        "skill": "experiment-comparison-contract",
+        "tree_root": "90_PRESERVED_ORIGINALS/NATIVE_MOUNT_VARIANTS/experiment-comparison-contract",
+        "tree_sha256": "26a90eba9aac07848070c8b83333376d223036ec866309543ee84a56546e7444",
+        "tree_status": "PARTIAL_RESOURCE_SNAPSHOT"
+      },
+      {
+        "archive_sha256": "768959b68cb62179e92c9541a3df8e82477bf2e2b9d0febf1d142e8cb42331b6",
+        "entry_sha256": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+        "exact_original_package": "",
+        "expected_members": "4",
+        "file_count": "4",
+        "heading": "Experiment Comparison Contract",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/FSDP_SKILLS_AND_SOURCES_20261125.zip!/01_SKILLS/03_GENERAL_AND_RESEARCH/experiment-comparison-contract/source/experiment-comparison-contract/",
+        "observed_container_exact": false,
+        "skill": "experiment-comparison-contract",
+        "tree_root": "01_SKILLS/03_GENERAL_AND_RESEARCH/experiment-comparison-contract/source/experiment-comparison-contract",
+        "tree_sha256": "96f68eab14087eae584c4b757914a3d22e3aaa6928c64cc664804b59700cf229",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "pinned_backup_entry_sha256": "be008b5af5f46d87442713fc10220bb3f23082cd25af0a97052cc8afdbb12ddf",
+    "pinned_seed_entry_sha256": "5ce3e17e02640c72c6f978298849bb78fefaab497e876e7c0cade3f74b62cc0d",
+    "pinned_source_vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "reader_mount_observation": "unversioned reader versus mounted evaluator-frame candidate 004"
+  },
+  "stage": "W03E.3",
+  "state": "LOCAL_VALIDATED_INDEXED_SOURCE_RECOVERED_ADMISSION_PENDING",
+  "validation": {
+    "cross_owner_fixture": "5/5 public synthetic methods; shared, not counted separately for each owner",
+    "local_executable_methods": 0,
+    "model_trials": 0,
+    "native_installation": "NOT_VERIFIED",
+    "package": "PASS: skill-creator packager, exact archive member digests, CRC and entrypoint reference closure",
+    "review": "Preserved prior frame/interaction fields; reviewed full-cohort proof and five shared synthetic contrasts."
+  },
+  "version": "1.1"
+}

@@ -1,0 +1,14 @@
+interface:
+  display_name: Dry-Lab Discovery & Commercial Audit
+  short_description: Develop scientific results; audit business when requested
+  default_prompt: Use $dry-lab-breakthrough-and-cfo-auditor to develop and check this
+    result; include commercial analysis only if the question calls for it.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
