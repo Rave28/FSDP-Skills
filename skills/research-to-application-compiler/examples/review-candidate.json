@@ -1,0 +1,163 @@
+{
+  "mode": "practice_review",
+  "context": "synthetic",
+  "site": "teaching_garden",
+  "revision": "water-practice-r1",
+  "declared_trial_approval": true,
+  "required_premises": [
+    "local_storage_calibrated",
+    "observations_available_before_action"
+  ],
+  "required_roles": [
+    "operator",
+    "reviewer"
+  ],
+  "premise_records": [
+    {
+      "premise": "local_storage_calibrated",
+      "status": "met",
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional observation local_storage_calibrated"
+    },
+    {
+      "premise": "observations_available_before_action",
+      "status": "met",
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional observation observations_available_before_action"
+    }
+  ],
+  "training_records": [
+    {
+      "role": "operator",
+      "practice_families": [
+        "practice_A"
+      ],
+      "assessment_family": "fresh_B",
+      "independent": true,
+      "passed": true,
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional role assessment operator"
+    },
+    {
+      "role": "reviewer",
+      "practice_families": [
+        "practice_A"
+      ],
+      "assessment_family": "fresh_B",
+      "independent": true,
+      "passed": true,
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional role assessment reviewer"
+    }
+  ],
+  "eligible_opportunities": [
+    "case-1",
+    "case-2",
+    "case-3",
+    "case-4",
+    "case-5",
+    "case-6",
+    "case-7",
+    "case-8",
+    "case-9",
+    "case-10"
+  ],
+  "opportunity_records": [
+    {
+      "opportunity": "case-1",
+      "applied": true,
+      "target_success": true,
+      "protected_guard_preserved": true,
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional case log case-1"
+    },
+    {
+      "opportunity": "case-2",
+      "applied": true,
+      "target_success": true,
+      "protected_guard_preserved": true,
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional case log case-2"
+    },
+    {
+      "opportunity": "case-3",
+      "applied": true,
+      "target_success": true,
+      "protected_guard_preserved": true,
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional case log case-3"
+    },
+    {
+      "opportunity": "case-4",
+      "applied": true,
+      "target_success": true,
+      "protected_guard_preserved": true,
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional case log case-4"
+    },
+    {
+      "opportunity": "case-5",
+      "applied": true,
+      "target_success": true,
+      "protected_guard_preserved": true,
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional case log case-5"
+    },
+    {
+      "opportunity": "case-6",
+      "applied": true,
+      "target_success": true,
+      "protected_guard_preserved": true,
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional case log case-6"
+    },
+    {
+      "opportunity": "case-7",
+      "applied": true,
+      "target_success": true,
+      "protected_guard_preserved": true,
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional case log case-7"
+    },
+    {
+      "opportunity": "case-8",
+      "applied": true,
+      "target_success": true,
+      "protected_guard_preserved": true,
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional case log case-8"
+    },
+    {
+      "opportunity": "case-9",
+      "applied": false,
+      "target_success": false,
+      "protected_guard_preserved": true,
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional case log case-9"
+    },
+    {
+      "opportunity": "case-10",
+      "applied": false,
+      "target_success": true,
+      "protected_guard_preserved": true,
+      "revision": "water-practice-r1",
+      "evidence_kind": "local_observation",
+      "locator": "fictional case log case-10"
+    }
+  ],
+  "minimum_adoption": "4/5",
+  "minimum_outcome": "4/5"
+}

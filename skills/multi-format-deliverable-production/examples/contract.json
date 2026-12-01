@@ -1,0 +1,406 @@
+{
+  "anchors": {
+    "caveat": {
+      "state": "qualification",
+      "value": "unresolved_not_failed"
+    },
+    "confirmed": {
+      "scope": "reviewed cases",
+      "state": "confirmed complete",
+      "unit": "cases",
+      "value": 12
+    },
+    "evidence": {
+      "state": "source class",
+      "value": "synthetic"
+    },
+    "hours": {
+      "state": "instruction",
+      "value": "09:00-12:00"
+    },
+    "reviewed": {
+      "scope": "reviewed cases",
+      "state": "denominator",
+      "unit": "cases",
+      "value": 20
+    },
+    "share": {
+      "scope": "reviewed cases",
+      "state": "confirmed share",
+      "unit": "fraction",
+      "value": "3/5"
+    }
+  },
+  "nodes": [
+    {
+      "format": "xlsx",
+      "id": "workbook",
+      "parents": [],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "share",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": [
+        "confirmed",
+        "reviewed",
+        "share",
+        "caveat",
+        "evidence"
+      ]
+    },
+    {
+      "format": "svg",
+      "id": "figure",
+      "parents": [
+        "workbook"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "share",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": [
+        "confirmed",
+        "reviewed",
+        "share",
+        "caveat",
+        "evidence"
+      ]
+    },
+    {
+      "format": "png",
+      "id": "figure_png",
+      "parents": [
+        "figure"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "share",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": []
+    },
+    {
+      "format": "docx",
+      "id": "report",
+      "parents": [
+        "workbook",
+        "figure_png"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "share",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": [
+        "confirmed",
+        "reviewed",
+        "share",
+        "caveat",
+        "evidence"
+      ]
+    },
+    {
+      "format": "pdf",
+      "id": "pdf",
+      "parents": [
+        "report"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "share",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": [
+        "confirmed",
+        "reviewed",
+        "share",
+        "caveat",
+        "evidence"
+      ]
+    },
+    {
+      "format": "pptx",
+      "id": "deck",
+      "parents": [
+        "workbook"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "share",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": [
+        "confirmed",
+        "reviewed",
+        "share",
+        "caveat",
+        "evidence"
+      ]
+    },
+    {
+      "format": "txt",
+      "id": "transcript_en",
+      "parents": [
+        "workbook"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ]
+    },
+    {
+      "format": "srt",
+      "id": "caption_en",
+      "parents": [
+        "transcript_en"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ]
+    },
+    {
+      "format": "txt",
+      "id": "transcript_fr",
+      "parents": [
+        "workbook"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ]
+    },
+    {
+      "format": "srt",
+      "id": "caption_fr",
+      "parents": [
+        "transcript_fr"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ]
+    },
+    {
+      "format": "txt",
+      "id": "transcript_ar",
+      "parents": [
+        "workbook"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ]
+    },
+    {
+      "format": "srt",
+      "id": "caption_ar",
+      "parents": [
+        "transcript_ar"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ]
+    },
+    {
+      "format": "wav",
+      "id": "cue_en_1",
+      "parents": [
+        "transcript_en"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": []
+    },
+    {
+      "format": "wav",
+      "id": "cue_en_2",
+      "parents": [
+        "transcript_en"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": []
+    },
+    {
+      "format": "wav",
+      "id": "cue_fr_1",
+      "parents": [
+        "transcript_fr"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": []
+    },
+    {
+      "format": "wav",
+      "id": "cue_fr_2",
+      "parents": [
+        "transcript_fr"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": []
+    },
+    {
+      "format": "json",
+      "id": "timing",
+      "parents": [
+        "cue_en_1",
+        "cue_en_2",
+        "cue_fr_1",
+        "cue_fr_2",
+        "transcript_ar"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": []
+    },
+    {
+      "format": "wav",
+      "id": "narration_en",
+      "parents": [
+        "cue_en_1",
+        "cue_en_2",
+        "timing"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": []
+    },
+    {
+      "format": "wav",
+      "id": "narration_fr",
+      "parents": [
+        "cue_fr_1",
+        "cue_fr_2",
+        "timing"
+      ],
+      "reads": [
+        "confirmed",
+        "reviewed",
+        "caveat",
+        "evidence"
+      ],
+      "required": true,
+      "shows": []
+    },
+    {
+      "format": "txt",
+      "id": "notice",
+      "parents": [],
+      "reads": [
+        "hours"
+      ],
+      "required": true,
+      "shows": [
+        "hours"
+      ]
+    }
+  ]
+}

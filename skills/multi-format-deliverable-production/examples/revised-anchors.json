@@ -1,0 +1,32 @@
+{
+  "caveat": {
+    "state": "qualification",
+    "value": "unresolved_not_failed"
+  },
+  "confirmed": {
+    "scope": "reviewed cases",
+    "state": "confirmed complete",
+    "unit": "cases",
+    "value": 10
+  },
+  "evidence": {
+    "state": "source class",
+    "value": "synthetic"
+  },
+  "hours": {
+    "state": "instruction",
+    "value": "09:00-12:00"
+  },
+  "reviewed": {
+    "scope": "reviewed cases",
+    "state": "denominator",
+    "unit": "cases",
+    "value": 20
+  },
+  "share": {
+    "scope": "reviewed cases",
+    "state": "confirmed share",
+    "unit": "fraction",
+    "value": "1/2"
+  }
+}

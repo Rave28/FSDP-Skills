@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W05E admission candidate
+
+W03E receipt closure main `6ee804ae8b01f86f105045f6bbcf943df7a70026`, final CI 46711650939 succeeded. W05E rank 16: reconcile five in-scope owners against exact supplied vault, observed mount and reader. Eleven indexed maps/119 exact read file occurrences (nine complete, two physical partial), 16 origins/ten exact containers. Partial maps omit metadata-only sealed-stand fixture; independently observed current benign fixture retained without historical byte identity claim. Full backup and seed containers unavailable; research/physical full backup entry pins not reproduced; seed entries match mounted versions, reader bodies and physical reader resources exact. Scoped functional admission, not full historical identity. Research compiler 1.5 ENHANCE, physical prototyping 1.3-local RESTORE_ENHANCE, procedural craft 1.1 ENHANCE, multi-format 1.1 KEEP, CSV 2.3 ENHANCE. 85 selected files and five exact validated packages. 156 local deterministic methods: 28 research, 66 physical, 12 craft, 37 multi-format, eight CSV, five shared cross-owner. Sharp independent bounded-reference intervals; calibration/configuration/unit identity; adaptive repair and disturbance-driven reinspection; exclusive source-bound exports; explicit numeric-unit validation. No field verification, model trial, protected replay, excluded-owner activity or installation. See docs/W05E_APPLICATION_CHAIN_NOTES.md and per-owner records.
+
+75 active reconciled, 111 ordinary pending, five IN_PROGRESS, 16 special, 48 excluded. Original 255/57, effective 207/48, scope register unchanged. W05E closure awaits exact PR/main CI and receipt update.
+
+## Next exact run card — W05E exact-tree admission and closure
+
+`W05E_01_05_EXACT_TREE_ADMISSION_AND_BATCH_CLOSURE`
+
+Observe exact PR and main CI for selected owners, verify catalog/workfront/scope, record scoped closure and advance run card to W05B.1 without starting it. Preserve all exclusions and protected protocols.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W03E complete within corrected owner scope
 
 W03E rank 15: four in-scope owners reconciled via PR #44 at `805815d5388ee82f05e0bf1c7ea325b79203895e`, exact reviewed/main tree `e456defaf96f4e01492001daa75c53c1c933241b`; PR CI 46710967626 and main CI 46711150508 successful. FSDP Skill Evaluation 3.5 ENHANCE, FSDP Causal Discovery 2.2-local KEEP_NEWER, Experiment Comparison Contract 1.1 ENHANCE, Dry-Lab 3.1 RESTORE_NEWER. All 24 indexed historical trees and 218 file occurrences exact; 46 origins with 21 matching original containers and one exact alternate owner package. Full backup/seed and other original origin containers not verified. Four validated packages, 53 files, 36 distinct local deterministic methods (18 evaluation, 13 arithmetic, five cross-owner); 81 partial score patterns checked. New exact conditional fixed-cohort missingness bounds preserve existing scores/statuses; prospective denominator and evaluator frames retained; exact Dry-Lab two resources restored and finance scope separated. See `provenance/reconciliation/W03E_RESULT.json`. No protected replay, actual model trial or native installation.

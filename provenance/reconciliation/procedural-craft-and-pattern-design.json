@@ -1,0 +1,74 @@
+{
+  "admission_scope": "Scoped functional reconciliation of available exact indexed files and observed mounted/reader content. Partial historical maps and unresolved full backup/container identity remain explicit; reopen only on material new source or defect. No protected replay, excluded owner activity or model trial.",
+  "decision": "ENHANCE",
+  "functional_delta": "Preserve grammar and editable SVG/ledger. Refuse nonempty or symlink export directory, exclusive writes, source/member digests, manifest last and preserve incomplete search status.",
+  "historical_file_dispositions": {},
+  "next": "Observe exact PR/main CI and record W05E scoped closure.",
+  "package_sha256": "eac2d990b0aa7ffaeb9e9f28c3642908e1d76358595419a360ba0d7bfa8f4379",
+  "rollback": "Restore exact pre-admission catalog/workfront and owner selection by reviewed branch/PR if a concrete regression appears; preserve evidence and historical receipts.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "2f9914a3a1a15f476291ecbcd36bcd1f6ce99347af658bdd62501f50bc6cb374",
+    "agents/openai.yaml": "41dc282eb8919c9965f8b3a82dbf24b952548851a9311f4e0744c36c1a326443",
+    "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+    "examples/blank-contrast.json": "220ffead24a46f528ccb4ce386512a41ec9af9a252c3a3670d9fd6e303f3fc10",
+    "examples/ribbon-variants.json": "899419a4ebc4912bc28de6526bd4efef2dd69d76e2347ef64689ecd424e642a1",
+    "references/ribbon-contract.md": "7f946629e18ce5e72890b62609eadeac13fc799be4a64196e6e62904d44d67fd",
+    "scripts/export_pattern.py": "20a28b14561084b12f32492d72831effc0f5c7f2418bfc2c91d5b61acb9475de",
+    "scripts/pattern.py": "a09af34878d2d16531042c61ef25bc07ca1959fb410e2d8d3e708b7b55cb7505",
+    "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+    "tests/test_export_identity.py": "03ac85c54cbeedf44b41d42ca40469707e4042cde27f8edeb1f42516216dca39",
+    "tests/test_pattern.py": "f61437e2dce3be2935c3eb72481e0094a464198d96df095a929f5ba930559e59"
+  },
+  "selected_git_tree": "a21af235160ca4a9c98e9591e20bb82f56bef6e8",
+  "skill": "procedural-craft-and-pattern-design",
+  "source_binding": {
+    "backup_entry_binding": {
+      "matches_indexed_entry": false,
+      "matches_mounted_entry": true
+    },
+    "complete_history_trees": 0,
+    "full_backup_and_seed_container_verified": false,
+    "historical_file_occurrences": 0,
+    "historical_tree_count": 0,
+    "historical_trees": [],
+    "missing_historical_member_limit": null,
+    "mounted_file_map": {
+      "SKILL.md": "5cbe57d6ebba515d0e5f85fc1a1c54f5319a672b422635bc08f09c7d50b7577f",
+      "agents/openai.yaml": "41dc282eb8919c9965f8b3a82dbf24b952548851a9311f4e0744c36c1a326443",
+      "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+      "examples/blank-contrast.json": "220ffead24a46f528ccb4ce386512a41ec9af9a252c3a3670d9fd6e303f3fc10",
+      "examples/ribbon-variants.json": "899419a4ebc4912bc28de6526bd4efef2dd69d76e2347ef64689ecd424e642a1",
+      "references/ribbon-contract.md": "5dde0302e4d3aa61a2db1ad4b8c6c7524f7070c1f1d81f9a0bc8687595ad25f5",
+      "scripts/export_pattern.py": "0ba76c038b9dae3cad10e947e6a194a3e6c9319bd2afdb4be82714c5a232bc69",
+      "scripts/pattern.py": "a09af34878d2d16531042c61ef25bc07ca1959fb410e2d8d3e708b7b55cb7505",
+      "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+      "tests/test_pattern.py": "f61437e2dce3be2935c3eb72481e0094a464198d96df095a929f5ba930559e59"
+    },
+    "origin_containers_verified": 0,
+    "origin_records": [],
+    "partial_history_trees": 0,
+    "pinned_backup_entry_sha256": "5cbe57d6ebba515d0e5f85fc1a1c54f5319a672b422635bc08f09c7d50b7577f",
+    "pinned_seed_entry_sha256": null,
+    "pinned_source_vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "reader_mount_observation": {
+      "mounted": "1.0",
+      "reader": "1.0"
+    },
+    "seed_entry_binding": null
+  },
+  "stage": "W05E.3",
+  "state": "LOCAL_VALIDATED_INDEXED_AND_CURRENT_READER_SOURCE_ADMISSION_PENDING",
+  "validation": {
+    "cross_owner_fixture": "5/5 public synthetic methods shared; not counted separately for each owner",
+    "model_trials": 0,
+    "native_installation": "NOT_VERIFIED",
+    "new": 4,
+    "package": "PASS: skill-creator packager, exact archive member digests, CRC and entrypoint reference closure",
+    "passed": 12,
+    "prior": 8,
+    "red_errors": 2,
+    "red_failures": 2
+  },
+  "version": "1.1"
+}

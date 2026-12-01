@@ -1,0 +1,92 @@
+{
+  "revision": "example-r1",
+  "units": {
+    "L": {
+      "audiences": [
+        "learner",
+        "instructor"
+      ],
+      "min_phase": 0
+    },
+    "Q": {
+      "audiences": [
+        "learner",
+        "instructor"
+      ],
+      "min_phase": 1
+    },
+    "K": {
+      "audiences": [
+        "instructor"
+      ],
+      "min_phase": 0
+    },
+    "D": {
+      "audiences": [
+        "learner",
+        "instructor"
+      ],
+      "min_phase": 2
+    }
+  },
+  "files": {
+    "lesson.txt": {
+      "units": [
+        "L"
+      ],
+      "sha256": "f776dd14d6b2a24781ba95e4fd39e3fbdc869ef02adedb191c0f82bd8db88866",
+      "reviewed": true
+    },
+    "assessment.txt": {
+      "units": [
+        "Q"
+      ],
+      "sha256": "b343c456f35f80cb156f4ebdb935691c1f5ddab7a34a4806095c7691c327cf16",
+      "reviewed": true
+    },
+    "key.txt": {
+      "units": [
+        "K"
+      ],
+      "sha256": "5567697d3c30efa6d33d81337c50a699344238c61abfdf085216480fbd108e51",
+      "reviewed": true
+    },
+    "delayed.txt": {
+      "units": [
+        "D"
+      ],
+      "sha256": "7ff7600550e029b20bd59b1e6779de8383a5fcf8f2ae68d26d82cb73814cba67",
+      "reviewed": true
+    }
+  },
+  "views": {
+    "learner": {
+      "audience": "learner",
+      "phase": 1,
+      "files": [
+        "lesson.txt",
+        "assessment.txt"
+      ],
+      "required_units": [
+        "L",
+        "Q"
+      ]
+    },
+    "instructor": {
+      "audience": "instructor",
+      "phase": 2,
+      "files": [
+        "lesson.txt",
+        "assessment.txt",
+        "key.txt",
+        "delayed.txt"
+      ],
+      "required_units": [
+        "L",
+        "Q",
+        "K",
+        "D"
+      ]
+    }
+  }
+}

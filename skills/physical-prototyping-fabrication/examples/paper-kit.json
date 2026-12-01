@@ -1,0 +1,108 @@
+{
+  "checks": [
+    {
+      "criterion": "Compare printed distance and datum against admitted reference.",
+      "depends_on": [
+        "scale",
+        "carrier"
+      ],
+      "id": "scale-check"
+    },
+    {
+      "criterion": "Inspect blank tag legibility and independent clip access. Verify actual station assignment separately on the field card.",
+      "depends_on": [
+        "tag"
+      ],
+      "id": "tag-check"
+    }
+  ],
+  "design_id": "garden-paper-kit",
+  "fit_pairs": [
+    {
+      "alignment": "BOTTOM_ALIGNED",
+      "carrier": "carrier",
+      "insert": "scale"
+    }
+  ],
+  "goal": [
+    "carrier",
+    "scale",
+    "tag"
+  ],
+  "parts": [
+    {
+      "datum_from_bottom_mm": 10,
+      "id": "carrier",
+      "label": "Carrier",
+      "material": "paper card",
+      "rect_mm": [
+        12,
+        34,
+        45,
+        150
+      ],
+      "revision": "a"
+    },
+    {
+      "graduation": {
+        "range_mm": 100,
+        "step_mm": 10,
+        "zero_from_bottom_mm": 10
+      },
+      "id": "scale",
+      "label": "Scale",
+      "material": "paper",
+      "rect_mm": [
+        68,
+        34,
+        35,
+        130
+      ],
+      "revision": "a"
+    },
+    {
+      "id": "tag",
+      "label": "Write station ID",
+      "material": "paper",
+      "rect_mm": [
+        115,
+        34,
+        75,
+        30
+      ],
+      "revision": "a"
+    }
+  ],
+  "revision": "r1",
+  "steps": [
+    {
+      "absent": [],
+      "action": "install",
+      "id": "s1",
+      "instruction": "Lay carrier on table.",
+      "part": "carrier",
+      "present": []
+    },
+    {
+      "absent": [],
+      "action": "install",
+      "id": "s2",
+      "instruction": "Align the bottom edges and both zero marks; use a removable paper clip. Check fit on the table.",
+      "part": "scale",
+      "present": [
+        "carrier"
+      ]
+    },
+    {
+      "absent": [],
+      "action": "install",
+      "id": "s3",
+      "instruction": "Attach the station label separately to the carrier with a second removable clip.",
+      "part": "tag",
+      "present": [
+        "carrier",
+        "scale"
+      ]
+    }
+  ]
+}

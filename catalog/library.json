@@ -562,6 +562,27 @@
     },
     {
       "files": {
+        "README.md": "18b94ecff49f0fb68498e26f02f2c0a5d12a9719b8e429b224246393edae9a99",
+        "SKILL.md": "83235f5322bd3a71dfe6bcb3a0ebf720dcba3880823912d104ed4eaef2098ea4",
+        "agents/openai.yaml": "fd2ed833fdbb55b52c9c50fa687ff09d3cd98ce08b45c3293ecf11d80ed1db9e",
+        "analyze.py": "34fc794801737f5612d627caa4a50373b8e7d2a7fb464a050ed7bb2ace09fb60",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/showcase_financial_pl_data.csv": "9f66564f5554040c48d21e5da4a2883cdf131a4754668162bf5ec07944e89fdd",
+        "references/lexical-and-grain-contract.md": "8773634817f572622a0fba6ee91b1f6ad4c2e788fa8a502067290fcc088750a3",
+        "requirements.txt": "3787888dbf39eb94483edf69a8009040a4dfd4222a0d57ec01faff8934bacdb9",
+        "resources/README.md": "0265bb0898ae89ec48701fb246d465e8ae28a97e7272ef9314b7d579a2632db5",
+        "resources/sample.csv": "933c90569ff586255b639b0b1caee9bcbf9ecd7ca088d60a2e6be1383c6b6ab3",
+        "tests/test_declared_units.py": "ea3acd95cfa272e1609063afc294c4bbd563342f0a42740b26c5e38ee6acab01"
+      },
+      "last_change_note": "Preserve explicit schema and lexical profiling; add optional numeric unit_column to reject missing or incompatible unit labels for observed values before aggregation. Preserve missingness and raw identifiers. Older implicit numeric/chart behavior superseded; justified on-demand analysis remains available. Retain attribution and private-library license limitation.",
+      "name": "csv-data-summarizer",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/csv-data-summarizer.json",
+      "status": "ADMITTED",
+      "version": "2.3"
+    },
+    {
+      "files": {
         "SKILL.md": "8ea1f39afe01de65c232b0e491a2016d816f66d0ec8dd60f8d6b90c124488b87",
         "agents/openai.yaml": "dddd46ff5450993c99e7eca79c5b2455347365bd76502b9e59c2b1fccc057216",
         "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
@@ -1304,6 +1325,33 @@
     },
     {
       "files": {
+        "SKILL.md": "98234a9f69cc68c75458bb7103e0ffdf0b8bccddcc638b116410d4c71f8f8713",
+        "agents/openai.yaml": "05bb8756d688c5edcfea05c8863669240b3224df4e66694ffcf98a69ac1d901f",
+        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "examples/audience-contract.json": "77de37266c1e9e16f0034cd3b8ab5e5e2e5d41cb8b040ad826923447fdabcbd0",
+        "examples/audience-source/assessment.txt": "b343c456f35f80cb156f4ebdb935691c1f5ddab7a34a4806095c7691c327cf16",
+        "examples/audience-source/delayed.txt": "7ff7600550e029b20bd59b1e6779de8383a5fcf8f2ae68d26d82cb73814cba67",
+        "examples/audience-source/key.txt": "5567697d3c30efa6d33d81337c50a699344238c61abfdf085216480fbd108e51",
+        "examples/audience-source/lesson.txt": "f776dd14d6b2a24781ba95e4fd39e3fbdc869ef02adedb191c0f82bd8db88866",
+        "examples/contract.json": "f54ad47cd14abae5f26416ca3cc740d7700a014ba8233494f688bb97ea05b8f8",
+        "examples/receipts.json": "ab6101420b0b56659199300763b9a1837e2cb0ccb14cefbbb85a415f01437f0e",
+        "examples/revised-anchors.json": "a27f09f85ff96f6e24ee26aeef6bc5e496f128c16456a37987186dfe2c8646e7",
+        "references/audience-views.md": "74854b3f11e100a01f6c373c75238c7b290d966d3986a3b7bd0a00adcb5c3128",
+        "references/production-contract.md": "848f2981a5ac67f587b8bcf5445c44920ed5a65b64a35f47d42ddb85279dc296",
+        "scripts/audience_views.py": "a2ab4b0f77a7318e9c6f08fbd2866ac5ca77dc2e09804ac0fb844b46687e75b7",
+        "scripts/production.py": "61d046e117ae2a71df52e9c5d1537fb8dc892245c156083ef0aea6e8d00c50af",
+        "tests/test_audience_views.py": "028e5b5d0d11408f8189f402b16993bb493fe7a15da04878fe4478627e9606f9",
+        "tests/test_production.py": "1cebbbb135ca46ee584d6240af8eac879acdbe1506ea62ebb0fb68a8ec9502f0"
+      },
+      "last_change_note": "Keep current full mounted 1.1 package; anchor/parent revision binding, audience partitions and reviewed artifact snapshots. Earlier icon differs only; no functional rewrite.",
+      "name": "multi-format-deliverable-production",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/multi-format-deliverable-production.json",
+      "status": "ADMITTED",
+      "version": "1.1"
+    },
+    {
+      "files": {
         "SKILL.md": "0e5967871e520fdcf94ae4386bb4ae633d0916c27bfe8236d3c0633c3d0a0994",
         "agents/openai.yaml": "8567c0ed0c4b725d1fcc9dd259217c5f0939f8ee49617856da94dfc4f4758af1",
         "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
@@ -1359,6 +1407,39 @@
     },
     {
       "files": {
+        "SKILL.md": "253db816ab03965001b80ce93920ecc6ec4ac382be29b771ceed5d810a2a45ca",
+        "agents/openai.yaml": "09db53db4de4dbe9483136923a0829270b51066c5a49325bb3d9b32276d3c483",
+        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "examples/card-stand.json": "13f883dd162a508eac1958d08e71e592936840301fb39089abb837f7c2217e6b",
+        "examples/paper-kit-r2.json": "288b974f89d6f7d6940aef4f58362b74c7de28512069ae6f54647ff109fd2917",
+        "examples/paper-kit.json": "491bd21bd75ee9f0d4395b0fc43eed292facd79c545f52e6eeaad9d627dd8a94",
+        "examples/repair-campaign.json": "df03ceac3df546c5272b3ce1ac6f084e0aaeb227aed7bf05636614b432aa6844",
+        "examples/ribbon-stand-lifecycle.json": "56da46c1c78a2f899e0b277c630048d6f706108c9fef1ea5a57c0295a71245fd",
+        "examples/sealed-stand.json": "531f46b98f0632f8228a408222ad35322401e9cc51a1fb0329c342516dff4897",
+        "references/assembly-contract.md": "da1239ddf4418d1c2f3daeb253ef5b48ec2584c1914d65b2b84c358ba3f551a2",
+        "references/build-packet.md": "08e1085ba2854a0d2a612981a295d263b43ff1cc704d507d4282731bcd731e22",
+        "references/lifecycle-contract.md": "a79cec2f7c7ec8c93946527cf1f0b72343d8143c0442ad7f95e0a8d9528047e8",
+        "references/repair-campaign.md": "d27d99ff44c39ce29a589fb0e28e35452990697a8f180073cfe5ec4b05df1360",
+        "scripts/assembly.py": "c71538cda5a4242e8bc06ff0b18aaaa34ae261c2684460e4649648bf30d111c9",
+        "scripts/build_packet.py": "4f01f64b623bb19598e349d66666d65926038228c902cdaff523d022e6c6f2b3",
+        "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+        "scripts/lifecycle.py": "179e9b677122331828e9eb43ac2885b3c225107aee77d2eb23c0ca2beaba3826",
+        "scripts/repair_campaign.py": "775e0e911db553dd0fa82afe1a3e4ed443537ee9c345af27a994312bce4f02ba",
+        "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+        "tests/test_assembly.py": "5f2947b86ffb7c751fecd0e3fac5611c53b6dca74ce31de472748caeb4d797e1",
+        "tests/test_build_packet.py": "27af6260e44af7571d46135faa6d6da7c38b6b0c318c47a4795dddf6597338cd",
+        "tests/test_lifecycle.py": "a65678fd6a25be755224c720c9acad5c035911ebb7b7ae5eba649828db26ccb1",
+        "tests/test_repair_campaign.py": "a8ebdcd5d8d9fa95f2fe794af2a8d3df81c522e07972c1025e1d2cd566ce031d"
+      },
+      "last_change_note": "Preserve mounted 1.2 assembly, build packet and lifecycle resources; restore exact reader 1.3-local body and four repair campaign resources, refine trigger for contingent reinspection. Two partial historical trees remain partial. Current benign sealed stand fixture retained without claiming historical withheld-member match.",
+      "name": "physical-prototyping-fabrication",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/physical-prototyping-fabrication.json",
+      "status": "ADMITTED",
+      "version": "1.3-local"
+    },
+    {
+      "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "7c46ead880af268f7858d1142ba16e7269ac2f7f5c927bb6496cdd6ea0b8efcc",
         "agents/openai.yaml": "6e32f23a1f9809cb78be977562a6775ab552d65c329b7e0dd0c0ffdfe4b69313",
@@ -1403,6 +1484,27 @@
       "source": "provenance/reconciliation/preserve-first-repair.json",
       "status": "ADMITTED",
       "version": "3.5"
+    },
+    {
+      "files": {
+        "SKILL.md": "2f9914a3a1a15f476291ecbcd36bcd1f6ce99347af658bdd62501f50bc6cb374",
+        "agents/openai.yaml": "41dc282eb8919c9965f8b3a82dbf24b952548851a9311f4e0744c36c1a326443",
+        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "examples/blank-contrast.json": "220ffead24a46f528ccb4ce386512a41ec9af9a252c3a3670d9fd6e303f3fc10",
+        "examples/ribbon-variants.json": "899419a4ebc4912bc28de6526bd4efef2dd69d76e2347ef64689ecd424e642a1",
+        "references/ribbon-contract.md": "7f946629e18ce5e72890b62609eadeac13fc799be4a64196e6e62904d44d67fd",
+        "scripts/export_pattern.py": "20a28b14561084b12f32492d72831effc0f5c7f2418bfc2c91d5b61acb9475de",
+        "scripts/pattern.py": "a09af34878d2d16531042c61ef25bc07ca1959fb410e2d8d3e708b7b55cb7505",
+        "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+        "tests/test_export_identity.py": "03ac85c54cbeedf44b41d42ca40469707e4042cde27f8edeb1f42516216dca39",
+        "tests/test_pattern.py": "f61437e2dce3be2935c3eb72481e0094a464198d96df095a929f5ba930559e59"
+      },
+      "last_change_note": "Preserve grammar and editable SVG/ledger. Refuse nonempty or symlink export directory, exclusive writes, source/member digests, manifest last and preserve incomplete search status.",
+      "name": "procedural-craft-and-pattern-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/procedural-craft-and-pattern-design.json",
+      "status": "ADMITTED",
+      "version": "1.1"
     },
     {
       "files": {
@@ -1469,6 +1571,39 @@
       "source": "provenance/reconciliation/research-frontier-selector.json",
       "status": "ADMITTED",
       "version": "1.1"
+    },
+    {
+      "files": {
+        "SKILL.md": "73ea432824eba3b6c618de84042a34bc530bf7d21cd1f6a1b198a610b926c7dc",
+        "agents/openai.yaml": "fa1a5805ec6b8b1e3c9cb3e692d43b594d33077cf9c24126f725ef0b9e0ca97a",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/fiducial-narrow-band.json": "0435d8cc3404cc90502296589c5c44f645f50617ad5773786861763852b64ae4",
+        "examples/fiducial-stale-reference.json": "c37fe9a5bd52bfe41263c2b3af36b99ef58f4907bcb419ea3f71e9254692778a",
+        "examples/fiducial-wide-band.json": "090e55ac1799266dcb89dfd4e421757e5696a18e7970d60a9a7d546766942964",
+        "examples/inconclusive-practice.json": "0c82b998612f82f29ef5c1ff0382ec4017c2b2a6312e9bc0e2a0fdf514c82033",
+        "examples/model-not-field.json": "fb5c08774cc05d79bfbeb3df77f4f6a8cfa8d2a96d07871d2de5b27d3cf7d05b",
+        "examples/review-candidate.json": "659d7cdad6cfb512adff622687dcf4bd6e37ef15c331bed138488d5b87f3eeac",
+        "references/application-construction-cases.md": "c587331fa09c7ab0f6a05f51f68f0605060202b7d5c089abe8220b6ae534aed4",
+        "references/construction-patterns.md": "f2c15bd1bd8e988a928815bd24bdd37267824df8273a7bcb18474d5cb2439ce2",
+        "references/fiducial-instrument-contract.md": "a22c3b0db4d6fe52462367458e959b7052fb7034a93726a655304ca6f825f238",
+        "references/practice-adoption-contract.md": "4286b282d6dff506bc546c052e7ae5788edaf8704a0f1180bd97fdb98930c0b8",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "references/source-derived-behavior-contract.md": "9642de5f257e36c7573f4d3392ba36180734e6bba6cc27b284e08ec0f1dd1917",
+        "references/worked-examples.md": "77e57e4623a59806cf53deffa605477a8015a862fe10a1357120459f7d94c522",
+        "scripts/fiducial_instrument.py": "b3d4c8951ac2f3f44de90cfe514939d240259f0232c1238f27bf3cd99d984e31",
+        "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+        "scripts/practice_trial.py": "01b6fd7eacab8606e2ca6ab18ebdffd99f3089764a8c69b4e1eb3b98e6996bcc",
+        "scripts/wave019_io.py": "96fabfe86278682612104acc3cf728cf1e3ad8917fab0def44a732324433873a",
+        "tests/test_bounded_reference.py": "9655dfc2e9122fe43d35cb8a5d5945d741f63c88c6d3472bdada932157ea7dd8",
+        "tests/test_practice_trial.py": "ac3c760ca1ea83c6db01d9a39c77956273850e6f27f7019c4724475ab28af11a",
+        "tests/test_recovered_fiducial.py": "0bbe933c6c715ff5235a71b4f84e664fb1de65884d2eb5c1b74169ce628884e0"
+      },
+      "last_change_note": "Preserve cumulative application construction, adoption, and instrument functions, including reader instrument detail and earlier behavior contract. Add optional bounded positive independent reference length, exact calibration identity/units/configuration checks, sharp ratio-space interval propagation. Exact-length mode retained.",
+      "name": "research-to-application-compiler",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/research-to-application-compiler.json",
+      "status": "ADMITTED",
+      "version": "1.5"
     },
     {
       "files": {
