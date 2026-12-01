@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "scope_id": "synthetic-two-revision-manifest",
+  "snapshot_id": "manifest-r1",
+  "denominator": "ENUMERATED",
+  "manifest_ref": "synthetic-manifest:r1",
+  "required": ["OPENED_TEXT"],
+  "surfaces": [
+    {"surface_id": "index", "stop_reason": "CAP"},
+    {"surface_id": "archive", "stop_reason": "EXHAUSTED_QUERY"}
+  ],
+  "targets": [
+    {"source_id": "A", "revision": "r2", "text_extent": {"representation_id": "A-r2-lines-v1", "unit": "line", "total_units": 100}},
+    {"source_id": "B", "revision": "r1", "expected_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+  ],
+  "observations": [
+    {"observation_id": "h1", "source_id": "A", "revision": "r2", "surface_id": "index", "locator": "synthetic:hit1", "kind": "SEARCH_HIT"},
+    {"observation_id": "h2", "source_id": "A", "revision": "r2", "surface_id": "archive", "locator": "synthetic:hit2", "kind": "SEARCH_HIT"},
+    {"observation_id": "s1", "source_id": "A", "revision": "r2", "surface_id": "index", "locator": "synthetic:read1", "kind": "OPENED_TEXT_RANGE", "representation_id": "A-r2-lines-v1", "start": 0, "end": 40},
+    {"observation_id": "s2", "source_id": "A", "revision": "r2", "surface_id": "archive", "locator": "synthetic:read2", "kind": "OPENED_TEXT_RANGE", "representation_id": "A-r2-lines-v1", "start": 30, "end": 70},
+    {"observation_id": "stale", "source_id": "A", "revision": "r1", "surface_id": "archive", "locator": "synthetic:old", "kind": "OPENED_TEXT_RANGE", "representation_id": "A-r1-lines-v1", "start": 70, "end": 100},
+    {"observation_id": "b1", "source_id": "B", "revision": "r1", "surface_id": "archive", "locator": "synthetic:bytes", "kind": "OPENED_ORIGINAL_BYTES", "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+  ]
+}

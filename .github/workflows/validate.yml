@@ -46,3 +46,5 @@ jobs:
           python3 -B -m unittest discover -s skills/authorization-scope-ledger/tests -v
           python3 -B -m unittest discover -s skills/agent-collaboration-boundary/tests -v
           python3 -B -m unittest discover -s skills/untrusted-source-boundary/tests -v
+      - name: W02C.1 source coverage contract regressions
+        run: python3 -B -m unittest discover -s skills/source-coverage-cartographer/tests -v

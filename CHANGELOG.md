@@ -41,3 +41,9 @@
 - Validate protected semantic distinctions, selective authorization support, attempt/effect/result identity, and transitive source-bound data projection. These are separate optional mechanisms, not a mandatory dispatcher or authority engine.
 - Fresh exact-package checks: 251 owner test methods plus 17 cross-owner tests over the six owners. Record W02B.2 merge and main CI 46562242757. Native installation, actual cooperation, security enforcement and model efficacy remain unverified.
 - Two additional adversarial integration tests exposed and repaired missing receiving-context identity checks in the synthetic composition fixture. Individual owner packages unchanged.
+
+## Reconciliation W02C.1 (2026-12-01)
+
+- Admit Source Coverage Cartographer 1.1. Preserve all four historical resource paths, add revision-bound multi-surface accounting, exact text-span gap recovery and observation-set binding. The declared finite record checker does not authenticate sources or infer universe exhaustiveness.
+- Local verification: 49 contract test methods including two exhaustive 64-case subtests. Actual bounded source audit: four indexed historical entrypoints read (two distinct digests), two complete standalone packages available and read; two entrypoint-only records. Preserve all prior admitted Skill trees.
+- Record W02B.3-6 observed PR 6 merge and successful main push CI 46563466916. Native adoption and model benefit remain unverified.
