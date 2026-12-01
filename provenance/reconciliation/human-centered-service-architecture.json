@@ -1,5 +1,5 @@
 {
-  "admission_scope": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "admission_scope": "Scoped reconciliation of available indexed members and observed reader/mount; source identity gaps retained. No native installation, empirical model uplift, actual authorization or real service outcome.",
   "batch": "W05B",
   "decision": "ENHANCE",
   "functional_delta": "Preserve current continuation and handoff functions; recover distinct reader guidance; allow alternative channel handoff for open service after applied receipt, distinguish unavailable pending channel, recovery authorization and inaccessible required context without leaking field names.",
@@ -328,5 +328,23 @@
     "reader_observed_heading_version": "v1.3-local (case-bound continuation)",
     "seed_entry_sha256": "b6949729204335dc96a9d61651c460af1a6279447c5a125bf48e3ff7f1b63462"
   },
-  "version": "1.5-local"
+  "version": "1.5-local",
+  "local_state_before_remote_admission": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
+  "stage": "W05B.1",
+  "selected_git_tree": "9d1e04d4be700e473fca2ab69333d6a2cace6e44",
+  "observed_remote_admission": {
+    "pr": 48,
+    "pr_head": "8333ce5aeeceacedee93816e793b1ec68a0f18fb",
+    "pr_ci": 46730968394,
+    "pr_ci_conclusion": "success",
+    "merge": "0c9daa8d7ce8a20e75ea516d41af97ddd8f4fe52",
+    "reviewed_repository_tree": "b26da34e8258d37dd17772c0e07b53d6e2f2cf20",
+    "observed_main_tree": "b26da34e8258d37dd17772c0e07b53d6e2f2cf20",
+    "main_ci": 46731217026,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact six owner trees; local deterministic checks and observed repository CI; no field, actual authorization, installation or model efficacy claim."
+  },
+  "next": "Reopen only for a material new source or demonstrated functional/consumer defect; preserve unresolved historical identities."
 }

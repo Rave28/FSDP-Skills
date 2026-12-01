@@ -1,5 +1,5 @@
 {
-  "admission_scope": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "admission_scope": "Scoped reconciliation of available indexed members and observed reader/mount; source identity gaps retained. No native installation, empirical model uplift, actual authorization or real service outcome.",
   "batch": "W05B",
   "decision": "ENHANCE",
   "functional_delta": "Optional named protected challenge cases; compute individual gain intervals and detect definite or possible loss even when aggregate protected group is nondecreasing.",
@@ -122,5 +122,23 @@
     "reader_observed_heading_version": "v1.1",
     "seed_entry_sha256": "1e9681538a7eb9d84b45fc4be1da68cb2a0d031fbed1dc37710cd9a20c511c04"
   },
-  "version": "1.2"
+  "version": "1.2",
+  "local_state_before_remote_admission": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
+  "stage": "W05B.2",
+  "selected_git_tree": "1fea229af218b38ff50e36b9cf4459e3d5f950ed",
+  "observed_remote_admission": {
+    "pr": 48,
+    "pr_head": "8333ce5aeeceacedee93816e793b1ec68a0f18fb",
+    "pr_ci": 46730968394,
+    "pr_ci_conclusion": "success",
+    "merge": "0c9daa8d7ce8a20e75ea516d41af97ddd8f4fe52",
+    "reviewed_repository_tree": "b26da34e8258d37dd17772c0e07b53d6e2f2cf20",
+    "observed_main_tree": "b26da34e8258d37dd17772c0e07b53d6e2f2cf20",
+    "main_ci": 46731217026,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact six owner trees; local deterministic checks and observed repository CI; no field, actual authorization, installation or model efficacy claim."
+  },
+  "next": "Reopen only for a material new source or demonstrated functional/consumer defect; preserve unresolved historical identities."
 }

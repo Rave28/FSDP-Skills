@@ -292,3 +292,8 @@
 
 ## W05B candidate admission
 - Six service/institution/logistics owners; two enhanced, four retained; 81 selected files, 228 local methods, six packages. Exact historical source bindings and limitations recorded. Workfront closure awaits observed PR and main CI.
+
+## W05B verified closure — 2026-12-01
+
+- PR #48 admitted six exact owner trees at `0c9daa8d7ce8a20e75ea516d41af97ddd8f4fe52`, reviewed/main tree `b26da34e8258d37dd17772c0e07b53d6e2f2cf20`; PR CI 46730968394 and main CI 46731217026 succeeded. Record 18 indexed maps (17 full declared-member and one entrypoint-only), 181 occurrences, 25 origins/23 matching original containers, 81 files, six packages and 228 distinct local methods. Clarify entrypoint-only coverage; preserve original evidence and unresolved source identity.
+- Receipt-only update preserves every Skill, catalog, schedule, scope register and workflow byte. 86 active reconciled, 105 pending, 16 special, 48 excluded; 17/48 active batches complete. W06D1.1 next, not started; excluded WTD unchanged. No native installation or measured model efficacy.

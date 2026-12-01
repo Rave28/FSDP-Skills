@@ -1,5 +1,5 @@
 {
-  "admission_scope": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "admission_scope": "Scoped reconciliation of available indexed members and observed reader/mount; source identity gaps retained. No native installation, empirical model uplift, actual authorization or real service outcome.",
   "batch": "W05B",
   "decision": "KEEP",
   "functional_delta": "Retain exact mounted revision and explicit rule evaluation with unknown treated separately from authorization.",
@@ -79,5 +79,23 @@
     "reader_observed_heading_version": "v1.0",
     "seed_entry_sha256": "f80c4ffbc0730b26ca103588e87bb857284b287cfb65857490a3b243406e4aad"
   },
-  "version": "1.0"
+  "version": "1.0",
+  "local_state_before_remote_admission": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
+  "stage": "W05B.4",
+  "selected_git_tree": "b26aedeb3dd6de7a9c95691085859c3c7a6db21e",
+  "observed_remote_admission": {
+    "pr": 48,
+    "pr_head": "8333ce5aeeceacedee93816e793b1ec68a0f18fb",
+    "pr_ci": 46730968394,
+    "pr_ci_conclusion": "success",
+    "merge": "0c9daa8d7ce8a20e75ea516d41af97ddd8f4fe52",
+    "reviewed_repository_tree": "b26da34e8258d37dd17772c0e07b53d6e2f2cf20",
+    "observed_main_tree": "b26da34e8258d37dd17772c0e07b53d6e2f2cf20",
+    "main_ci": 46731217026,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact six owner trees; local deterministic checks and observed repository CI; no field, actual authorization, installation or model efficacy claim."
+  },
+  "next": "Reopen only for a material new source or demonstrated functional/consumer defect; preserve unresolved historical identities."
 }

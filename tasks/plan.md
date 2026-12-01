@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W05B complete within corrected owner scope
+
+W05B rank 17: six in-scope owners reconciled via PR #48 at `0c9daa8d7ce8a20e75ea516d41af97ddd8f4fe52`, exact reviewed/main tree `b26da34e8258d37dd17772c0e07b53d6e2f2cf20`; PR CI 46730968394 and main CI 46731217026 successful. Human-Centered Service Architecture 1.5-local ENHANCE, Organizational Learning and Change 1.2 ENHANCE, Community Mediation and Dialogue 1.1 KEEP, Normative Institutional Reasoning 1.0 KEEP, Procedural Case Navigation 1.1-local KEEP, Commitment-Aware Logistics 1.2-local KEEP. 18 indexed maps (17 full declared-member maps and one entrypoint-only procedural map), 181 exact historical occurrences, 25 origins/23 matching original containers, 81 selected files and six validated packages. 228 distinct local methods (210 baseline, 13 new owner, five cross-owner). Post-receipt service continuity and individual protected-case guards improved. Missing full pinned backup/seed containers, human-centered backup entry and two original container identities remain explicit. See `provenance/reconciliation/W05B_RESULT.json` and historical `provenance/reconciliation/W05B_LOCAL_EVIDENCE.json`. No native installation, field evidence, real institutional authority, protected replay or model trial.
+
+86 active reconciled, 105 ordinary pending, 16 special, 48 excluded; no blocked/in-progress rows. 17/48 active batches complete. Preserve original 255/57 and effective 207/48, scope and historical guard entry unchanged.
+
+## Next exact run card — W06D1.1 (not started)
+
+`W06D1_01_METROLOGY_AND_MEASUREMENT_DESIGN_CUMULATIVE_RECONCILIATION`
+
+Follow effective W06D1 rank 18 in member order: metrology-and-measurement-design, signal-inverse-operator-design, simulation-to-field-admission. Member 3 water-network-sensor-research remains EXCLUDED_OWNER_SCOPE; preserve historical evidence and field dependency without dedicated work. Compare exact owner pins, relevant indexed history, actual reader/mount and source-bound contracts. Preserve target-specific measurement, calibration and shared error semantics; discriminate inverse signal targets; qualify simulation-to-field admission without arbitrary synthetic detector sweeps or operational alarm claims. Preserve scope, no protected replay or installation, no model uplift claim. Do not start until requested.
+
+## Previous checkpoints and planning record (retained for provenance; superseded where stated)
+
 ## Current checkpoint — W05E complete within corrected owner scope
 
 W05E rank 16: five in-scope owners reconciled via PR #46 at `09ee88d9085c36accaf4e176043afe329336e133`, exact reviewed/main tree `ffbf285c4824d29412d78378229b887d07e6d2be`; PR CI 46716566706 and main CI 46716749140 successful. Research compiler 1.5 ENHANCE, physical prototyping 1.3-local RESTORE_ENHANCE, craft 1.1 ENHANCE, multi-format 1.1 KEEP, CSV 2.3 ENHANCE. Eleven indexed maps/119 exact read file occurrences (nine complete, two physical partial); 16 origins/ten matching original containers. Current benign sealed-stand fixture preserved independently; two metadata-only historical members remain unrecovered. Full backup/seed containers and research/physical full backup entry hashes unverified; exact mounted seed pins and observed reader source recorded. 85 selected files, five exact validated packages, 156 distinct local deterministic methods (28+66+12+37+8+5). Sharp conditional bounded reference intervals and calibration identity; restored adaptive repair/reinspection; source-bound exclusive exports and explicit unit checks. See `provenance/reconciliation/W05E_RESULT.json`. No field result, physical certification, native installation, actual model trial or protected replay.

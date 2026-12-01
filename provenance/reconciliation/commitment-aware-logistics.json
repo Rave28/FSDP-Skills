@@ -1,5 +1,5 @@
 {
-  "admission_scope": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "admission_scope": "Scoped reconciliation of available indexed members and observed reader/mount; source identity gaps retained. No native installation, empirical model uplift, actual authorization or real service outcome.",
   "batch": "W05B",
   "decision": "KEEP",
   "functional_delta": "Retain newer exact mounted revision including dossier verification and observation-conditioned common commitments; do not replace it with earlier reader.",
@@ -231,5 +231,23 @@
     "reader_observed_heading_version": "v1.1-local",
     "seed_entry_sha256": "3e266433102a8d61b88fac432e60714b6027fbc14ceb3c5ce0ee9a9343ebaa5f"
   },
-  "version": "1.2-local"
+  "version": "1.2-local",
+  "local_state_before_remote_admission": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
+  "stage": "W05B.6",
+  "selected_git_tree": "295917a35e3639df7206fb87578c98e5645f5fea",
+  "observed_remote_admission": {
+    "pr": 48,
+    "pr_head": "8333ce5aeeceacedee93816e793b1ec68a0f18fb",
+    "pr_ci": 46730968394,
+    "pr_ci_conclusion": "success",
+    "merge": "0c9daa8d7ce8a20e75ea516d41af97ddd8f4fe52",
+    "reviewed_repository_tree": "b26da34e8258d37dd17772c0e07b53d6e2f2cf20",
+    "observed_main_tree": "b26da34e8258d37dd17772c0e07b53d6e2f2cf20",
+    "main_ci": 46731217026,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact six owner trees; local deterministic checks and observed repository CI; no field, actual authorization, installation or model efficacy claim."
+  },
+  "next": "Reopen only for a material new source or demonstrated functional/consumer defect; preserve unresolved historical identities."
 }
