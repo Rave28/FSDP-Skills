@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W02D complete
+
+All six W02D owners are admitted. PR #24 merged at `c35ad81d53b7c334016471bcd345bef8997b9f61`, exact reviewed tree `4a19eb07034fd4e91a354e77fdb3f77a99f2eff8`; PR CI 46585384477 and main CI 46585488107 succeeded. See `provenance/reconciliation/W02D_RESULT.json` and the live WORKFRONT. Five exact KEEP owners and Preserve First Repair v3.5 (recovered v2.0 concrete contrasts and optional revision-bound acceptance contrast) preserve 33 selected files. All 24 scoped tests passed. All indexed objects of 22 historical tree records and 47 origin records were reviewed; three containing-archive records remain unavailable. Full seed archive access remains limited, with matching pinned baseline entry hashes. Native installation and model benefit remain distinct.
+
+There are 42 reconciled names, 197 pending ordinary reviews and 16 special names. The 255-name denominator and 57-window schedule are unchanged.
+
+## Next exact run card — W05A.1 (not started)
+
+`W05A_01_ADAPTIVE_DIAGNOSTIC_LEARNING_CUMULATIVE_RECONCILIATION`
+
+W05A is rank 9: learning, language and visual explanation. Reconcile adaptive-diagnostic-learning, curriculum-and-training-design, multilingual-localization-terminology, visual-explanation-and-info-design and human-writing-craft, in scheduled member order. Bind each owner to current reader/mount, backup, seed entries, atlas and applicable history. Preserve fresh-family and delayed independent assessment separation, adaptive teaching, localized equivalence, visual claim qualifiers and natural human writing. Test discriminating cases and adverse controls without promoting synthetic checks into measured learning or human efficacy. Platform-owned authoring skills remain comparison only. No W05A execution is implied by this checkpoint.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W06A complete
 
 All five W06A mathematical foundation owners are admitted. PR #22 merged at `3b686f315104fca1d405f207b99c61395250f1f5`, exact reviewed tree `07b6b7e1a7567ed4380641e6463cc7cde4aa5ae9`; PR CI 46583713432 and main CI 46583814691 succeeded. See `provenance/reconciliation/W06A_RESULT.json` and the live WORKFRONT. Four exact v1.0 KEEP trees and the restored functional analytic v1.3 tree preserve 31 selected files. All 21 scoped tests passed, with analytic constructions and adverse witnesses recorded separately in `docs/W06A_PROOF_NOTES.md`. Full seed archive access remains an explicit source limitation; all five seed entry hashes match and the exact cumulative source trees are independently bound.

@@ -1,0 +1,147 @@
+{
+  "batch": "W02D",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+  "scope": "Six preservation, change-impact and verification owners admitted. Exact reviewed tree and PR/push CI success; repository reconciliation only.",
+  "base_before_admission": "b47356a79eefcc122ef3e917d65b23eb814faf68",
+  "observed_admission_main": "c35ad81d53b7c334016471bcd345bef8997b9f61",
+  "observed_admission_tree": "4a19eb07034fd4e91a354e77fdb3f77a99f2eff8",
+  "owners": [
+    {
+      "name": "preserve-first-repair",
+      "version": "3.5",
+      "stage": "W02D.1",
+      "decision": "RESTORE_ENHANCE",
+      "selected_git_tree": "ff7437c15d7408191014278076387cbc0efa951f",
+      "selected_files": 4,
+      "evidence_ref": "provenance/reconciliation/preserve-first-repair.json",
+      "merge": "c35ad81d53b7c334016471bcd345bef8997b9f61",
+      "pr": 24,
+      "pr_ci": 46585384477,
+      "main_ci": 46585488107
+    },
+    {
+      "name": "assumption-change-impact",
+      "version": "unversioned",
+      "stage": "W02D.2",
+      "decision": "KEEP",
+      "selected_git_tree": "d5c02ca4cb1f03b63029ea784851c2c9a4347188",
+      "selected_files": 5,
+      "evidence_ref": "provenance/reconciliation/assumption-change-impact.json",
+      "merge": "c35ad81d53b7c334016471bcd345bef8997b9f61",
+      "pr": 24,
+      "pr_ci": 46585384477,
+      "main_ci": 46585488107
+    },
+    {
+      "name": "reversible-change-checkpoint",
+      "version": "unversioned",
+      "stage": "W02D.3",
+      "decision": "KEEP",
+      "selected_git_tree": "3a6cce2d1d3e836ae22ddc439ba659665db56404",
+      "selected_files": 4,
+      "evidence_ref": "provenance/reconciliation/reversible-change-checkpoint.json",
+      "merge": "c35ad81d53b7c334016471bcd345bef8997b9f61",
+      "pr": 24,
+      "pr_ci": 46585384477,
+      "main_ci": 46585488107
+    },
+    {
+      "name": "acceptance-evidence-trace",
+      "version": "unversioned",
+      "stage": "W02D.4",
+      "decision": "KEEP",
+      "selected_git_tree": "754dc0177c60a7f2c766b1dbccc118ff1f91fec2",
+      "selected_files": 5,
+      "evidence_ref": "provenance/reconciliation/acceptance-evidence-trace.json",
+      "merge": "c35ad81d53b7c334016471bcd345bef8997b9f61",
+      "pr": 24,
+      "pr_ci": 46585384477,
+      "main_ci": 46585488107
+    },
+    {
+      "name": "artifact-delivery-integrity",
+      "version": "1.1",
+      "stage": "W02D.5",
+      "decision": "KEEP",
+      "selected_git_tree": "1761e411ecc39f724368ddd6553c60923ebc8354",
+      "selected_files": 10,
+      "evidence_ref": "provenance/reconciliation/artifact-delivery-integrity.json",
+      "merge": "c35ad81d53b7c334016471bcd345bef8997b9f61",
+      "pr": 24,
+      "pr_ci": 46585384477,
+      "main_ci": 46585488107
+    },
+    {
+      "name": "cross-artifact-consistency-auditor",
+      "version": "unversioned",
+      "stage": "W02D.6",
+      "decision": "KEEP",
+      "selected_git_tree": "ed4b167004eb0b76db7f1968cf7e6fe10c5762f7",
+      "selected_files": 5,
+      "evidence_ref": "provenance/reconciliation/cross-artifact-consistency-auditor.json",
+      "merge": "c35ad81d53b7c334016471bcd345bef8997b9f61",
+      "pr": 24,
+      "pr_ci": 46585384477,
+      "main_ci": 46585488107
+    }
+  ],
+  "observed_remote": {
+    "pr": 24,
+    "pr_head": "e4af4d0946c738f46d457a3a9589c6b3fff4e109",
+    "pr_ci": 46585384477,
+    "pr_ci_conclusion": "success",
+    "merge": "c35ad81d53b7c334016471bcd345bef8997b9f61",
+    "main_ci": 46585488107,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "main_tree": "4a19eb07034fd4e91a354e77fdb3f77a99f2eff8",
+    "all_w02d_steps": "success"
+  },
+  "local_observations": {
+    "historical_tree_records": 22,
+    "origin_records": 47,
+    "all_indexed_file_objects_verified": true,
+    "containing_archive_records_verified": 19,
+    "containing_archive_records_unavailable": 3,
+    "selected_files": 33,
+    "exact_packages": 6,
+    "package_validations_passed": 6,
+    "legacy_test_methods": 15,
+    "composition_test_methods": 9,
+    "total_test_methods": 24,
+    "fixture": {
+      "path": "tests/test_w02d_revision_composition.py",
+      "sha256": "5dcbae63896f3e48d4e877674ebd059007bb41d0956d125dfd219abdb7d5606c",
+      "git_blob": "f17c52e9d4a123d69c91fe8336a9da4bad63aa78"
+    },
+    "legacy_test_log_sha256": "000e587d84c919d8a85d71d93c18d61f535792296cc6dd0b3cc5a5f4712dd74f",
+    "composition_test_log_sha256": "5d48072d926281552915b4a1306d93a0148c60fe5546b1506f5ebc250063ede5"
+  },
+  "acceptance": {
+    "preservation": "Two-slot local impossibility and coupled witness, third-slot countercase; correct specification rather than single passed predicate.",
+    "changed_premise": "Complete alternative support routes; invariant quantity 1m = 100cm versus equal raw number with changed meaning 1m != 1cm.",
+    "rollback": "Mixed intermediate revisions violate joint invariant; isolated synthetic rollback keeps protected independent bytes.",
+    "delivery": "Actual existing helper detects stale parent, missing source, stale QA. Real local canonical re-export restores byte association without inventing QA.",
+    "cross_artifact_and_acceptance": "A fabricated declaration can match byte bindings while actual derived value is wrong; correct meaning is not an observed revision-bound action. Require actual appropriate evidence."
+  },
+  "limits": [
+    "All indexed member objects of 22 historical tree records verified. Three containing archive records not available, including two entrypoint-only captures; do not claim full original archive recovery. Full seed archive unavailable; six baseline entry hashes match the pinned workfront.",
+    "Four source headings have no numeric version; catalog records unversioned identity. Only Preserve First Repair entry heading and reference append changed versus the observed backup. All other five owners retained exact source trees.",
+    "24 deterministic local tests are not Skill trials, proof of universal semantic checking, native installation, global novelty or measured model benefit. No protected study execution. Individual local validation receipts are historical; this observed main receipt and WORKFRONT supersede their pending-admission states."
+  ],
+  "workfront_after_closure": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 42,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "REVIEW_PENDING": 197,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  },
+  "next": {
+    "batch": "W05A",
+    "rank": 9,
+    "first_owner": "adaptive-diagnostic-learning",
+    "action": "W05A_01_ADAPTIVE_DIAGNOSTIC_LEARNING_CUMULATIVE_RECONCILIATION",
+    "scope": "Reconcile source-bound adaptive learning, training design, multilingual terminology, visual explanation and human writing. Preserve fresh-family and delayed assessment separation, localized equivalence, visual qualifiers and natural writing voice; no efficacy claim from synthetic checks. Do not start until requested."
+  }
+}
