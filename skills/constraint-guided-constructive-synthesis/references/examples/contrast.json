@@ -1,0 +1,211 @@
+{
+  "variables": [
+    "x",
+    "y"
+  ],
+  "constants": [
+    0,
+    1
+  ],
+  "operators": [
+    "add",
+    "sub",
+    "neg",
+    "min",
+    "max"
+  ],
+  "rows": [
+    {
+      "id": "r0",
+      "values": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": "r1",
+      "values": [
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "r2",
+      "values": [
+        -1,
+        1
+      ]
+    },
+    {
+      "id": "r3",
+      "values": [
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "r4",
+      "values": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r5",
+      "values": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "r6",
+      "values": [
+        1,
+        -1
+      ]
+    },
+    {
+      "id": "r7",
+      "values": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "r8",
+      "values": [
+        1,
+        1
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "swap_r0",
+      "terms": {
+        "r0": 2
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "shift_r0",
+      "terms": {
+        "r4": 1,
+        "r0": -1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "swap_r1",
+      "terms": {
+        "r1": 1,
+        "r3": 1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "shift_r1",
+      "terms": {
+        "r5": 1,
+        "r1": -1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "swap_r2",
+      "terms": {
+        "r2": 1,
+        "r6": 1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "swap_r3",
+      "terms": {
+        "r3": 1,
+        "r1": 1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "shift_r3",
+      "terms": {
+        "r7": 1,
+        "r3": -1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "swap_r4",
+      "terms": {
+        "r4": 2
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "shift_r4",
+      "terms": {
+        "r8": 1,
+        "r4": -1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "swap_r5",
+      "terms": {
+        "r5": 1,
+        "r7": 1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "swap_r6",
+      "terms": {
+        "r6": 1,
+        "r2": 1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "swap_r7",
+      "terms": {
+        "r7": 1,
+        "r5": 1
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "swap_r8",
+      "terms": {
+        "r8": 2
+      },
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "unit",
+      "terms": {
+        "r7": 1
+      },
+      "lower": 1,
+      "upper": 1
+    }
+  ],
+  "initial_constraints": [
+    "unit"
+  ],
+  "max_nodes": 5,
+  "max_attempts": 100000
+}

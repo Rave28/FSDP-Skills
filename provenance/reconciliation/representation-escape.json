@@ -1,0 +1,78 @@
+{
+  "skill": "representation-escape",
+  "stage": "W03B.3",
+  "version": "1.1",
+  "state": "LOCAL_VALIDATED_REMOTE_INTEGRATION_PENDING",
+  "decision": "KEEP",
+  "base_main": "ef6120b3f142253c542986dfc30f6b8a0e8822f4",
+  "base_tree": "93dc21301375c2f938ac85ca4e2965c22814d6b2",
+  "baseline": {
+    "archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "member_prefix": "skills/representation-escape/",
+    "entry_sha256": "62d57b0c159400e5a114ac173388c7dc0d3815b5ef0ccf6b897167fa6793f4e7"
+  },
+  "historical_vault": {
+    "sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "identity": "Use indexed tree and archive digests; historical raw archives stay offline."
+  },
+  "historical_sources": [
+    {
+      "tree_sha256": "c9fbc8cf13badd144c07519c7cbc103cc2502a5b6fa82a4e4f91e06d665f87fb",
+      "archive_sha256": "95ff28461751b3aea80d630e5a55efa1c48c53fc8060460ab4178d96d6e44e98",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "fe80865d81c1d74ce0509a103b6cfb2425e4b9ade31d6e9f9dc74bf4600e54b9",
+      "archive_sha256": "67dc7d1fe91404b32fd12632d2549ca99a7fb35fb6ae58034ba6094247057adf",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "ce74d405dab77b65a72e3c4e7a4fb2fb14b13651d02bfa6b800e3f809f443321",
+      "archive_sha256": "49a4b9aa0d8677c34bb88380601499569f5d0a4cd19071c55facc9acfb16bbfa",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "d486829c6010a582af910cf204b0ef0451982637420c7b8c2e0f6500736c6c83",
+      "archive_sha256": "e31480b5b23ed70254005f2b1bcdf3080f6b737c42970b57ad3d407f7e1befe8",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    },
+    {
+      "tree_sha256": "f7453f78cd7d5f0b608c62a55f375f342090286b7a7d1443b61bbdee72dd22df",
+      "archive_sha256": "76a52f50204f432432cddd8310412ad1297eb72952f933fd20c795d3eaf30e0d",
+      "coverage": "READ_IN_LOCAL_RECONCILIATION",
+      "index_key": "SKILL_VERSIONS.csv: tree_sha256"
+    }
+  ],
+  "cumulative": {
+    "archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "member": "packages/representation-escape/skill.zip",
+    "member_sha256": "49a4b9aa0d8677c34bb88380601499569f5d0a4cd19071c55facc9acfb16bbfa"
+  },
+  "selected_file_map": {
+    "SKILL.md": "62d57b0c159400e5a114ac173388c7dc0d3815b5ef0ccf6b897167fa6793f4e7",
+    "agents/openai.yaml": "e8dd537cbf1551071f6892508daf99b5834e127d8afdbf2f355d745c15d16c22",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "references/finite-boolean-example.md": "7732c8620f556db200adba232ad101d002ec825a4f41a119c97553b9ebb4a359",
+    "references/transfer-and-evidence.md": "3110c15952262425bafae384717cc9ce46331a334c2097a57d5ba24f12219569",
+    "scripts/boolean_closure.py": "b5b3e1b71bbf4538e272faaa54d7b17371dcb0818bca7ba2cd6a4f94a07a6840"
+  },
+  "selected_git_tree": "b847849ba7d5232437f667885e15260d95489121",
+  "package_sha256": "522d44783148bd01a04fc97515cdfeb0bbf21bb21897e9e40876f49b20627da3",
+  "delta": "Retain exact six-file owner backup; cumulative package agrees byte-for-byte. Preserve invariant proof versus exact grammar exhaustion versus speculative bottleneck, admissible primitive, finite Boolean helper, and conditioned nonproduct feasible-family construction. Direct adequate grammar is a nontrigger.",
+  "tests": {
+    "local_observed": "Five shared composition tests include independent vector truth-table closure on all sixteen gate menus, one-bit XNOR obstruction/escape, direct AND and two-read nontriggers, and independent versus coupled feasible family.",
+    "composition_fixture": "tests/test_w03b_consumer_composition.py",
+    "composition_sha256": "008a391c7bfe299fb45ce9c2fcd32343145711e1b4174f6b6217473478a825f6",
+    "scope": "Exact declared finite/symbolic models, not model trials. Three selected trees and packages matched all local bytes; full repository CI pending."
+  },
+  "rollback": "Revert scoped admission commit; original backup and historical source packages remain unchanged.",
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "novelty": "UNVERIFIED",
+  "protected_studies": "UNCHANGED"
+}

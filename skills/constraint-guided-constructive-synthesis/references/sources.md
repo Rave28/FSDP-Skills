@@ -1,0 +1,11 @@
+# Source study and boundaries
+
+Date: 2026-11-26. Selective original-source abstracts and relevant text passages, not exhaustive literature review. No upstream implementation executed or copied.
+
+- Alur et al., Syntax-Guided Synthesis, FMCAD 2013, DOI https://doi.org/10.1109/FMCAD.2013.6679385 ; accessible author manuscript https://escholarship.org/uc/item/1g67m7hp . Inspected abstract and section on CEGIS and enumeration. Adapt specification/grammar separation, feedback of falsifying cases, and equivalence on concrete examples. The finite relational helper is a local bounded adaptation, not a new general synthesis algorithm.
+- Romera-Paredes et al., Mathematical discoveries from program search with large language models, Nature, DOI https://doi.org/10.1038/s41586-023-06924-6 . Inspected abstract: programs generating constructions plus evaluator feedback. Transfer the search-for-generator operation, not their LLM/evolutionary implementation or performance results.
+- Shojaee et al., LLM-SR: Scientific Equation Discovery via Programming with Large Language Models, arXiv https://arxiv.org/abs/2404.18400 ; ICLR 2025 record. Inspected abstract: equation skeleton proposals combined with parameter optimization and evaluator feedback. Transfer the separation of structure from parameter fitting. No equation-discovery dataset or external model executed.
+- cvc5 official overview https://cvc5.github.io/ and example index https://cvc5.github.io/docs/cvc5-1.0.0/examples/examples.html . Provides SMT and SyGuS capabilities for suitable larger/formal tasks. Not installed or executed here; check actual available version and theory before use.
+- Shojaee et al., LLM-SRBench, arXiv https://arxiv.org/abs/2504.10415 . Abstract describes transformed and synthetic equation problems to reduce trivial memorization. Motivates distinguishing rediscovery from novel discovery, not reuse of their evaluation or a performance claim about this Skill.
+
+The median/order-statistic construction and threshold-homomorphism argument, minimum finite tree check, and relational contrast are independently derived worked examples of established mathematical ideas. They are not global novelty claims. The only actual execution is local Python on public synthetic inputs, not an external AI system, a comparative model trial, or a physical measurement.

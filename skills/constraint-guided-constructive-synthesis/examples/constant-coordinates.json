@@ -1,0 +1,18 @@
+{
+  "variables": [
+    "x",
+    "y"
+  ],
+  "polynomials": [
+    [
+      {
+        "powers": [
+          0,
+          0
+        ],
+        "coefficient": 7
+      }
+    ],
+    []
+  ]
+}

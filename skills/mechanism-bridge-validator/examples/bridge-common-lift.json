@@ -1,0 +1,61 @@
+{
+  "source": {
+    "states": {
+      "cold": {
+        "observation": "ready",
+        "property": "safe",
+        "actions": {
+          "advance": "done"
+        }
+      },
+      "done": {
+        "observation": "done",
+        "property": "complete",
+        "actions": {
+          "hold": "done"
+        }
+      }
+    },
+    "initial": [
+      "cold"
+    ]
+  },
+  "target": {
+    "states": {
+      "a": {
+        "observation": "ready",
+        "property": "safe",
+        "actions": {
+          "pumpA": "d"
+        }
+      },
+      "b": {
+        "observation": "ready",
+        "property": "safe",
+        "actions": {
+          "pumpA": "d"
+        }
+      },
+      "d": {
+        "observation": "done",
+        "property": "complete",
+        "actions": {
+          "stay": "d"
+        }
+      }
+    },
+    "initial": [
+      "a",
+      "b"
+    ]
+  },
+  "state_map": {
+    "a": "cold",
+    "b": "cold",
+    "d": "done"
+  },
+  "action_map": {
+    "pumpA": "advance",
+    "stay": "hold"
+  }
+}

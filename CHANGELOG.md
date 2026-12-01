@@ -126,3 +126,9 @@
 - Record W03B.1 observed PR 18 merge and main CI 46574761809 success.
 
 - W03B.2 CI repair (PR 19 first run 46575816775, job 142397897765): all new tests succeeded, but the retained rowspace test module could not import SymPy in the Python 3.14 runner. Locally reproduce with Python 3.13.5 `-S`; 14 rowspace tests pass with existing SymPy 1.14.0 and mpmath 1.3.0. Supply those exact wheel versions and SHA256 hashes from https://pypi.org/project/sympy/1.14.0/ and https://pypi.org/project/mpmath/1.3.0/ in an isolated ephemeral CI venv. Keep all tests and Skill bytes unchanged; remote revalidation required. No skipped tests or dependency upgrade.
+
+## Reconciliation W03B.3-5 (2026-12-01)
+
+- Admit Representation Escape 1.1 and Constraint-Guided Constructive Synthesis 1.3 without artificial revisions; restore the bridge-direction reference in Mechanism Bridge Validator 1.5 while retaining the current backup icon and other resources.
+- Preserve 46 selected files with exact tree and package identities; 20 of 21 indexed historical trees read, one partial snapshot unavailable. 36 local test methods passed (22 synthesis, 9 bridge, 5 shared composition); all sixteen Boolean operator menus independently checked. Add shared composition to repository tests and existing owner suites to CI. Distinguish proof, scoped grammar exhaustion, admissible observation, and source-to-target policy lift from trace transfer.
+- Record W03B.2 merge/CI closure. Current admission rows remain in progress until reviewed PR and main CI are observed. No protected study, native installation or measured model-benefit claim.
