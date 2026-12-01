@@ -1,0 +1,14 @@
+interface:
+  display_name: Test Driven Development
+  short_description: Drives development with tests. Use when implementing any logic,
+    fixing any bug, or changing any behavior. Use when you need to prove that code
+    works, when a bug report arrives,...
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

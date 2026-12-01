@@ -1,0 +1,50 @@
+{
+  "base_main": "2189c37f18c7819cd858ac77fe3b9aea4a2443f5",
+  "base_tree": "635f3c1049b418d1552af977dd8d78948c0987b6",
+  "decision": "ENHANCE",
+  "functional_delta": "Distinguish compilation from externally valid publication; bind coupled changes, feature-flag isolation and actual rollback boundary.",
+  "limits": [
+    "All five exact nested converted-source entrypoint pins and current reader bodies matched; full backup and seed containers not recovered. The pinned vault has zero indexed standalone historical tree candidates for these owners; no claim of exhaustive account history.",
+    "Five package byte maps checked; no native installation, runtime routing or measured model-performance claim. The 18 executable tests are a single synthetic local suite, not five separate validation runs.",
+    "The known bad and corrected range fixtures are constructed examples, not an observed defect in an external production service. The shortest claim is over order-preserving subsequences under the specified deterministic probe, not general causality or production transaction safety.",
+    "Repository-wide check delegated to actual exact-tree CI; local work was scoped to the selected packages."
+  ],
+  "local_test_methods": 0,
+  "name": "incremental-implementation",
+  "package_sha256": "97db4e708896c79ac6ea1af5d3510ebf8782098679e76c8e766ca6ed52bf5d5d",
+  "rollback": "Revert the scoped owner admission and dependent receipt updates through a reviewed branch/PR, preserving original mounted source bytes; do not overwrite installation.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "8fb5fe563519f0d02e527ea24e5474cfaec6c6acdb27ca836c20754e20f9fcf6",
+    "agents/openai.yaml": "dd1c2db6691117d2bd6520a2c72b3c1a22ceb2b8864b819cfd1a4fc4760de0d3",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "references/definition-of-done.md": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee"
+  },
+  "source_binding": {
+    "backup_container_verified": false,
+    "backup_entry_pin_matched": true,
+    "backup_entry_sha256": "203849f4f31e8084b23910dfc8c14ddf326e878b8b639f7a16a300288714deac",
+    "backup_entrypoint": "skills/chatgpt-compatible-agent-skills/converted-skills/incremental-implementation/SKILL.md",
+    "disposition": "EXACT_NESTED_BACKUP_ENTRY_PIN_AND_CURRENT_READER_MATCH; NO_INDEXED_STANDALONE_MAPS",
+    "historical_maps_indexed": 0,
+    "historical_maps_inspected": 0,
+    "historical_trees": [],
+    "mounted_source_files": {
+      "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "SKILL.md": "203849f4f31e8084b23910dfc8c14ddf326e878b8b639f7a16a300288714deac",
+      "agents/openai.yaml": "dd1c2db6691117d2bd6520a2c72b3c1a22ceb2b8864b819cfd1a4fc4760de0d3",
+      "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+      "references/definition-of-done.md": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee"
+    },
+    "origins": [],
+    "reader_body_matches_mount": true,
+    "reader_body_sha256": "b2fbae1c6b41e9c5d07f77b2b718092cc71b045abf68175524b4a759e0536a85",
+    "seed_container_verified": false,
+    "seed_entry_sha256": null
+  },
+  "stage": "W04B.2",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "validation": "18-test shared executable stateful contract and trace-reduction suite owned by debugging; other owners are instruction extensions and package/preservation checks, not independently measured model behavior.",
+  "version": "1.1-local"
+}

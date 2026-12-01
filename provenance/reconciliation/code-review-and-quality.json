@@ -1,0 +1,52 @@
+{
+  "base_main": "2189c37f18c7819cd858ac77fe3b9aea4a2443f5",
+  "base_tree": "635f3c1049b418d1552af977dd8d78948c0987b6",
+  "decision": "ENHANCE",
+  "functional_delta": "Review the same consumer oracle on known bad and corrected paths, verify protected state and follow-on behavior, qualify unavailable counterfactuals.",
+  "limits": [
+    "All five exact nested converted-source entrypoint pins and current reader bodies matched; full backup and seed containers not recovered. The pinned vault has zero indexed standalone historical tree candidates for these owners; no claim of exhaustive account history.",
+    "Five package byte maps checked; no native installation, runtime routing or measured model-performance claim. The 18 executable tests are a single synthetic local suite, not five separate validation runs.",
+    "The known bad and corrected range fixtures are constructed examples, not an observed defect in an external production service. The shortest claim is over order-preserving subsequences under the specified deterministic probe, not general causality or production transaction safety.",
+    "Repository-wide check delegated to actual exact-tree CI; local work was scoped to the selected packages."
+  ],
+  "local_test_methods": 0,
+  "name": "code-review-and-quality",
+  "package_sha256": "ef5f3695c6f5e513266e63233c2d8af0ce8ce9be75de71509f6cde15206efe89",
+  "rollback": "Revert the scoped owner admission and dependent receipt updates through a reviewed branch/PR, preserving original mounted source bytes; do not overwrite installation.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "87a8357f0494e1fa1763cf0c9d3c0afc34410495d361f324187978877e8da07f",
+    "agents/openai.yaml": "a00f1118ec25807ad62f2457c5d8e7b6f2314ee23c318ae8fb76e4d750c3b30e",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "references/performance-checklist.md": "628539583b7f515f84d0b8e4f4210ccdc0449afd31901149a078209f0769e654",
+    "references/security-checklist.md": "56ffac21ef2226d41a47753ff691633451e313b068ce6020e07a1c9617c421ab"
+  },
+  "source_binding": {
+    "backup_container_verified": false,
+    "backup_entry_pin_matched": true,
+    "backup_entry_sha256": "f4ea23f00821fcb6123724ef040d6bcf714dc58e5781b1d2d236c4b51bfe9b43",
+    "backup_entrypoint": "skills/chatgpt-compatible-agent-skills/converted-skills/code-review-and-quality/SKILL.md",
+    "disposition": "EXACT_NESTED_BACKUP_ENTRY_PIN_AND_CURRENT_READER_MATCH; NO_INDEXED_STANDALONE_MAPS",
+    "historical_maps_indexed": 0,
+    "historical_maps_inspected": 0,
+    "historical_trees": [],
+    "mounted_source_files": {
+      "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "SKILL.md": "f4ea23f00821fcb6123724ef040d6bcf714dc58e5781b1d2d236c4b51bfe9b43",
+      "agents/openai.yaml": "a00f1118ec25807ad62f2457c5d8e7b6f2314ee23c318ae8fb76e4d750c3b30e",
+      "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+      "references/performance-checklist.md": "628539583b7f515f84d0b8e4f4210ccdc0449afd31901149a078209f0769e654",
+      "references/security-checklist.md": "56ffac21ef2226d41a47753ff691633451e313b068ce6020e07a1c9617c421ab"
+    },
+    "origins": [],
+    "reader_body_matches_mount": true,
+    "reader_body_sha256": "79324a747456d78a0b22793d2aa918d94b1c1d350dc4460cf3cfda8cf0ffc306",
+    "seed_container_verified": false,
+    "seed_entry_sha256": null
+  },
+  "stage": "W04B.5",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "validation": "18-test shared executable stateful contract and trace-reduction suite owned by debugging; other owners are instruction extensions and package/preservation checks, not independently measured model behavior.",
+  "version": "1.1-local"
+}

@@ -152,6 +152,20 @@
     },
     {
       "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "eb4c3cf54f0eb9285a9ffa7ca4383205bb469448be2df4d875e05c2266f3240a",
+        "agents/openai.yaml": "29cdea8430826adb41d1045e476ce03c6ff249ebfb5bcfe613d42b6f2701a6ef",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+      },
+      "last_change_note": "Declare response and state/effect semantics separately; preserve omission and existing response contract, distinguish rejection from unknown outcome. Exact nested backup entrypoint and current reader matched; no standalone historical maps indexed.",
+      "name": "api-and-interface-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/api-and-interface-design.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "53ecbd1413c14240a6a1b92f6d59f57b3690494a20af42ebab6806b4ff7757d7",
         "agents/openai.yaml": "58ca4a6fdcd4ec5f4761fd95925fa6580b46c52ddbbeb1f9ad21a0b3f9d4cd86",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -377,6 +391,22 @@
       "source": "provenance/reconciliation/certified-generative-observer.json",
       "status": "ADMITTED",
       "version": "1.6"
+    },
+    {
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "87a8357f0494e1fa1763cf0c9d3c0afc34410495d361f324187978877e8da07f",
+        "agents/openai.yaml": "a00f1118ec25807ad62f2457c5d8e7b6f2314ee23c318ae8fb76e4d750c3b30e",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "references/performance-checklist.md": "628539583b7f515f84d0b8e4f4210ccdc0449afd31901149a078209f0769e654",
+        "references/security-checklist.md": "56ffac21ef2226d41a47753ff691633451e313b068ce6020e07a1c9617c421ab"
+      },
+      "last_change_note": "Review the same consumer oracle on known bad and corrected paths, verify protected state and follow-on behavior, qualify unavailable counterfactuals. Exact nested backup entrypoint and current reader matched; no standalone historical maps indexed.",
+      "name": "code-review-and-quality",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/code-review-and-quality.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {
@@ -755,6 +785,25 @@
       "source": "provenance/reconciliation/curriculum-and-training-design.json",
       "status": "ADMITTED",
       "version": "1.3"
+    },
+    {
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "8f58afc0229f8c593b161d3372024b28bd8d02570cfad7fce6ef2fdc9ee60406",
+        "agents/openai.yaml": "c211c191d91726851fa1364ec239168d22ea9b3fc5ade5ef8f7d412826d832a4",
+        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "references/failure-trace-reduction.md": "f9d50fda3efd32c2ffccc8652da3cbbffb8ae744177c1ea9a87851a95eb41774",
+        "scripts/trace_reduction.py": "86f610340573dd252f5636708fff009c812c087aadd15ef58dbd26775a10bdcd",
+        "tests/range_fixture.py": "473b833597140c6f65ae3708f01d078bb042cbb1e696ce8f6651ea1a6d8bae70",
+        "tests/test_failure_contract.py": "c866f2e230f989f278c566f0649a39ee9ddf791cab855502f3493dbaffc57433",
+        "tests/test_trace_reduction.py": "5ab3da3ecc443d13a729f8c6e7f7943079420448b17b0c82b90e149b82d64b02"
+      },
+      "last_change_note": "Add bounded exact signature-preserving subsequence reducer, uncertainty-aware witness status, and executable rejected-update regression contrast. Exact nested backup entrypoint and current reader matched; no standalone historical maps indexed.",
+      "name": "debugging-and-error-recovery",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/debugging-and-error-recovery.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {
@@ -1345,6 +1394,21 @@
       "source": "provenance/reconciliation/idea-refine.json",
       "status": "ADMITTED",
       "version": "2.2"
+    },
+    {
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "8fb5fe563519f0d02e527ea24e5474cfaec6c6acdb27ca836c20754e20f9fcf6",
+        "agents/openai.yaml": "dd1c2db6691117d2bd6520a2c72b3c1a22ceb2b8864b819cfd1a4fc4760de0d3",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "references/definition-of-done.md": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee"
+      },
+      "last_change_note": "Distinguish compilation from externally valid publication; bind coupled changes, feature-flag isolation and actual rollback boundary. Exact nested backup entrypoint and current reader matched; no standalone historical maps indexed.",
+      "name": "incremental-implementation",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/incremental-implementation.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {
@@ -2264,6 +2328,22 @@
       "source": "provenance/reconciliation/temporal-attribution-auditor.json",
       "status": "ADMITTED",
       "version": "1.1"
+    },
+    {
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "86ac53f88cf60ae704feebf7149efd2b94cdf0889e07d283bd83766c85dbb347",
+        "agents/openai.yaml": "c3c151a879158c39e1248a964090610e2932bf2914cafb7785cb95ad6ff03d06",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "references/stateful-regression-witness.md": "1f2be978b0d4ad20b6badab9be1c01b80840ac7ab020174a563e70a7552002df",
+        "references/testing-patterns.md": "2502c02eee60a9e97f4256b318cdf2f1e22b045b78c6d9713fcb926b9dfc025e"
+      },
+      "last_change_note": "Freeze behavior-specific RED and GREEN witnesses; check protected state and legitimate continuation; qualify preservation tests and independent review. Exact nested backup entrypoint and current reader matched; no standalone historical maps indexed.",
+      "name": "test-driven-development",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/test-driven-development.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {

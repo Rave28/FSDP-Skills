@@ -1,0 +1,14 @@
+interface:
+  display_name: API And Interface Design
+  short_description: Guides stable API and interface design. Use when designing APIs,
+    module boundaries, or any public interface. Use when creating REST or GraphQL
+    endpoints, defining type contracts...
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
