@@ -193,6 +193,24 @@
     },
     {
       "files": {
+        "SKILL.md": "e5a26886dd3a04c05b1e1c4d4093b042ec2de84e1070f90c6f4ff50100067e0f",
+        "agents/openai.yaml": "4bfdeb61eb0bf4cb0871b9414749f062a18d9ca6b753d56e24e99571d2944bc9",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/lineage-case.json": "329b1cbfc0b8d94d4387d49c1f6182a5b280e8415040d84097c57cfaa7b4926d",
+        "references/dependency-lineage.md": "2a85a0f012b23f43eddc316e8619724b53a21dbc82e065e73a79eae4b4e48821",
+        "references/trigger-cases.md": "78124e2a8315ab7d6d4378a12e9a6a612e36cba1225f641b87cc9cdeff95e40f",
+        "scripts/lineage.py": "0de8ab0ffe5ed9c2901ebcc189043ca785e9c358a0e297ba59827619a0dc2e17",
+        "tests/test_lineage.py": "175ceb844b9fbbdc6fe1efbc307ce186bb98a49f49f366d0990e7182457036cd"
+      },
+      "last_change_note": "Restore W4h shared-assumption distinction; add scope-bound dependency lineage and selective candidate identity; 33 local contract tests.",
+      "name": "evidence-claim-lineage",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/evidence-claim-lineage.json",
+      "status": "ADMITTED",
+      "version": "1.2"
+    },
+    {
+      "files": {
         "SKILL.md": "cba9222db32e426df006288dd500aa0d6f0758e02042ba21d6ae5d807c0dbbec",
         "agents/openai.yaml": "6d8f559d09ae16a2d7926e71e05d4bf7353b5ff25557667d3a0b80c558bd95d6",
         "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
