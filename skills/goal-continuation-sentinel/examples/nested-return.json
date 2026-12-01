@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "project_id": "research-demo",
+  "roadmap_revision": "roadmap-3",
+  "goals": {
+    "G": {
+      "revision": "g1",
+      "state": "CURRENT",
+      "source": "synthetic objective"
+    }
+  },
+  "missions": {
+    "A": {
+      "goal": "G",
+      "role": "MAIN",
+      "parent": null,
+      "source": "synthetic plan",
+      "exit_condition": null,
+      "exit_state": null,
+      "return_to": null
+    },
+    "B": {
+      "goal": "G",
+      "role": "ENABLING",
+      "parent": "A",
+      "source": "synthetic lemma study",
+      "exit_condition": "establish the required lemma or its obstruction",
+      "exit_state": "OPEN",
+      "return_to": {
+        "obligation": "proof",
+        "revision_at_capture": "p1",
+        "goal_revision_at_capture": "g1",
+        "roadmap_revision_at_capture": "roadmap-3",
+        "state_at_capture": "BLOCKED",
+        "capture_source": "synthetic entry snapshot"
+      }
+    },
+    "C": {
+      "goal": "G",
+      "role": "REPAIR",
+      "parent": "B",
+      "source": "synthetic boundary audit",
+      "exit_condition": "resolve boundary assumption",
+      "exit_state": "REACHED",
+      "return_to": {
+        "obligation": "lemma",
+        "revision_at_capture": "l1",
+        "goal_revision_at_capture": "g1",
+        "roadmap_revision_at_capture": "roadmap-3",
+        "state_at_capture": "READY",
+        "capture_source": "synthetic entry snapshot"
+      }
+    }
+  },
+  "obligations": {
+    "proof": {
+      "mission": "A",
+      "revision": "p1",
+      "state": "BLOCKED",
+      "replacement": null,
+      "evidence": "synthetic: missing lemma"
+    },
+    "lemma": {
+      "mission": "B",
+      "revision": "l1",
+      "state": "READY",
+      "replacement": null,
+      "evidence": "synthetic: boundary resolved"
+    },
+    "audit": {
+      "mission": "C",
+      "revision": "a1",
+      "state": "DONE",
+      "replacement": null,
+      "evidence": "synthetic: check complete"
+    },
+    "extend-audit": {
+      "mission": "C",
+      "revision": "a2",
+      "state": "READY",
+      "replacement": null,
+      "evidence": "synthetic: optional extension"
+    }
+  },
+  "focus": "C",
+  "proposal": {
+    "id": "P1",
+    "project_id": "research-demo",
+    "roadmap_revision": "roadmap-3",
+    "goal": "G",
+    "goal_revision": "g1",
+    "mission": "B",
+    "kind": "RETURN",
+    "obligation": "lemma",
+    "obligation_revision": "l1"
+  }
+}

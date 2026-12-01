@@ -156,6 +156,29 @@
     },
     {
       "files": {
+        "SKILL.md": "dac2babfb862b5144acaf93ec048d8df7d86a241f0b10c3aed4bfe1ee2202dde",
+        "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/nested-return.json": "39a39f6a935d463b92eacc13ee846582de28770e0533f93356da1675d9bff74d",
+        "references/consumer-bound-return.md": "75ce87ee78a8ed1835d3253562c97982718b3c9a742f0f278be19a0205ec8c24",
+        "references/drift-and-direct-science-nontriggers.md": "762691d7d7b9158845dc940e56e70d1d5e6cf2e3d89bf85959ff5068db00f832",
+        "references/goal-continuation-card.md": "b7d01ea290e94d0a109ed3d679a8a2ad6a5c2dfd560d2ea6d8a2f194a59995cf",
+        "references/return-aware-recommendations.md": "68a57a1c9ccfa21adee318f4e6e75b3c18bdb70f837d2d863151054cc8a80adc",
+        "references/return-behavioral-evaluation.md": "6e924f8964b379adbcb1dd9d08f841c17024819af201689c43783ac4a87a3ac5",
+        "references/return-checker-contract.md": "6d70c8d1fc14ab53006f9a33211edc88f1da22a33bc2349ac31848136d7e6eb0",
+        "references/trajectory-alignment-gdci.md": "d1be467d35a6b9586e1c41706ae79fef1ff91930b7d0bf6f7a14799f08ece27c",
+        "scripts/check_return.py": "0e6fbd6762881882549e5ece206f4c9d601ff06e8fa984e1e24882c8c5969240",
+        "scripts/test_check_return.py": "a16d9be89c4e0260a8731d61016a5b7235197092fa8befebc2d240abdb145a8c"
+      },
+      "last_change_note": "Retain v1.3 enabling-to-parent conversion and return identity checks; distinguish partial current parent input, declared readiness and actual return applicability.",
+      "name": "goal-continuation-sentinel",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/goal-continuation-sentinel.json",
+      "status": "ADMITTED",
+      "version": "1.4"
+    },
+    {
+      "files": {
         "SKILL.md": "6c0c11a92b3a53ed77430ff9ad7c12d827f9eae6a4399a17f9a0e993c5dc254d",
         "agents/openai.yaml": "7dbdebc94bfbd70481109f5463e96670c4e595e405d75e9afc8ecb97d47fdf99",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",

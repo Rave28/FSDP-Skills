@@ -1,0 +1,226 @@
+{
+  "added_from_backup": [
+    "references/consumer-bound-return.md"
+  ],
+  "added_from_seed": [
+    "references/consumer-bound-return.md"
+  ],
+  "backup_file_map": {
+    "SKILL.md": "d2577bd3d401bf8fb9735c4417125822f1e03ca62355082b14985f508e8a2ca0",
+    "agents/openai.yaml": "3bd0dd7b5499c133a454977750668e74c827ad455df2848160a43301586be613",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/nested-return.json": "39a39f6a935d463b92eacc13ee846582de28770e0533f93356da1675d9bff74d",
+    "references/drift-and-direct-science-nontriggers.md": "762691d7d7b9158845dc940e56e70d1d5e6cf2e3d89bf85959ff5068db00f832",
+    "references/goal-continuation-card.md": "b7d01ea290e94d0a109ed3d679a8a2ad6a5c2dfd560d2ea6d8a2f194a59995cf",
+    "references/return-aware-recommendations.md": "68a57a1c9ccfa21adee318f4e6e75b3c18bdb70f837d2d863151054cc8a80adc",
+    "references/return-behavioral-evaluation.md": "6e924f8964b379adbcb1dd9d08f841c17024819af201689c43783ac4a87a3ac5",
+    "references/return-checker-contract.md": "6d70c8d1fc14ab53006f9a33211edc88f1da22a33bc2349ac31848136d7e6eb0",
+    "references/trajectory-alignment-gdci.md": "d1be467d35a6b9586e1c41706ae79fef1ff91930b7d0bf6f7a14799f08ece27c",
+    "scripts/check_return.py": "0e6fbd6762881882549e5ece206f4c9d601ff06e8fa984e1e24882c8c5969240",
+    "scripts/test_check_return.py": "a16d9be89c4e0260a8731d61016a5b7235197092fa8befebc2d240abdb145a8c"
+  },
+  "claim_boundary": "Source tree reconciliation, declared contract checks and tested software behavior only; no exhaustive historical semantic coverage, native activation or measured model efficacy.",
+  "cross_owner_check": "tests/test_w02a_consumer_handoff.py (12 local public synthetic contract tests)",
+  "decision": "ENHANCE",
+  "fresh_local_tests": {
+    "count": 37,
+    "inherited": 37,
+    "log_sha256": "7ffb2fdf3b000414ea8845255cb73b92b93b6257a2e59b5626add5e9c9a49aac",
+    "new": 0,
+    "result": "PASS"
+  },
+  "historical_changed_relative_paths": [
+    "SKILL.md",
+    "agents/openai.yaml"
+  ],
+  "historical_resource_trees": [
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "agents/openai.yaml"
+      ],
+      "entry_sha256": "442fe5f8749cee5ead4782c4bf1cc8edfe7ff7d6698be10aa936e767e4fbbe61",
+      "exact_selected_members": 2,
+      "heading": "Goal Continuation Sentinel",
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILLS_STAGE_J1_GP03_20261124.zip!/FSDP_GP_STAGE_J1_20261124/packages/goal-continuation-sentinel/skill.zip!/goal-continuation-sentinel/",
+      "observed_members": 4,
+      "source_archive_sha256": "3fc07665289d7ee09ab82beb8eed091843c5a6fc30af548664c193c769ed0abd",
+      "tree_sha256": "2ee0c31e4e44f79857ddaeb3cc23f2ec9e1faad3393ccecf6694456d5f20e2c3",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "1a30e73a05b73fb9df112af3f1aec3771dae723ee1a15c7cb567d22576c82a3b",
+      "exact_selected_members": 0,
+      "heading": "Goal Continuation Sentinel",
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILL_ARCHITECTURE_DESIGN_001_STAGED.zip!/goal-continuation-sentinel/",
+      "observed_members": 1,
+      "source_archive_sha256": "b64f020273c26b98f0992360f142863d1023211795225c9fd8bb6742ce9370f9",
+      "tree_sha256": "54b3059a6ef3476e933a41bd1b86e353c73a4d83d02125ddb458804f955ae359",
+      "tree_status": "ENTRYPOINT_ONLY"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "agents/openai.yaml"
+      ],
+      "entry_sha256": "442fe5f8749cee5ead4782c4bf1cc8edfe7ff7d6698be10aa936e767e4fbbe61",
+      "exact_selected_members": 3,
+      "heading": "Goal Continuation Sentinel",
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_37_SKILLS_PORTFOLIO_20261124.zip!/skills/goal-continuation-sentinel/skill.zip!/goal-continuation-sentinel/",
+      "observed_members": 5,
+      "source_archive_sha256": "714ab7a3f041f1c04c9178be191ce2bcf4a4eaa0edb0fc979ee1aa002c783aa1",
+      "tree_sha256": "7f1ea43ae42e0b11e6ed184c86e0001a6f81694b8a4720ff315c1ff4d0c2c0f6",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "agents/openai.yaml"
+      ],
+      "entry_sha256": "76c951068cac781f380606f8028aaa09477590ec98f76db8491d69bb295ed369",
+      "exact_selected_members": 4,
+      "heading": "Goal Continuation Sentinel - v1.1 GDCI candidate",
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/FSDP_SKILLS_AND_SOURCES_20261125.zip!/01_SKILLS/01_GDCI_AND_CONTINUITY/goal-continuation-sentinel/skill.zip!/goal-continuation-sentinel/",
+      "observed_members": 6,
+      "source_archive_sha256": "41df26b93ceb97f57c572b65fd9cb28ea8458027ed352509ed939e9bd475cff5",
+      "tree_sha256": "93aa64398e382626d2685ff2ed03ec4d89ea4e02a7d7fbc5f319bc83a89d8232",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "agents/openai.yaml"
+      ],
+      "entry_sha256": "d2577bd3d401bf8fb9735c4417125822f1e03ca62355082b14985f508e8a2ca0",
+      "exact_selected_members": 10,
+      "heading": "Goal Continuation Sentinel - v1.2 Return-Aware Recommendation candidate (2026-11-28)",
+      "locator": "New folder (3).zip!/FSDP_SKILL_TRANSFER_18_20261129.zip!/skills/goal-continuation-sentinel/skill.zip!/goal-continuation-sentinel/",
+      "observed_members": 12,
+      "source_archive_sha256": "921274474aca629ba221dd1f668fba0616e280c97dff5d28a0d86a646e3def6d",
+      "tree_sha256": "1536a33abf7d6a1d6b76f69e0a4bca3391b7a924699d7f697248da11bd014af5",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "4b943491a052b7d80a48007f6b804bbf11296aaf962b8a504b1b7a4c4dad7e39",
+      "exact_selected_members": 11,
+      "heading": "Goal Continuation Sentinel - v1.3 Return-Aware Recommendation candidate (2026-11-29)",
+      "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/originals/W036A.zip!/dependencies/goal-continuation-sentinel-w031.zip!/goal-continuation-sentinel/",
+      "observed_members": 12,
+      "source_archive_sha256": "18e2458cc3c44f828c7d48fb51fa576b57322f296b1a6f85170c96d2ba1c7bda",
+      "tree_sha256": "7d9b9116d98f4b0555254bb17d474c35197d289ef08488fda305555a5c0c0b05",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    }
+  ],
+  "name": "goal-continuation-sentinel",
+  "native_installation": "NOT_VERIFIED",
+  "observed_mount_file_map": {
+    "SKILL.md": "4b943491a052b7d80a48007f6b804bbf11296aaf962b8a504b1b7a4c4dad7e39",
+    "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/nested-return.json": "39a39f6a935d463b92eacc13ee846582de28770e0533f93356da1675d9bff74d",
+    "references/drift-and-direct-science-nontriggers.md": "762691d7d7b9158845dc940e56e70d1d5e6cf2e3d89bf85959ff5068db00f832",
+    "references/goal-continuation-card.md": "b7d01ea290e94d0a109ed3d679a8a2ad6a5c2dfd560d2ea6d8a2f194a59995cf",
+    "references/return-aware-recommendations.md": "68a57a1c9ccfa21adee318f4e6e75b3c18bdb70f837d2d863151054cc8a80adc",
+    "references/return-behavioral-evaluation.md": "6e924f8964b379adbcb1dd9d08f841c17024819af201689c43783ac4a87a3ac5",
+    "references/return-checker-contract.md": "6d70c8d1fc14ab53006f9a33211edc88f1da22a33bc2349ac31848136d7e6eb0",
+    "references/trajectory-alignment-gdci.md": "d1be467d35a6b9586e1c41706ae79fef1ff91930b7d0bf6f7a14799f08ece27c",
+    "scripts/check_return.py": "0e6fbd6762881882549e5ece206f4c9d601ff06e8fa984e1e24882c8c5969240",
+    "scripts/test_check_return.py": "a16d9be89c4e0260a8731d61016a5b7235197092fa8befebc2d240abdb145a8c"
+  },
+  "observed_reader": {
+    "normalized_body_matches": [
+      "backup"
+    ],
+    "observed_body_fingerprint_fnv64": "23f0e26f3340ee30",
+    "reported_heading_version": "1.2",
+    "scope": "Read entrypoint body only; no complete runtime identity or installation observation."
+  },
+  "operation": "Retain v1.3 enabling-to-parent conversion and return identity checks; distinguish partial current parent input, declared readiness and actual return applicability.",
+  "prior_seed_file_map": {
+    "SKILL.md": "4b943491a052b7d80a48007f6b804bbf11296aaf962b8a504b1b7a4c4dad7e39",
+    "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/nested-return.json": "39a39f6a935d463b92eacc13ee846582de28770e0533f93356da1675d9bff74d",
+    "references/drift-and-direct-science-nontriggers.md": "762691d7d7b9158845dc940e56e70d1d5e6cf2e3d89bf85959ff5068db00f832",
+    "references/goal-continuation-card.md": "b7d01ea290e94d0a109ed3d679a8a2ad6a5c2dfd560d2ea6d8a2f194a59995cf",
+    "references/return-aware-recommendations.md": "68a57a1c9ccfa21adee318f4e6e75b3c18bdb70f837d2d863151054cc8a80adc",
+    "references/return-behavioral-evaluation.md": "6e924f8964b379adbcb1dd9d08f841c17024819af201689c43783ac4a87a3ac5",
+    "references/return-checker-contract.md": "6d70c8d1fc14ab53006f9a33211edc88f1da22a33bc2349ac31848136d7e6eb0",
+    "references/trajectory-alignment-gdci.md": "d1be467d35a6b9586e1c41706ae79fef1ff91930b7d0bf6f7a14799f08ece27c",
+    "scripts/check_return.py": "0e6fbd6762881882549e5ece206f4c9d601ff06e8fa984e1e24882c8c5969240",
+    "scripts/test_check_return.py": "a16d9be89c4e0260a8731d61016a5b7235197092fa8befebc2d240abdb145a8c"
+  },
+  "removed_from_any_observed_tree": [],
+  "rollback": {
+    "baseline_archive": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+    "prefix": "skills/goal-continuation-sentinel/",
+    "prior_seed_archive": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+    "selected_previous_map": {
+      "SKILL.md": "4b943491a052b7d80a48007f6b804bbf11296aaf962b8a504b1b7a4c4dad7e39",
+      "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/nested-return.json": "39a39f6a935d463b92eacc13ee846582de28770e0533f93356da1675d9bff74d",
+      "references/drift-and-direct-science-nontriggers.md": "762691d7d7b9158845dc940e56e70d1d5e6cf2e3d89bf85959ff5068db00f832",
+      "references/goal-continuation-card.md": "b7d01ea290e94d0a109ed3d679a8a2ad6a5c2dfd560d2ea6d8a2f194a59995cf",
+      "references/return-aware-recommendations.md": "68a57a1c9ccfa21adee318f4e6e75b3c18bdb70f837d2d863151054cc8a80adc",
+      "references/return-behavioral-evaluation.md": "6e924f8964b379adbcb1dd9d08f841c17024819af201689c43783ac4a87a3ac5",
+      "references/return-checker-contract.md": "6d70c8d1fc14ab53006f9a33211edc88f1da22a33bc2349ac31848136d7e6eb0",
+      "references/trajectory-alignment-gdci.md": "d1be467d35a6b9586e1c41706ae79fef1ff91930b7d0bf6f7a14799f08ece27c",
+      "scripts/check_return.py": "0e6fbd6762881882549e5ece206f4c9d601ff06e8fa984e1e24882c8c5969240",
+      "scripts/test_check_return.py": "a16d9be89c4e0260a8731d61016a5b7235197092fa8befebc2d240abdb145a8c"
+    }
+  },
+  "selected_file_map": {
+    "SKILL.md": "dac2babfb862b5144acaf93ec048d8df7d86a241f0b10c3aed4bfe1ee2202dde",
+    "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/nested-return.json": "39a39f6a935d463b92eacc13ee846582de28770e0533f93356da1675d9bff74d",
+    "references/consumer-bound-return.md": "75ce87ee78a8ed1835d3253562c97982718b3c9a742f0f278be19a0205ec8c24",
+    "references/drift-and-direct-science-nontriggers.md": "762691d7d7b9158845dc940e56e70d1d5e6cf2e3d89bf85959ff5068db00f832",
+    "references/goal-continuation-card.md": "b7d01ea290e94d0a109ed3d679a8a2ad6a5c2dfd560d2ea6d8a2f194a59995cf",
+    "references/return-aware-recommendations.md": "68a57a1c9ccfa21adee318f4e6e75b3c18bdb70f837d2d863151054cc8a80adc",
+    "references/return-behavioral-evaluation.md": "6e924f8964b379adbcb1dd9d08f841c17024819af201689c43783ac4a87a3ac5",
+    "references/return-checker-contract.md": "6d70c8d1fc14ab53006f9a33211edc88f1da22a33bc2349ac31848136d7e6eb0",
+    "references/trajectory-alignment-gdci.md": "d1be467d35a6b9586e1c41706ae79fef1ff91930b7d0bf6f7a14799f08ece27c",
+    "scripts/check_return.py": "0e6fbd6762881882549e5ece206f4c9d601ff06e8fa984e1e24882c8c5969240",
+    "scripts/test_check_return.py": "a16d9be89c4e0260a8731d61016a5b7235197092fa8befebc2d240abdb145a8c"
+  },
+  "semantic_dispositions": [
+    "Keep later 1.3 enabling conversion and return frame over reader/backup 1.2; no unconditional switch or financial gate on science.",
+    "Parent return readiness is conditional on the actual admitted current consumer input. A matched structural address does not establish applicability, permissions or semantic adequacy.",
+    "Independent blocked goal and ready artifact cases are handled with existing owner roles; preserve historical goals/return boundaries."
+  ],
+  "sources": {
+    "backup": {
+      "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+      "sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+    },
+    "derived_history": {
+      "archive": {
+        "name": "SKILL_DEVELOPMENT_SOURCES_2026-12-01 (1).zip",
+        "sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+        "verified_members": 59
+      },
+      "member": "03_RECOVERED_HISTORY/DEVELOPMENT_HISTORY_EN.md",
+      "scope": "Derived source report; not a full native history or independently observed historical experiment.",
+      "sha256": "db8842ed1d08885fbcd60233f3cc8e158004842a81215da3794ac8e43b0597fd"
+    },
+    "seed": {
+      "name": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+      "sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b"
+    }
+  },
+  "version": "1.4"
+}
