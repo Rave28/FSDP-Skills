@@ -64,6 +64,17 @@
       "pr_ci": 46573032176,
       "pr_ci_conclusion": "success",
       "pr_head": "7a3a0b219c6640fc278ebc73c035e0490b77c510"
+    },
+    "W03A.5": {
+      "main_ci": 46573925008,
+      "main_ci_conclusion": "success",
+      "main_ci_event": "push",
+      "main_tree": "00da1097b568b4d3619b623ded562336e36c88c3",
+      "merge": "73e46e2ee835dc1b8dd0993b72cae5770a62ba22",
+      "pr": 17,
+      "pr_ci": 46573873522,
+      "pr_ci_conclusion": "success",
+      "pr_head": "c7ba66de2ac75c1ea34221bd0283215ce35f64fb"
     }
   },
   "owners": [
@@ -244,5 +255,6 @@
     }
   ],
   "scientific_result": "Fixed-word endpoint blindness preserved. Adaptive three-step endpoint code proved, depth <=2 impossible, sharp final additive noise threshold e<1/9, quantization obstruction for arbitrary nonempty adaptive histories. The latter proof assumes an initially blind controller or nonempty execution even with full prior information.",
-  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING"
+  "state": "RECONCILED_MERGED",
+  "state_at_local_validation": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING"
 }
