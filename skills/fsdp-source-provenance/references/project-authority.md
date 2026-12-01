@@ -1,0 +1,14 @@
+# FSDP portable authority card (2026-10-31)
+
+Source basis: user-provided `FSDP_ROADMAP_V3_2026-10-31.zip`, its `AUTHORITY_CURRENT.json`, `PORTFOLIO_STATE_V3.json`, `WORKFLOW_POLICY_V3.json`, and the five reference sources. This is a **dated working snapshot**, not proof that the destination account has uploaded or installed these files. Read the live destination Project instructions and latest actual files at every restart. Explicit latest user instruction outranks a stale snapshot; original preregistration and frozen data are immutable.
+
+- **P0:** Do not invent sources, findings, costs, experiments, independent agents or access to model weights. No edits to frozen v8, M1 original preregistration, original data, or installed skills without specifically scoped later approval and new evaluation. Never access/expose private confirmation answers in project chat.
+- **P1:** Verified, useful, mechanistically nonredundant scientific/technical outcomes per **measured total cost**. A routing test is not research-yield uplift. If cost unmeasured, report quality separately and never a per-dollar gain.
+- **P2:** One controllable intervention, strongest direct baseline and rival explanation, fixed checker, matched resources, isolated task families and held-out confirmation, explicit stop. A/B/C can share the same facts but not cross-arm context.
+- **P3:** Build a data/checker/evidence tool only to unblock a particular discriminating experiment. External mathematics/science are testbeds for AI behavior, not unrelated discovery missions.
+- **D:** main intervention and scientific verification; **N:** source identity, date, nearest mechanism prior-art (supports D); **S:** skill/prompt/orchestration experiments (supports D). Do not convert bibliography/skill collection into research output.
+- Latest V3 work posture: `G-01=BLOCKED` and `DEFERRED_BY_USER`; `G-02=PARTIAL_LOCAL` and next `G-02_READONLY_CHECKER_SCOPE_AND_CONTROL_AUDIT`; `G-03=BLOCKED` and `WAITING_EXTERNAL_METADATA` after read-only audit; `G-04=BLOCKED` depending on G-01; `M1=DESIGNED_NOT_RUN/RUN_UNAVAILABLE`. Historical `DOCUMENTARY_APPEND_ONLY_REGRESSION=OPEN`.
+- G03 may only receive **metadata-only** split/source/custody/seal references. Never task text, private answers, private checker keys, FULL_PRIVATE, or credentials. A declared SHA is not proof of actual bytes or access control.
+- `select_next.py` and any current/future selector are **OFFLINE_PROPOSAL_ONLY**. No authority, spending, live API calls, gate promotion, deployment, or background operation follows from a suggestion.
+
+Every cycle closes with `DECISION | VERIFIED | FAILED | UNRUN | ACTUAL_COST | MISSING_COST | ONE_NEXT_EXACT_STEP`, plus precise source/version/limitation. If a dependency or file is missing, say `SOURCE_UNAVAILABLE` rather than fabricate its contents.

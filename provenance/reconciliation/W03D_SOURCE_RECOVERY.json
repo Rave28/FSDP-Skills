@@ -1,0 +1,178 @@
+{
+  "index_source": {
+    "coverage": "PER_SKILL_SOURCE_COVERAGE.csv (3,4,2 tree counts)",
+    "origins": "SKILL_VERSION_ORIGINS.csv (rendered row 288 for 3LM; available rows only)",
+    "versions": "SKILL_VERSIONS.csv (rendered rows 333-335, 382-385)"
+  },
+  "owners": {
+    "fsdp-source-provenance": {
+      "actual_mounted_map": {
+        "SKILL.md": "2f25806e451510fc1afdafeb46a248c16a8cc6290d854e685cdaceffc9dabfc8",
+        "agents/openai.yaml": "38e4cf207c8f1f35321dc04993b0d7d341152580c26455adcf13e2c7264a6371",
+        "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+        "references/project-authority.md": "dece4c4865756b77afd6ff4890ccdf85c7866f3113bbf621d16002985b8344aa",
+        "references/source-protocol.md": "15fa1e18b938c83e0a863cd539da6e6eba0a26b9680a531387dcf3c9d364c5b1"
+      },
+      "indexed_count": 3,
+      "package_sha256": "de907af40d8a334289979121f72e8631bda568b5fdae78d990204d7e7855e51c",
+      "recovered": [
+        {
+          "file_count": 2,
+          "file_sha256": {
+            "SKILL.md": "4aaece6df24383d63f9dd2d87c0453931ceb0b311712c5d43e48db56cac07ff1",
+            "references/source-protocol.md": "15fa1e18b938c83e0a863cd539da6e6eba0a26b9680a531387dcf3c9d364c5b1"
+          },
+          "locator": "FSDP_GP_V7_W4H_DOMAIN_EVIDENCE_RECONCILIATION_20261124.zip!/FSDP_GP_V7_W4H_DOMAIN_EVIDENCE_RECONCILIATION_20261124/source-review/fsdp-source-provenance/",
+          "original_archive_verified": false,
+          "recorded_archive_sha256": "9106868a6a29819f8bc8520ae293a1c9086ad64cbb5687b31f6773fa410560a8",
+          "recovered_tree_content_verified": true,
+          "tree_sha256": "411ed63a8221d566fdaa3fbdfad3748e521391612b395807f048249e8910a86d",
+          "tree_status": "PARTIAL_RESOURCE_SNAPSHOT"
+        },
+        {
+          "file_count": 5,
+          "file_sha256": {
+            "SKILL.md": "4aaece6df24383d63f9dd2d87c0453931ceb0b311712c5d43e48db56cac07ff1",
+            "agents/openai.yaml": "38e4cf207c8f1f35321dc04993b0d7d341152580c26455adcf13e2c7264a6371",
+            "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+            "references/project-authority.md": "dece4c4865756b77afd6ff4890ccdf85c7866f3113bbf621d16002985b8344aa",
+            "references/source-protocol.md": "15fa1e18b938c83e0a863cd539da6e6eba0a26b9680a531387dcf3c9d364c5b1"
+          },
+          "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/fsdp-source-provenance/skill.zip!/fsdp-source-provenance/",
+          "original_archive_verified": false,
+          "recorded_archive_sha256": "9a5bb35b9ff9653417ed63f6fcfa12f111f5b4c5876ca619966a200ad12f82e7",
+          "recovered_tree_content_verified": true,
+          "tree_sha256": "7997ed89e82430c5b3a8acea305311e26d97b4fe67752d90910d2f1f5216b2fb",
+          "tree_status": "ALL_DECLARED_MEMBERS_READ"
+        },
+        {
+          "file_count": 1,
+          "file_sha256": {
+            "SKILL.md": "4aaece6df24383d63f9dd2d87c0453931ceb0b311712c5d43e48db56cac07ff1"
+          },
+          "locator": "FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/continuity/FSDP_PROJECT_HANDOFF_CONTINUITY_20261123_V2.zip!/skill_sources/fsdp-source-provenance/skill-6ae603e330088191ba4bdf0346572c84/",
+          "original_archive_verified": false,
+          "recorded_archive_sha256": "1e6f7e0d912bc6f50fcc1b053be73fe11cbf2217d7d12c5fe2e28ddfeb922207",
+          "recovered_tree_content_verified": true,
+          "tree_sha256": "9cdc38fed031acdeae2199ef4627b0329cc74ad8ce15e8f42125986bff66ef50",
+          "tree_status": "ENTRYPOINT_ONLY"
+        }
+      ],
+      "selected_file_map": {
+        "SKILL.md": "2f25806e451510fc1afdafeb46a248c16a8cc6290d854e685cdaceffc9dabfc8",
+        "agents/openai.yaml": "38e4cf207c8f1f35321dc04993b0d7d341152580c26455adcf13e2c7264a6371",
+        "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+        "references/project-authority.md": "dece4c4865756b77afd6ff4890ccdf85c7866f3113bbf621d16002985b8344aa",
+        "references/source-protocol.md": "15fa1e18b938c83e0a863cd539da6e6eba0a26b9680a531387dcf3c9d364c5b1"
+      },
+      "selected_git_tree": "98a292bae3ef2c8821ddbdbf0d4d3b589f481e16"
+    },
+    "independent-scientific-advisor-reviewer": {
+      "actual_mounted_map": {
+        "SKILL.md": "ea98fa27382bb30d92e32a29b1e212c10c97f5ffbffc874b993edd90f31ce4ef",
+        "agents/openai.yaml": "8e5b0ce852240c4de82b3fbee9b64b77bd8d09d367a5da5f72a302036883e54a",
+        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "references/domain-audit-checklists.md": "ae4427edd5612e5280f9b530be7771afcdd9c82f5715d764b9c78d421af14eb7",
+        "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
+        "references/failure-patterns.md": "ec4c4a46e9b3eb4762ee425568e24f3de29c2044b3a2d71b4accaea094d7f4a1",
+        "references/reproducibility-and-statistics.md": "3de75fd553a82531b50c01c77bf19d7a5f4fefb91cde16454777d392da346d18",
+        "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
+        "references/review-report-and-ledger.md": "319547042b7ebe0b9b5cdbca6b8a34c00f3db9d6a520eb56fbd8810acedfc891",
+        "references/source-grounding.md": "a8f45e6b8b35efc11320efee17382eb04b105df7ec2f0625c1baadb217a504a3",
+        "scripts/validate_claim_ledger.py": "3111a565d07b795fae354739d163308170a8c916bce1a3d6f6b5cba65a1c7176",
+        "tests/acceptance-prompts.md": "5c2b836fbc00ee5de94f0c1179761e6b6952cfd734d56912eea6ba7197b2a842"
+      },
+      "indexed_count": 4,
+      "package_sha256": "5ce8a8b93432cbd7934c61d68a5bbe9e1a6d296850503eafd51eda3788a12e6e",
+      "recovered": [
+        {
+          "file_count": 12,
+          "file_sha256": {
+            "SKILL.md": "ea98fa27382bb30d92e32a29b1e212c10c97f5ffbffc874b993edd90f31ce4ef",
+            "agents/openai.yaml": "8e5b0ce852240c4de82b3fbee9b64b77bd8d09d367a5da5f72a302036883e54a",
+            "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+            "references/domain-audit-checklists.md": "ae4427edd5612e5280f9b530be7771afcdd9c82f5715d764b9c78d421af14eb7",
+            "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
+            "references/failure-patterns.md": "ec4c4a46e9b3eb4762ee425568e24f3de29c2044b3a2d71b4accaea094d7f4a1",
+            "references/reproducibility-and-statistics.md": "3de75fd553a82531b50c01c77bf19d7a5f4fefb91cde16454777d392da346d18",
+            "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
+            "references/review-report-and-ledger.md": "319547042b7ebe0b9b5cdbca6b8a34c00f3db9d6a520eb56fbd8810acedfc891",
+            "references/source-grounding.md": "a8f45e6b8b35efc11320efee17382eb04b105df7ec2f0625c1baadb217a504a3",
+            "scripts/validate_claim_ledger.py": "3111a565d07b795fae354739d163308170a8c916bce1a3d6f6b5cba65a1c7176",
+            "tests/acceptance-prompts.md": "5c2b836fbc00ee5de94f0c1179761e6b6952cfd734d56912eea6ba7197b2a842"
+          },
+          "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/rollback/independent-scientific-advisor-reviewer/selected-base/skill.zip!/independent-scientific-advisor-reviewer/",
+          "original_archive_verified": false,
+          "recorded_archive_sha256": "8036bf5212887deaba14d026c8a005882dcdfdf8c5a51194701eb2f3fc60d3c2",
+          "recovered_tree_content_verified": true,
+          "tree_sha256": "ba38074f8e0b44f4f1faf5f9526f51c6ae733233ddf3aa2967c752b5d25d9a07",
+          "tree_status": "ALL_DECLARED_MEMBERS_READ"
+        }
+      ],
+      "selected_file_map": {
+        "SKILL.md": "86f570630a69a3230d509d962e586345b80ce12b8956c8d1f4120db1e5befe21",
+        "agents/openai.yaml": "8e5b0ce852240c4de82b3fbee9b64b77bd8d09d367a5da5f72a302036883e54a",
+        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "references/constructive-review-w4c.md": "1228e1ba50de2197b47bc05937f1be24a510b6c264bb789a53f92bf7e7cb93d1",
+        "references/domain-audit-checklists.md": "ae4427edd5612e5280f9b530be7771afcdd9c82f5715d764b9c78d421af14eb7",
+        "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
+        "references/failure-patterns.md": "ec4c4a46e9b3eb4762ee425568e24f3de29c2044b3a2d71b4accaea094d7f4a1",
+        "references/reproducibility-and-statistics.md": "3de75fd553a82531b50c01c77bf19d7a5f4fefb91cde16454777d392da346d18",
+        "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
+        "references/review-report-and-ledger.md": "319547042b7ebe0b9b5cdbca6b8a34c00f3db9d6a520eb56fbd8810acedfc891",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "references/source-grounding.md": "a8f45e6b8b35efc11320efee17382eb04b105df7ec2f0625c1baadb217a504a3",
+        "scripts/validate_claim_ledger.py": "a59f5881288d5951913f59376bc332d7ab55e75aee5ceacff2d768731b908505",
+        "tests/acceptance-prompts.md": "5c2b836fbc00ee5de94f0c1179761e6b6952cfd734d56912eea6ba7197b2a842",
+        "tests/test_ledger_boundary.py": "753f8518b62f0b2264dfcbc009a06beddd2e0180eb580a3d5df7ce8d4b16f899"
+      },
+      "selected_git_tree": "90079ff16713f5ad97c8e7a5c04f71a2347282cc"
+    },
+    "three-layer-semantic-learnability": {
+      "actual_mounted_map": {
+        "SKILL.md": "217831d2dfb0462c5b285bcc5901876679b3809b78a2146185f631b0083ef604",
+        "agents/openai.yaml": "c2ca502823436e77b6127514776e64c5c2ae25bf4ac4240d1f859d8c2de031e0",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/most-v0-source-boundary.md": "9cacd84b11bdfb52c7343461415e4b3265bd3510fd2ecfa5092a4cb5984d8d8e"
+      },
+      "indexed_count": 2,
+      "package_sha256": "2b2f9ba9981d19725dd76ce9cc4c0c97e4a49530b76d4c6e44d8dc56b62769ee",
+      "recovered": [
+        {
+          "file_count": 4,
+          "file_sha256": {
+            "SKILL.md": "217831d2dfb0462c5b285bcc5901876679b3809b78a2146185f631b0083ef604",
+            "agents/openai.yaml": "c2ca502823436e77b6127514776e64c5c2ae25bf4ac4240d1f859d8c2de031e0",
+            "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+            "references/most-v0-source-boundary.md": "9cacd84b11bdfb52c7343461415e4b3265bd3510fd2ecfa5092a4cb5984d8d8e"
+          },
+          "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/three-layer-semantic-learnability/skill.zip!/three-layer-semantic-learnability/",
+          "original_archive_verified": false,
+          "recorded_archive_sha256": "c8234b9c8cf603726dbe5f81e36a5512c69fe715271f6dec42bb9dee78100ec2",
+          "recovered_tree_content_verified": true,
+          "tree_sha256": "c33868c862ff948692a156a34cdef45fc0123f5a7223db8b429cdf784f5861cf",
+          "tree_status": "ALL_DECLARED_MEMBERS_READ"
+        }
+      ],
+      "selected_file_map": {
+        "SKILL.md": "217831d2dfb0462c5b285bcc5901876679b3809b78a2146185f631b0083ef604",
+        "agents/openai.yaml": "c2ca502823436e77b6127514776e64c5c2ae25bf4ac4240d1f859d8c2de031e0",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/most-v0-source-boundary.md": "9cacd84b11bdfb52c7343461415e4b3265bd3510fd2ecfa5092a4cb5984d8d8e"
+      },
+      "selected_git_tree": "ca755df6e6815106ff9d396b995b836b659a0b81"
+    }
+  },
+  "remaining": {
+    "independent-scientific-advisor-reviewer": [
+      "0a97a0bd7df311307010dfb5e99f300df6dafcb0c7083d9a3bb939a79c9a185f",
+      "235fbccbf9c31c970172ca1ad2c55691f7858bbe0d8918cbb2d87c5c0a8097d5",
+      "dae76f44e6d70b3e3b74d50055ffe6542e6e57f1f7d7071ccc86343eb0438f8a"
+    ],
+    "three-layer-semantic-learnability": [
+      "second indexed historical tree; locator not in visible index slice"
+    ]
+  },
+  "scope": "Content-equivalent historical tree recovery; original archive identity not established. Recovered from available exact skill files and previously exposed source text; no denied archive opened.",
+  "serialization": "sha256(UTF-8 compact JSON sorted list of [relative_path,file_sha256] pairs); matches all 14 W04A map/digest pairs"
+}

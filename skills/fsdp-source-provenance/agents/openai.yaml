@@ -1,0 +1,12 @@
+interface:
+  display_name: FSDP Source Provenance
+  short_description: Verify original sources and nearest prior art
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

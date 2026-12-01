@@ -1,14 +1,14 @@
 {
-  "admission_scope": "Not admitted. Cumulative closure blocked by inaccessible indexed historical trees. Local candidate available, not installed.",
+  "admission_scope": "All three indexed historical tree contents recovered exactly, including complete five-file tree and exact backup/seed entry. Preserve four resources and the already validated revised SKILL.md. Original containing archives and complete backup container unavailable; no native installation or method benefit claim.",
   "base_main_observed": "d4ca6da34dba288512090a4f1c9311be56bdd687",
-  "decision": "ENHANCE_CANDIDATE",
+  "decision": "ENHANCE",
   "limits": [
     "Mount/reader are distinct surfaces; native activation not verified.",
     "Backup resource bytes and inaccessible original archives not verified.",
     "No protected task/answer/checker or actual historic receiver run used.",
     "Synthetic tests do not certify priority, external publication chronology, real receiver learning or model uplift."
   ],
-  "next": "Recover exact backup/resource tree, seed if applicable, and indexed historical owner maps plus origin records; compare to candidate and resolve material differences.",
+  "next": "Exact-tree PR and main CI; record closure scoped to the recovered indexed historical source set.",
   "operations": [
     "Preserve original dated V3 authority card bytes, qualify stale authority and financial priority.",
     "Bind source revision to dependent claim, independent conditional proof survives."
@@ -60,7 +60,7 @@
     "source_vault_sha256_recorded_in_handoff": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
   },
   "stage": "W03D.2",
-  "state": "BLOCKED_HISTORICAL_SOURCE_LOCAL_CANDIDATE_VALIDATED",
+  "state": "LOCAL_VALIDATED_INDEXED_SOURCE_RECOVERED_ADMISSION_PENDING",
   "validation": {
     "common_public_semantic_methods": 8,
     "finite_map_subset_comparisons": 3584,
@@ -69,7 +69,35 @@
     "observed_model_trials": 0,
     "package": "PASS: exact member digests and CRC; validator passed",
     "reviewer_ledger_methods": null,
-    "runtime": "Python 3.13.5; PyMuPDF 1.26.7 for guard"
+    "runtime": "Python 3.13.5; PyMuPDF 1.26.7 for guard",
+    "reentry": "Package SHA256 and all five selected file digests rechecked; same previously tested candidate; no unchanged local fixture rerun. Repository CI required."
   },
-  "version": "unversioned-local"
+  "version": "unversioned",
+  "recovery_observation": {
+    "source": "provenance/reconciliation/W03D_SOURCE_RECOVERY.json",
+    "source_git_blob": "73cf1e99b9f70a188cf746abe189a235556f9266",
+    "indexed_tree_count": 3,
+    "recovered_exact_tree_count": 3,
+    "recovered_tree_sha256": [
+      "411ed63a8221d566fdaa3fbdfad3748e521391612b395807f048249e8910a86d",
+      "7997ed89e82430c5b3a8acea305311e26d97b4fe67752d90910d2f1f5216b2fb",
+      "9cdc38fed031acdeae2199ef4627b0329cc74ad8ce15e8f42125986bff66ef50"
+    ],
+    "original_containing_archives_verified": 0,
+    "selected_git_tree": "98a292bae3ef2c8821ddbdbf0d4d3b589f481e16",
+    "selected_package_unchanged": true,
+    "actual_mounted_map": {
+      "SKILL.md": "2f25806e451510fc1afdafeb46a248c16a8cc6290d854e685cdaceffc9dabfc8",
+      "agents/openai.yaml": "38e4cf207c8f1f35321dc04993b0d7d341152580c26455adcf13e2c7264a6371",
+      "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+      "references/project-authority.md": "dece4c4865756b77afd6ff4890ccdf85c7866f3113bbf621d16002985b8344aa",
+      "references/source-protocol.md": "15fa1e18b938c83e0a863cd539da6e6eba0a26b9680a531387dcf3c9d364c5b1"
+    },
+    "method": "Content identity against exact indexed tree digest; compact sorted path/hash serialization reproduced on 14 prior W04A pairs. Original ZIP and complete pinned backup container not reverified.",
+    "remaining": []
+  },
+  "previous_candidate_state": "BLOCKED_HISTORICAL_SOURCE_LOCAL_CANDIDATE_VALIDATED",
+  "previous_candidate_decision": "ENHANCE_CANDIDATE",
+  "previous_candidate_version": "unversioned-local",
+  "selected_git_tree": "98a292bae3ef2c8821ddbdbf0d4d3b589f481e16"
 }

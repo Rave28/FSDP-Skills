@@ -955,6 +955,21 @@
     },
     {
       "files": {
+        "SKILL.md": "2f25806e451510fc1afdafeb46a248c16a8cc6290d854e685cdaceffc9dabfc8",
+        "agents/openai.yaml": "38e4cf207c8f1f35321dc04993b0d7d341152580c26455adcf13e2c7264a6371",
+        "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+        "references/project-authority.md": "dece4c4865756b77afd6ff4890ccdf85c7866f3113bbf621d16002985b8344aa",
+        "references/source-protocol.md": "15fa1e18b938c83e0a863cd539da6e6eba0a26b9680a531387dcf3c9d364c5b1"
+      },
+      "last_change_note": "ENHANCE unchanged validated source-provenance candidate; all three indexed historical trees content-exact, four resource files preserved, revision-bound dependent-claim handling and historical V3 authority scoped. Original archive identities remain open.",
+      "name": "fsdp-source-provenance",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/fsdp-source-provenance.json",
+      "status": "ADMITTED",
+      "version": "unversioned"
+    },
+    {
+      "files": {
         "SKILL.md": "e51de91e6a8c9610f4146139885871f1c6a4cb25f00369ab187646035858ea22",
         "agents/openai.yaml": "456328972c9aaeaf1785d74b7782679783152367ce7353bd177aef2cae612efe",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",

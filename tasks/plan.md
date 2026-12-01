@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W03D indexed recovery; two historical-source blockers remain
+
+PR #39 receipt main CI 46653079918 succeeded. Recover five of nine indexed historical trees from content-exact available Skill files and previously read source text, without accessing denied archive bytes. See `provenance/reconciliation/W03D_SOURCE_RECOVERY.json`; hash serialization matches all 14 W04A map/digest pairs. Source Provenance now has all three indexed trees matched, including exact five-file base and pinned backup/seed entry. Admit the previously validated unchanged enhanced five-file candidate; original containing archives and full backup container remain unverified. Reviewer 1/4 and 3LM 1/2 recovered; their remaining trees still block cumulative admission. No protected replay, native installation or method efficacy claim.
+
+Counts: 70 admitted/closed, 166 review-pending, two blocked, one in progress, 16 special. 255 names and original 57 batches unchanged.
+
+## Next exact run card — W03D.2 admission and remaining source recovery
+
+`W03D_02_EXACT_TREE_ADMISSION_AND_W03D_REMAINING_FOUR_TREE_RECOVERY`
+
+Complete Source Provenance PR/main CI and record scoped closure. Recover the three missing reviewer historical trees and second 3LM tree by authorized exact source content or a directly supplied source slice; do not retry unchanged raw-materialization denial. Reuse already validated candidates and unaffected tests. W03D remains partial; W03E not started.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W03D partial; three historical-source blockers remain
 
 Scientific Reference Guard v1.1 scoped current-source repair merged by PR #38 at `99e6bf90cc73e4d3ec2c54adc839fb4f87ef17b8`; exact reviewed and main tree `699a72717b3e479a1067a7dd2e3293806d06dc00`; PR CI 46652482799 and main CI 46652621477 successful. 32 local and CI guard test methods (11 original + 21 new); no native installation or verified actual manuscript priority. Full backup resource identity remains open. The other three W03D owners remain BLOCKED despite validated local candidates: four reviewer, three provenance, two 3LM indexed historical trees not available through authorized raw-byte materialization. No claim of full W03D closure. Preserve W04A and all 69 prior owners. Counts: 70 admitted and reconciled within recorded scope, 166 review-pending, three blocked, 16 special. No IN_PROGRESS rows; 255 names, 57-batch schedule unchanged.
