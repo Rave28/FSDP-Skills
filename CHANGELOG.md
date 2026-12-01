@@ -61,3 +61,9 @@
 - Add optional exact integer difference-constraint checks, jointly necessary order, baseline inconsistency separation, lag bounds and counterexample schedules, and exact revision/recipient-bound availability checks. These do not authenticate source timestamps, calibrate clocks, prove causal effects or imply actual use.
 - Local verification: 39 contract test methods including 375 bounded-window and 432 relative-constraint model combinations checked by direct enumeration. New checker RED was module absence, not a historical implementation regression. A local audit of observed PR 8 timestamps separated premerge CI from later main CI.
 - Record W02C.2 observed PR 8 merge and successful main CI 46565053494. Native adoption and model benefit remain unverified.
+
+## Reconciliation W02C.4 (2026-12-01)
+
+- Admit Operational State Reconciler 1.1, preserving the historical state-conflict workflow and all five resource paths. Add optional exact-scope state-slot projection with declared precedence, as-of filtering, provisional controlling records and distinct completion versus activity assessments.
+- Keep evidence-kind-specific action predicates: observed execution cannot replace a required owner decision and vice versa. Local verification: 45 contract test methods, including a 36-case exhaustive truth-table subtest; six additional tests exposed gaps in the new prototype and passed after repair. Exact package tested independently after extraction.
+- Apply to the observed W02C.3 snapshot: merge and main CI criteria met, recorded activity still IN_PROGRESS, native installation NOT_VERIFIED. Record PR 9 merge and successful main CI 46565813519. No automatic authority, execution, native installation or measured model benefit.

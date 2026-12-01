@@ -52,3 +52,5 @@ jobs:
         run: python3 -B -m unittest discover -s skills/evidence-claim-lineage/tests -v
       - name: W02C.3 temporal attribution contract regressions
         run: python3 -B -m unittest discover -s skills/temporal-attribution-auditor/tests -v
+      - name: W02C.4 operational state contract regressions
+        run: python3 -B -m unittest discover -s skills/operational-state-reconciler/tests -v

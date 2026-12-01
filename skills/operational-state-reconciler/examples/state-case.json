@@ -1,0 +1,178 @@
+{
+  "contract": {
+    "action": {
+      "name": "review-next-owner",
+      "required_kinds": {
+        "ci": "OBSERVED",
+        "merge": "OBSERVED",
+        "routing": "OWNER_DECISION"
+      },
+      "requires": {
+        "ci": "SUCCESS",
+        "merge": "YES",
+        "routing": "CONTINUE"
+      }
+    },
+    "as_of": 20,
+    "axes": {
+      "activity": {
+        "sources": {
+          "ledger": {
+            "kind": "OBSERVED",
+            "rank": 2
+          },
+          "summary": {
+            "kind": "REPORTED",
+            "rank": 1
+          }
+        },
+        "values": [
+          "DONE",
+          "IN_PROGRESS",
+          "BLOCKED"
+        ]
+      },
+      "ci": {
+        "sources": {
+          "ci": {
+            "kind": "OBSERVED",
+            "rank": 2
+          },
+          "summary": {
+            "kind": "REPORTED",
+            "rank": 1
+          }
+        },
+        "values": [
+          "SUCCESS",
+          "FAILURE",
+          "RUNNING"
+        ]
+      },
+      "merge": {
+        "sources": {
+          "repo": {
+            "kind": "OBSERVED",
+            "rank": 2
+          },
+          "summary": {
+            "kind": "REPORTED",
+            "rank": 1
+          }
+        },
+        "values": [
+          "YES",
+          "NO"
+        ]
+      },
+      "native": {
+        "sources": {
+          "host": {
+            "kind": "OBSERVED",
+            "rank": 2
+          }
+        },
+        "values": [
+          "INSTALLED",
+          "UNKNOWN"
+        ]
+      },
+      "routing": {
+        "sources": {
+          "owner": {
+            "kind": "OWNER_DECISION",
+            "rank": 2
+          }
+        },
+        "values": [
+          "CONTINUE",
+          "HOLD"
+        ]
+      }
+    },
+    "completion": {
+      "ci": "SUCCESS",
+      "merge": "YES"
+    },
+    "scope": {
+      "branch": "main",
+      "item": "W02C.3",
+      "project": "FSDP",
+      "revision": "r2"
+    }
+  },
+  "records": [
+    {
+      "authority": "ledger",
+      "available_at": 10,
+      "axis": "activity",
+      "effective_at": 10,
+      "id": "ledger-r2",
+      "kind": "OBSERVED",
+      "locator": "source:ledger-r2",
+      "opened": true,
+      "scope": {
+        "branch": "main",
+        "item": "W02C.3",
+        "project": "FSDP",
+        "revision": "r2"
+      },
+      "source_revision": "s1",
+      "value": "IN_PROGRESS"
+    },
+    {
+      "authority": "repo",
+      "available_at": 10,
+      "axis": "merge",
+      "effective_at": 10,
+      "id": "merge-r2",
+      "kind": "OBSERVED",
+      "locator": "source:merge-r2",
+      "opened": true,
+      "scope": {
+        "branch": "main",
+        "item": "W02C.3",
+        "project": "FSDP",
+        "revision": "r2"
+      },
+      "source_revision": "s1",
+      "value": "YES"
+    },
+    {
+      "authority": "ci",
+      "available_at": 10,
+      "axis": "ci",
+      "effective_at": 10,
+      "id": "ci-r1",
+      "kind": "OBSERVED",
+      "locator": "source:ci-r1",
+      "opened": true,
+      "scope": {
+        "branch": "main",
+        "item": "W02C.3",
+        "project": "FSDP",
+        "revision": "r1"
+      },
+      "source_revision": "s1",
+      "value": "SUCCESS"
+    },
+    {
+      "authority": "owner",
+      "available_at": 10,
+      "axis": "routing",
+      "effective_at": 10,
+      "id": "owner-hold",
+      "kind": "OWNER_DECISION",
+      "locator": "source:owner-hold",
+      "opened": true,
+      "scope": {
+        "branch": "main",
+        "item": "W02C.3",
+        "project": "FSDP",
+        "revision": "r2"
+      },
+      "source_revision": "s1",
+      "value": "HOLD"
+    }
+  ]
+}

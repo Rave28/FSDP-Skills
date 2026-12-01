@@ -1,0 +1,99 @@
+{
+  "actual_state_observation": {
+    "declared_completion": "CRITERIA_MET",
+    "native_record": "NOT_VERIFIED",
+    "prior_main_ci": 46565813519,
+    "prior_main_ci_conclusion": "success",
+    "prior_pr": 9,
+    "recorded_activity": "IN_PROGRESS",
+    "result_sha256": "a96b9efb7fbcd25ae28d25919729041758303a68067eb1c7d56597af9ddb67e1",
+    "scope": "Retrospective snapshot, not first availability or actual permission.",
+    "source_main": "e4e11e5001ee89a5b8fad96a9602e330b6cfe976",
+    "source_tree": "1b14db58439813d0db95610c00aad6894a96f270"
+  },
+  "added_files": [
+    "examples/state-case.json",
+    "references/revision-bound-state-projection.md",
+    "scripts/state_projection.py",
+    "tests/test_projection.py"
+  ],
+  "backup_seed_equal": true,
+  "base_main": "e4e11e5001ee89a5b8fad96a9602e330b6cfe976",
+  "historical_resource_paths_preserved": 5,
+  "historical_sources": [
+    {
+      "archive_sha256": "79beee244315b2016a11b749c9472c2f9b4483b0182ed909176e64a37869d1da",
+      "entry_sha256": "2139a4b816bf60f1c42f06a77639bb095c0c4018799db6b73651caf3272be81d",
+      "exact_original_package": "objects/79/79beee244315b2016a11b749c9472c2f9b4483b0182ed909176e64a37869d1da.zip",
+      "expected_members": "5",
+      "file_count": "5",
+      "heading": "Operational State Reconciler",
+      "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/operational-state-reconciler/skill.zip!/operational-state-reconciler/",
+      "skill": "operational-state-reconciler",
+      "tree_root": "operational-state-reconciler",
+      "tree_sha256": "9f41cc1ad06e746cdb645b15ab0f8b9f1abd294707aaa60b74f39815152952e9",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "verified_files": {
+        "SKILL.md": "2139a4b816bf60f1c42f06a77639bb095c0c4018799db6b73651caf3272be81d",
+        "agents/openai.yaml": "d555ab4bc44a32afad72fe30922a86a616d103499aa2f7796b776dbf75984c5b",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/routing-cases.md": "dea7d19b94558e7c80eccce0a2b0633880dc7ca810775c0770bb3ebb391cef88",
+        "references/state-ledger-example.md": "4bf7eeccf357543b222a4967929a5a0301b388f2b5652f96f0072764dc7c67be"
+      }
+    },
+    {
+      "archive_sha256": "1730c0ea327d217958ab3814f0d616ab38504883e59c64722fd9e5cdc2a09000",
+      "entry_sha256": "2139a4b816bf60f1c42f06a77639bb095c0c4018799db6b73651caf3272be81d",
+      "exact_original_package": "objects/17/1730c0ea327d217958ab3814f0d616ab38504883e59c64722fd9e5cdc2a09000.zip",
+      "expected_members": "4",
+      "file_count": "4",
+      "heading": "Operational State Reconciler",
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILLS_STAGE_A_20261124.zip!/FSDP_GP_STAGE_A_20261124/packages/operational-state-reconciler/skill.zip!/operational-state-reconciler/",
+      "skill": "operational-state-reconciler",
+      "tree_root": "operational-state-reconciler",
+      "tree_sha256": "dcc93834bbb6d5bf5eba0f130b4d9754d7cf1df18332ce6a9eadebfc2f961c9d",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "verified_files": {
+        "SKILL.md": "2139a4b816bf60f1c42f06a77639bb095c0c4018799db6b73651caf3272be81d",
+        "agents/openai.yaml": "b44ad32318b4ec390712ae3b43ec5bdc31a01772bc7c0b6e5049dbb7f678e13b",
+        "references/routing-cases.md": "dea7d19b94558e7c80eccce0a2b0633880dc7ca810775c0770bb3ebb391cef88",
+        "references/state-ledger-example.md": "4bf7eeccf357543b222a4967929a5a0301b388f2b5652f96f0072764dc7c67be"
+      }
+    }
+  ],
+  "limits": "Advisory finite state-slot projection over supplied source records and declared precedence. No source authentication, automatic status mutation, permission, native installation, causal inference, protected experiment or model efficacy claim.",
+  "modified_seed_files": [
+    "SKILL.md"
+  ],
+  "name": "operational-state-reconciler",
+  "package_sha256": "31c825dc823016c4337c79ad8319c0b60cf94c7cb13c3623e1f3d1c2c8520890",
+  "selected_file_map": {
+    "SKILL.md": "771a9a92d267e5730315f030aa3c8dd3ca259cfaea0cf72f58a1e0a2239bbbaa",
+    "agents/openai.yaml": "d555ab4bc44a32afad72fe30922a86a616d103499aa2f7796b776dbf75984c5b",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/state-case.json": "1f9580342394d58cbb1bbb4a09dbae2a292b6b995bbac54a38834d013d3b6619",
+    "references/revision-bound-state-projection.md": "a49b452d3875bae3617f7ad1eeb7c93e63a806e5a103ab70c37083a47124e490",
+    "references/routing-cases.md": "dea7d19b94558e7c80eccce0a2b0633880dc7ca810775c0770bb3ebb391cef88",
+    "references/state-ledger-example.md": "4bf7eeccf357543b222a4967929a5a0301b388f2b5652f96f0072764dc7c67be",
+    "scripts/state_projection.py": "8aee5feb35b2c748310ed8be0c63b985c0450b955b9ff86b7d915c9866ef13ea",
+    "tests/test_projection.py": "4a793612f2af9186e9c2fe9683554a9827c460d8816592459a6f5d351f963484"
+  },
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "tests": {
+    "exact_zip_closure": true,
+    "finite_combinations": 36,
+    "green_log_sha256": "2915c303a5c3d8b1208afd9d5a705e60de238c2dc8e9d031f912f19f4763d029",
+    "green_passed": 45,
+    "initial_new_checker_red": "module absent; no historical executable baseline",
+    "package_test_log_sha256": "2915c303a5c3d8b1208afd9d5a705e60de238c2dc8e9d031f912f19f4763d029",
+    "typed_gate_red_errors": 2,
+    "typed_gate_red_failures": 4
+  },
+  "unchanged_seed_files": [
+    "agents/openai.yaml",
+    "assets/icon.svg",
+    "references/routing-cases.md",
+    "references/state-ledger-example.md"
+  ],
+  "version": "1.1"
+}
