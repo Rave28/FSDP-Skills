@@ -1,0 +1,163 @@
+{
+  "source": {
+    "version": "v2",
+    "meaning": "stock response",
+    "effect": "read",
+    "scope": "warehouse stock",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "item_id": {
+          "type": "string"
+        },
+        "warehouse_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "known",
+            "unknown"
+          ]
+        },
+        "available_units": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "revision": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "item_id",
+        "warehouse_id",
+        "status",
+        "available_units",
+        "revision"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "target": {
+    "version": "consumer-v1.1",
+    "meaning": "stock response",
+    "effect": "read",
+    "scope": "warehouse stock",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "sku": {
+          "type": "string"
+        },
+        "warehouse": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "count": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "known",
+            "unknown"
+          ]
+        },
+        "revision": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "sku",
+        "warehouse",
+        "count",
+        "status",
+        "revision"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "mapping": {
+    "sku": {
+      "from": "item_id"
+    },
+    "warehouse": {
+      "from": "warehouse_id"
+    },
+    "count": {
+      "from": "available_units"
+    },
+    "status": {
+      "from": "status"
+    },
+    "revision": {
+      "from": "revision"
+    }
+  },
+  "cases": [
+    {
+      "id": "unknown",
+      "input": {
+        "item_id": "A",
+        "warehouse_id": null,
+        "status": "unknown",
+        "available_units": null,
+        "revision": "R2"
+      },
+      "bindings": {},
+      "expect": {
+        "sku": "A",
+        "warehouse": null,
+        "count": null,
+        "status": "unknown",
+        "revision": "R2"
+      }
+    },
+    {
+      "id": "known-zero",
+      "input": {
+        "item_id": "A",
+        "warehouse_id": null,
+        "status": "known",
+        "available_units": 0,
+        "revision": "R2"
+      },
+      "bindings": {},
+      "expect": {
+        "sku": "A",
+        "warehouse": null,
+        "count": 0,
+        "status": "known",
+        "revision": "R2"
+      }
+    },
+    {
+      "id": "known-positive",
+      "input": {
+        "item_id": "A",
+        "warehouse_id": null,
+        "status": "known",
+        "available_units": 7,
+        "revision": "R2"
+      },
+      "bindings": {},
+      "expect": {
+        "sku": "A",
+        "warehouse": null,
+        "count": 7,
+        "status": "known",
+        "revision": "R2"
+      }
+    }
+  ]
+}

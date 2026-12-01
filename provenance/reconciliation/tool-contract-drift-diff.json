@@ -1,0 +1,103 @@
+{
+  "name": "tool-contract-drift-diff",
+  "version": "1.3",
+  "historical": [
+    {
+      "tree_sha256": "43228453b3084462632ef150dca445b15ff9277b582a36bc9482f66d464bfa12",
+      "archive_sha256": "8a04e8808c07b6ca757d33827c083c64672bf7c4b22a93797b464548c7798727",
+      "files": {
+        "SKILL.md": "6291e6d8882cc4296084abac42081e9a50bb59e06a1ae1ccc44b925931ffdd7e",
+        "references/routing-cases.md": "a273a9d3fea22d2b634bad4e90db277381926c6f9b989ebd700c93ef832ba6d7",
+        "references/contract-matrix.md": "167e766eae014527aa0d0fb6c1f4dae5efa0be3e63c10483aa4e6c5647521fc0",
+        "agents/openai.yaml": "a7812aaf03a9e11e61862ee2d17bef8f5f9d61707072c9675e8d7f8bfe4f58c1"
+      }
+    },
+    {
+      "tree_sha256": "5c99abc05b3c4c9d0cee091afb84af10554c67910be117ec5d795c51641f6330",
+      "archive_sha256": "f96e00eeead7b241fa18c40432d457cefbaa16b9e6089991ec662ba228298c80",
+      "files": {
+        "SKILL.md": "6291e6d8882cc4296084abac42081e9a50bb59e06a1ae1ccc44b925931ffdd7e",
+        "references/routing-cases.md": "a273a9d3fea22d2b634bad4e90db277381926c6f9b989ebd700c93ef832ba6d7",
+        "references/contract-matrix.md": "167e766eae014527aa0d0fb6c1f4dae5efa0be3e63c10483aa4e6c5647521fc0",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "agents/openai.yaml": "c7f31586a8714c214ad292e23650dcb164d32cddcbca52890f203f145deaa408"
+      }
+    },
+    {
+      "tree_sha256": "9a7580dffcc23ae5a7a7997ad5af50228f07525b3f0cb7b8af1cd1b3d91796c1",
+      "archive_sha256": "5b0b2087201ba7472c09003bd24c5ab4a3990c390573410dca5682d4d15bb012",
+      "files": {
+        "SKILL.md": "cb54af685b74d25cee377d4c872fed4a659153b21403d7fdb4a788514434eecd",
+        "agents/openai.yaml": "c7f31586a8714c214ad292e23650dcb164d32cddcbca52890f203f145deaa408",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/stock-request.json": "f34a1a2d9a442c8ddd65543a36f5cf89388b0b5b6a1bcb405e46e42d47bc3cb6",
+        "examples/stock-response.json": "283af8fb577adcf384575977dbb06eb06a1fda772a635b147320e710a5b14bf6",
+        "references/adapter-case-contract.md": "d6265e8c0cf2da45c381c00ff20698c903a2b8cd0afc3312be77d151f7a43701",
+        "references/contract-matrix.md": "167e766eae014527aa0d0fb6c1f4dae5efa0be3e63c10483aa4e6c5647521fc0",
+        "references/routing-cases.md": "a273a9d3fea22d2b634bad4e90db277381926c6f9b989ebd700c93ef832ba6d7",
+        "scripts/adapter_cases.py": "c5af9911ac94e365a5e03e28d99b1b735e02de9c9a7312ef4f358d3b481b502d",
+        "tests/test_adapter_cases.py": "b9f29653791f167edf11b9005f2b69770137fe1a9e55e4cdd52d1cc19716ca2d"
+      }
+    },
+    {
+      "tree_sha256": "70e72d5265f4c1f9978e52061ee0499ee2814c28100dc8d08ab3fca70fef1679",
+      "archive_sha256": "cd2d6a8d44e754b5373d81ea6e44bcf8f26f67ea5fbb194996d079f475a31ad5",
+      "files": {
+        "SKILL.md": "915081e48844dc952a0a69779f92f786d087db1ec5ace35f315e050fa1e206a3",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "tests/test_adapter_cases.py": "b9f29653791f167edf11b9005f2b69770137fe1a9e55e4cdd52d1cc19716ca2d",
+        "tests/test_discovery_binding.py": "b8d07b58a1f8c488b34ec22486946dc1755d90bd9bbf50a83adb7439def616f4",
+        "examples/stock-request.json": "f34a1a2d9a442c8ddd65543a36f5cf89388b0b5b6a1bcb405e46e42d47bc3cb6",
+        "examples/stock-response.json": "283af8fb577adcf384575977dbb06eb06a1fda772a635b147320e710a5b14bf6",
+        "examples/discovery-binding.json": "01564783050cdfbe019a06b1cfc831d2ed71788098e3a39493111bf18df42343",
+        "references/routing-cases.md": "a273a9d3fea22d2b634bad4e90db277381926c6f9b989ebd700c93ef832ba6d7",
+        "references/discovery-binding-contract.md": "f3cc79a823ced02a22a69ab57248614468afeb6a30ffaa12b5400c30643ca865",
+        "references/adapter-case-contract.md": "d6265e8c0cf2da45c381c00ff20698c903a2b8cd0afc3312be77d151f7a43701",
+        "references/contract-matrix.md": "167e766eae014527aa0d0fb6c1f4dae5efa0be3e63c10483aa4e6c5647521fc0",
+        "agents/openai.yaml": "c7f31586a8714c214ad292e23650dcb164d32cddcbca52890f203f145deaa408",
+        "scripts/discovery_binding.py": "e76cb76bc55ee1c933257ee91d17feaf509cabfff8c32698ba4429d4f3f95f3d",
+        "scripts/adapter_cases.py": "c5af9911ac94e365a5e03e28d99b1b735e02de9c9a7312ef4f358d3b481b502d"
+      }
+    }
+  ],
+  "cumulative_file_map": {
+    "SKILL.md": "915081e48844dc952a0a69779f92f786d087db1ec5ace35f315e050fa1e206a3",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "agents/openai.yaml": "c7f31586a8714c214ad292e23650dcb164d32cddcbca52890f203f145deaa408",
+    "tests/test_adapter_cases.py": "b9f29653791f167edf11b9005f2b69770137fe1a9e55e4cdd52d1cc19716ca2d",
+    "tests/test_discovery_binding.py": "b8d07b58a1f8c488b34ec22486946dc1755d90bd9bbf50a83adb7439def616f4",
+    "scripts/discovery_binding.py": "e76cb76bc55ee1c933257ee91d17feaf509cabfff8c32698ba4429d4f3f95f3d",
+    "scripts/adapter_cases.py": "c5af9911ac94e365a5e03e28d99b1b735e02de9c9a7312ef4f358d3b481b502d",
+    "references/routing-cases.md": "a273a9d3fea22d2b634bad4e90db277381926c6f9b989ebd700c93ef832ba6d7",
+    "references/discovery-binding-contract.md": "f3cc79a823ced02a22a69ab57248614468afeb6a30ffaa12b5400c30643ca865",
+    "references/adapter-case-contract.md": "d6265e8c0cf2da45c381c00ff20698c903a2b8cd0afc3312be77d151f7a43701",
+    "references/contract-matrix.md": "167e766eae014527aa0d0fb6c1f4dae5efa0be3e63c10483aa4e6c5647521fc0",
+    "examples/stock-request.json": "f34a1a2d9a442c8ddd65543a36f5cf89388b0b5b6a1bcb405e46e42d47bc3cb6",
+    "examples/stock-response.json": "283af8fb577adcf384575977dbb06eb06a1fda772a635b147320e710a5b14bf6",
+    "examples/discovery-binding.json": "01564783050cdfbe019a06b1cfc831d2ed71788098e3a39493111bf18df42343"
+  },
+  "selected_file_map": {
+    "SKILL.md": "b2de883ee87408db75386a3c9f4938c517067ab10de5944925ebc5ea837e4fe0",
+    "agents/openai.yaml": "c7f31586a8714c214ad292e23650dcb164d32cddcbca52890f203f145deaa408",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/stock-request.json": "f34a1a2d9a442c8ddd65543a36f5cf89388b0b5b6a1bcb405e46e42d47bc3cb6",
+    "examples/stock-response.json": "283af8fb577adcf384575977dbb06eb06a1fda772a635b147320e710a5b14bf6",
+    "examples/discovery-binding.json": "01564783050cdfbe019a06b1cfc831d2ed71788098e3a39493111bf18df42343",
+    "references/routing-cases.md": "a273a9d3fea22d2b634bad4e90db277381926c6f9b989ebd700c93ef832ba6d7",
+    "references/discovery-binding-contract.md": "f3cc79a823ced02a22a69ab57248614468afeb6a30ffaa12b5400c30643ca865",
+    "references/adapter-case-contract.md": "b16cb0f6484dcd8a070cbada8ff64d359ad4cf8ee722247f410dd106ef046104",
+    "references/contract-matrix.md": "167e766eae014527aa0d0fb6c1f4dae5efa0be3e63c10483aa4e6c5647521fc0",
+    "scripts/discovery_binding.py": "e76cb76bc55ee1c933257ee91d17feaf509cabfff8c32698ba4429d4f3f95f3d",
+    "scripts/adapter_cases.py": "564c06d7fc7c6c58ac9d2c1e4b154b028671a9d4e4793eadf628640d299c524d",
+    "tests/test_protected_distinctions.py": "53670e8b8ef24ef2c0e042baa9abeefbbdb829bfc08c9ceba6641b097bf3d4e0",
+    "tests/test_discovery_binding.py": "b8d07b58a1f8c488b34ec22486946dc1755d90bd9bbf50a83adb7439def616f4",
+    "tests/test_adapter_cases.py": "b9f29653791f167edf11b9005f2b69770137fe1a9e55e4cdd52d1cc19716ca2d"
+  },
+  "zip_sha256": "e51391418299b32cb0c5a3cc9b7dfcedbd9861614456733fbd471bb83f5899d1",
+  "tests": {
+    "previous": 37,
+    "new": 6,
+    "total_pass": 43
+  },
+  "scope": "local finite contract tests; remote admission pending"
+}

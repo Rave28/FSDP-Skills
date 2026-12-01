@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "actions": {
+    "inspect": {
+      "account": "synthetic-account",
+      "workspace": "synthetic-workspace",
+      "resource": "example/repo",
+      "revision": "rev-demo",
+      "operation": "inspect"
+    },
+    "edit": {
+      "account": "synthetic-account",
+      "workspace": "synthetic-workspace",
+      "resource": "example/repo",
+      "revision": "rev-demo",
+      "operation": "edit"
+    },
+    "merge": {
+      "account": "synthetic-account",
+      "workspace": "synthetic-workspace",
+      "resource": "example/repo",
+      "revision": "rev-demo",
+      "operation": "merge"
+    },
+    "publish": {
+      "account": "synthetic-account",
+      "workspace": "synthetic-workspace",
+      "resource": "example/repo",
+      "revision": "rev-demo",
+      "operation": "publish"
+    }
+  },
+  "events": [
+    {
+      "kind": "grant",
+      "id": "g1",
+      "seq": 1,
+      "issuer": "owner",
+      "recipient": "delegate",
+      "actions": [
+        "inspect",
+        "edit",
+        "merge"
+      ],
+      "parent": null,
+      "delegable": [
+        "inspect",
+        "edit",
+        "merge"
+      ],
+      "expires_at": null,
+      "requires": [],
+      "source": "synthetic:g1"
+    },
+    {
+      "kind": "grant",
+      "id": "g2",
+      "seq": 2,
+      "issuer": "delegate",
+      "recipient": "worker",
+      "actions": [
+        "inspect",
+        "edit",
+        "merge"
+      ],
+      "parent": "g1",
+      "delegable": [],
+      "expires_at": null,
+      "requires": [],
+      "source": "synthetic:g2"
+    },
+    {
+      "kind": "grant",
+      "id": "g3",
+      "seq": 3,
+      "issuer": "owner",
+      "recipient": "worker",
+      "actions": [
+        "edit"
+      ],
+      "parent": null,
+      "delegable": [],
+      "expires_at": null,
+      "requires": [],
+      "source": "synthetic:g3"
+    },
+    {
+      "kind": "revoke",
+      "id": "r1",
+      "seq": 4,
+      "issuer": "owner",
+      "target": "g1",
+      "actions": [
+        "edit",
+        "merge"
+      ],
+      "source": "synthetic:r1"
+    }
+  ],
+  "subject": "worker",
+  "as_of": 4,
+  "requested": [
+    "inspect",
+    "edit",
+    "merge",
+    "publish"
+  ],
+  "conditions": [],
+  "reviews": {
+    "inspect": {
+      "subject": "worker",
+      "as_of": 4,
+      "state": "CLEAR",
+      "source": "synthetic:review:inspect",
+      "context_sha256": "cb67d5a3411192cf6a8ff6f9e6febf545066919669d25d87371d30070799a74f"
+    },
+    "edit": {
+      "subject": "worker",
+      "as_of": 4,
+      "state": "CLEAR",
+      "source": "synthetic:review:edit",
+      "context_sha256": "1619b4dd8938b87d8883d2b9100ac2e9fc84e5bc6a75734692137b000f9bfcd1"
+    },
+    "merge": {
+      "subject": "worker",
+      "as_of": 4,
+      "state": "CLEAR",
+      "source": "synthetic:review:merge",
+      "context_sha256": "8e6c5f9808b3f7f69356508b2c0fcf2c80bf2b9f1e1dc1c62c23a26a5a8020bf"
+    },
+    "publish": {
+      "subject": "worker",
+      "as_of": 4,
+      "state": "CLEAR",
+      "source": "synthetic:review:publish",
+      "context_sha256": "dbd4171e803e9119139729dbe53baf71e40a69c8c22948609f896a39ab0cf47a"
+    }
+  }
+}

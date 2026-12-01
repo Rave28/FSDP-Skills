@@ -1,0 +1,88 @@
+{
+  "base_main": "316b1a3842327406a12247e60ed7da198c8dddb2",
+  "base_tree": "aa44223c4d56d45145bf000865e473bf4d506b5b",
+  "claim_boundary": "Exact local packages, synthetic software contract tests and explicitly observed remote state. No protected study, native installation, authentication, real peer communication, actual side effect, automatic dispatch or model benefit claim.",
+  "local_observations": {
+    "cross_consumer_red_failures": 2,
+    "cross_consumer_red_log_sha256": "f658a036e5c341172a231f7a061fa3116acef1305a43eb1de39b46e0a31c0443",
+    "exact_package_closure": true,
+    "integration_log_sha256": "f2182db7b90d97b10f0e602df6125697afeaa3f137df1e6dcce50e7f9acca410",
+    "integration_test_methods": 17,
+    "integration_test_sha256": "1de5b2d839364bf3647366014d028a781d3135fef4de659dc4b86bbb2f1a1eba",
+    "six_owner_log_sha256": "7050159c9c76950b07a12fcda3c4e876ec474a1de2fc6a62238f2146da834b5a",
+    "six_owner_test_methods": 251,
+    "total_test_methods": 268
+  },
+  "observed_remote": {
+    "W02B.1": {
+      "main_ci": 46561769208,
+      "main_ci_conclusion": "success",
+      "merge": "73e7780e494ca1b03d4e3f3e0b9a2799a148e800",
+      "pr": 4
+    },
+    "W02B.2": {
+      "main_ci": 46562242757,
+      "main_ci_conclusion": "success",
+      "merge": "316b1a3842327406a12247e60ed7da198c8dddb2",
+      "pr": 5
+    }
+  },
+  "owners": [
+    {
+      "files": 20,
+      "historical_trees": 10,
+      "name": "environment-capability-engineer",
+      "package_sha256": "7cb588f85495b816cc43b8f083e0da06d305ac5e8e2755f648632fafa6cda1ac",
+      "provenance_sha256": "631ef79c2208cfe914f4a6550cd5c8a21cbd64663ae205881d2663b2979ebb27",
+      "tests_passed": 60,
+      "version": "1.6"
+    },
+    {
+      "files": 9,
+      "historical_trees": 5,
+      "name": "tool-action-preflight",
+      "package_sha256": "4582d1a40b495041789fb35d57434b919406e635c40a569a7817954b9db33e0c",
+      "provenance_sha256": "93e721dcc71634c9b38a1a7ad0d8a5f811608695d0b3fdfedcc7755333df1790",
+      "tests_passed": 30,
+      "version": "1.2"
+    },
+    {
+      "files": 15,
+      "historical_trees": 4,
+      "name": "tool-contract-drift-diff",
+      "package_sha256": "e51391418299b32cb0c5a3cc9b7dfcedbd9861614456733fbd471bb83f5899d1",
+      "provenance_sha256": "1e1b079df2cd7479583ca1dd5494c7bd38054c62f10f83e6a9359cc2a322bb3f",
+      "tests_passed": 43,
+      "version": "1.3"
+    },
+    {
+      "files": 9,
+      "historical_trees": 2,
+      "name": "authorization-scope-ledger",
+      "package_sha256": "a0c8e21703ef9a3fa019877b110664819fc5899a6b34be34b5e64c01fccfb8de",
+      "provenance_sha256": "9cd99bd88b609a29a29cd7bb9b74a21f6e08268424bd7fb24d1232d3d37e9293",
+      "tests_passed": 38,
+      "version": "1.1"
+    },
+    {
+      "files": 8,
+      "historical_trees": 2,
+      "name": "agent-collaboration-boundary",
+      "package_sha256": "264e73fbef0a91fd360c031652b1a4c6b2772b0e0fd2986d8d98d6e2d132702b",
+      "provenance_sha256": "39ffdf896a4eeedbe20852874939c15dba1ac510ada265bab4ef284bc24f2420",
+      "tests_passed": 40,
+      "version": "1.1"
+    },
+    {
+      "files": 9,
+      "historical_trees": 2,
+      "name": "untrusted-source-boundary",
+      "package_sha256": "b5a161bd606569bddd15f435038b44bb6bb2fbd6aecca477d5e993636b9157ce",
+      "provenance_sha256": "a6c8cc69f9c2b07a3ba9403f7606475e17b42b001a827d29ed44baa37b86e84c",
+      "tests_passed": 40,
+      "version": "1.1"
+    }
+  ],
+  "phase": "W02B",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING"
+}

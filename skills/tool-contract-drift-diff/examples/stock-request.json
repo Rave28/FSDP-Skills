@@ -1,0 +1,82 @@
+{
+  "source": {
+    "version": "v1",
+    "meaning": "stock lookup",
+    "effect": "read",
+    "scope": "warehouse stock",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "sku": {
+          "type": "string"
+        },
+        "warehouse": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "sku"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "target": {
+    "version": "v2",
+    "meaning": "stock lookup",
+    "effect": "read",
+    "scope": "warehouse stock",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "item_id": {
+          "type": "string"
+        },
+        "warehouse_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "item_id",
+        "warehouse_id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "mapping": {
+    "item_id": {
+      "from": "sku"
+    },
+    "warehouse_id": {
+      "from": "warehouse",
+      "if_missing": null
+    }
+  },
+  "cases": [
+    {
+      "id": "all",
+      "input": {
+        "sku": "A"
+      },
+      "bindings": {},
+      "expect": {
+        "item_id": "A",
+        "warehouse_id": null
+      }
+    },
+    {
+      "id": "one",
+      "input": {
+        "sku": "A",
+        "warehouse": "W"
+      },
+      "bindings": {},
+      "expect": {
+        "item_id": "A",
+        "warehouse_id": "W"
+      }
+    }
+  ]
+}
