@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W02F complete
+
+All seven W02F owners are admitted. PR #32 merged at `c819a8a980e485557602afa70b87bbd5e9ff0a14`, exact reviewed tree `369b9e11b3ba84ec92edfbe9347c4682f1c31f01`; PR CI 46621831870 and main CI 46621975825 succeeded. See `provenance/reconciliation/W02F_RESULT.json` and live WORKFRONT. Five exact KEEP/KEEP_NEWER owners preserved. Skill Optimizer v1.2 restores the historical W4f diagnostic reference; Adaptive Semantic Compiler v1.1 restores two original v1.0 references and adds the optional finite shared semantic supplement theorem. 63 selected files, seven validated packages, 71 deterministic tests and 4607 direct finite decoder comparisons. All indexed objects of 34 historical tree records and 66 origin records verified; four records refer to three unavailable containing archives. Reader/mount divergence on three owners remains a surface-specific observation. Native installation, scientific priority, actual receiver behavior and measured model benefit remain distinct.
+
+There are 64 reconciled names, 175 pending ordinary reviews and 16 special names. The 255-name denominator and 57-window schedule are unchanged.
+
+## Next exact run card — W04A.1 (not started)
+
+`W04A_01_SOURCE_DRIVEN_DEVELOPMENT_CUMULATIVE_RECONCILIATION`
+
+W04A is rank 13: software intent, sources and assumptions. Reconcile source-driven-development, doubt-driven-development, premortem, spec-driven-development and planning-and-task-breakdown in scheduled member order. Bind each owner to actual reader/mount, backup, pinned seed entries, atlas and relevant history, including the nested converted planning baseline and its separate host-availability limit. Demonstrate a source-bound atomic multi-layer migration and rollback case, premise challenges and a simple mechanical-edit nontrigger. Preserve existing owners, source-grounded requirements and no redundant mandatory planning. No production changes, protected study replay, native installation or efficacy claim. No W04A execution is implied by this checkpoint.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W02E complete
 
 All five W02E owners are admitted. PR #30 merged at `7a9a29a24a1331ee46b99f902ca84991be5733d4`, exact reviewed tree `d4c2485df79442beceedfcda5e97b402e60eb971`; PR CI 46595470380 and main CI 46595571039 succeeded. See `provenance/reconciliation/W02E_RESULT.json` and live WORKFRONT. Retain ACE v1.1 and three other exact current owners; Obligation Graph Router v1.2 restores W4h joint-realization obligations and adds the optional minimal-conflict characterization for finite decision-sufficient passive observations. 39 selected files, five validated packages, 54 deterministic tests and 18,944 finite direct decoder comparisons. All indexed objects of 13 historical tree records and 29 origin records verified; two tree records share one unavailable containing archive. Native installation, scientific priority and measured model benefit remain distinct.

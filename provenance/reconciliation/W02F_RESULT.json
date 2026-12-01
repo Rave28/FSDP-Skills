@@ -1,0 +1,178 @@
+{
+  "batch": "W02F",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+  "scope": "Seven routing, semantic handoff and reusable-outcome owners admitted. Exact reviewed tree and PR/push CI success. Repository reconciliation only.",
+  "base_before_admission": "9c39de3c6cb5be64ad5bef1493c39871de5df736",
+  "observed_admission_main": "c819a8a980e485557602afa70b87bbd5e9ff0a14",
+  "observed_admission_tree": "369b9e11b3ba84ec92edfbe9347c4682f1c31f01",
+  "owners": [
+    {
+      "name": "using-agent-skills",
+      "version": "1.6",
+      "stage": "W02F.1",
+      "decision": "KEEP",
+      "selected_git_tree": "23834a3ad8ce960ffe45d7cf73917ef93698e70b",
+      "selected_files": 18,
+      "package_sha256": "976bdc286a03d55b258f8e538096ad6379138385891f53cdb904b09558c8bbdf",
+      "evidence_ref": "provenance/reconciliation/using-agent-skills.json",
+      "merge": "c819a8a980e485557602afa70b87bbd5e9ff0a14",
+      "pr": 32,
+      "pr_ci": 46621831870,
+      "main_ci": 46621975825
+    },
+    {
+      "name": "skill-optimizer",
+      "version": "1.2",
+      "stage": "W02F.2",
+      "decision": "RESTORE_ENHANCE",
+      "selected_git_tree": "f2c738150ca393b9c7e83237009ad192c59ae884",
+      "selected_files": 6,
+      "package_sha256": "8c5bc11581ae66a3ccb8a3958f914fdd83c637e5a3723a3e15bb5220d5cdf4a3",
+      "evidence_ref": "provenance/reconciliation/skill-optimizer.json",
+      "merge": "c819a8a980e485557602afa70b87bbd5e9ff0a14",
+      "pr": 32,
+      "pr_ci": 46621831870,
+      "main_ci": 46621975825
+    },
+    {
+      "name": "adaptive-semantic-compiler",
+      "version": "1.1",
+      "stage": "W02F.3",
+      "decision": "RESTORE_ENHANCE",
+      "selected_git_tree": "70f6b92f739881ce558205132b69ffebbd7c3085",
+      "selected_files": 7,
+      "package_sha256": "b3f396ba5f3f09a720d08a9430c61f4414d03cf99aa5ac6ff15fabeae9d27c30",
+      "evidence_ref": "provenance/reconciliation/adaptive-semantic-compiler.json",
+      "merge": "c819a8a980e485557602afa70b87bbd5e9ff0a14",
+      "pr": 32,
+      "pr_ci": 46621831870,
+      "main_ci": 46621975825
+    },
+    {
+      "name": "semantic-transformation-integrity",
+      "version": "1.3",
+      "stage": "W02F.4",
+      "decision": "KEEP",
+      "selected_git_tree": "3de191e2683306493abe9ab78af85fce322ae2c9",
+      "selected_files": 17,
+      "package_sha256": "671c7362f8f7d18ff67b6edef1e11135319c2136412693c48f21c7c26aa40e4b",
+      "evidence_ref": "provenance/reconciliation/semantic-transformation-integrity.json",
+      "merge": "c819a8a980e485557602afa70b87bbd5e9ff0a14",
+      "pr": 32,
+      "pr_ci": 46621831870,
+      "main_ci": 46621975825
+    },
+    {
+      "name": "evidence-to-action-translation",
+      "version": "1.1",
+      "stage": "W02F.5",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "26c2c6ab9e965677dadff38d187f104b612a8d9a",
+      "selected_files": 5,
+      "package_sha256": "b684bee0df51c7ac38e4a40f4e3045618c80d8c0b3fadc796b211150a2ea5680",
+      "evidence_ref": "provenance/reconciliation/evidence-to-action-translation.json",
+      "merge": "c819a8a980e485557602afa70b87bbd5e9ff0a14",
+      "pr": 32,
+      "pr_ci": 46621831870,
+      "main_ci": 46621975825
+    },
+    {
+      "name": "cross-project-failure-miner",
+      "version": "unversioned",
+      "stage": "W02F.6",
+      "decision": "KEEP",
+      "selected_git_tree": "3068f0d1dc206cd62d69e87a3f0761e734c2fb1d",
+      "selected_files": 5,
+      "package_sha256": "5ea702f2b61cf01e2abe15e1cfda5e8c085155411e0d29a70dffeeabe8be89fb",
+      "evidence_ref": "provenance/reconciliation/cross-project-failure-miner.json",
+      "merge": "c819a8a980e485557602afa70b87bbd5e9ff0a14",
+      "pr": 32,
+      "pr_ci": 46621831870,
+      "main_ci": 46621975825
+    },
+    {
+      "name": "reproducibility-capsule-builder",
+      "version": "unversioned",
+      "stage": "W02F.7",
+      "decision": "KEEP",
+      "selected_git_tree": "a152e151512f717a0d2d9bdcf236734e894b8b45",
+      "selected_files": 5,
+      "package_sha256": "3ae687f9c0cbc63118c5b03c30e501e3e45394cfdde1e21b53d1407624da19e9",
+      "evidence_ref": "provenance/reconciliation/reproducibility-capsule-builder.json",
+      "merge": "c819a8a980e485557602afa70b87bbd5e9ff0a14",
+      "pr": 32,
+      "pr_ci": 46621831870,
+      "main_ci": 46621975825
+    }
+  ],
+  "observed_remote": {
+    "pr": 32,
+    "pr_head": "36de97c3cccb357ce0e764b5d067e2f8052b47eb",
+    "pr_ci": 46621831870,
+    "pr_ci_conclusion": "success",
+    "merge": "c819a8a980e485557602afa70b87bbd5e9ff0a14",
+    "main_ci": 46621975825,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "main_tree": "369b9e11b3ba84ec92edfbe9347c4682f1c31f01",
+    "all_w02f_steps": "success"
+  },
+  "local_observations": {
+    "historical_tree_records": 34,
+    "origin_records": 66,
+    "all_indexed_file_objects_verified": true,
+    "containing_archive_records_verified": 30,
+    "containing_archive_records_unavailable": 4,
+    "unavailable_distinct_containing_archives": 3,
+    "selected_files": 63,
+    "exact_packages": 7,
+    "package_validations_passed": 7,
+    "prior_using_agent_methods": 38,
+    "prior_semantic_integrity_methods": 21,
+    "composition_methods": 12,
+    "total_test_methods": 71,
+    "finite_decoder_instances": 4607,
+    "fixture": {
+      "path": "tests/test_w02f_semantic_composition.py",
+      "sha256": "bfe08cb9a564389a36864d0142c142040125f9e4d181689a651223897eb9cf49",
+      "git_blob": "e1bae795eb3611291b79ac908d4917f7f405778b"
+    },
+    "notes": {
+      "path": "docs/W02F_SEMANTIC_HANDOFF_NOTES.md",
+      "sha256": "a3706bedf32f7190e741420536e8410b7da1cf68c4d254a4187b703b3f607c03",
+      "git_blob": "6422e144fc73fec77e0f30186af75fabcd3a1233"
+    },
+    "reference": "skills/adaptive-semantic-compiler/references/shared-semantic-supplement.md"
+  },
+  "acceptance": {
+    "routing": "Retain Using Agent Skills v1.6 compatible compositions, routine direct work, actual required fresh application, and source-sensitive common input binding.",
+    "diagnosis": "Restore W4f optional diagnostic evidence; retain read-only eight-dimension owner, bounded covered-opportunity counts and observed versus unknown event distinctions.",
+    "semantic_compilation": "Restore v1.0 encoding and interoperability references; prove finite common supplement minimum alphabet via union conflict graph with loop obstruction, contextual sufficiency and changed-recipient contrasts.",
+    "semantic_integrity": "Retain exact v1.3 owner and all rule-semantics tests. Local context-specific sufficiency does not establish end-to-end fidelity.",
+    "action_translation": "Preserve institutional action bridge and scoped evidence-to-action proposal; mathematical result authorizes neither native installation nor real transport nor a protected study.",
+    "failure_mining": "Distinguish current observed missing-reference red/green from W02E historical reported receipt; retain a conditional source-closure cue, not independent recurrence or dispatcher-failure rate claim.",
+    "reproduction": "Provide exact source-bound test fixture, commands and local observed runtime with scoped reexecution status; stale input revision rejects earlier receipt."
+  },
+  "limits": [
+    "Four historical tree records refer to three unavailable distinct containing archives; all indexed member objects recovered and verified. Entry-only captures establish entrypoint only. Full seed archive unavailable; seven pinned seed entry digests match mounted source.",
+    "Reader/mount divergence observed for Skill Optimizer, Adaptive Semantic Compiler, and Evidence to Action Translation. This does not identify the native dispatcher version or establish installation.",
+    "Exact selected bytes transferred through eight private Library staging packets and GitHub connector; packets retained. No raw private corpus or protected evaluation copied to repo.",
+    "Initial 10-method composition run failed on missing historical reference; restoration resolved it. Final 12-method suite includes two added chain/revision cases, not an identical rerun of initial scope. 71 deterministic tests and 4607 finite decoder checks do not establish model learning, measured creative benefit, global novelty or real transport deployment. Protected studies unchanged.",
+    "Individual owner local validation records predate observed batch admission. WORKFRONT and batch receipt govern admission."
+  ],
+  "workfront_after_closure": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 64,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "REVIEW_PENDING": 175,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  },
+  "next": {
+    "batch": "W04A",
+    "rank": 13,
+    "first_owner": "source-driven-development",
+    "action": "W04A_01_SOURCE_DRIVEN_DEVELOPMENT_CUMULATIVE_RECONCILIATION",
+    "scope": "Reconcile software intent, sources and assumptions, including source-driven repair, exact version contracts, premise challenges and failure-first planning. Demonstrate atomic multi-layer migration/rollback and mechanical-edit nontrigger; preserve source-grounded requirements. Do not start until requested."
+  }
+}
