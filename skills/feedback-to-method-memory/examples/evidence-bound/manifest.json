@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "service-observation": {
+      "path": "sources/service-excerpt.json",
+      "sha256": "a310e18e13e3cf4d3f55858c6ecc9ba5be4cf6230ade1a40fd0284bed881cdd8"
+    }
+  }
+}

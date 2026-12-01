@@ -1,1 +1,36 @@
-{"schema":1,"state":"BOOTSTRAP_EMPTY","skills":[]}
+{
+  "schema": 1,
+  "skills": [
+    {
+      "files": {
+        "SKILL.md": "cba9222db32e426df006288dd500aa0d6f0758e02042ba21d6ae5d807c0dbbec",
+        "agents/openai.yaml": "6d8f559d09ae16a2d7926e71e05d4bf7353b5ff25557667d3a0b80c558bd95d6",
+        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+        "examples/cue-context.json": "57c8ea1a01304f3d05907d687e0dc36828232d5ec3b3f5cfeb9a1b9d1cdb7a9b",
+        "examples/cues.json": "b25bef8116793f87ac62204216ae05d284696d976b9ac0ad0ab42d79eb4ba0ba",
+        "examples/evidence-bound/context-pin.txt": "182c488561ca1945ca73d38c604b4036227c3d0e667ba07f9c5f96d0d31596b1",
+        "examples/evidence-bound/context.json": "15e70014fbb55f0568ae7beb0289cdafff2134832b4e925abf350df4d74a6d5c",
+        "examples/evidence-bound/cues.json": "cd73162c2c4b92819475919f23cb18bdbc855a692474b8cb7eef103be9f8abcf",
+        "examples/evidence-bound/manifest-pin.txt": "a8931d9a42c0a0d9bc1c410f8c6b7b5e5f11576ee6817fc16ba97706cb4c1a6f",
+        "examples/evidence-bound/manifest.json": "ccc0240948ed73b409c55a57b49d9405cb936c3fd9f4c1821d7b42430022439f",
+        "examples/evidence-bound/sources/service-excerpt.json": "a310e18e13e3cf4d3f55858c6ecc9ba5be4cf6230ade1a40fd0284bed881cdd8",
+        "references/conditional-cue-reuse-gdci.md": "e0aa283a220de240de3f7de9d06d6399dcf6b6d5a5affd7b16b841b0156ef3cf",
+        "references/conditional-cue-selection.md": "8fc237a9c6998a5204bfe95d0e13b3c43ceb60ec450284b8281d753833e565cf",
+        "references/evidence-bound-portfolio.md": "15895d26d265299dd1d606051522943a3e1115fc2ce5e9820d36ba5d3415c6e8",
+        "references/joint-history-feedback-learning.md": "2a7cf0b7ea67c6b50b6e7aeae7b9beadcc7c2453fa0fde224611f75c4f720676",
+        "references/passport-and-transfer.md": "5542b18bc6f18a52054ad493fed3c8587b43510d1926a877c6ac10bdb9aebcc7",
+        "scripts/cue_selection.py": "816540dee11ecdf961f1c07e29ee9c2124726a9e5c70c913c4d01701c87be0f3",
+        "scripts/evidence_bound_cues.py": "f5c007c324feff1b456f4ef79027029f2b1b3e6a3b1f5aa09a66a6049b0f9d5e",
+        "tests/test_cue_selection.py": "fe898bb79f087a8bc3e60f3a21998714ecbc113487f179b5dd8331bb87c6985f",
+        "tests/test_evidence_bound_cues.py": "4c3acee6ec9ff681a11df4b5cc6d5b915cb95be4b2d5f71d50c72fc57ff08777"
+      },
+      "last_change_note": "Restore assessed-attempt binding with exact recovered reference paragraphs; retain joint-history invariants, evidence-bound portfolio and existing cue-selection contracts.",
+      "name": "feedback-to-method-memory",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/feedback-to-method-memory.json",
+      "status": "ADMITTED",
+      "version": "1.4"
+    }
+  ],
+  "state": "IMPORTED"
+}

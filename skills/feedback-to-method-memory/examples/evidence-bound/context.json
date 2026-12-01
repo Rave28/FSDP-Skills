@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "scope": {
+    "project": "FSDP",
+    "branch": "development-reference",
+    "operation": "service-recovery"
+  },
+  "facts": {
+    "generation_retired": true,
+    "atomic_retirement": true,
+    "absence_verified": true,
+    "serialized_model": true,
+    "collection_verified": false
+  },
+  "allowed_moves": [
+    "direct",
+    "retry-live-generation",
+    "new-revision",
+    "check-collection"
+  ],
+  "direct_alternative": "direct"
+}

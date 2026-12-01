@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "scope": {
+    "project": "lab",
+    "branch": "work",
+    "operation": "plan-repair"
+  },
+  "facts": {
+    "priority_changed": "YES",
+    "direct_sufficient": "NO",
+    "closed_study": "NO"
+  },
+  "allowed_moves": [
+    "rebase",
+    "direct",
+    "search"
+  ],
+  "direct_alternative": "direct"
+}
