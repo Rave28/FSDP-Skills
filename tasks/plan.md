@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06D1 complete within corrected owner scope
+
+W06D1 rank 18: three in-scope owners reconciled via PR #50 at `2fff94dcbead442239e6276096d0ce794f643b23`, reviewed/main tree `42d1e2c0efa7166b02b26864e32f2156e75b4063`; PR CI 46748766976 and main CI 46748948859 successful. Metrology and Measurement Design 1.11-local ENHANCE, Signal Inverse Operator Design 1.1-local ENHANCE, Simulation to Field Admission 1.1-local ENHANCE. Exact uploaded historical vault verified: eight indexed maps (seven complete declared-member maps and one entrypoint-only), 146 verified file occurrences, 13 origins/nine matching original containers. Full original backup/seed containers and four parent archive identities remain unresolved; exact owner entrypoint pins and all indexed members verified. 70 selected files, three exact packages, 145 distinct local deterministic methods (110 baseline, 27 new owner, eight cross-owner; one method includes 48 analytic scalar cases). Historical functional files and body operations retained; no further code change needed. Shared hard-error packet to conditional target interval to bounded claim projection validated on synthetic examples. No native installation, model uplift, physical field result, deployment authority or excluded-owner work. See `provenance/reconciliation/W06D1_RESULT.json`, `W06D1_HISTORICAL_EVIDENCE.json` and historical `W06D1_LOCAL_EVIDENCE.json` in the same directory.
+
+89 active reconciled, 102 ordinary pending, 16 special, 48 excluded; no blocked/in-progress rows. 18/48 active batches complete. Preserve original 255/57 and effective 207/48, excluded scope and historical guard entry unchanged.
+
+## Next exact run card — W06C1.1 (not started)
+
+`W06C1_01_CAUSAL_EFFECT_IDENTIFICATION_CUMULATIVE_RECONCILIATION`
+
+Follow effective W06C1 rank 19 in member order: causal-effect-identification, causal-structure-discovery, statistical-design-and-randomization, scientific-evidence-synthesis. Compare exact owner pins, available historical indexed files, actual reader/mount and source-bound contracts; preserve known causal target identification, equivalent graph ambiguity, restricted assignment and nonpoolable mixed evidence. Build a fresh consequential identification/nonidentification contrast with correct assignment and evidence boundaries where useful. No causal inference from association alone; no protected FSDP replay, automatic installation or unsupported model uplift. Do not start until requested.
+
+## Previous checkpoints and planning record (retained for provenance; superseded where stated)
+
 ## Current checkpoint — W05B complete within corrected owner scope
 
 W05B rank 17: six in-scope owners reconciled via PR #48 at `0c9daa8d7ce8a20e75ea516d41af97ddd8f4fe52`, exact reviewed/main tree `b26da34e8258d37dd17772c0e07b53d6e2f2cf20`; PR CI 46730968394 and main CI 46731217026 successful. Human-Centered Service Architecture 1.5-local ENHANCE, Organizational Learning and Change 1.2 ENHANCE, Community Mediation and Dialogue 1.1 KEEP, Normative Institutional Reasoning 1.0 KEEP, Procedural Case Navigation 1.1-local KEEP, Commitment-Aware Logistics 1.2-local KEEP. 18 indexed maps (17 full declared-member maps and one entrypoint-only procedural map), 181 exact historical occurrences, 25 origins/23 matching original containers, 81 selected files and six validated packages. 228 distinct local methods (210 baseline, 13 new owner, five cross-owner). Post-receipt service continuity and individual protected-case guards improved. Missing full pinned backup/seed containers, human-centered backup entry and two original container identities remain explicit. See `provenance/reconciliation/W05B_RESULT.json` and historical `provenance/reconciliation/W05B_LOCAL_EVIDENCE.json`. No native installation, field evidence, real institutional authority, protected replay or model trial.

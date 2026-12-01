@@ -374,7 +374,23 @@
     }
   },
   "stage": "W06D1.1",
-  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
   "version": "1.11-local",
-  "admission_scope": "All available indexed owner files inspected; seven complete declared-member maps and one entrypoint-only across batch; parent container gaps explicit. Current selected code unchanged."
+  "admission_scope": "All available indexed owner files inspected; seven complete declared-member maps and one entrypoint-only across batch; parent container gaps explicit. Current selected code unchanged.",
+  "local_state_before_remote_admission": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "selected_git_tree": "08e88f9df3dfceb5f976982d32474562f69e4f0a",
+  "observed_remote_admission": {
+    "pr": 50,
+    "pr_head": "71f19262f7e7b9512c423e4c8570ed5712f12a6e",
+    "pr_ci": 46748766976,
+    "pr_ci_conclusion": "success",
+    "merge": "2fff94dcbead442239e6276096d0ce794f643b23",
+    "reviewed_repository_tree": "42d1e2c0efa7166b02b26864e32f2156e75b4063",
+    "observed_main_tree": "42d1e2c0efa7166b02b26864e32f2156e75b4063",
+    "main_ci": 46748948859,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact three selected owner trees, scoped historical recovery and deterministic local/CI evidence only. No native installation, empirical model uplift, field validation or real deployment authority."
+  },
+  "next": "Reopen only on material new historical source or demonstrated functional/consumer defect. Preserve source-identity limitations."
 }

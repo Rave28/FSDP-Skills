@@ -304,3 +304,8 @@
 
 ## W06D1 historical reconciliation
 - Exact uploaded vault verified. All eight indexed maps/146 occurrences reviewed; seven complete maps, one entrypoint-only. Nine of 13 original containers matched; four parent identities and full backup/seed containers remain unresolved. Preserve all 70 selected Skill files and prior local result. Source hold lifted for scoped admission; actual PR/main CI and separate workfront closure still required.
+
+## W06D1 verified closure — 2026-12-01
+
+- PR #50 admitted three exact owner trees at `2fff94dcbead442239e6276096d0ce794f643b23`, reviewed/main tree `42d1e2c0efa7166b02b26864e32f2156e75b4063`; PR CI 46748766976 and main CI 46748948859 succeeded. Exact vault, eight indexed maps (seven full declared-member maps and one entrypoint-only), 146 occurrences, 13 origins/nine original containers, 70 selected files, three packages and 145 distinct local methods. All indexed historical functional resources retained. Preserve parent-container and backup/seed identity gaps.
+- Receipt-only closure preserves all Skill, catalog, scope, schedule and workflow bytes. 89 active reconciled, 102 pending, 16 special, 48 excluded; 18/48 active batches complete. W06C1.1 next, not started. WTD excluded owner unchanged. No native installation, field evidence or measured model efficacy.
