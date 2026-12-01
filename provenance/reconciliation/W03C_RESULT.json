@@ -1,0 +1,149 @@
+{
+  "batch": "W03C",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+  "scope": "Five source-bound generative research owners admitted; exact reviewed tree and PR/push CI success. Repository reconciliation only.",
+  "base_before_admission": "47e90bf1445d6afd39c475c728fd25c50e78846c",
+  "observed_admission_main": "44c7a36465e3987408bbb7f7cce1d66ec43e8e22",
+  "observed_admission_tree": "0d1e9099da1c55d7eb08e5d4efb6ed4c1c400d29",
+  "owners": [
+    {
+      "name": "certified-generative-observer",
+      "version": "1.6",
+      "stage": "W03C.1",
+      "decision": "RESTORE_ENHANCE",
+      "selected_git_tree": "1f8528674634baa0388cd768c56b566698220135",
+      "selected_files": 35,
+      "package_sha256": "0ba2ceb56dc567ac29d43d69ddfda4aa80bb6f64a4c6c78c02c830e2499766e6",
+      "evidence_ref": "provenance/reconciliation/certified-generative-observer.json",
+      "merge": "44c7a36465e3987408bbb7f7cce1d66ec43e8e22",
+      "pr": 28,
+      "pr_ci": 46593826572,
+      "main_ci": 46593938595
+    },
+    {
+      "name": "idea-refine",
+      "version": "2.2",
+      "stage": "W03C.2",
+      "decision": "KEEP",
+      "selected_git_tree": "364640e0979477efafbc0f87c40294990a9351ea",
+      "selected_files": 13,
+      "package_sha256": "f2d47499030f6d8ddbf257dc991b6c31e5d6001c1d2d23c961525eea2558e5d3",
+      "evidence_ref": "provenance/reconciliation/idea-refine.json",
+      "merge": "44c7a36465e3987408bbb7f7cce1d66ec43e8e22",
+      "pr": 28,
+      "pr_ci": 46593826572,
+      "main_ci": 46593938595
+    },
+    {
+      "name": "discover-project-ideas",
+      "version": "1.3",
+      "stage": "W03C.3",
+      "decision": "RESTORE",
+      "selected_git_tree": "109e89acaa0790c130082bd05fec8b7411ae813d",
+      "selected_files": 5,
+      "package_sha256": "d965dab979466bc97b1e59df1c513b81cc761aaa542ec009073a913523b59a04",
+      "evidence_ref": "provenance/reconciliation/discover-project-ideas.json",
+      "merge": "44c7a36465e3987408bbb7f7cce1d66ec43e8e22",
+      "pr": 28,
+      "pr_ci": 46593826572,
+      "main_ci": 46593938595
+    },
+    {
+      "name": "gap-to-innovation",
+      "version": "3.6",
+      "stage": "W03C.4",
+      "decision": "RESTORE_ENHANCE",
+      "selected_git_tree": "a70cf3b51fe8a95d36968629d3db5d41bc313df8",
+      "selected_files": 13,
+      "package_sha256": "3c5c32385ab838ab1e71d4b0b7c4cfe86b821e3bdff1cc8fdfdba43640bd7518",
+      "evidence_ref": "provenance/reconciliation/gap-to-innovation.json",
+      "merge": "44c7a36465e3987408bbb7f7cce1d66ec43e8e22",
+      "pr": 28,
+      "pr_ci": 46593826572,
+      "main_ci": 46593938595
+    },
+    {
+      "name": "research-frontier-selector",
+      "version": "1.1",
+      "stage": "W03C.5",
+      "decision": "KEEP",
+      "selected_git_tree": "aa95f36e0b7e58a0ebd42f4aa0bf170e6e31d668",
+      "selected_files": 4,
+      "package_sha256": "bb2bac1d1711630c13baf2a9ab8ea1de9588ed4fd0e1ff019a96a77722162085",
+      "evidence_ref": "provenance/reconciliation/research-frontier-selector.json",
+      "merge": "44c7a36465e3987408bbb7f7cce1d66ec43e8e22",
+      "pr": 28,
+      "pr_ci": 46593826572,
+      "main_ci": 46593938595
+    }
+  ],
+  "observed_remote": {
+    "pr": 28,
+    "pr_head": "1d89fc280bc3831b2bcf885ec9086789e578f26d",
+    "pr_ci": 46593826572,
+    "pr_ci_conclusion": "success",
+    "merge": "44c7a36465e3987408bbb7f7cce1d66ec43e8e22",
+    "main_ci": 46593938595,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "main_tree": "0d1e9099da1c55d7eb08e5d4efb6ed4c1c400d29",
+    "all_w03c_steps": "success"
+  },
+  "local_observations": {
+    "historical_tree_records": 32,
+    "origin_records": 56,
+    "all_indexed_file_objects_verified": true,
+    "containing_archives_verified": 29,
+    "containing_archives_unavailable": 3,
+    "selected_files": 70,
+    "exact_packages": 5,
+    "package_validations_passed": 5,
+    "prior_observer_methods": 37,
+    "new_weighted_methods": 8,
+    "composition_methods": 8,
+    "total_test_methods": 53,
+    "exact_weight_family": 81,
+    "supplemental_local_only": {
+      "synthetic_models": 100,
+      "attainable_vectors_summed": 1382,
+      "seed": 20261201,
+      "check": "independent exact rank of enumerated outcome differences, extrema and policy replay; not additional committed test methods"
+    },
+    "fixture": {
+      "path": "tests/test_w03c_generative_composition.py",
+      "sha256": "745559fc724570031881f04563e598590df9e3b5542ed27bca2e6fd2125d20eb",
+      "git_blob": "9e13b4b166a8a66017b32caaedf30d1b77375493"
+    },
+    "notes": "docs/W03C_GENERATIVE_NOTES.md",
+    "theorem": "skills/certified-generative-observer/references/weighted-path-generator.md"
+  },
+  "acceptance": {
+    "soundness": "Finite observed-history weighted-path invariance iff coefficient in kernel of reference differences at nonzero-product reachable states; necessity via a single feasible history switch and sufficiency via martingale.",
+    "consequences": "Zero-weight reachability and signed cancellation contrast; sign-aware attained scalar extrema; ratio requires positive denominator; direct scalar DP comparator.",
+    "refinement": "Coordinated coverage with fixed-target versus adversarial-placement boundary; preserve residual compensation and ordering.",
+    "discovery": "Restore result-to-use handoff without granting action authority; background-preserving calibration contrast.",
+    "innovation": "Restore missing-evidence versus infeasibility scheduling contrast; exact temporal separation with continuous-readiness and preparation countercases.",
+    "frontier": "Compare answer-conditioned capabilities on common regimes; retain complementary structural and quantitative questions."
+  },
+  "limits": [
+    "Three historical containing archives unavailable; all indexed file objects recovered and verified. Full seed archive unavailable; four pinned seed entry hashes match and Gap to Innovation has no seed entry.",
+    "Exact source bytes transferred via six private Library staging packets and GitHub connector; retained packets, no deletion or raw protected corpus transfer.",
+    "53 deterministic tests and 100 supplemental synthetic model checks are not live model trials, proof of scientific novelty, empirical validation, native installation or measured model benefit. Frozen studies unchanged.",
+    "Individual local validation records predate this observed batch receipt; WORKFRONT and batch receipt govern admission."
+  ],
+  "workfront_after_closure": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 52,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "REVIEW_PENDING": 187,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  },
+  "next": {
+    "batch": "W02E",
+    "rank": 11,
+    "first_owner": "adaptive-intellectual-effort",
+    "action": "W02E_01_ADAPTIVE_INTELLECTUAL_EFFORT_CUMULATIVE_RECONCILIATION",
+    "scope": "Reconcile adaptive effort, continuity monitoring, obligation graph routing, epistemic debt and goal-proxy drift. Demonstrate conditional branch switching, blocked-route independence, correct stop and retained unresolved knowledge. Do not start until requested."
+  }
+}

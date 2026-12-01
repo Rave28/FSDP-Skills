@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W03C complete
+
+All five W03C owners are admitted. PR #28 merged at `44c7a36465e3987408bbb7f7cce1d66ec43e8e22`, exact reviewed tree `0d1e9099da1c55d7eb08e5d4efb6ed4c1c400d29`; PR CI 46593826572 and main CI 46593938595 succeeded. See `provenance/reconciliation/W03C_RESULT.json` and live WORKFRONT. Certified Generative Observer v1.6 restores conditional normalization and adds an optional proved weighted-path generator; Project Discovery v1.3 restores result-to-use handoff; Gap to Innovation v3.6 restores missing-evidence contrast; two KEEP owners remain exact. 70 selected files, five exact packages, 53 deterministic tests, 81 exact weight combinations, 100 supplemental local synthetic-model comparisons. All indexed objects of 32 historical tree records and 56 origin records verified; three containing archives unavailable. Native installation, originality and measured model benefit remain distinct.
+
+There are 52 reconciled names, 187 pending ordinary reviews and 16 special names. The 255-name denominator and 57-window schedule are unchanged.
+
+## Next exact run card — W02E.1 (not started)
+
+`W02E_01_ADAPTIVE_INTELLECTUAL_EFFORT_CUMULATIVE_RECONCILIATION`
+
+W02E is rank 11: adaptive reasoning effort and progression. Reconcile adaptive-intellectual-effort, conversation-continuity-monitor, obligation-graph-router, epistemic-debt-tracker and goal-proxy-drift-auditor in scheduled member order. Bind each owner to current reader/mount, backup, seed entries, atlas and relevant history. Demonstrate conditional branch switching, blocked-route independence, correct stop and retained unresolved knowledge; preserve direct-answer nontriggers and distinguish real goal progress from administrative proxy progress. No forced controller on ordinary answers, no protected experiment replay or claimed efficacy. No W02E execution is implied by this checkpoint.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W05A complete
 
 All five W05A owners are admitted. PR #26 merged at `ade728b7c37f815fb69b8ccb16d3bdee39677908`, exact reviewed tree `c429918a9aa7c3b77d34edb69222d9bb0a73b02f`; PR CI 46587048439 and main CI 46587242191 succeeded. See `provenance/reconciliation/W05A_RESULT.json` and live WORKFRONT. Three KEEP decisions (including adaptive v1.6 KEEP_NEWER), Curriculum v1.3 restoring the 15-file revision workshop, and Human Writing Craft v1.3 restoring scoped author-correction guidance preserve 159 selected files. All 211 deterministic tests passed, and writing static validation covered 24 proposed fixtures. All indexed members of 18 historical trees and 32 origin records reviewed; 17 containing archives verified and one repacked tree verified at member level. Native installation, human outcomes and model benefit remain distinct. Exact byte transfer used private Library staging packets and the GitHub connector after local DNS failure.

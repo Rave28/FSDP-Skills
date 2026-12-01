@@ -179,3 +179,8 @@
 - All 70 selected files in five exact validated packages; 32 indexed historical trees and 56 origin records, 29 containing archives verified and three unavailable with all indexed objects recovered. Seed archive absent locally; four pinned seed entry hashes match and Gap has no seed entry. No private corpus or protected studies committed.
 - 53 local deterministic tests passed: 37 prior observer tests, eight new weighted-path tests (81 exact weight combinations in one method), eight composition tests. Analytic proof and original-history witnesses; no model-performance or novelty claim. Preserve all 47 prior owners. See docs/W03C_GENERATIVE_NOTES.md.
 - Exact local/remote trees transferred through private Library file packets and GitHub connector; five workfront rows remain IN_PROGRESS until reviewed PR and main CI are observed. No native installation.
+
+## W03C closure — generative scientific concepts and idea development
+
+- PR #28 merged at `44c7a36465e3987408bbb7f7cce1d66ec43e8e22` with exact reviewed tree `0d1e9099da1c55d7eb08e5d4efb6ed4c1c400d29`; PR CI 46593826572 and main CI 46593938595 succeeded. Five owner admissions and new weighted-path/composition regressions verified.
+- Close five W03C rows; 52 reconciled, 187 pending, 16 special, denominator 255 unchanged. Record W02E.1 next run card. All Skill bytes and previous checkpoints preserved; no native installation or efficacy claim.
