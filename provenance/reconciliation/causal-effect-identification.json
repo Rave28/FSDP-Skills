@@ -93,7 +93,7 @@
           "references/tool-contract.md": "748ef24a617e85d8f3399b27af1aabab4fdb96b43e2e04b70e50a634faf723d0",
           "scripts/causal_bounds.py": "2cece745eb774671406c2ee33891762a45a744cb7445d228748cd97ce14c7de7"
         },
-        "heading": "Causal Effect Identification \u2014 v1.0",
+        "heading": "Causal Effect Identification — v1.0",
         "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LOCAL/awesome_ai_apps_capability_expansion_009/packages/causal-effect-identification/skill.zip!/causal-effect-identification/",
         "skill": "causal-effect-identification",
         "tree_root": "causal-effect-identification",
@@ -126,7 +126,7 @@
         "exact_original_package": "objects/37/37187e9c1eb1f1b1c87b6842c491f8c3ac01d8bfd0b67ba2f7bb6aefb428cc79.zip",
         "expected_members": "12",
         "file_count": "12",
-        "heading": "Causal Effect Identification \u2014 v1.0",
+        "heading": "Causal Effect Identification — v1.0",
         "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LOCAL/awesome_ai_apps_capability_expansion_009/packages/causal-effect-identification/skill.zip!/causal-effect-identification/",
         "original_container_identity_matched": true,
         "owner_tree_content_matched_in_container": true,
@@ -144,6 +144,22 @@
     "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
   },
   "stage": "W06C1.1",
-  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
-  "version": "1.1-local"
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
+  "version": "1.1-local",
+  "local_state_before_remote_admission": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "selected_git_tree": "742f7f75e7aac91df4c4046b6aad342a4ebaa54f",
+  "observed_remote_admission": {
+    "pr": 52,
+    "pr_head": "ee4540a2c236f6328032361204f586c9cc3f3a72",
+    "pr_ci": 46752040191,
+    "pr_ci_conclusion": "success",
+    "merge": "33256fd96f5844fb61543017a539d4ad1dd2918b",
+    "reviewed_repository_tree": "8ce82cb9526ff456ed2a0e55605baa76f9d210f8",
+    "observed_main_tree": "8ce82cb9526ff456ed2a0e55605baa76f9d210f8",
+    "main_ci": 46752226179,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact four selected owner trees, historical reconciliation and deterministic local/CI evidence only. No native installation, actual causal experiment, field result or measured model uplift."
+  },
+  "next": "Reopen only on material new source, demonstrated consumer/functional defect or false scientific claim. Preserve source identity limits."
 }
