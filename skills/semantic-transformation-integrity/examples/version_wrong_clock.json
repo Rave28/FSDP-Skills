@@ -1,0 +1,493 @@
+{
+  "domains": {
+    "jurisdiction": [
+      "A",
+      "B"
+    ],
+    "eligible": [
+      0,
+      1
+    ],
+    "extension": [
+      0,
+      1
+    ],
+    "recall": [
+      0,
+      1
+    ],
+    "elapsed": [
+      2,
+      3,
+      4
+    ],
+    "event": [
+      9,
+      10,
+      11
+    ],
+    "known": [
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "atoms": [
+    "reminder"
+  ],
+  "exclude": [
+    {
+      "event": [
+        10
+      ],
+      "known": [
+        9
+      ]
+    },
+    {
+      "event": [
+        11
+      ],
+      "known": [
+        9
+      ]
+    },
+    {
+      "event": [
+        11
+      ],
+      "known": [
+        10
+      ]
+    }
+  ],
+  "source": [
+    {
+      "id": "oldbase",
+      "atom": "reminder",
+      "effect": "DUTY",
+      "when": {
+        "jurisdiction": [
+          "A"
+        ],
+        "eligible": [
+          1
+        ],
+        "elapsed": [
+          4
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:oldbase",
+      "period": {
+        "clock": "event",
+        "start": 0,
+        "end": 10,
+        "published": 0,
+        "knowledge_clock": "known"
+      }
+    },
+    {
+      "id": "oldexc",
+      "atom": "reminder",
+      "effect": "EXEMPT",
+      "when": {
+        "jurisdiction": [
+          "A"
+        ],
+        "eligible": [
+          1
+        ],
+        "elapsed": [
+          4
+        ],
+        "extension": [
+          1
+        ]
+      },
+      "overrides": [
+        "oldbase"
+      ],
+      "anchor": "synthetic:oldexc",
+      "period": {
+        "clock": "event",
+        "start": 0,
+        "end": 10,
+        "published": 0,
+        "knowledge_clock": "known"
+      }
+    },
+    {
+      "id": "oldrecall",
+      "atom": "reminder",
+      "effect": "DUTY",
+      "when": {
+        "jurisdiction": [
+          "A"
+        ],
+        "eligible": [
+          1
+        ],
+        "elapsed": [
+          4
+        ],
+        "extension": [
+          1
+        ],
+        "recall": [
+          1
+        ]
+      },
+      "overrides": [
+        "oldexc"
+      ],
+      "anchor": "synthetic:oldrecall",
+      "period": {
+        "clock": "event",
+        "start": 0,
+        "end": 10,
+        "published": 0,
+        "knowledge_clock": "known"
+      }
+    },
+    {
+      "id": "newbase",
+      "atom": "reminder",
+      "effect": "DUTY",
+      "when": {
+        "jurisdiction": [
+          "A"
+        ],
+        "eligible": [
+          1
+        ],
+        "elapsed": [
+          3,
+          4
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:newbase",
+      "period": {
+        "clock": "event",
+        "start": 10,
+        "end": 20,
+        "published": 12,
+        "knowledge_clock": "known"
+      }
+    },
+    {
+      "id": "newexc",
+      "atom": "reminder",
+      "effect": "EXEMPT",
+      "when": {
+        "jurisdiction": [
+          "A"
+        ],
+        "eligible": [
+          1
+        ],
+        "elapsed": [
+          3,
+          4
+        ],
+        "extension": [
+          1
+        ]
+      },
+      "overrides": [
+        "newbase"
+      ],
+      "anchor": "synthetic:newexc",
+      "period": {
+        "clock": "event",
+        "start": 10,
+        "end": 20,
+        "published": 12,
+        "knowledge_clock": "known"
+      }
+    },
+    {
+      "id": "newrecall",
+      "atom": "reminder",
+      "effect": "DUTY",
+      "when": {
+        "jurisdiction": [
+          "A"
+        ],
+        "eligible": [
+          1
+        ],
+        "elapsed": [
+          3,
+          4
+        ],
+        "extension": [
+          1
+        ],
+        "recall": [
+          1
+        ]
+      },
+      "overrides": [
+        "newexc"
+      ],
+      "anchor": "synthetic:newrecall",
+      "period": {
+        "clock": "event",
+        "start": 10,
+        "end": 20,
+        "published": 12,
+        "knowledge_clock": "known"
+      }
+    },
+    {
+      "id": "B1",
+      "atom": "reminder",
+      "effect": "DUTY",
+      "when": {
+        "jurisdiction": [
+          "B"
+        ],
+        "eligible": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:B1"
+    },
+    {
+      "id": "B2",
+      "atom": "reminder",
+      "effect": "FORBIDDEN",
+      "when": {
+        "jurisdiction": [
+          "B"
+        ],
+        "eligible": [
+          1
+        ],
+        "extension": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:B2"
+    }
+  ],
+  "target": [
+    {
+      "id": "oldbase",
+      "atom": "reminder",
+      "effect": "DUTY",
+      "when": {
+        "jurisdiction": [
+          "A"
+        ],
+        "eligible": [
+          1
+        ],
+        "elapsed": [
+          4
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:oldbase",
+      "period": {
+        "clock": "known",
+        "start": 0,
+        "end": 10,
+        "published": 0,
+        "knowledge_clock": "known"
+      }
+    },
+    {
+      "id": "oldexc",
+      "atom": "reminder",
+      "effect": "EXEMPT",
+      "when": {
+        "jurisdiction": [
+          "A"
+        ],
+        "eligible": [
+          1
+        ],
+        "elapsed": [
+          4
+        ],
+        "extension": [
+          1
+        ]
+      },
+      "overrides": [
+        "oldbase"
+      ],
+      "anchor": "synthetic:oldexc",
+      "period": {
+        "clock": "known",
+        "start": 0,
+        "end": 10,
+        "published": 0,
+        "knowledge_clock": "known"
+      }
+    },
+    {
+      "id": "oldrecall",
+      "atom": "reminder",
+      "effect": "DUTY",
+      "when": {
+        "jurisdiction": [
+          "A"
+        ],
+        "eligible": [
+          1
+        ],
+        "elapsed": [
+          4
+        ],
+        "extension": [
+          1
+        ],
+        "recall": [
+          1
+        ]
+      },
+      "overrides": [
+        "oldexc"
+      ],
+      "anchor": "synthetic:oldrecall",
+      "period": {
+        "clock": "known",
+        "start": 0,
+        "end": 10,
+        "published": 0,
+        "knowledge_clock": "known"
+      }
+    },
+    {
+      "id": "newbase",
+      "atom": "reminder",
+      "effect": "DUTY",
+      "when": {
+        "jurisdiction": [
+          "A"
+        ],
+        "eligible": [
+          1
+        ],
+        "elapsed": [
+          3,
+          4
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:newbase",
+      "period": {
+        "clock": "known",
+        "start": 10,
+        "end": 20,
+        "published": 12,
+        "knowledge_clock": "known"
+      }
+    },
+    {
+      "id": "newexc",
+      "atom": "reminder",
+      "effect": "EXEMPT",
+      "when": {
+        "jurisdiction": [
+          "A"
+        ],
+        "eligible": [
+          1
+        ],
+        "elapsed": [
+          3,
+          4
+        ],
+        "extension": [
+          1
+        ]
+      },
+      "overrides": [
+        "newbase"
+      ],
+      "anchor": "synthetic:newexc",
+      "period": {
+        "clock": "known",
+        "start": 10,
+        "end": 20,
+        "published": 12,
+        "knowledge_clock": "known"
+      }
+    },
+    {
+      "id": "newrecall",
+      "atom": "reminder",
+      "effect": "DUTY",
+      "when": {
+        "jurisdiction": [
+          "A"
+        ],
+        "eligible": [
+          1
+        ],
+        "elapsed": [
+          3,
+          4
+        ],
+        "extension": [
+          1
+        ],
+        "recall": [
+          1
+        ]
+      },
+      "overrides": [
+        "newexc"
+      ],
+      "anchor": "synthetic:newrecall",
+      "period": {
+        "clock": "known",
+        "start": 10,
+        "end": 20,
+        "published": 12,
+        "knowledge_clock": "known"
+      }
+    },
+    {
+      "id": "B1",
+      "atom": "reminder",
+      "effect": "DUTY",
+      "when": {
+        "jurisdiction": [
+          "B"
+        ],
+        "eligible": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:B1"
+    },
+    {
+      "id": "B2",
+      "atom": "reminder",
+      "effect": "FORBIDDEN",
+      "when": {
+        "jurisdiction": [
+          "B"
+        ],
+        "eligible": [
+          1
+        ],
+        "extension": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:B2"
+    }
+  ]
+}

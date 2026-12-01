@@ -1,0 +1,139 @@
+{
+  "skill": "evidence-to-action-translation",
+  "stage": "W02F.5",
+  "version": "1.1",
+  "version_basis": "Selected source heading",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "KEEP_NEWER",
+  "base_main": "9c39de3c6cb5be64ad5bef1493c39871de5df736",
+  "base_tree": "9e6bdf6fec84ac5747a9d7a9d09662bbe184f091",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/evidence-to-action-translation/",
+    "backup_file_map": {
+      "SKILL.md": "61647e88c157a15c7f3beaf198459dec6074e03d220587ea4edcc203677dac16",
+      "agents/openai.yaml": "85ccde1d9205f9a4d58536f8c78dcbe3bdd3b26608f4e43f9b44681169331b1b",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/finding-to-decision-cases.md": "9486376b700deaa913da871d1967ee672a1585d2f15f9be75e127348dff65add"
+    },
+    "mount_file_map": {
+      "SKILL.md": "1d0ca1da5e26088d86f2d300c470ae619db4f5cc075dbd532c546d725ce43c2b",
+      "agents/openai.yaml": "85ccde1d9205f9a4d58536f8c78dcbe3bdd3b26608f4e43f9b44681169331b1b",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/finding-to-decision-cases.md": "9486376b700deaa913da871d1967ee672a1585d2f15f9be75e127348dff65add",
+      "references/institutional-action-bridge.md": "b6125dc78130422fa5f64f2df4e36a8a7ff5a65d519076ecceb9bbcfc253aa6d"
+    },
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/evidence-to-action-translation/skill.zip",
+    "cumulative_member_sha256": "b684bee0df51c7ac38e4a40f4e3045618c80d8c0b3fadc796b211150a2ea5680",
+    "mount_matches_cumulative": true,
+    "seed_entry_sha256": "1d0ca1da5e26088d86f2d300c470ae619db4f5cc075dbd532c546d725ce43c2b",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned workfront entry digest matches mount",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "crosswalk_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_count": 7,
+    "reader_heading_observed": "unversioned historical body",
+    "reader_mount_divergence": true,
+    "native_dispatcher_version": "UNVERIFIED"
+  },
+  "historical_sources": [
+    {
+      "heading": "Evidence to Action Translation",
+      "tree_sha256": "648ef48072172397d30592a4032c57cf7b8d6473997e503f7bec9dddbed8281d",
+      "entry_sha256": "61647e88c157a15c7f3beaf198459dec6074e03d220587ea4edcc203677dac16",
+      "file_count": "3",
+      "expected_members": "3",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "b740010d522710a11d46580dbc9e0935b4c1ed11b83aeee71861c2240ba29a65",
+      "tree_root": "evidence-to-action-translation",
+      "exact_original_package": "objects/b7/b740010d522710a11d46580dbc9e0935b4c1ed11b83aeee71861c2240ba29a65.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "61647e88c157a15c7f3beaf198459dec6074e03d220587ea4edcc203677dac16",
+        "agents/openai.yaml": "06f9babf3edf5dc8450758fd3158b947698ea8baf7651188d19f67075ecefdcd",
+        "references/finding-to-decision-cases.md": "9486376b700deaa913da871d1967ee672a1585d2f15f9be75e127348dff65add"
+      }
+    },
+    {
+      "heading": "Evidence to Action Translation",
+      "tree_sha256": "e190794304b6459a5b14168cc25088530e1bc7a274c32b46dc78e6a83509224b",
+      "entry_sha256": "61647e88c157a15c7f3beaf198459dec6074e03d220587ea4edcc203677dac16",
+      "file_count": "4",
+      "expected_members": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "9eca963d1c86ccce96be471e1d88a8a8fa2a2726d37fadfb802b7d6d8755d3d4",
+      "tree_root": "evidence-to-action-translation",
+      "exact_original_package": "objects/9e/9eca963d1c86ccce96be471e1d88a8a8fa2a2726d37fadfb802b7d6d8755d3d4.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "61647e88c157a15c7f3beaf198459dec6074e03d220587ea4edcc203677dac16",
+        "agents/openai.yaml": "85ccde1d9205f9a4d58536f8c78dcbe3bdd3b26608f4e43f9b44681169331b1b",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/finding-to-decision-cases.md": "9486376b700deaa913da871d1967ee672a1585d2f15f9be75e127348dff65add"
+      }
+    },
+    {
+      "heading": "Evidence to Action Translation \u2014 v1.1 candidate",
+      "tree_sha256": "37f84cb884d110576050b6eec2bdd74292840226d1dfb2aaa372668aa2952942",
+      "entry_sha256": "1d0ca1da5e26088d86f2d300c470ae619db4f5cc075dbd532c546d725ce43c2b",
+      "file_count": "5",
+      "expected_members": "5",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "b684bee0df51c7ac38e4a40f4e3045618c80d8c0b3fadc796b211150a2ea5680",
+      "tree_root": "evidence-to-action-translation",
+      "exact_original_package": "objects/b6/b684bee0df51c7ac38e4a40f4e3045618c80d8c0b3fadc796b211150a2ea5680.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "1d0ca1da5e26088d86f2d300c470ae619db4f5cc075dbd532c546d725ce43c2b",
+        "agents/openai.yaml": "85ccde1d9205f9a4d58536f8c78dcbe3bdd3b26608f4e43f9b44681169331b1b",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/finding-to-decision-cases.md": "9486376b700deaa913da871d1967ee672a1585d2f15f9be75e127348dff65add",
+        "references/institutional-action-bridge.md": "b6125dc78130422fa5f64f2df4e36a8a7ff5a65d519076ecceb9bbcfc253aa6d"
+      }
+    }
+  ],
+  "selected_file_map": {
+    "SKILL.md": "1d0ca1da5e26088d86f2d300c470ae619db4f5cc075dbd532c546d725ce43c2b",
+    "agents/openai.yaml": "85ccde1d9205f9a4d58536f8c78dcbe3bdd3b26608f4e43f9b44681169331b1b",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/finding-to-decision-cases.md": "9486376b700deaa913da871d1967ee672a1585d2f15f9be75e127348dff65add",
+    "references/institutional-action-bridge.md": "b6125dc78130422fa5f64f2df4e36a8a7ff5a65d519076ecceb9bbcfc253aa6d"
+  },
+  "selected_git_tree": "26c2c6ab9e965677dadff38d187f104b612a8d9a",
+  "package_sha256": "b684bee0df51c7ac38e4a40f4e3045618c80d8c0b3fadc796b211150a2ea5680",
+  "delta_paths": [],
+  "restored_exact_references": {},
+  "delta": "KEEP_NEWER exact mounted/cumulative v1.1 with institutional-action-bridge; preserve bounded proposals, not execution authority. Older backup/reader does not override it.",
+  "tests": {
+    "existing_composition_methods": 38,
+    "existing_semantic_methods": 21,
+    "new_composition_methods": 12,
+    "total_methods": 71,
+    "finite_instances": 4607,
+    "fixture": "tests/test_w02f_semantic_composition.py",
+    "fixture_sha256": "bfe08cb9a564389a36864d0142c142040125f9e4d181689a651223897eb9cf49",
+    "notes_sha256": "a3706bedf32f7190e741420536e8410b7da1cf68c4d254a4187b703b3f607c03",
+    "logs_sha256": {
+      "USING_AGENT_TESTS.txt": "7aa8f7a7349a4cd08fc476ed0517f16491d3e271a7b5a979e5de66c114d253e3",
+      "RED.txt": "2c0143acfdae86c901162572d0b86fc45c69c7fa51b82c108c7041ad0f10debc",
+      "PACKAGE_VALIDATION.txt": "dac8e46a7894dd25ea6c5b80f9817a72c3774e1573e8a980a0081ebea92a8af6",
+      "SEMANTIC_TESTS.txt": "53fff5bc27612a1a15a6487909605e484822b7d9580cd670b8cf9c93b01d1dd7",
+      "GREEN.txt": "fe64cd919525e4d0c87928f8a6fbb0c895983835afbee1df8edc45ad3d3ab1b9"
+    },
+    "scope": "Batch counts not per-owner. Actual selected utilities and finite synthetic direct-decoder checks, no live Skill/model evaluation. Seven package validations and exact ZIP member closure."
+  },
+  "rollback": {
+    "cumulative_package_sha256": "b684bee0df51c7ac38e4a40f4e3045618c80d8c0b3fadc796b211150a2ea5680",
+    "baseline_entry_sha256": "1d0ca1da5e26088d86f2d300c470ae619db4f5cc075dbd532c546d725ce43c2b",
+    "repo": "ordinary scoped revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED"
+}

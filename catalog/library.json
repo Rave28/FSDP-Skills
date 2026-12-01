@@ -102,6 +102,23 @@
     },
     {
       "files": {
+        "SKILL.md": "ccc8ad615b23fb288adba9e3aa244eea2dd58c1dfe05bf453b258b5463e9c393",
+        "agents/openai.yaml": "42a188ca28e69535660cd8af53b3ab301b30e76c17dd48d8c82737422fb85138",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "references/encoding-patterns.md": "d53cbe01fd1048c90b43cb54861879e46433a640dcf95fb4a687b61ca91a6217",
+        "references/semantic-encoding-contract.md": "f83c2c3c6d7ce38d55a69c9d7841692758a7e04bf1e077e6f92036de2694ed08",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "references/shared-semantic-supplement.md": "f14b95ac777f881924ad79a26282c01301c37d1fe4a5e32d6a5a44219436cd01"
+      },
+      "last_change_note": "Retain current unnumbered owner and metadata, recover exact v1.0 encoding-patterns and semantic-interoperability resources; add optional common semantic supplement theorem and contrast. No existing helper change, protected answer encoding, forced transfer or receiver performance claim.",
+      "name": "adaptive-semantic-compiler",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/adaptive-semantic-compiler.json",
+      "status": "ADMITTED",
+      "version": "1.1"
+    },
+    {
+      "files": {
         "SKILL.md": "4b334f3bc4c6d7527b5bd53c2b09ba3d31e4b79c0a22047e285fe4ad5edd5245",
         "agents/openai.yaml": "087e3119a2d31b1fc986358cfa48c69d5c3c04ce284b1910955cbd5127c7e66d",
         "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
@@ -530,6 +547,21 @@
     },
     {
       "files": {
+        "SKILL.md": "fbf7d310f130c8cc165911f4727ec3454d4362e35ea7c8c7d38465f28addd7ba",
+        "agents/openai.yaml": "96da56e9efb80e9c0889819e866b7d4c724cbf2a978e9cf4211870e3dbb48470",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/pattern-cards.md": "31aae752d66a0f2a69debd51506328b1ae7779981e75a41e2e5db69866235ef1",
+        "references/routing-cases.md": "13fa7cc13a826319bc86b643ba1e5becaf35c03e4fe385dbefae0ea76b2f8cab"
+      },
+      "last_change_note": "KEEP exact unversioned current/cumulative owner; preserve episode independence, evidence grades, mechanism transfer and countercase.",
+      "name": "cross-project-failure-miner",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/cross-project-failure-miner.json",
+      "status": "ADMITTED",
+      "version": "unversioned"
+    },
+    {
+      "files": {
         "SKILL.md": "8ea1f39afe01de65c232b0e491a2016d816f66d0ec8dd60f8d6b90c124488b87",
         "agents/openai.yaml": "dddd46ff5450993c99e7eca79c5b2455347365bd76502b9e59c2b1fccc057216",
         "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
@@ -682,6 +714,21 @@
       "source": "provenance/reconciliation/evidence-claim-lineage.json",
       "status": "ADMITTED",
       "version": "1.2"
+    },
+    {
+      "files": {
+        "SKILL.md": "1d0ca1da5e26088d86f2d300c470ae619db4f5cc075dbd532c546d725ce43c2b",
+        "agents/openai.yaml": "85ccde1d9205f9a4d58536f8c78dcbe3bdd3b26608f4e43f9b44681169331b1b",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/finding-to-decision-cases.md": "9486376b700deaa913da871d1967ee672a1585d2f15f9be75e127348dff65add",
+        "references/institutional-action-bridge.md": "b6125dc78130422fa5f64f2df4e36a8a7ff5a65d519076ecceb9bbcfc253aa6d"
+      },
+      "last_change_note": "KEEP_NEWER exact mounted/cumulative v1.1 with institutional-action-bridge; preserve bounded proposals, not execution authority. Older backup/reader does not override it.",
+      "name": "evidence-to-action-translation",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/evidence-to-action-translation.json",
+      "status": "ADMITTED",
+      "version": "1.1"
     },
     {
       "files": {
@@ -1209,6 +1256,21 @@
     },
     {
       "files": {
+        "SKILL.md": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
+        "agents/openai.yaml": "0bf4b10a1ae3b2088636a8ecf712d43dbaf71c2b74d58eeedcff31fa4d922114",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/capsule-contract.md": "b2bb587d82744c5365907475eb43322c06fbb78f76e8334e65a1d469aa8f60e2",
+        "references/routing-cases.md": "9a300d06d6c46487653f3e85e3368dcaacb89f560ed2ce68a191f4737f14286c"
+      },
+      "last_change_note": "KEEP exact unversioned current/cumulative owner; preserve actual original-input and reexecution distinctions, missing dependencies and revision/vintage binding.",
+      "name": "reproducibility-capsule-builder",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/reproducibility-capsule-builder.json",
+      "status": "ADMITTED",
+      "version": "unversioned"
+    },
+    {
+      "files": {
         "SKILL.md": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
         "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -1234,6 +1296,33 @@
       "source": "provenance/reconciliation/reversible-change-checkpoint.json",
       "status": "ADMITTED",
       "version": "unversioned"
+    },
+    {
+      "files": {
+        "SKILL.md": "58a1b8ce41c259f08800a90220b8e3796239ca4b7a2388e35628136ceb021815",
+        "agents/openai.yaml": "ab56ec37872f4c2a0046b55ae22d37cfdffc5acbde2effe21bde99269a891e1d",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/gdpr_scoped_lossy.json": "41fc2dceace677a4485114caa394e46b35fca88a2980fe15cc9ef9b62f6de0ab",
+        "examples/gdpr_scoped_preserved.json": "12fc494f4cc870b5f9ff4c31dc042a96f56a295c8099224719fc7a2990532a3c",
+        "examples/interpretation_collision.json": "a11c5fd867fe725a1807fc40d3e2ef65723b920e79aaad04fa16fdaee41a1089",
+        "examples/joint_loss.json": "ac3c19f4f6bb1358281278a77769acd1249a7bac8dd4fb639d4d1f2e35b750d3",
+        "examples/swapped_worlds.json": "b09faa5b5244adeff4f1b4f2e3c8a31ace174babc657b7c6af234baefacc92c2",
+        "examples/version_preserved.json": "b7179c249fa3ea320a84c905aa462b4f2e188ffc3340d0e12cd717df4ca5993a",
+        "examples/version_wrong_clock.json": "e812212d6ab1831718243886f4d0979c389184e823de93894e912de62ab47ae8",
+        "references/anchor-map.md": "20b4b5a0b54450ac3d54e4569e78055c395175f760807e96117eba841d79422b",
+        "references/finite-regulatory-transform.md": "59a7981dcfdb649cc1b4832587775c89265469d034a314c9330f1f07f8cb6ff9",
+        "references/projection-chain.md": "cbdbb64bde42442f8fad130339117f0f498b2cde2dbb2a2b3f3e70a2b9eed32f",
+        "references/routing-cases.md": "7bf8f748cae42ded9b6af7a382d9a6570cbf9dea8b64118e35e463011cd3d50c",
+        "references/rule-helper-contract.md": "24cca5f62bca9a347d089b2e2dbdc379b248b89e7167d0080ef723870c97518c",
+        "scripts/rule_semantics.py": "815fd87b067035e23d33ea21e5b76aa9fac5ce66593d4f8d6032c9c54601bff8",
+        "tests/test_rule_semantics.py": "f6ce5a2baf4983f4b2a9d58887f8806ba773d9838062299e07b95a1e3ea05d6f"
+      },
+      "last_change_note": "KEEP exact v1.3 projection-chain owner, all 17 files and finite rule helper. Retain semantic anchor, temporal availability, joint effect and end-to-end qualifier scope.",
+      "name": "semantic-transformation-integrity",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/semantic-transformation-integrity.json",
+      "status": "ADMITTED",
+      "version": "1.3"
     },
     {
       "files": {
@@ -1283,6 +1372,22 @@
       "source": "provenance/reconciliation/skill-library-governor.json",
       "status": "ADMITTED",
       "version": "1.4"
+    },
+    {
+      "files": {
+        "LICENSE": "293158ad6d8a2b3fefd8483d3b5ec7229529971638c7082a70232aedaf6c7f5f",
+        "SKILL.md": "3ec851690c8757f4284910611da2973761e62c98cd31a597808d51d1ffc8fa60",
+        "agents/openai.yaml": "4d21993d3035b819bd8f38c4cec88ede05cfcd5ed7dc20638baa8eff4a55eee9",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/diagnostic-evidence-w4f.md": "cfdd3e774ae016577a5aad826b3dc77a1c295d371c602c480eee6f0bf6e2ed28",
+        "references/diagnostic-methods.md": "2188d3a64e5bd206c152c8dbe2ea8871ee895ebf0c66f3410bf96082f7fb7581"
+      },
+      "last_change_note": "Retain current unnumbered eight-dimension diagnostic owner, LICENSE, metadata and diagnostic-methods. Restore exact historical W4f diagnostic-evidence reference as optional companion and scope discriminator. No automatic edit, score or duplicate audit.",
+      "name": "skill-optimizer",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/skill-optimizer.json",
+      "status": "ADMITTED",
+      "version": "1.2"
     },
     {
       "files": {
@@ -1484,6 +1589,34 @@
       "source": "provenance/reconciliation/untrusted-source-boundary.json",
       "status": "ADMITTED",
       "version": "1.1"
+    },
+    {
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "4bf6db7008887c6e097cbcedc7907e334ae48a52daea49fdc9770637fe014c02",
+        "agents/openai.yaml": "4d0dab97649ab3c13a085d1e0d9644674468e3ff35015ff6940dd3761f920f41",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/composition-expected.json": "ffcf339a2816c7c327b3b70cdaadfc09c6b5d805ded67e9e2aae926826dd0269",
+        "examples/composition-observations.json": "a4f2079e83fe3fa084911e7a4c6d711d088d88c11aa89595475e6519abc45fb7",
+        "examples/composition-pin.txt": "69c7fc9f169e22693d946eff0bef6fe3d44cd5592cf34c4d7a5cc0c4ae38add1",
+        "examples/composition.json": "fa8e3ec6619306a51d1aa34f4be24c88fe5bfe18d417e0c8150d7f02986b094c",
+        "references/bounded-composition-choices.md": "1d55fb40fa944ee48bce2ae3a8c1a46260b3c6b8058f99cedd49ee674b89fd34",
+        "references/compatible-composition.md": "401e7b0975dc155019b6add58ba951c70a4b1719521d7fa7b1933cad2b244fa2",
+        "references/definition-of-done.md": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee",
+        "references/engineering-phase-guide-w4f.md": "2a455e92ed802f17555391da15c081badc2d5cb407934a4ea7a8b4756dc14b43",
+        "references/live-work-routing.md": "a982aa833bf2e306be900a7589bb5f63b1ab2d924496c5ff420af6b96a530a87",
+        "references/portfolio-routing-contrasts.md": "b2c9afe7460cce22eb55b4e0bca70918d7a18abf3dc01aa2f43694c517f2b537",
+        "references/selection-and-composition-w4f.md": "383f8730331481766953f7d1647b7ba8182507038b6bc5e387ea6759f4939e81",
+        "scripts/composition_frontier.py": "89945c67e4b85da495f4422b423b18a0ecf967e8ccfb3ed7117605b6d4b84a00",
+        "tests/test_common_run_inputs.py": "82cc5b20cdb3348d9b1c4936b7b1d6fd6da663b7500a93f4b0bdc8969ecca72e",
+        "tests/test_composition_frontier.py": "dc94020085546b9f9ec58a56dc65e2b49e8dd43feb928310271f74828a06cc12"
+      },
+      "last_change_note": "KEEP exact current/cumulative v1.6; retain 18 files, compatible composition and common-input provider/payload binding. Historical engineering lifecycle remains optional; no mandatory stack.",
+      "name": "using-agent-skills",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/using-agent-skills.json",
+      "status": "ADMITTED",
+      "version": "1.6"
     },
     {
       "files": {

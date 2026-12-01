@@ -1,0 +1,123 @@
+{
+  "skill": "reproducibility-capsule-builder",
+  "stage": "W02F.7",
+  "version": "unversioned",
+  "version_basis": "Source has no numeric revision",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "KEEP",
+  "base_main": "9c39de3c6cb5be64ad5bef1493c39871de5df736",
+  "base_tree": "9e6bdf6fec84ac5747a9d7a9d09662bbe184f091",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/reproducibility-capsule-builder/",
+    "backup_file_map": {
+      "SKILL.md": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
+      "agents/openai.yaml": "0bf4b10a1ae3b2088636a8ecf712d43dbaf71c2b74d58eeedcff31fa4d922114",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/capsule-contract.md": "b2bb587d82744c5365907475eb43322c06fbb78f76e8334e65a1d469aa8f60e2",
+      "references/routing-cases.md": "9a300d06d6c46487653f3e85e3368dcaacb89f560ed2ce68a191f4737f14286c"
+    },
+    "mount_file_map": {
+      "SKILL.md": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
+      "agents/openai.yaml": "0bf4b10a1ae3b2088636a8ecf712d43dbaf71c2b74d58eeedcff31fa4d922114",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/routing-cases.md": "9a300d06d6c46487653f3e85e3368dcaacb89f560ed2ce68a191f4737f14286c",
+      "references/capsule-contract.md": "b2bb587d82744c5365907475eb43322c06fbb78f76e8334e65a1d469aa8f60e2"
+    },
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/reproducibility-capsule-builder/skill.zip",
+    "cumulative_member_sha256": "3ae687f9c0cbc63118c5b03c30e501e3e45394cfdde1e21b53d1407624da19e9",
+    "mount_matches_cumulative": true,
+    "seed_entry_sha256": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned workfront entry digest matches mount",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "crosswalk_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_count": 6,
+    "reader_heading_observed": "unversioned",
+    "reader_mount_divergence": false,
+    "native_dispatcher_version": "UNVERIFIED"
+  },
+  "historical_sources": [
+    {
+      "heading": "Reproducibility Capsule Builder",
+      "tree_sha256": "b304eec1c5b6f2a40ab1a63e24b2ba1c5983899c6b721404dc43553c65f531b1",
+      "entry_sha256": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
+      "file_count": "5",
+      "expected_members": "5",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "3ae687f9c0cbc63118c5b03c30e501e3e45394cfdde1e21b53d1407624da19e9",
+      "tree_root": "reproducibility-capsule-builder",
+      "exact_original_package": "objects/3a/3ae687f9c0cbc63118c5b03c30e501e3e45394cfdde1e21b53d1407624da19e9.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
+        "agents/openai.yaml": "0bf4b10a1ae3b2088636a8ecf712d43dbaf71c2b74d58eeedcff31fa4d922114",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/capsule-contract.md": "b2bb587d82744c5365907475eb43322c06fbb78f76e8334e65a1d469aa8f60e2",
+        "references/routing-cases.md": "9a300d06d6c46487653f3e85e3368dcaacb89f560ed2ce68a191f4737f14286c"
+      }
+    },
+    {
+      "heading": "Reproducibility Capsule Builder",
+      "tree_sha256": "ef26525c5daf34cba68ad04edf70f8905cf4f5ae73991964a9c0f824cb81046e",
+      "entry_sha256": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
+      "file_count": "4",
+      "expected_members": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "38b3817c3d8886a7de70375ab81082c6de0ad043ae133c06b9934bb764aae77e",
+      "tree_root": "reproducibility-capsule-builder",
+      "exact_original_package": "objects/38/38b3817c3d8886a7de70375ab81082c6de0ad043ae133c06b9934bb764aae77e.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
+        "agents/openai.yaml": "2899ec372eedb4797b65cbc562ae641c4cf8c907e3d2050c5fc258065e9e0dc6",
+        "references/capsule-contract.md": "b2bb587d82744c5365907475eb43322c06fbb78f76e8334e65a1d469aa8f60e2",
+        "references/routing-cases.md": "9a300d06d6c46487653f3e85e3368dcaacb89f560ed2ce68a191f4737f14286c"
+      }
+    }
+  ],
+  "selected_file_map": {
+    "SKILL.md": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
+    "agents/openai.yaml": "0bf4b10a1ae3b2088636a8ecf712d43dbaf71c2b74d58eeedcff31fa4d922114",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/capsule-contract.md": "b2bb587d82744c5365907475eb43322c06fbb78f76e8334e65a1d469aa8f60e2",
+    "references/routing-cases.md": "9a300d06d6c46487653f3e85e3368dcaacb89f560ed2ce68a191f4737f14286c"
+  },
+  "selected_git_tree": "a152e151512f717a0d2d9bdcf236734e894b8b45",
+  "package_sha256": "3ae687f9c0cbc63118c5b03c30e501e3e45394cfdde1e21b53d1407624da19e9",
+  "delta_paths": [],
+  "restored_exact_references": {},
+  "delta": "KEEP exact unversioned current/cumulative owner; preserve actual original-input and reexecution distinctions, missing dependencies and revision/vintage binding.",
+  "tests": {
+    "existing_composition_methods": 38,
+    "existing_semantic_methods": 21,
+    "new_composition_methods": 12,
+    "total_methods": 71,
+    "finite_instances": 4607,
+    "fixture": "tests/test_w02f_semantic_composition.py",
+    "fixture_sha256": "bfe08cb9a564389a36864d0142c142040125f9e4d181689a651223897eb9cf49",
+    "notes_sha256": "a3706bedf32f7190e741420536e8410b7da1cf68c4d254a4187b703b3f607c03",
+    "logs_sha256": {
+      "USING_AGENT_TESTS.txt": "7aa8f7a7349a4cd08fc476ed0517f16491d3e271a7b5a979e5de66c114d253e3",
+      "RED.txt": "2c0143acfdae86c901162572d0b86fc45c69c7fa51b82c108c7041ad0f10debc",
+      "PACKAGE_VALIDATION.txt": "dac8e46a7894dd25ea6c5b80f9817a72c3774e1573e8a980a0081ebea92a8af6",
+      "SEMANTIC_TESTS.txt": "53fff5bc27612a1a15a6487909605e484822b7d9580cd670b8cf9c93b01d1dd7",
+      "GREEN.txt": "fe64cd919525e4d0c87928f8a6fbb0c895983835afbee1df8edc45ad3d3ab1b9"
+    },
+    "scope": "Batch counts not per-owner. Actual selected utilities and finite synthetic direct-decoder checks, no live Skill/model evaluation. Seven package validations and exact ZIP member closure."
+  },
+  "rollback": {
+    "cumulative_package_sha256": "3ae687f9c0cbc63118c5b03c30e501e3e45394cfdde1e21b53d1407624da19e9",
+    "baseline_entry_sha256": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
+    "repo": "ordinary scoped revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED"
+}

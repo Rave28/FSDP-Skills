@@ -1,0 +1,134 @@
+{
+  "needs": [
+    {
+      "contract_sha256": "a71bda2b8ea5223cd728ba8720d5b47f31c0af54dd04309f6f6dc49683828a26",
+      "fresh_application": false,
+      "id": "context",
+      "required_applications": [],
+      "required_reads": [],
+      "shared_keys": [
+        "snapshot"
+      ]
+    },
+    {
+      "contract_sha256": "625e07a01973d597b7f5800f364a2241e31e70d619c30295432831e32f4a6f42",
+      "fresh_application": false,
+      "id": "proof",
+      "required_applications": [],
+      "required_reads": [],
+      "shared_keys": [
+        "snapshot"
+      ]
+    },
+    {
+      "contract_sha256": "f7f62ad31e8d3626a4131bacdd7ae9cff3db252a229eca9a1dd5e41e3438e60f",
+      "fresh_application": false,
+      "id": "summary",
+      "required_applications": [
+        "skill@1#1111111111111111111111111111111111111111111111111111111111111111"
+      ],
+      "required_reads": [
+        "skill@1#1111111111111111111111111111111111111111111111111111111111111111"
+      ],
+      "shared_keys": []
+    }
+  ],
+  "offers": [
+    {
+      "applications": {
+        "context": []
+      },
+      "fresh_for_scope": null,
+      "id": "old-context",
+      "mode": "REUSE",
+      "operation_key": "old-context",
+      "payload_sha256": "d9e149d7e42d18f3dd80e6e18ce4a5066d9a0a5ceaac9b07588f3e931380e471",
+      "provides": {
+        "context": "a71bda2b8ea5223cd728ba8720d5b47f31c0af54dd04309f6f6dc49683828a26"
+      },
+      "reads": [],
+      "requires": [],
+      "resources": [],
+      "shared": {
+        "snapshot": "r1"
+      }
+    },
+    {
+      "applications": {
+        "context": []
+      },
+      "fresh_for_scope": null,
+      "id": "new-context",
+      "mode": "REUSE",
+      "operation_key": "new-context",
+      "payload_sha256": "1341d06edaa1218b6bf39c338e696b7db1287a92d6bec655eac71687e1d9725a",
+      "provides": {
+        "context": "a71bda2b8ea5223cd728ba8720d5b47f31c0af54dd04309f6f6dc49683828a26"
+      },
+      "reads": [],
+      "requires": [],
+      "resources": [],
+      "shared": {
+        "snapshot": "r2"
+      }
+    },
+    {
+      "applications": {
+        "proof": []
+      },
+      "fresh_for_scope": null,
+      "id": "new-proof",
+      "mode": "REUSE",
+      "operation_key": "new-proof",
+      "payload_sha256": "a0df0b772ddd2f6b8268116ef8e6d706fef91ba9d33c61caa34633da7708793e",
+      "provides": {
+        "proof": "625e07a01973d597b7f5800f364a2241e31e70d619c30295432831e32f4a6f42"
+      },
+      "reads": [],
+      "requires": [],
+      "resources": [],
+      "shared": {
+        "snapshot": "r2"
+      }
+    },
+    {
+      "applications": {
+        "summary": [
+          "skill@1#1111111111111111111111111111111111111111111111111111111111111111"
+        ]
+      },
+      "fresh_for_scope": null,
+      "id": "write-summary",
+      "mode": "SKILL",
+      "operation_key": "write-summary",
+      "payload_sha256": null,
+      "provides": {
+        "summary": "f7f62ad31e8d3626a4131bacdd7ae9cff3db252a229eca9a1dd5e41e3438e60f"
+      },
+      "reads": [
+        "skill@1#1111111111111111111111111111111111111111111111111111111111111111"
+      ],
+      "requires": [
+        "context",
+        "proof"
+      ],
+      "resources": [],
+      "shared": {
+        "snapshot": "r2"
+      }
+    }
+  ],
+  "pinned_shared": {},
+  "schema_version": 1,
+  "scope": {
+    "branch": "b",
+    "goal_revision": "g",
+    "input_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "project": "p"
+  },
+  "targets": [
+    "context",
+    "proof",
+    "summary"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "domains": {
+    "x": [
+      0,
+      1
+    ]
+  },
+  "atoms": [
+    "A",
+    "B"
+  ],
+  "source": [
+    {
+      "id": "s1",
+      "atom": "A",
+      "effect": "DUTY",
+      "when": {
+        "x": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:s1"
+    },
+    {
+      "id": "s2",
+      "atom": "B",
+      "effect": "DUTY",
+      "when": {
+        "x": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:s2"
+    }
+  ],
+  "target": [
+    {
+      "id": "t1",
+      "atom": "A",
+      "effect": "DUTY",
+      "when": {
+        "x": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:t1"
+    },
+    {
+      "id": "t2",
+      "atom": "B",
+      "effect": "DUTY",
+      "when": {
+        "x": [
+          0
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:t2"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "skill": "skill-optimizer",
+  "stage": "W02F.2",
+  "version": "1.2",
+  "version_basis": "Local candidate revision of current unnumbered body",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "RESTORE_ENHANCE",
+  "base_main": "9c39de3c6cb5be64ad5bef1493c39871de5df736",
+  "base_tree": "9e6bdf6fec84ac5747a9d7a9d09662bbe184f091",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/skill-optimizer/",
+    "backup_file_map": {
+      "SKILL.md": "2185e3c2f37c43a0f6c4cdcd26d1df4d90a01c10a3a7d4328a5704498a44fc40",
+      "agents/openai.yaml": "3f53a953b40568dc2d409e42040507fe751e9395ac75e289f8db89de8d0dfe9f",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/diagnostic-evidence-w4f.md": "cfdd3e774ae016577a5aad826b3dc77a1c295d371c602c480eee6f0bf6e2ed28"
+    },
+    "mount_file_map": {
+      "LICENSE": "293158ad6d8a2b3fefd8483d3b5ec7229529971638c7082a70232aedaf6c7f5f",
+      "SKILL.md": "42ef131c00c819b67a8ed3b667de1730aec44ee249a65589666dddcde4118ab7",
+      "agents/openai.yaml": "4d21993d3035b819bd8f38c4cec88ede05cfcd5ed7dc20638baa8eff4a55eee9",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/diagnostic-methods.md": "2188d3a64e5bd206c152c8dbe2ea8871ee895ebf0c66f3410bf96082f7fb7581"
+    },
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/skill-optimizer/skill.zip",
+    "cumulative_member_sha256": "af4eaf1a1a917137a77ee3ef01892dffdbaf170eb5cedab54976546d6270ff21",
+    "mount_matches_cumulative": true,
+    "seed_entry_sha256": "42ef131c00c819b67a8ed3b667de1730aec44ee249a65589666dddcde4118ab7",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned workfront entry digest matches mount",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "crosswalk_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_count": 11,
+    "reader_heading_observed": "v1.1 development candidate (2026-11-24)",
+    "reader_mount_divergence": true,
+    "native_dispatcher_version": "UNVERIFIED"
+  },
+  "historical_sources": [
+    {
+      "heading": "Skill Optimization Report",
+      "tree_sha256": "0b7fd06e1acb90e4e3e1f5a1366747bad6a1db2ff6a689a8933a98c018622e47",
+      "entry_sha256": "7d0c72525c200653edc5f2f087825289265e7bf30b8f377ce1f90f79260caff4",
+      "file_count": "4",
+      "expected_members": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "20eed0552fe59068806a3e829e60720c241da1dbf0f1493e475154a1e7382b66",
+      "tree_root": "skill-optimizer",
+      "exact_original_package": "objects/20/20eed0552fe59068806a3e829e60720c241da1dbf0f1493e475154a1e7382b66.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "LICENSE": "293158ad6d8a2b3fefd8483d3b5ec7229529971638c7082a70232aedaf6c7f5f",
+        "SKILL.md": "7d0c72525c200653edc5f2f087825289265e7bf30b8f377ce1f90f79260caff4",
+        "agents/openai.yaml": "3f53a953b40568dc2d409e42040507fe751e9395ac75e289f8db89de8d0dfe9f",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+      }
+    },
+    {
+      "heading": "Skill Optimization Report",
+      "tree_sha256": "8d928d7598a5f3fa36c5b7c290d97232108a20b93efc2329d3c6117d35a71e52",
+      "entry_sha256": "7d0c72525c200653edc5f2f087825289265e7bf30b8f377ce1f90f79260caff4",
+      "file_count": "3",
+      "expected_members": "3",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "b6a81fcd70c51715ee229337dec7dcd98daac758bdfadc3ff70143a2d8797015",
+      "tree_root": "FSDP_GP_V7_W4F_INFRASTRUCTURE_EVOLUTION_20261124/baseline/skill-optimizer",
+      "exact_original_package": "",
+      "containing_archive_verified": false,
+      "file_sha256": {
+        "SKILL.md": "7d0c72525c200653edc5f2f087825289265e7bf30b8f377ce1f90f79260caff4",
+        "agents/openai.yaml": "3f53a953b40568dc2d409e42040507fe751e9395ac75e289f8db89de8d0dfe9f",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+      }
+    },
+    {
+      "heading": "Skill Optimization Report",
+      "tree_sha256": "d45422ed7ebde00c92861438562616cf68d7f2ee240db9ff1ceba1b1501e93e9",
+      "entry_sha256": "7d0c72525c200653edc5f2f087825289265e7bf30b8f377ce1f90f79260caff4",
+      "file_count": "1",
+      "expected_members": "1",
+      "tree_status": "ENTRYPOINT_ONLY",
+      "archive_sha256": "1e6f7e0d912bc6f50fcc1b053be73fe11cbf2217d7d12c5fe2e28ddfeb922207",
+      "tree_root": "skill_sources/skill-optimizer/skill-6a122a47aeec81918153b39b1f6d480a",
+      "exact_original_package": "",
+      "containing_archive_verified": false,
+      "file_sha256": {
+        "SKILL.md": "7d0c72525c200653edc5f2f087825289265e7bf30b8f377ce1f90f79260caff4"
+      }
+    },
+    {
+      "heading": "Skill Optimizer",
+      "tree_sha256": "917319c8562267834775601ab622ea77133b7ee356c0e2d2b011af7879b20324",
+      "entry_sha256": "42ef131c00c819b67a8ed3b667de1730aec44ee249a65589666dddcde4118ab7",
+      "file_count": "5",
+      "expected_members": "5",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "6a067536645102fdb7b61ace9bb50ebea137505418394a07ca83133b97a7cf06",
+      "tree_root": "skill-optimizer",
+      "exact_original_package": "objects/6a/6a067536645102fdb7b61ace9bb50ebea137505418394a07ca83133b97a7cf06.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "LICENSE": "293158ad6d8a2b3fefd8483d3b5ec7229529971638c7082a70232aedaf6c7f5f",
+        "SKILL.md": "42ef131c00c819b67a8ed3b667de1730aec44ee249a65589666dddcde4118ab7",
+        "agents/openai.yaml": "b27721b7afbe11ae823e8b6a7cf9222ca08b70f0f3e8c5bf6a8a7765f91352af",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/diagnostic-methods.md": "2188d3a64e5bd206c152c8dbe2ea8871ee895ebf0c66f3410bf96082f7fb7581"
+      }
+    },
+    {
+      "heading": "Skill Optimizer",
+      "tree_sha256": "a58a01d32fb8236f0f190d971db1ab1408312a62be8125c614e9845bc7e1329c",
+      "entry_sha256": "42ef131c00c819b67a8ed3b667de1730aec44ee249a65589666dddcde4118ab7",
+      "file_count": "5",
+      "expected_members": "5",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "af4eaf1a1a917137a77ee3ef01892dffdbaf170eb5cedab54976546d6270ff21",
+      "tree_root": "skill-optimizer",
+      "exact_original_package": "objects/af/af4eaf1a1a917137a77ee3ef01892dffdbaf170eb5cedab54976546d6270ff21.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "LICENSE": "293158ad6d8a2b3fefd8483d3b5ec7229529971638c7082a70232aedaf6c7f5f",
+        "SKILL.md": "42ef131c00c819b67a8ed3b667de1730aec44ee249a65589666dddcde4118ab7",
+        "agents/openai.yaml": "4d21993d3035b819bd8f38c4cec88ede05cfcd5ed7dc20638baa8eff4a55eee9",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/diagnostic-methods.md": "2188d3a64e5bd206c152c8dbe2ea8871ee895ebf0c66f3410bf96082f7fb7581"
+      }
+    },
+    {
+      "heading": "Skill Optimizer \u2014 v1.1 development candidate (2026-11-24)",
+      "tree_sha256": "97477ea4f542198a7b3a17c01813580768dd4936d15f0b8e0f53f685e1f0ba3c",
+      "entry_sha256": "2185e3c2f37c43a0f6c4cdcd26d1df4d90a01c10a3a7d4328a5704498a44fc40",
+      "file_count": "4",
+      "expected_members": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "550137a6c5dc1300d9b382221a96eb8217428ee6ee37856b56d093ea74bdb0c5",
+      "tree_root": "skill-optimizer",
+      "exact_original_package": "objects/55/550137a6c5dc1300d9b382221a96eb8217428ee6ee37856b56d093ea74bdb0c5.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "2185e3c2f37c43a0f6c4cdcd26d1df4d90a01c10a3a7d4328a5704498a44fc40",
+        "agents/openai.yaml": "3f53a953b40568dc2d409e42040507fe751e9395ac75e289f8db89de8d0dfe9f",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/diagnostic-evidence-w4f.md": "cfdd3e774ae016577a5aad826b3dc77a1c295d371c602c480eee6f0bf6e2ed28"
+      }
+    }
+  ],
+  "selected_file_map": {
+    "LICENSE": "293158ad6d8a2b3fefd8483d3b5ec7229529971638c7082a70232aedaf6c7f5f",
+    "SKILL.md": "3ec851690c8757f4284910611da2973761e62c98cd31a597808d51d1ffc8fa60",
+    "agents/openai.yaml": "4d21993d3035b819bd8f38c4cec88ede05cfcd5ed7dc20638baa8eff4a55eee9",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/diagnostic-evidence-w4f.md": "cfdd3e774ae016577a5aad826b3dc77a1c295d371c602c480eee6f0bf6e2ed28",
+    "references/diagnostic-methods.md": "2188d3a64e5bd206c152c8dbe2ea8871ee895ebf0c66f3410bf96082f7fb7581"
+  },
+  "selected_git_tree": "f2c738150ca393b9c7e83237009ad192c59ae884",
+  "package_sha256": "8c5bc11581ae66a3ccb8a3958f914fdd83c637e5a3723a3e15bb5220d5cdf4a3",
+  "delta_paths": [
+    "SKILL.md",
+    "references/diagnostic-evidence-w4f.md"
+  ],
+  "restored_exact_references": {
+    "references/diagnostic-evidence-w4f.md": {
+      "sha256": "cfdd3e774ae016577a5aad826b3dc77a1c295d371c602c480eee6f0bf6e2ed28",
+      "backup_member": "skills/skill-optimizer/references/diagnostic-evidence-w4f.md",
+      "indexed_tree_sha256s": [
+        "97477ea4f542198a7b3a17c01813580768dd4936d15f0b8e0f53f685e1f0ba3c"
+      ]
+    }
+  },
+  "delta": "Retain current unnumbered eight-dimension diagnostic owner, LICENSE, metadata and diagnostic-methods. Restore exact historical W4f diagnostic-evidence reference as optional companion and scope discriminator. No automatic edit, score or duplicate audit.",
+  "tests": {
+    "existing_composition_methods": 38,
+    "existing_semantic_methods": 21,
+    "new_composition_methods": 12,
+    "total_methods": 71,
+    "finite_instances": 4607,
+    "fixture": "tests/test_w02f_semantic_composition.py",
+    "fixture_sha256": "bfe08cb9a564389a36864d0142c142040125f9e4d181689a651223897eb9cf49",
+    "notes_sha256": "a3706bedf32f7190e741420536e8410b7da1cf68c4d254a4187b703b3f607c03",
+    "logs_sha256": {
+      "USING_AGENT_TESTS.txt": "7aa8f7a7349a4cd08fc476ed0517f16491d3e271a7b5a979e5de66c114d253e3",
+      "RED.txt": "2c0143acfdae86c901162572d0b86fc45c69c7fa51b82c108c7041ad0f10debc",
+      "PACKAGE_VALIDATION.txt": "dac8e46a7894dd25ea6c5b80f9817a72c3774e1573e8a980a0081ebea92a8af6",
+      "SEMANTIC_TESTS.txt": "53fff5bc27612a1a15a6487909605e484822b7d9580cd670b8cf9c93b01d1dd7",
+      "GREEN.txt": "fe64cd919525e4d0c87928f8a6fbb0c895983835afbee1df8edc45ad3d3ab1b9"
+    },
+    "scope": "Batch counts not per-owner. Actual selected utilities and finite synthetic direct-decoder checks, no live Skill/model evaluation. Seven package validations and exact ZIP member closure."
+  },
+  "rollback": {
+    "cumulative_package_sha256": "af4eaf1a1a917137a77ee3ef01892dffdbaf170eb5cedab54976546d6270ff21",
+    "baseline_entry_sha256": "42ef131c00c819b67a8ed3b667de1730aec44ee249a65589666dddcde4118ab7",
+    "repo": "ordinary scoped revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED"
+}

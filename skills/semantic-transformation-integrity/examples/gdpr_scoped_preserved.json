@@ -1,0 +1,444 @@
+{
+  "domains": {
+    "applicable": [
+      0,
+      1
+    ],
+    "role": [
+      "controller",
+      "processor"
+    ],
+    "breach": [
+      0,
+      1
+    ],
+    "risk": [
+      "unlikely",
+      "risk",
+      "high"
+    ],
+    "feasible72": [
+      0,
+      1
+    ],
+    "notice_elapsed": [
+      "not_sent",
+      "71",
+      "72",
+      "73"
+    ],
+    "disproportionate": [
+      0,
+      1
+    ]
+  },
+  "atoms": [
+    "notify_authority_undue_delay",
+    "notify_authority_by72_feasible",
+    "late_notice_reasons",
+    "notify_controller_undue_delay",
+    "document_breach",
+    "notify_subject_undue_delay",
+    "public_equally_effective"
+  ],
+  "source": [
+    {
+      "id": "33a",
+      "atom": "notify_authority_undue_delay",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/52 Art33(1) sentence1"
+    },
+    {
+      "id": "33e",
+      "atom": "notify_authority_undue_delay",
+      "effect": "EXEMPT",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ],
+        "risk": [
+          "unlikely"
+        ]
+      },
+      "overrides": [
+        "33a"
+      ],
+      "anchor": "OJ L119/52 Art33(1) exception"
+    },
+    {
+      "id": "33t",
+      "atom": "notify_authority_by72_feasible",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ],
+        "risk": [
+          "risk",
+          "high"
+        ],
+        "feasible72": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/52 Art33(1) temporal qualifier"
+    },
+    {
+      "id": "33r",
+      "atom": "late_notice_reasons",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ],
+        "risk": [
+          "risk",
+          "high"
+        ],
+        "notice_elapsed": [
+          "73"
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/52 Art33(1) sentence2; scoped to required notification actually sent"
+    },
+    {
+      "id": "33p",
+      "atom": "notify_controller_undue_delay",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "processor"
+        ],
+        "breach": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/52 Art33(2)"
+    },
+    {
+      "id": "33d",
+      "atom": "document_breach",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/52 Art33(5)"
+    },
+    {
+      "id": "34a",
+      "atom": "notify_subject_undue_delay",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ],
+        "risk": [
+          "high"
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/52 Art34(1)"
+    },
+    {
+      "id": "34c",
+      "atom": "notify_subject_undue_delay",
+      "effect": "EXEMPT",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ],
+        "risk": [
+          "high"
+        ],
+        "disproportionate": [
+          1
+        ]
+      },
+      "overrides": [
+        "34a"
+      ],
+      "anchor": "OJ L119/53 Art34(3)(c)"
+    },
+    {
+      "id": "34s",
+      "atom": "public_equally_effective",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ],
+        "risk": [
+          "high"
+        ],
+        "disproportionate": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/53 Art34(3)(c) substitute"
+    }
+  ],
+  "target": [
+    {
+      "id": "33a",
+      "atom": "notify_authority_undue_delay",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/52 Art33(1) sentence1"
+    },
+    {
+      "id": "33e",
+      "atom": "notify_authority_undue_delay",
+      "effect": "EXEMPT",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ],
+        "risk": [
+          "unlikely"
+        ]
+      },
+      "overrides": [
+        "33a"
+      ],
+      "anchor": "OJ L119/52 Art33(1) exception"
+    },
+    {
+      "id": "33t",
+      "atom": "notify_authority_by72_feasible",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ],
+        "risk": [
+          "risk",
+          "high"
+        ],
+        "feasible72": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/52 Art33(1) temporal qualifier"
+    },
+    {
+      "id": "33r",
+      "atom": "late_notice_reasons",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ],
+        "risk": [
+          "risk",
+          "high"
+        ],
+        "notice_elapsed": [
+          "73"
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/52 Art33(1) sentence2; scoped to required notification actually sent"
+    },
+    {
+      "id": "33p",
+      "atom": "notify_controller_undue_delay",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "processor"
+        ],
+        "breach": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/52 Art33(2)"
+    },
+    {
+      "id": "33d",
+      "atom": "document_breach",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/52 Art33(5)"
+    },
+    {
+      "id": "34a",
+      "atom": "notify_subject_undue_delay",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ],
+        "risk": [
+          "high"
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/52 Art34(1)"
+    },
+    {
+      "id": "34c",
+      "atom": "notify_subject_undue_delay",
+      "effect": "EXEMPT",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ],
+        "risk": [
+          "high"
+        ],
+        "disproportionate": [
+          1
+        ]
+      },
+      "overrides": [
+        "34a"
+      ],
+      "anchor": "OJ L119/53 Art34(3)(c)"
+    },
+    {
+      "id": "34s",
+      "atom": "public_equally_effective",
+      "effect": "DUTY",
+      "when": {
+        "applicable": [
+          1
+        ],
+        "role": [
+          "controller"
+        ],
+        "breach": [
+          1
+        ],
+        "risk": [
+          "high"
+        ],
+        "disproportionate": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "OJ L119/53 Art34(3)(c) substitute"
+    }
+  ]
+}
