@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model_id": "preparation-before-construction-v1",
+  "target": "Synthetic: obtain a general proof, or retain a valid finite result. Rank 2 general proof; rank 1 finite result; rank 0 unresolved.",
+  "budget": 2,
+  "initial": ["start"],
+  "operations": {"enumerate": 1, "prepare-invariant": 1, "derive-general-proof": 1},
+  "states": {
+    "start": {"transitions": {"enumerate": {"next": "finite", "observation": "finite-witness"}, "prepare-invariant": {"next": "prepared", "observation": "representation-ready"}}, "terminals": {"unresolved": 0}},
+    "finite": {"transitions": {"prepare-invariant": {"next": "prepared", "observation": "representation-ready"}}, "terminals": {"report-finite": 1}},
+    "prepared": {"transitions": {"derive-general-proof": {"next": "proved", "observation": "checked-derivation"}, "enumerate": {"next": "finite", "observation": "finite-witness"}}, "terminals": {"unresolved": 0}},
+    "proved": {"transitions": {}, "terminals": {"report-general-proof": 2}}
+  }
+}

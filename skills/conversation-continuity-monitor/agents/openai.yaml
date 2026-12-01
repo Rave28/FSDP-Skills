@@ -1,0 +1,15 @@
+interface:
+  display_name: Conversation Continuity Monitor
+  short_description: Track Skill use and protect context in long-running work
+  default_prompt: Check this conversation's continuity risk and observed Skill activity.
+    Preserve a checkpoint if warranted; report remaining capacity as unknown unless
+    directly supported.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

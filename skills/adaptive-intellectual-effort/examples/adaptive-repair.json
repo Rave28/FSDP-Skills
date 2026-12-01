@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model_id": "two-rival-repair-v1",
+  "target": "Synthetic: produce a validated repair of either rival defect, or explicitly deliver an unresolved partial result. Rank 2 complete; rank 0 partial. Operations cost one declared effort unit each.",
+  "budget": 3,
+  "initial": ["L0", "R0"],
+  "operations": {"diagnose": 1, "repair-L": 1, "repair-R": 1},
+  "states": {
+    "L0": {"transitions": {"diagnose": {"next": "L1", "observation": "L"}}, "terminals": {"partial": 0}},
+    "R0": {"transitions": {"diagnose": {"next": "R1", "observation": "R"}}, "terminals": {"partial": 0}},
+    "L1": {"transitions": {"repair-L": {"next": "L2", "observation": "attempt-recorded"}, "repair-R": {"next": "L1", "observation": "attempt-recorded"}}, "terminals": {"partial": 0}},
+    "R1": {"transitions": {"repair-L": {"next": "R1", "observation": "attempt-recorded"}, "repair-R": {"next": "R2", "observation": "attempt-recorded"}}, "terminals": {"partial": 0}},
+    "L2": {"transitions": {"repair-L": {"next": "L2", "observation": "attempt-recorded"}, "repair-R": {"next": "L2", "observation": "attempt-recorded"}}, "terminals": {"partial": 0, "deliver-validated-repair": 2}},
+    "R2": {"transitions": {"repair-L": {"next": "R2", "observation": "attempt-recorded"}, "repair-R": {"next": "R2", "observation": "attempt-recorded"}}, "terminals": {"partial": 0, "deliver-validated-repair": 2}}
+  }
+}

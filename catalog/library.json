@@ -79,6 +79,29 @@
     },
     {
       "files": {
+        "SKILL.md": "33bd2dc4110a9358187f7b36e0cdb018a73a6a231ae2aa889385353dc0724ea6",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "agents/openai.yaml": "6c91aafedf5670b8fb6ad4d433cc77ef96502aceb564eca766dd6e78b5025a24",
+        "scripts/test_effort_policy.py": "a757786ac6a7e0b129425444be654ca5fee4a0d64407c2bbae3aa68f693cec89",
+        "scripts/effort_policy.py": "7d450873a36edfb94d429da0c3ba469e4ec9397fb30b90becbccb5a89e97c451",
+        "examples/complementary-operations.json": "85e847f2811e8022f471e0da4bedb83bc5d5685d49ca848c4e9c926488c4280a",
+        "examples/observed-L.json": "ba61b9de9c616fbb2df2c06e3aec480503de91b4e687481dfb72172671d54f26",
+        "examples/adaptive-repair.json": "02b03bf3bb31f9c55880353b1560033ea72191f09198140b33f7d8aaeeb914d7",
+        "references/behavioral-evaluation.md": "fffd47e1037a94f2e6f5ca744b54ea0bd9489dce47a52e5fce9017741c62e8d1",
+        "references/operation-selection-and-feedback.md": "2a58172124e7ff45f2345d32ef75b06247fc96f7e1bf6e473ee49b347a35bc78",
+        "references/research-evidence.md": "5772e5d39be4b43d204cd1c9e6fa05a2d9ef778b8062fa35c2316879dac29135",
+        "references/finite-effort-policy.md": "d4865f1cb0afb8908fab6fa14d3a347e1b4f99b910fc71f9bf5d9ed46db5f0f8",
+        "references/specialist-composition.md": "58dafe02fa91e79efa5f510e4870f79970b2f48cba984646ef6a62ce7e13ca16"
+      },
+      "last_change_note": "Keep exact current ACE v1.1, newer than v1.0 backup; adds target-preserving dependency elimination. Cumulative archive has no owner package; exact historical v1.1 original supplies full source.",
+      "name": "adaptive-intellectual-effort",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/adaptive-intellectual-effort.json",
+      "status": "ADMITTED",
+      "version": "1.1"
+    },
+    {
+      "files": {
         "SKILL.md": "4b334f3bc4c6d7527b5bd53c2b09ba3d31e4b79c0a22047e285fe4ad5edd5245",
         "agents/openai.yaml": "087e3119a2d31b1fc986358cfa48c69d5c3c04ce284b1910955cbd5127c7e66d",
         "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
@@ -451,6 +474,27 @@
     },
     {
       "files": {
+        "SKILL.md": "6f86c9d2fe5f2989980f6a263c86e3055b564828b81a3262a20eb6fce4075be3",
+        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "agents/openai.yaml": "cefe0fd33b3aaad50f333e34dbb27db91c7edf43d4937685ecc46b3a49467a19",
+        "scripts/test_monitor.py": "1b80eb68bfabc38ea11840b16b9a53fb05c32cc293d98286831bc1f3755af8ae",
+        "scripts/monitor.py": "cbdf16046f8c91489841513a4f9de7352b6db3faf1aa109b8eda938412fcf393",
+        "references/skill-trace.md": "efc225236fd04b8b59708ff09c17fdde60a317db9c079dae80d5ce790de8df47",
+        "references/checkpoint-handoff.md": "b77471baa43a7f92e9692b995bcee30f726586c76f1375575de40111051577b4",
+        "references/local-tools.md": "7d7be42edd3be03d006f1741f0e648118f4335873f750ccb8ab793c2e1544ce3",
+        "references/validation-cases.md": "736afe523bef767f1e2040d00e57404319615a220af42c2204c05d169c2e6d9c",
+        "references/specialist-routing.md": "0b2d5c1442a04e418340e2aa30e88a0c0482b04691ba05c4f573445d3693e94d",
+        "references/activation.md": "bcf261310b56de9d1dbce74aaf156797a6a0791a393781794b2318c42cdca464"
+      },
+      "last_change_note": "Keep exact current tree; preserve risk versus unknown capacity, observed trace versus invocation, revision-bound checkpoints and explicit no background claims.",
+      "name": "conversation-continuity-monitor",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/conversation-continuity-monitor.json",
+      "status": "ADMITTED",
+      "version": "1.0.0"
+    },
+    {
+      "files": {
         "SKILL.md": "d0f614a8caf67317df8681004cd2c6f8ff08a4b2bd568a537ee48ad5398750c4",
         "agents/openai.yaml": "e092d1d5b871f848f596e45654cf83003902538188649e10304a35cb0566e7d5",
         "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
@@ -605,6 +649,21 @@
       "source": "provenance/reconciliation/environment-capability-engineer.json",
       "status": "ADMITTED",
       "version": "1.6"
+    },
+    {
+      "files": {
+        "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "agents/openai.yaml": "89297c79ed4c3be55f7394e14e662bdfd8e72b5fef1561da0ae1633501f63fbc",
+        "references/routing-cases.md": "d4724502bcadbdfe70ec747ee867b69eab0c4c0889329d74cb8212d0f3d5f85c",
+        "references/unknown-register-contract.md": "794ad8d35590ebc870a57c69c7bb72b1ac0cb322e791229e99a7707cce435d7e"
+      },
+      "last_change_note": "Keep exact current tree; distinguish knowledge dependencies from authority, variation and pending execution; uncertainty can be nonblocking for one target but material to another.",
+      "name": "epistemic-debt-tracker",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/epistemic-debt-tracker.json",
+      "status": "ADMITTED",
+      "version": "unversioned"
     },
     {
       "files": {
@@ -895,6 +954,21 @@
     },
     {
       "files": {
+        "SKILL.md": "f01c17f2abc3cc5c4e25cde7bb43f2e41f0aa1ea58ad11f4503ebac01622c6f8",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "agents/openai.yaml": "ee15b29c03966ba12540206f1455ea6efeee30736c9bdd1ee6d9744c743770df",
+        "references/routing-cases.md": "0e6f4e9b38a9f11cb5a12b408e9f04e2df8e1536e55d7ce39e3e0acb6d9c0554",
+        "references/goal-proxy-map.md": "d41da6bf9042f0b5d8c8d6947dd6193d4f5193c5dde8550256e5c3cd6e567c2a"
+      },
+      "last_change_note": "Keep exact current tree; retain scientific results without converting tests or packages into method-benefit, installation, real outcome or authorization claims.",
+      "name": "goal-proxy-drift-auditor",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/goal-proxy-drift-auditor.json",
+      "status": "ADMITTED",
+      "version": "unversioned"
+    },
+    {
+      "files": {
         "README.md": "1becad8fe2a8f051b8e92b18a7e5fca01965ff951ede0484d2edd4d42458d396",
         "SKILL.md": "9b2a0db5c1cc99c6e56f88276ce77b21d65db6bd2e62c3c0db90481ccc89415c",
         "agents/openai.yaml": "f5034d1a9eb9b879e3cf13e240c7a2c7a291bcd423f0f710c2254a4245e75ea9",
@@ -1045,6 +1119,21 @@
       "name": "multilingual-localization-terminology",
       "native_installation": "NOT_VERIFIED",
       "source": "provenance/reconciliation/multilingual-localization-terminology.json",
+      "status": "ADMITTED",
+      "version": "1.2"
+    },
+    {
+      "files": {
+        "SKILL.md": "48cb46d24836aec39cb626f3029a820977358a4dc62683d091c2f671a009fb32",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
+        "references/joint-obligations-w4h.md": "33cbd4c96ee8d5729a6ef5c16663545fa2480f1fb8de4796d980ff9285344620",
+        "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
+      },
+      "last_change_note": "Restore W4h v1.1 shared-realization clause and reference, preserve original reference prefix and current trigger/icon; add optional finite minimal-conflict characterization for decision-sufficient passive observations. No new generic controller.",
+      "name": "obligation-graph-router",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/obligation-graph-router.json",
       "status": "ADMITTED",
       "version": "1.2"
     },

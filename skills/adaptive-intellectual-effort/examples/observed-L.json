@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "model_id": "two-rival-repair-v1",
+  "model_sha256": "69e181d2be2c4ed83e4ce067b0c62f0989c361a681c2631fb653e85260551585",
+  "steps": [
+    {
+      "operation": "diagnose",
+      "observation": "L"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+interface:
+  display_name: Adaptive Intellectual Effort
+  short_description: Choose and adapt reasoning operations from actual bottlenecks
+    and outcomes.
+  default_prompt: Select and carry out the next useful intellectual operation when
+    the current reasoning or execution path is uncertain or unproductive.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
