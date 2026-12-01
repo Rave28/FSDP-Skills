@@ -133,3 +133,8 @@
 - Preserve 46 selected files with exact tree and package identities; 20 of 21 indexed historical trees read, one partial snapshot unavailable. 36 local test methods passed (22 synthesis, 9 bridge, 5 shared composition); all sixteen Boolean operator menus independently checked. Add shared composition to repository tests and existing owner suites to CI. Distinguish proof, scoped grammar exhaustion, admissible observation, and source-to-target policy lift from trace transfer.
 - Record W03B.2 merge/CI closure. Current admission rows remain in progress until reviewed PR and main CI are observed. No protected study, native installation or measured model-benefit claim.
 - CI correction: PR run 46581877551 failed only because coordinate-factorization tests imported SymPy outside the existing hash-pinned W03B.2 environment. Use its verified SymPy 1.14.0/mpmath 1.3.0 interpreter for the synthesis suite; no Skill, fixture, gate, dependency version or prior test change. Local reproduction: import fails without site packages; all 22 synthesis tests pass with the declared versions.
+
+## W03B closure (2026-12-01)
+
+- PR #20 merged at `ad52277a1f8f4b0eacc5bbb5482189f4e1f4321a`; PR CI 46582054712 and push CI 46582169315 both succeeded on the exact reviewed admission tree. All five W03B owner regressions and composition checks succeeded.
+- Close the three remaining workfront rows, preserve earlier receipts and record the source gap. 31 admitted/reconciled names, 208 pending, 16 special. W06A is the next scheduled window; no new Skill edits, installation or efficacy claim.
