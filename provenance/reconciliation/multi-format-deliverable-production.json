@@ -23,7 +23,7 @@
       "tests/test_production.py": "EXACT_RETAINED"
     }
   },
-  "next": "Observe exact PR/main CI and record W05E scoped closure.",
+  "next": "Reopen only if materially new source or a demonstrated functional/consumer defect changes the admitted result; unresolved historical identities stay unresolved.",
   "package_sha256": "f32a7bdca17c68ef5ab62a956fc0c0762f7566b2853e121925451c684392357f",
   "rollback": "Restore exact pre-admission catalog/workfront and owner selection by reviewed branch/PR if a concrete regression appears; preserve evidence and historical receipts.",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -144,7 +144,7 @@
     }
   },
   "stage": "W05E.4",
-  "state": "LOCAL_VALIDATED_INDEXED_AND_CURRENT_READER_SOURCE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
   "validation": {
     "cross_owner_fixture": "5/5 public synthetic methods shared; not counted separately for each owner",
     "model_trials": 0,
@@ -153,5 +153,19 @@
     "passed": 37,
     "unchanged_mounted_suite": 37
   },
-  "version": "1.1"
+  "version": "1.1",
+  "local_state_before_remote_admission": "LOCAL_VALIDATED_INDEXED_AND_CURRENT_READER_SOURCE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "pr": 46,
+    "pr_head": "3e326eb561a903d9361140785a14238973e24859",
+    "pr_ci": 46716566706,
+    "pr_ci_conclusion": "success",
+    "merge": "09ee88d9085c36accaf4e176043afe329336e133",
+    "reviewed_repository_tree": "ffbf285c4824d29412d78378229b887d07e6d2be",
+    "observed_main_tree": "ffbf285c4824d29412d78378229b887d07e6d2be",
+    "main_ci": 46716749140,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact selected five owner trees; scoped functional source reconciliation with explicit historical gaps; no field validation, installation, actual model trial or model efficacy claim."
+  }
 }
