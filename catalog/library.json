@@ -3,6 +3,31 @@
   "skills": [
     {
       "files": {
+        "SKILL.md": "d4e94bdfc0716e6f14657addf0f18d86518778e87a26b73321dcd8fccb3c370e",
+        "agents/openai.yaml": "43a7df7d98578dc8f01f2af5ef2ffaef62677ded969c3479cac905a1f484c0fb",
+        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "assets/project-index-templates/CURRENT_STATE.md": "ba46f2019b1397cbe5d0016282f6dcb19c6c311ebe28980c99afa380fdf7b78f",
+        "assets/project-index-templates/DECISION_REGISTER.json": "6ff8c0f13c748df6e180456b2c34fa784ddc9a33ae1a27861766f8dbbf455b61",
+        "assets/project-index-templates/KNOWLEDGE_INDEX.json": "91929c07ec9792d3a2de823836a5575cdc64de729f442b7229365d96b0c8de29",
+        "assets/project-index-templates/OPEN_QUESTIONS.md": "0351db21d386ef500c7b1af14e9716bd07bc252678ec12ff3e3c1bf4216e5667",
+        "assets/project-index-templates/PROJECT_SOURCE_INDEX.json": "3bb23dc368835d74e0f05a10a86214a861ad69d0abd991f65d1f3b4ecea8ffc3",
+        "references/adaptive-retrieval.md": "99f9015fbe19cc0821c2228cf7c2b60c7b207544b323c91d78fbeb5f6941069c",
+        "references/lineage-retrieval-and-authority.md": "879f632ddb7dd94ac3f7f6cadb39d2908e7c9c64303a209a8ae0425d14867b6b",
+        "references/native-local-adapters.md": "16de6115a3a313fcb299f56ed8a78e5a2d8445f9ea42cb5a411fd944b6f27fe8",
+        "references/project-index.md": "fbe68c3687dc2eac5d23ac4e7e70a6fc3220145787701a93db660a12aeb9cdf7",
+        "references/scoped-recovery-w4e.md": "d5fcd114bec1c204d572449329017800ae94e90ff1f2852c442a9f06e4f5dea1",
+        "scripts/retrieve_local.py": "866ea45790fc81a796df73a56f852d163e406eb7ab1eec24b739cb609e4fafa1",
+        "scripts/test_retrieve_local.py": "c6b55b35306c8644917cb4e1a9969814186ba270bb7350375bc3bbea9ec72bd8"
+      },
+      "last_change_note": "Retain local v1.3 lineage trigger and original body; adopt v1.5 native/local source adapter; restore explicit predecessor/fork, scope and source identity in discovery metadata.",
+      "name": "context-continuity",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/context-continuity.json",
+      "status": "ADMITTED",
+      "version": "1.6"
+    },
+    {
+      "files": {
         "SKILL.md": "cba9222db32e426df006288dd500aa0d6f0758e02042ba21d6ae5d807c0dbbec",
         "agents/openai.yaml": "6d8f559d09ae16a2d7926e71e05d4bf7353b5ff25557667d3a0b80c558bd95d6",
         "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",

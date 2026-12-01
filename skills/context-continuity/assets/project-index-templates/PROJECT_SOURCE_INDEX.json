@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "project_id": "REPLACE_WITH_ESTABLISHED_PROJECT_ID",
+  "coverage": {
+    "scope": "Explicitly selected authorized sources only",
+    "corpus_denominator": "UNKNOWN",
+    "status": "EMPTY_TEMPLATE"
+  },
+  "records": []
+}

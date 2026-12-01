@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "project_id": "REPLACE_WITH_ESTABLISHED_PROJECT_ID",
+  "decisions": [],
+  "field_guide": [
+    "decision_id",
+    "decision",
+    "authority",
+    "source_anchors",
+    "effective_scope",
+    "date_or_revision",
+    "supersedes",
+    "status"
+  ]
+}
