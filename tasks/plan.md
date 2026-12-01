@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W03D.2 complete within recovered indexed-source scope; two blocked owners
+
+Source Provenance ENHANCE admitted unchanged from the validated five-file candidate, PR #40 at `e2ccf444023ea9a818c80531201f56803aa79d63`, exact reviewed and main tree `fb24e43e0c14c303bf3250f84f31dd8ad94cb043`, PR CI 46701024565 and main CI 46701240519 successful. Three indexed historical trees matched exactly, including pinned backup/seed entry and complete five-file baseline. Original ZIP identities and full backup container unverified. Scientific Reference Guard scoped closure remains valid; PR #39 receipt CI 46653079918 succeeded. Recovery evidence: `provenance/reconciliation/W03D_SOURCE_RECOVERY.json`. Reviewer rollback tree 1/4 and 3LM cumulative tree 1/2 content-exact; remaining four indexed trees still unavailable. No protected replay, native installation, measured method benefit, or W03D full closure.
+
+71 admitted and reconciled within recorded scope, 166 ordinary review-pending, two blocked, 16 special, no IN_PROGRESS. Original 255 names and 57 batches unchanged; 13 fully closed batches.
+
+## Next exact run card — W03D remaining historical source recovery
+
+`W03D_01_AND_04_RECOVER_REMAINING_FOUR_INDEXED_TREES`
+
+Recover only the three missing reviewer trees and second 3LM tree listed in the recovery evidence and their relevant resource maps. Authorized direct source upload or independently available content-exact historical files are sufficient; do not retry unchanged materialization denials or accept summaries as originals. Compare with unchanged local candidates, preserve all valid cumulative functions, then admit on exact PR/main CI and close W03D. Source Provenance and Scientific Reference Guard do not require repeated admission unless new actual evidence warrants review. W03E not started.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W03D indexed recovery; two historical-source blockers remain
 
 PR #39 receipt main CI 46653079918 succeeded. Recover five of nine indexed historical trees from content-exact available Skill files and previously read source text, without accessing denied archive bytes. See `provenance/reconciliation/W03D_SOURCE_RECOVERY.json`; hash serialization matches all 14 W04A map/digest pairs. Source Provenance now has all three indexed trees matched, including exact five-file base and pinned backup/seed entry. Admit the previously validated unchanged enhanced five-file candidate; original containing archives and full backup container remain unverified. Reviewer 1/4 and 3LM 1/2 recovered; their remaining trees still block cumulative admission. No protected replay, native installation or method efficacy claim.
