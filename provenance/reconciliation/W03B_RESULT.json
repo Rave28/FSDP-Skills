@@ -1,0 +1,133 @@
+{
+  "batch": "W03B",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+  "scope": "All five W03B owners admitted; exact same reviewed tree on main and full PR/push regression suite passed. Repository reconciliation only.",
+  "base_before_remaining_owners": "ef6120b3f142253c542986dfc30f6b8a0e8822f4",
+  "observed_admission_main": "ad52277a1f8f4b0eacc5bbb5482189f4e1f4321a",
+  "observed_admission_tree": "a273e2b08c9f46d511b00376f8ca5ffa15874d64",
+  "owners": [
+    {
+      "name": "target-first-inference",
+      "version": "1.3",
+      "stage": "W03B.1",
+      "evidence_ref": "provenance/reconciliation/target-first-inference.json",
+      "merge": "beb82c4d77f9f23ebe5963880773c6a8c4c869b4",
+      "pr": 18,
+      "main_ci": 46574761809,
+      "scope": "previous closure record retained; current full regression green"
+    },
+    {
+      "name": "fsdp-observability-design",
+      "version": "2.14",
+      "stage": "W03B.2",
+      "evidence_ref": "provenance/reconciliation/fsdp-observability-design.json",
+      "merge": "ef6120b3f142253c542986dfc30f6b8a0e8822f4",
+      "pr": 19,
+      "main_ci": 46576097449,
+      "scope": "previous closure re-observed; current full regression green"
+    },
+    {
+      "name": "representation-escape",
+      "version": "1.1",
+      "stage": "W03B.3",
+      "decision": "KEEP",
+      "evidence_ref": "provenance/reconciliation/representation-escape.json",
+      "selected_git_tree": "b847849ba7d5232437f667885e15260d95489121",
+      "selected_files": 6,
+      "merge": "ad52277a1f8f4b0eacc5bbb5482189f4e1f4321a",
+      "pr": 20,
+      "pr_ci": 46582054712,
+      "main_ci": 46582169315
+    },
+    {
+      "name": "constraint-guided-constructive-synthesis",
+      "version": "1.3",
+      "stage": "W03B.4",
+      "decision": "KEEP",
+      "evidence_ref": "provenance/reconciliation/constraint-guided-constructive-synthesis.json",
+      "selected_git_tree": "5ca225a427aec31edec2f9eca1c83e3b6255504c",
+      "selected_files": 27,
+      "merge": "ad52277a1f8f4b0eacc5bbb5482189f4e1f4321a",
+      "pr": 20,
+      "pr_ci": 46582054712,
+      "main_ci": 46582169315
+    },
+    {
+      "name": "mechanism-bridge-validator",
+      "version": "1.5",
+      "stage": "W03B.5",
+      "decision": "RESTORE_MERGE",
+      "evidence_ref": "provenance/reconciliation/mechanism-bridge-validator.json",
+      "selected_git_tree": "956ea424b285dd074f50435c8a71509cf7e75b28",
+      "selected_files": 13,
+      "merge": "ad52277a1f8f4b0eacc5bbb5482189f4e1f4321a",
+      "pr": 20,
+      "pr_ci": 46582054712,
+      "main_ci": 46582169315
+    }
+  ],
+  "observed_remote": {
+    "pr": 20,
+    "pr_head": "a343f3cdcd605e2f17d144b90828a644be00109e",
+    "pr_ci": 46582054712,
+    "pr_ci_conclusion": "success",
+    "merge": "ad52277a1f8f4b0eacc5bbb5482189f4e1f4321a",
+    "main_ci": 46582169315,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_tree": "a273e2b08c9f46d511b00376f8ca5ffa15874d64",
+    "all_w03b_steps": "success"
+  },
+  "local_observations": {
+    "remaining_owner_files": 46,
+    "remaining_owner_packages_exact": 3,
+    "historical_trees_indexed": 21,
+    "historical_trees_read": 20,
+    "synthesis_tests": 22,
+    "bridge_tests": 9,
+    "composition_tests": 5,
+    "remaining_owner_total_test_methods": 36,
+    "independent_gate_menus": 16,
+    "composition_fixture": {
+      "path": "tests/test_w03b_consumer_composition.py",
+      "sha256": "008a391c7bfe299fb45ce9c2fcd32343145711e1b4174f6b6217473478a825f6",
+      "git_blob": "d5448635065db563d6e4fc71042163f87791316a"
+    }
+  },
+  "ci_repair": {
+    "failed_run": 46581877551,
+    "failed_head": "504286a87e51970c00526e92cd5cf1577f90b557",
+    "cause": "SymPy import outside existing pinned W03B.2 venv",
+    "fix_commit": "a343f3cdcd605e2f17d144b90828a644be00109e",
+    "changed_paths": [
+      ".github/workflows/validate.yml",
+      "CHANGELOG.md"
+    ],
+    "scope": "Reuse existing verified SymPy 1.14.0/mpmath 1.3.0 interpreter. No Skill or fixture changes; all gates preserved."
+  },
+  "acceptance": {
+    "joint_targets_and_information_timing": "Existing target and observability regression suites plus composition identification and late-read collision",
+    "expressivity_and_feasibility": "Exact Boolean closure, one-bit XNOR construction, direct nontrigger and independent-versus-coupled feasible-family contrast",
+    "construction_and_bridge": "Relational synthesis witness and bounded exhaustion; finite trace preservation not sufficient for uniform policy lifting; missing common action counterexample"
+  },
+  "limits": [
+    "Historical partial Mechanism Bridge Validator snapshot cddc7571815e02337aa0a814ce685d489bc3ae0b2c8d98681d2413c3eda61c52 unavailable; retained as explicit source gap, no claim of full recovery.",
+    "No native installation, protected experiment execution, real independent model trials, global novelty or measured model benefit.",
+    "Individual earlier local validation records are historical receipts; this observed remote record and WORKFRONT supersede their pending admission labels."
+  ],
+  "workfront_after_closure": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 31,
+    "REVIEW_PENDING": 208,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  },
+  "next": {
+    "batch": "W06A",
+    "rank": 7,
+    "first_owner": "algebraic-structure-and-exactness",
+    "action": "W06A_01_ALGEBRAIC_STRUCTURE_AND_EXACTNESS_CUMULATIVE_RECONCILIATION",
+    "scope": "Source-bind seed/atlas/actual current reader or mount; exact algebraic constructions, proof and counterexamples; defer explicitly if unavailable. Do not start until requested."
+  }
+}

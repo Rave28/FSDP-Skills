@@ -1,5 +1,17 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W03B complete
+
+The five W03B owners are admitted. PR #20 merged at `ad52277a1f8f4b0eacc5bbb5482189f4e1f4321a`, exact reviewed tree `a273e2b08c9f46d511b00376f8ca5ffa15874d64`; PR CI 46582054712 and main CI 46582169315 succeeded. See `provenance/reconciliation/W03B_RESULT.json` and the live WORKFRONT. There are 31 reconciled names, 208 ordinary pending reviews and 16 special names; the 255-name denominator and 57-window schedule are unchanged. Native installation and measured model benefit remain separate.
+
+## Next exact run card — W06A.1 (not started)
+
+`W06A_01_ALGEBRAIC_STRUCTURE_AND_EXACTNESS_CUMULATIVE_RECONCILIATION`
+
+W06A is rank 7, five seed-only mathematical foundations. Bind the exact owner source from the seed, indexed historical trees, R3 and the actual reader/mount when available; compare full resource closure and retain original useful behavior. Require source-bound admission or explicit defer, exact algebraic maps/proofs and adverse witnesses, not numerical-only checks. Follow the existing schedule for arithmetic-structure-and-obstructions, extremal-combinatorial-reasoning, functional-analytic-operator-reasoning and model-theoretic-logic-reasoning. Keep observation-conditioned and two-target reference operations in the functional-analysis owner. No W06A execution is implied by this checkpoint.
+
+## Historical W02A planning record (retained for provenance)
+
 This is a planning-only change. The owner requested a dynamic schedule before the next reconciliation step. It does not execute W02A, change Skill instructions or resources, install Skills, run protected studies or change external project repositories.
 
 ## Baseline and governing artifacts
