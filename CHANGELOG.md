@@ -301,3 +301,6 @@
 ## W06D1 joint measurement bridge — DRAFT candidate
 
 - Three current-source enhancements, 145 local deterministic methods passed; three exact packages. Preserve 58 mounted files; add 12 resources and update three entrypoints. Eight historical maps remain uninspected because original archive raw-byte materialization is unavailable. Candidate catalog is branch-only; do not merge, close workfront rows or claim installation or field validation before cumulative source reconciliation.
+
+## W06D1 historical reconciliation
+- Exact uploaded vault verified. All eight indexed maps/146 occurrences reviewed; seven complete maps, one entrypoint-only. Nine of 13 original containers matched; four parent identities and full backup/seed containers remain unresolved. Preserve all 70 selected Skill files and prior local result. Source hold lifted for scoped admission; actual PR/main CI and separate workfront closure still required.

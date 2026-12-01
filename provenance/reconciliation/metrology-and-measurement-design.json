@@ -5,9 +5,10 @@
   "decision": "ENHANCE_CANDIDATE",
   "functional_delta": "Preserve mounted operators and add optional joint hard-error packet from admitted observations, exact calibration bindings and explicit primitive mapping.",
   "limits": [
-    "Historical source identity and cumulative operation comparison remain unresolved: 8 indexed maps, 0 inspected. Raw materialization of the exact located archives returned an authorization-path failure. Do not infer historical completeness from current mount or entrypoint hashes.",
-    "No native installation, empirical model uplift, measured field validation, or real deployment authorization. Shared factors and completeness require independent physical justification.",
-    "Local full GitHub checkout unavailable; full library and repository regression verification requires actual CI."
+    "Full original backup and seed containers unavailable; their per-owner entrypoint pins match exact recovered indexed entrypoints and earlier observed source.",
+    "Four historical parent archive identities not recovered; exact indexed member bytes verified, including one entrypoint-only map.",
+    "No historical code executed, no field or model validation, no installation claim.",
+    "Prior local full checkout unavailable; use exact-tree repository CI. Prior 145 local tests retained; no rerun of unchanged owner code."
   ],
   "local_test_methods": 107,
   "mounted_source_files": {
@@ -108,14 +109,14 @@
   },
   "source_binding": {
     "backup_and_seed_entry_pins_matched": true,
-    "historical_disposition": "UNRESOLVED_ORIGINAL_BYTES_NOT_ADMITTED",
+    "historical_disposition": "INDEXED_MEMBERS_VERIFIED_FUNCTIONAL_OPERATIONS_RETAINED",
     "historical_maps_indexed": 4,
-    "historical_maps_inspected": 0,
+    "historical_maps_inspected": 4,
     "mount_entry_sha256": "fa167ab9ab134a0837030375dd63746a68d16e44c612058e65dbc0965591c56f",
     "original_containers": [
       {
-        "access": "METADATA_LOCATED_RAW_MATERIALIZATION_NOT_AUTHORIZED",
-        "container_identity_verified": false,
+        "access": "DIRECT_UPLOAD_BYTES_VERIFIED",
+        "container_identity_verified": true,
         "name": "SKILL_DEVELOPMENT_SOURCE_VAULT_20261201.zip",
         "sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
       },
@@ -139,9 +140,241 @@
       "references/revision-stable-measurement.md": "8a569450ccf568f84c739ae282edda277225a3c685ca06a9393162f85a257170",
       "references/tool-contract.md": "7c90a12bea1a51260aebb182dc62bb9fe55e973725c6da6bbcc55918550394fd",
       "scripts/field_measurements.py": "02e5364e21a9f5a02784fffe287e70df14f1280ca4f6340d81b9bd04ec2015e3"
+    },
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "historical_trees": [
+      {
+        "tree_sha256": "95ff690fa14d947189428b91b07c69fac4bde519f2f26d141b3849201dcade33",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ",
+        "entry_sha256": "b6463d38097338c4d3556be6d8d36b8caa98d391a180a969c5fa21c3b09ee641",
+        "file_count": 12,
+        "changed_paths": [
+          "SKILL.md",
+          "agents/openai.yaml",
+          "assets/icon.svg"
+        ],
+        "all_declared_bytes_verified": true,
+        "disposition": "All original body operations retained; only entrypoint heading/frontmatter and metadata/icon differ; executable and reference bytes exact.",
+        "file_sha256": {
+          "SKILL.md": "b6463d38097338c4d3556be6d8d36b8caa98d391a180a969c5fa21c3b09ee641",
+          "agents/openai.yaml": "31d0706afff11eaa33ea68ab1549259701ce479d9ec4056e0d0c9dfb4a187ea8",
+          "assets/icon.svg": "b92755e42c3b05207ec4b38555c95c47061d6dcd0fe5bad810232f57a0f80e91",
+          "examples/abba.json": "1536399c88c820d844ba3e0bbb73075cc758693859186403dc708bc9aa2a45b0",
+          "examples/drift_band.json": "d0699c85605b9661efd59320676edc72e4abdd8fa41e9fb9f1f40711da914ab1",
+          "examples/shared_ratio.json": "c9203753fae00021f3df8f2750f342d33df16ce85da90961c286dbc031b42ecc",
+          "references/exact-operators.md": "02c2db2440b071c98032c7ee318fa525fe7b4f138f681ac64fdf55c6d51020fb",
+          "references/measurement-contract.md": "0c7ae66ebb2264a73559e2a10e22348fc98662d5bb4602c90ec3675bcd011629",
+          "references/reference-design.md": "2187a6495cb34e3d08036577a00a0730b5bf47fc2cd58d3c22e371281a7ad87d",
+          "references/sources.md": "7df62a5e6fd4b5da8b27e6ad469871cf858a5a043daaa02d88d2e462deee294f",
+          "references/tool-contract.md": "7c90a12bea1a51260aebb182dc62bb9fe55e973725c6da6bbcc55918550394fd",
+          "scripts/measurement.py": "7c9051ff21b5848b62831388cf27334d254ba104a3e7017e0ba5301b8bada54e"
+        }
+      },
+      {
+        "tree_sha256": "a11cb37b0d4ee99a1128946507603a5329ed3417c2d93479cef762e9e11f6dfe",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ",
+        "entry_sha256": "fa167ab9ab134a0837030375dd63746a68d16e44c612058e65dbc0965591c56f",
+        "file_count": 42,
+        "changed_paths": [
+          "SKILL.md"
+        ],
+        "all_declared_bytes_verified": true,
+        "disposition": "All original body operations retained; only entrypoint heading/frontmatter and metadata/icon differ; executable and reference bytes exact.",
+        "file_sha256": {
+          "SKILL.md": "fa167ab9ab134a0837030375dd63746a68d16e44c612058e65dbc0965591c56f",
+          "agents/openai.yaml": "41c7567f184861c2e47b71568909ede8bd7545aeb019a1cb07f8ab617d5a25fc",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/abba.json": "1536399c88c820d844ba3e0bbb73075cc758693859186403dc708bc9aa2a45b0",
+          "examples/coded-coefficient-offset.json": "db1fa1766aff8c8aee5cbc22ffb995e1abdd1cf4423043c44af35dd328091741",
+          "examples/coded-coefficient.json": "218f2ad535ffddec99428cb5620fe8f8658107800bc52a8a23c8057ae9b7f46a",
+          "examples/drift_band.json": "d0699c85605b9661efd59320676edc72e4abdd8fa41e9fb9f1f40711da914ab1",
+          "examples/dynamic-contrast-moments.json": "5765c625036de945a461960c490820508d28f249acbe3a4daf33076d1ed41617",
+          "examples/field-records.json": "427b8c2b0a33c0df6c516a6b2866b4223e4e6601956c161e29b856b54b220c09",
+          "examples/shared-quadratic-balanced.json": "ab5cb658a64a340fe5de2986faa2029ba1f365fb0fbe61dfe057f77ca1b76685",
+          "examples/shared-quadratic-vertices.json": "40b48a2cd3983124666bab7cdd81e85e302b6c3db3d04eceeed46a7b12649d89",
+          "examples/shared_ratio.json": "c9203753fae00021f3df8f2750f342d33df16ce85da90961c286dbc031b42ecc",
+          "examples/virtual-clamp-short.json": "a8e2eb6641e2b5b302fb0c499151b45627699be3d4f3c6ae6ef951f413e71ea4",
+          "examples/virtual-clamp.json": "42a56fe4fe899b7790fbe97785da2604c04d0b46ff171dcb5abbf2812e7512bb",
+          "references/block-normalized-contrasts.md": "66c08e0599aebaae18011d445830186a6ebf6b8cccf5a47f0a8c9fcb41e321f3",
+          "references/coded-coefficient-reference.md": "9ef489f10fbed89b3e80e96041bc0d1ca37bb4307d38fa9409c078378c20637f",
+          "references/exact-operators.md": "02c2db2440b071c98032c7ee318fa525fe7b4f138f681ac64fdf55c6d51020fb",
+          "references/field-reading-admission.md": "59c038a16c11546de18299c70dfdc9f9a815d6660b377ef15701b5b2c4a50150",
+          "references/finite-time-mechanical-contrast.md": "214e3c153f31c84acce4bdf8064895a24fdd39712cb194d12d2a21c671299481",
+          "references/finite-window-boundary-balance.md": "207236b02eb649a400a1505f87b47720ba26ec53c71ca228d158a0f6b5b3a8a0",
+          "references/graph-flux-reference.md": "0869daa8c3586fdf639d687dae0677a25ca002741f4aeab7ee8ce776a865b392",
+          "references/joint-affine-ratio-ranges.md": "350fe4ef3d8a0e7be695766cfa5cd49b9ec4add0d93e7708e36aa339c6ae90f6",
+          "references/measurement-contract.md": "0c7ae66ebb2264a73559e2a10e22348fc98662d5bb4602c90ec3675bcd011629",
+          "references/reference-design.md": "2187a6495cb34e3d08036577a00a0730b5bf47fc2cd58d3c22e371281a7ad87d",
+          "references/revision-stable-measurement.md": "8a569450ccf568f84c739ae282edda277225a3c685ca06a9393162f85a257170",
+          "references/serial-flux-reference.md": "83813b9426296b2011dd43484f01cb6b6142d1e95b3c22f2ec372b264b31bb53",
+          "references/sources.md": "7df62a5e6fd4b5da8b27e6ad469871cf858a5a043daaa02d88d2e462deee294f",
+          "references/tool-contract.md": "7c90a12bea1a51260aebb182dc62bb9fe55e973725c6da6bbcc55918550394fd",
+          "references/virtual-clamp-stiffness-reference.md": "52ec62f2607821a53aef458d4fa75ee3051801e0c948b6598045554a2ff3604a",
+          "scripts/coefficient_contrast.py": "aa39435abef1dbc3ba4a1cd7c5275b93e7dd856fb6363d4695e2b4b4e632c51b",
+          "scripts/dynamic_contrast.py": "fc98d54303f83d990ec54b69e0bda8bfd8f98098acd3e7d7c54655a42d857b2a",
+          "scripts/field_measurements.py": "02e5364e21a9f5a02784fffe287e70df14f1280ca4f6340d81b9bd04ec2015e3",
+          "scripts/measurement.py": "7c9051ff21b5848b62831388cf27334d254ba104a3e7017e0ba5301b8bada54e",
+          "scripts/measurement_revision.py": "5e35a0f0e5b9d5bd643512e97979d60f914ec8c4b2dd88dc05bba97bdc774205",
+          "scripts/shared_quadratic.py": "75a57f98ba168ab160c8868725a9141c1614a7ac8f4082f392097af14f2c3bd2",
+          "scripts/test_coefficient_contrast.py": "3683398c73b526e1521e1c91d746f47ae1ae8e130c81cae81f28ad2156aabd84",
+          "scripts/test_dynamic_contrast.py": "42a317250d7f487c968786806773723d23ea575b8f3a36160a71c79653d38168",
+          "scripts/test_field_measurements.py": "433b45475b6b3b613927f9af5e0e69dfe1990f4ea4165bcca23ef9b38f00cf63",
+          "scripts/test_measurement_revision.py": "8d0c2301ca34b66bbc63a44f7076ccf85c73b31e17fce719eeb267dd0db8e34b",
+          "scripts/test_shared_quadratic.py": "8d97186826b3023cd342e2112f549769e12f1f538b50f6d1bf626b5f5e55d388",
+          "scripts/test_virtual_clamp.py": "bbb2411a3e1eefd2c8855d01cf36465db9345cf5fc30bb95309bedcf294b3c72",
+          "scripts/virtual_clamp.py": "9b1bfd2b7890e2e37454cecb22b1d49566a088acb21922778b5038248a141991"
+        }
+      },
+      {
+        "tree_sha256": "90b5772d17e7931abf7557c50775cc74c06193a4352a5f51e5a19df5e628335b",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ",
+        "entry_sha256": "3e6b3377ac8dc30ba5bb7e806e303d70d1dc77101c1798fdfcec11d78d02a724",
+        "file_count": 33,
+        "changed_paths": [
+          "SKILL.md"
+        ],
+        "all_declared_bytes_verified": true,
+        "disposition": "All original body operations retained; only entrypoint heading/frontmatter and metadata/icon differ; executable and reference bytes exact.",
+        "file_sha256": {
+          "SKILL.md": "3e6b3377ac8dc30ba5bb7e806e303d70d1dc77101c1798fdfcec11d78d02a724",
+          "agents/openai.yaml": "41c7567f184861c2e47b71568909ede8bd7545aeb019a1cb07f8ab617d5a25fc",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/abba.json": "1536399c88c820d844ba3e0bbb73075cc758693859186403dc708bc9aa2a45b0",
+          "examples/coded-coefficient-offset.json": "db1fa1766aff8c8aee5cbc22ffb995e1abdd1cf4423043c44af35dd328091741",
+          "examples/coded-coefficient.json": "218f2ad535ffddec99428cb5620fe8f8658107800bc52a8a23c8057ae9b7f46a",
+          "examples/drift_band.json": "d0699c85605b9661efd59320676edc72e4abdd8fa41e9fb9f1f40711da914ab1",
+          "examples/dynamic-contrast-moments.json": "5765c625036de945a461960c490820508d28f249acbe3a4daf33076d1ed41617",
+          "examples/shared_ratio.json": "c9203753fae00021f3df8f2750f342d33df16ce85da90961c286dbc031b42ecc",
+          "examples/virtual-clamp-short.json": "a8e2eb6641e2b5b302fb0c499151b45627699be3d4f3c6ae6ef951f413e71ea4",
+          "examples/virtual-clamp.json": "42a56fe4fe899b7790fbe97785da2604c04d0b46ff171dcb5abbf2812e7512bb",
+          "references/block-normalized-contrasts.md": "66c08e0599aebaae18011d445830186a6ebf6b8cccf5a47f0a8c9fcb41e321f3",
+          "references/coded-coefficient-reference.md": "9ef489f10fbed89b3e80e96041bc0d1ca37bb4307d38fa9409c078378c20637f",
+          "references/exact-operators.md": "02c2db2440b071c98032c7ee318fa525fe7b4f138f681ac64fdf55c6d51020fb",
+          "references/finite-time-mechanical-contrast.md": "214e3c153f31c84acce4bdf8064895a24fdd39712cb194d12d2a21c671299481",
+          "references/finite-window-boundary-balance.md": "207236b02eb649a400a1505f87b47720ba26ec53c71ca228d158a0f6b5b3a8a0",
+          "references/graph-flux-reference.md": "0869daa8c3586fdf639d687dae0677a25ca002741f4aeab7ee8ce776a865b392",
+          "references/measurement-contract.md": "0c7ae66ebb2264a73559e2a10e22348fc98662d5bb4602c90ec3675bcd011629",
+          "references/reference-design.md": "2187a6495cb34e3d08036577a00a0730b5bf47fc2cd58d3c22e371281a7ad87d",
+          "references/revision-stable-measurement.md": "8a569450ccf568f84c739ae282edda277225a3c685ca06a9393162f85a257170",
+          "references/serial-flux-reference.md": "83813b9426296b2011dd43484f01cb6b6142d1e95b3c22f2ec372b264b31bb53",
+          "references/sources.md": "7df62a5e6fd4b5da8b27e6ad469871cf858a5a043daaa02d88d2e462deee294f",
+          "references/tool-contract.md": "7c90a12bea1a51260aebb182dc62bb9fe55e973725c6da6bbcc55918550394fd",
+          "references/virtual-clamp-stiffness-reference.md": "52ec62f2607821a53aef458d4fa75ee3051801e0c948b6598045554a2ff3604a",
+          "scripts/coefficient_contrast.py": "aa39435abef1dbc3ba4a1cd7c5275b93e7dd856fb6363d4695e2b4b4e632c51b",
+          "scripts/dynamic_contrast.py": "fc98d54303f83d990ec54b69e0bda8bfd8f98098acd3e7d7c54655a42d857b2a",
+          "scripts/measurement.py": "7c9051ff21b5848b62831388cf27334d254ba104a3e7017e0ba5301b8bada54e",
+          "scripts/measurement_revision.py": "5e35a0f0e5b9d5bd643512e97979d60f914ec8c4b2dd88dc05bba97bdc774205",
+          "scripts/test_coefficient_contrast.py": "3683398c73b526e1521e1c91d746f47ae1ae8e130c81cae81f28ad2156aabd84",
+          "scripts/test_dynamic_contrast.py": "42a317250d7f487c968786806773723d23ea575b8f3a36160a71c79653d38168",
+          "scripts/test_measurement_revision.py": "8d0c2301ca34b66bbc63a44f7076ccf85c73b31e17fce719eeb267dd0db8e34b",
+          "scripts/test_virtual_clamp.py": "bbb2411a3e1eefd2c8855d01cf36465db9345cf5fc30bb95309bedcf294b3c72",
+          "scripts/virtual_clamp.py": "9b1bfd2b7890e2e37454cecb22b1d49566a088acb21922778b5038248a141991"
+        }
+      },
+      {
+        "tree_sha256": "20d9ff4a5a87d0865630bcd1da9b5678efdd1b1239773add00e7563e108909c1",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ",
+        "entry_sha256": "8f0837819fad1caab9978fa12679b95120f6e705dc3b9e97d84621108641e9fb",
+        "file_count": 38,
+        "changed_paths": [
+          "SKILL.md"
+        ],
+        "all_declared_bytes_verified": true,
+        "disposition": "All original body operations retained; only entrypoint heading/frontmatter and metadata/icon differ; executable and reference bytes exact.",
+        "file_sha256": {
+          "SKILL.md": "8f0837819fad1caab9978fa12679b95120f6e705dc3b9e97d84621108641e9fb",
+          "agents/openai.yaml": "41c7567f184861c2e47b71568909ede8bd7545aeb019a1cb07f8ab617d5a25fc",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/abba.json": "1536399c88c820d844ba3e0bbb73075cc758693859186403dc708bc9aa2a45b0",
+          "examples/coded-coefficient-offset.json": "db1fa1766aff8c8aee5cbc22ffb995e1abdd1cf4423043c44af35dd328091741",
+          "examples/coded-coefficient.json": "218f2ad535ffddec99428cb5620fe8f8658107800bc52a8a23c8057ae9b7f46a",
+          "examples/drift_band.json": "d0699c85605b9661efd59320676edc72e4abdd8fa41e9fb9f1f40711da914ab1",
+          "examples/dynamic-contrast-moments.json": "5765c625036de945a461960c490820508d28f249acbe3a4daf33076d1ed41617",
+          "examples/shared-quadratic-balanced.json": "ab5cb658a64a340fe5de2986faa2029ba1f365fb0fbe61dfe057f77ca1b76685",
+          "examples/shared-quadratic-vertices.json": "40b48a2cd3983124666bab7cdd81e85e302b6c3db3d04eceeed46a7b12649d89",
+          "examples/shared_ratio.json": "c9203753fae00021f3df8f2750f342d33df16ce85da90961c286dbc031b42ecc",
+          "examples/virtual-clamp-short.json": "a8e2eb6641e2b5b302fb0c499151b45627699be3d4f3c6ae6ef951f413e71ea4",
+          "examples/virtual-clamp.json": "42a56fe4fe899b7790fbe97785da2604c04d0b46ff171dcb5abbf2812e7512bb",
+          "references/block-normalized-contrasts.md": "66c08e0599aebaae18011d445830186a6ebf6b8cccf5a47f0a8c9fcb41e321f3",
+          "references/coded-coefficient-reference.md": "9ef489f10fbed89b3e80e96041bc0d1ca37bb4307d38fa9409c078378c20637f",
+          "references/exact-operators.md": "02c2db2440b071c98032c7ee318fa525fe7b4f138f681ac64fdf55c6d51020fb",
+          "references/finite-time-mechanical-contrast.md": "214e3c153f31c84acce4bdf8064895a24fdd39712cb194d12d2a21c671299481",
+          "references/finite-window-boundary-balance.md": "207236b02eb649a400a1505f87b47720ba26ec53c71ca228d158a0f6b5b3a8a0",
+          "references/graph-flux-reference.md": "0869daa8c3586fdf639d687dae0677a25ca002741f4aeab7ee8ce776a865b392",
+          "references/joint-affine-ratio-ranges.md": "350fe4ef3d8a0e7be695766cfa5cd49b9ec4add0d93e7708e36aa339c6ae90f6",
+          "references/measurement-contract.md": "0c7ae66ebb2264a73559e2a10e22348fc98662d5bb4602c90ec3675bcd011629",
+          "references/reference-design.md": "2187a6495cb34e3d08036577a00a0730b5bf47fc2cd58d3c22e371281a7ad87d",
+          "references/revision-stable-measurement.md": "8a569450ccf568f84c739ae282edda277225a3c685ca06a9393162f85a257170",
+          "references/serial-flux-reference.md": "83813b9426296b2011dd43484f01cb6b6142d1e95b3c22f2ec372b264b31bb53",
+          "references/sources.md": "7df62a5e6fd4b5da8b27e6ad469871cf858a5a043daaa02d88d2e462deee294f",
+          "references/tool-contract.md": "7c90a12bea1a51260aebb182dc62bb9fe55e973725c6da6bbcc55918550394fd",
+          "references/virtual-clamp-stiffness-reference.md": "52ec62f2607821a53aef458d4fa75ee3051801e0c948b6598045554a2ff3604a",
+          "scripts/coefficient_contrast.py": "aa39435abef1dbc3ba4a1cd7c5275b93e7dd856fb6363d4695e2b4b4e632c51b",
+          "scripts/dynamic_contrast.py": "fc98d54303f83d990ec54b69e0bda8bfd8f98098acd3e7d7c54655a42d857b2a",
+          "scripts/measurement.py": "7c9051ff21b5848b62831388cf27334d254ba104a3e7017e0ba5301b8bada54e",
+          "scripts/measurement_revision.py": "5e35a0f0e5b9d5bd643512e97979d60f914ec8c4b2dd88dc05bba97bdc774205",
+          "scripts/shared_quadratic.py": "75a57f98ba168ab160c8868725a9141c1614a7ac8f4082f392097af14f2c3bd2",
+          "scripts/test_coefficient_contrast.py": "3683398c73b526e1521e1c91d746f47ae1ae8e130c81cae81f28ad2156aabd84",
+          "scripts/test_dynamic_contrast.py": "42a317250d7f487c968786806773723d23ea575b8f3a36160a71c79653d38168",
+          "scripts/test_measurement_revision.py": "8d0c2301ca34b66bbc63a44f7076ccf85c73b31e17fce719eeb267dd0db8e34b",
+          "scripts/test_shared_quadratic.py": "8d97186826b3023cd342e2112f549769e12f1f538b50f6d1bf626b5f5e55d388",
+          "scripts/test_virtual_clamp.py": "bbb2411a3e1eefd2c8855d01cf36465db9345cf5fc30bb95309bedcf294b3c72",
+          "scripts/virtual_clamp.py": "9b1bfd2b7890e2e37454cecb22b1d49566a088acb21922778b5038248a141991"
+        }
+      }
+    ],
+    "origins": [
+      {
+        "tree_sha256": "a11cb37b0d4ee99a1128946507603a5329ed3417c2d93479cef762e9e11f6dfe",
+        "archive_sha256": "51ba550a43fd2120d657f23ae39c3932c230a6064b77000dc3824c78ea549116",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/originals/W036A.zip!/fixture/W035H_SOURCE.zip!/dependencies/metrology-and-measurement-design-w031.zip!/metrology-and-measurement-design/"
+      },
+      {
+        "tree_sha256": "a11cb37b0d4ee99a1128946507603a5329ed3417c2d93479cef762e9e11f6dfe",
+        "archive_sha256": "c1e77412233497bb29755165d5058f8ace47f5536a41ff776f4158761e016590",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/metrology-and-measurement-design/skill.zip!/metrology-and-measurement-design/"
+      },
+      {
+        "tree_sha256": "90b5772d17e7931abf7557c50775cc74c06193a4352a5f51e5a19df5e628335b",
+        "archive_sha256": "f98bf44d37bfaf9e576d8bd668594030a102f84db7cba8c243fc0a5c1be23f20",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "locator": "New folder (3).zip!/FSDP_SKILL_TRANSFER_18_20261129.zip!/skills/metrology-and-measurement-design/skill.zip!/metrology-and-measurement-design/"
+      },
+      {
+        "tree_sha256": "20d9ff4a5a87d0865630bcd1da9b5678efdd1b1239773add00e7563e108909c1",
+        "archive_sha256": "9e47ff2fb6536c2939d6370afd64bb6c31e0be91bc952780ba83a4804019b357",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "locator": "New folder (3).zip!/skill (11).zip!/metrology-and-measurement-design/"
+      },
+      {
+        "tree_sha256": "95ff690fa14d947189428b91b07c69fac4bde519f2f26d141b3849201dcade33",
+        "archive_sha256": "d2a561fb82ef4b6b576e459a6bc0af186e1a1013b198ea0d08678745a6d2bc02",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LOCAL/awesome_ai_apps_capability_expansion_012/packages/metrology-and-measurement-design/skill.zip!/metrology-and-measurement-design/"
+      }
+    ],
+    "current_mount_matches_candidate": false,
+    "current_mount_differences": {
+      "assets/icon.svg": {
+        "candidate": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "mount": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+      }
     }
   },
   "stage": "W06D1.1",
-  "state": "LOCAL_FUNCTIONAL_VERIFIED_HISTORICAL_SOURCE_HOLD",
-  "version": "1.11-local"
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "version": "1.11-local",
+  "admission_scope": "All available indexed owner files inspected; seven complete declared-member maps and one entrypoint-only across batch; parent container gaps explicit. Current selected code unchanged."
 }

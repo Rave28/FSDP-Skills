@@ -1435,7 +1435,7 @@
         "scripts/test_virtual_clamp.py": "bbb2411a3e1eefd2c8855d01cf36465db9345cf5fc30bb95309bedcf294b3c72",
         "scripts/virtual_clamp.py": "9b1bfd2b7890e2e37454cecb22b1d49566a088acb21922778b5038248a141991"
       },
-      "last_change_note": "Preserve mounted operators and add optional joint hard-error packet from admitted observations, exact calibration bindings and explicit primitive mapping. Draft candidate only; historical source review open. Not admitted on main.",
+      "last_change_note": "Preserve mounted operators and add optional joint hard-error packet from admitted observations, exact calibration bindings and explicit primitive mapping. Historical indexed members reconciled; source gaps explicit.",
       "name": "metrology-and-measurement-design",
       "native_installation": "NOT_VERIFIED",
       "source": "provenance/reconciliation/metrology-and-measurement-design.json",
@@ -1897,7 +1897,7 @@
         "tests/test_hard_target.py": "9d8949030411647f54c1992de5765cb1f40fbfaf6ac3344944d77443d1724ebd",
         "tests/test_signal.py": "164acc9a33a5e506b444d1fbf5656dd93e2c763e9cd85d07e202ff376b5b6990"
       },
-      "last_change_note": "Preserve covariance-based inverse operators and add record-conditioned exact hard-target intervals and witnesses with consistency, identifiability and bounded search distinctions. Draft candidate only; historical source review open. Not admitted on main.",
+      "last_change_note": "Preserve covariance-based inverse operators and add record-conditioned exact hard-target intervals and witnesses with consistency, identifiability and bounded search distinctions. Historical indexed members reconciled; source gaps explicit.",
       "name": "signal-inverse-operator-design",
       "native_installation": "NOT_VERIFIED",
       "source": "provenance/reconciliation/signal-inverse-operator-design.json",
@@ -1917,7 +1917,7 @@
         "scripts/field_claim_gate.py": "4260d616eb58986fcd8c0db50b0744288a4dc3d8b78b235d47aa8bfdd1ccf358",
         "tests/test_field_claim_gate.py": "225d41d2e849ae723a3089f57caf924f4e696cff8a58c3265443cb3092c4f332"
       },
-      "last_change_note": "Preserve field admission guidance and add optional result-bound conditional claim projection, exact threshold semantics and separate evidence status. Draft candidate only; historical source review open. Not admitted on main.",
+      "last_change_note": "Preserve field admission guidance and add optional result-bound conditional claim projection, exact threshold semantics and separate evidence status. Historical indexed members reconciled; source gaps explicit.",
       "name": "simulation-to-field-admission",
       "native_installation": "NOT_VERIFIED",
       "source": "provenance/reconciliation/simulation-to-field-admission.json",
