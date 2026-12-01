@@ -117,3 +117,10 @@
 - Add optional exact rational continuous-box and single aggregate-band target inference. Prove sharp attained endpoints, greedy marginal allocation and signed dual certificates; distinguish inconsistent observations, point identification, interval identification and strict paired advantage. Derive a sharp final measurement error threshold in the worked bounded example; no extra sensor or physical implementation asserted.
 - Local verification: 21 new contract tests including 4,374 independent vertex-enumeration cases and seven exact precision cases. Exact extracted package passes; three legacy smoke checks pass locally (SymPy 1.14.0 available). No empirical experiment, calibrated measurement, native installation, scientific priority or measured model benefit.
 - Record W03A.5 observed PR 17 merge and successful main CI 46573925008, closing W03A (110 owner/integration test methods). Preserve all prior Skill files and protected studies.
+
+## Reconciliation W03B.2 (2026-12-01)
+
+- Admit FSDP Observability Design 2.14. Verify thirteen indexed historical trees, eleven complete declared maps and exact original archives; two entrypoint-only snapshots. Preserve all 44 source/resource paths, excluding two historical generated Python bytecode files. Retain 43 unchanged cumulative files, all eight prior helpers and their tests.
+- Add optional centered minimax fixed scalar readout design, using central symmetry to reduce worst-case target diameter to a central fiber; exact rational two-band primal/dual certificates, optimal affine estimator, no-read baseline, ties and a sharp sensor-precision switch. Preserve scope: known centered convex state domain and full bounded additive error relation, not arbitrary noncentral fibers, hardware feasibility or adaptive design.
+- Local verification: 111 baseline plus 16 new test methods (127 total), including 3,024 exact finite grid-oracle cases and 20 analytic switch cases. Exact extracted package passes. No field observation, scientific priority, native installation, frozen trial or measured model benefit.
+- Record W03B.1 observed PR 18 merge and main CI 46574761809 success.

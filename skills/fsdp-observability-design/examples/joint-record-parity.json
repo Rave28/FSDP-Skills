@@ -1,0 +1,48 @@
+{
+  "actions": [
+    "L",
+    "R"
+  ],
+  "features": [
+    "A",
+    "B"
+  ],
+  "worlds": [
+    {
+      "id": "even",
+      "acceptable_actions": [
+        "L"
+      ],
+      "records": [
+        [
+          "same",
+          "0",
+          "0"
+        ],
+        [
+          "same",
+          "1",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "odd",
+      "acceptable_actions": [
+        "R"
+      ],
+      "records": [
+        [
+          "same",
+          "0",
+          "1"
+        ],
+        [
+          "same",
+          "1",
+          "0"
+        ]
+      ]
+    }
+  ]
+}

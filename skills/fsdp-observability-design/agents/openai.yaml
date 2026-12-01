@@ -1,0 +1,14 @@
+interface:
+  display_name: FSDP Observability Design
+  short_description: Infer useful targets and design discriminating observations
+  default_prompt: Use $fsdp-observability-design to determine what the observations
+    identify and design a justified additional measurement only if needed.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

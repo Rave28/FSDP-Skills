@@ -1,0 +1,1 @@
+{"mode":"design","model":{"signals":[[1,2,0,3],[2,4,0,3]],"targets":[1,2],"gain":[1,2],"offset":[-2,2],"epsilon":["1/20","1/20","1/20","1/20"]},"existing":[0,1]}

@@ -1,0 +1,11 @@
+{
+  "radii": [1,1,1],
+  "a": [1,1,1],
+  "delta": 0,
+  "c": [1,0,0],
+  "candidates": {
+    "exact_component": [[0,1,0],0],
+    "exact_contrast": [[1,-1,0],0],
+    "noisy_complement": [[0,1,1],"1/4"]
+  }
+}
