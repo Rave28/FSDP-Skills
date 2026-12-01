@@ -1,0 +1,428 @@
+{
+  "base_main": "30129a071ca92991f7ef316ccb1f9f160840014d",
+  "base_tree": "d89b0af907a2d9ef762deb04742f5c8df5c51a1e",
+  "baseline": {
+    "backup_files": {
+      "SKILL.md": "c1bf358eb5e6db11d287fc807c2e39468c3af1321d17f05297106bfa5fb9fe82",
+      "agents/openai.yaml": "366ab3b4cb97ca39652adfdd570e452d248d4884a5ff74ad9c56a6dd06353bfb",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+      "references/capability-conditioned-reentry.md": "d5306a73be7f69b3f8e793238ca36e20ff083a78b556fc74dc3dcf388b171a71",
+      "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+      "references/research-state-and-handoff-v12.md": "10d6858a40bb431aa7744325de4fa9edf74193a77df6dadd4389063bae18f071",
+      "references/research-transitions.md": "2c62aad685f5c959adef848ecf4f03b84d3592f5078e31fadf594d033bcd5a96",
+      "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126",
+      "references/routing-and-continuation-w4a.md": "d5b123efe7669922fa22add4d26788f783d05e329ff04ccb3e76db9f23449687",
+      "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b",
+      "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
+    },
+    "seed_files": {
+      "SKILL.md": "7a15fc11edb89193bd47bbd609ade9c9982f6b4277eea0a6ed335ee2e704508a",
+      "agents/openai.yaml": "5cb776afa136bf531d35dd53e86451bb72806020035198c42990f98cb72bb896",
+      "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+      "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+      "references/capability-conditioned-reentry.md": "d5306a73be7f69b3f8e793238ca36e20ff083a78b556fc74dc3dcf388b171a71",
+      "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+      "references/research-state-and-handoff-v12.md": "10d6858a40bb431aa7744325de4fa9edf74193a77df6dadd4389063bae18f071",
+      "references/research-transitions.md": "2c62aad685f5c959adef848ecf4f03b84d3592f5078e31fadf594d033bcd5a96",
+      "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126",
+      "references/routing-and-continuation-w4a.md": "d5b123efe7669922fa22add4d26788f783d05e329ff04ccb3e76db9f23449687",
+      "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b",
+      "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
+    },
+    "seed_package_sha256": "a4e2a936dab6a076a37f8ff7ed3ab39c1cc17c8ba063c4cd0eab7be74d61607e",
+    "version": "3.4"
+  },
+  "coverage": {
+    "complete_declared_maps": 11,
+    "entrypoint_only": 2,
+    "exact_original_packages": 9,
+    "indexed_trees": 13
+  },
+  "delta": "Optional consumer-bound composition and target-dependent evidence sufficiency. Direct-first and protected study rules unchanged. No new dispatcher.",
+  "historical_paths_preserved": 12,
+  "historical_sources": [
+    {
+      "archive_sha256_verified": "8cf0362e196e8f83370314c684ddb3660feba96145b87267adf377147ee1afb3",
+      "entry_sha256": "a6d3d7e7029dbde6b3c16b0b48b2a4862c447fe2e62dbdf808aee108fb11f985",
+      "files": {
+        "SKILL.md": "a6d3d7e7029dbde6b3c16b0b48b2a4862c447fe2e62dbdf808aee108fb11f985",
+        "agents/openai.yaml": "c1b2056730d0b6e485dfa7c490562f06cd8bcfaa8f6565a00f1793a01e661d74",
+        "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+        "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b"
+      },
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/history/FSDP_SKILL_EVOLUTION_CF_1_1_2026-11-07.zip!/FSDP_SKILL_EVOLUTION_CF_1_1_2026-11-07/skill_packages/fsdp-lab-router/skill.zip!/fsdp-lab-router/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "b55647b697417ece4c926dedeaaee32f5f3500bf0dd4cb101170b187ee14c5a7"
+    },
+    {
+      "archive_sha256_verified": "002acb8005340e83f84ab39f8792add49476293196d136b7d7345242ec0384be",
+      "entry_sha256": "d75de800918f1fc1b74c3b879159f92720b24f59bed982a132abeb2a20288730",
+      "files": {
+        "SKILL.md": "d75de800918f1fc1b74c3b879159f92720b24f59bed982a132abeb2a20288730",
+        "agents/openai.yaml": "e3ec48708d193f831c935197158e10667d7a009e0d7169d54cf3becda1d9b417",
+        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+        "references/research-state-and-handoff-v12.md": "10d6858a40bb431aa7744325de4fa9edf74193a77df6dadd4389063bae18f071",
+        "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b"
+      },
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/history/FSDP_HANDOFF_CONTINUITY_20261108_V2.zip!/FSDP_HANDOFF_CONTINUITY_20261108_V2/04_SKILL_UPDATES/individual/fsdp-lab-router/skill.zip!/fsdp-lab-router/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "b3d6814d22458cd31e7dbf75221e61c80ea5b2fcf7c2b1d8e97af0f584c37205"
+    },
+    {
+      "archive_sha256_verified": null,
+      "entry_sha256": "2a5c90148b2a3b0a6434489116a86bbbf54fb7bdaad72e5edae63c50b637b34f",
+      "files": {
+        "SKILL.md": "2a5c90148b2a3b0a6434489116a86bbbf54fb7bdaad72e5edae63c50b637b34f",
+        "agents/openai.yaml": "92ec55d81cfa6a0a011ef003059df407356464b9338dc6c55c1160ecb4685ff2",
+        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+        "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126"
+      },
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/history/FSDP_SKILL_EVOLUTION_RELEASE_20261115.zip!/FSDP_SKILL_EVOLUTION_20261115/original_safeguard/fsdp-lab-router/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "954fcac1fcab403c2ba19e06027b59305078c885e00c9e15cf24e47d1bf41aa5"
+    },
+    {
+      "archive_sha256_verified": "9712b90c840ac2da38e589535b9ad1d747956d602fb63afd5d73f33726278f36",
+      "entry_sha256": "ccd5e790359e4abfb815a9ac0bdc24d806679598617b5bafd658415397952b06",
+      "files": {
+        "SKILL.md": "ccd5e790359e4abfb815a9ac0bdc24d806679598617b5bafd658415397952b06",
+        "agents/openai.yaml": "92ec55d81cfa6a0a011ef003059df407356464b9338dc6c55c1160ecb4685ff2",
+        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+        "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126"
+      },
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/history/FSDP_SKILL_EVOLUTION_RELEASE_20261115.zip!/FSDP_SKILL_EVOLUTION_20261115/distributions/fsdp-lab-router/skill.zip!/fsdp-lab-router/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "0e060cb57bb31e235687e49d19da044925422ac1e83031da230bc666067c1c13"
+    },
+    {
+      "archive_sha256_verified": null,
+      "entry_sha256": "ccd5e790359e4abfb815a9ac0bdc24d806679598617b5bafd658415397952b06",
+      "files": {
+        "SKILL.md": "ccd5e790359e4abfb815a9ac0bdc24d806679598617b5bafd658415397952b06"
+      },
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/continuity/FSDP_PROJECT_HANDOFF_CONTINUITY_20261123_V2.zip!/skill_sources/fsdp-lab-router/skill-6ae603df9df0819197601efd6f927f4f/",
+      "status": "ENTRYPOINT_ONLY",
+      "tree_sha256": "c5c3bf02559d11023688879a2de9020ec493ac968327631cc28251f93c2c7ebf"
+    },
+    {
+      "archive_sha256_verified": null,
+      "entry_sha256": "0b67a938a23925c223166adf56e8bb758794fcb2dbc25b1f50cdc3e657cf23c1",
+      "files": {
+        "SKILL.md": "0b67a938a23925c223166adf56e8bb758794fcb2dbc25b1f50cdc3e657cf23c1",
+        "agents/openai.yaml": "366ab3b4cb97ca39652adfdd570e452d248d4884a5ff74ad9c56a6dd06353bfb",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+        "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+        "references/research-state-and-handoff-v12.md": "10d6858a40bb431aa7744325de4fa9edf74193a77df6dadd4389063bae18f071",
+        "references/research-transitions.md": "2c62aad685f5c959adef848ecf4f03b84d3592f5078e31fadf594d033bcd5a96",
+        "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126",
+        "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b"
+      },
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/FSDP_SKILLS_AND_SOURCES_20261125.zip!/03_DEVELOPMENT_SOURCES/ORIGINAL_ARCHIVES/FSDP_GP_V7_W4A_CORE_EVOLUTION_20261124.zip!/baseline/fsdp-lab-router/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "132c3c798d9fc2f20e9d6d521ec00e0213087df2a9779c527f052728a5e99b86"
+    },
+    {
+      "archive_sha256_verified": "eba5a8bee530e4284ad1eaa4c83adfa9aff871786856e6bc50359ab21b597b7c",
+      "entry_sha256": "134667df0a20453cf7a36e4aaeb9113d1660ce51b9d19436993740447482ae80",
+      "files": {
+        "SKILL.md": "134667df0a20453cf7a36e4aaeb9113d1660ce51b9d19436993740447482ae80",
+        "agents/openai.yaml": "366ab3b4cb97ca39652adfdd570e452d248d4884a5ff74ad9c56a6dd06353bfb",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+        "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+        "references/research-state-and-handoff-v12.md": "10d6858a40bb431aa7744325de4fa9edf74193a77df6dadd4389063bae18f071",
+        "references/research-transitions.md": "2c62aad685f5c959adef848ecf4f03b84d3592f5078e31fadf594d033bcd5a96",
+        "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126",
+        "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b"
+      },
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/skill(20261124-050443).zip!/fsdp-lab-router/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "1d6ea445e9222c0ef5ce3d31d16d412f734e56436c1f1bbb50cf28bc3cce91be"
+    },
+    {
+      "archive_sha256_verified": null,
+      "entry_sha256": "0b67a938a23925c223166adf56e8bb758794fcb2dbc25b1f50cdc3e657cf23c1",
+      "files": {
+        "SKILL.md": "0b67a938a23925c223166adf56e8bb758794fcb2dbc25b1f50cdc3e657cf23c1"
+      },
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/continuity/FSDP_PROJECT_HANDOFF_CONTINUITY_20261123_V2.zip!/skill_sources/fsdp-lab-router/skill-6af117bbd3ac8191aec5c74107cca7bc/",
+      "status": "ENTRYPOINT_ONLY",
+      "tree_sha256": "70eac4ca2af3444acfa0d894fe754622efb1b52c8380a0f7583483fbc753d5b3"
+    },
+    {
+      "archive_sha256_verified": "62b7e7216f59a3c5d468084658ff1e0144164af32e02b37d7ad2edc5e2f53d2b",
+      "entry_sha256": "35a4a8ab3345de06a05553d2f47783ad59701f32b44c0a1122ae97c523efa377",
+      "files": {
+        "SKILL.md": "35a4a8ab3345de06a05553d2f47783ad59701f32b44c0a1122ae97c523efa377",
+        "agents/openai.yaml": "366ab3b4cb97ca39652adfdd570e452d248d4884a5ff74ad9c56a6dd06353bfb",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+        "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+        "references/research-state-and-handoff-v12.md": "10d6858a40bb431aa7744325de4fa9edf74193a77df6dadd4389063bae18f071",
+        "references/research-transitions.md": "2c62aad685f5c959adef848ecf4f03b84d3592f5078e31fadf594d033bcd5a96",
+        "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126",
+        "references/routing-and-continuation-w4a.md": "d5b123efe7669922fa22add4d26788f783d05e329ff04ccb3e76db9f23449687",
+        "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
+      },
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/FSDP_SKILLS_AND_SOURCES_20261125.zip!/01_SKILLS/02_SCIENTIFIC_CREATIVITY_CORE/fsdp-lab-router/skill.zip!/fsdp-lab-router/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "6c40e871b43f1bb68237706da2ac5d598d397663346ed9788bd06b21e1002c69"
+    },
+    {
+      "archive_sha256_verified": "b4d54a2c2566d5f32255262141cb7bf00155895c059aa960ad2ef117e1a1dd13",
+      "entry_sha256": "32281aa90d3ff9fd1354a80d0fe8127d415fa88d80310c79071ef877a85227f2",
+      "files": {
+        "SKILL.md": "32281aa90d3ff9fd1354a80d0fe8127d415fa88d80310c79071ef877a85227f2",
+        "agents/openai.yaml": "366ab3b4cb97ca39652adfdd570e452d248d4884a5ff74ad9c56a6dd06353bfb",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+        "references/capability-conditioned-reentry.md": "d5306a73be7f69b3f8e793238ca36e20ff083a78b556fc74dc3dcf388b171a71",
+        "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+        "references/research-state-and-handoff-v12.md": "10d6858a40bb431aa7744325de4fa9edf74193a77df6dadd4389063bae18f071",
+        "references/research-transitions.md": "2c62aad685f5c959adef848ecf4f03b84d3592f5078e31fadf594d033bcd5a96",
+        "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126",
+        "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b"
+      },
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/skill(20261124-050440).zip!/fsdp-lab-router/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "79c8343d5f8867a76181836af54b6ad2fee58c9ab5f0e40810078e06ef22c3bb"
+    },
+    {
+      "archive_sha256_verified": "9a33b07c7c3ea12aad3d34b9bd33b3bbb4f67b3bf21ac6922bb1da7046a55521",
+      "entry_sha256": "c1bf358eb5e6db11d287fc807c2e39468c3af1321d17f05297106bfa5fb9fe82",
+      "files": {
+        "SKILL.md": "c1bf358eb5e6db11d287fc807c2e39468c3af1321d17f05297106bfa5fb9fe82",
+        "agents/openai.yaml": "366ab3b4cb97ca39652adfdd570e452d248d4884a5ff74ad9c56a6dd06353bfb",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+        "references/capability-conditioned-reentry.md": "d5306a73be7f69b3f8e793238ca36e20ff083a78b556fc74dc3dcf388b171a71",
+        "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+        "references/research-state-and-handoff-v12.md": "10d6858a40bb431aa7744325de4fa9edf74193a77df6dadd4389063bae18f071",
+        "references/research-transitions.md": "2c62aad685f5c959adef848ecf4f03b84d3592f5078e31fadf594d033bcd5a96",
+        "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126",
+        "references/routing-and-continuation-w4a.md": "d5b123efe7669922fa22add4d26788f783d05e329ff04ccb3e76db9f23449687",
+        "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
+      },
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/WORKSPACE_P1_CONTEXT_GDCI_20261125.zip!/carried-core/fsdp-lab-router/skill.zip!/fsdp-lab-router/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "4ca3f39a00f239ecf187ee709e2a9e01bdad23e49df8137522f9f849e2d31d2c"
+    },
+    {
+      "archive_sha256_verified": "a4e2a936dab6a076a37f8ff7ed3ab39c1cc17c8ba063c4cd0eab7be74d61607e",
+      "entry_sha256": "7a15fc11edb89193bd47bbd609ade9c9982f6b4277eea0a6ed335ee2e704508a",
+      "files": {
+        "SKILL.md": "7a15fc11edb89193bd47bbd609ade9c9982f6b4277eea0a6ed335ee2e704508a",
+        "agents/openai.yaml": "5cb776afa136bf531d35dd53e86451bb72806020035198c42990f98cb72bb896",
+        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+        "references/capability-conditioned-reentry.md": "d5306a73be7f69b3f8e793238ca36e20ff083a78b556fc74dc3dcf388b171a71",
+        "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+        "references/research-state-and-handoff-v12.md": "10d6858a40bb431aa7744325de4fa9edf74193a77df6dadd4389063bae18f071",
+        "references/research-transitions.md": "2c62aad685f5c959adef848ecf4f03b84d3592f5078e31fadf594d033bcd5a96",
+        "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126",
+        "references/routing-and-continuation-w4a.md": "d5b123efe7669922fa22add4d26788f783d05e329ff04ccb3e76db9f23449687",
+        "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
+      },
+      "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/fsdp-lab-router/skill.zip!/fsdp-lab-router/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "08c9e12814efc41f12876f00fe675762a8eb185290676cd318d0137224230009"
+    },
+    {
+      "archive_sha256_verified": "bec1b787ece5c26671ec193cce7d037679f3f55be87fd3e5d81740be2d427142",
+      "entry_sha256": "7a15fc11edb89193bd47bbd609ade9c9982f6b4277eea0a6ed335ee2e704508a",
+      "files": {
+        "SKILL.md": "7a15fc11edb89193bd47bbd609ade9c9982f6b4277eea0a6ed335ee2e704508a",
+        "agents/openai.yaml": "5cb776afa136bf531d35dd53e86451bb72806020035198c42990f98cb72bb896",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+        "references/capability-conditioned-reentry.md": "d5306a73be7f69b3f8e793238ca36e20ff083a78b556fc74dc3dcf388b171a71",
+        "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+        "references/research-state-and-handoff-v12.md": "10d6858a40bb431aa7744325de4fa9edf74193a77df6dadd4389063bae18f071",
+        "references/research-transitions.md": "2c62aad685f5c959adef848ecf4f03b84d3592f5078e31fadf594d033bcd5a96",
+        "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126",
+        "references/routing-and-continuation-w4a.md": "d5b123efe7669922fa22add4d26788f783d05e329ff04ccb3e76db9f23449687",
+        "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
+      },
+      "locator": "New folder (3).zip!/skill (187).zip!/fsdp-lab-router/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "c8a1100a5b65a9b13ef017b575122c384bb8ab587b220df01f43d1b4298096ed"
+    }
+  ],
+  "integration": {
+    "peer_sources": {
+      "be-creative": {
+        "files": {
+          "SKILL.md": "277ddb415a758852fd8dd360ba52aac98bdf63753465824548affd348c3c52e0",
+          "agents/openai.yaml": "b22944c783e7bdfadd578b6f021ab9dc8742f073da97f862a10aab8c52b565c9",
+          "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+          "references/CHANGELOG-BC4.1.md": "e18713f6b4b75fcc14560f904e82af7545d6a036b52ad6963cb2d92b462083cd",
+          "references/adaptive-creative-operations.md": "4f08f2e8e88f7460c5beeb07414b40f852a51e11161167fcfc1fb3dc92ce07ff",
+          "references/adaptive-research-and-feedback.md": "6d62c80ddd55e674e625cbf04c4ca2b5bf51936db59504ab049b37f747ed7cf1",
+          "references/additional-positive-evidence.json": "bb70a9b963bc1214b86894c9deeb909ca32e3ad43e9861d02b794a95e03ada4f",
+          "references/autonomous-frontier.md": "e03168d1f26dd5c24f255934dc854861f8840bb56b4d156f1568ffc7c06de932",
+          "references/bc-eval-1.0.json": "0071d134b429ae5518773bda1e3c89b13e4f5070fa917b0562ba9d78eacc2b94",
+          "references/choice-interface-construction.md": "ef14d4c4367d58490cef5033ffd374ac0d794d93edeeaeb6c5ea9c1c7e25549d",
+          "references/comparison-contract.md": "766c4e8e7ff24b48674f29a93ddac1d9f62c8f8dc4594ec00b081c00ceebabf5",
+          "references/constructive-extensions.md": "bded02eaf641a52b565b9d1c9e7be7bc8bf0463c8d68408f5295faaa6df42730",
+          "references/constructive-moves-w4b.md": "3b61fb89b783196c69169032032c554aedf1af67c03db23128ac15f6e8a9521a",
+          "references/corpus-protocol.md": "1220971e2cb4982ac4547bec7b18801de654473023ca974b6d43768a3cbb6505",
+          "references/evaluation-plan.md": "257499f35b9c14f41d03d00abb371f55b929f69a5919b994175a1be2382a0822",
+          "references/evaluation.md": "3a8aba9301c6a944364b47d0442ddbe1232c0cf28a5a8e0397e9c7a85445f781",
+          "references/evidence-first-research-screen.md": "3c705d4af153ad462a8e6d7013a31cc38827bb73c35d6e8926ca1d81d0ce2353",
+          "references/evidence-map.md": "c4d058285cf618bec07ac791a71014d1588496c7f521f47eff75f498a2498c57",
+          "references/evidence-update-20261028.md": "f33f06715e9b33bfaf2ef68043da3510c78d26408f5000fa904d3c956c3b83d9",
+          "references/examples.md": "d03ec3587f88752a6ccd4d54698fc47f055daebb14edd072b79a2ed74c53b3b8",
+          "references/feedback.md": "8f50b837110bcf885992b76c5fab152e20078fc83a42933496220c56cf17a9d2",
+          "references/forecasting-calibration.md": "19626f655b8fc0ed3c9312b31f04e25c6a54b146a4c38d4599393c25ec5265c6",
+          "references/human-co-creation.md": "4944a94ac34132f194c4868782b334353808ca5f9c01e51f487454ff636f72ae",
+          "references/integration-policy.md": "1639456d5165120e681f4766da562defcc7f7062e6d3e2d4ef7dc46b2fba62f3",
+          "references/knowledge-refresh.md": "ae5225ed99568885d742b2ee2fd76ea5ba1815fc8c0e7a8d9326016aad263702",
+          "references/longitudinal-evaluation.md": "96a5abe321fb7cc7aeb431d6c578de363ca44bf7d72354ec889701a9c05a9dbc",
+          "references/module-feedback.md": "599fc2972cbadce948946c5ea3faf93ef474b92cbe214b2f406abf2f33f648a6",
+          "references/module-framing.md": "869e519352da783731c12d984dea3cd53800063c8a1497c0ce34b1049ee06c7c",
+          "references/module-search.md": "a121caef232e5554512b9ea7e2a0aafbc1ab0e7389e8eec0b64f178033c40fa8",
+          "references/module-stimulus.md": "f97e831f1d55625efbcb8fcd9d86127ff4c76ff1a8c06b4848d3668fb92006c3",
+          "references/operators.md": "e7ff33dffda39f63e663a54e39d6978c6773ab26c5bf91898de8fa6fd42b519a",
+          "references/optimization-evidence.md": "3ae2f09fc9fae9b1e17ca63af51f294b773aeaecf09497556b7d255c2417b343",
+          "references/ownership-preparation-moves.md": "4dadc428671a89ec76ff87e2ce98eece479a15da426cdb67ae0a3df558cc6c5f",
+          "references/parameters.md": "cc57a0bacc381098ddb2d77aa219f63454ace2dbc55b98381afc5d1d907636f4",
+          "references/positive-options.md": "0884f51ee4776d34335988fbd2d4a7adfc99ebb2a8e50fe93ea3f0e807ab3fb0",
+          "references/postmortem-learning.md": "13415600e71070377b06b390039892833d901cb9dc1698d02f09f8cfc2f7f18b",
+          "references/radical-questions.md": "eb2c1abf096eecb8aa57081aa2893d182bfde37119fd17fc298775644137190c",
+          "references/reference-scope.md": "287dabc264a5baa1f17021b10feaa24d69a76f212652d120dc8102c684b134c3",
+          "references/research-controller.md": "aabdb387e34ddef45da1182f8133c0f484c161249684e932fd98c79dcfce2edb",
+          "references/research-cycle-template.md": "700d9294704edd9d82f683d8fe224cf0a5993c6fbc9a2e6a42eda4b093562d19",
+          "references/research-evidence-2026.md": "99b36d6a44a22fce4866dea7b1378460225a249be43afe27a3c7f90ddd5be8a1",
+          "references/research-foundation.md": "3dc9d04467ecd988c23bd87c53db2ed2260002757f7aa702f240c722b8ad8628",
+          "references/selected-evidence.md": "a4718222bea0e6c683445aa46c5364d7b3cfc82d2d03f688d93b0aef619b7b6f",
+          "references/shared-base.md": "cf0a202322c22c95427d37859c877adf59fbc17f9cf99db2c0d684d49354a386",
+          "references/templates.md": "64bf823894d3fe4d0e6d8d2d026d9a98346c3fbe13b48276529f2344e335d1dc",
+          "references/workflows.md": "4510ec1f4776023da5bc72f927e7bd1a179f46c295ffeb93a9b7318fe154b609",
+          "scripts/choice_interface.py": "b11317e353adbada63cf896aa443d43019ec57e177b08a5117912f1215369634",
+          "scripts/corpus_guard.py": "29609a2423bfd055322c2754c935e2d75d14406135698476928e5330c867c57e",
+          "scripts/epistemic_diagnostics.py": "f2a37b202a634b47e2f0eef2a58962b76941b033b5716261744eeaca8b038a77",
+          "scripts/frontier_audit.py": "0551efd53896aa338db0a02a34f59038cbe0aaa00d1c4536e495f74da408d4a2",
+          "scripts/test_choice_interface.py": "f7de50d66c1616b404485323907ba335fb506e31772c222d9813dd01500deab8",
+          "scripts/test_corpus_guard.py": "843a69d77888d6c5003db50a5419d32bd0955ae261205a0cde367cb04a89c608",
+          "scripts/test_epistemic_diagnostics.py": "9fe0ea40a3dd82818fb141d9c4f69dd4e98f0c0ba9422c0267b51fb0d8a74765",
+          "scripts/test_frontier_audit.py": "922b3a305e41fe768761571230ddc39c6f7a2888f7f65a9294ea261dc782734c",
+          "scripts/test_stepping_stone_diagnostics.py": "6873310b4301fea2e3f0284481701af5bc4977746d76109caffbd5e70734cbcc"
+        },
+        "version": "5.3"
+      },
+      "frontier-scientific-discovery-protocol": {
+        "files": {
+          "SKILL.md": "d809d12d43d636798aacb3a799338ef7a7f613dc4a393df6ec1deba62ecc77dc",
+          "agents/openai.yaml": "24e468b10c74ebce923900f27e0f1fcf37114078d7ab56599e5f2464c61cf0ad",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "references/adversarial-lessons.md": "c7adbf010ddb875da7b42aa3113af6de4e551089e60e03cef1469c4fcffa42e9",
+          "references/construction-patterns.md": "230c06a782f4881318876946b010719500e024d113bb408040c48a9b1c441a70",
+          "references/constructive-moves.md": "902f721ed29fd67734724f1d3d20b974bd02fc76ba07f0ae41dba9a5694a1aa5",
+          "references/decisive-test-design.md": "dcb33395d6141d0f290634b9173d10f26faa6c2cb68e4c90ca5abca38f89c5c0",
+          "references/discovery-operators.md": "e7b0e3302f02643d9ccdff83d093cea614f9d83b01e8286bd95963ee44b9f00c",
+          "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
+          "references/generative-structures-w4b.md": "0e1aca0e3f153d9321dcb0280a57c79cb02fca0550921bc3d51e2d1ae832374b",
+          "references/hypothesis-packet.md": "4f1e5be5da6bd7c9db55e63e0bc9351a8853145df6c950a3ef8823b6b5376342",
+          "references/order-context-discovery.md": "bc69c63647ee4405d49f0bc1be413cd09ff3d757a4858b7bd306fd057582bc9e",
+          "references/research-basis.md": "feaccd6ceaaa5ac74789f4f9bae5b3079f1b628caee5d0dc7688ae871cf4549f",
+          "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
+          "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+          "scripts/check_construction_patterns.py": "cd7b8a4e21167222c44c9c5c51ab0a5ca3c614828353366deb911e2d7e2f676e",
+          "scripts/order_probe.py": "45d2cfbaa9dd2d1791ebf93567523423a57880711954e669ffe5f412978aa418",
+          "scripts/validate_hypothesis_portfolio.py": "8e2b346e5db1c1e858f536351aa2aec2280041141a7bd31d81f1a1706f8207c9",
+          "tests/acceptance-prompts.md": "8e41e7aed7c6baaf8d6db98b3c05f1548d5bbfeff3a1357a9010d680272caf27",
+          "tests/test_order_probe.py": "b09b457539f990e8e982e764161f8e2ddd856c3a1242e134cbd292e17f287268"
+        },
+        "version": "3.2"
+      },
+      "fsdp-creativity-first": {
+        "files": {
+          "SKILL.md": "47fb2a41f69a37f8eb0726b1b665f9f4c83c867951c2e728d8b5f2981f9b3d48",
+          "agents/openai.yaml": "bb8e07ef1445e57aef58713ae26180c2ee0681bdc446439eee4f1f3f14306c2f",
+          "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+          "references/adaptive-reference-calibration-v15.md": "ca7eacf03f60cfd327fa028e3c0ff02a1f2b40d8babe5eedf9c3967c63faa138",
+          "references/assessed-operations-20261115.md": "bb36610b9b8ac5eff4335375c99031818f5a3f4abfb1b8e0e8e6466018608ef6",
+          "references/assessment-notes.md": "026676f985c9e01f892bf07eba7a9c191bb77bbe78cc8a42e717b109f49f2ba5",
+          "references/atlas-conditioned-reuse.md": "21eb8330e00bc468b957729bd2a6a9cf89b961047c3ca2514f85140aa25b07bb",
+          "references/candidate-operations-v21.md": "bbf670b91e1c804c03a71ac4cc96de345c239cc8f5dc8f22c61258539069591c",
+          "references/certificate-to-discriminator.md": "26cedb8c00aed37f1fb821cd2b4fb6dc2a50a2c50e01bd674b56857a54de6995",
+          "references/construction-patterns.md": "0935149569fc23c4724b9eb1c07db0ab460ec401be0b4e65011f8f49cd9c0efb",
+          "references/constructive-atlas-w4a.md": "5bcb02f346a290c0769897a193239b960eb2681ec77e7b75bc410989da130e37",
+          "references/constructive-transfer.md": "6c4856481548c2988107721dff2a96f7386c74c3da692a5d196bdc8390e45cb9",
+          "references/creative-probes-v21.md": "f0c45b42e7530681a1b956c122707d4abd037d68195602eb7a0abdbd3fe323be",
+          "references/evidence-conditioned-operators-v14.md": "929f688b71ffd91f7e7b962b9384e427cb4da66a56af933c016ebca712c2d796",
+          "references/evidence-to-operator.md": "480bf5d7c1b946b75ba844b7f81b9a633ba40c134fb29d6f12bc644cd6c40e38",
+          "references/experience-evidence.md": "b272e7b2561860aaae47dc80ad2c27409fbccfd953fc786b677d473d5ce6afcd",
+          "references/exploration-policy.md": "c0c557dcf8ad1bb63e8c9e1929668f7bb09a1738429e1b31458f8285dd8b8395",
+          "references/fpmr-operation-selection.md": "7011165500a086effb30eaa6b94f5b8848fd00e3c07e78c30e625da5b55cc7f2",
+          "references/functional-diversity-and-failure.md": "9d48546abfd59520c3decbbbeb9c87d21d0eba04d44927d48cdadd649324a696",
+          "references/generative-discovery-cues.md": "261d6d4dc4f4843b41b73901c7f9510a12100b578cb290e218c2346187a273d4",
+          "references/generative-interfaces.md": "262548c1cd7b1b3d0be29c25cc1c0b9c76da5900110a4108ee5a441491082b58",
+          "references/legacy-v1.0.md": "455d7f8f99eabdb4ddb1f58aa77372ccd9ef3d7072e4027c37a913c1eb8977ba",
+          "references/measurement-evidence-operator-v13.md": "c6e1020ef33ebe5bc224a076652189e9806f64c86ac22dd054e74b07b249be69",
+          "references/mechanism-and-robustness-v17.md": "4bf6a0d3e7d963c1d3c63e41b956e4e07706f51cdcb2bf9403241be35eb5ab8a",
+          "references/operations.md": "283cdb02e472063f0a65a2cc25c46651fa957af25b046e99723f289a7bf764f8",
+          "references/prompt-minimalism-official-v22.md": "e6412e04c041fdad8132984c931a28b057c1ef5fd382c415ce3d2a161ddd1d99",
+          "references/protocol-examples.md": "59bde0216ace03e26f290afe7931bc9afbbad13404612dad24fa4b5421c59fb6",
+          "references/reconciliation.md": "be88a32d40184051bde916e8d077d873da97156043a7f901b8d6574593b17a76",
+          "references/recovered-scientific-operations.md": "6785eb127a10462bd5404115dfb7ab4331c22c717be467ea987db1d2345839e4",
+          "references/result-first-delta-v12.md": "f2e56594b3e7f56943a1976c2a66fd75063d1075497e06492cf97db2855fc2f7",
+          "references/run-card.md": "501a8ab97235d5cb2de6ebc04159a76eb229942c0a303c74423e59012f6aeb81",
+          "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+          "references/stochastic-decision-curtailment-v16.md": "3b241d3ebcb6b6a3894e4bdc69b272c88ab18191204396de82ce1a0ec045d309",
+          "scripts/check_construction_patterns.py": "cd7b8a4e21167222c44c9c5c51ab0a5ca3c614828353366deb911e2d7e2f676e",
+          "scripts/moment_slack.py": "9876040160b69b02d48983f1e4f8b39c5e593910cb6ec6426e45d99d80cd2c6a",
+          "tests/test_moment_slack.py": "6b9dae49a6e2a9d7bc9350d53e68fb69c9fc1043faeb3c46c743cc70fc246fec"
+        },
+        "version": "3.7"
+      }
+    },
+    "scope": "Exact synthetic model; actual peer implementations; no model invocation, field observation, installation, authorization or general method efficacy claim.",
+    "sha256": "8b5a64a8e327764f3689a5bc2aadf10bd61275f4afbe325b65574b64652438de",
+    "test_path": "tests/test_w03a_consumer_composition.py"
+  },
+  "model_benefit": "NOT_MEASURED",
+  "native_installation": "NOT_VERIFIED",
+  "package_sha256": "bb79b1ed5be3cd02c19574e28514ffcb65b9ae49ffd04b2bd96b1a1ac40470dc",
+  "protected_studies": "UNCHANGED",
+  "restored_paths": [],
+  "seed_file_count": 12,
+  "selected_file_map": {
+    "SKILL.md": "44dfe45d32a5faa9f4bbdedd830bda60748ca69386b78dc1330a5426b2faf666",
+    "agents/openai.yaml": "5cb776afa136bf531d35dd53e86451bb72806020035198c42990f98cb72bb896",
+    "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+    "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+    "references/capability-conditioned-reentry.md": "d5306a73be7f69b3f8e793238ca36e20ff083a78b556fc74dc3dcf388b171a71",
+    "references/consumer-bound-composition.md": "a1a57d3f01d156a7de9be31974227e248aea7a8fef3d608e8e0f52b51bc34b63",
+    "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+    "references/research-state-and-handoff-v12.md": "10d6858a40bb431aa7744325de4fa9edf74193a77df6dadd4389063bae18f071",
+    "references/research-transitions.md": "2c62aad685f5c959adef848ecf4f03b84d3592f5078e31fadf594d033bcd5a96",
+    "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126",
+    "references/routing-and-continuation-w4a.md": "d5b123efe7669922fa22add4d26788f783d05e329ff04ccb3e76db9f23449687",
+    "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b",
+    "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
+  },
+  "skill": "fsdp-lab-router",
+  "stage": "W03A.4",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "tests": {
+    "arbitrary_length_endpoint_impossibility": "proved by last-map overwriting identity",
+    "endpoint_words_checked": 31,
+    "exact_zip_closure": true,
+    "green_passed": 8,
+    "kind": "cross-owner executable worked-example tests, not observed routing or new owner algorithm tests",
+    "red_baseline": "not applicable: no new production algorithm; negative candidate controls verified",
+    "test_log_sha256": "da1a0f0b110b07f6d0b2afe9a2e8553a30cd35c6ba375714d8cfc8e2470b98f3"
+  },
+  "unchanged_seed_files": 11,
+  "version": "3.5"
+}

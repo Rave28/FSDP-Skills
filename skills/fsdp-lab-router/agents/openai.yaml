@@ -1,0 +1,14 @@
+interface:
+  display_name: FSDP Lab Router
+  short_description: Resume the correct FSDP research or capability-development mission.
+  default_prompt: Use $fsdp-lab-router to recover the governing mission and execute
+    its next useful authorized action.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
