@@ -1,0 +1,12 @@
+interface:
+  display_name: Temporal Attribution Auditor
+  short_description: Check event ordering before accepting attribution claims
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
