@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06A complete
+
+All five W06A mathematical foundation owners are admitted. PR #22 merged at `3b686f315104fca1d405f207b99c61395250f1f5`, exact reviewed tree `07b6b7e1a7567ed4380641e6463cc7cde4aa5ae9`; PR CI 46583713432 and main CI 46583814691 succeeded. See `provenance/reconciliation/W06A_RESULT.json` and the live WORKFRONT. Four exact v1.0 KEEP trees and the restored functional analytic v1.3 tree preserve 31 selected files. All 21 scoped tests passed, with analytic constructions and adverse witnesses recorded separately in `docs/W06A_PROOF_NOTES.md`. Full seed archive access remains an explicit source limitation; all five seed entry hashes match and the exact cumulative source trees are independently bound.
+
+There are 36 reconciled names, 203 pending ordinary/other reviews, and 16 special names. The 255-name denominator and 57-window schedule are unchanged. Native installation and measured model benefit remain separate.
+
+## Next exact run card — W02D.1 (not started)
+
+`W02D_01_PRESERVE_FIRST_REPAIR_CUMULATIVE_RECONCILIATION`
+
+W02D is rank 8: preservation, verification and change impact. Read the exact workfront row, installed-backup/seed/atlas sources and actual current reader/mount where available. Reconcile preserve-first-repair before the remaining ordered owners: assumption-change-impact, reversible-change-checkpoint, acceptance-evidence-trace, artifact-delivery-integrity and cross-artifact-consistency-auditor. The batch must preserve independent verified results and protected resources under changed premises or repair, retain exact artifact/revision bindings, and reject stale derivatives or missing evidence as acceptance. Follow per-owner source identity, applicable authorization and safe validation; split or defer a blocked independent owner explicitly. No W02D execution is implied by this checkpoint.
+
+## Previous checkpoint and planning record (retained for provenance)
+
 ## Current checkpoint — W03B complete
 
 The five W03B owners are admitted. PR #20 merged at `ad52277a1f8f4b0eacc5bbb5482189f4e1f4321a`, exact reviewed tree `a273e2b08c9f46d511b00376f8ca5ffa15874d64`; PR CI 46582054712 and main CI 46582169315 succeeded. See `provenance/reconciliation/W03B_RESULT.json` and the live WORKFRONT. There are 31 reconciled names, 208 ordinary pending reviews and 16 special names; the 255-name denominator and 57-window schedule are unchanged. Native installation and measured model benefit remain separate.

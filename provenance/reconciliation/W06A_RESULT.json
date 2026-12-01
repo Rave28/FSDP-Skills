@@ -1,0 +1,137 @@
+{
+  "batch": "W06A",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+  "scope": "Five mathematical foundation owners admitted; exact reviewed tree on main and complete PR/push regression suite passed. Repository reconciliation only.",
+  "base_before_admission": "0351961d78f6394261d83abca0dc1c487c6ba801",
+  "observed_admission_main": "3b686f315104fca1d405f207b99c61395250f1f5",
+  "observed_admission_tree": "07b6b7e1a7567ed4380641e6463cc7cde4aa5ae9",
+  "owners": [
+    {
+      "name": "algebraic-structure-and-exactness",
+      "version": "1.0",
+      "stage": "W06A.1",
+      "decision": "KEEP",
+      "evidence_ref": "provenance/reconciliation/algebraic-structure-and-exactness.json",
+      "selected_git_tree": "2fcd2fea8dcce629d9ade506e73cea9790102c2b",
+      "selected_files": 5,
+      "merge": "3b686f315104fca1d405f207b99c61395250f1f5",
+      "pr": 22,
+      "pr_ci": 46583713432,
+      "main_ci": 46583814691
+    },
+    {
+      "name": "arithmetic-structure-and-obstructions",
+      "version": "1.0",
+      "stage": "W06A.2",
+      "decision": "KEEP",
+      "evidence_ref": "provenance/reconciliation/arithmetic-structure-and-obstructions.json",
+      "selected_git_tree": "3c31a48da5885080f19bcf1c6db2b2b869d8ef3a",
+      "selected_files": 5,
+      "merge": "3b686f315104fca1d405f207b99c61395250f1f5",
+      "pr": 22,
+      "pr_ci": 46583713432,
+      "main_ci": 46583814691
+    },
+    {
+      "name": "extremal-combinatorial-reasoning",
+      "version": "1.0",
+      "stage": "W06A.3",
+      "decision": "KEEP",
+      "evidence_ref": "provenance/reconciliation/extremal-combinatorial-reasoning.json",
+      "selected_git_tree": "6b6b41f08b369436896b0baf78c23eb94f6fb932",
+      "selected_files": 5,
+      "merge": "3b686f315104fca1d405f207b99c61395250f1f5",
+      "pr": 22,
+      "pr_ci": 46583713432,
+      "main_ci": 46583814691
+    },
+    {
+      "name": "functional-analytic-operator-reasoning",
+      "version": "1.3",
+      "stage": "W06A.4",
+      "decision": "RESTORE",
+      "evidence_ref": "provenance/reconciliation/functional-analytic-operator-reasoning.json",
+      "selected_git_tree": "bdb6e110e25895b2ae492353f2447806e1f16460",
+      "selected_files": 11,
+      "merge": "3b686f315104fca1d405f207b99c61395250f1f5",
+      "pr": 22,
+      "pr_ci": 46583713432,
+      "main_ci": 46583814691
+    },
+    {
+      "name": "model-theoretic-logic-reasoning",
+      "version": "1.0",
+      "stage": "W06A.5",
+      "decision": "KEEP",
+      "evidence_ref": "provenance/reconciliation/model-theoretic-logic-reasoning.json",
+      "selected_git_tree": "6b6acaf0c660c6a50b3f16cb7dfb21dbd0373e8c",
+      "selected_files": 5,
+      "merge": "3b686f315104fca1d405f207b99c61395250f1f5",
+      "pr": 22,
+      "pr_ci": 46583713432,
+      "main_ci": 46583814691
+    }
+  ],
+  "observed_remote": {
+    "pr": 22,
+    "pr_head": "6b24af7ade84fac2d52fc27b838f9c03c1aced22",
+    "pr_ci": 46583713432,
+    "pr_ci_conclusion": "success",
+    "merge": "3b686f315104fca1d405f207b99c61395250f1f5",
+    "main_ci": 46583814691,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "main_tree": "07b6b7e1a7567ed4380641e6463cc7cde4aa5ae9",
+    "all_w06a_steps": "success"
+  },
+  "local_observations": {
+    "historical_trees_read": 12,
+    "origin_rows_read": 24,
+    "selected_files": 31,
+    "exact_packages": 5,
+    "package_validations_passed": 5,
+    "restored_test_methods": 10,
+    "new_test_methods": 11,
+    "total_test_methods": 21,
+    "restored_test_log_sha256": "ee951a3c0135d4ff499dbd9b2fe7096d923cee91ce56051853ea447bc35de7d7",
+    "new_test_log_sha256": "7607ec7203aaceb50d3e040c1ac9d2c74fb5534817f0e389b02aba406d4cb121",
+    "fixture": {
+      "path": "tests/test_w06a_mathematical_foundations.py",
+      "sha256": "cf4f266c62c3737d7980f5f801fb448e7b7e33524ef23dfac0ed6ad4d001d54b",
+      "git_blob": "a118bb4143ec479c22defa55dc9469125af44027"
+    },
+    "proof_notes": {
+      "path": "docs/W06A_PROOF_NOTES.md",
+      "sha256": "ba39354b3f812b8003bfb4973cb626b3adebc2d0373e5145d171be0b87b65230",
+      "git_blob": "fcf78fc2b9fd8e51f411ab80d8d1fc6fa506dd6d"
+    }
+  },
+  "acceptance": {
+    "algebra": "Equivariant splitting obstruction and base-change kernel/image; distinguish ordinary linear splitting.",
+    "arithmetic": "Exact squarefree counts and truncation bounds; norm obstruction versus ideal products.",
+    "extremal": "Sharp antichain complement witnesses and adverse LYM relaxation; intersecting edges.",
+    "functional_analysis": "Preserve observation-conditioned recovery, free-mode nonidentification and restored two-target common reference; new restricted-subspace theorem with analytic proof and exact adverse witness.",
+    "logic": "Arbitrary-rank EF proof and finite independent oracle checks; signature-specific limits."
+  },
+  "limits": [
+    "Full repository seed archive unavailable locally; all five exact selected entry digests match the pinned WORKFRONT seed entries and all selected files are bound to recovered cumulative source packages and verified historical trees. No full seed archive inspection claim.",
+    "No new native installation, protected study execution, global novelty, independent model trials or measured model benefit.",
+    "Individual source records retain the earlier local validation state; this observed remote receipt and WORKFRONT supersede their pending admission labels.",
+    "The restricted-reference development consequence is in proof notes; selected owner bytes are unchanged from the source packages. No new helper capability claim beyond its contract."
+  ],
+  "workfront_after_closure": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 36,
+    "REVIEW_PENDING": 203,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  },
+  "next": {
+    "batch": "W02D",
+    "rank": 8,
+    "first_owner": "preserve-first-repair",
+    "action": "W02D_01_PRESERVE_FIRST_REPAIR_CUMULATIVE_RECONCILIATION",
+    "scope": "Reconcile exact current and historical owner sources; verify selective repair and preservation of independent results, protected resources and artifact revisions. Then follow the six-member schedule. Do not start until requested."
+  }
+}
