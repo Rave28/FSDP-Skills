@@ -1,0 +1,7 @@
+# Stochastic readout transfer guard — XL13
+
+A strong direct finite-horizon comparator was allowed to choose sampling order, acquisition allocation, MAP decoding and a six-observation policy. The transferred hard-fault heuristic was worse in some drift conditions even with correct MAP decoding; this was a scientifically valid negative transfer. After the original grid a single paired-reading repair was tried, but the same-grid repair is development, not fresh confirmation.
+
+In the 1% readout and 2% drift finite model, early termination of the optimized alternating six-reading MAP classifier reduced mean readings from 6 to 4.125141543424 with identical decisions on all 64 words and modeled risk 0.003133755624... . This is a *policy-compilation* success, not proof that a user-controlled model creativity mechanism improves GPT. When q changes to 0, the frozen nominal classifier's risk is higher than the q=0-optimized MAP classifier despite retaining decision equivalence. Distinguish input-distribution robustness of a mapping from accuracy/optimality under shifted assumptions.
+
+Do not mark a capability upgrade from correctness of compiled decisions, number of shorter steps, greater packaging volume, or historical source replay. Keep `CAUSAL_UPLIFT_UNTESTED` without isolated matched model behavior. Prefer one adverse changed-assumption test to another generic Skill checklist. Do not transfer this finite sampling rule to coding agents, self-check loops, publications or safety-critical decisions.
