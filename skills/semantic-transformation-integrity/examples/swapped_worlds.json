@@ -1,0 +1,39 @@
+{
+  "domains": {
+    "x": [
+      0,
+      1
+    ]
+  },
+  "atoms": [
+    "A"
+  ],
+  "source": [
+    {
+      "id": "s1",
+      "atom": "A",
+      "effect": "DUTY",
+      "when": {
+        "x": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:s1"
+    }
+  ],
+  "target": [
+    {
+      "id": "t",
+      "atom": "A",
+      "effect": "DUTY",
+      "when": {
+        "x": [
+          0
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:t"
+    }
+  ]
+}

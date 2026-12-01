@@ -1,0 +1,123 @@
+{
+  "skill": "cross-project-failure-miner",
+  "stage": "W02F.6",
+  "version": "unversioned",
+  "version_basis": "Source has no numeric revision",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "KEEP",
+  "base_main": "9c39de3c6cb5be64ad5bef1493c39871de5df736",
+  "base_tree": "9e6bdf6fec84ac5747a9d7a9d09662bbe184f091",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/cross-project-failure-miner/",
+    "backup_file_map": {
+      "SKILL.md": "fbf7d310f130c8cc165911f4727ec3454d4362e35ea7c8c7d38465f28addd7ba",
+      "agents/openai.yaml": "96da56e9efb80e9c0889819e866b7d4c724cbf2a978e9cf4211870e3dbb48470",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/pattern-cards.md": "31aae752d66a0f2a69debd51506328b1ae7779981e75a41e2e5db69866235ef1",
+      "references/routing-cases.md": "13fa7cc13a826319bc86b643ba1e5becaf35c03e4fe385dbefae0ea76b2f8cab"
+    },
+    "mount_file_map": {
+      "SKILL.md": "fbf7d310f130c8cc165911f4727ec3454d4362e35ea7c8c7d38465f28addd7ba",
+      "agents/openai.yaml": "96da56e9efb80e9c0889819e866b7d4c724cbf2a978e9cf4211870e3dbb48470",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/pattern-cards.md": "31aae752d66a0f2a69debd51506328b1ae7779981e75a41e2e5db69866235ef1",
+      "references/routing-cases.md": "13fa7cc13a826319bc86b643ba1e5becaf35c03e4fe385dbefae0ea76b2f8cab"
+    },
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/cross-project-failure-miner/skill.zip",
+    "cumulative_member_sha256": "5ea702f2b61cf01e2abe15e1cfda5e8c085155411e0d29a70dffeeabe8be89fb",
+    "mount_matches_cumulative": true,
+    "seed_entry_sha256": "fbf7d310f130c8cc165911f4727ec3454d4362e35ea7c8c7d38465f28addd7ba",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned workfront entry digest matches mount",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "crosswalk_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_count": 6,
+    "reader_heading_observed": "unversioned",
+    "reader_mount_divergence": false,
+    "native_dispatcher_version": "UNVERIFIED"
+  },
+  "historical_sources": [
+    {
+      "heading": "Cross-Project Failure Miner",
+      "tree_sha256": "2c95a64d6c13177b5471a7e065ad4102abfd493d07a6aaa19fdb032465d6aa15",
+      "entry_sha256": "fbf7d310f130c8cc165911f4727ec3454d4362e35ea7c8c7d38465f28addd7ba",
+      "file_count": "4",
+      "expected_members": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "c4b5333fa3ed6fa964f7c9135a76c7637d62a9c7ea28de369921eefd1065b684",
+      "tree_root": "cross-project-failure-miner",
+      "exact_original_package": "objects/c4/c4b5333fa3ed6fa964f7c9135a76c7637d62a9c7ea28de369921eefd1065b684.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "fbf7d310f130c8cc165911f4727ec3454d4362e35ea7c8c7d38465f28addd7ba",
+        "agents/openai.yaml": "269f815eee2a4ba664ab3ebc4d3a40887dafa1824de334864f57d024112dfba0",
+        "references/pattern-cards.md": "31aae752d66a0f2a69debd51506328b1ae7779981e75a41e2e5db69866235ef1",
+        "references/routing-cases.md": "13fa7cc13a826319bc86b643ba1e5becaf35c03e4fe385dbefae0ea76b2f8cab"
+      }
+    },
+    {
+      "heading": "Cross-Project Failure Miner",
+      "tree_sha256": "cc5cac3ae05dc0294167420b412873037b701b32113faa9a7e4d08f71d0be795",
+      "entry_sha256": "fbf7d310f130c8cc165911f4727ec3454d4362e35ea7c8c7d38465f28addd7ba",
+      "file_count": "5",
+      "expected_members": "5",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "5ea702f2b61cf01e2abe15e1cfda5e8c085155411e0d29a70dffeeabe8be89fb",
+      "tree_root": "cross-project-failure-miner",
+      "exact_original_package": "objects/5e/5ea702f2b61cf01e2abe15e1cfda5e8c085155411e0d29a70dffeeabe8be89fb.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "fbf7d310f130c8cc165911f4727ec3454d4362e35ea7c8c7d38465f28addd7ba",
+        "agents/openai.yaml": "96da56e9efb80e9c0889819e866b7d4c724cbf2a978e9cf4211870e3dbb48470",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/pattern-cards.md": "31aae752d66a0f2a69debd51506328b1ae7779981e75a41e2e5db69866235ef1",
+        "references/routing-cases.md": "13fa7cc13a826319bc86b643ba1e5becaf35c03e4fe385dbefae0ea76b2f8cab"
+      }
+    }
+  ],
+  "selected_file_map": {
+    "SKILL.md": "fbf7d310f130c8cc165911f4727ec3454d4362e35ea7c8c7d38465f28addd7ba",
+    "agents/openai.yaml": "96da56e9efb80e9c0889819e866b7d4c724cbf2a978e9cf4211870e3dbb48470",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/pattern-cards.md": "31aae752d66a0f2a69debd51506328b1ae7779981e75a41e2e5db69866235ef1",
+    "references/routing-cases.md": "13fa7cc13a826319bc86b643ba1e5becaf35c03e4fe385dbefae0ea76b2f8cab"
+  },
+  "selected_git_tree": "3068f0d1dc206cd62d69e87a3f0761e734c2fb1d",
+  "package_sha256": "5ea702f2b61cf01e2abe15e1cfda5e8c085155411e0d29a70dffeeabe8be89fb",
+  "delta_paths": [],
+  "restored_exact_references": {},
+  "delta": "KEEP exact unversioned current/cumulative owner; preserve episode independence, evidence grades, mechanism transfer and countercase.",
+  "tests": {
+    "existing_composition_methods": 38,
+    "existing_semantic_methods": 21,
+    "new_composition_methods": 12,
+    "total_methods": 71,
+    "finite_instances": 4607,
+    "fixture": "tests/test_w02f_semantic_composition.py",
+    "fixture_sha256": "bfe08cb9a564389a36864d0142c142040125f9e4d181689a651223897eb9cf49",
+    "notes_sha256": "a3706bedf32f7190e741420536e8410b7da1cf68c4d254a4187b703b3f607c03",
+    "logs_sha256": {
+      "USING_AGENT_TESTS.txt": "7aa8f7a7349a4cd08fc476ed0517f16491d3e271a7b5a979e5de66c114d253e3",
+      "RED.txt": "2c0143acfdae86c901162572d0b86fc45c69c7fa51b82c108c7041ad0f10debc",
+      "PACKAGE_VALIDATION.txt": "dac8e46a7894dd25ea6c5b80f9817a72c3774e1573e8a980a0081ebea92a8af6",
+      "SEMANTIC_TESTS.txt": "53fff5bc27612a1a15a6487909605e484822b7d9580cd670b8cf9c93b01d1dd7",
+      "GREEN.txt": "fe64cd919525e4d0c87928f8a6fbb0c895983835afbee1df8edc45ad3d3ab1b9"
+    },
+    "scope": "Batch counts not per-owner. Actual selected utilities and finite synthetic direct-decoder checks, no live Skill/model evaluation. Seven package validations and exact ZIP member closure."
+  },
+  "rollback": {
+    "cumulative_package_sha256": "5ea702f2b61cf01e2abe15e1cfda5e8c085155411e0d29a70dffeeabe8be89fb",
+    "baseline_entry_sha256": "fbf7d310f130c8cc165911f4727ec3454d4362e35ea7c8c7d38465f28addd7ba",
+    "repo": "ordinary scoped revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED"
+}

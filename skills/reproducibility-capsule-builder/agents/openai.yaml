@@ -1,0 +1,9 @@
+interface:
+  display_name: Reproducibility Capsule Builder
+  short_description: Preserve exact inputs and steps needed to rerun a result.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  allow_implicit_invocation: true

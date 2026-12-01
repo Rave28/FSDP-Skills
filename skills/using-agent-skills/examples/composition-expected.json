@@ -1,0 +1,106 @@
+{
+  "authority": "NOT_GRANTED",
+  "common_next": {
+    "reads_next": [
+      "skill@1#1111111111111111111111111111111111111111111111111111111111111111"
+    ],
+    "ready_reuse": [
+      "new-context",
+      "new-proof"
+    ],
+    "run_candidates": []
+  },
+  "compatible_subsets": 6,
+  "execution": "NOT_RUN",
+  "frontier": [
+    {
+      "covered_targets": [
+        "context",
+        "proof",
+        "summary"
+      ],
+      "offers": [
+        "new-context",
+        "new-proof",
+        "write-summary"
+      ],
+      "pending_reads": [
+        "skill@1#1111111111111111111111111111111111111111111111111111111111111111"
+      ],
+      "planned_operations": [
+        "write-summary"
+      ],
+      "provider_by_need": {
+        "context": "new-context",
+        "proof": "new-proof",
+        "summary": "write-summary"
+      },
+      "reads_next": [
+        "skill@1#1111111111111111111111111111111111111111111111111111111111111111"
+      ],
+      "ready_reuse": [
+        "new-context",
+        "new-proof"
+      ],
+      "run_candidates": [],
+      "shared": {
+        "snapshot": "r2"
+      },
+      "uncovered_targets": []
+    }
+  ],
+  "individually_coverable_but_not_joint": false,
+  "individually_coverable_targets": [
+    "context",
+    "proof",
+    "summary"
+  ],
+  "offer_reviews": {
+    "new-context": {
+      "basis_sha256": "029be962c6486ac0655f4bf5f5cdb39e5f59dd5cb4f6ddef6fcf71ed414d55ca",
+      "eligible": true,
+      "missing_reads": [],
+      "missing_resources": [],
+      "pending_reads": [],
+      "reasons": []
+    },
+    "new-proof": {
+      "basis_sha256": "f1e4a3d29bd909b3b69a6572f3821f319ad8b74c2289ddf70076a85077291110",
+      "eligible": true,
+      "missing_reads": [],
+      "missing_resources": [],
+      "pending_reads": [],
+      "reasons": []
+    },
+    "old-context": {
+      "basis_sha256": "e0e9e27546e0ab279f040004c7fa0d6e0f0fc9004cbb15c3bb1ba50f55b71227",
+      "eligible": true,
+      "missing_reads": [],
+      "missing_resources": [],
+      "pending_reads": [],
+      "reasons": []
+    },
+    "write-summary": {
+      "basis_sha256": "6fffe3607f36d47e139608d7b55576798289f085215559ee1da9ed26db7b3682",
+      "eligible": true,
+      "missing_reads": [],
+      "missing_resources": [],
+      "pending_reads": [
+        "skill@1#1111111111111111111111111111111111111111111111111111111111111111"
+      ],
+      "reasons": []
+    }
+  },
+  "plan_sha256": "b061249b014d9c9401deb94e9fe20fdfd2324b50cd29d2f0073b3daa3b7edd29",
+  "schema_version": 1,
+  "scope": {
+    "branch": "b",
+    "goal_revision": "g",
+    "input_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "project": "p"
+  },
+  "scope_limit": "Finite reviewed offers and supplied admission/availability only. Coverage is planned, not fulfilled. No native routing, semantic equivalence, complete menu, permission, joint scheduling or actual effect established.",
+  "status": "FULL_MENU",
+  "subsets_examined": 16,
+  "unused_observations": []
+}

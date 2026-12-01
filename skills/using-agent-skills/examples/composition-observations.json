@@ -1,0 +1,30 @@
+{
+  "capabilities": {
+    "skill@1#1111111111111111111111111111111111111111111111111111111111111111": {
+      "ref": "controlled capability observation",
+      "status": "AVAILABLE"
+    }
+  },
+  "offers": {
+    "new-context": {
+      "basis_sha256": "029be962c6486ac0655f4bf5f5cdb39e5f59dd5cb4f6ddef6fcf71ed414d55ca",
+      "ref": "controlled owner result",
+      "status": "REUSE_CHECKED"
+    },
+    "new-proof": {
+      "basis_sha256": "f1e4a3d29bd909b3b69a6572f3821f319ad8b74c2289ddf70076a85077291110",
+      "ref": "controlled owner result",
+      "status": "REUSE_CHECKED"
+    },
+    "old-context": {
+      "basis_sha256": "e0e9e27546e0ab279f040004c7fa0d6e0f0fc9004cbb15c3bb1ba50f55b71227",
+      "ref": "controlled owner result",
+      "status": "REUSE_CHECKED"
+    },
+    "write-summary": {
+      "basis_sha256": "6fffe3607f36d47e139608d7b55576798289f085215559ee1da9ed26db7b3682",
+      "ref": "controlled owner result",
+      "status": "LOCAL_CANDIDATE"
+    }
+  }
+}

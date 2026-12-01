@@ -1,0 +1,9 @@
+interface:
+  display_name: Cross-Project Failure Miner
+  short_description: Find reusable failure mechanisms from distinct past episodes.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  allow_implicit_invocation: true

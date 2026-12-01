@@ -1,0 +1,181 @@
+{
+  "skill": "adaptive-semantic-compiler",
+  "stage": "W02F.3",
+  "version": "1.1",
+  "version_basis": "Local candidate revision of current unnumbered body",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "RESTORE_ENHANCE",
+  "base_main": "9c39de3c6cb5be64ad5bef1493c39871de5df736",
+  "base_tree": "9e6bdf6fec84ac5747a9d7a9d09662bbe184f091",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/adaptive-semantic-compiler/",
+    "backup_file_map": {
+      "SKILL.md": "0ed20eb9da3baf4262129cd6f4376389f0fe6d097874b39ab8bf6396c48ef4fe",
+      "agents/openai.yaml": "5236fd647fbb0607ce9e3ffd49e943aadba9e4b0bfb895758670e83e4fe4e0e9",
+      "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+      "references/encoding-patterns.md": "d53cbe01fd1048c90b43cb54861879e46433a640dcf95fb4a687b61ca91a6217",
+      "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
+    },
+    "mount_file_map": {
+      "SKILL.md": "95a74f199af737574d52e4517894e69e65140f86790ac531bcd10998eea09f2a",
+      "agents/openai.yaml": "42a188ca28e69535660cd8af53b3ab301b30e76c17dd48d8c82737422fb85138",
+      "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+      "references/semantic-encoding-contract.md": "f83c2c3c6d7ce38d55a69c9d7841692758a7e04bf1e077e6f92036de2694ed08"
+    },
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/adaptive-semantic-compiler/skill.zip",
+    "cumulative_member_sha256": "fc750ac846bca782b2f4f70cc1289bfaa87a52419eb9563aed022930f29fdcca",
+    "mount_matches_cumulative": true,
+    "seed_entry_sha256": "95a74f199af737574d52e4517894e69e65140f86790ac531bcd10998eea09f2a",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned workfront entry digest matches mount",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "crosswalk_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_count": 7,
+    "reader_heading_observed": "v1.0",
+    "reader_mount_divergence": true,
+    "native_dispatcher_version": "UNVERIFIED"
+  },
+  "historical_sources": [
+    {
+      "heading": "Adaptive Semantic Compiler",
+      "tree_sha256": "4cb331a648a62572b9c805a23b32951515bbbf05ad3f095d1e6f4de1cc245671",
+      "entry_sha256": "95a74f199af737574d52e4517894e69e65140f86790ac531bcd10998eea09f2a",
+      "file_count": "4",
+      "expected_members": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "fc750ac846bca782b2f4f70cc1289bfaa87a52419eb9563aed022930f29fdcca",
+      "tree_root": "adaptive-semantic-compiler",
+      "exact_original_package": "objects/fc/fc750ac846bca782b2f4f70cc1289bfaa87a52419eb9563aed022930f29fdcca.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "95a74f199af737574d52e4517894e69e65140f86790ac531bcd10998eea09f2a",
+        "agents/openai.yaml": "42a188ca28e69535660cd8af53b3ab301b30e76c17dd48d8c82737422fb85138",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "references/semantic-encoding-contract.md": "f83c2c3c6d7ce38d55a69c9d7841692758a7e04bf1e077e6f92036de2694ed08"
+      }
+    },
+    {
+      "heading": "Adaptive Semantic Compiler",
+      "tree_sha256": "62d8b2f5dcaaba4bde0b9fa95c7dcf7aa8fc19c4b8e45e10305a705e146eafdf",
+      "entry_sha256": "95a74f199af737574d52e4517894e69e65140f86790ac531bcd10998eea09f2a",
+      "file_count": "3",
+      "expected_members": "3",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "4e64162898722065864f92a9adc89a4cd62bbd9fd7a8fc372970ac3e9abaf605",
+      "tree_root": "adaptive-semantic-compiler",
+      "exact_original_package": "objects/4e/4e64162898722065864f92a9adc89a4cd62bbd9fd7a8fc372970ac3e9abaf605.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "95a74f199af737574d52e4517894e69e65140f86790ac531bcd10998eea09f2a",
+        "agents/openai.yaml": "b979b66b57379fb62f18d13443b01d7ef3d1316ae5378e18b650137409930583",
+        "references/semantic-encoding-contract.md": "f83c2c3c6d7ce38d55a69c9d7841692758a7e04bf1e077e6f92036de2694ed08"
+      }
+    },
+    {
+      "heading": "Adaptive Semantic Compiler \u2014 v1.0",
+      "tree_sha256": "7f770adef2ca12124ff3bd3a3a9b2a21209d3f166844bf131f2c33e71e4aaa7a",
+      "entry_sha256": "0ed20eb9da3baf4262129cd6f4376389f0fe6d097874b39ab8bf6396c48ef4fe",
+      "file_count": "5",
+      "expected_members": "5",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "fa16f615cbf40d1faa5ec377c0a674b57cdd9f031d015c46edb1d565baea095a",
+      "tree_root": "FSDP_GP_V7_W5A_CANDIDATE_DEPLOYMENT_20261124/mounted-variants/adaptive-semantic-compiler",
+      "exact_original_package": "",
+      "containing_archive_verified": false,
+      "file_sha256": {
+        "SKILL.md": "0ed20eb9da3baf4262129cd6f4376389f0fe6d097874b39ab8bf6396c48ef4fe",
+        "agents/openai.yaml": "5236fd647fbb0607ce9e3ffd49e943aadba9e4b0bfb895758670e83e4fe4e0e9",
+        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "references/encoding-patterns.md": "d53cbe01fd1048c90b43cb54861879e46433a640dcf95fb4a687b61ca91a6217",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
+      }
+    },
+    {
+      "heading": "Adaptive Semantic Compiler \u2014 v1.0",
+      "tree_sha256": "d9e65945ca77a6da28e470f6912d988f21c8e995a9f52c0cc50bd687582de051",
+      "entry_sha256": "0ed20eb9da3baf4262129cd6f4376389f0fe6d097874b39ab8bf6396c48ef4fe",
+      "file_count": "4",
+      "expected_members": "4",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "archive_sha256": "91847e4540b75c6d172f9e81e0b4312e389b44210b1fc13718345b185b871e11",
+      "tree_root": "adaptive-semantic-compiler",
+      "exact_original_package": "objects/91/91847e4540b75c6d172f9e81e0b4312e389b44210b1fc13718345b185b871e11.zip",
+      "containing_archive_verified": true,
+      "file_sha256": {
+        "SKILL.md": "0ed20eb9da3baf4262129cd6f4376389f0fe6d097874b39ab8bf6396c48ef4fe",
+        "agents/openai.yaml": "ff15a58d0c0a7116c9da8d2753e700e0675e358da6398d349f612c4e4507223e",
+        "references/encoding-patterns.md": "d53cbe01fd1048c90b43cb54861879e46433a640dcf95fb4a687b61ca91a6217",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
+      }
+    }
+  ],
+  "selected_file_map": {
+    "SKILL.md": "ccc8ad615b23fb288adba9e3aa244eea2dd58c1dfe05bf453b258b5463e9c393",
+    "agents/openai.yaml": "42a188ca28e69535660cd8af53b3ab301b30e76c17dd48d8c82737422fb85138",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "references/encoding-patterns.md": "d53cbe01fd1048c90b43cb54861879e46433a640dcf95fb4a687b61ca91a6217",
+    "references/semantic-encoding-contract.md": "f83c2c3c6d7ce38d55a69c9d7841692758a7e04bf1e077e6f92036de2694ed08",
+    "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+    "references/shared-semantic-supplement.md": "f14b95ac777f881924ad79a26282c01301c37d1fe4a5e32d6a5a44219436cd01"
+  },
+  "selected_git_tree": "70f6b92f739881ce558205132b69ffebbd7c3085",
+  "package_sha256": "b3f396ba5f3f09a720d08a9430c61f4414d03cf99aa5ac6ff15fabeae9d27c30",
+  "delta_paths": [
+    "SKILL.md",
+    "references/encoding-patterns.md",
+    "references/semantic-interoperability.md",
+    "references/shared-semantic-supplement.md"
+  ],
+  "restored_exact_references": {
+    "references/encoding-patterns.md": {
+      "sha256": "d53cbe01fd1048c90b43cb54861879e46433a640dcf95fb4a687b61ca91a6217",
+      "backup_member": "skills/adaptive-semantic-compiler/references/encoding-patterns.md",
+      "indexed_tree_sha256s": [
+        "7f770adef2ca12124ff3bd3a3a9b2a21209d3f166844bf131f2c33e71e4aaa7a",
+        "d9e65945ca77a6da28e470f6912d988f21c8e995a9f52c0cc50bd687582de051"
+      ]
+    },
+    "references/semantic-interoperability.md": {
+      "sha256": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+      "backup_member": "skills/adaptive-semantic-compiler/references/semantic-interoperability.md",
+      "indexed_tree_sha256s": [
+        "7f770adef2ca12124ff3bd3a3a9b2a21209d3f166844bf131f2c33e71e4aaa7a",
+        "d9e65945ca77a6da28e470f6912d988f21c8e995a9f52c0cc50bd687582de051"
+      ]
+    }
+  },
+  "delta": "Retain current unnumbered owner and metadata, recover exact v1.0 encoding-patterns and semantic-interoperability resources; add optional common semantic supplement theorem and contrast. No existing helper change, protected answer encoding, forced transfer or receiver performance claim.",
+  "tests": {
+    "existing_composition_methods": 38,
+    "existing_semantic_methods": 21,
+    "new_composition_methods": 12,
+    "total_methods": 71,
+    "finite_instances": 4607,
+    "fixture": "tests/test_w02f_semantic_composition.py",
+    "fixture_sha256": "bfe08cb9a564389a36864d0142c142040125f9e4d181689a651223897eb9cf49",
+    "notes_sha256": "a3706bedf32f7190e741420536e8410b7da1cf68c4d254a4187b703b3f607c03",
+    "logs_sha256": {
+      "USING_AGENT_TESTS.txt": "7aa8f7a7349a4cd08fc476ed0517f16491d3e271a7b5a979e5de66c114d253e3",
+      "RED.txt": "2c0143acfdae86c901162572d0b86fc45c69c7fa51b82c108c7041ad0f10debc",
+      "PACKAGE_VALIDATION.txt": "dac8e46a7894dd25ea6c5b80f9817a72c3774e1573e8a980a0081ebea92a8af6",
+      "SEMANTIC_TESTS.txt": "53fff5bc27612a1a15a6487909605e484822b7d9580cd670b8cf9c93b01d1dd7",
+      "GREEN.txt": "fe64cd919525e4d0c87928f8a6fbb0c895983835afbee1df8edc45ad3d3ab1b9"
+    },
+    "scope": "Batch counts not per-owner. Actual selected utilities and finite synthetic direct-decoder checks, no live Skill/model evaluation. Seven package validations and exact ZIP member closure."
+  },
+  "rollback": {
+    "cumulative_package_sha256": "fc750ac846bca782b2f4f70cc1289bfaa87a52419eb9563aed022930f29fdcca",
+    "baseline_entry_sha256": "95a74f199af737574d52e4517894e69e65140f86790ac531bcd10998eea09f2a",
+    "repo": "ordinary scoped revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED"
+}

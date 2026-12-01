@@ -1,0 +1,78 @@
+{
+  "domains": {
+    "case": [
+      1
+    ],
+    "reading": [
+      "A",
+      "B"
+    ]
+  },
+  "atoms": [
+    "public_substitute"
+  ],
+  "source": [
+    {
+      "id": "R1",
+      "atom": "public_substitute",
+      "effect": "DUTY",
+      "when": {
+        "reading": [
+          "A"
+        ],
+        "case": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:R1"
+    },
+    {
+      "id": "R2",
+      "atom": "public_substitute",
+      "effect": "EXEMPT",
+      "when": {
+        "reading": [
+          "B"
+        ],
+        "case": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:R2"
+    }
+  ],
+  "target": [
+    {
+      "id": "R1",
+      "atom": "public_substitute",
+      "effect": "DUTY",
+      "when": {
+        "reading": [
+          "A"
+        ],
+        "case": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:R1"
+    },
+    {
+      "id": "R2",
+      "atom": "public_substitute",
+      "effect": "EXEMPT",
+      "when": {
+        "reading": [
+          "B"
+        ],
+        "case": [
+          1
+        ]
+      },
+      "overrides": [],
+      "anchor": "synthetic:R2"
+    }
+  ]
+}
