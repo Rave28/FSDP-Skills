@@ -508,6 +508,27 @@
     },
     {
       "files": {
+        "SKILL.md": "81d1d291ba2d9488496bc3ab3039e5dd06272b0302932de861fbaaacacf83107",
+        "agents/openai.yaml": "b933802e1a617c3d8eb060465e6a109a00b2b78d931b87fbffe7b2961b0de648",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/adversarial-gates.md": "2c8004f32c8c74eed636f8bc0841819763cb6e5796d39354104a063be1cacfad",
+        "references/cumulative-discovery.md": "de22deaaa8f6b10ffe9e0eb2e29c79244844bccdd5373e7c7497f1bbb5e28abc",
+        "references/cumulative-frontier-w4b.md": "eb196cf17436b52b330f8dbe3b146df99330713b8bdc8a0563994366545c9586",
+        "references/inquiry-state.md": "1d9d059818ef4e5036f45e7b14f9d83ac28968c80fc995d2951e3c4d51f01385",
+        "references/invention-operators.md": "7b17d25cc2495ff408a36eb1ebf3dfbacbc6edcba7477556e1138a543051be39",
+        "references/obstruction-to-adaptive-protocol.md": "d9d50d5edeb8e98fb168fe962e48b30264ab8a57b84b9f4692759071db225bf4",
+        "references/research-trajectory-gdci.md": "f527d150c49e3dba9abe1f1dd4f4c3b5362aaa7f4d8171254d3f804fa503311a",
+        "references/usage-examples.md": "72c37ba39ecdc832ce537e8c5869c8bda7db3ea514833a0060b47013bd74f442"
+      },
+      "last_change_note": "Reconcile eight indexed historical trees with all ten historical paths preserved; add optional obstruction-to-adaptive-protocol construction, proof of three-step minimality, sharp final-readout noise boundary and quantization no-go. 11 new cross-owner tests; 110 batch tests. No model-benefit claim.",
+      "name": "recursive-scientific-inquiry",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/recursive-scientific-inquiry.json",
+      "status": "ADMITTED",
+      "version": "1.6"
+    },
+    {
+      "files": {
         "SKILL.md": "a2fc03cd39c46eab5cec21e832f244a724b361a4fc96f239d70c310353f35c05",
         "agents/openai.yaml": "64d83b5650e1a4dd9d4a655f5653efaad2fbd4a1f5c723028a1d7f5bc2ec8ae9",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
