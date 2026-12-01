@@ -1,0 +1,244 @@
+{
+  "skill": "source-driven-development",
+  "stage": "W04A.1",
+  "version": "1.4",
+  "version_basis": "selected exact source heading v1.4-local candidate",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "KEEP_NEWER",
+  "base_main": "fb8ba5e7fce087421d52e58ceb2845011280d76e",
+  "base_tree": "93cdc2e3cea7a2f686b765fe9cf18083a3629a64",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/source-driven-development/",
+    "backup_file_map": {
+      "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "SKILL.md": "ae0ef710058277f3ca90ddbdcfa116fe1333eaa0c052040de8ad792248bed8f3",
+      "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
+      "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+      "references/version-contract-binding-w4g.md": "7e0c0f214c14b1470b76a061a36febd18f7ed8c4c859a6bf5e482ae2905ceddc"
+    },
+    "mount_file_map": {
+      "SKILL.md": "5117bd45595957ec9cb9139bd73bf29632f2132f34b2978dedf02a085f16c453",
+      "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
+      "tests/test_coupled_patch.py": "56a850858775f84b6300b66436749490ec4c7aa7d95cd4a4ad682298167b35c6",
+      "tests/test_migration_compat.py": "2893b9b555c4d0de014af54b0e51494a9da751c41ef895e649cdaea8a69b43a6",
+      "tests/test_runtime_paths.py": "04037752412d1f9734c29db6f9b3115084f32af6c1618a64b92b4a7be6a4d1ff",
+      "examples/coupled-team-swap.json": "f1252797eb7ed71e7c9549a616dee9277806c077ce6d219f813ba39f54b52090",
+      "examples/stock-path-contract.json": "43267ba6eeb828a56132db213f7482d43302b1d371cc95ed0ae263999e7f0f7d",
+      "examples/mixed-version-record.json": "9b529795c148421a73cc27db25a5acfe7aaad0596f08ef50f8beb630de0a1bda",
+      "examples/stock-path-observations.json": "589997b1474601908e88487909e02b057fb7df083cd2d44366116e418f9e5de7",
+      "references/version-contract-binding-w4g.md": "7e0c0f214c14b1470b76a061a36febd18f7ed8c4c859a6bf5e482ae2905ceddc",
+      "references/mixed-version-migration.md": "0b2136292e92eb5ccbe5ba8d17eeaf3213eac8e4183eb6a447ff3cc75401bb09",
+      "references/coupled-atomic-patches.md": "6f976204592454b8aa16626507fc5986536e47f759c4935cb46b95614cd91d2b",
+      "references/runtime-path-binding.md": "df2e79d8e680f82a92977008b44557856c71bde64dbe6c0dfefc37fa1cc0875d",
+      "scripts/coupled_patch.py": "5c973d3b54da7b0762984eeb6c86ceeea1d10006ada7a1ec572208eca03f5a3e",
+      "scripts/migration_compat.py": "32158e51a258ae5aebff8ef0751a99c45d17b3f005a22541a32facd14f5ffb59",
+      "scripts/runtime_paths.py": "73cc813449bfdc3e191104aac9d2433efb15dd78650ea68a952d90cb22f811a0",
+      "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+    },
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/source-driven-development/skill.zip",
+    "cumulative_member_sha256": "c387d32e2d225a7afa2a7720fbb63f953d28c9c2c94143e8323e4b77cae4748a",
+    "mount_matches_cumulative": true,
+    "seed_entry_sha256": "5117bd45595957ec9cb9139bd73bf29632f2132f34b2978dedf02a085f16c453",
+    "seed_archive_status": "NOT_AVAILABLE; pinned entry digest matches mount",
+    "reader_heading_observed": "v1.1 candidate (2026-11-24)",
+    "reader_mount_divergence": true,
+    "native_dispatcher_version": "UNVERIFIED",
+    "origin_count": 17,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "historical_sources": [
+    {
+      "heading": "Source-Driven Development",
+      "tree_sha256": "4ecbf3f15a6ec5b1ead4a411bf0d7091a72764ce58ebf70118eaab69a3df93c6",
+      "entry_sha256": "40f1be9c968f5dbaf38411ec0e7a392835cd9d62c7036762145c3f249937dec0",
+      "file_count": "4",
+      "archive_sha256": "aff8ab28aa39e237df7275b6a9d4c27441efcbf1d0b3649a38082f784d3024de",
+      "tree_root": "FSDP_GP_V7_W4G_ENGINEERING_WRITING_EVOLUTION_20261124/originals/source-driven-development",
+      "file_sha256": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "40f1be9c968f5dbaf38411ec0e7a392835cd9d62c7036762145c3f249937dec0",
+        "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+      },
+      "containing_archive_identity_and_owner_members_verified": false,
+      "alternate_exact_owner_package": {
+        "sha256": "ca926061f780ab52df6c40ac2f8f56d92c661df8158df78c32ca29c555f83c1a",
+        "vault_member": "objects/ca/ca926061f780ab52df6c40ac2f8f56d92c661df8158df78c32ca29c555f83c1a.zip",
+        "tree_root": "source-driven-development",
+        "exact_tree_match": true,
+        "note": "Equivalent owner package; not original containing archive identity"
+      }
+    },
+    {
+      "heading": "Source-Driven Development",
+      "tree_sha256": "a4d94004ff48ce644d59a194e6e9716e24df889b477eb0902442dffff9f7d974",
+      "entry_sha256": "61cac78dd668c59fe9728a5a62b2f3d27d35023b4d8e919e6898e5efd28bf3c8",
+      "file_count": "4",
+      "archive_sha256": "bae04934fd3964ce8d0e64b6b262063bdfda32bf1300cd4599f538f8ff2c3588",
+      "tree_root": "source-driven-development",
+      "file_sha256": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "61cac78dd668c59fe9728a5a62b2f3d27d35023b4d8e919e6898e5efd28bf3c8",
+        "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+      },
+      "containing_archive_identity_and_owner_members_verified": true,
+      "alternate_exact_owner_package": null
+    },
+    {
+      "heading": "Source-Driven Development — v1.1 candidate (2026-11-24)",
+      "tree_sha256": "7c287cd9dee25ed0a0815084f76102a9fa8d4cb68c11312843e19d48589020e7",
+      "entry_sha256": "ae0ef710058277f3ca90ddbdcfa116fe1333eaa0c052040de8ad792248bed8f3",
+      "file_count": "5",
+      "archive_sha256": "70cc8a21e328d50e5b759cad9dc2c85f09c749f79e2523e5f74a8b55bb95442e",
+      "tree_root": "source-driven-development",
+      "file_sha256": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "ae0ef710058277f3ca90ddbdcfa116fe1333eaa0c052040de8ad792248bed8f3",
+        "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "references/version-contract-binding-w4g.md": "7e0c0f214c14b1470b76a061a36febd18f7ed8c4c859a6bf5e482ae2905ceddc"
+      },
+      "containing_archive_identity_and_owner_members_verified": true,
+      "alternate_exact_owner_package": null
+    },
+    {
+      "heading": "Source-Driven Development — v1.2 candidate (correlated runtime paths)",
+      "tree_sha256": "3464990741cb96ba6adeae464c421bffe6465f6e530065d4466617d63242d366",
+      "entry_sha256": "e374df8ad042781b2f0872a26f11f09ca4035310bf4940e6b53678f02383685b",
+      "file_count": "10",
+      "archive_sha256": "0c3d1188cb59268a9ec4c3ce8241ec6ab2e13b6c8bb4cdfed2b7105872134b0f",
+      "tree_root": "source-driven-development",
+      "file_sha256": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "e374df8ad042781b2f0872a26f11f09ca4035310bf4940e6b53678f02383685b",
+        "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/stock-path-contract.json": "43267ba6eeb828a56132db213f7482d43302b1d371cc95ed0ae263999e7f0f7d",
+        "examples/stock-path-observations.json": "589997b1474601908e88487909e02b057fb7df083cd2d44366116e418f9e5de7",
+        "references/runtime-path-binding.md": "df2e79d8e680f82a92977008b44557856c71bde64dbe6c0dfefc37fa1cc0875d",
+        "references/version-contract-binding-w4g.md": "7e0c0f214c14b1470b76a061a36febd18f7ed8c4c859a6bf5e482ae2905ceddc",
+        "scripts/runtime_paths.py": "73cc813449bfdc3e191104aac9d2433efb15dd78650ea68a952d90cb22f811a0",
+        "tests/test_runtime_paths.py": "04037752412d1f9734c29db6f9b3115084f32af6c1618a64b92b4a7be6a4d1ff"
+      },
+      "containing_archive_identity_and_owner_members_verified": true,
+      "alternate_exact_owner_package": null
+    },
+    {
+      "heading": "Source-Driven Development — v1.3-local candidate (mixed-version record compatibility)",
+      "tree_sha256": "c40b5e2d1f33d5ee09f3e338388019613f9427423b3e3c31d39c5b5f345eac9c",
+      "entry_sha256": "2a283b2ed129c7776ce446e21b0c10ebfff861b0ec3ad648109acb7bedae3241",
+      "file_count": "14",
+      "archive_sha256": "d88890f497c629224855aea83dbde9ed6489dea9b7b1a58c8b84cf4a7d37961d",
+      "tree_root": "source-driven-development",
+      "file_sha256": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "2a283b2ed129c7776ce446e21b0c10ebfff861b0ec3ad648109acb7bedae3241",
+        "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/mixed-version-record.json": "9b529795c148421a73cc27db25a5acfe7aaad0596f08ef50f8beb630de0a1bda",
+        "examples/stock-path-contract.json": "43267ba6eeb828a56132db213f7482d43302b1d371cc95ed0ae263999e7f0f7d",
+        "examples/stock-path-observations.json": "589997b1474601908e88487909e02b057fb7df083cd2d44366116e418f9e5de7",
+        "references/mixed-version-migration.md": "0b2136292e92eb5ccbe5ba8d17eeaf3213eac8e4183eb6a447ff3cc75401bb09",
+        "references/runtime-path-binding.md": "df2e79d8e680f82a92977008b44557856c71bde64dbe6c0dfefc37fa1cc0875d",
+        "references/version-contract-binding-w4g.md": "7e0c0f214c14b1470b76a061a36febd18f7ed8c4c859a6bf5e482ae2905ceddc",
+        "scripts/migration_compat.py": "32158e51a258ae5aebff8ef0751a99c45d17b3f005a22541a32facd14f5ffb59",
+        "scripts/runtime_paths.py": "73cc813449bfdc3e191104aac9d2433efb15dd78650ea68a952d90cb22f811a0",
+        "tests/test_migration_compat.py": "2893b9b555c4d0de014af54b0e51494a9da751c41ef895e649cdaea8a69b43a6",
+        "tests/test_runtime_paths.py": "04037752412d1f9734c29db6f9b3115084f32af6c1618a64b92b4a7be6a4d1ff"
+      },
+      "containing_archive_identity_and_owner_members_verified": true,
+      "alternate_exact_owner_package": null
+    },
+    {
+      "heading": "Source-Driven Development — v1.4-local candidate (coupled atomic compatibility)",
+      "tree_sha256": "c85fab0f4621da333778ae7ded99f9bc4a02abf18c819a0c5252c34331f953d3",
+      "entry_sha256": "5117bd45595957ec9cb9139bd73bf29632f2132f34b2978dedf02a085f16c453",
+      "file_count": "18",
+      "archive_sha256": "bdc30d63559fd463cd54674ce7895bd62b113d3a4091b662f81b9eba24bd157e",
+      "tree_root": "source-driven-development",
+      "file_sha256": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "5117bd45595957ec9cb9139bd73bf29632f2132f34b2978dedf02a085f16c453",
+        "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/coupled-team-swap.json": "f1252797eb7ed71e7c9549a616dee9277806c077ce6d219f813ba39f54b52090",
+        "examples/mixed-version-record.json": "9b529795c148421a73cc27db25a5acfe7aaad0596f08ef50f8beb630de0a1bda",
+        "examples/stock-path-contract.json": "43267ba6eeb828a56132db213f7482d43302b1d371cc95ed0ae263999e7f0f7d",
+        "examples/stock-path-observations.json": "589997b1474601908e88487909e02b057fb7df083cd2d44366116e418f9e5de7",
+        "references/coupled-atomic-patches.md": "6f976204592454b8aa16626507fc5986536e47f759c4935cb46b95614cd91d2b",
+        "references/mixed-version-migration.md": "0b2136292e92eb5ccbe5ba8d17eeaf3213eac8e4183eb6a447ff3cc75401bb09",
+        "references/runtime-path-binding.md": "df2e79d8e680f82a92977008b44557856c71bde64dbe6c0dfefc37fa1cc0875d",
+        "references/version-contract-binding-w4g.md": "7e0c0f214c14b1470b76a061a36febd18f7ed8c4c859a6bf5e482ae2905ceddc",
+        "scripts/coupled_patch.py": "5c973d3b54da7b0762984eeb6c86ceeea1d10006ada7a1ec572208eca03f5a3e",
+        "scripts/migration_compat.py": "32158e51a258ae5aebff8ef0751a99c45d17b3f005a22541a32facd14f5ffb59",
+        "scripts/runtime_paths.py": "73cc813449bfdc3e191104aac9d2433efb15dd78650ea68a952d90cb22f811a0",
+        "tests/test_coupled_patch.py": "56a850858775f84b6300b66436749490ec4c7aa7d95cd4a4ad682298167b35c6",
+        "tests/test_migration_compat.py": "2893b9b555c4d0de014af54b0e51494a9da751c41ef895e649cdaea8a69b43a6",
+        "tests/test_runtime_paths.py": "04037752412d1f9734c29db6f9b3115084f32af6c1618a64b92b4a7be6a4d1ff"
+      },
+      "containing_archive_identity_and_owner_members_verified": true,
+      "alternate_exact_owner_package": null
+    }
+  ],
+  "selected_git_tree": "aa0f2fbfc2b62ce902d4af608bc2ac833f653564",
+  "selected_files": {
+    "SKILL.md": "5117bd45595957ec9cb9139bd73bf29632f2132f34b2978dedf02a085f16c453",
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
+    "tests/test_coupled_patch.py": "56a850858775f84b6300b66436749490ec4c7aa7d95cd4a4ad682298167b35c6",
+    "tests/test_migration_compat.py": "2893b9b555c4d0de014af54b0e51494a9da751c41ef895e649cdaea8a69b43a6",
+    "tests/test_runtime_paths.py": "04037752412d1f9734c29db6f9b3115084f32af6c1618a64b92b4a7be6a4d1ff",
+    "examples/coupled-team-swap.json": "f1252797eb7ed71e7c9549a616dee9277806c077ce6d219f813ba39f54b52090",
+    "examples/stock-path-contract.json": "43267ba6eeb828a56132db213f7482d43302b1d371cc95ed0ae263999e7f0f7d",
+    "examples/mixed-version-record.json": "9b529795c148421a73cc27db25a5acfe7aaad0596f08ef50f8beb630de0a1bda",
+    "examples/stock-path-observations.json": "589997b1474601908e88487909e02b057fb7df083cd2d44366116e418f9e5de7",
+    "references/version-contract-binding-w4g.md": "7e0c0f214c14b1470b76a061a36febd18f7ed8c4c859a6bf5e482ae2905ceddc",
+    "references/mixed-version-migration.md": "0b2136292e92eb5ccbe5ba8d17eeaf3213eac8e4183eb6a447ff3cc75401bb09",
+    "references/coupled-atomic-patches.md": "6f976204592454b8aa16626507fc5986536e47f759c4935cb46b95614cd91d2b",
+    "references/runtime-path-binding.md": "df2e79d8e680f82a92977008b44557856c71bde64dbe6c0dfefc37fa1cc0875d",
+    "scripts/coupled_patch.py": "5c973d3b54da7b0762984eeb6c86ceeea1d10006ada7a1ec572208eca03f5a3e",
+    "scripts/migration_compat.py": "32158e51a258ae5aebff8ef0751a99c45d17b3f005a22541a32facd14f5ffb59",
+    "scripts/runtime_paths.py": "73cc813449bfdc3e191104aac9d2433efb15dd78650ea68a952d90cb22f811a0",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+  },
+  "package_sha256": "59d5f6ae17d4e4c5ae1850f1a23ff6687ece3a6bb087336848bf37ae0580dd95",
+  "operations": [
+    {
+      "decision": "KEEP_NEWER",
+      "operation": "exact target version/contract and source authority; conditional verification, preserve direct mechanical edit nontrigger",
+      "evidence": "all six historical entrypoints compared; original four-file resources retained; v1.1, v1.2, v1.3 and v1.4 references/scripts/examples preserved byte-for-byte except superseded entrypoints"
+    },
+    {
+      "decision": "KEEP_NEWER",
+      "operation": "correlated runtime paths; mixed-version record migration; coupled count-preserving atomic patch plan and independent intent binding",
+      "evidence": "v1.4 exact 18-file tree matches cumulative package and seed entry pin; all 80 existing tests pass"
+    },
+    {
+      "decision": "REFERENCE",
+      "operation": "new public synthetic actual SQLite cutover and rollback regression, outside the unchanged Skill tree",
+      "evidence": "tests/test_w04a_source_migration.py, six tests pass; old-client adapter, storage epoch and observer invariants checked"
+    }
+  ],
+  "validation": {
+    "runtime": "Python 3.13.5 / SQLite 3.46.1",
+    "original_tests": 80,
+    "new_integration_tests": 6,
+    "fixture_sha256": "86cb6dbf4c5a808b2ca9431145ffff128616a1911acb27b785ca041b89751faf",
+    "fixture_git_blob": "a2db6db7ea4ba950b442bb2d033ad910a8f3e5db",
+    "first_fixture_run": "5 pass, 1 error due to closing a connection inside its context manager; corrected test lifecycle only, final 6/6 pass",
+    "package_validation": "PASS, exact 18 member file digests and reference closure",
+    "full_repository_local": "UNAVAILABLE: git HTTPS DNS resolution failed; full CI required on pinned PR tree",
+    "behavioral_nontrigger": "Mechanical edit of a spelling-only comment with no API, runtime or contract change: direct edit and narrow diff check; no forced source lookup, spec, or planning. Analytical contrast only, no observed dispatcher trace."
+  },
+  "limits": [
+    "Original 4ecbf3f... containing archive unavailable; equivalent owner package has exact tree only; other five container matches are historical observations, current member hashes rechecked.",
+    "The current reader is v1.1, mount and cumulative are v1.4; no assertion of which is native or installed.",
+    "SQLite fixture models a single local storage transaction and legacy/new adapter, not distributed atomicity, process-kill durability, external effects, or production deployment.",
+    "No model comparisons, new theorem, native installation, protected assets, paid calls or publication."
+  ],
+  "rollback": "Ordinary reviewed revert of this owner admission (selected files, catalog, CI, fixture and owner record); preserve unrelated trees and later changes; do not overwrite mounted Skill."
+}

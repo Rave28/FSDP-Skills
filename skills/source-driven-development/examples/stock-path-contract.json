@@ -1,0 +1,40 @@
+{
+  "run": "r",
+  "build": "b2",
+  "environment": "local",
+  "cases": [
+    {
+      "id": "zero",
+      "same": [
+        "request_id",
+        "item"
+      ],
+      "stages": [
+        {
+          "role": "request",
+          "match": {
+            "item": "A"
+          }
+        },
+        {
+          "role": "response",
+          "match": {
+            "count": 0
+          }
+        },
+        {
+          "role": "view",
+          "match": {
+            "label": "0 units"
+          }
+        },
+        {
+          "role": "telemetry",
+          "match": {
+            "outcome": "known"
+          }
+        }
+      ]
+    }
+  ]
+}

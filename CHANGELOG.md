@@ -208,3 +208,9 @@
 
 - PR #32 merged at `c819a8a980e485557602afa70b87bbd5e9ff0a14` with exact reviewed tree `369b9e11b3ba84ec92edfbe9347c4682f1c31f01`; PR CI 46621831870 and main CI 46621975825 succeeded. Seven owner admissions and new composition regressions verified.
 - Close seven W02F rows; 64 reconciled, 175 pending, 16 special, denominator 255 unchanged. Record W04A.1 next run card. All Skill bytes and previous checkpoints preserved; no native installation or efficacy claim.
+
+## Reconciliation W04A.1 (2026-12-01) — admission candidate
+
+- Select Source-Driven Development 1.4 KEEP_NEWER, exact 18-file tree; preserve earlier version-contract, runtime-path and mixed-version resources and coupled atomic compatibility. All six indexed historical trees considered; one original containing archive unavailable, equivalent owner tree verified. No Skill code changes or version inflation.
+- Add a public synthetic SQLite integration fixture for source-bound migration, old-client compatibility, atomic multi-record updates, interruption rollback, stale intents and recovery. 80 original and 6 integration tests passed locally; the integration suite was rechecked at continuation. A simple mechanical edit remains a direct-action nontrigger, not a measured routing result.
+- Admit only this owner. WORKFRONT remains IN_PROGRESS until observed exact-tree PR and main CI. No native installation, model-performance claim or protected study changes.

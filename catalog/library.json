@@ -1437,6 +1437,34 @@
     },
     {
       "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "5117bd45595957ec9cb9139bd73bf29632f2132f34b2978dedf02a085f16c453",
+        "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/coupled-team-swap.json": "f1252797eb7ed71e7c9549a616dee9277806c077ce6d219f813ba39f54b52090",
+        "examples/mixed-version-record.json": "9b529795c148421a73cc27db25a5acfe7aaad0596f08ef50f8beb630de0a1bda",
+        "examples/stock-path-contract.json": "43267ba6eeb828a56132db213f7482d43302b1d371cc95ed0ae263999e7f0f7d",
+        "examples/stock-path-observations.json": "589997b1474601908e88487909e02b057fb7df083cd2d44366116e418f9e5de7",
+        "references/coupled-atomic-patches.md": "6f976204592454b8aa16626507fc5986536e47f759c4935cb46b95614cd91d2b",
+        "references/mixed-version-migration.md": "0b2136292e92eb5ccbe5ba8d17eeaf3213eac8e4183eb6a447ff3cc75401bb09",
+        "references/runtime-path-binding.md": "df2e79d8e680f82a92977008b44557856c71bde64dbe6c0dfefc37fa1cc0875d",
+        "references/version-contract-binding-w4g.md": "7e0c0f214c14b1470b76a061a36febd18f7ed8c4c859a6bf5e482ae2905ceddc",
+        "scripts/coupled_patch.py": "5c973d3b54da7b0762984eeb6c86ceeea1d10006ada7a1ec572208eca03f5a3e",
+        "scripts/migration_compat.py": "32158e51a258ae5aebff8ef0751a99c45d17b3f005a22541a32facd14f5ffb59",
+        "scripts/runtime_paths.py": "73cc813449bfdc3e191104aac9d2433efb15dd78650ea68a952d90cb22f811a0",
+        "tests/test_coupled_patch.py": "56a850858775f84b6300b66436749490ec4c7aa7d95cd4a4ad682298167b35c6",
+        "tests/test_migration_compat.py": "2893b9b555c4d0de014af54b0e51494a9da751c41ef895e649cdaea8a69b43a6",
+        "tests/test_runtime_paths.py": "04037752412d1f9734c29db6f9b3115084f32af6c1618a64b92b4a7be6a4d1ff"
+      },
+      "last_change_note": "KEEP_NEWER exact v1.4; preserve all 18 files and source/version, runtime-path, mixed-version and coupled-atomic contracts. Public SQLite integration contrast; no Skill logic change.",
+      "name": "source-driven-development",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/source-driven-development.json",
+      "status": "ADMITTED",
+      "version": "1.4"
+    },
+    {
+      "files": {
         "SKILL.md": "47200723eca08d4a22382c389598629b355807124e6bcf944b8615dda7634f29",
         "agents/openai.yaml": "d5d6c3881f0e93877e6d736b190308a2b7eaea18c122d9ba20a168bea7dcf842",
         "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",

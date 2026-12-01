@@ -1,0 +1,57 @@
+[
+  {
+    "run": "r",
+    "build": "b2",
+    "environment": "local",
+    "case": "zero",
+    "attempt": "a",
+    "seq": 1,
+    "role": "request",
+    "data": {
+      "request_id": "q1",
+      "item": "A"
+    }
+  },
+  {
+    "run": "r",
+    "build": "b2",
+    "environment": "local",
+    "case": "zero",
+    "attempt": "a",
+    "seq": 2,
+    "role": "response",
+    "data": {
+      "request_id": "q1",
+      "item": "A",
+      "count": 0
+    }
+  },
+  {
+    "run": "r",
+    "build": "b2",
+    "environment": "local",
+    "case": "zero",
+    "attempt": "a",
+    "seq": 3,
+    "role": "view",
+    "data": {
+      "request_id": "q1",
+      "item": "A",
+      "label": "0 units"
+    }
+  },
+  {
+    "run": "r",
+    "build": "b2",
+    "environment": "local",
+    "case": "zero",
+    "attempt": "a",
+    "seq": 4,
+    "role": "telemetry",
+    "data": {
+      "request_id": "q1",
+      "item": "A",
+      "outcome": "known"
+    }
+  }
+]

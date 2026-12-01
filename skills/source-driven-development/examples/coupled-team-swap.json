@@ -1,0 +1,155 @@
+{
+  "intent": {
+    "contract_sha256": "ad62bc250368c96f96ced6b6f67fdfbf8404747a782c5d96d756269d235a5351",
+    "patches": [
+      {
+        "changes": {
+          "team": "North"
+        },
+        "id": "001",
+        "token": "59af359fc9959a2d56097b1e2855d33c8fd100f75987a454ede4c8335841eca5"
+      },
+      {
+        "changes": {
+          "team": "East"
+        },
+        "id": "003",
+        "token": "49d5a35c6a32761cdce6cc305e350146050fe53b0d17a133cdd4d30ed2c1b2aa"
+      }
+    ],
+    "policy": {
+      "counts": {
+        "East": 1,
+        "North": 2,
+        "South": 1
+      },
+      "field": "team",
+      "kind": "EXACT_COUNTS"
+    },
+    "snapshot_sha256": "5589b099bb5e5af2dd15851f8cd782da02dda819c07a537c502a84d9b286c590"
+  },
+  "records": [
+    {
+      "record": {
+        "action": "FOLLOW_UP",
+        "case_id": "001",
+        "due_min": 45,
+        "effect_state": "NOT_STARTED",
+        "outcome": "OPEN",
+        "review_note": "Recheck after technician confirmation",
+        "source_cutoff": 20,
+        "team": "East"
+      },
+      "revision": 3
+    },
+    {
+      "record": {
+        "action": "VERIFY_RECORD",
+        "case_id": "003",
+        "due_min": null,
+        "effect_state": "NOT_STARTED",
+        "outcome": "UNKNOWN",
+        "source_cutoff": 20,
+        "team": "North"
+      },
+      "revision": 1
+    },
+    {
+      "record": {
+        "action": "FOLLOW_UP",
+        "case_id": "004",
+        "effect_state": "APPLIED",
+        "outcome": "OPEN",
+        "source_cutoff": 20,
+        "team": "North"
+      },
+      "revision": 1
+    },
+    {
+      "record": {
+        "action": "FOLLOW_UP",
+        "case_id": "008",
+        "effect_state": "UNCERTAIN",
+        "outcome": "OPEN",
+        "source_cutoff": 20,
+        "team": "South"
+      },
+      "revision": 1
+    }
+  ],
+  "spec": {
+    "fields": {
+      "action": {
+        "enum": [
+          "FOLLOW_UP",
+          "VERIFY_RECORD",
+          "NONE",
+          "RESCHEDULE"
+        ],
+        "type": "string"
+      },
+      "case_id": {
+        "type": "string"
+      },
+      "due_min": {
+        "nullable": true,
+        "optional": true,
+        "type": "integer"
+      },
+      "effect_state": {
+        "enum": [
+          "NOT_STARTED",
+          "APPLIED",
+          "UNCERTAIN"
+        ],
+        "type": "string"
+      },
+      "outcome": {
+        "enum": [
+          "OPEN",
+          "UNKNOWN",
+          "DONE",
+          "DEFERRED"
+        ],
+        "type": "string"
+      },
+      "review_note": {
+        "nullable": true,
+        "optional": true,
+        "type": "string"
+      },
+      "source_cutoff": {
+        "type": "integer"
+      },
+      "team": {
+        "type": "string"
+      }
+    },
+    "key": "case_id",
+    "legacy_allowed": {
+      "outcome": [
+        "OPEN",
+        "UNKNOWN",
+        "DONE"
+      ],
+      "proposed_action": [
+        "FOLLOW_UP",
+        "VERIFY_RECORD",
+        "NONE"
+      ]
+    },
+    "legacy_fields": {
+      "outcome": "outcome",
+      "proposed_action": "action",
+      "record_id": "case_id",
+      "team": "team"
+    },
+    "scope": "fictional-repair-desk-schema2-epoch1",
+    "writable": [
+      "team"
+    ],
+    "write_guard": {
+      "effect_state": "NOT_STARTED"
+    }
+  }
+}
