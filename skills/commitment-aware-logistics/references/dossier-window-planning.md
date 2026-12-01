@@ -1,0 +1,29 @@
+# Dossier-constrained planning and retained commitments
+
+## When to use
+
+The same file may be supported now and unusable at the proposed appointment. Do not combine a successful snapshot dossier check with a successful itinerary check as though they shared one valid filing witness. The producer owns rule applicability and evidence choices; this planner only consumes the declared timed evidence route. Use `dossier_itinerary.py` only for the bounded contract below; the original `logistics.py` remains unchanged.
+
+## Input and semantics
+
+`REQUEST.json` has exactly `logistics`, `logistics_time_basis`, `expected`, `packet`, `filing_task`, `preparation_tasks`.
+
+- `logistics` is the existing single-traveler finite model from [logistics-contract.md](logistics-contract.md), including actual checkpoint, current tasks, completed/released history, directed travel intervals and end obligation. `logistics_time_basis` must independently match the case packet's declared basis, not merely its numeric clock value. `expected` is constructed from the case input/snapshot required by the consumer before examining producer results (case_id, revision, time_basis, cutoff, horizon and canonical input_sha256). `packet` is `timed-dossier/v1`, checked by the identical producer-owned `dossier_contract.py`. Check producer and current sources separately when truth matters. Wire-format validity and digests are not authenticity, official acceptance or authority.
+- `filing_task` identifies a distinct required, non-fixed filing **proposal**. A protected filing appointment must be represented as separate occupancy and independently reconciled purpose. This helper will reject a fixed/confirmed/uncertain filing task instead of dropping or rescheduling it.
+- `preparation_tasks` names active optional, non-fixed document-acquisition proposals. These may depend on independent tasks or completed history but no task may depend on a removable preparation or filing proposal in the base model. This scope avoids silently omitting a dependent commitment. For more general dependencies, use an explicit richer model/valid alternative; do not delete them to make this helper run. Every needed planned document must map to a currently active named preparation proposal. A completed pickup alone is not a supported document. Return ACQUISITION_NOT_PLANNABLE when the required planned acquisition cannot be bound to an active proposal; recompile from actual case evidence.
+
+For each route option, omit only unused preparation proposals (not reservations or releases); turn its used preparation proposals into required planning tasks and add them to the filing task's prerequisites. Intersect the filing window with the route's exact validity interval. A positive service duration must fit in the intersection, including finish at the validity endpoint under the declared half-open model. Reuse the unchanged exact order/subset solver for upper-bound and lower-relaxation schedules, preserving protected fixed occupancy, original independent prerequisites, history and return deadline. This gives per-route witnesses without mixing different rule versions, document choices or optimistic and supported travel bounds. No spurious optional-count gain from collecting documents that are not needed. Missing travel upper bounds remain unresolved. Route count is capped at 128; at most 8 active tasks. There is no hidden assumption of multi-person concurrency or time-dependent routing.
+
+Where a previous filing proposal exists and the route permits it, separately pin only that old proposed start and solve again. Return `retained_filing_start` with its own status/witness. It is a proposal, not a binding booking, and is not a proof of globally minimum schedule disruption. The original per-route prior validation remains visible: it can fail due to an inserted prerequisite even when the filing start remains retainable. Existing optional work and protected bookings must still be assessed in their own scopes.
+
+## Outcome and recovery
+
+- `PLAN_AVAILABLE`: at least one upper-bound schedule supported by declared observed evidence. This is a planning witness, not actual filing or approval.
+- `CONDITIONAL_PLAN_AVAILABLE`: at least one upper-bound schedule with an unobserved acquisition premise and no observed-evidence route witness. Revalidate actual receipt/source/time before filing.
+- `FILING_PLAN_UNRESOLVED`: a lower-only travel witness, a missing active acquisition, or a rule-coverage gap remains. Do not present the optimistic witness as a supported schedule.
+- `NO_SUPPORTED_FILING_PLAN`: no supported filing witness under the supplied records and declared options. This is not a universal infeasibility or official denial.
+- `VERIFY_SUBMISSION_STATUS` / `REVIEW_EXISTING_CASE`: gate against duplicate submission; preserve status evidence and independent tasks.
+
+`recovery` is an explicitly partial plan that omits the filing and removable preparation proposals. It never marks them released/completed and never removes an independent confirmed/uncertain task; `omitted_prior_proposals` records old starts. Check its actual solver status; recovery is not always feasible. Retained completion history, protected appointments and unconfirmed reservations remain separate. If an occupied appointment's purpose depended on filing, do not reuse this narrower independent-recovery model without the actual institution's status and a revised legitimate purpose.
+
+The example uses a fictional administrative day: after printing, retain a confirmed 09:00 consultation and a proposed 09:40 filing. The new document rule starts at 09:30; offered collection 08:40–08:50 can be inserted while keeping both. Actual failure to acquire the document must trigger replan from the actual checkpoint, not pretend it was issued. No map, calendar, submission, or real institution has been queried or modified.

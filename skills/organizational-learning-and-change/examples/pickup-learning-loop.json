@@ -1,0 +1,157 @@
+{
+  "baseline": "v1",
+  "roles": {
+    "desk": [
+      "signal",
+      "repair"
+    ],
+    "reviewer": [
+      "verify",
+      "review"
+    ],
+    "coordinator": [
+      "propose",
+      "enact",
+      "rollback"
+    ],
+    "manager": [
+      "approve",
+      "adopt",
+      "rollback"
+    ]
+  },
+  "events": [
+    {
+      "op": "signal",
+      "id": "C1",
+      "actor": "desk",
+      "time": 0,
+      "evidence": "E1",
+      "problem": "missing pickup status"
+    },
+    {
+      "op": "repair",
+      "id": "C1",
+      "actor": "desk",
+      "time": 1
+    },
+    {
+      "op": "verify",
+      "id": "C1",
+      "actor": "reviewer",
+      "time": 2,
+      "evidence": "E2",
+      "target_met": true
+    },
+    {
+      "op": "signal",
+      "id": "C2",
+      "actor": "desk",
+      "time": 3,
+      "evidence": "E3",
+      "problem": "missing pickup status"
+    },
+    {
+      "op": "repair",
+      "id": "C2",
+      "actor": "desk",
+      "time": 4
+    },
+    {
+      "op": "verify",
+      "id": "C2",
+      "actor": "reviewer",
+      "time": 5,
+      "evidence": "E4",
+      "target_met": true
+    },
+    {
+      "op": "propose",
+      "id": "T1",
+      "actor": "coordinator",
+      "time": 6,
+      "case_ids": [
+        "C1",
+        "C2"
+      ],
+      "problem": "missing pickup status",
+      "candidate": "v2",
+      "target": "confirmed pickup status",
+      "guard": "offline access retained"
+    },
+    {
+      "op": "approve",
+      "id": "T1",
+      "actor": "manager",
+      "time": 7
+    },
+    {
+      "op": "enact",
+      "id": "T1",
+      "actor": "coordinator",
+      "time": 8
+    },
+    {
+      "op": "review",
+      "id": "T1",
+      "actor": "reviewer",
+      "time": 9,
+      "evidence": "E5",
+      "version": "v2",
+      "target": "confirmed pickup status",
+      "guard": "offline access retained",
+      "target_met": true,
+      "guard_met": false
+    },
+    {
+      "op": "rollback",
+      "id": "T1",
+      "actor": "manager",
+      "time": 10
+    },
+    {
+      "op": "propose",
+      "id": "T2",
+      "actor": "coordinator",
+      "time": 11,
+      "case_ids": [
+        "C1",
+        "C2"
+      ],
+      "problem": "missing pickup status",
+      "candidate": "v3",
+      "target": "confirmed pickup status",
+      "guard": "offline access retained"
+    },
+    {
+      "op": "approve",
+      "id": "T2",
+      "actor": "manager",
+      "time": 12
+    },
+    {
+      "op": "enact",
+      "id": "T2",
+      "actor": "coordinator",
+      "time": 13
+    },
+    {
+      "op": "review",
+      "id": "T2",
+      "actor": "reviewer",
+      "time": 14,
+      "evidence": "E6",
+      "version": "v3",
+      "target": "confirmed pickup status",
+      "guard": "offline access retained",
+      "target_met": true,
+      "guard_met": true
+    },
+    {
+      "op": "adopt",
+      "id": "T2",
+      "actor": "manager",
+      "time": 15
+    }
+  ]
+}

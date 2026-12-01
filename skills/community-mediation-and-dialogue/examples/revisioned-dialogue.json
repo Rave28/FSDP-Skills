@@ -1,0 +1,94 @@
+{
+  "parties": [
+    "desk-role",
+    "access-role",
+    "service-users"
+  ],
+  "protected_conditions": [
+    "assisted-access",
+    "appeal"
+  ],
+  "authority_role": "sponsor",
+  "versions": [
+    {
+      "id": "v1",
+      "scope": "pilot",
+      "proposal": "Digital-first trial with staffed desk",
+      "guards": {
+        "assisted-access": "pass",
+        "appeal": "pass"
+      }
+    },
+    {
+      "id": "v2",
+      "scope": "pilot",
+      "proposal": "Shared queue with a staffed phone and desk path",
+      "guards": {
+        "assisted-access": "pass",
+        "appeal": "pass"
+      }
+    }
+  ],
+  "current": "v2",
+  "delegations": [],
+  "records": [
+    {
+      "op": "response",
+      "party": "desk-role",
+      "actor": "desk-role",
+      "revision": "v1",
+      "scope": "pilot",
+      "decision": "accept",
+      "evidence": "A1"
+    },
+    {
+      "op": "response",
+      "party": "access-role",
+      "actor": "access-role",
+      "revision": "v1",
+      "scope": "pilot",
+      "decision": "reject",
+      "evidence": "A2"
+    },
+    {
+      "op": "response",
+      "party": "service-users",
+      "actor": "service-users",
+      "revision": "v1",
+      "scope": "pilot",
+      "decision": "accept",
+      "evidence": "A3"
+    },
+    {
+      "op": "response",
+      "party": "desk-role",
+      "actor": "desk-role",
+      "revision": "v2",
+      "scope": "pilot",
+      "decision": "accept",
+      "evidence": "A4"
+    },
+    {
+      "op": "response",
+      "party": "service-users",
+      "actor": "service-users",
+      "revision": "v2",
+      "scope": "pilot",
+      "decision": "accept",
+      "evidence": "A5"
+    },
+    {
+      "op": "authority",
+      "actor": "sponsor",
+      "revision": "v2",
+      "scope": "pilot",
+      "decision": "approve",
+      "evidence": "A6"
+    }
+  ],
+  "participation": {
+    "desk-role": "voluntary",
+    "access-role": "voluntary",
+    "service-users": "voluntary"
+  }
+}

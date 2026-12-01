@@ -1,0 +1,126 @@
+{
+  "admission_scope": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "batch": "W05B",
+  "decision": "ENHANCE",
+  "functional_delta": "Optional named protected challenge cases; compute individual gain intervals and detect definite or possible loss even when aggregate protected group is nondecreasing.",
+  "local_test_methods": 29,
+  "mounted_source_files": {
+    "SKILL.md": "1e9681538a7eb9d84b45fc4be1da68cb2a0d031fbed1dc37710cd9a20c511c04",
+    "agents/openai.yaml": "7989d79bcac960a776db79f0310210e40f924957e17e9bb9776850681fc01f86",
+    "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+    "examples/pickup-learning-loop.json": "da2f4dfc66e2e91e4ee2a7c2d9846ea914ac38397f56c6fb1d06e2a12305234a",
+    "examples/protected-review.json": "82aca44a91aa3bb4a781ad2d6b30ec2b4b1238e6342de4b8960e2f9b1f739865",
+    "references/learning-loop-case.md": "4121fc1b265d6fae717bd7f562d04ebafc2709ec55c5ef71a62e5c08a3ff848f",
+    "references/protected-outcome-review.md": "4b0845c8c97e9d72924659cb678965948710cf30bacff2cfc02601bb64ba8e7e",
+    "scripts/learning_loop.py": "f4c6938f27ec3cc79db2f885eb347efc1eb4c0c01e4aa1487da0954ca99a26ce",
+    "scripts/protected_review.py": "414670ad597e17323d3cd69d751017c1337f367e2951cd7aec461e651f9ad85b",
+    "tests/test_learning_loop.py": "d05f3f54175a5c72b30f97efe1a689e699d299deb132d2c81522f43d9ab7a841",
+    "tests/test_protected_review.py": "2978e1e0b9d8a276894cc6e1928f8ce2fc8bff81f565f7a73f9faab00d003b81"
+  },
+  "name": "organizational-learning-and-change",
+  "package_sha256": "f0335bad8132b9e6a955bc6a746962278793d97c8f4d018f73591c0cd8573ff7",
+  "rollback": "Revert scoped admission PR; preserve prior main and historical evidence.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "e7d0d4a7d89c68ad6f076ce1378264926396e654e32b61ac5ce7374640f685d0",
+    "agents/openai.yaml": "7989d79bcac960a776db79f0310210e40f924957e17e9bb9776850681fc01f86",
+    "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+    "examples/pickup-learning-loop.json": "da2f4dfc66e2e91e4ee2a7c2d9846ea914ac38397f56c6fb1d06e2a12305234a",
+    "examples/protected-review.json": "82aca44a91aa3bb4a781ad2d6b30ec2b4b1238e6342de4b8960e2f9b1f739865",
+    "references/learning-loop-case.md": "4121fc1b265d6fae717bd7f562d04ebafc2709ec55c5ef71a62e5c08a3ff848f",
+    "references/protected-outcome-review.md": "8cd1cda0eadb174683fda3f7aae5aad1d8ac9978733f8670db9935c87300bb52",
+    "scripts/learning_loop.py": "f4c6938f27ec3cc79db2f885eb347efc1eb4c0c01e4aa1487da0954ca99a26ce",
+    "scripts/protected_review.py": "0f38f04ac2481dd0e19b89a9e1f7ee18267a6582536448368ca99322fbc0a6cb",
+    "tests/test_learning_loop.py": "d05f3f54175a5c72b30f97efe1a689e699d299deb132d2c81522f43d9ab7a841",
+    "tests/test_protected_cases.py": "033a319792352189dcab10091d5c21b34e2cff4460b21f2cbd685514c9b44ed0",
+    "tests/test_protected_review.py": "2978e1e0b9d8a276894cc6e1928f8ce2fc8bff81f565f7a73f9faab00d003b81"
+  },
+  "source_binding": {
+    "backup_entry_sha256": "1e9681538a7eb9d84b45fc4be1da68cb2a0d031fbed1dc37710cd9a20c511c04",
+    "backup_entry_status": "INDEXED_ENTRY_PIN_MATCH",
+    "full_pinned_backup_or_seed_container_verified": false,
+    "historical_trees": [
+      {
+        "archive_sha256": "fde185c0d2fca6141ef727cc562c72e7fceffed8c25c7d4d925e25eef59e01cf",
+        "entry_sha256": "7496e873fb168744baba552272adbc5aa9714e6d793f20fa6b55684399de40b0",
+        "file_count": "6",
+        "file_dispositions": {
+          "SKILL.md": "PRESERVED_BY_REVIEWED_REVISION",
+          "agents/openai.yaml": "PRESERVED_BY_REVIEWED_REVISION",
+          "examples/pickup-learning-loop.json": "EXACT_SELECTED",
+          "references/learning-loop-case.md": "EXACT_SELECTED",
+          "scripts/learning_loop.py": "EXACT_SELECTED",
+          "tests/test_learning_loop.py": "EXACT_SELECTED"
+        },
+        "file_sha256": {
+          "SKILL.md": "7496e873fb168744baba552272adbc5aa9714e6d793f20fa6b55684399de40b0",
+          "agents/openai.yaml": "e7a89a13e1d1466028b9fbce7424a6d7890dfd7e9d417c38a6c99f420f25a8fa",
+          "examples/pickup-learning-loop.json": "da2f4dfc66e2e91e4ee2a7c2d9846ea914ac38397f56c6fb1d06e2a12305234a",
+          "references/learning-loop-case.md": "4121fc1b265d6fae717bd7f562d04ebafc2709ec55c5ef71a62e5c08a3ff848f",
+          "scripts/learning_loop.py": "f4c6938f27ec3cc79db2f885eb347efc1eb4c0c01e4aa1487da0954ca99a26ce",
+          "tests/test_learning_loop.py": "d05f3f54175a5c72b30f97efe1a689e699d299deb132d2c81522f43d9ab7a841"
+        },
+        "heading": "Organizational Learning & Change v1.0",
+        "tree_sha256": "9ed7e9d3ecd1972dc7fd4aa99e1d16167dddd16ab6fa6e8efde27c43a7c4bc8c",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "01f83773151511e8f84852140edf35de66134fd4118e48e493d1161491b12f34",
+        "entry_sha256": "1e9681538a7eb9d84b45fc4be1da68cb2a0d031fbed1dc37710cd9a20c511c04",
+        "file_count": "11",
+        "file_dispositions": {
+          "SKILL.md": "PRESERVED_BY_REVIEWED_REVISION",
+          "agents/openai.yaml": "EXACT_SELECTED",
+          "assets/icon.svg": "PRESERVED_BY_REVIEWED_REVISION",
+          "examples/pickup-learning-loop.json": "EXACT_SELECTED",
+          "examples/protected-review.json": "EXACT_SELECTED",
+          "references/learning-loop-case.md": "EXACT_SELECTED",
+          "references/protected-outcome-review.md": "PRESERVED_BY_REVIEWED_REVISION",
+          "scripts/learning_loop.py": "EXACT_SELECTED",
+          "scripts/protected_review.py": "PRESERVED_BY_REVIEWED_REVISION",
+          "tests/test_learning_loop.py": "EXACT_SELECTED",
+          "tests/test_protected_review.py": "EXACT_SELECTED"
+        },
+        "file_sha256": {
+          "SKILL.md": "1e9681538a7eb9d84b45fc4be1da68cb2a0d031fbed1dc37710cd9a20c511c04",
+          "agents/openai.yaml": "7989d79bcac960a776db79f0310210e40f924957e17e9bb9776850681fc01f86",
+          "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+          "examples/pickup-learning-loop.json": "da2f4dfc66e2e91e4ee2a7c2d9846ea914ac38397f56c6fb1d06e2a12305234a",
+          "examples/protected-review.json": "82aca44a91aa3bb4a781ad2d6b30ec2b4b1238e6342de4b8960e2f9b1f739865",
+          "references/learning-loop-case.md": "4121fc1b265d6fae717bd7f562d04ebafc2709ec55c5ef71a62e5c08a3ff848f",
+          "references/protected-outcome-review.md": "4b0845c8c97e9d72924659cb678965948710cf30bacff2cfc02601bb64ba8e7e",
+          "scripts/learning_loop.py": "f4c6938f27ec3cc79db2f885eb347efc1eb4c0c01e4aa1487da0954ca99a26ce",
+          "scripts/protected_review.py": "414670ad597e17323d3cd69d751017c1337f367e2951cd7aec461e651f9ad85b",
+          "tests/test_learning_loop.py": "d05f3f54175a5c72b30f97efe1a689e699d299deb132d2c81522f43d9ab7a841",
+          "tests/test_protected_review.py": "2978e1e0b9d8a276894cc6e1928f8ce2fc8bff81f565f7a73f9faab00d003b81"
+        },
+        "heading": "Organizational Learning & Change v1.1",
+        "tree_sha256": "9844a24556369735772d845b52e91bbfe44221fb80a69f23979e7aa9e4994d48",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "mount_entry_heading": "# Organizational Learning & Change v1.1",
+    "mount_seed_entry_pin_matched": true,
+    "origins": [
+      {
+        "archive_sha256": "01f83773151511e8f84852140edf35de66134fd4118e48e493d1161491b12f34",
+        "observed_container_sha256": "01f83773151511e8f84852140edf35de66134fd4118e48e493d1161491b12f34",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "9844a24556369735772d845b52e91bbfe44221fb80a69f23979e7aa9e4994d48"
+      },
+      {
+        "archive_sha256": "fde185c0d2fca6141ef727cc562c72e7fceffed8c25c7d4d925e25eef59e01cf",
+        "observed_container_sha256": "fde185c0d2fca6141ef727cc562c72e7fceffed8c25c7d4d925e25eef59e01cf",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "9ed7e9d3ecd1972dc7fd4aa99e1d16167dddd16ab6fa6e8efde27c43a7c4bc8c"
+      }
+    ],
+    "reader_observed_heading_version": "v1.1",
+    "seed_entry_sha256": "1e9681538a7eb9d84b45fc4be1da68cb2a0d031fbed1dc37710cd9a20c511c04"
+  },
+  "version": "1.2"
+}

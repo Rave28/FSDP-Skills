@@ -1,0 +1,12 @@
+interface:
+  display_name: Normative & Institutional Reasoning
+  short_description: Analyze competing principles, exceptions and institutional rules
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

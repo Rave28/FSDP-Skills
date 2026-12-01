@@ -1,0 +1,4021 @@
+{
+  "case_id": "training-reimbursement-demo",
+  "filing_task": "file-dossier",
+  "horizon": 180,
+  "logistics": {
+    "completed": [
+      "print"
+    ],
+    "end": {
+      "deadline": 180,
+      "location": "home"
+    },
+    "location": "library",
+    "now": 30,
+    "prior": [
+      {
+        "id": "print",
+        "start": 20
+      },
+      {
+        "id": "protected-visit",
+        "start": 60
+      },
+      {
+        "id": "file-dossier",
+        "start": 100
+      }
+    ],
+    "released": [],
+    "tasks": [
+      {
+        "after": [
+          "print"
+        ],
+        "duration": 10,
+        "fixed": null,
+        "id": "collect-attestation",
+        "kind": "optional",
+        "location": "training-center",
+        "window": [
+          30,
+          55
+        ]
+      },
+      {
+        "after": [
+          "print"
+        ],
+        "duration": 20,
+        "fixed": 60,
+        "id": "protected-visit",
+        "kind": "confirmed",
+        "location": "service-desk",
+        "window": [
+          60,
+          80
+        ]
+      },
+      {
+        "after": [
+          "protected-visit"
+        ],
+        "duration": 10,
+        "fixed": null,
+        "id": "file-dossier",
+        "kind": "required",
+        "location": "reimbursement-office",
+        "window": [
+          90,
+          140
+        ]
+      },
+      {
+        "after": [
+          "print"
+        ],
+        "duration": 20,
+        "fixed": null,
+        "id": "late-status-check",
+        "kind": "optional",
+        "location": "training-center",
+        "window": [
+          45,
+          75
+        ]
+      }
+    ],
+    "travel": [
+      {
+        "from": "library",
+        "range": [
+          5,
+          10
+        ],
+        "to": "training-center"
+      },
+      {
+        "from": "library",
+        "range": [
+          5,
+          10
+        ],
+        "to": "service-desk"
+      },
+      {
+        "from": "library",
+        "range": [
+          5,
+          10
+        ],
+        "to": "reimbursement-office"
+      },
+      {
+        "from": "library",
+        "range": [
+          5,
+          10
+        ],
+        "to": "home"
+      },
+      {
+        "from": "training-center",
+        "range": [
+          5,
+          10
+        ],
+        "to": "library"
+      },
+      {
+        "from": "training-center",
+        "range": [
+          5,
+          10
+        ],
+        "to": "service-desk"
+      },
+      {
+        "from": "training-center",
+        "range": [
+          5,
+          10
+        ],
+        "to": "reimbursement-office"
+      },
+      {
+        "from": "training-center",
+        "range": [
+          5,
+          10
+        ],
+        "to": "home"
+      },
+      {
+        "from": "service-desk",
+        "range": [
+          5,
+          10
+        ],
+        "to": "library"
+      },
+      {
+        "from": "service-desk",
+        "range": [
+          5,
+          10
+        ],
+        "to": "training-center"
+      },
+      {
+        "from": "service-desk",
+        "range": [
+          5,
+          10
+        ],
+        "to": "reimbursement-office"
+      },
+      {
+        "from": "service-desk",
+        "range": [
+          5,
+          10
+        ],
+        "to": "home"
+      },
+      {
+        "from": "reimbursement-office",
+        "range": [
+          5,
+          10
+        ],
+        "to": "library"
+      },
+      {
+        "from": "reimbursement-office",
+        "range": [
+          5,
+          10
+        ],
+        "to": "training-center"
+      },
+      {
+        "from": "reimbursement-office",
+        "range": [
+          5,
+          10
+        ],
+        "to": "service-desk"
+      },
+      {
+        "from": "reimbursement-office",
+        "range": [
+          5,
+          10
+        ],
+        "to": "home"
+      },
+      {
+        "from": "home",
+        "range": [
+          5,
+          10
+        ],
+        "to": "library"
+      },
+      {
+        "from": "home",
+        "range": [
+          5,
+          10
+        ],
+        "to": "training-center"
+      },
+      {
+        "from": "home",
+        "range": [
+          5,
+          10
+        ],
+        "to": "service-desk"
+      },
+      {
+        "from": "home",
+        "range": [
+          5,
+          10
+        ],
+        "to": "reimbursement-office"
+      }
+    ]
+  },
+  "prefixes": [
+    {
+      "actions": [
+        {
+          "evidence": [],
+          "id": "hold-independent-visit",
+          "stops": [
+            {
+              "id": "protected-visit",
+              "start": 60
+            }
+          ]
+        },
+        {
+          "evidence": [
+            [
+              "id-copy",
+              "r1",
+              "fictional-evidence-register/id-copy@r1"
+            ],
+            [
+              "course-certificate",
+              "r1",
+              "fictional-evidence-register/course-certificate@r1"
+            ],
+            [
+              "institution-attestation",
+              "r1",
+              "fictional-evidence-register/institution-attestation@r1"
+            ]
+          ],
+          "id": "file-attestation",
+          "stops": [
+            {
+              "id": "protected-visit",
+              "start": 60
+            },
+            {
+              "id": "file-dossier",
+              "start": 100
+            }
+          ]
+        },
+        {
+          "evidence": [
+            [
+              "id-copy",
+              "r1",
+              "fictional-evidence-register/id-copy@r1"
+            ],
+            [
+              "course-certificate",
+              "r1",
+              "fictional-evidence-register/course-certificate@r1"
+            ],
+            [
+              "invoice",
+              "r1",
+              "fictional-evidence-register/invoice@r1"
+            ],
+            [
+              "paid-receipt",
+              "r1",
+              "fictional-evidence-register/paid-receipt@r1"
+            ]
+          ],
+          "id": "file-original-receipt",
+          "stops": [
+            {
+              "id": "protected-visit",
+              "start": 60
+            },
+            {
+              "id": "file-dossier",
+              "start": 100
+            }
+          ]
+        }
+      ],
+      "id": "direct",
+      "stops": [],
+      "worlds": [
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 30,
+            "horizon": 180,
+            "input_sha256": "02c0a3dbd022eb04c9b1cbb5963c2a33f482b61354aa60bcdd2ead2dfcf49b28",
+            "revision": "forecast-issued-30",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "issued",
+          "observation": "unresolved",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 30,
+              "horizon": 180,
+              "input_sha256": "02c0a3dbd022eb04c9b1cbb5963c2a33f482b61354aa60bcdd2ead2dfcf49b28",
+              "revision": "forecast-issued-30",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "276adfb7062db4d8e576fb177d163802d783318a0fa2b08f024c49a48d74c891",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  30,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "CONDITIONAL_ACQUISITION",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "dee7f85fad43c272ebab8809906d75586651cb93c10f7c9ffc8ea4ad97ddd70f",
+                "required_preparation": [
+                  "collect-attestation"
+                ],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": "collect-attestation",
+                    "id": "institution-attestation",
+                    "known_at": 30,
+                    "revision": "r1",
+                    "role": "attestation",
+                    "source": "fictional-evidence-register/institution-attestation@r1",
+                    "state": "PLANNED",
+                    "valid": [
+                      40,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  40,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "CONDITIONAL_ACQUISITION",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "9ce5bffe22718205314e122fac2bf5f7f86e07f00e55016dc53831e8e04184f7",
+                "required_preparation": [
+                  "collect-attestation"
+                ],
+                "rule_known_at": 30,
+                "rule_revision": "policy-r2",
+                "rule_source": "fictional-reimbursement-policy/policy-r2#eligibility-documents",
+                "rule_window": [
+                  90,
+                  180
+                ],
+                "selected": [
+                  {
+                    "after": "collect-attestation",
+                    "id": "institution-attestation",
+                    "known_at": 30,
+                    "revision": "r1",
+                    "role": "attestation",
+                    "source": "fictional-evidence-register/institution-attestation@r1",
+                    "state": "PLANNED",
+                    "valid": [
+                      40,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  90,
+                  160
+                ]
+              }
+            ],
+            "packet_sha256": "99ffb0ff47afefe8d64a53e9119d21d2277bdfabdc3aa8f72bff239092b1af92",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "CONDITIONAL_ACQUISITION",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 30,
+            "stage_source": "hypothetical-status/issued",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        },
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 30,
+            "horizon": 180,
+            "input_sha256": "84ced665edd7d49acf99a44a0505fa356e2681508a4a678604e1e9230a293e39",
+            "revision": "forecast-missing-30",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "missing",
+          "observation": "unresolved",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 30,
+              "horizon": 180,
+              "input_sha256": "84ced665edd7d49acf99a44a0505fa356e2681508a4a678604e1e9230a293e39",
+              "revision": "forecast-missing-30",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "276adfb7062db4d8e576fb177d163802d783318a0fa2b08f024c49a48d74c891",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  30,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "CONDITIONAL_ACQUISITION",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "dee7f85fad43c272ebab8809906d75586651cb93c10f7c9ffc8ea4ad97ddd70f",
+                "required_preparation": [
+                  "collect-attestation"
+                ],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": "collect-attestation",
+                    "id": "institution-attestation",
+                    "known_at": 30,
+                    "revision": "r1",
+                    "role": "attestation",
+                    "source": "fictional-evidence-register/institution-attestation@r1",
+                    "state": "PLANNED",
+                    "valid": [
+                      40,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  40,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "CONDITIONAL_ACQUISITION",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "9ce5bffe22718205314e122fac2bf5f7f86e07f00e55016dc53831e8e04184f7",
+                "required_preparation": [
+                  "collect-attestation"
+                ],
+                "rule_known_at": 30,
+                "rule_revision": "policy-r2",
+                "rule_source": "fictional-reimbursement-policy/policy-r2#eligibility-documents",
+                "rule_window": [
+                  90,
+                  180
+                ],
+                "selected": [
+                  {
+                    "after": "collect-attestation",
+                    "id": "institution-attestation",
+                    "known_at": 30,
+                    "revision": "r1",
+                    "role": "attestation",
+                    "source": "fictional-evidence-register/institution-attestation@r1",
+                    "state": "PLANNED",
+                    "valid": [
+                      40,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  90,
+                  160
+                ]
+              }
+            ],
+            "packet_sha256": "107143325f20df6e9d800cb13e58da61798e40ea6c2b38df2c466f3dfa88961a",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "CONDITIONAL_ACQUISITION",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 30,
+            "stage_source": "hypothetical-status/missing",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        },
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 30,
+            "horizon": 180,
+            "input_sha256": "c3475e3f56bbf292e0dfd36548aa039961b99c69553f9dafda384e0d0d9b3850",
+            "revision": "forecast-revised-rule-30",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "revised-rule",
+          "observation": "unresolved",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 30,
+              "horizon": 180,
+              "input_sha256": "c3475e3f56bbf292e0dfd36548aa039961b99c69553f9dafda384e0d0d9b3850",
+              "revision": "forecast-revised-rule-30",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "276adfb7062db4d8e576fb177d163802d783318a0fa2b08f024c49a48d74c891",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  30,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "CONDITIONAL_ACQUISITION",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "dee7f85fad43c272ebab8809906d75586651cb93c10f7c9ffc8ea4ad97ddd70f",
+                "required_preparation": [
+                  "collect-attestation"
+                ],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": "collect-attestation",
+                    "id": "institution-attestation",
+                    "known_at": 30,
+                    "revision": "r1",
+                    "role": "attestation",
+                    "source": "fictional-evidence-register/institution-attestation@r1",
+                    "state": "PLANNED",
+                    "valid": [
+                      40,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  40,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "CONDITIONAL_ACQUISITION",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "9ce5bffe22718205314e122fac2bf5f7f86e07f00e55016dc53831e8e04184f7",
+                "required_preparation": [
+                  "collect-attestation"
+                ],
+                "rule_known_at": 30,
+                "rule_revision": "policy-r2",
+                "rule_source": "fictional-reimbursement-policy/policy-r2#eligibility-documents",
+                "rule_window": [
+                  90,
+                  180
+                ],
+                "selected": [
+                  {
+                    "after": "collect-attestation",
+                    "id": "institution-attestation",
+                    "known_at": 30,
+                    "revision": "r1",
+                    "role": "attestation",
+                    "source": "fictional-evidence-register/institution-attestation@r1",
+                    "state": "PLANNED",
+                    "valid": [
+                      40,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  90,
+                  160
+                ]
+              }
+            ],
+            "packet_sha256": "a5c64886c44e885110883ad86463fb604ef8c70b2df3ef4811c9f5d9c9c83d2b",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "CONDITIONAL_ACQUISITION",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 30,
+            "stage_source": "hypothetical-status/revised-rule",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        },
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 30,
+            "horizon": 180,
+            "input_sha256": "73b9b5059aef490bc1ae5321dc009b82a7a8bb6e21d7d618a354a36374aff458",
+            "revision": "forecast-ack-unknown-30",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "ack-unknown",
+          "observation": "unresolved",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 30,
+              "horizon": 180,
+              "input_sha256": "73b9b5059aef490bc1ae5321dc009b82a7a8bb6e21d7d618a354a36374aff458",
+              "revision": "forecast-ack-unknown-30",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "276adfb7062db4d8e576fb177d163802d783318a0fa2b08f024c49a48d74c891",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  30,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "CONDITIONAL_ACQUISITION",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "dee7f85fad43c272ebab8809906d75586651cb93c10f7c9ffc8ea4ad97ddd70f",
+                "required_preparation": [
+                  "collect-attestation"
+                ],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": "collect-attestation",
+                    "id": "institution-attestation",
+                    "known_at": 30,
+                    "revision": "r1",
+                    "role": "attestation",
+                    "source": "fictional-evidence-register/institution-attestation@r1",
+                    "state": "PLANNED",
+                    "valid": [
+                      40,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  40,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "CONDITIONAL_ACQUISITION",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "9ce5bffe22718205314e122fac2bf5f7f86e07f00e55016dc53831e8e04184f7",
+                "required_preparation": [
+                  "collect-attestation"
+                ],
+                "rule_known_at": 30,
+                "rule_revision": "policy-r2",
+                "rule_source": "fictional-reimbursement-policy/policy-r2#eligibility-documents",
+                "rule_window": [
+                  90,
+                  180
+                ],
+                "selected": [
+                  {
+                    "after": "collect-attestation",
+                    "id": "institution-attestation",
+                    "known_at": 30,
+                    "revision": "r1",
+                    "role": "attestation",
+                    "source": "fictional-evidence-register/institution-attestation@r1",
+                    "state": "PLANNED",
+                    "valid": [
+                      40,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  90,
+                  160
+                ]
+              }
+            ],
+            "packet_sha256": "fc18a6c2782c014673fd48532fec821f1f51c564afcca472a89aba621d602f91",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "CONDITIONAL_ACQUISITION",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 30,
+            "stage_source": "hypothetical-status/ack-unknown",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        }
+      ]
+    },
+    {
+      "actions": [
+        {
+          "evidence": [],
+          "id": "hold-independent-visit",
+          "stops": [
+            {
+              "id": "protected-visit",
+              "start": 60
+            }
+          ]
+        },
+        {
+          "evidence": [
+            [
+              "id-copy",
+              "r1",
+              "fictional-evidence-register/id-copy@r1"
+            ],
+            [
+              "course-certificate",
+              "r1",
+              "fictional-evidence-register/course-certificate@r1"
+            ],
+            [
+              "institution-attestation",
+              "r2",
+              "hypothetical-acquisition/attestation-r2"
+            ]
+          ],
+          "id": "file-attestation",
+          "stops": [
+            {
+              "id": "protected-visit",
+              "start": 60
+            },
+            {
+              "id": "file-dossier",
+              "start": 100
+            }
+          ]
+        },
+        {
+          "evidence": [
+            [
+              "id-copy",
+              "r1",
+              "fictional-evidence-register/id-copy@r1"
+            ],
+            [
+              "course-certificate",
+              "r1",
+              "fictional-evidence-register/course-certificate@r1"
+            ],
+            [
+              "invoice",
+              "r1",
+              "fictional-evidence-register/invoice@r1"
+            ],
+            [
+              "paid-receipt",
+              "r1",
+              "fictional-evidence-register/paid-receipt@r1"
+            ]
+          ],
+          "id": "file-original-receipt",
+          "stops": [
+            {
+              "id": "protected-visit",
+              "start": 60
+            },
+            {
+              "id": "file-dossier",
+              "start": 100
+            }
+          ]
+        }
+      ],
+      "id": "early-verification",
+      "stops": [
+        {
+          "id": "collect-attestation",
+          "start": 40
+        }
+      ],
+      "worlds": [
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 50,
+            "horizon": 180,
+            "input_sha256": "debc325592b623974b83bd518f9e5bd5de18126f5bb71de6d802b68ed6e15a02",
+            "revision": "forecast-issued-50",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "issued",
+          "observation": "issued",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 50,
+              "horizon": 180,
+              "input_sha256": "debc325592b623974b83bd518f9e5bd5de18126f5bb71de6d802b68ed6e15a02",
+              "revision": "forecast-issued-50",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "04e10f3f288c88be763f044c8b7acddc3975f36a88da53245e5b39c2e14e2911",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  50,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "b5563832afe66c85befc74f499ed6724d1877993830285356ea997bfd292722a",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "institution-attestation",
+                    "known_at": 50,
+                    "revision": "r2",
+                    "role": "attestation",
+                    "source": "hypothetical-acquisition/attestation-r2",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      50,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  50,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "42eadd45eedc1c4cffa7247808400d76241735be0087e6f731c8bcb7fbda747b",
+                "required_preparation": [],
+                "rule_known_at": 30,
+                "rule_revision": "policy-r2",
+                "rule_source": "fictional-reimbursement-policy/policy-r2#eligibility-documents",
+                "rule_window": [
+                  90,
+                  180
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "institution-attestation",
+                    "known_at": 50,
+                    "revision": "r2",
+                    "role": "attestation",
+                    "source": "hypothetical-acquisition/attestation-r2",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      50,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  90,
+                  160
+                ]
+              }
+            ],
+            "packet_sha256": "28ef06ca2f4be6ff8f5339b20da04014be8ecca081af544d4c93e0f1868c081d",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 50,
+            "stage_source": "hypothetical-status/issued",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        },
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 50,
+            "horizon": 180,
+            "input_sha256": "966ff0c0bf385b5220aef5af569316f2337e37a331ef5a7e107ea105083b8d51",
+            "revision": "forecast-missing-50",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "missing",
+          "observation": "missing",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 50,
+              "horizon": 180,
+              "input_sha256": "966ff0c0bf385b5220aef5af569316f2337e37a331ef5a7e107ea105083b8d51",
+              "revision": "forecast-missing-50",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "04e10f3f288c88be763f044c8b7acddc3975f36a88da53245e5b39c2e14e2911",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  50,
+                  90
+                ]
+              }
+            ],
+            "packet_sha256": "3334cea942890cdfedb4458c3a2b203757c7a3bbf7cab7566188d1af16cc27e6",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "MISSING",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 50,
+            "stage_source": "hypothetical-status/missing",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        },
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 50,
+            "horizon": 180,
+            "input_sha256": "0daedeade7e2dd75c6d9ed7f0ab813ec826cd434364f779f2c5cf45a3c0db652",
+            "revision": "forecast-revised-rule-50",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "revised-rule",
+          "observation": "revised-rule",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 50,
+              "horizon": 180,
+              "input_sha256": "0daedeade7e2dd75c6d9ed7f0ab813ec826cd434364f779f2c5cf45a3c0db652",
+              "revision": "forecast-revised-rule-50",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "04e10f3f288c88be763f044c8b7acddc3975f36a88da53245e5b39c2e14e2911",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  50,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "174bcc326b751d8bef2a1a552ae215d4850619541599420aa11ce4944d04f907",
+                "required_preparation": [],
+                "rule_known_at": 50,
+                "rule_revision": "policy-r3-hypothetical",
+                "rule_source": "fictional-amendment-r3",
+                "rule_window": [
+                  90,
+                  180
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  90,
+                  180
+                ]
+              }
+            ],
+            "packet_sha256": "d6e23bd00adf53f86f06cc06dda9adc0a9651a12a962fe66b01994feca6a88a9",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "MISSING",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 50,
+            "stage_source": "hypothetical-status/revised-rule",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        },
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 50,
+            "horizon": 180,
+            "input_sha256": "17118c5985f3b89ba3f10b190cd51097440d9e6675fd3dc9f6ad77ae08b9ab69",
+            "revision": "forecast-ack-unknown-50",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "ack-unknown",
+          "observation": "ack-unknown",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 50,
+              "horizon": 180,
+              "input_sha256": "17118c5985f3b89ba3f10b190cd51097440d9e6675fd3dc9f6ad77ae08b9ab69",
+              "revision": "forecast-ack-unknown-50",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [],
+            "packet_sha256": "99e7c597f72c8aec65699106d860c7049ed966fb423e14d8d7a898f1d30f8679",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "MISSING",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "ACK_UNKNOWN",
+            "stage_known_at": 50,
+            "stage_source": "hypothetical-status/ack-unknown",
+            "status": "VERIFY_SUBMISSION_STATUS",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        }
+      ]
+    },
+    {
+      "actions": [
+        {
+          "evidence": [],
+          "id": "hold-independent-visit",
+          "stops": [
+            {
+              "id": "protected-visit",
+              "start": 60
+            }
+          ]
+        },
+        {
+          "evidence": [
+            [
+              "id-copy",
+              "r1",
+              "fictional-evidence-register/id-copy@r1"
+            ],
+            [
+              "course-certificate",
+              "r1",
+              "fictional-evidence-register/course-certificate@r1"
+            ],
+            [
+              "institution-attestation",
+              "r2",
+              "hypothetical-acquisition/attestation-r2"
+            ]
+          ],
+          "id": "file-attestation",
+          "stops": [
+            {
+              "id": "protected-visit",
+              "start": 60
+            },
+            {
+              "id": "file-dossier",
+              "start": 100
+            }
+          ]
+        },
+        {
+          "evidence": [
+            [
+              "id-copy",
+              "r1",
+              "fictional-evidence-register/id-copy@r1"
+            ],
+            [
+              "course-certificate",
+              "r1",
+              "fictional-evidence-register/course-certificate@r1"
+            ],
+            [
+              "invoice",
+              "r1",
+              "fictional-evidence-register/invoice@r1"
+            ],
+            [
+              "paid-receipt",
+              "r1",
+              "fictional-evidence-register/paid-receipt@r1"
+            ]
+          ],
+          "id": "file-original-receipt",
+          "stops": [
+            {
+              "id": "protected-visit",
+              "start": 60
+            },
+            {
+              "id": "file-dossier",
+              "start": 100
+            }
+          ]
+        }
+      ],
+      "id": "ambiguous-verification",
+      "stops": [
+        {
+          "id": "collect-attestation",
+          "start": 40
+        }
+      ],
+      "worlds": [
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 50,
+            "horizon": 180,
+            "input_sha256": "debc325592b623974b83bd518f9e5bd5de18126f5bb71de6d802b68ed6e15a02",
+            "revision": "forecast-issued-50",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "issued",
+          "observation": "available-or-not",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 50,
+              "horizon": 180,
+              "input_sha256": "debc325592b623974b83bd518f9e5bd5de18126f5bb71de6d802b68ed6e15a02",
+              "revision": "forecast-issued-50",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "04e10f3f288c88be763f044c8b7acddc3975f36a88da53245e5b39c2e14e2911",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  50,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "b5563832afe66c85befc74f499ed6724d1877993830285356ea997bfd292722a",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "institution-attestation",
+                    "known_at": 50,
+                    "revision": "r2",
+                    "role": "attestation",
+                    "source": "hypothetical-acquisition/attestation-r2",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      50,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  50,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "42eadd45eedc1c4cffa7247808400d76241735be0087e6f731c8bcb7fbda747b",
+                "required_preparation": [],
+                "rule_known_at": 30,
+                "rule_revision": "policy-r2",
+                "rule_source": "fictional-reimbursement-policy/policy-r2#eligibility-documents",
+                "rule_window": [
+                  90,
+                  180
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "institution-attestation",
+                    "known_at": 50,
+                    "revision": "r2",
+                    "role": "attestation",
+                    "source": "hypothetical-acquisition/attestation-r2",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      50,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  90,
+                  160
+                ]
+              }
+            ],
+            "packet_sha256": "28ef06ca2f4be6ff8f5339b20da04014be8ecca081af544d4c93e0f1868c081d",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 50,
+            "stage_source": "hypothetical-status/issued",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        },
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 50,
+            "horizon": 180,
+            "input_sha256": "966ff0c0bf385b5220aef5af569316f2337e37a331ef5a7e107ea105083b8d51",
+            "revision": "forecast-missing-50",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "missing",
+          "observation": "available-or-not",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 50,
+              "horizon": 180,
+              "input_sha256": "966ff0c0bf385b5220aef5af569316f2337e37a331ef5a7e107ea105083b8d51",
+              "revision": "forecast-missing-50",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "04e10f3f288c88be763f044c8b7acddc3975f36a88da53245e5b39c2e14e2911",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  50,
+                  90
+                ]
+              }
+            ],
+            "packet_sha256": "3334cea942890cdfedb4458c3a2b203757c7a3bbf7cab7566188d1af16cc27e6",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "MISSING",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 50,
+            "stage_source": "hypothetical-status/missing",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        },
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 50,
+            "horizon": 180,
+            "input_sha256": "0daedeade7e2dd75c6d9ed7f0ab813ec826cd434364f779f2c5cf45a3c0db652",
+            "revision": "forecast-revised-rule-50",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "revised-rule",
+          "observation": "revised-rule",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 50,
+              "horizon": 180,
+              "input_sha256": "0daedeade7e2dd75c6d9ed7f0ab813ec826cd434364f779f2c5cf45a3c0db652",
+              "revision": "forecast-revised-rule-50",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "04e10f3f288c88be763f044c8b7acddc3975f36a88da53245e5b39c2e14e2911",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  50,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "174bcc326b751d8bef2a1a552ae215d4850619541599420aa11ce4944d04f907",
+                "required_preparation": [],
+                "rule_known_at": 50,
+                "rule_revision": "policy-r3-hypothetical",
+                "rule_source": "fictional-amendment-r3",
+                "rule_window": [
+                  90,
+                  180
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  90,
+                  180
+                ]
+              }
+            ],
+            "packet_sha256": "d6e23bd00adf53f86f06cc06dda9adc0a9651a12a962fe66b01994feca6a88a9",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "MISSING",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 50,
+            "stage_source": "hypothetical-status/revised-rule",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        },
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 50,
+            "horizon": 180,
+            "input_sha256": "17118c5985f3b89ba3f10b190cd51097440d9e6675fd3dc9f6ad77ae08b9ab69",
+            "revision": "forecast-ack-unknown-50",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "ack-unknown",
+          "observation": "ack-unknown",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 50,
+              "horizon": 180,
+              "input_sha256": "17118c5985f3b89ba3f10b190cd51097440d9e6675fd3dc9f6ad77ae08b9ab69",
+              "revision": "forecast-ack-unknown-50",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [],
+            "packet_sha256": "99e7c597f72c8aec65699106d860c7049ed966fb423e14d8d7a898f1d30f8679",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "MISSING",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "ACK_UNKNOWN",
+            "stage_known_at": 50,
+            "stage_source": "hypothetical-status/ack-unknown",
+            "status": "VERIFY_SUBMISSION_STATUS",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        }
+      ]
+    },
+    {
+      "actions": [
+        {
+          "evidence": [],
+          "id": "hold-independent-visit",
+          "stops": [
+            {
+              "id": "protected-visit",
+              "start": 60
+            }
+          ]
+        },
+        {
+          "evidence": [
+            [
+              "id-copy",
+              "r1",
+              "fictional-evidence-register/id-copy@r1"
+            ],
+            [
+              "course-certificate",
+              "r1",
+              "fictional-evidence-register/course-certificate@r1"
+            ],
+            [
+              "institution-attestation",
+              "r2",
+              "hypothetical-acquisition/attestation-r2"
+            ]
+          ],
+          "id": "file-attestation",
+          "stops": [
+            {
+              "id": "protected-visit",
+              "start": 60
+            },
+            {
+              "id": "file-dossier",
+              "start": 100
+            }
+          ]
+        },
+        {
+          "evidence": [
+            [
+              "id-copy",
+              "r1",
+              "fictional-evidence-register/id-copy@r1"
+            ],
+            [
+              "course-certificate",
+              "r1",
+              "fictional-evidence-register/course-certificate@r1"
+            ],
+            [
+              "invoice",
+              "r1",
+              "fictional-evidence-register/invoice@r1"
+            ],
+            [
+              "paid-receipt",
+              "r1",
+              "fictional-evidence-register/paid-receipt@r1"
+            ]
+          ],
+          "id": "file-original-receipt",
+          "stops": [
+            {
+              "id": "protected-visit",
+              "start": 60
+            },
+            {
+              "id": "file-dossier",
+              "start": 100
+            }
+          ]
+        }
+      ],
+      "id": "late-verification",
+      "stops": [
+        {
+          "id": "late-status-check",
+          "start": 50
+        }
+      ],
+      "worlds": [
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 70,
+            "horizon": 180,
+            "input_sha256": "7b0cf3c6b2d7d18ce37d57d5c5870c6d5eb1dadcb1c39c07f155ffca7265cbda",
+            "revision": "forecast-issued-70",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "issued",
+          "observation": "issued",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 70,
+              "horizon": 180,
+              "input_sha256": "7b0cf3c6b2d7d18ce37d57d5c5870c6d5eb1dadcb1c39c07f155ffca7265cbda",
+              "revision": "forecast-issued-70",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "bfab885b96d89d23f8ccba142c407fc416f6860c369d97dda9b62b4ed2f99ea8",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  70,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "c8234428c04ce27fc5404e40673b1c1af4276225a308dff014975aaddfbc9f04",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "institution-attestation",
+                    "known_at": 70,
+                    "revision": "r2",
+                    "role": "attestation",
+                    "source": "hypothetical-acquisition/attestation-r2",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      70,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  70,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "institution-attestation"
+                    ]
+                  }
+                ],
+                "option_id": "5a4939df9b8cb7607d6686f88a279187832fb01836909ec29bb2810c4a6f3852",
+                "required_preparation": [],
+                "rule_known_at": 30,
+                "rule_revision": "policy-r2",
+                "rule_source": "fictional-reimbursement-policy/policy-r2#eligibility-documents",
+                "rule_window": [
+                  90,
+                  180
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "institution-attestation",
+                    "known_at": 70,
+                    "revision": "r2",
+                    "role": "attestation",
+                    "source": "hypothetical-acquisition/attestation-r2",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      70,
+                      160
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  90,
+                  160
+                ]
+              }
+            ],
+            "packet_sha256": "3123e6bbb9dc322b0a6ec2a8d3cb16becf5d8783e6fbf4269e80b2e0234a36b3",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 70,
+            "stage_source": "hypothetical-status/issued",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        },
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 70,
+            "horizon": 180,
+            "input_sha256": "d89be8aa63615eb7fc1b472fcf492a9a5b77614e98e4d289f07657b4135e101f",
+            "revision": "forecast-missing-70",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "missing",
+          "observation": "missing",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 70,
+              "horizon": 180,
+              "input_sha256": "d89be8aa63615eb7fc1b472fcf492a9a5b77614e98e4d289f07657b4135e101f",
+              "revision": "forecast-missing-70",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "bfab885b96d89d23f8ccba142c407fc416f6860c369d97dda9b62b4ed2f99ea8",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  70,
+                  90
+                ]
+              }
+            ],
+            "packet_sha256": "edad2aff370f3d3e76d4503e0313808f382f55245e0f1b7f9f8fb879f3667ef0",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "MISSING",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 70,
+            "stage_source": "hypothetical-status/missing",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        },
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 70,
+            "horizon": 180,
+            "input_sha256": "5579ebd894cb2ee940a500115071f714239f6499b41d256235162a13761c9bb2",
+            "revision": "forecast-revised-rule-70",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "revised-rule",
+          "observation": "revised-rule",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 70,
+              "horizon": 180,
+              "input_sha256": "5579ebd894cb2ee940a500115071f714239f6499b41d256235162a13761c9bb2",
+              "revision": "forecast-revised-rule-70",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "bfab885b96d89d23f8ccba142c407fc416f6860c369d97dda9b62b4ed2f99ea8",
+                "required_preparation": [],
+                "rule_known_at": 0,
+                "rule_revision": "policy-r1",
+                "rule_source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+                "rule_window": [
+                  0,
+                  90
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  70,
+                  90
+                ]
+              },
+              {
+                "evidence_status": "OBSERVED_EVIDENCE",
+                "groups": [
+                  {
+                    "id": "identity",
+                    "records": [
+                      "id-copy"
+                    ]
+                  },
+                  {
+                    "id": "completion",
+                    "records": [
+                      "course-certificate"
+                    ]
+                  },
+                  {
+                    "id": "payment",
+                    "records": [
+                      "invoice",
+                      "paid-receipt"
+                    ]
+                  }
+                ],
+                "option_id": "b8ae71c63e67cd06e5c9b1ab37d5b6273e3a54b52df5b0d4cf9a8ea90722928e",
+                "required_preparation": [],
+                "rule_known_at": 70,
+                "rule_revision": "policy-r3-hypothetical",
+                "rule_source": "fictional-amendment-r3",
+                "rule_window": [
+                  90,
+                  180
+                ],
+                "selected": [
+                  {
+                    "after": null,
+                    "id": "course-certificate",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "completion",
+                    "source": "fictional-evidence-register/course-certificate@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "id-copy",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "identity",
+                    "source": "fictional-evidence-register/id-copy@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "invoice",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "invoice",
+                    "source": "fictional-evidence-register/invoice@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  },
+                  {
+                    "after": null,
+                    "id": "paid-receipt",
+                    "known_at": 0,
+                    "revision": "r1",
+                    "role": "receipt",
+                    "source": "fictional-evidence-register/paid-receipt@r1",
+                    "state": "SUPPORTED",
+                    "valid": [
+                      0,
+                      180
+                    ]
+                  }
+                ],
+                "window": [
+                  90,
+                  180
+                ]
+              }
+            ],
+            "packet_sha256": "adb354bcfca3dcd8bbf86a60b7aec750064656daba44bcea189425b4d46325bb",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "MISSING",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "PREPARING",
+            "stage_known_at": 70,
+            "stage_source": "hypothetical-status/revised-rule",
+            "status": "ROUTES_AVAILABLE",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        },
+        {
+          "expected": {
+            "case_id": "training-reimbursement-demo",
+            "cutoff": 70,
+            "horizon": 180,
+            "input_sha256": "b6a7ba6a5ca3c5e92a45ec90ffab539f2c3d997639cea6eb0f6d1e2dc9cfeab6",
+            "revision": "forecast-ack-unknown-70",
+            "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+          },
+          "id": "ack-unknown",
+          "observation": "ack-unknown",
+          "packet": {
+            "binding": {
+              "case_id": "training-reimbursement-demo",
+              "cutoff": 70,
+              "horizon": 180,
+              "input_sha256": "b6a7ba6a5ca3c5e92a45ec90ffab539f2c3d997639cea6eb0f6d1e2dc9cfeab6",
+              "revision": "forecast-ack-unknown-70",
+              "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+            },
+            "options": [],
+            "packet_sha256": "413337a2deef8e0672fa4484d582ab25177695c00acbef8cb74dd7232b385278",
+            "record_review": [
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "id-copy"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "course-certificate"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "invoice"
+              },
+              {
+                "disposition": "OBSERVED_SUPPORTED",
+                "id": "paid-receipt"
+              },
+              {
+                "disposition": "MISSING",
+                "id": "institution-attestation"
+              }
+            ],
+            "schema": "timed-dossier/v1",
+            "stage": "ACK_UNKNOWN",
+            "stage_known_at": 70,
+            "stage_source": "hypothetical-status/ack-unknown",
+            "status": "VERIFY_SUBMISSION_STATUS",
+            "submission": "NOT_PERFORMED",
+            "uncovered_windows": []
+          }
+        }
+      ]
+    }
+  ],
+  "preparation_tasks": [
+    "collect-attestation"
+  ],
+  "time_basis": "fictional-office-day:integer-minutes-from-08:00",
+  "world_ids": [
+    "issued",
+    "missing",
+    "revised-rule",
+    "ack-unknown"
+  ]
+}

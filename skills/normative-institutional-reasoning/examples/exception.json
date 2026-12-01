@@ -1,0 +1,92 @@
+{
+  "actions": [
+    "release_full",
+    "release_redacted",
+    "review",
+    "withhold"
+  ],
+  "facts": [
+    "valid_request",
+    "protected_content",
+    "redaction_feasible"
+  ],
+  "authorization": "open",
+  "rules": [
+    {
+      "id": "access_duty",
+      "when": {
+        "valid_request": true
+      },
+      "kind": "constraint",
+      "actions": [
+        "release_full",
+        "release_redacted"
+      ]
+    },
+    {
+      "id": "confidentiality",
+      "when": {
+        "protected_content": true
+      },
+      "kind": "constraint",
+      "actions": [
+        "release_redacted",
+        "review",
+        "withhold"
+      ]
+    },
+    {
+      "id": "redaction_unavailable",
+      "when": {
+        "redaction_feasible": false
+      },
+      "kind": "constraint",
+      "actions": [
+        "release_full",
+        "review",
+        "withhold"
+      ]
+    },
+    {
+      "id": "scoped_review_exception",
+      "when": {
+        "valid_request": true,
+        "protected_content": true,
+        "redaction_feasible": false
+      },
+      "kind": "constraint",
+      "actions": [
+        "review"
+      ],
+      "suppresses": [
+        "access_duty"
+      ]
+    }
+  ],
+  "worlds": [
+    {
+      "id": "ordinary",
+      "facts": {
+        "valid_request": true,
+        "protected_content": false,
+        "redaction_feasible": true
+      }
+    },
+    {
+      "id": "redactable",
+      "facts": {
+        "valid_request": true,
+        "protected_content": true,
+        "redaction_feasible": true
+      }
+    },
+    {
+      "id": "unredactable",
+      "facts": {
+        "valid_request": true,
+        "protected_content": true,
+        "redaction_feasible": false
+      }
+    }
+  ]
+}

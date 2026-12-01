@@ -80,18 +80,18 @@
     {
       "files": {
         "SKILL.md": "33bd2dc4110a9358187f7b36e0cdb018a73a6a231ae2aa889385353dc0724ea6",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "agents/openai.yaml": "6c91aafedf5670b8fb6ad4d433cc77ef96502aceb564eca766dd6e78b5025a24",
-        "scripts/test_effort_policy.py": "a757786ac6a7e0b129425444be654ca5fee4a0d64407c2bbae3aa68f693cec89",
-        "scripts/effort_policy.py": "7d450873a36edfb94d429da0c3ba469e4ec9397fb30b90becbccb5a89e97c451",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/adaptive-repair.json": "02b03bf3bb31f9c55880353b1560033ea72191f09198140b33f7d8aaeeb914d7",
         "examples/complementary-operations.json": "85e847f2811e8022f471e0da4bedb83bc5d5685d49ca848c4e9c926488c4280a",
         "examples/observed-L.json": "ba61b9de9c616fbb2df2c06e3aec480503de91b4e687481dfb72172671d54f26",
-        "examples/adaptive-repair.json": "02b03bf3bb31f9c55880353b1560033ea72191f09198140b33f7d8aaeeb914d7",
         "references/behavioral-evaluation.md": "fffd47e1037a94f2e6f5ca744b54ea0bd9489dce47a52e5fce9017741c62e8d1",
+        "references/finite-effort-policy.md": "d4865f1cb0afb8908fab6fa14d3a347e1b4f99b910fc71f9bf5d9ed46db5f0f8",
         "references/operation-selection-and-feedback.md": "2a58172124e7ff45f2345d32ef75b06247fc96f7e1bf6e473ee49b347a35bc78",
         "references/research-evidence.md": "5772e5d39be4b43d204cd1c9e6fa05a2d9ef778b8062fa35c2316879dac29135",
-        "references/finite-effort-policy.md": "d4865f1cb0afb8908fab6fa14d3a347e1b4f99b910fc71f9bf5d9ed46db5f0f8",
-        "references/specialist-composition.md": "58dafe02fa91e79efa5f510e4870f79970b2f48cba984646ef6a62ce7e13ca16"
+        "references/specialist-composition.md": "58dafe02fa91e79efa5f510e4870f79970b2f48cba984646ef6a62ce7e13ca16",
+        "scripts/effort_policy.py": "7d450873a36edfb94d429da0c3ba469e4ec9397fb30b90becbccb5a89e97c451",
+        "scripts/test_effort_policy.py": "a757786ac6a7e0b129425444be654ca5fee4a0d64407c2bbae3aa68f693cec89"
       },
       "last_change_note": "Keep exact current ACE v1.1, newer than v1.0 backup; adds target-preserving dependency elimination. Cumulative archive has no owner package; exact historical v1.1 original supplies full source.",
       "name": "adaptive-intellectual-effort",
@@ -331,6 +331,55 @@
     },
     {
       "files": {
+        "SKILL.md": "3e266433102a8d61b88fac432e60714b6027fbc14ceb3c5ce0ee9a9343ebaa5f",
+        "agents/openai.yaml": "d352983852a64dcc163a2ec71f17a12a015239c30c6d0ba12bcbc2a714da1edd",
+        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "examples/checkpoint-menu.json": "04de0d9d560d98114270c810a049b12a84f10c685395cc84f03e84a977ef7281",
+        "examples/checkpoint-menu.sha256": "fb11ffb9f8c284b85d732aac6008ffb01817ce1f84d662c2ee7c5f14386b9c36",
+        "examples/day.json": "05233a6b067583ff848cf27ad4d6105b9a34d14c1d1512c83cd6404fdeb2960d",
+        "examples/dossier-day.json": "4417569cd7d9b9e9560db01c43bc1c912738b2c4a8008c620d6c97fa31d9015d",
+        "references/checkpoint-menu.md": "4c98b88c646b3808e13dc6a4a0342ad540d6d727895822c7987ac5a2d7513652",
+        "references/dossier-window-planning.md": "496116165a928a9e8ae2a5f6b2382994872f9610f0e58e51b233df8a4ecf3709",
+        "references/logistics-contract.md": "5f20412f8d34d17211271254b9ed68b71e75fd192b0c06929ca2f1e5ac25b2c8",
+        "scripts/checkpoint_menu.py": "0d251f01133cc8458356d5a25fa2371d6573b0fd3f0d670e3c58bea196041039",
+        "scripts/dossier_contract.py": "fd9e1126be135bf37e204a96dac3b7395370f388e19f8de5af833324059588b2",
+        "scripts/dossier_itinerary.py": "426ec0d6edfac7057397c746e0625fe95d0df97e76f963e05c02a1c767c9d1d9",
+        "scripts/logistics.py": "fefaf24e806c40458f97bcfb25e3215bf16e554885aaa3afb17712e5ff9918e3",
+        "tests/test_checkpoint_menu.py": "4aa3ac8fac017c200950cb56f03c9c69bde279c60e856507fc80a62d49b0b697",
+        "tests/test_dossier_itinerary.py": "b7ce13bbb4fba1e342efc411bf4ff68e151e89b403b5a33d72fe8b40d61fec28",
+        "tests/test_logistics.py": "8306b0e926eb9acacd4b1447b63801d8b33fbe085075199af18922d1f2197724"
+      },
+      "last_change_note": "Retain newer exact mounted revision including dossier verification and observation-conditioned common commitments; do not replace it with earlier reader.",
+      "name": "commitment-aware-logistics",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/commitment-aware-logistics.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
+    },
+    {
+      "files": {
+        "SKILL.md": "ed60ea3bd60d6b75a9fa3ba20bb11851206faf4972327e8df27cd5fb46670ce4",
+        "agents/openai.yaml": "7cbe8c52e3245c7f1c796e0d56455950efd8509a2a856c3c518724562587f581",
+        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+        "examples/revisioned-dialogue.json": "883d1a454beb7a113162fdcc10f0650bd038fdcef13f02ff9b01014ed2b6bb94",
+        "examples/shared-room.json": "8227ea43262e1d8d4dc5c3d9f6291c34f89fc1d604a2186d58b348289de9149d",
+        "references/dialogue-contract.md": "174f039c6cdd733929563602c396353d467d6ba8a103d57d33491b15dc6804a6",
+        "references/revisioned-agreement.md": "1debd2f17aeaecba509355fc1c59223a768bd7b8ea200716c2f5faf34a381da2",
+        "scripts/dialogue.py": "619b8817db7f070da2f83ed3a1dcfbf9404d7dba25d0a209de7da6f764a3e954",
+        "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+        "scripts/revisioned_assent.py": "f43b15f063c4c31b1a7cdb8504e8fa6e289f77dbd51fd863fcdce5d0459acac8",
+        "tests/test_dialogue.py": "ac3c4448a07d8f757b436b250b673a1d57d5b3712b83493ae2480ee40a3326ed",
+        "tests/test_revisioned_assent.py": "1280a94ec83e856ec6c86074f6e6b1046ed239744afc4ac6e2e65a6b49710def"
+      },
+      "last_change_note": "Retain exact mounted revision, including scoped consent, protected routes, withdrawal and dialogue conditions.",
+      "name": "community-mediation-and-dialogue",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/community-mediation-and-dialogue.json",
+      "status": "ADMITTED",
+      "version": "1.1"
+    },
+    {
+      "files": {
         "SKILL.md": "43a3411183f313a785199b405c183168a784574ec7df16b148f4ee3479b92d3f",
         "agents/openai.yaml": "bcb567daa7fbe07bba85d1e901a0a4e93bae38054f951b60390c705f32f5a0e7",
         "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
@@ -492,16 +541,16 @@
     {
       "files": {
         "SKILL.md": "6f86c9d2fe5f2989980f6a263c86e3055b564828b81a3262a20eb6fce4075be3",
-        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
         "agents/openai.yaml": "cefe0fd33b3aaad50f333e34dbb27db91c7edf43d4937685ecc46b3a49467a19",
-        "scripts/test_monitor.py": "1b80eb68bfabc38ea11840b16b9a53fb05c32cc293d98286831bc1f3755af8ae",
-        "scripts/monitor.py": "cbdf16046f8c91489841513a4f9de7352b6db3faf1aa109b8eda938412fcf393",
-        "references/skill-trace.md": "efc225236fd04b8b59708ff09c17fdde60a317db9c079dae80d5ce790de8df47",
+        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "references/activation.md": "bcf261310b56de9d1dbce74aaf156797a6a0791a393781794b2318c42cdca464",
         "references/checkpoint-handoff.md": "b77471baa43a7f92e9692b995bcee30f726586c76f1375575de40111051577b4",
         "references/local-tools.md": "7d7be42edd3be03d006f1741f0e648118f4335873f750ccb8ab793c2e1544ce3",
-        "references/validation-cases.md": "736afe523bef767f1e2040d00e57404319615a220af42c2204c05d169c2e6d9c",
+        "references/skill-trace.md": "efc225236fd04b8b59708ff09c17fdde60a317db9c079dae80d5ce790de8df47",
         "references/specialist-routing.md": "0b2d5c1442a04e418340e2aa30e88a0c0482b04691ba05c4f573445d3693e94d",
-        "references/activation.md": "bcf261310b56de9d1dbce74aaf156797a6a0791a393781794b2318c42cdca464"
+        "references/validation-cases.md": "736afe523bef767f1e2040d00e57404319615a220af42c2204c05d169c2e6d9c",
+        "scripts/monitor.py": "cbdf16046f8c91489841513a4f9de7352b6db3faf1aa109b8eda938412fcf393",
+        "scripts/test_monitor.py": "1b80eb68bfabc38ea11840b16b9a53fb05c32cc293d98286831bc1f3755af8ae"
       },
       "last_change_note": "Keep exact current tree; preserve risk versus unknown capacity, observed trace versus invocation, revision-bound checkpoints and explicit no background claims.",
       "name": "conversation-continuity-monitor",
@@ -751,8 +800,8 @@
     {
       "files": {
         "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "agents/openai.yaml": "89297c79ed4c3be55f7394e14e662bdfd8e72b5fef1561da0ae1633501f63fbc",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "references/routing-cases.md": "d4724502bcadbdfe70ec747ee867b69eab0c4c0889329d74cb8212d0f3d5f85c",
         "references/unknown-register-contract.md": "794ad8d35590ebc870a57c69c7bb72b1ac0cb322e791229e99a7707cce435d7e"
       },
@@ -1152,10 +1201,10 @@
     {
       "files": {
         "SKILL.md": "f01c17f2abc3cc5c4e25cde7bb43f2e41f0aa1ea58ad11f4503ebac01622c6f8",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "agents/openai.yaml": "ee15b29c03966ba12540206f1455ea6efeee30736c9bdd1ee6d9744c743770df",
-        "references/routing-cases.md": "0e6f4e9b38a9f11cb5a12b408e9f04e2df8e1536e55d7ce39e3e0acb6d9c0554",
-        "references/goal-proxy-map.md": "d41da6bf9042f0b5d8c8d6947dd6193d4f5193c5dde8550256e5c3cd6e567c2a"
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/goal-proxy-map.md": "d41da6bf9042f0b5d8c8d6947dd6193d4f5193c5dde8550256e5c3cd6e567c2a",
+        "references/routing-cases.md": "0e6f4e9b38a9f11cb5a12b408e9f04e2df8e1536e55d7ce39e3e0acb6d9c0554"
       },
       "last_change_note": "Keep exact current tree; retain scientific results without converting tests or packages into method-benefit, installation, real outcome or authorization claims.",
       "name": "goal-proxy-drift-auditor",
@@ -1163,6 +1212,35 @@
       "source": "provenance/reconciliation/goal-proxy-drift-auditor.json",
       "status": "ADMITTED",
       "version": "unversioned"
+    },
+    {
+      "files": {
+        "SKILL.md": "1b7bc8b22c3a745095dd30fa8e5a93b54d4347c9374f97544d5fc9b1c2856f57",
+        "agents/openai.yaml": "a245dbae47d7337c3a5211d95ac8449c45a8b4452713e4a36624d044c8853c37",
+        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+        "examples/codesign-shared.json": "633f702bac861caf03175a0f2ee877c26c17bc1414e84ff7efc05ff4d88f25c9",
+        "examples/continuation.json": "eb7c3c639bb09e8cad3acb4960c28f91980a38848ebec2af062345e10edeebc4",
+        "examples/library-pickup.json": "944a8bf5ac75ac6a2ede4808086690d16e2b645b67e8e17a27ef3aac1494cad5",
+        "examples/role-handoffs.json": "a5c1ef61daef9144159fb0e40a1400ad5b6c1f0738a7b2c8b945b89a5b6660a9",
+        "references/case-continuation.md": "88547e24e8ad47ca2e76640b8fb7d97b78e563e05bdc2a3123fdfaa2698ea185",
+        "references/participatory-codesign.md": "1416da35d3dccf96ed35126e7d844f04d511822ba146bc6212b5d51c03a4735f",
+        "references/pickup-blueprint.md": "c856e3e68d20011a1faa38489f554ee055ef81155120e8a76b18cfa19887e119",
+        "references/role-handoff-contract.md": "f7343b44774979cb3790fc03d4c55170d1ab51e2fbc2df417deda068b429708d",
+        "scripts/continuation.py": "42f365a126ee79d4649b60f9b4c4b693d7e3e537f9fa752ee9d7de87831b5cb6",
+        "scripts/handoffs.py": "843d2e7261e4c5f2b7d8c93c0ca34c2a83cdc4110fcbb9d44607ca170b84077c",
+        "scripts/service.py": "862784e61bf0d571ad006ff5f7d7af0335f202e93861797e742756580b8d4116",
+        "tests/test_codesign.py": "750ceb5ad7d6542446fd50ef225dddd5a9b01e06a21aae048ec9dc16c31260a6",
+        "tests/test_handoffs.py": "6f104d56dc55e42d2c2c31df105e8ee4b4c3363263c751141b32dc1799bac780",
+        "tests/test_recovered_continuation.py": "c66f1f687ef90334b3b74e55c86e9723f436a4b1925732f754c1514fab2984f7",
+        "tests/test_recovery_paths.py": "8b250a3aed044a66c1b070c4c305966b395998ad7d42a0b7d4203d3ed3f1d721",
+        "tests/test_service.py": "99d4562f856408e951328fe1f23264c463a592d043ace2f531a01e117647d724"
+      },
+      "last_change_note": "Preserve current continuation and handoff functions; recover distinct reader guidance; allow alternative channel handoff for open service after applied receipt, distinguish unavailable pending channel, recovery authorization and inaccessible required context without leaking field names.",
+      "name": "human-centered-service-architecture",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/human-centered-service-architecture.json",
+      "status": "ADMITTED",
+      "version": "1.5-local"
     },
     {
       "files": {
@@ -1373,9 +1451,28 @@
     },
     {
       "files": {
+        "SKILL.md": "f80c4ffbc0730b26ca103588e87bb857284b287cfb65857490a3b243406e4aad",
+        "agents/openai.yaml": "3cde1a9f7bb1c24b7de670ea55f65b26db7047ba5cf60edddd71b8cb68c14781",
+        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+        "examples/closed.json": "3ad89eedf29f9b6eb4a76e2a1135b54af6b673173dd5950c1753258ecbc0ba68",
+        "examples/exception.json": "7517e123860c40a807d5fe1fdf3cc6f33f3400984445e24c24a4250f4e19fa75",
+        "examples/records.json": "292b6b3df6cdd85d2941336931a66abb27078911f7b9d9fcc4bd9dd9bc734c08",
+        "references/rule-contract.md": "05f86114face0ea6fb0bf36938f6908f83d568b34988555ffb4b0f15bd7c5a07",
+        "scripts/institutional.py": "04eb68e861a1b2d54384f02c42b9ac2d33e407774bf5d317dcc19e9e632ffe79",
+        "tests/test_institutional.py": "711a9e7be1f8649f2e926e3caa6ada02d566187fd96bac30e4aaa9087f766bbe"
+      },
+      "last_change_note": "Retain exact mounted revision and explicit rule evaluation with unknown treated separately from authorization.",
+      "name": "normative-institutional-reasoning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/normative-institutional-reasoning.json",
+      "status": "ADMITTED",
+      "version": "1.0"
+    },
+    {
+      "files": {
         "SKILL.md": "48cb46d24836aec39cb626f3029a820977358a4dc62683d091c2f671a009fb32",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "references/joint-obligations-w4h.md": "33cbd4c96ee8d5729a6ef5c16663545fa2480f1fb8de4796d980ff9285344620",
         "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
       },
@@ -1404,6 +1501,28 @@
       "source": "provenance/reconciliation/operational-state-reconciler.json",
       "status": "ADMITTED",
       "version": "1.1"
+    },
+    {
+      "files": {
+        "SKILL.md": "e7d0d4a7d89c68ad6f076ce1378264926396e654e32b61ac5ce7374640f685d0",
+        "agents/openai.yaml": "7989d79bcac960a776db79f0310210e40f924957e17e9bb9776850681fc01f86",
+        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "examples/pickup-learning-loop.json": "da2f4dfc66e2e91e4ee2a7c2d9846ea914ac38397f56c6fb1d06e2a12305234a",
+        "examples/protected-review.json": "82aca44a91aa3bb4a781ad2d6b30ec2b4b1238e6342de4b8960e2f9b1f739865",
+        "references/learning-loop-case.md": "4121fc1b265d6fae717bd7f562d04ebafc2709ec55c5ef71a62e5c08a3ff848f",
+        "references/protected-outcome-review.md": "8cd1cda0eadb174683fda3f7aae5aad1d8ac9978733f8670db9935c87300bb52",
+        "scripts/learning_loop.py": "f4c6938f27ec3cc79db2f885eb347efc1eb4c0c01e4aa1487da0954ca99a26ce",
+        "scripts/protected_review.py": "0f38f04ac2481dd0e19b89a9e1f7ee18267a6582536448368ca99322fbc0a6cb",
+        "tests/test_learning_loop.py": "d05f3f54175a5c72b30f97efe1a689e699d299deb132d2c81522f43d9ab7a841",
+        "tests/test_protected_cases.py": "033a319792352189dcab10091d5c21b34e2cff4460b21f2cbd685514c9b44ed0",
+        "tests/test_protected_review.py": "2978e1e0b9d8a276894cc6e1928f8ce2fc8bff81f565f7a73f9faab00d003b81"
+      },
+      "last_change_note": "Optional named protected challenge cases; compute individual gain intervals and detect definite or possible loss even when aggregate protected group is nondecreasing.",
+      "name": "organizational-learning-and-change",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/organizational-learning-and-change.json",
+      "status": "ADMITTED",
+      "version": "1.2"
     },
     {
       "files": {
@@ -1484,6 +1603,28 @@
       "source": "provenance/reconciliation/preserve-first-repair.json",
       "status": "ADMITTED",
       "version": "3.5"
+    },
+    {
+      "files": {
+        "SKILL.md": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c",
+        "agents/openai.yaml": "99603f28b6763e5db26034987a2d459373e46e671c324f76ad5dc931f6fabe53",
+        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "examples/timed-training-reimbursement.json": "6d321e4e0010debc8652dbbefc5126db458da1212342025e4a1d38a60ebd0b31",
+        "examples/training-reimbursement.json": "844f231c2e80d405e030c46ed7ef1aafe1709f14348d518cdb053b437311c648",
+        "references/case-navigation.md": "5332c8fb304a1fb8ecf37ac5b02db238ca70155e952692d2c2672493e6a18826",
+        "references/timed-evidence-routes.md": "3e9ffc4afac8327005f03f960ce584591004a8bcd34896e4c678ffe54ab88a87",
+        "scripts/case_routes.py": "1e60448c1c2ed61485550f45e46906ad3969c3000e20ddc173e45c53d5fe0ca5",
+        "scripts/dossier_contract.py": "fd9e1126be135bf37e204a96dac3b7395370f388e19f8de5af833324059588b2",
+        "scripts/timed_routes.py": "70dfe3e9d8a36d59f4277b0fcada1e2aa23fa8850067d56066bcfac3814282b9",
+        "tests/test_routes.py": "9cab37790b07ab6c8ccc049bf1284c9621a8d0cd8b1f56a50f88f7a4e8952f64",
+        "tests/test_timed_routes.py": "d4b0750acfb25c41dd942b25bc8f09e739a661cfc88aa4f542c99a4df1c25e77"
+      },
+      "last_change_note": "Retain exact mounted revision including conditional evidence and timed dossier with source-bound document validity.",
+      "name": "procedural-case-navigation",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/procedural-case-navigation.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {
@@ -1631,11 +1772,11 @@
       "last_change_note": "ENHANCE v1.1, scoped current-source repair. Exact identifier and declared target/revision binding, conservative abstention; original 11 plus 21 new synthetic tests. Complete mounted source and pinned entry match; unavailable full backup resource comparison explicitly open.",
       "name": "scientific-reference-guard",
       "native_installation": "NOT_VERIFIED",
+      "rm1_scope": "EXCLUDED_OWNER_SCOPE",
+      "rm1_scope_record": "provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json",
       "source": "provenance/reconciliation/scientific-reference-guard.json",
       "status": "ADMITTED",
-      "version": "1.1",
-      "rm1_scope": "EXCLUDED_OWNER_SCOPE",
-      "rm1_scope_record": "provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json"
+      "version": "1.1"
     },
     {
       "files": {

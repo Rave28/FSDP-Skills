@@ -1,0 +1,15 @@
+{
+  "actions":["publish","inspect","defer"],
+  "facts":["approval","restricted"],
+  "authorization":"explicit",
+  "rules":[
+    {"id":"inspect_grant","when":{},"kind":"permission","actions":["inspect","defer"]},
+    {"id":"publication_grant","when":{"approval":true},"kind":"permission","actions":["publish"]},
+    {"id":"restricted_content","when":{"restricted":true},"kind":"constraint","actions":["inspect","defer"]}
+  ],
+  "worlds":[
+    {"id":"approved_unrestricted","facts":{"approval":true,"restricted":false}},
+    {"id":"approved_restricted","facts":{"approval":true,"restricted":true}},
+    {"id":"not_approved","facts":{"approval":false,"restricted":false}}
+  ]
+}

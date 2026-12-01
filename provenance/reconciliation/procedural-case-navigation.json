@@ -1,0 +1,205 @@
+{
+  "admission_scope": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "batch": "W05B",
+  "decision": "KEEP",
+  "functional_delta": "Retain exact mounted revision including conditional evidence and timed dossier with source-bound document validity.",
+  "local_test_methods": 35,
+  "mounted_source_files": {
+    "SKILL.md": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c",
+    "agents/openai.yaml": "99603f28b6763e5db26034987a2d459373e46e671c324f76ad5dc931f6fabe53",
+    "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+    "examples/timed-training-reimbursement.json": "6d321e4e0010debc8652dbbefc5126db458da1212342025e4a1d38a60ebd0b31",
+    "examples/training-reimbursement.json": "844f231c2e80d405e030c46ed7ef1aafe1709f14348d518cdb053b437311c648",
+    "references/case-navigation.md": "5332c8fb304a1fb8ecf37ac5b02db238ca70155e952692d2c2672493e6a18826",
+    "references/timed-evidence-routes.md": "3e9ffc4afac8327005f03f960ce584591004a8bcd34896e4c678ffe54ab88a87",
+    "scripts/case_routes.py": "1e60448c1c2ed61485550f45e46906ad3969c3000e20ddc173e45c53d5fe0ca5",
+    "scripts/dossier_contract.py": "fd9e1126be135bf37e204a96dac3b7395370f388e19f8de5af833324059588b2",
+    "scripts/timed_routes.py": "70dfe3e9d8a36d59f4277b0fcada1e2aa23fa8850067d56066bcfac3814282b9",
+    "tests/test_routes.py": "9cab37790b07ab6c8ccc049bf1284c9621a8d0cd8b1f56a50f88f7a4e8952f64",
+    "tests/test_timed_routes.py": "d4b0750acfb25c41dd942b25bc8f09e739a661cfc88aa4f542c99a4df1c25e77"
+  },
+  "name": "procedural-case-navigation",
+  "package_sha256": "c6324a145c963f052ef153fd569478620d3931e4d38745a2f1e61e6d882e3515",
+  "rollback": "Revert scoped admission PR; preserve prior main and historical evidence.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c",
+    "agents/openai.yaml": "99603f28b6763e5db26034987a2d459373e46e671c324f76ad5dc931f6fabe53",
+    "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+    "examples/timed-training-reimbursement.json": "6d321e4e0010debc8652dbbefc5126db458da1212342025e4a1d38a60ebd0b31",
+    "examples/training-reimbursement.json": "844f231c2e80d405e030c46ed7ef1aafe1709f14348d518cdb053b437311c648",
+    "references/case-navigation.md": "5332c8fb304a1fb8ecf37ac5b02db238ca70155e952692d2c2672493e6a18826",
+    "references/timed-evidence-routes.md": "3e9ffc4afac8327005f03f960ce584591004a8bcd34896e4c678ffe54ab88a87",
+    "scripts/case_routes.py": "1e60448c1c2ed61485550f45e46906ad3969c3000e20ddc173e45c53d5fe0ca5",
+    "scripts/dossier_contract.py": "fd9e1126be135bf37e204a96dac3b7395370f388e19f8de5af833324059588b2",
+    "scripts/timed_routes.py": "70dfe3e9d8a36d59f4277b0fcada1e2aa23fa8850067d56066bcfac3814282b9",
+    "tests/test_routes.py": "9cab37790b07ab6c8ccc049bf1284c9621a8d0cd8b1f56a50f88f7a4e8952f64",
+    "tests/test_timed_routes.py": "d4b0750acfb25c41dd942b25bc8f09e739a661cfc88aa4f542c99a4df1c25e77"
+  },
+  "source_binding": {
+    "backup_entry_sha256": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c",
+    "backup_entry_status": "INDEXED_ENTRY_PIN_MATCH",
+    "full_pinned_backup_or_seed_container_verified": false,
+    "historical_trees": [
+      {
+        "archive_sha256": "ba3cf75a97b9d8c24a59362c6e29f26425ba7685883b351a7031a4874e5cfd01",
+        "entry_sha256": "66c1457e8e317926b71a7dfc04a529baadb1ca99aaa34a70dfe41352d246c1c4",
+        "file_count": "7",
+        "file_dispositions": {
+          "SKILL.md": "PRESERVED_BY_REVIEWED_REVISION",
+          "agents/openai.yaml": "EXACT_SELECTED",
+          "assets/icon.svg": "PRESERVED_BY_REVIEWED_REVISION",
+          "examples/training-reimbursement.json": "EXACT_SELECTED",
+          "references/case-navigation.md": "EXACT_SELECTED",
+          "scripts/case_routes.py": "EXACT_SELECTED",
+          "tests/test_routes.py": "EXACT_SELECTED"
+        },
+        "file_sha256": {
+          "SKILL.md": "66c1457e8e317926b71a7dfc04a529baadb1ca99aaa34a70dfe41352d246c1c4",
+          "agents/openai.yaml": "99603f28b6763e5db26034987a2d459373e46e671c324f76ad5dc931f6fabe53",
+          "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+          "examples/training-reimbursement.json": "844f231c2e80d405e030c46ed7ef1aafe1709f14348d518cdb053b437311c648",
+          "references/case-navigation.md": "5332c8fb304a1fb8ecf37ac5b02db238ca70155e952692d2c2672493e6a18826",
+          "scripts/case_routes.py": "1e60448c1c2ed61485550f45e46906ad3969c3000e20ddc173e45c53d5fe0ca5",
+          "tests/test_routes.py": "9cab37790b07ab6c8ccc049bf1284c9621a8d0cd8b1f56a50f88f7a4e8952f64"
+        },
+        "heading": "Procedural Case Navigation v1.0",
+        "tree_sha256": "7502c16669b085bf4eadfb3e7d795afedb8da1f65cacf838efaf9b4b2346a133",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "b6e7478d1f9013e9a771643185edf21856befd2ad9c0dcfee8beceb841fe34db",
+        "entry_sha256": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c",
+        "file_count": "12",
+        "file_dispositions": {
+          "SKILL.md": "EXACT_SELECTED",
+          "agents/openai.yaml": "EXACT_SELECTED",
+          "assets/icon.svg": "PRESERVED_BY_REVIEWED_REVISION",
+          "examples/timed-training-reimbursement.json": "EXACT_SELECTED",
+          "examples/training-reimbursement.json": "EXACT_SELECTED",
+          "references/case-navigation.md": "EXACT_SELECTED",
+          "references/timed-evidence-routes.md": "EXACT_SELECTED",
+          "scripts/case_routes.py": "EXACT_SELECTED",
+          "scripts/dossier_contract.py": "EXACT_SELECTED",
+          "scripts/timed_routes.py": "EXACT_SELECTED",
+          "tests/test_routes.py": "EXACT_SELECTED",
+          "tests/test_timed_routes.py": "EXACT_SELECTED"
+        },
+        "file_sha256": {
+          "SKILL.md": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c",
+          "agents/openai.yaml": "99603f28b6763e5db26034987a2d459373e46e671c324f76ad5dc931f6fabe53",
+          "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+          "examples/timed-training-reimbursement.json": "6d321e4e0010debc8652dbbefc5126db458da1212342025e4a1d38a60ebd0b31",
+          "examples/training-reimbursement.json": "844f231c2e80d405e030c46ed7ef1aafe1709f14348d518cdb053b437311c648",
+          "references/case-navigation.md": "5332c8fb304a1fb8ecf37ac5b02db238ca70155e952692d2c2672493e6a18826",
+          "references/timed-evidence-routes.md": "3e9ffc4afac8327005f03f960ce584591004a8bcd34896e4c678ffe54ab88a87",
+          "scripts/case_routes.py": "1e60448c1c2ed61485550f45e46906ad3969c3000e20ddc173e45c53d5fe0ca5",
+          "scripts/dossier_contract.py": "fd9e1126be135bf37e204a96dac3b7395370f388e19f8de5af833324059588b2",
+          "scripts/timed_routes.py": "70dfe3e9d8a36d59f4277b0fcada1e2aa23fa8850067d56066bcfac3814282b9",
+          "tests/test_routes.py": "9cab37790b07ab6c8ccc049bf1284c9621a8d0cd8b1f56a50f88f7a4e8952f64",
+          "tests/test_timed_routes.py": "d4b0750acfb25c41dd942b25bc8f09e739a661cfc88aa4f542c99a4df1c25e77"
+        },
+        "heading": "Procedural Case Navigation v1.1-local",
+        "tree_sha256": "22c1aac067f1921c9d527c86251339b029b6915f57a7e14e60695f4855638caa",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "7e77625c35c3daa6bddaf92afd8b691d3ebf282cd7580d53a4836e9c9012ecd4",
+        "entry_sha256": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c",
+        "file_count": "1",
+        "file_dispositions": {
+          "SKILL.md": "EXACT_SELECTED"
+        },
+        "file_sha256": {
+          "SKILL.md": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c"
+        },
+        "heading": "Procedural Case Navigation v1.1-local",
+        "tree_sha256": "c293615e98fbc7f4901376fa3decb550191430c5377c5a8fbc0c5ec8ff69d099",
+        "tree_status": "ENTRYPOINT_ONLY"
+      },
+      {
+        "archive_sha256": "73d17a5a6c2dc0510b913cc7edc37992fcb2b66ff2a6e417125e260eb55ea8c4",
+        "entry_sha256": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c",
+        "file_count": "12",
+        "file_dispositions": {
+          "SKILL.md": "EXACT_SELECTED",
+          "agents/openai.yaml": "EXACT_SELECTED",
+          "assets/icon.svg": "EXACT_SELECTED",
+          "examples/timed-training-reimbursement.json": "EXACT_SELECTED",
+          "examples/training-reimbursement.json": "EXACT_SELECTED",
+          "references/case-navigation.md": "EXACT_SELECTED",
+          "references/timed-evidence-routes.md": "EXACT_SELECTED",
+          "scripts/case_routes.py": "EXACT_SELECTED",
+          "scripts/dossier_contract.py": "EXACT_SELECTED",
+          "scripts/timed_routes.py": "EXACT_SELECTED",
+          "tests/test_routes.py": "EXACT_SELECTED",
+          "tests/test_timed_routes.py": "EXACT_SELECTED"
+        },
+        "file_sha256": {
+          "SKILL.md": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c",
+          "agents/openai.yaml": "99603f28b6763e5db26034987a2d459373e46e671c324f76ad5dc931f6fabe53",
+          "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+          "examples/timed-training-reimbursement.json": "6d321e4e0010debc8652dbbefc5126db458da1212342025e4a1d38a60ebd0b31",
+          "examples/training-reimbursement.json": "844f231c2e80d405e030c46ed7ef1aafe1709f14348d518cdb053b437311c648",
+          "references/case-navigation.md": "5332c8fb304a1fb8ecf37ac5b02db238ca70155e952692d2c2672493e6a18826",
+          "references/timed-evidence-routes.md": "3e9ffc4afac8327005f03f960ce584591004a8bcd34896e4c678ffe54ab88a87",
+          "scripts/case_routes.py": "1e60448c1c2ed61485550f45e46906ad3969c3000e20ddc173e45c53d5fe0ca5",
+          "scripts/dossier_contract.py": "fd9e1126be135bf37e204a96dac3b7395370f388e19f8de5af833324059588b2",
+          "scripts/timed_routes.py": "70dfe3e9d8a36d59f4277b0fcada1e2aa23fa8850067d56066bcfac3814282b9",
+          "tests/test_routes.py": "9cab37790b07ab6c8ccc049bf1284c9621a8d0cd8b1f56a50f88f7a4e8952f64",
+          "tests/test_timed_routes.py": "d4b0750acfb25c41dd942b25bc8f09e739a661cfc88aa4f542c99a4df1c25e77"
+        },
+        "heading": "Procedural Case Navigation v1.1-local",
+        "tree_sha256": "f4e87f4728b4713089a7ecf9625a0b86126b3260ea2c975fa9f668f302b00eb9",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "mount_entry_heading": "# Procedural Case Navigation v1.1-local",
+    "mount_seed_entry_pin_matched": true,
+    "origins": [
+      {
+        "archive_sha256": "73d17a5a6c2dc0510b913cc7edc37992fcb2b66ff2a6e417125e260eb55ea8c4",
+        "observed_container_sha256": "73d17a5a6c2dc0510b913cc7edc37992fcb2b66ff2a6e417125e260eb55ea8c4",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "f4e87f4728b4713089a7ecf9625a0b86126b3260ea2c975fa9f668f302b00eb9"
+      },
+      {
+        "archive_sha256": "7e77625c35c3daa6bddaf92afd8b691d3ebf282cd7580d53a4836e9c9012ecd4",
+        "observed_container_sha256": null,
+        "original_container_identity_matched": false,
+        "owner_tree_content_matched_in_container": false,
+        "status": "ORIGINAL_CONTAINER_NOT_AVAILABLE",
+        "tree_sha256": "c293615e98fbc7f4901376fa3decb550191430c5377c5a8fbc0c5ec8ff69d099"
+      },
+      {
+        "archive_sha256": "802a2c0cdea3a62b9614fb8cb900ef3343ca0eb968f93ea6c47dcbd3500fd7fa",
+        "observed_container_sha256": "802a2c0cdea3a62b9614fb8cb900ef3343ca0eb968f93ea6c47dcbd3500fd7fa",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "f4e87f4728b4713089a7ecf9625a0b86126b3260ea2c975fa9f668f302b00eb9"
+      },
+      {
+        "archive_sha256": "b6e7478d1f9013e9a771643185edf21856befd2ad9c0dcfee8beceb841fe34db",
+        "observed_container_sha256": "b6e7478d1f9013e9a771643185edf21856befd2ad9c0dcfee8beceb841fe34db",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "22c1aac067f1921c9d527c86251339b029b6915f57a7e14e60695f4855638caa"
+      },
+      {
+        "archive_sha256": "ba3cf75a97b9d8c24a59362c6e29f26425ba7685883b351a7031a4874e5cfd01",
+        "observed_container_sha256": "ba3cf75a97b9d8c24a59362c6e29f26425ba7685883b351a7031a4874e5cfd01",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "7502c16669b085bf4eadfb3e7d795afedb8da1f65cacf838efaf9b4b2346a133"
+      }
+    ],
+    "reader_observed_heading_version": "v1.1-local",
+    "seed_entry_sha256": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c"
+  },
+  "version": "1.1-local"
+}

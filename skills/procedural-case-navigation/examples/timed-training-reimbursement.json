@@ -1,0 +1,153 @@
+{
+  "case_id": "training-reimbursement-demo",
+  "cutoff": 30,
+  "horizon": 180,
+  "records": [
+    {
+      "after": null,
+      "id": "id-copy",
+      "known_at": 0,
+      "revision": "r1",
+      "role": "identity",
+      "source": "fictional-evidence-register/id-copy@r1",
+      "state": "SUPPORTED",
+      "valid": [
+        0,
+        180
+      ]
+    },
+    {
+      "after": null,
+      "id": "course-certificate",
+      "known_at": 0,
+      "revision": "r1",
+      "role": "completion",
+      "source": "fictional-evidence-register/course-certificate@r1",
+      "state": "SUPPORTED",
+      "valid": [
+        0,
+        180
+      ]
+    },
+    {
+      "after": null,
+      "id": "invoice",
+      "known_at": 0,
+      "revision": "r1",
+      "role": "invoice",
+      "source": "fictional-evidence-register/invoice@r1",
+      "state": "SUPPORTED",
+      "valid": [
+        0,
+        180
+      ]
+    },
+    {
+      "after": null,
+      "id": "paid-receipt",
+      "known_at": 0,
+      "revision": "r1",
+      "role": "receipt",
+      "source": "fictional-evidence-register/paid-receipt@r1",
+      "state": "SUPPORTED",
+      "valid": [
+        0,
+        180
+      ]
+    },
+    {
+      "after": "collect-attestation",
+      "id": "institution-attestation",
+      "known_at": 30,
+      "revision": "r1",
+      "role": "attestation",
+      "source": "fictional-evidence-register/institution-attestation@r1",
+      "state": "PLANNED",
+      "valid": [
+        40,
+        160
+      ]
+    }
+  ],
+  "revision": "case-r2",
+  "rules": [
+    {
+      "groups": [
+        {
+          "alternatives": [
+            [
+              "identity"
+            ]
+          ],
+          "id": "identity"
+        },
+        {
+          "alternatives": [
+            [
+              "completion"
+            ]
+          ],
+          "id": "completion"
+        },
+        {
+          "alternatives": [
+            [
+              "invoice",
+              "receipt"
+            ],
+            [
+              "attestation"
+            ]
+          ],
+          "id": "payment"
+        }
+      ],
+      "known_at": 0,
+      "revision": "policy-r1",
+      "source": "fictional-reimbursement-policy/policy-r1#eligibility-documents",
+      "window": [
+        0,
+        90
+      ]
+    },
+    {
+      "groups": [
+        {
+          "alternatives": [
+            [
+              "identity"
+            ]
+          ],
+          "id": "identity"
+        },
+        {
+          "alternatives": [
+            [
+              "completion"
+            ]
+          ],
+          "id": "completion"
+        },
+        {
+          "alternatives": [
+            [
+              "attestation"
+            ]
+          ],
+          "id": "payment"
+        }
+      ],
+      "known_at": 30,
+      "revision": "policy-r2",
+      "source": "fictional-reimbursement-policy/policy-r2#eligibility-documents",
+      "window": [
+        90,
+        180
+      ]
+    }
+  ],
+  "stage": "PREPARING",
+  "stage_known_at": 30,
+  "stage_source": "fictional-status-register/r2",
+  "time_basis": "fictional-office-day:integer-minutes-from-08:00"
+}

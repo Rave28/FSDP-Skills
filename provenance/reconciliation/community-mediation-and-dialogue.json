@@ -1,0 +1,131 @@
+{
+  "admission_scope": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "batch": "W05B",
+  "decision": "KEEP",
+  "functional_delta": "Retain exact mounted revision, including scoped consent, protected routes, withdrawal and dialogue conditions.",
+  "local_test_methods": 26,
+  "mounted_source_files": {
+    "SKILL.md": "ed60ea3bd60d6b75a9fa3ba20bb11851206faf4972327e8df27cd5fb46670ce4",
+    "agents/openai.yaml": "7cbe8c52e3245c7f1c796e0d56455950efd8509a2a856c3c518724562587f581",
+    "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+    "examples/revisioned-dialogue.json": "883d1a454beb7a113162fdcc10f0650bd038fdcef13f02ff9b01014ed2b6bb94",
+    "examples/shared-room.json": "8227ea43262e1d8d4dc5c3d9f6291c34f89fc1d604a2186d58b348289de9149d",
+    "references/dialogue-contract.md": "174f039c6cdd733929563602c396353d467d6ba8a103d57d33491b15dc6804a6",
+    "references/revisioned-agreement.md": "1debd2f17aeaecba509355fc1c59223a768bd7b8ea200716c2f5faf34a381da2",
+    "scripts/dialogue.py": "619b8817db7f070da2f83ed3a1dcfbf9404d7dba25d0a209de7da6f764a3e954",
+    "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+    "scripts/revisioned_assent.py": "f43b15f063c4c31b1a7cdb8504e8fa6e289f77dbd51fd863fcdce5d0459acac8",
+    "tests/test_dialogue.py": "ac3c4448a07d8f757b436b250b673a1d57d5b3712b83493ae2480ee40a3326ed",
+    "tests/test_revisioned_assent.py": "1280a94ec83e856ec6c86074f6e6b1046ed239744afc4ac6e2e65a6b49710def"
+  },
+  "name": "community-mediation-and-dialogue",
+  "package_sha256": "a2d12a3c5ca01698c6b73196a77eb611cef6edb6cd57033c88e113f26b133b18",
+  "rollback": "Revert scoped admission PR; preserve prior main and historical evidence.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "ed60ea3bd60d6b75a9fa3ba20bb11851206faf4972327e8df27cd5fb46670ce4",
+    "agents/openai.yaml": "7cbe8c52e3245c7f1c796e0d56455950efd8509a2a856c3c518724562587f581",
+    "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+    "examples/revisioned-dialogue.json": "883d1a454beb7a113162fdcc10f0650bd038fdcef13f02ff9b01014ed2b6bb94",
+    "examples/shared-room.json": "8227ea43262e1d8d4dc5c3d9f6291c34f89fc1d604a2186d58b348289de9149d",
+    "references/dialogue-contract.md": "174f039c6cdd733929563602c396353d467d6ba8a103d57d33491b15dc6804a6",
+    "references/revisioned-agreement.md": "1debd2f17aeaecba509355fc1c59223a768bd7b8ea200716c2f5faf34a381da2",
+    "scripts/dialogue.py": "619b8817db7f070da2f83ed3a1dcfbf9404d7dba25d0a209de7da6f764a3e954",
+    "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+    "scripts/revisioned_assent.py": "f43b15f063c4c31b1a7cdb8504e8fa6e289f77dbd51fd863fcdce5d0459acac8",
+    "tests/test_dialogue.py": "ac3c4448a07d8f757b436b250b673a1d57d5b3712b83493ae2480ee40a3326ed",
+    "tests/test_revisioned_assent.py": "1280a94ec83e856ec6c86074f6e6b1046ed239744afc4ac6e2e65a6b49710def"
+  },
+  "source_binding": {
+    "backup_entry_sha256": "ed60ea3bd60d6b75a9fa3ba20bb11851206faf4972327e8df27cd5fb46670ce4",
+    "backup_entry_status": "INDEXED_ENTRY_PIN_MATCH",
+    "full_pinned_backup_or_seed_container_verified": false,
+    "historical_trees": [
+      {
+        "archive_sha256": "72ce5ac2a5c6e2d41c7b9a4f158a47e4beb25e26c32f37b8d98ee67def55a5dd",
+        "entry_sha256": "a016ed7b607e9cdc51eade9b3bdafdc39f1e8ea2485fc339b616ed8ded13aec5",
+        "file_count": "7",
+        "file_dispositions": {
+          "SKILL.md": "PRESERVED_BY_REVIEWED_REVISION",
+          "agents/openai.yaml": "PRESERVED_BY_REVIEWED_REVISION",
+          "examples/shared-room.json": "EXACT_SELECTED",
+          "references/dialogue-contract.md": "EXACT_SELECTED",
+          "scripts/dialogue.py": "EXACT_SELECTED",
+          "scripts/exact_io.py": "EXACT_SELECTED",
+          "tests/test_dialogue.py": "EXACT_SELECTED"
+        },
+        "file_sha256": {
+          "SKILL.md": "a016ed7b607e9cdc51eade9b3bdafdc39f1e8ea2485fc339b616ed8ded13aec5",
+          "agents/openai.yaml": "88020894a60f856e7aaf3f209875bade40ebbde517f2be035ce08dbecb5e5e99",
+          "examples/shared-room.json": "8227ea43262e1d8d4dc5c3d9f6291c34f89fc1d604a2186d58b348289de9149d",
+          "references/dialogue-contract.md": "174f039c6cdd733929563602c396353d467d6ba8a103d57d33491b15dc6804a6",
+          "scripts/dialogue.py": "619b8817db7f070da2f83ed3a1dcfbf9404d7dba25d0a209de7da6f764a3e954",
+          "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+          "tests/test_dialogue.py": "ac3c4448a07d8f757b436b250b673a1d57d5b3712b83493ae2480ee40a3326ed"
+        },
+        "heading": "Community Mediation & Institutional Dialogue v1.0",
+        "tree_sha256": "f2054dd57340a66ddb093e3272599389a5aae0b92c539425dd773d195deb8b1d",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "1d59f23e358f43e967137d60aa951527d97485c53f56681afc48de477012c9ac",
+        "entry_sha256": "ed60ea3bd60d6b75a9fa3ba20bb11851206faf4972327e8df27cd5fb46670ce4",
+        "file_count": "12",
+        "file_dispositions": {
+          "SKILL.md": "EXACT_SELECTED",
+          "agents/openai.yaml": "EXACT_SELECTED",
+          "assets/icon.svg": "EXACT_SELECTED",
+          "examples/revisioned-dialogue.json": "EXACT_SELECTED",
+          "examples/shared-room.json": "EXACT_SELECTED",
+          "references/dialogue-contract.md": "EXACT_SELECTED",
+          "references/revisioned-agreement.md": "EXACT_SELECTED",
+          "scripts/dialogue.py": "EXACT_SELECTED",
+          "scripts/exact_io.py": "EXACT_SELECTED",
+          "scripts/revisioned_assent.py": "EXACT_SELECTED",
+          "tests/test_dialogue.py": "EXACT_SELECTED",
+          "tests/test_revisioned_assent.py": "EXACT_SELECTED"
+        },
+        "file_sha256": {
+          "SKILL.md": "ed60ea3bd60d6b75a9fa3ba20bb11851206faf4972327e8df27cd5fb46670ce4",
+          "agents/openai.yaml": "7cbe8c52e3245c7f1c796e0d56455950efd8509a2a856c3c518724562587f581",
+          "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+          "examples/revisioned-dialogue.json": "883d1a454beb7a113162fdcc10f0650bd038fdcef13f02ff9b01014ed2b6bb94",
+          "examples/shared-room.json": "8227ea43262e1d8d4dc5c3d9f6291c34f89fc1d604a2186d58b348289de9149d",
+          "references/dialogue-contract.md": "174f039c6cdd733929563602c396353d467d6ba8a103d57d33491b15dc6804a6",
+          "references/revisioned-agreement.md": "1debd2f17aeaecba509355fc1c59223a768bd7b8ea200716c2f5faf34a381da2",
+          "scripts/dialogue.py": "619b8817db7f070da2f83ed3a1dcfbf9404d7dba25d0a209de7da6f764a3e954",
+          "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+          "scripts/revisioned_assent.py": "f43b15f063c4c31b1a7cdb8504e8fa6e289f77dbd51fd863fcdce5d0459acac8",
+          "tests/test_dialogue.py": "ac3c4448a07d8f757b436b250b673a1d57d5b3712b83493ae2480ee40a3326ed",
+          "tests/test_revisioned_assent.py": "1280a94ec83e856ec6c86074f6e6b1046ed239744afc4ac6e2e65a6b49710def"
+        },
+        "heading": "Community Mediation & Institutional Dialogue v1.1",
+        "tree_sha256": "46589c8f1f5b622d306a69135b041a4aa6c0f8d3dbab06b3b87190cc86f14cb6",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "mount_entry_heading": "# Community Mediation & Institutional Dialogue v1.1",
+    "mount_seed_entry_pin_matched": true,
+    "origins": [
+      {
+        "archive_sha256": "1d59f23e358f43e967137d60aa951527d97485c53f56681afc48de477012c9ac",
+        "observed_container_sha256": "1d59f23e358f43e967137d60aa951527d97485c53f56681afc48de477012c9ac",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "46589c8f1f5b622d306a69135b041a4aa6c0f8d3dbab06b3b87190cc86f14cb6"
+      },
+      {
+        "archive_sha256": "72ce5ac2a5c6e2d41c7b9a4f158a47e4beb25e26c32f37b8d98ee67def55a5dd",
+        "observed_container_sha256": "72ce5ac2a5c6e2d41c7b9a4f158a47e4beb25e26c32f37b8d98ee67def55a5dd",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "f2054dd57340a66ddb093e3272599389a5aae0b92c539425dd773d195deb8b1d"
+      }
+    ],
+    "reader_observed_heading_version": "v1.1",
+    "seed_entry_sha256": "ed60ea3bd60d6b75a9fa3ba20bb11851206faf4972327e8df27cd5fb46670ce4"
+  },
+  "version": "1.1"
+}

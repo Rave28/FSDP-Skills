@@ -1,0 +1,83 @@
+{
+  "admission_scope": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "batch": "W05B",
+  "decision": "KEEP",
+  "functional_delta": "Retain exact mounted revision and explicit rule evaluation with unknown treated separately from authorization.",
+  "local_test_methods": 13,
+  "mounted_source_files": {
+    "SKILL.md": "f80c4ffbc0730b26ca103588e87bb857284b287cfb65857490a3b243406e4aad",
+    "agents/openai.yaml": "3cde1a9f7bb1c24b7de670ea55f65b26db7047ba5cf60edddd71b8cb68c14781",
+    "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+    "examples/closed.json": "3ad89eedf29f9b6eb4a76e2a1135b54af6b673173dd5950c1753258ecbc0ba68",
+    "examples/exception.json": "7517e123860c40a807d5fe1fdf3cc6f33f3400984445e24c24a4250f4e19fa75",
+    "examples/records.json": "292b6b3df6cdd85d2941336931a66abb27078911f7b9d9fcc4bd9dd9bc734c08",
+    "references/rule-contract.md": "05f86114face0ea6fb0bf36938f6908f83d568b34988555ffb4b0f15bd7c5a07",
+    "scripts/institutional.py": "04eb68e861a1b2d54384f02c42b9ac2d33e407774bf5d317dcc19e9e632ffe79",
+    "tests/test_institutional.py": "711a9e7be1f8649f2e926e3caa6ada02d566187fd96bac30e4aaa9087f766bbe"
+  },
+  "name": "normative-institutional-reasoning",
+  "package_sha256": "6d7b326a13381795ee155a11af6f5d73c4ebbe719dfc583fa76cf4ba9cf17e49",
+  "rollback": "Revert scoped admission PR; preserve prior main and historical evidence.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "f80c4ffbc0730b26ca103588e87bb857284b287cfb65857490a3b243406e4aad",
+    "agents/openai.yaml": "3cde1a9f7bb1c24b7de670ea55f65b26db7047ba5cf60edddd71b8cb68c14781",
+    "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+    "examples/closed.json": "3ad89eedf29f9b6eb4a76e2a1135b54af6b673173dd5950c1753258ecbc0ba68",
+    "examples/exception.json": "7517e123860c40a807d5fe1fdf3cc6f33f3400984445e24c24a4250f4e19fa75",
+    "examples/records.json": "292b6b3df6cdd85d2941336931a66abb27078911f7b9d9fcc4bd9dd9bc734c08",
+    "references/rule-contract.md": "05f86114face0ea6fb0bf36938f6908f83d568b34988555ffb4b0f15bd7c5a07",
+    "scripts/institutional.py": "04eb68e861a1b2d54384f02c42b9ac2d33e407774bf5d317dcc19e9e632ffe79",
+    "tests/test_institutional.py": "711a9e7be1f8649f2e926e3caa6ada02d566187fd96bac30e4aaa9087f766bbe"
+  },
+  "source_binding": {
+    "backup_entry_sha256": "f80c4ffbc0730b26ca103588e87bb857284b287cfb65857490a3b243406e4aad",
+    "backup_entry_status": "INDEXED_ENTRY_PIN_MATCH",
+    "full_pinned_backup_or_seed_container_verified": false,
+    "historical_trees": [
+      {
+        "archive_sha256": "06ef938113df36d9d5b0783068ed70d85503bf5c371cd85fb13e37dc63298920",
+        "entry_sha256": "f80c4ffbc0730b26ca103588e87bb857284b287cfb65857490a3b243406e4aad",
+        "file_count": "8",
+        "file_dispositions": {
+          "SKILL.md": "EXACT_SELECTED",
+          "agents/openai.yaml": "PRESERVED_BY_REVIEWED_REVISION",
+          "examples/closed.json": "EXACT_SELECTED",
+          "examples/exception.json": "EXACT_SELECTED",
+          "examples/records.json": "EXACT_SELECTED",
+          "references/rule-contract.md": "EXACT_SELECTED",
+          "scripts/institutional.py": "EXACT_SELECTED",
+          "tests/test_institutional.py": "EXACT_SELECTED"
+        },
+        "file_sha256": {
+          "SKILL.md": "f80c4ffbc0730b26ca103588e87bb857284b287cfb65857490a3b243406e4aad",
+          "agents/openai.yaml": "8faca511f1ed9b90ce4e910d0bcf7ab8b34b2f786bd3cb58152b79fcd19084b4",
+          "examples/closed.json": "3ad89eedf29f9b6eb4a76e2a1135b54af6b673173dd5950c1753258ecbc0ba68",
+          "examples/exception.json": "7517e123860c40a807d5fe1fdf3cc6f33f3400984445e24c24a4250f4e19fa75",
+          "examples/records.json": "292b6b3df6cdd85d2941336931a66abb27078911f7b9d9fcc4bd9dd9bc734c08",
+          "references/rule-contract.md": "05f86114face0ea6fb0bf36938f6908f83d568b34988555ffb4b0f15bd7c5a07",
+          "scripts/institutional.py": "04eb68e861a1b2d54384f02c42b9ac2d33e407774bf5d317dcc19e9e632ffe79",
+          "tests/test_institutional.py": "711a9e7be1f8649f2e926e3caa6ada02d566187fd96bac30e4aaa9087f766bbe"
+        },
+        "heading": "Normative & Institutional Reasoning v1.0",
+        "tree_sha256": "57923b1704251e8623b245e24c47df07ca3735dadb5af258849557a61c908281",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "mount_entry_heading": "# Normative & Institutional Reasoning v1.0",
+    "mount_seed_entry_pin_matched": true,
+    "origins": [
+      {
+        "archive_sha256": "06ef938113df36d9d5b0783068ed70d85503bf5c371cd85fb13e37dc63298920",
+        "observed_container_sha256": "06ef938113df36d9d5b0783068ed70d85503bf5c371cd85fb13e37dc63298920",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "57923b1704251e8623b245e24c47df07ca3735dadb5af258849557a61c908281"
+      }
+    ],
+    "reader_observed_heading_version": "v1.0",
+    "seed_entry_sha256": "f80c4ffbc0730b26ca103588e87bb857284b287cfb65857490a3b243406e4aad"
+  },
+  "version": "1.0"
+}

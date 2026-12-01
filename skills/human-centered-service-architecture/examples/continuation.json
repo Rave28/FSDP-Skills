@@ -1,0 +1,103 @@
+{
+  "access": {
+    "available": [
+      "desk"
+    ],
+    "handoff_candidates": [
+      {
+        "channel": "desk",
+        "role": "assistant"
+      },
+      {
+        "channel": "web",
+        "role": "digital"
+      }
+    ],
+    "pending": null,
+    "roles": {
+      "assistant": {
+        "channels": [
+          "desk"
+        ],
+        "operations": [
+          "lookup",
+          "submit",
+          "recover"
+        ]
+      },
+      "digital": {
+        "channels": [
+          "web"
+        ],
+        "operations": [
+          "lookup",
+          "submit",
+          "recover"
+        ]
+      },
+      "observer": {
+        "channels": [],
+        "operations": []
+      }
+    }
+  },
+  "case": {
+    "channel": "desk",
+    "channels": [
+      "web",
+      "desk"
+    ],
+    "disclosure": {
+      "assistant": [
+        "need",
+        "reference"
+      ]
+    },
+    "epoch": 1,
+    "fields": [
+      "need",
+      "reference",
+      "private-note"
+    ],
+    "id": "A",
+    "owner": "assistant",
+    "owner_visible": [
+      "need",
+      "reference"
+    ],
+    "revision": "r1",
+    "status": "OPEN",
+    "verifier": "observer"
+  },
+  "effects": {
+    "submit:A": {
+      "attempts": 1,
+      "idempotency_verified": false,
+      "payload": "80fef4de1fad6dddbd5e230594118e19faf6778e384a5bbf5ea6d731adc5750a",
+      "revision": "r1",
+      "seen_revisions": [
+        "r1"
+      ],
+      "state": "UNCERTAIN"
+    }
+  },
+  "history_complete": true,
+  "intent": {
+    "case_id": "A",
+    "effect_key": "submit:A",
+    "payload": "80fef4de1fad6dddbd5e230594118e19faf6778e384a5bbf5ea6d731adc5750a",
+    "required_fields": [
+      "need",
+      "reference"
+    ],
+    "revision": "r1"
+  },
+  "observation": {
+    "case_id": "A",
+    "ready": [
+      "need",
+      "reference"
+    ],
+    "revision": "r1"
+  }
+}

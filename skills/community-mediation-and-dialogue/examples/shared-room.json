@@ -1,0 +1,102 @@
+{
+  "parties": [
+    "quiet-study group",
+    "evening music group",
+    "desk coordinator"
+  ],
+  "protected_conditions": [
+    "quiet time preserved",
+    "step-free access retained",
+    "staff hours unchanged"
+  ],
+  "options": [
+    {
+      "id": "A-exclusion",
+      "proposal": "Move all quiet study to a separate upstairs room.",
+      "guards": {
+        "quiet time preserved": "pass",
+        "step-free access retained": "fail",
+        "staff hours unchanged": "pass"
+      },
+      "responses": {
+        "quiet-study group": "accept_proposal",
+        "evening music group": "accept_proposal",
+        "desk coordinator": "accept_proposal"
+      },
+      "authority": "declared_for_pilot",
+      "participation": {
+        "quiet-study group": "voluntary",
+        "evening music group": "voluntary",
+        "desk coordinator": "voluntary"
+      },
+      "review": "Review after two agreed sessions using access and quiet-time logs.",
+      "exit": "Any group may withdraw from this pilot; restore the previous lawful schedule while reviewing alternatives."
+    },
+    {
+      "id": "B-fixed-priority",
+      "proposal": "Keep the whole shared room for study on all evenings.",
+      "guards": {
+        "quiet time preserved": "pass",
+        "step-free access retained": "pass",
+        "staff hours unchanged": "pass"
+      },
+      "responses": {
+        "quiet-study group": "accept_proposal",
+        "evening music group": "reject",
+        "desk coordinator": "accept_proposal"
+      },
+      "authority": "declared_for_pilot",
+      "participation": {
+        "quiet-study group": "voluntary",
+        "evening music group": "voluntary",
+        "desk coordinator": "voluntary"
+      },
+      "review": "Review after two agreed sessions using access and quiet-time logs.",
+      "exit": "Any group may withdraw from this pilot; restore the previous lawful schedule while reviewing alternatives."
+    },
+    {
+      "id": "C-time-sharing",
+      "proposal": "Study 16:00–18:00; music 18:00–19:00, with step-free access and same closing time.",
+      "guards": {
+        "quiet time preserved": "pass",
+        "step-free access retained": "pass",
+        "staff hours unchanged": "pass"
+      },
+      "responses": {
+        "quiet-study group": "accept_proposal",
+        "evening music group": "accept_proposal",
+        "desk coordinator": "accept_proposal"
+      },
+      "authority": "pending",
+      "participation": {
+        "quiet-study group": "voluntary",
+        "evening music group": "voluntary",
+        "desk coordinator": "voluntary"
+      },
+      "review": "Review after two agreed sessions using access and quiet-time logs.",
+      "exit": "Any group may withdraw from this pilot; restore the previous lawful schedule while reviewing alternatives."
+    },
+    {
+      "id": "D-reversible-pilot",
+      "proposal": "Two-session time-sharing pilot with an agreed handoff, quiet buffer and review.",
+      "guards": {
+        "quiet time preserved": "pass",
+        "step-free access retained": "pass",
+        "staff hours unchanged": "pass"
+      },
+      "responses": {
+        "quiet-study group": "accept_proposal",
+        "evening music group": "accept_proposal",
+        "desk coordinator": "accept_proposal"
+      },
+      "authority": "declared_for_pilot",
+      "participation": {
+        "quiet-study group": "voluntary",
+        "evening music group": "voluntary",
+        "desk coordinator": "voluntary"
+      },
+      "review": "Review after two agreed sessions using access and quiet-time logs.",
+      "exit": "Any group may withdraw from this pilot; restore the previous lawful schedule while reviewing alternatives."
+    }
+  ]
+}
