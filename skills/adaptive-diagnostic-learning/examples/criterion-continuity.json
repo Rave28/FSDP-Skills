@@ -1,0 +1,364 @@
+{
+  "old": {
+    "target": "audit-joined-report",
+    "rubric_revision": "r1",
+    "rubric_source": "W029:fixture/output/materials/instructor-en.md#rubric; sha256=ebb68fb0a977e4bcfd0cd7a2db269f87059895913f403d6224179abce310e17d",
+    "rules": {
+      "grain": "Base and child grain and keys; retain unmatched and duplicated child observations as exceptions, including time for cumulative snapshots.",
+      "aggregate": "Preserve the base total; aggregate distinct admitted incremental records by case, or choose the applicable cumulative snapshot. Never sum duplicated base rows.",
+      "absence": "Complete empty log means zero; unverified empty log means unknown. Retain covered subtotal and qualify the full total."
+    },
+    "criteria": {
+      "G": {
+        "statement": "states the base and child grain/key relationship (including time for snapshots), and identifies unmatched or duplicate records where present.",
+        "scope": "Original W029 task class: stable admitted base and child rows, without revision-chain ambiguity. Retain support for these operations only.",
+        "needs": [],
+        "reads": [
+          "grain"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      },
+      "J": {
+        "statement": "preserves the base total and obtains each covered child value using the appropriate operation; explains the duplicate-base error.",
+        "scope": "Original W029 task class: stable admitted base and child rows, without revision-chain ambiguity. Retain support for these operations only.",
+        "needs": [
+          "G"
+        ],
+        "reads": [
+          "grain",
+          "aggregate"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      },
+      "U": {
+        "statement": "distinguishes zero from missing, gives the covered subtotal, qualifies the full total and identifies an evidence check.",
+        "scope": "Original W029 task class: stable admitted base and child rows, without revision-chain ambiguity. Retain support for these operations only.",
+        "needs": [
+          "G",
+          "J"
+        ],
+        "reads": [
+          "absence",
+          "aggregate"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      }
+    }
+  },
+  "new": {
+    "target": "audit-revisioned-report",
+    "rubric_revision": "r2",
+    "rubric_source": "W035E: instructor guide and rule clauses below (declared design)",
+    "rules": {
+      "grain": "Base and child grain and keys; retain unmatched and duplicated child observations as exceptions, including time for cumulative snapshots.",
+      "aggregate": "Preserve the base total; aggregate distinct admitted incremental records by case, or choose the applicable cumulative snapshot. Never sum duplicated base rows.",
+      "absence": "An admitted active zero is zero. Outside-window rows are excluded, not a zero observation. Unresolved, not-observed or retracted expected records leave the declared-population total unresolved; report supported active subtotal. No assertion of real population completeness.",
+      "vintage": "Single authoritative complete-row revision stream; admit known_at <= cutoff, require contiguous revisions beginning with UPSERT, collapse identical occurrences, hold conflicting or incomplete chains, select latest admitted consistent revision, then apply event window. RETRACT is not zero."
+    },
+    "criteria": {
+      "G": {
+        "statement": "states the base and child grain/key relationship (including time for snapshots), and identifies unmatched or duplicate records where present.",
+        "scope": "Original W029 task class: stable admitted base and child rows, without revision-chain ambiguity. Retain support for these operations only.",
+        "needs": [],
+        "reads": [
+          "grain"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      },
+      "J": {
+        "statement": "preserves the base total and obtains each covered child value using the appropriate operation; explains the duplicate-base error.",
+        "scope": "Original W029 task class: stable admitted base and child rows, without revision-chain ambiguity. Retain support for these operations only.",
+        "needs": [
+          "G"
+        ],
+        "reads": [
+          "grain",
+          "aggregate"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      },
+      "U": {
+        "statement": "Computes the active subtotal, identifies actual active zero and exclusions, qualifies complete total under the declared expected population, and proposes the next evidence check.",
+        "scope": "After admitted revision selection in the supplied fixed-population cases; report at each requested cutoff.",
+        "needs": [
+          "G",
+          "J",
+          "V"
+        ],
+        "reads": [
+          "absence",
+          "aggregate",
+          "vintage"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing",
+          "rule-card"
+        ]
+      },
+      "V": {
+        "statement": "Selects one consistent admitted state per record at each cutoff; identifies late revisions, missing/conflicting chains, retractions and window exclusions where present. Does not sum revisions.",
+        "scope": "Single-source full-row revision cases under the supplied known_at and event-window rules.",
+        "needs": [
+          "G",
+          "J"
+        ],
+        "reads": [
+          "grain",
+          "vintage"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing",
+          "rule-card"
+        ]
+      }
+    }
+  },
+  "prior_ledger": {
+    "scope": "synthetic",
+    "history_complete": true,
+    "min_delay": 10080,
+    "items": [
+      {
+        "id": "F1-en",
+        "revision": "r1",
+        "family": "F1",
+        "target": "audit-joined-report",
+        "rubric_revision": "r1",
+        "criteria": [
+          "G",
+          "J",
+          "U"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      },
+      {
+        "id": "F1-fr",
+        "revision": "r1",
+        "family": "F1",
+        "target": "audit-joined-report",
+        "rubric_revision": "r1",
+        "criteria": [
+          "G",
+          "J",
+          "U"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      },
+      {
+        "id": "F1-ar",
+        "revision": "r1",
+        "family": "F1",
+        "target": "audit-joined-report",
+        "rubric_revision": "r1",
+        "criteria": [
+          "G",
+          "J",
+          "U"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      },
+      {
+        "id": "F2-en",
+        "revision": "r1",
+        "family": "F2",
+        "target": "audit-joined-report",
+        "rubric_revision": "r1",
+        "criteria": [
+          "G",
+          "J",
+          "U"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      },
+      {
+        "id": "F2-fr",
+        "revision": "r1",
+        "family": "F2",
+        "target": "audit-joined-report",
+        "rubric_revision": "r1",
+        "criteria": [
+          "G",
+          "J",
+          "U"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      },
+      {
+        "id": "F2-ar",
+        "revision": "r1",
+        "family": "F2",
+        "target": "audit-joined-report",
+        "rubric_revision": "r1",
+        "criteria": [
+          "G",
+          "J",
+          "U"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      },
+      {
+        "id": "F3-en",
+        "revision": "r1",
+        "family": "F3",
+        "target": "audit-joined-report",
+        "rubric_revision": "r1",
+        "criteria": [
+          "G",
+          "J",
+          "U"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      },
+      {
+        "id": "F3-fr",
+        "revision": "r1",
+        "family": "F3",
+        "target": "audit-joined-report",
+        "rubric_revision": "r1",
+        "criteria": [
+          "G",
+          "J",
+          "U"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      },
+      {
+        "id": "F3-ar",
+        "revision": "r1",
+        "family": "F3",
+        "target": "audit-joined-report",
+        "rubric_revision": "r1",
+        "criteria": [
+          "G",
+          "J",
+          "U"
+        ],
+        "allowed_supports": [
+          "blank-paper",
+          "calculator",
+          "assistive-reading",
+          "assistive-writing"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "kind": "instruction",
+        "time": 46,
+        "target": "audit-joined-report",
+        "families": [
+          "W",
+          "P"
+        ],
+        "evidence_ref": "synthetic-workshop"
+      },
+      {
+        "kind": "attempt",
+        "time": 56,
+        "item": "F2-en",
+        "revision": "r1",
+        "rubric_revision": "r1",
+        "phase": "immediate",
+        "response_ref": "synthetic-response-F2-en",
+        "supports": [
+          "calculator",
+          "assistive-reading"
+        ],
+        "results": {
+          "G": "PASS",
+          "J": "PASS",
+          "U": "PASS"
+        }
+      },
+      {
+        "kind": "attempt",
+        "time": 10165,
+        "item": "F3-ar",
+        "revision": "r1",
+        "rubric_revision": "r1",
+        "phase": "delayed",
+        "response_ref": "synthetic-response-F3-ar",
+        "supports": [
+          "calculator",
+          "assistive-reading"
+        ],
+        "results": {
+          "G": "PASS",
+          "J": "PASS",
+          "U": "PASS"
+        }
+      }
+    ]
+  }
+}

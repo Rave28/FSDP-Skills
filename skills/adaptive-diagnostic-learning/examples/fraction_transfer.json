@@ -1,0 +1,89 @@
+{
+  "phase": "fresh_no_feedback",
+  "items": [
+    {
+      "id": "practiced",
+      "family": "practiced",
+      "alphabet": [
+        "L",
+        "R"
+      ],
+      "exposure": "taught",
+      "cost": "0"
+    },
+    {
+      "id": "compare_2_3_vs_3_7",
+      "family": "compare_2_3_vs_3_7",
+      "alphabet": [
+        "L",
+        "R"
+      ],
+      "exposure": "fresh",
+      "cost": "0"
+    },
+    {
+      "id": "compare_5_9_vs_4_5",
+      "family": "compare_5_9_vs_4_5",
+      "alphabet": [
+        "L",
+        "R"
+      ],
+      "exposure": "fresh",
+      "cost": "0"
+    },
+    {
+      "id": "compare_3_10_vs_2_3",
+      "family": "compare_3_10_vs_2_3",
+      "alphabet": [
+        "L",
+        "R"
+      ],
+      "exposure": "fresh",
+      "cost": "0"
+    }
+  ],
+  "actions": [],
+  "hypotheses": [
+    {
+      "id": "cross_product",
+      "target": "adequate_on_offered_tasks",
+      "budget": 1,
+      "responses": {
+        "practiced": [
+          "R"
+        ],
+        "compare_2_3_vs_3_7": [
+          "L"
+        ],
+        "compare_5_9_vs_4_5": [
+          "R"
+        ],
+        "compare_3_10_vs_2_3": [
+          "R"
+        ]
+      },
+      "loss": {}
+    },
+    {
+      "id": "numerator_only",
+      "target": "rival",
+      "budget": 1,
+      "responses": {
+        "practiced": [
+          "R"
+        ],
+        "compare_2_3_vs_3_7": [
+          "R"
+        ],
+        "compare_5_9_vs_4_5": [
+          "L"
+        ],
+        "compare_3_10_vs_2_3": [
+          "L"
+        ]
+      },
+      "loss": {}
+    }
+  ],
+  "attempts": []
+}

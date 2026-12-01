@@ -1,0 +1,228 @@
+{
+  "revision": "revision-contrast-r2",
+  "concepts": {
+    "G": [],
+    "V": [
+      "G"
+    ],
+    "U": [
+      "G",
+      "V"
+    ]
+  },
+  "targets": [
+    "V",
+    "U"
+  ],
+  "min_delay": 10080,
+  "stages": [
+    {
+      "id": "foundation",
+      "skip_entry": [
+        "G"
+      ],
+      "options": [
+        {
+          "id": "foundation-text",
+          "minutes": 10,
+          "needs": [],
+          "covers": [
+            "G"
+          ],
+          "resources": [
+            "text"
+          ],
+          "locales": [
+            "en",
+            "ar"
+          ],
+          "exposes": [
+            "WORKED-foundation"
+          ],
+          "materials": [
+            "lesson/foundations-{locale}.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "skip_entry": [],
+      "options": [
+        {
+          "id": "bridge-text",
+          "minutes": 18,
+          "needs": [
+            "G"
+          ],
+          "covers": [
+            "V",
+            "U"
+          ],
+          "resources": [
+            "text"
+          ],
+          "locales": [
+            "en",
+            "ar"
+          ],
+          "exposes": [
+            "WORKED-bridge"
+          ],
+          "materials": [
+            "lesson/bridge-{locale}.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "id": "REV-A-text",
+      "family": "REV-A",
+      "minutes": 12,
+      "targets": [
+        "V",
+        "U"
+      ],
+      "resources": [
+        "text"
+      ],
+      "locales": [
+        "en",
+        "ar"
+      ],
+      "materials": [
+        "assessment/REV-A-{locale}.md"
+      ]
+    },
+    {
+      "id": "REV-B-text",
+      "family": "REV-B",
+      "minutes": 12,
+      "targets": [
+        "V",
+        "U"
+      ],
+      "resources": [
+        "text"
+      ],
+      "locales": [
+        "en",
+        "ar"
+      ],
+      "materials": [
+        "assessment/REV-B-{locale}.md"
+      ]
+    },
+    {
+      "id": "REV-C-text",
+      "family": "REV-C",
+      "minutes": 12,
+      "targets": [
+        "V",
+        "U"
+      ],
+      "resources": [
+        "text"
+      ],
+      "locales": [
+        "en",
+        "ar"
+      ],
+      "materials": [
+        "assessment/REV-C-{locale}.md"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "novice-en",
+      "locale": "en",
+      "resources": [
+        "text"
+      ],
+      "entry": {},
+      "exposed": [],
+      "history_complete": true,
+      "sessions": [
+        [
+          0,
+          50
+        ],
+        [
+          10130,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "prior-confirmed-en",
+      "locale": "en",
+      "resources": [
+        "text"
+      ],
+      "entry": {
+        "G": "SYNTHETIC-REVIEWED-UNCHANGED-CRITERION-G"
+      },
+      "exposed": [
+        "OLD-FAMILY"
+      ],
+      "history_complete": true,
+      "sessions": [
+        [
+          0,
+          50
+        ],
+        [
+          10130,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "novice-ar",
+      "locale": "ar",
+      "resources": [
+        "text"
+      ],
+      "entry": {},
+      "exposed": [],
+      "history_complete": true,
+      "sessions": [
+        [
+          0,
+          50
+        ],
+        [
+          10130,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "prior-confirmed-ar",
+      "locale": "ar",
+      "resources": [
+        "text"
+      ],
+      "entry": {
+        "G": "SYNTHETIC-REVIEWED-UNCHANGED-CRITERION-G"
+      },
+      "exposed": [
+        "OLD-FAMILY"
+      ],
+      "history_complete": true,
+      "sessions": [
+        [
+          0,
+          50
+        ],
+        [
+          10130,
+          15
+        ]
+      ]
+    }
+  ]
+}

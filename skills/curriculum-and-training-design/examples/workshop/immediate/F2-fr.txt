@@ -1,0 +1,27 @@
+Exemple de formation — toutes les données sont fictives.
+
+Des données aux décisions fiables
+
+Application autonome · F2 / r1
+
+Travaillez de façon autonome avec les données fournies. Papier vierge, calculatrice et outils d’assistance à la lecture ou à l’écriture sont autorisés. Expliquez votre démarche ; aucun corrigé ni indice donnant la réponse n’est fourni. Réponse orale ou écrite. Ne consultez pas le corrigé formateur.
+
+Une équipe de maintenance enregistre une ligne d’heures estimées par intervention et des relevés additionnels d’heures de travail. Un journal complet contient tous les relevés de l’intervention à la date de référence. Préparez une synthèse fiable des interventions et des heures réelles. La table de base définit les interventions du rapport ; conservez tout relevé sans correspondance comme exception.
+
+
+Heures
+Une ligne par cas
+ID du cas: J1; Quantité prévue: 5; Couverture à la date de référence: Complète
+ID du cas: J2; Quantité prévue: 3; Couverture à la date de référence: Complète
+ID du cas: J3; Quantité prévue: 2; Couverture à la date de référence: Inconnue
+
+Observations enregistrées
+ID du cas: J1; ID du relevé / date: L1; Quantité enregistrée: 2
+ID du cas: J1; ID du relevé / date: L2; Quantité enregistrée: 1
+ID du cas: J2; ID du relevé / date: L3; Quantité enregistrée: 3
+ID du cas: J9; ID du relevé / date: L4; Quantité enregistrée: 4
+
+
+1. Décrivez le sens des lignes, les identifiants et la relation entre les deux tableaux. Identifiez les relevés sans correspondance ou les identifiants répétés qui affectent le rapport.
+2. Donnez le total prévu initial, expliquez l’erreur possible d’une jointure brute et obtenez une valeur correcte par cas à partir des observations.
+3. Identifiez les zéros confirmés, s’il y en a, et les valeurs inconnues. Donnez le sous-total enregistré justifié et précisez si le total complet est connu. Proposez une vérification utile.

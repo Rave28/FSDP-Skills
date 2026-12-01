@@ -1,0 +1,59 @@
+{
+  "states": [
+    "A",
+    "M"
+  ],
+  "initial": [
+    "A"
+  ],
+  "target_states": [
+    "M"
+  ],
+  "actions": [
+    {
+      "id": "lesson",
+      "kind": "lesson",
+      "outcomes": {
+        "A": [
+          {
+            "response": "done",
+            "next": "A"
+          },
+          {
+            "response": "done",
+            "next": "M"
+          }
+        ],
+        "M": [
+          {
+            "response": "done",
+            "next": "M"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fresh",
+      "kind": "probe",
+      "outcomes": {
+        "A": [
+          {
+            "response": "fail",
+            "next": "A"
+          }
+        ],
+        "M": [
+          {
+            "response": "pass",
+            "next": "M"
+          }
+        ]
+      },
+      "family": "fresh",
+      "qualifying_responses": [
+        "pass"
+      ]
+    }
+  ],
+  "horizon": 4
+}

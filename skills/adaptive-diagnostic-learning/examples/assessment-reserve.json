@@ -1,0 +1,80 @@
+{
+  "target": "average-vs-maximum",
+  "rubric_revision": "r1",
+  "history_complete": true,
+  "families": [
+    "D",
+    "F1",
+    "F2",
+    "F3"
+  ],
+  "initial_exposed": [],
+  "initial": [
+    "A",
+    "B"
+  ],
+  "states": {
+    "A": [
+      "L1"
+    ],
+    "B": [
+      "L2"
+    ]
+  },
+  "horizon": 2,
+  "pair_mode": "adaptive",
+  "probes": [
+    {
+      "id": "bad",
+      "family": "F3",
+      "exposes": [],
+      "outcomes": {
+        "A": [
+          "a"
+        ],
+        "B": [
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "oral",
+      "family": "D",
+      "exposes": [],
+      "outcomes": {
+        "A": [
+          "a"
+        ],
+        "B": [
+          "b"
+        ]
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "L1",
+      "exposes": [
+        "F1"
+      ],
+      "pairs": [
+        [
+          "F2",
+          "F3"
+        ]
+      ]
+    },
+    {
+      "id": "L2",
+      "exposes": [
+        "F2"
+      ],
+      "pairs": [
+        [
+          "F1",
+          "F3"
+        ]
+      ]
+    }
+  ]
+}

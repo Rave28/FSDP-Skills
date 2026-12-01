@@ -1,0 +1,81 @@
+{
+  "states": [
+    "A",
+    "M",
+    "R"
+  ],
+  "initial": [
+    "A"
+  ],
+  "target_states": [
+    "R"
+  ],
+  "actions": [
+    {
+      "id": "lesson",
+      "kind": "lesson",
+      "outcomes": {
+        "A": [
+          {
+            "response": "done",
+            "next": "M"
+          }
+        ]
+      },
+      "exposes": [
+        "practice"
+      ]
+    },
+    {
+      "id": "immediate",
+      "kind": "probe",
+      "outcomes": {
+        "M": [
+          {
+            "response": "pass",
+            "next": "M"
+          }
+        ]
+      },
+      "family": "practice",
+      "qualifying_responses": [
+        "pass"
+      ]
+    },
+    {
+      "id": "delay",
+      "kind": "wait",
+      "outcomes": {
+        "M": [
+          {
+            "response": "elapsed",
+            "next": "R"
+          }
+        ]
+      }
+    },
+    {
+      "id": "delayed-transfer",
+      "kind": "probe",
+      "outcomes": {
+        "M": [
+          {
+            "response": "pass",
+            "next": "M"
+          }
+        ],
+        "R": [
+          {
+            "response": "pass",
+            "next": "R"
+          }
+        ]
+      },
+      "family": "delayed",
+      "qualifying_responses": [
+        "pass"
+      ]
+    }
+  ],
+  "horizon": 4
+}

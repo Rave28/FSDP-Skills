@@ -1,0 +1,64 @@
+{
+  "locales": [
+    "en",
+    "fr",
+    "ar"
+  ],
+  "terms": {
+    "increment": {
+      "meaning": "Separate amount added within the reporting period, not a cumulative total.",
+      "forms": {
+        "en": "incremental record",
+        "fr": "enregistrement additionnel",
+        "ar": "سجل قيمة إضافية"
+      }
+    },
+    "snapshot": {
+      "meaning": "Cumulative value at the stated observation time.",
+      "forms": {
+        "en": "cumulative snapshot",
+        "fr": "relevé cumulatif",
+        "ar": "سجل تراكمي"
+      }
+    },
+    "unknown": {
+      "meaning": "Evidence does not establish a numeric value.",
+      "forms": {
+        "en": "unknown value",
+        "fr": "valeur inconnue",
+        "ar": "قيمة مجهولة"
+      }
+    },
+    "zero": {
+      "meaning": "An established numeric zero, not absent evidence.",
+      "forms": {
+        "en": "confirmed zero",
+        "fr": "zéro confirmé",
+        "ar": "صفر مؤكّد"
+      }
+    }
+  },
+  "variables": {},
+  "segments": [
+    {
+      "id": "row-meaning",
+      "state_contract": "Different row meanings require different aggregation operations.",
+      "source": "Distinguish an {term:increment} from a {term:snapshot}.",
+      "translations": {
+        "en": "Distinguish an {term:increment} from a {term:snapshot}.",
+        "fr": "Distinguez un {term:increment} d’un {term:snapshot}.",
+        "ar": "ميّز بين {term:increment} و{term:snapshot}."
+      }
+    },
+    {
+      "id": "missingness",
+      "state_contract": "Missing evidence is not evidence of numeric zero.",
+      "source": "An {term:unknown} is not a {term:zero}.",
+      "translations": {
+        "en": "An {term:unknown} is not a {term:zero}.",
+        "fr": "Une {term:unknown} n’est pas un {term:zero}.",
+        "ar": "لا تعني {term:unknown} وجود {term:zero}."
+      }
+    }
+  ]
+}

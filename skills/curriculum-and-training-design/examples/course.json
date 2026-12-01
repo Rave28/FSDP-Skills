@@ -1,0 +1,381 @@
+{
+  "revision": "joins-course-r1",
+  "concepts": {
+    "G": [],
+    "J": [
+      "G"
+    ],
+    "U": [
+      "G",
+      "J"
+    ]
+  },
+  "targets": [
+    "G",
+    "J",
+    "U"
+  ],
+  "min_delay": 10080,
+  "stages": [
+    {
+      "id": "G",
+      "skip_entry": [
+        "G"
+      ],
+      "options": [
+        {
+          "id": "G-table",
+          "minutes": 12,
+          "needs": [],
+          "covers": [
+            "G"
+          ],
+          "resources": [
+            "table"
+          ],
+          "locales": [
+            "en",
+            "fr",
+            "ar"
+          ],
+          "exposes": [
+            "W"
+          ],
+          "materials": [
+            "lesson-{locale}.html#G"
+          ]
+        },
+        {
+          "id": "G-text",
+          "minutes": 15,
+          "needs": [],
+          "covers": [
+            "G"
+          ],
+          "resources": [
+            "text"
+          ],
+          "locales": [
+            "en",
+            "fr",
+            "ar"
+          ],
+          "exposes": [
+            "W"
+          ],
+          "materials": [
+            "lesson-{locale}.txt#G"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "J",
+      "skip_entry": [],
+      "options": [
+        {
+          "id": "J-table",
+          "minutes": 22,
+          "needs": [
+            "G"
+          ],
+          "covers": [
+            "J"
+          ],
+          "resources": [
+            "table"
+          ],
+          "locales": [
+            "en",
+            "fr",
+            "ar"
+          ],
+          "exposes": [
+            "W",
+            "P"
+          ],
+          "materials": [
+            "lesson-{locale}.html#J"
+          ]
+        },
+        {
+          "id": "J-text",
+          "minutes": 25,
+          "needs": [
+            "G"
+          ],
+          "covers": [
+            "J"
+          ],
+          "resources": [
+            "text"
+          ],
+          "locales": [
+            "en",
+            "fr",
+            "ar"
+          ],
+          "exposes": [
+            "W",
+            "P"
+          ],
+          "materials": [
+            "lesson-{locale}.txt#J"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "U",
+      "skip_entry": [],
+      "options": [
+        {
+          "id": "U-table",
+          "minutes": 12,
+          "needs": [
+            "G",
+            "J"
+          ],
+          "covers": [
+            "U"
+          ],
+          "resources": [
+            "table"
+          ],
+          "locales": [
+            "en",
+            "fr",
+            "ar"
+          ],
+          "exposes": [
+            "W"
+          ],
+          "materials": [
+            "lesson-{locale}.html#U"
+          ]
+        },
+        {
+          "id": "U-text",
+          "minutes": 14,
+          "needs": [
+            "G",
+            "J"
+          ],
+          "covers": [
+            "U"
+          ],
+          "resources": [
+            "text"
+          ],
+          "locales": [
+            "en",
+            "fr",
+            "ar"
+          ],
+          "exposes": [
+            "W"
+          ],
+          "materials": [
+            "lesson-{locale}.txt#U"
+          ]
+        }
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "id": "F1-table",
+      "family": "F1",
+      "minutes": 10,
+      "targets": [
+        "G",
+        "J",
+        "U"
+      ],
+      "resources": [
+        "table"
+      ],
+      "locales": [
+        "en",
+        "fr",
+        "ar"
+      ],
+      "materials": [
+        "F1-{locale}.html"
+      ]
+    },
+    {
+      "id": "F1-text",
+      "family": "F1",
+      "minutes": 12,
+      "targets": [
+        "G",
+        "J",
+        "U"
+      ],
+      "resources": [
+        "text"
+      ],
+      "locales": [
+        "en",
+        "fr",
+        "ar"
+      ],
+      "materials": [
+        "F1-{locale}.txt"
+      ]
+    },
+    {
+      "id": "F2-table",
+      "family": "F2",
+      "minutes": 10,
+      "targets": [
+        "G",
+        "J",
+        "U"
+      ],
+      "resources": [
+        "table"
+      ],
+      "locales": [
+        "en",
+        "fr",
+        "ar"
+      ],
+      "materials": [
+        "F2-{locale}.html"
+      ]
+    },
+    {
+      "id": "F2-text",
+      "family": "F2",
+      "minutes": 12,
+      "targets": [
+        "G",
+        "J",
+        "U"
+      ],
+      "resources": [
+        "text"
+      ],
+      "locales": [
+        "en",
+        "fr",
+        "ar"
+      ],
+      "materials": [
+        "F2-{locale}.txt"
+      ]
+    },
+    {
+      "id": "F3-table",
+      "family": "F3",
+      "minutes": 10,
+      "targets": [
+        "G",
+        "J",
+        "U"
+      ],
+      "resources": [
+        "table"
+      ],
+      "locales": [
+        "en",
+        "fr",
+        "ar"
+      ],
+      "materials": [
+        "F3-{locale}.html"
+      ]
+    },
+    {
+      "id": "F3-text",
+      "family": "F3",
+      "minutes": 12,
+      "targets": [
+        "G",
+        "J",
+        "U"
+      ],
+      "resources": [
+        "text"
+      ],
+      "locales": [
+        "en",
+        "fr",
+        "ar"
+      ],
+      "materials": [
+        "F3-{locale}.txt"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "guided-en",
+      "locale": "en",
+      "resources": [
+        "table",
+        "text"
+      ],
+      "entry": {},
+      "exposed": [],
+      "history_complete": true,
+      "sessions": [
+        [
+          0,
+          65
+        ],
+        [
+          10155,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "text-fr",
+      "locale": "fr",
+      "resources": [
+        "text"
+      ],
+      "entry": {},
+      "exposed": [],
+      "history_complete": true,
+      "sessions": [
+        [
+          0,
+          75
+        ],
+        [
+          10155,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "entry-ar",
+      "locale": "ar",
+      "resources": [
+        "table",
+        "text"
+      ],
+      "entry": {
+        "G": "synthetic-entry-rubric-G"
+      },
+      "exposed": [
+        "F1"
+      ],
+      "history_complete": true,
+      "sessions": [
+        [
+          0,
+          50
+        ],
+        [
+          10155,
+          20
+        ]
+      ]
+    }
+  ]
+}

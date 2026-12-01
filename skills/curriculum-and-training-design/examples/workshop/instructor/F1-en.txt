@@ -1,0 +1,25 @@
+Training example — all records are fictional.
+
+From records to reliable decisions
+
+Reserve assessment · F1 / r1
+
+Work independently with the given records. Blank paper, a calculator and assistive reading/writing tools are permitted. Explain your reasoning; no worked solution or answer-revealing hint is provided. You may use an oral or written response. Do not consult the instructor key.
+
+A club records approved budgets and individual expense entries. Expense entries are increments. A complete log means all entries for that case at the cutoff are included. Use the records to prepare a reliable report. The export contains one repeated copy of record E1, not a separate expense.
+
+
+Amount units
+One row per case
+Case ID: C1; Planned amount: 12; Coverage at reporting cutoff: Complete
+Case ID: C2; Planned amount: 8; Coverage at reporting cutoff: Unknown
+
+Recorded observations
+Case ID: C1; Record ID / time: E1; Recorded amount: 3
+Case ID: C1; Record ID / time: E2; Recorded amount: 2
+Case ID: C1; Record ID / time: E1; Recorded amount: 3
+
+
+1. Describe the row meanings, identities and relationship of the two tables. Identify any unmatched or repeated record IDs that affect the report.
+2. Give the original planned total, explain the possible raw-join error and derive one correct reported value per case from the observations.
+3. Identify confirmed zero, if any, and unknown values. State the supported recorded subtotal and whether the complete total is known. Give a suitable next evidence check.

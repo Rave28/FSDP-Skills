@@ -1,0 +1,49 @@
+{
+  "concepts": [
+    "fractions",
+    "ratio",
+    "proportion",
+    "scale",
+    "unrelated"
+  ],
+  "prerequisites": [
+    [
+      "fractions",
+      "proportion"
+    ],
+    [
+      "ratio",
+      "proportion"
+    ],
+    [
+      "proportion",
+      "scale"
+    ]
+  ],
+  "targets": [
+    "scale"
+  ],
+  "teachable": [
+    "fractions",
+    "ratio",
+    "proportion",
+    "scale",
+    "unrelated"
+  ],
+  "profiles": [
+    {
+      "id": "a",
+      "mastered": [
+        "fractions"
+      ]
+    },
+    {
+      "id": "b",
+      "mastered": [
+        "fractions",
+        "ratio",
+        "proportion"
+      ]
+    }
+  ]
+}

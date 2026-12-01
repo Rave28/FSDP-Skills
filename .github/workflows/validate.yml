@@ -99,3 +99,14 @@ jobs:
         run: python3 -B -m unittest discover -s skills/artifact-delivery-integrity/tests -v
       - name: W02D revision and preservation composition regressions
         run: python3 -B -m unittest discover -s tests -p 'test_w02d_revision_composition.py' -v
+      - name: W05A learning and curriculum contract regressions
+        run: |
+          python3 -B -m unittest discover -s skills/adaptive-diagnostic-learning/tests -v
+          python3 -B -m unittest discover -s skills/curriculum-and-training-design/tests -v
+      - name: W05A localization visual and writing contract regressions
+        run: |
+          python3 -B -m unittest discover -s skills/multilingual-localization-terminology/tests -v
+          python3 -B -m unittest discover -s skills/visual-explanation-and-info-design/tests -v
+          python3 -B skills/human-writing-craft/scripts/verify_package.py
+      - name: W05A cross-owner learning delivery regressions
+        run: python3 -B -m unittest discover -s tests -p 'test_w05a_learning_delivery.py' -v

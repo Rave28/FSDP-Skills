@@ -1,0 +1,307 @@
+{
+  "bank": [
+    {
+      "family": "F4",
+      "id": "F4-text",
+      "locales": [
+        "en",
+        "ar"
+      ],
+      "materials": [
+        "F4-{locale}.md"
+      ],
+      "minutes": 12,
+      "resources": [
+        "text"
+      ],
+      "targets": [
+        "V",
+        "U"
+      ]
+    },
+    {
+      "family": "F5",
+      "id": "F5-text",
+      "locales": [
+        "en",
+        "ar"
+      ],
+      "materials": [
+        "F5-{locale}.md"
+      ],
+      "minutes": 12,
+      "resources": [
+        "text"
+      ],
+      "targets": [
+        "V",
+        "U"
+      ]
+    },
+    {
+      "family": "F6",
+      "id": "F6-text",
+      "locales": [
+        "en",
+        "ar"
+      ],
+      "materials": [
+        "F6-{locale}.md"
+      ],
+      "minutes": 12,
+      "resources": [
+        "text"
+      ],
+      "targets": [
+        "V",
+        "U"
+      ]
+    }
+  ],
+  "concepts": {
+    "G": [],
+    "J": [
+      "G"
+    ],
+    "U": [
+      "G",
+      "J",
+      "V"
+    ],
+    "V": [
+      "G",
+      "J"
+    ]
+  },
+  "min_delay": 10080,
+  "revision": "joins-course-r2",
+  "routes": [
+    {
+      "entry": {},
+      "exposed": [],
+      "history_complete": true,
+      "id": "novice-en",
+      "locale": "en",
+      "resources": [
+        "text"
+      ],
+      "sessions": [
+        [
+          0,
+          80
+        ],
+        [
+          10160,
+          20
+        ]
+      ]
+    },
+    {
+      "entry": {
+        "G": "prior-ledger:4c1d2463ac4eba3d86bae2bd56dd2070454019986dd89690e8e1927af8606f7f:event:2:criterion:G",
+        "J": "prior-ledger:4c1d2463ac4eba3d86bae2bd56dd2070454019986dd89690e8e1927af8606f7f:event:2:criterion:J"
+      },
+      "exposed": [
+        "F2",
+        "F3",
+        "P",
+        "W"
+      ],
+      "history_complete": true,
+      "id": "confirmed-prior-fixture-en",
+      "locale": "en",
+      "resources": [
+        "text"
+      ],
+      "sessions": [
+        [
+          0,
+          80
+        ],
+        [
+          10160,
+          20
+        ]
+      ]
+    },
+    {
+      "entry": {},
+      "exposed": [],
+      "history_complete": true,
+      "id": "novice-ar",
+      "locale": "ar",
+      "resources": [
+        "text"
+      ],
+      "sessions": [
+        [
+          0,
+          80
+        ],
+        [
+          10160,
+          20
+        ]
+      ]
+    },
+    {
+      "entry": {
+        "G": "prior-ledger:4c1d2463ac4eba3d86bae2bd56dd2070454019986dd89690e8e1927af8606f7f:event:2:criterion:G",
+        "J": "prior-ledger:4c1d2463ac4eba3d86bae2bd56dd2070454019986dd89690e8e1927af8606f7f:event:2:criterion:J"
+      },
+      "exposed": [
+        "F2",
+        "F3",
+        "P",
+        "W"
+      ],
+      "history_complete": true,
+      "id": "confirmed-prior-fixture-ar",
+      "locale": "ar",
+      "resources": [
+        "text"
+      ],
+      "sessions": [
+        [
+          0,
+          80
+        ],
+        [
+          10160,
+          20
+        ]
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "G",
+      "options": [
+        {
+          "covers": [
+            "G"
+          ],
+          "exposes": [
+            "W",
+            "P"
+          ],
+          "id": "G-text",
+          "locales": [
+            "en",
+            "ar"
+          ],
+          "materials": [
+            "foundations-{locale}.md#G"
+          ],
+          "minutes": 12,
+          "needs": [],
+          "resources": [
+            "text"
+          ]
+        }
+      ],
+      "skip_entry": [
+        "G"
+      ]
+    },
+    {
+      "id": "J",
+      "options": [
+        {
+          "covers": [
+            "J"
+          ],
+          "exposes": [
+            "W",
+            "P"
+          ],
+          "id": "J-text",
+          "locales": [
+            "en",
+            "ar"
+          ],
+          "materials": [
+            "foundations-{locale}.md#J"
+          ],
+          "minutes": 22,
+          "needs": [
+            "G"
+          ],
+          "resources": [
+            "text"
+          ]
+        }
+      ],
+      "skip_entry": [
+        "J"
+      ]
+    },
+    {
+      "id": "V",
+      "options": [
+        {
+          "covers": [
+            "V"
+          ],
+          "exposes": [
+            "W4",
+            "P4"
+          ],
+          "id": "V-text",
+          "locales": [
+            "en",
+            "ar"
+          ],
+          "materials": [
+            "bridge-{locale}.md#V"
+          ],
+          "minutes": 14,
+          "needs": [
+            "G",
+            "J"
+          ],
+          "resources": [
+            "text"
+          ]
+        }
+      ],
+      "skip_entry": []
+    },
+    {
+      "id": "U",
+      "options": [
+        {
+          "covers": [
+            "U"
+          ],
+          "exposes": [
+            "W4",
+            "P4"
+          ],
+          "id": "U-text",
+          "locales": [
+            "en",
+            "ar"
+          ],
+          "materials": [
+            "bridge-{locale}.md#U"
+          ],
+          "minutes": 10,
+          "needs": [
+            "G",
+            "J",
+            "V"
+          ],
+          "resources": [
+            "text"
+          ]
+        }
+      ],
+      "skip_entry": []
+    }
+  ],
+  "targets": [
+    "V",
+    "U"
+  ]
+}

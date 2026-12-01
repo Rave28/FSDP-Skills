@@ -1,0 +1,25 @@
+Exemple de formation — toutes les données sont fictives.
+
+Des données aux décisions fiables
+
+Évaluation de réserve · F1 / r1
+
+Travaillez de façon autonome avec les données fournies. Papier vierge, calculatrice et outils d’assistance à la lecture ou à l’écriture sont autorisés. Expliquez votre démarche ; aucun corrigé ni indice donnant la réponse n’est fourni. Réponse orale ou écrite. Ne consultez pas le corrigé formateur.
+
+Un club enregistre des budgets approuvés et des dépenses individuelles. Chaque dépense est un montant additionnel. Un journal complet contient toutes les dépenses du cas à la date de référence. Préparez un rapport fiable. L’export contient une copie répétée du relevé E1, et non une dépense distincte.
+
+
+Unités monétaires
+Une ligne par cas
+ID du cas: C1; Quantité prévue: 12; Couverture à la date de référence: Complète
+ID du cas: C2; Quantité prévue: 8; Couverture à la date de référence: Inconnue
+
+Observations enregistrées
+ID du cas: C1; ID du relevé / date: E1; Quantité enregistrée: 3
+ID du cas: C1; ID du relevé / date: E2; Quantité enregistrée: 2
+ID du cas: C1; ID du relevé / date: E1; Quantité enregistrée: 3
+
+
+1. Décrivez le sens des lignes, les identifiants et la relation entre les deux tableaux. Identifiez les relevés sans correspondance ou les identifiants répétés qui affectent le rapport.
+2. Donnez le total prévu initial, expliquez l’erreur possible d’une jointure brute et obtenez une valeur correcte par cas à partir des observations.
+3. Identifiez les zéros confirmés, s’il y en a, et les valeurs inconnues. Donnez le sous-total enregistré justifié et précisez si le total complet est connu. Proposez une vérification utile.

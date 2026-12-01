@@ -1,0 +1,59 @@
+Training example — all records are fictional.
+
+From records to reliable decisions
+
+Learn and practise
+
+Work with the table or the row-by-row text. You may explain orally or in writing. The same three outcomes apply.
+
+- Identify what one row represents and its key.
+- Preserve the original planned total and choose the right operation for the child records.
+- Distinguish confirmed zero from missing evidence and state what can actually be reported.
+
+G · One row, one meaning
+
+An order appears once in the orders table. Each payment record represents a separate amount received against an order. The order ID identifies the order; the payment ID identifies a payment. Repeated order IDs in payments are expected. Before joining, say what each row means and which total belongs to the order table.
+
+Worked example: orders and payments (amount units)
+
+
+Amount units
+One row per case
+Case ID: O1; Planned amount: 60; Coverage at reporting cutoff: Complete
+Case ID: O2; Planned amount: 40; Coverage at reporting cutoff: Complete
+Case ID: O3; Planned amount: 30; Coverage at reporting cutoff: Unknown
+
+Recorded observations
+Case ID: O1; Record ID / time: P1; Recorded amount: 20
+Case ID: O1; Record ID / time: P2; Recorded amount: 40
+Case ID: O2; Record ID / time: P3; Recorded amount: 10
+
+
+J · Prevent accidental multiplication
+
+The three order amounts sum to 130. Joining raw payments repeats order O1 twice, so summing order amounts after a left join gives 190, not 130. First summarize incremental payments per order (O1: 60; O2: 10), then attach one summary row to each order. For a cumulative snapshot at a named reporting time, use the applicable latest snapshot, not the sum of snapshots. If observations conflict or the cutoff is unclear, ask for the record that resolves it. Retain child records that do not match a base case as exceptions, not part of a matched-case subtotal. Check repeated child-record IDs: the same exported record is not a second increment.
+
+Distinguish an incremental record from a cumulative snapshot.
+
+U · Report only what the records support
+
+A complete payment log with no payment means zero; an incomplete or unverified log with no payment is unknown. O3 is unknown, not zero. Confirmed payments from covered orders sum to 70; the complete total is not established. Keep the known subtotal and the unresolved row visible. Do not silently call an unknown balance zero.
+
+An unknown value is not a confirmed zero.
+
+Try a practice case: planned hours and recorded work
+
+Before reading the feedback, find the planned total and the recorded hours for each case. Both work logs are explicitly complete; records are increments. What would a raw left join do to the planned total?
+
+
+Hours
+One row per case
+Case ID: R1; Planned amount: 8; Coverage at reporting cutoff: Complete
+Case ID: R2; Planned amount: 6; Coverage at reporting cutoff: Complete
+
+Recorded observations
+Case ID: R1; Record ID / time: E1; Recorded amount: 2
+Case ID: R1; Record ID / time: E2; Recorded amount: 3
+
+
+Practice feedback: planned total 14 hours. Case R1 has 5 recorded hours; R2 has confirmed zero. A raw left join repeats R1 and gives 22 planned hours. Summarizing the increments by case before joining preserves the total. If R2 coverage were unknown, its recorded hours would be unknown instead.

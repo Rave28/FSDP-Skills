@@ -1,0 +1,75 @@
+{
+  "locales": [
+    "en",
+    "fr",
+    "ar"
+  ],
+  "terms": {
+    "received": {
+      "meaning": "Request accepted for processing; no item or pickup slot held.",
+      "forms": {
+        "en": "Request received",
+        "fr": "Demande reçue",
+        "ar": "تم استلام الطلب"
+      }
+    },
+    "confirmed": {
+      "meaning": "Item and pickup slot committed in the service record.",
+      "forms": {
+        "en": "Reservation confirmed",
+        "fr": "Réservation confirmée",
+        "ar": "تم تأكيد الحجز"
+      }
+    },
+    "waiting": {
+      "meaning": "No commitment; request remains eligible for later promotion.",
+      "forms": {
+        "en": "waiting list",
+        "fr": "liste d’attente",
+        "ar": "قائمة الانتظار"
+      }
+    }
+  },
+  "variables": {
+    "ref": {
+      "meaning": "Opaque reference; not proof of identity or authorization",
+      "type": "identifier"
+    },
+    "slot": {
+      "meaning": "Already confirmed pickup time, formatted by locale",
+      "type": "date"
+    }
+  },
+  "segments": [
+    {
+      "id": "received",
+      "state_contract": "Received is not a confirmed reservation; no travel implied.",
+      "source": "{term:received}. Reference: {var:ref}. Do not travel yet.",
+      "translations": {
+        "en": "{term:received}. Reference: {var:ref}. Do not travel yet.",
+        "fr": "{term:received}. Référence : {var:ref}. Ne vous déplacez pas encore.",
+        "ar": "{term:received}. الرقم المرجعي: {var:ref}. يرجى عدم التوجه إلى المكتبة بعد."
+      }
+    },
+    {
+      "id": "hold",
+      "state_contract": "Only confirmed state; existing slot and reference are preserved.",
+      "source": "{term:confirmed}. Pickup: {var:slot}. Reference: {var:ref}.",
+      "translations": {
+        "en": "{term:confirmed}. Pickup: {var:slot}. Reference: {var:ref}.",
+        "fr": "{term:confirmed}. Retrait : {var:slot}. Référence : {var:ref}.",
+        "ar": "{term:confirmed}. موعد الاستلام: {var:slot}. الرقم المرجعي: {var:ref}."
+      }
+    },
+    {
+      "id": "wait",
+      "state_contract": "Waiting is not a reservation; check via either channel, no promise of promotion.",
+      "source": "On the {term:waiting}. Check online or at the desk with {var:ref}.",
+      "translations": {
+        "en": "On the {term:waiting}. Check online or at the desk with {var:ref}.",
+        "fr": "Votre demande est sur la {term:waiting}. Vérifiez son statut en ligne ou à l’accueil avec la référence {var:ref}.",
+        "ar": "طلبك في {term:waiting}. يمكنك التحقق من حالته عبر الإنترنت أو في مكتب الاستقبال باستخدام الرقم {var:ref}."
+      }
+    }
+  ]
+}
