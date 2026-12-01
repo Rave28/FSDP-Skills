@@ -1,0 +1,9 @@
+interface:
+  display_name: Authorization Scope Ledger
+  short_description: Reconcile human approval scope across multiple decisions.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  allow_implicit_invocation: true

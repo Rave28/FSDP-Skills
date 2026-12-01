@@ -1,0 +1,44 @@
+# Finite partial-scope projection (v1.1)
+
+## When this helps
+
+A later amendment cancels one operation from one named grant; other actions or independent grants may remain relevant. Do not use a whole-project approval flag or a global latest-statement rule. First establish whether the actual statement revokes a named support, explicitly excludes an action across supports, or leaves a conflict unresolved. A revocation is not automatically a general prohibition, and an independent support is not automatically valid under a general prohibition.
+
+Use the optional stdlib helper `python -B scripts/scope_projection.py PACKET.json` only for a finite, normalized and externally admitted history. The original source-linked ledger and manual reconciliation procedure still apply; simple requests do not need a helper.
+
+## Supported fragment and assumptions
+
+- `actions` maps unique local IDs to exact five-field action identities: `account`, `workspace`, `resource`, `revision`, `operation`. All are nonblank strings; no wildcard matching, hierarchy, implicit aliases or cross-account transfer. For genuinely unversioned resources use an explicit externally justified identity, not an inferred latest version. Normalize IDs against actual sources, not against a changed desired action.
+- `events` is an ordered list of already-admitted events with unique IDs and strictly increasing integer `seq`. These are declared effective ordering points; do not manufacture order or infer chronology from filenames. The producer must establish attribution, actor authority, original scope, effective time, admissibility of any conditions at issuance, and whether the stated parent-dependent semantics are appropriate. The helper does not do this. For ambiguous order, conflicting actors, independent survival of a delegated right after parent revocation, conditions at issuance, general prohibitions, inheritance exceptions or policies outside this fragment, reconcile manually rather than assert a result from the wrong model.
+- Grant event: `kind:"grant"`, `id`, `seq`, `issuer`, `recipient`, `actions` (nonempty exact atom IDs), `parent` (null for independently admitted root or earlier grant ID), `delegable` (subset of its actions; empty unless explicitly established), `expires_at` (null or exclusive integer cutoff greater than issuance), `requires` (current applicability condition names; empty when none), `source` (actual source locator). Conditions apply to each scoped atom. A child depends on its named parent, not any grant held by the issuer. Split grants supported by different parents only when the sources justify such a decomposition. A child cannot exceed its parent's explicitly delegable scope or be issued after that support's revocation/expiry. Later independent grants do not resurrect an invalidated child.
+- Revocation event: `kind:"revoke"`, `id`, `seq`, `issuer`, `target` (earlier grant ID), `actions` (nonempty subset of target's original actions), `source`. In this fragment the revoker must be the original issuer of the target grant. Effects are permanent for that exact grant and atom, and propagate down only that parent chain. For a revocation by another authority, contested scope, restoration, retroactive rules or other semantics, use source-specific reconciliation. Reapproval is a new grant, not deletion of history.
+- `subject`, `as_of`, and `requested` identify the current projection consumer, effective cutoff and exact atom IDs. `schema` is `1`. Future events never provide support or revoke at an earlier cutoff; this is effective-time projection over supplied records, **not** proof the records were historically known at that time. If information availability matters, admit the record vintage separately.
+
+## Current review and condition binding
+
+`reviews` is an object keyed by requested atom. Each value has `subject`, `as_of`, `state` (`CLEAR`, `UNRESOLVED`, `EXCLUDED`), `source` and `context_sha256`. `CLEAR` means the source reviewer has actually reconciled relevant potentially defeating statements, exceptions, conflicts and coverage for this exact query. It is not a default, proof of complete retrieval, identity authentication or additional human approval. `EXCLUDED` means a controlling explicit exclusion has been established, not merely that one support ended. Missing, mismatched or unresolved review produces `UNRESOLVED` for that atom even when candidate support chains exist.
+
+`conditions` is a list of observations. Each has `grant`, `action`, `condition`, `subject`, `as_of`, `state` (`SATISFIED`, `UNSATISFIED`, `UNKNOWN`), `source`, and `context_sha256`. This is externally admitted evidence for the named condition on the exact consumer action, including inherited conditions on a parent. A condition not observed in the exact context does not count as satisfied; `UNSATISFIED` is not permanent revocation. Ambiguous or conflicting observations must be reconciled, not overwritten.
+
+The context digest is SHA-256 over UTF-8 canonical JSON (sorted keys, separators `,` and `:`, no ASCII escaping) of `{schema, subject, as_of, action_id, action, events}`, where `action` is the full descriptor, and `events` is the ordered list of full admitted event records containing that action ID with `seq <= as_of`. It deliberately retains the full matching record and source locator, rather than discarding possibly relevant changes to shared records. Different atom identities, changed relevant records and cutoffs invalidate old binding; an event affecting only a different atom, or a future event, does not. The digest detects input mismatch; it does not authenticate a review or source, detect omissions outside the admitted history, or guarantee that facts and host permissions have not changed. On new evidence outside the packet, re-review the affected actions. Rebinding alone is not a review, and reviewing a changed projection is not automatically a new request for human approval.
+
+To obtain context identities, run with `reviews:{}` and `conditions:[]`. The output contains the exact `context_sha256` per action and `UNRESOLVED` status. Review the evidence and populate the actual supported current review/condition observations before the final run. Never fabricate review states or observations to turn this result green. If a new real observation or changed attempt affects a condition, refresh that condition rather than assuming a hash proves freshness; Tool Action Preflight separately owns attempt-specific native observations.
+
+## Output and reasoning
+
+For each requested atom, enumerate every grant addressed to `subject` at or before the cutoff. Follow its one explicit parent chain. A chain is permanently inactive if any grant in it expired by the cutoff or a named revocation affected that atom along the chain. Otherwise, all inherited current conditions must be satisfied for the chain to be active. Report exact chain IDs, revocation IDs, expired grants, condition gaps and source locators. A controlling explicit exclusion or unresolved review takes precedence over active chains.
+
+With a bound `CLEAR` review:
+
+- at least one active support: `RECORDED_IN_SCOPE`;
+- no active support, but a conditional support: `UNRESOLVED`;
+- all matching supports permanently ended: `REVOKED_OR_EXPIRED`;
+- no matching records: `NO_MATCHING_RECORD`.
+
+With a bound `EXCLUDED` review: `EXPLICITLY_EXCLUDED`. With missing, stale or unresolved review: `UNRESOLVED`. An `active_supports` entry is a candidate support under the admitted finite rules, not a grant of permission; it does not override the final review state. The output always separates `host_permission_state: NOT_CHECKED` and `execution_state: NOT_EXECUTED`. Do not use it as an execution token. If any event is structurally invalid or outside the supported fragment the helper rejects the packet, rather than silently dropping a record. Preserve unresolved cases and handle independent properly scoped queries manually or in a separate explicitly justified packet.
+
+## Synthetic worked case
+
+Run `python -B scripts/scope_projection.py examples/partial-revocation.json` from the Skill root. The example contains a parent grant, one dependent child, a separate direct grant and a partial parent revocation. The child retains `inspect`. The separate direct grant preserves `edit`. `merge` loses all recorded supports. No `publish` grant exists. The sample review records are artificial fixtures, not any user's real approvals.
+
+Under the declared finite semantics, removal of a support cannot remove a distinct independent chain. The per-atom answer follows from the existence of at least one remaining support, after the controlling-review check. The unit suite includes an independent finite truth-table oracle for two direct supports and a three-level delegation chain plus a direct support. These are finite software checks, not a proof of actual human authorization or a general legal/delegation model.

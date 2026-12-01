@@ -1,0 +1,93 @@
+{
+  "added_from_seed": [
+    "examples/mixed-source.json",
+    "references/source-projection.md",
+    "scripts/source_projection.py",
+    "tests/test_source_projection.py"
+  ],
+  "backup_files": {
+    "SKILL.md": "e197e03c7b33e84bfc712bd1667a96057ec1133e09debbaed3a6f3dadd7c848b",
+    "agents/openai.yaml": "e5d4fc5bc9a0c58b0d7e02e3744915aada0d0fab53696d4be7b757822c584b30",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "references/routing-cases.md": "995ef9350c8554783a5789a4f08c58c24b64b25cb56c62e004c2adf47ebb99fc",
+    "references/source-boundary-example.md": "4c02cfda095dc61a461da5747a1952d129fd1be65aaf0407d015ded85f20da7d"
+  },
+  "decision": "ENHANCE_EXISTING_OWNER",
+  "delta": "Transitive role/inspection preservation; exact consumer-field and lineage review; preserve evidence independent of blocked actions; snapshot isolation; no execution authority.",
+  "historical": [
+    {
+      "archive_sha256": "e834b4a23a9f2261d00e0876d952508b58126eeae9d3c1ee564cb54314a049b7",
+      "entry_sha256": "e197e03c7b33e84bfc712bd1667a96057ec1133e09debbaed3a6f3dadd7c848b",
+      "exact_original_package": "objects/e8/e834b4a23a9f2261d00e0876d952508b58126eeae9d3c1ee564cb54314a049b7.zip",
+      "expected_members": "5",
+      "file_count": "5",
+      "files": {
+        "SKILL.md": "e197e03c7b33e84bfc712bd1667a96057ec1133e09debbaed3a6f3dadd7c848b",
+        "agents/openai.yaml": "e5d4fc5bc9a0c58b0d7e02e3744915aada0d0fab53696d4be7b757822c584b30",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "references/routing-cases.md": "995ef9350c8554783a5789a4f08c58c24b64b25cb56c62e004c2adf47ebb99fc",
+        "references/source-boundary-example.md": "4c02cfda095dc61a461da5747a1952d129fd1be65aaf0407d015ded85f20da7d"
+      },
+      "heading": "Untrusted Source Boundary",
+      "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/untrusted-source-boundary/skill.zip!/untrusted-source-boundary/",
+      "skill": "untrusted-source-boundary",
+      "tree_root": "untrusted-source-boundary",
+      "tree_sha256": "398262205879dd066f2fbb7de05871ed28ae102c05610a63e6c5125b47acc44b",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "archive_sha256": "8914fc3ee23085c2358689716fbc22e0a65b397929dffbbd2958437f65054e39",
+      "entry_sha256": "e197e03c7b33e84bfc712bd1667a96057ec1133e09debbaed3a6f3dadd7c848b",
+      "exact_original_package": "objects/89/8914fc3ee23085c2358689716fbc22e0a65b397929dffbbd2958437f65054e39.zip",
+      "expected_members": "4",
+      "file_count": "4",
+      "files": {
+        "SKILL.md": "e197e03c7b33e84bfc712bd1667a96057ec1133e09debbaed3a6f3dadd7c848b",
+        "agents/openai.yaml": "9be8127327686747704e6c2df80b3ccdc4b0fa23efdd111e199f1b402a2a2b15",
+        "references/routing-cases.md": "995ef9350c8554783a5789a4f08c58c24b64b25cb56c62e004c2adf47ebb99fc",
+        "references/source-boundary-example.md": "4c02cfda095dc61a461da5747a1952d129fd1be65aaf0407d015ded85f20da7d"
+      },
+      "heading": "Untrusted Source Boundary",
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILLS_STAGE_F_20261124.zip!/FSDP_GP_STAGE_F_20261124/packages/untrusted-source-boundary/skill.zip!/untrusted-source-boundary/",
+      "skill": "untrusted-source-boundary",
+      "tree_root": "untrusted-source-boundary",
+      "tree_sha256": "9cc13f528d29c6393d80a3a3f89b1527544457e961392106f8449e0f86100d72",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    }
+  ],
+  "modified_from_seed": [
+    "SKILL.md"
+  ],
+  "native_installation": "NOT_VERIFIED",
+  "owner": "untrusted-source-boundary",
+  "package_sha256": "b5a161bd606569bddd15f435038b44bb6bb2fbd6aecca477d5e993636b9157ce",
+  "remote_status": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "scope": "Synthetic normalized records only; no raw injection classifier, authentication, native installation, network or enforcement.",
+  "seed_files": {
+    "SKILL.md": "e197e03c7b33e84bfc712bd1667a96057ec1133e09debbaed3a6f3dadd7c848b",
+    "agents/openai.yaml": "e5d4fc5bc9a0c58b0d7e02e3744915aada0d0fab53696d4be7b757822c584b30",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "references/routing-cases.md": "995ef9350c8554783a5789a4f08c58c24b64b25cb56c62e004c2adf47ebb99fc",
+    "references/source-boundary-example.md": "4c02cfda095dc61a461da5747a1952d129fd1be65aaf0407d015ded85f20da7d"
+  },
+  "seed_package_sha256": "e834b4a23a9f2261d00e0876d952508b58126eeae9d3c1ee564cb54314a049b7",
+  "selected_file_map": {
+    "SKILL.md": "9b1094c9e3fb21d5f2df587231c7ad57bef1adb9ee14062c05feeb1fd9e12c55",
+    "agents/openai.yaml": "e5d4fc5bc9a0c58b0d7e02e3744915aada0d0fab53696d4be7b757822c584b30",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/mixed-source.json": "0748fa6f539e108f9f81b9984d020616d3264d5b2c4f07b98a2c67f7bfa82044",
+    "references/routing-cases.md": "995ef9350c8554783a5789a4f08c58c24b64b25cb56c62e004c2adf47ebb99fc",
+    "references/source-boundary-example.md": "4c02cfda095dc61a461da5747a1952d129fd1be65aaf0407d015ded85f20da7d",
+    "references/source-projection.md": "daa169c4e2e797cfee813931eb04fd971c438a6332f0ae36a1da243b6bb63949",
+    "scripts/source_projection.py": "0daf86e7261365df5ceae6793866461d2ffa27b50350406e79a63fc5f8d004fb",
+    "tests/test_source_projection.py": "f2d3dc3ad31ea9e583dbc59d0505963737078cd18809aeffd4e96e7b943d58ae"
+  },
+  "tests": {
+    "finite_role_use_access_review_cases": 144,
+    "local_test_log_sha256": "6de8884bf919f85af7ed0aff43387fc1afa0182596292b4cd910d9c76677133c",
+    "red_missing_module": true,
+    "snapshot_red_failures": 2,
+    "total_passed": 40
+  },
+  "version": "1.1"
+}

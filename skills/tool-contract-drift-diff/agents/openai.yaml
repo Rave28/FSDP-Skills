@@ -1,0 +1,9 @@
+interface:
+  display_name: Tool Contract Drift Diff
+  short_description: Compare tool contracts and affected workflows across versions.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  allow_implicit_invocation: true

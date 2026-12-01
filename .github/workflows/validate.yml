@@ -40,3 +40,9 @@ jobs:
         run: python3 -B -m unittest discover -s skills/environment-capability-engineer/scripts -p 'test_*.py' -v
       - name: W02B.2 tool action preflight regressions
         run: python3 -B -m unittest discover -s skills/tool-action-preflight/tests -v
+      - name: W02B.3-6 remaining owner contract regressions
+        run: |
+          python3 -B -m unittest discover -s skills/tool-contract-drift-diff/tests -v
+          python3 -B -m unittest discover -s skills/authorization-scope-ledger/tests -v
+          python3 -B -m unittest discover -s skills/agent-collaboration-boundary/tests -v
+          python3 -B -m unittest discover -s skills/untrusted-source-boundary/tests -v

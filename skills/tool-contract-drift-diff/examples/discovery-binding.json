@@ -1,0 +1,53 @@
+{
+  "authority": {
+    "intent_sha256": "7e13bf14758a59ed113247c21dee9098225815e600b20bc531dc9534f6ea8a07",
+    "snapshot_sha256": "c5fa1092474430b882c3b70f6d583aad06af6056cc376ae132304cfc6d364c3c",
+    "state": "permitted"
+  },
+  "intent": {
+    "arguments": {
+      "path": "report"
+    },
+    "definition_sha256": "161e0a51b4d31d837320586670e9f7ed391a25873d5e17b4fd89e912d9f159a3",
+    "host": "local",
+    "scope": "account-A",
+    "server": "files",
+    "session": "s1",
+    "target": "report",
+    "tool": "read"
+  },
+  "snapshot": {
+    "catalog": {
+      "read": {
+        "effect": "read",
+        "schema": {
+          "properties": {
+            "path": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "path"
+          ],
+          "type": "object"
+        }
+      }
+    },
+    "complete": true,
+    "found": {
+      "read": {
+        "definition_sha256": "161e0a51b4d31d837320586670e9f7ed391a25873d5e17b4fd89e912d9f159a3",
+        "host": "local",
+        "scope": "account-A",
+        "server": "files",
+        "session": "s1"
+      }
+    },
+    "host": "local",
+    "offered": [],
+    "revision": "r2",
+    "scope": "account-A",
+    "server": "files",
+    "session": "s1"
+  }
+}

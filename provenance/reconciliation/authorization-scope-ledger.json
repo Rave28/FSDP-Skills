@@ -1,0 +1,91 @@
+{
+  "added_paths": [
+    "examples/partial-revocation.json",
+    "references/partial-scope-projection.md",
+    "scripts/scope_projection.py",
+    "tests/test_scope_projection.py"
+  ],
+  "backup": "INSTALLED_SKILLS_BACKUP_2026-12-01(2).zip",
+  "backup_file_map": {
+    "SKILL.md": "f3ae87adaa1211792f11a50c45fb51bb644a669ff79447acc36ff92de07dd365",
+    "agents/openai.yaml": "8c4318c8d311e4806ece928448ab8f03ec5c78bae0ad57186507af40c44881a9",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/ledger-format.md": "a82026379141a218087307b083cd4b34991a4c0930f57c43681bee786fa87cbf",
+    "references/routing-cases.md": "008a4cf2183645e5824e3dff7afa13f1de7855514ebaf20c9141eb0777ad18dc"
+  },
+  "baseline_heading": "Authorization Scope Ledger (unversioned)",
+  "claim_boundary": "Conditional finite normalized ledger model, no source authentication or host authorization. Effective-time projection only. Independent oracle enumerations are synthetic; not model performance measurements. Frozen studies not run.",
+  "cumulative": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130(2).zip",
+  "cumulative_file_map": {
+    "SKILL.md": "f3ae87adaa1211792f11a50c45fb51bb644a669ff79447acc36ff92de07dd365",
+    "agents/openai.yaml": "8c4318c8d311e4806ece928448ab8f03ec5c78bae0ad57186507af40c44881a9",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/ledger-format.md": "a82026379141a218087307b083cd4b34991a4c0930f57c43681bee786fa87cbf",
+    "references/routing-cases.md": "008a4cf2183645e5824e3dff7afa13f1de7855514ebaf20c9141eb0777ad18dc"
+  },
+  "cumulative_package_sha256": "67f93ef4cfd766edcbd6c8f21a28f22e540a7434890d851b992cf028239a4369",
+  "decision": "ENHANCE",
+  "functional_delta": [
+    "per-action named support chains and partial revocation",
+    "parent-dependent delegation and inherited expiration",
+    "independent support preservation",
+    "exact context digest for per-action review and condition observations"
+  ],
+  "historical": [
+    {
+      "archive_sha256": "67f93ef4cfd766edcbd6c8f21a28f22e540a7434890d851b992cf028239a4369",
+      "files": {
+        "SKILL.md": "f3ae87adaa1211792f11a50c45fb51bb644a669ff79447acc36ff92de07dd365",
+        "agents/openai.yaml": "8c4318c8d311e4806ece928448ab8f03ec5c78bae0ad57186507af40c44881a9",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/ledger-format.md": "a82026379141a218087307b083cd4b34991a4c0930f57c43681bee786fa87cbf",
+        "references/routing-cases.md": "008a4cf2183645e5824e3dff7afa13f1de7855514ebaf20c9141eb0777ad18dc"
+      },
+      "source_locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/authorization-scope-ledger/skill.zip!/authorization-scope-ledger/",
+      "tree_sha256": "097c3f496eef0b592eced49ffc4af14bbed145df13f3ae73c325fd5ea1f1b698"
+    },
+    {
+      "archive_sha256": "0a9f55f15c30945b341cbbf8c9790baa8f26aa446723da4b59d4422879573499",
+      "files": {
+        "SKILL.md": "f3ae87adaa1211792f11a50c45fb51bb644a669ff79447acc36ff92de07dd365",
+        "agents/openai.yaml": "4dfc9e1456b5de4bed7a07f310d417a0d8d68edaf46284ca6a7c9f2429135518",
+        "references/ledger-format.md": "a82026379141a218087307b083cd4b34991a4c0930f57c43681bee786fa87cbf",
+        "references/routing-cases.md": "008a4cf2183645e5824e3dff7afa13f1de7855514ebaf20c9141eb0777ad18dc"
+      },
+      "source_locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILLS_STAGE_D_20261124.zip!/FSDP_GP_STAGE_D_20261124/packages/authorization-scope-ledger/skill.zip!/authorization-scope-ledger/",
+      "tree_sha256": "e64c09c26cdf781aac15668dc124fcf5171ed5fea7b09251e04c9fb143648e09"
+    }
+  ],
+  "modified_baseline_files": [
+    "SKILL.md"
+  ],
+  "name": "authorization-scope-ledger",
+  "native_installation": "NOT_VERIFIED",
+  "previous_paths_preserved": 5,
+  "remote_admission": "NOT_VERIFIED",
+  "selected_file_map": {
+    "SKILL.md": "6ad447b2344b9f902e209cccc4a6b5597a259c2fd75501fd1cd17782e450b728",
+    "agents/openai.yaml": "8c4318c8d311e4806ece928448ab8f03ec5c78bae0ad57186507af40c44881a9",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/partial-revocation.json": "3d682a5aa0886809b2a705216f07733634ff3e566726cf28405e4d0328e766a7",
+    "references/ledger-format.md": "a82026379141a218087307b083cd4b34991a4c0930f57c43681bee786fa87cbf",
+    "references/partial-scope-projection.md": "89399c83754cce63d12d3cf3e7c19f6f0f78deade70ee54295aaf8eec7ea9479",
+    "references/routing-cases.md": "008a4cf2183645e5824e3dff7afa13f1de7855514ebaf20c9141eb0777ad18dc",
+    "scripts/scope_projection.py": "e16a7e27d67a9adb879d9d119effd3e53972687aa44b2c88c1dd9c8da99ee80d",
+    "tests/test_scope_projection.py": "7646d6caa799d381c839b432875dd5dae796ac9eca5ecc7551265490fc115f73"
+  },
+  "status": "LOCAL_VALIDATED",
+  "tests": {
+    "context_red_failures": 3,
+    "context_red_log_sha256": "2331a655b874f5b4586d7ee4296fb3a3c75ea903e5d2b36984ce916d392db2ae",
+    "finite_oracle_combinations": 272,
+    "new_unit_test_methods_passed": 38,
+    "prior_executable_tests_in_baseline": 0,
+    "test_log_sha256": "23f6f3efe1fbc9e0bf6dded652a5b57b4f48f7eb4f01c183090677951b6605f0"
+  },
+  "unchanged_baseline_files": 4,
+  "vault": "SKILL_DEVELOPMENT_SOURCE_VAULT_20261201(1).zip",
+  "version": "1.1",
+  "zip_sha256": "a0c8e21703ef9a3fa019877b110664819fc5899a6b34be34b5e64c01fccfb8de",
+  "zip_size": 19168
+}

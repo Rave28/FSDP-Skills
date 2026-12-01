@@ -1,0 +1,92 @@
+{
+  "added_from_seed": [
+    "examples/revised-task-unknown-effect.json",
+    "references/attempt-effect-and-result-binding.md",
+    "scripts/exchange_binding.py",
+    "tests/test_exchange_binding.py"
+  ],
+  "backup_files": {
+    "SKILL.md": "ceed3da38db3475efa98640a2d88413eb70392353a2044af9c909e8051a1049b",
+    "agents/openai.yaml": "087e3119a2d31b1fc986358cfa48c69d5c3c04ce284b1910955cbd5127c7e66d",
+    "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+    "references/exchange-and-refusal-contract.md": "91be07f006316c2ea59e15bc823beaf204b7df25142c1e524d58425d55dd6653"
+  },
+  "decision": "ENHANCE_EXISTING_OWNER",
+  "delta": "Exact task and attempt binding; distinct stable effect identity and reconciled history; current source-bound coverage; receipt/result/effect separation; advisory-only concurrency witness.",
+  "historical": [
+    {
+      "archive_sha256": "0596dd1268e4c9e982747867789fbeb4de2056226a8389f4e2aaa131cc8e86aa",
+      "entry_sha256": "ceed3da38db3475efa98640a2d88413eb70392353a2044af9c909e8051a1049b",
+      "exact_original_package": "objects/05/0596dd1268e4c9e982747867789fbeb4de2056226a8389f4e2aaa131cc8e86aa.zip",
+      "expected_members": "4",
+      "file_count": "4",
+      "files": {
+        "SKILL.md": "ceed3da38db3475efa98640a2d88413eb70392353a2044af9c909e8051a1049b",
+        "agents/openai.yaml": "087e3119a2d31b1fc986358cfa48c69d5c3c04ce284b1910955cbd5127c7e66d",
+        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "references/exchange-and-refusal-contract.md": "91be07f006316c2ea59e15bc823beaf204b7df25142c1e524d58425d55dd6653"
+      },
+      "heading": "Agent Collaboration Boundary",
+      "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/agent-collaboration-boundary/skill.zip!/agent-collaboration-boundary/",
+      "skill": "agent-collaboration-boundary",
+      "tree_root": "agent-collaboration-boundary",
+      "tree_sha256": "2a4dc0b6c05b8c0017c2df7e8cfe1f8bdcbf8c90af2490e888e64f5968cdedde",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "archive_sha256": "b1877243e2cc988a602cd9658fb576938d90cf3862a2a85eda6a6c753d0c6999",
+      "entry_sha256": "ceed3da38db3475efa98640a2d88413eb70392353a2044af9c909e8051a1049b",
+      "exact_original_package": "objects/b1/b1877243e2cc988a602cd9658fb576938d90cf3862a2a85eda6a6c753d0c6999.zip",
+      "expected_members": "3",
+      "file_count": "3",
+      "files": {
+        "SKILL.md": "ceed3da38db3475efa98640a2d88413eb70392353a2044af9c909e8051a1049b",
+        "agents/openai.yaml": "4eeedd9f95f09eb391599a4478d730f712830e2138795c1310ba4edefdd76106",
+        "references/exchange-and-refusal-contract.md": "91be07f006316c2ea59e15bc823beaf204b7df25142c1e524d58425d55dd6653"
+      },
+      "heading": "Agent Collaboration Boundary",
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILLS_STAGE_J3_MULTI_20261124.zip!/FSDP_GP_STAGE_J3_BATCH_20261124/packages/agent-collaboration-boundary/skill.zip!/agent-collaboration-boundary/",
+      "skill": "agent-collaboration-boundary",
+      "tree_root": "agent-collaboration-boundary",
+      "tree_sha256": "b4bdeb80a6cb034371399523b601e271801cdf1e3c4d280307e7eb39b6d16642",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    }
+  ],
+  "modified_from_seed": [
+    "SKILL.md"
+  ],
+  "owner": "agent-collaboration-boundary",
+  "package_sha256": "264e73fbef0a91fd360c031652b1a4c6b2772b0e0fd2986d8d98d6e2d132702b",
+  "preserved_paths": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "assets/icon.svg",
+    "references/exchange-and-refusal-contract.md"
+  ],
+  "remote_status": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "rollback": "Exact seed package identified by seed_package_sha256",
+  "scope": "Normalized synthetic records and local deterministic verification; no live authentication, transport, permission, persistence or model efficacy. Historical package paths and exact hashes verified. Native adoption separate.",
+  "seed_files": {
+    "SKILL.md": "ceed3da38db3475efa98640a2d88413eb70392353a2044af9c909e8051a1049b",
+    "agents/openai.yaml": "087e3119a2d31b1fc986358cfa48c69d5c3c04ce284b1910955cbd5127c7e66d",
+    "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+    "references/exchange-and-refusal-contract.md": "91be07f006316c2ea59e15bc823beaf204b7df25142c1e524d58425d55dd6653"
+  },
+  "seed_package_sha256": "0596dd1268e4c9e982747867789fbeb4de2056226a8389f4e2aaa131cc8e86aa",
+  "selected_file_map": {
+    "SKILL.md": "4b334f3bc4c6d7527b5bd53c2b09ba3d31e4b79c0a22047e285fe4ad5edd5245",
+    "agents/openai.yaml": "087e3119a2d31b1fc986358cfa48c69d5c3c04ce284b1910955cbd5127c7e66d",
+    "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+    "examples/revised-task-unknown-effect.json": "7b04df2122ba8d07b2e6bef5fb7ff8b6f34dee4148380aa0c4601b7d000484f8",
+    "references/attempt-effect-and-result-binding.md": "f657cc469767c638412fb41ae26f46ab2268c0889ac3e4996533beff7c86a5a4",
+    "references/exchange-and-refusal-contract.md": "91be07f006316c2ea59e15bc823beaf204b7df25142c1e524d58425d55dd6653",
+    "scripts/exchange_binding.py": "933da224413c5719363e8d9be3d7ad5e3e470b1384b71e6d20eb9e73ebef7655",
+    "tests/test_exchange_binding.py": "6d57fe98631c9d5cf42ce8970bd78e2b9d9ffc1fc954a9921fcf2854182f8c2e"
+  },
+  "tests": {
+    "finite_two_attempt_cases": 16,
+    "local_test_log_sha256": "f688439b3591d49db08bb0c7c6e75650020b1f31c914fcd7340705c794e69c19",
+    "total_passed": 40
+  },
+  "version": "1.1"
+}

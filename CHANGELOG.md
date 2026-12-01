@@ -34,3 +34,9 @@
 
 - Admit Tool Action Preflight 1.2: retain action binding and refresh attempt-specific native observations without treating previous approval or uncertain side effects as fresh permission. 30 local contract tests passed; native adoption and model efficacy remain unverified.
 - Close W02B.1 ledger against observed merge PR 4 and main push CI 46561769208.
+
+## Reconciliation W02B.3-6 (2026-12-01)
+
+- Admit Tool Contract Drift Diff 1.3, Authorization Scope Ledger 1.1, Agent Collaboration Boundary 1.1 and Untrusted Source Boundary 1.1 with exact independent source provenance. Preserve prior admitted trees.
+- Validate protected semantic distinctions, selective authorization support, attempt/effect/result identity, and transitive source-bound data projection. These are separate optional mechanisms, not a mandatory dispatcher or authority engine.
+- Fresh exact-package checks: 251 owner test methods plus 15 cross-owner tests over the six owners. Record W02B.2 merge and main CI 46562242757. Native installation, actual cooperation, security enforcement and model efficacy remain unverified.

@@ -1,0 +1,91 @@
+{
+  "as_of": 10,
+  "expected_attempt_id": "a2",
+  "history": [
+    {
+      "request": {
+        "attempt_id": "a1",
+        "expires_at": 20,
+        "idempotency_key": "k1",
+        "kind": "REQUEST",
+        "message_id": "m1",
+        "payload_sha256": "1f58b9145b24d108d7ac38887338b3ea3229833b9c1e418250343f907bfd1047",
+        "recipient": "account-B",
+        "route": [
+          "account-A",
+          "account-B"
+        ],
+        "schema": 1,
+        "sender": "account-A",
+        "task_sha256": "32af1ec8e33f57b09e2554800caf68e4a37d69b3d5cb8100d51b78ef9ef70ba8"
+      },
+      "source": "synthetic:admitted-record",
+      "state": "UNKNOWN",
+      "task": {
+        "action": {
+          "account": "account-B",
+          "operation": "save",
+          "resource": "report-1",
+          "workspace": "workspace-1"
+        },
+        "classification": "INTERNAL",
+        "effect_id": "effect-1",
+        "grant_ref": "grant-1",
+        "issuer": "account-A",
+        "mode": "SIDE_EFFECT",
+        "payload_sha256": "1f58b9145b24d108d7ac38887338b3ea3229833b9c1e418250343f907bfd1047",
+        "revision": "r1",
+        "task_id": "compare-1",
+        "worker": "account-B"
+      }
+    }
+  ],
+  "history_coverage": {
+    "context_sha256": "e1e091e38b18e39dcf6413def464c651c3632d73e2c448930cc35d2bd811001d",
+    "source": "synthetic:current-history-review",
+    "state": "ADMITTED_COMPLETE_FOR_EFFECT"
+  },
+  "max_hops": 3,
+  "message": {
+    "attempt_id": "a2",
+    "expires_at": 20,
+    "idempotency_key": "k2",
+    "kind": "REQUEST",
+    "message_id": "m2",
+    "payload_sha256": "445b93128c4d88dea725b372057c9b0e3216d0c97c5e8e32cb51cd0d71e73484",
+    "recipient": "account-B",
+    "route": [
+      "account-A",
+      "account-B"
+    ],
+    "schema": 1,
+    "sender": "account-A",
+    "task_sha256": "1f0aa04e5f8c3e07d9f8a6e2e647e373b48ffd865f7b28299d87e2427fb17b46"
+  },
+  "observations": {
+    "as_of": 10,
+    "data_scope": "ALLOW",
+    "message_sha256": "1512b485351df892a18cbcf593a3e81a7e9da5f521663a79f46feccb15ccb24d",
+    "origin": "MATCHED",
+    "recipient_permission": "ALLOW",
+    "source": "synthetic:observation"
+  },
+  "schema": 1,
+  "task": {
+    "action": {
+      "account": "account-B",
+      "operation": "save",
+      "resource": "report-1",
+      "workspace": "workspace-1"
+    },
+    "classification": "INTERNAL",
+    "effect_id": "effect-1",
+    "grant_ref": "grant-1",
+    "issuer": "account-A",
+    "mode": "SIDE_EFFECT",
+    "payload_sha256": "445b93128c4d88dea725b372057c9b0e3216d0c97c5e8e32cb51cd0d71e73484",
+    "revision": "r2",
+    "task_id": "compare-1",
+    "worker": "account-B"
+  }
+}
