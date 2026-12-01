@@ -1,0 +1,173 @@
+{
+  "base_main": "fe0b2071b363442804ee13e44bb82e97e9a02780",
+  "base_tree": "e7fa42fbdfd37c5121b1d4471b13807e0c59e3a9",
+  "baseline_choice": "Cumulative seed for current prose and overlap. Restore six exact backup resources; retain backup UI metadata. Explicitly qualify historical commercial contract and frozen trials. Existing helpers unchanged.",
+  "changed_seed_paths": [
+    "SKILL.md",
+    "agents/openai.yaml"
+  ],
+  "claim_boundary": "Proved finite affine model with fixed common preparation, readout and shared feasible suffix words; exact rational worked checks. No physical feasibility, novelty, native installation, causal model benefit or protected study claim.",
+  "historical_paths_preserved": 17,
+  "historical_resolution": "five full indexed maps; three exact standalone archive objects; two indexed tree reconstructions, not standalone archive verification",
+  "historical_sources": [
+    {
+      "archive_sha256_verified": "528785d8531375609e47230cdbe4d43def44f7587a81e5cbe720af1487aa7af6",
+      "entry_sha256": "e194d3a1285e79717450d95ecf37e55720ceae6e77131081d5742ab4e745c123",
+      "files": {
+        "SKILL.md": "e194d3a1285e79717450d95ecf37e55720ceae6e77131081d5742ab4e745c123",
+        "agents/openai.yaml": "96ba4dae6fb3a58dd9ac423871df26b8b235eb3ce9b82e29f7a749c53e361cae",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/adversarial-lessons.md": "3e2b118a995424ae7ce051f720e577335e5673892ee0b90835ea267df16470ab",
+        "references/decisive-test-design.md": "b5aa5cd76dfb6308d6c1f18386a05589f40a589d11514cc51074c41e06965a3a",
+        "references/discovery-operators.md": "77a03c0e8b850366d1eb1f55550e718ad4816fa4a04db73d5f76a8b57db5243d",
+        "references/hypothesis-packet.md": "e5f32c4ff36cdde1a85dc407f54a3d78883042d9fb71012a8f4b340c20d2be37",
+        "references/research-basis.md": "feaccd6ceaaa5ac74789f4f9bae5b3079f1b628caee5d0dc7688ae871cf4549f",
+        "scripts/validate_hypothesis_portfolio.py": "8e2b346e5db1c1e858f536351aa2aec2280041141a7bd31d81f1a1706f8207c9",
+        "tests/acceptance-prompts.md": "8e41e7aed7c6baaf8d6db98b3c05f1548d5bbfeff3a1357a9010d680272caf27"
+      },
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/skill(20261124-041141).zip!/frontier-scientific-discovery-protocol/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "29a33fdd5e75289b5eb1fd5a839e6c37a65fb4c9b1824e7c13c004408eb96944"
+    },
+    {
+      "archive_sha256_verified": "f4d84c2dc5de406ed2e8bd03aadb9ce79012c614a90cb68bbcea361bf1420fb9",
+      "entry_sha256": "283932d3eb631cbde893fb6297727c971be0532a883a8501456dadd7e013cecc",
+      "files": {
+        "SKILL.md": "283932d3eb631cbde893fb6297727c971be0532a883a8501456dadd7e013cecc",
+        "agents/openai.yaml": "96ba4dae6fb3a58dd9ac423871df26b8b235eb3ce9b82e29f7a749c53e361cae",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/adversarial-lessons.md": "c7adbf010ddb875da7b42aa3113af6de4e551089e60e03cef1469c4fcffa42e9",
+        "references/constructive-moves.md": "902f721ed29fd67734724f1d3d20b974bd02fc76ba07f0ae41dba9a5694a1aa5",
+        "references/decisive-test-design.md": "dcb33395d6141d0f290634b9173d10f26faa6c2cb68e4c90ca5abca38f89c5c0",
+        "references/discovery-operators.md": "e7b0e3302f02643d9ccdff83d093cea614f9d83b01e8286bd95963ee44b9f00c",
+        "references/hypothesis-packet.md": "4f1e5be5da6bd7c9db55e63e0bc9351a8853145df6c950a3ef8823b6b5376342",
+        "references/research-basis.md": "feaccd6ceaaa5ac74789f4f9bae5b3079f1b628caee5d0dc7688ae871cf4549f",
+        "scripts/validate_hypothesis_portfolio.py": "8e2b346e5db1c1e858f536351aa2aec2280041141a7bd31d81f1a1706f8207c9",
+        "tests/acceptance-prompts.md": "8e41e7aed7c6baaf8d6db98b3c05f1548d5bbfeff3a1357a9010d680272caf27"
+      },
+      "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/frontier-scientific-discovery-protocol/skill.zip!/frontier-scientific-discovery-protocol/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "313aedc4d04f1bda37becc4409c22fbbfa1301a75fb5e6e9e395b9fa31dcb53d"
+    },
+    {
+      "archive_sha256_verified": null,
+      "entry_sha256": "e0aef63dba0d3e9e555e37a3727424c075ace9c5f31c37331f65bae89a4c3ac6",
+      "files": {
+        "SKILL.md": "e0aef63dba0d3e9e555e37a3727424c075ace9c5f31c37331f65bae89a4c3ac6",
+        "agents/openai.yaml": "24e468b10c74ebce923900f27e0f1fcf37114078d7ab56599e5f2464c61cf0ad",
+        "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "references/adversarial-lessons.md": "3e2b118a995424ae7ce051f720e577335e5673892ee0b90835ea267df16470ab",
+        "references/construction-patterns.md": "230c06a782f4881318876946b010719500e024d113bb408040c48a9b1c441a70",
+        "references/decisive-test-design.md": "b5aa5cd76dfb6308d6c1f18386a05589f40a589d11514cc51074c41e06965a3a",
+        "references/discovery-operators.md": "d0f76110965058633a17abb5797a2c886c9e74f583327c2da2110a657b1eebcb",
+        "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
+        "references/hypothesis-packet.md": "e5f32c4ff36cdde1a85dc407f54a3d78883042d9fb71012a8f4b340c20d2be37",
+        "references/research-basis.md": "feaccd6ceaaa5ac74789f4f9bae5b3079f1b628caee5d0dc7688ae871cf4549f",
+        "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
+        "scripts/check_construction_patterns.py": "cd7b8a4e21167222c44c9c5c51ab0a5ca3c614828353366deb911e2d7e2f676e",
+        "scripts/validate_hypothesis_portfolio.py": "8e2b346e5db1c1e858f536351aa2aec2280041141a7bd31d81f1a1706f8207c9",
+        "tests/acceptance-prompts.md": "8e41e7aed7c6baaf8d6db98b3c05f1548d5bbfeff3a1357a9010d680272caf27"
+      },
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/FSDP_SKILLS_AND_SOURCES_20261125.zip!/03_DEVELOPMENT_SOURCES/ORIGINAL_ARCHIVES/FSDP_GP_V7_W4B_GENERAL_EVOLUTION_20261124.zip!/FSDP_GP_V7_W4B_GENERAL_EVOLUTION_20261124/baseline/frontier-scientific-discovery-protocol/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "ab28237476eb81e2ebaae583acca482167e9484de8b5d946defb3b865aeecd66"
+    },
+    {
+      "archive_sha256_verified": null,
+      "entry_sha256": "a91178ce19f25d922771e5666892973ed3778fdb833cca623bf869f7d79b6100",
+      "files": {
+        "SKILL.md": "a91178ce19f25d922771e5666892973ed3778fdb833cca623bf869f7d79b6100",
+        "agents/openai.yaml": "24e468b10c74ebce923900f27e0f1fcf37114078d7ab56599e5f2464c61cf0ad",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/adversarial-lessons.md": "3e2b118a995424ae7ce051f720e577335e5673892ee0b90835ea267df16470ab",
+        "references/construction-patterns.md": "230c06a782f4881318876946b010719500e024d113bb408040c48a9b1c441a70",
+        "references/decisive-test-design.md": "b5aa5cd76dfb6308d6c1f18386a05589f40a589d11514cc51074c41e06965a3a",
+        "references/discovery-operators.md": "d0f76110965058633a17abb5797a2c886c9e74f583327c2da2110a657b1eebcb",
+        "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
+        "references/generative-structures-w4b.md": "0e1aca0e3f153d9321dcb0280a57c79cb02fca0550921bc3d51e2d1ae832374b",
+        "references/hypothesis-packet.md": "e5f32c4ff36cdde1a85dc407f54a3d78883042d9fb71012a8f4b340c20d2be37",
+        "references/research-basis.md": "feaccd6ceaaa5ac74789f4f9bae5b3079f1b628caee5d0dc7688ae871cf4549f",
+        "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "scripts/check_construction_patterns.py": "cd7b8a4e21167222c44c9c5c51ab0a5ca3c614828353366deb911e2d7e2f676e",
+        "scripts/validate_hypothesis_portfolio.py": "8e2b346e5db1c1e858f536351aa2aec2280041141a7bd31d81f1a1706f8207c9",
+        "tests/acceptance-prompts.md": "8e41e7aed7c6baaf8d6db98b3c05f1548d5bbfeff3a1357a9010d680272caf27"
+      },
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/FSDP_SKILLS_AND_SOURCES_20261125.zip!/03_DEVELOPMENT_SOURCES/ORIGINAL_ARCHIVES/FSDP_GP_V7_W5A_CANDIDATE_DEPLOYMENT_20261124.zip!/FSDP_GP_V7_W5A_CANDIDATE_DEPLOYMENT_20261124/mounted-variants/frontier-scientific-discovery-protocol/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "3b2b2f04932d1e9138ffb76e2e56aacc87809fd0673da98162fe3779b53b00f6"
+    },
+    {
+      "archive_sha256_verified": "2a927318c1823b29f9bd0da1288e5d0ee84a79b18ba33847c45752bc431b353c",
+      "entry_sha256": "a91178ce19f25d922771e5666892973ed3778fdb833cca623bf869f7d79b6100",
+      "files": {
+        "SKILL.md": "a91178ce19f25d922771e5666892973ed3778fdb833cca623bf869f7d79b6100",
+        "agents/openai.yaml": "24e468b10c74ebce923900f27e0f1fcf37114078d7ab56599e5f2464c61cf0ad",
+        "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "references/adversarial-lessons.md": "3e2b118a995424ae7ce051f720e577335e5673892ee0b90835ea267df16470ab",
+        "references/construction-patterns.md": "230c06a782f4881318876946b010719500e024d113bb408040c48a9b1c441a70",
+        "references/decisive-test-design.md": "b5aa5cd76dfb6308d6c1f18386a05589f40a589d11514cc51074c41e06965a3a",
+        "references/discovery-operators.md": "d0f76110965058633a17abb5797a2c886c9e74f583327c2da2110a657b1eebcb",
+        "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
+        "references/generative-structures-w4b.md": "0e1aca0e3f153d9321dcb0280a57c79cb02fca0550921bc3d51e2d1ae832374b",
+        "references/hypothesis-packet.md": "e5f32c4ff36cdde1a85dc407f54a3d78883042d9fb71012a8f4b340c20d2be37",
+        "references/research-basis.md": "feaccd6ceaaa5ac74789f4f9bae5b3079f1b628caee5d0dc7688ae871cf4549f",
+        "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "scripts/check_construction_patterns.py": "cd7b8a4e21167222c44c9c5c51ab0a5ca3c614828353366deb911e2d7e2f676e",
+        "scripts/validate_hypothesis_portfolio.py": "8e2b346e5db1c1e858f536351aa2aec2280041141a7bd31d81f1a1706f8207c9",
+        "tests/acceptance-prompts.md": "8e41e7aed7c6baaf8d6db98b3c05f1548d5bbfeff3a1357a9010d680272caf27"
+      },
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/FSDP_SKILLS_AND_SOURCES_20261125.zip!/01_SKILLS/02_SCIENTIFIC_CREATIVITY_CORE/frontier-scientific-discovery-protocol/skill.zip!/frontier-scientific-discovery-protocol/",
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "68474adfec3ea5ae3197ff7d0ceb6ecabbe609a7aa7d6c4e99ebb654192e098b"
+    }
+  ],
+  "owner": "frontier-scientific-discovery-protocol",
+  "package_sha256": "e2372de57a14ed062d5b49d7aa27b0564a6f54972e16f4be3bacfebcee778e01",
+  "restored_paths": [
+    "references/construction-patterns.md",
+    "references/experience-lessons.md",
+    "references/generative-structures-w4b.md",
+    "references/research-contract.md",
+    "references/semantic-interoperability.md",
+    "scripts/check_construction_patterns.py"
+  ],
+  "seed_package_sha256": "f4d84c2dc5de406ed2e8bd03aadb9ce79012c614a90cb68bbcea361bf1420fb9",
+  "selected_file_map": {
+    "SKILL.md": "d809d12d43d636798aacb3a799338ef7a7f613dc4a393df6ec1deba62ecc77dc",
+    "agents/openai.yaml": "24e468b10c74ebce923900f27e0f1fcf37114078d7ab56599e5f2464c61cf0ad",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/adversarial-lessons.md": "c7adbf010ddb875da7b42aa3113af6de4e551089e60e03cef1469c4fcffa42e9",
+    "references/construction-patterns.md": "230c06a782f4881318876946b010719500e024d113bb408040c48a9b1c441a70",
+    "references/constructive-moves.md": "902f721ed29fd67734724f1d3d20b974bd02fc76ba07f0ae41dba9a5694a1aa5",
+    "references/decisive-test-design.md": "dcb33395d6141d0f290634b9173d10f26faa6c2cb68e4c90ca5abca38f89c5c0",
+    "references/discovery-operators.md": "e7b0e3302f02643d9ccdff83d093cea614f9d83b01e8286bd95963ee44b9f00c",
+    "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
+    "references/generative-structures-w4b.md": "0e1aca0e3f153d9321dcb0280a57c79cb02fca0550921bc3d51e2d1ae832374b",
+    "references/hypothesis-packet.md": "4f1e5be5da6bd7c9db55e63e0bc9351a8853145df6c950a3ef8823b6b5376342",
+    "references/order-context-discovery.md": "bc69c63647ee4405d49f0bc1be413cd09ff3d757a4858b7bd306fd057582bc9e",
+    "references/research-basis.md": "feaccd6ceaaa5ac74789f4f9bae5b3079f1b628caee5d0dc7688ae871cf4549f",
+    "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
+    "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+    "scripts/check_construction_patterns.py": "cd7b8a4e21167222c44c9c5c51ab0a5ca3c614828353366deb911e2d7e2f676e",
+    "scripts/order_probe.py": "45d2cfbaa9dd2d1791ebf93567523423a57880711954e669ffe5f412978aa418",
+    "scripts/validate_hypothesis_portfolio.py": "8e2b346e5db1c1e858f536351aa2aec2280041141a7bd31d81f1a1706f8207c9",
+    "tests/acceptance-prompts.md": "8e41e7aed7c6baaf8d6db98b3c05f1548d5bbfeff3a1357a9010d680272caf27",
+    "tests/test_order_probe.py": "b09b457539f990e8e982e764161f8e2ddd856c3a1242e134cbd292e17f287268"
+  },
+  "tests": {
+    "affine_pairs": 6561,
+    "baseline_construction_checks": 5,
+    "exact_zip_closure": true,
+    "finite_cases_total": 16706,
+    "green_passed": 14,
+    "green_sha256": "0f1b74c20eaf8ec8d53d7c06b3a4de18facae726d2d813c7265de70dfbd2b429",
+    "package_tests_sha256": "2818e56d617e3390a8bb32a2023c3d5deb0ab5d900e60c06a41a87102ac69039",
+    "portfolio_schema_smoke": "PASS",
+    "red": "new module absent before implementation; not a historical regression",
+    "three_dimensional_suffix_cases": 3584,
+    "two_dimensional_suffix_cases": 6561
+  },
+  "version": "3.2"
+}

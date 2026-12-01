@@ -326,6 +326,36 @@
     },
     {
       "files": {
+        "SKILL.md": "d809d12d43d636798aacb3a799338ef7a7f613dc4a393df6ec1deba62ecc77dc",
+        "agents/openai.yaml": "24e468b10c74ebce923900f27e0f1fcf37114078d7ab56599e5f2464c61cf0ad",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/adversarial-lessons.md": "c7adbf010ddb875da7b42aa3113af6de4e551089e60e03cef1469c4fcffa42e9",
+        "references/construction-patterns.md": "230c06a782f4881318876946b010719500e024d113bb408040c48a9b1c441a70",
+        "references/constructive-moves.md": "902f721ed29fd67734724f1d3d20b974bd02fc76ba07f0ae41dba9a5694a1aa5",
+        "references/decisive-test-design.md": "dcb33395d6141d0f290634b9173d10f26faa6c2cb68e4c90ca5abca38f89c5c0",
+        "references/discovery-operators.md": "e7b0e3302f02643d9ccdff83d093cea614f9d83b01e8286bd95963ee44b9f00c",
+        "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
+        "references/generative-structures-w4b.md": "0e1aca0e3f153d9321dcb0280a57c79cb02fca0550921bc3d51e2d1ae832374b",
+        "references/hypothesis-packet.md": "4f1e5be5da6bd7c9db55e63e0bc9351a8853145df6c950a3ef8823b6b5376342",
+        "references/order-context-discovery.md": "bc69c63647ee4405d49f0bc1be413cd09ff3d757a4858b7bd306fd057582bc9e",
+        "references/research-basis.md": "feaccd6ceaaa5ac74789f4f9bae5b3079f1b628caee5d0dc7688ae871cf4549f",
+        "references/research-contract.md": "3258786fb6d70dbe3ecfbf5e5cc28e917952aaaedf0d85c0ca4caf88fce56ecb",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "scripts/check_construction_patterns.py": "cd7b8a4e21167222c44c9c5c51ab0a5ca3c614828353366deb911e2d7e2f676e",
+        "scripts/order_probe.py": "45d2cfbaa9dd2d1791ebf93567523423a57880711954e669ffe5f412978aa418",
+        "scripts/validate_hypothesis_portfolio.py": "8e2b346e5db1c1e858f536351aa2aec2280041141a7bd31d81f1a1706f8207c9",
+        "tests/acceptance-prompts.md": "8e41e7aed7c6baaf8d6db98b3c05f1548d5bbfeff3a1357a9010d680272caf27",
+        "tests/test_order_probe.py": "b09b457539f990e8e982e764161f8e2ddd856c3a1242e134cbd292e17f287268"
+      },
+      "last_change_note": "Reconcile five historical trees, restore six missing exact resources and add optional matched-order discovery: shortest revealing context or invariant blindness certificate in a finite affine model. 14 new tests with 16,706 finite cases.",
+      "name": "frontier-scientific-discovery-protocol",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/frontier-scientific-discovery-protocol.json",
+      "status": "ADMITTED",
+      "version": "3.2"
+    },
+    {
+      "files": {
         "SKILL.md": "47fb2a41f69a37f8eb0726b1b665f9f4c83c867951c2e728d8b5f2981f9b3d48",
         "agents/openai.yaml": "bb8e07ef1445e57aef58713ae26180c2ee0681bdc446439eee4f1f3f14306c2f",
         "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
