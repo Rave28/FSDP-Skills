@@ -1,0 +1,1400 @@
+{
+  "schema_version": "1.0",
+  "revision": "2026-12-01-RM1",
+  "purpose": "Dynamic reconciliation schedule, not a background runner or an efficacy claim.",
+  "baseline": {
+    "repository": "Rave28/FSDP-Skills",
+    "observed_main": "45e4602943b6a48f030e0d1277573aacae212775",
+    "tree": "f9ba2f003b196a312da76708ab050fdcadf1b011",
+    "w01_pr": 1,
+    "w01_pr_ci": 46548346889,
+    "w01_main_ci": 46548445295,
+    "w01_main_ci_result": "success",
+    "input_register": "INPUTS.json",
+    "owner_status_register": "WORKFRONT.csv",
+    "repo_admitted_catalog": "../../catalog/library.json",
+    "historical_sources_register": "HISTORICAL_SOURCE_LEADS.json"
+  },
+  "initial_scope": {
+    "names": 255,
+    "backup_entrypoints": 241,
+    "ordinary_review_pending": 235,
+    "merged_names": 4,
+    "special_names": 16,
+    "source_leads_separate": 91,
+    "phase_counts": {
+      "W00_ALIAS": 4,
+      "W01_FOUNDATION": 4,
+      "W02_CONTEXT_AND_EXECUTION": 36,
+      "W03_CREATIVE_RESEARCH": 29,
+      "W04_ENGINEERING": 23,
+      "W05_APPLICATION_AND_DELIVERY": 34,
+      "W06_DOMAIN_SCIENCE": 80,
+      "W07_PROJECT_OVERLAYS": 45
+    },
+    "route_counts": {
+      "ALIAS_REVIEW": 4,
+      "COMPLETED": 4,
+      "NORMAL": 190,
+      "HOLD_PROTECTED": 2,
+      "EXPERIMENT_HOLD": 5,
+      "HOST_REVIEW": 5,
+      "LEGACY_REVIEW": 11,
+      "PROJECT_SCOPED": 34
+    },
+    "status_counts_at_baseline": {
+      "HISTORICAL_ALIAS_REVIEW": 4,
+      "RECONCILED_MERGED": 4,
+      "REVIEW_PENDING": 235,
+      "HOLD_PROTECTED_RESOURCE": 2,
+      "HOLD_EXPERIMENT_VARIANT": 5,
+      "HOST_MANAGED_REVIEW_ONLY": 5
+    }
+  },
+  "default_next": "W02A",
+  "default_rank_order": [
+    "W01",
+    "W02A",
+    "W02B",
+    "W02C",
+    "W03A",
+    "W03B",
+    "W06A",
+    "W02D",
+    "W05A",
+    "W03C",
+    "W02E",
+    "W02F",
+    "W04A",
+    "W03D",
+    "W03E",
+    "W05E",
+    "W05B",
+    "W06D1",
+    "W06C1",
+    "W02H",
+    "W04B",
+    "W04E",
+    "W04C",
+    "W04D",
+    "W05C",
+    "W05D1",
+    "W05D2",
+    "W06B1",
+    "W06B2",
+    "W06C2",
+    "W06D2",
+    "W06E1",
+    "W06E2",
+    "W06I",
+    "W06F1",
+    "W06F2",
+    "W06G1",
+    "W06G2",
+    "W06H",
+    "W06J1",
+    "W06J2",
+    "W06K",
+    "W06L1",
+    "W06L2",
+    "W07A",
+    "W07B",
+    "W07C",
+    "W07D",
+    "W07E",
+    "W07G",
+    "W07H",
+    "W07F1",
+    "W07F2",
+    "W05H",
+    "W00A",
+    "W03H1",
+    "W03H2"
+  ],
+  "batches": [
+    {
+      "id": "W01",
+      "phase": "W01_FOUNDATION",
+      "title": "Source and learning foundation",
+      "priority": "DONE",
+      "mode": "COMPLETED",
+      "preferred_after": [],
+      "hard_prerequisites": [],
+      "focus": "Already merged: assessed-attempt binding, source aggregate compatibility, lineage retrieval and evidence-aware Skill coaching.",
+      "acceptance": "Observed merge and successful PR and main CI; exact tree and catalog; native adoption remains separate.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 1,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "No automatic execution."
+    },
+    {
+      "id": "W02A",
+      "phase": "W02_CONTEXT_AND_EXECUTION",
+      "title": "Context, goals and cumulative execution",
+      "priority": "P0",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W01"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Reconcile lineage, revision-bound task state, partial-history recovery, adaptive workfronts and cumulative functional closure. Restore missing distinct mechanisms from W4e/GDCI, R3, V1.4a and the latest recovery release.",
+      "acceptance": "For each owner verify preservation of original useful behavior; exercise fork/cutoff, changed premise, blocked sibling, goal-return and older/newer revision collisions. Cross-owner handoff must carry the same source and target identity.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 2,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W02B",
+      "phase": "W02_CONTEXT_AND_EXECUTION",
+      "title": "Capabilities, action contracts and safe cooperation",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02A"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve actual host capability and revision-aware resource resolution, changed action bindings, and bounded authorized agent handoffs.",
+      "acceptance": "Cases distinguish unavailable from denied, omitted from null, stale approval from current action, and data from instruction; no unauthorized mutation.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 3,
+      "member_count": 6,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W02C",
+      "phase": "W02_CONTEXT_AND_EXECUTION",
+      "title": "Source, claim and state reconciliation",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02A"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Recover evidence identities, provenance scope, current versus historical state, and independent corroboration conditions.",
+      "acceptance": "Check partial retrieval, duplicate sources, revised date/state, shared premise and explicit destination admission; no claim of exhaustive account access.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 4,
+      "member_count": 6,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W03A",
+      "phase": "W03_CREATIVE_RESEARCH",
+      "title": "Creativity-first scientific inquiry",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02A"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Restore creative operation repertoires, direct-first inquiry, source-derived invention and dynamic research continuation. Preserve valid negative outcomes and independent discoveries.",
+      "acceptance": "Construct a useful fresh open-invention case and a direct-answer nontrigger; verify retained protected-study boundaries and no mandatory cost/comparison gate.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 5,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W03B",
+      "phase": "W03_CREATIVE_RESEARCH",
+      "title": "Target, representation and mechanism discovery",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02A",
+        "W03A"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Reconcile FPMR, V1.4a and R3 target-specific observability, representation changes, constructive witnesses and functional bridges.",
+      "acceptance": "Discriminating new model examples with derivation/counterexample; preserve joint targets, information timing, shared feasibility, correct proof direction and conditional conclusions.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 6,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06A",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Five seed-only mathematical foundations",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W03B"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Resolve the five candidates not found in the installed backup against actual reader/mount and R3/seed sources. Preserve exact algebraic obstructions, EF witnesses and target-specific analytic recovery.",
+      "acceptance": "Source-bound owner admission or explicit defer; exact mathematical proof and counterexamples, not numerical-only checks. Functional analysis retains observation-conditioned and two-target reference operations.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 7,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W02D",
+      "phase": "W02_CONTEXT_AND_EXECUTION",
+      "title": "Preservation, verification and change impact",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02A",
+        "W02C"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Protect independent verified results and exact artifact revisions during repair, review and delivery.",
+      "acceptance": "Changed premise invalidates only dependent claims; rollback preserves protected resources; a stale derivative or missing evidence cannot satisfy acceptance.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 8,
+      "member_count": 6,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W05A",
+      "phase": "W05_APPLICATION_AND_DELIVERY",
+      "title": "Learning, language and visual explanation",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02D",
+        "W03A"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Recover adaptive assessment, knowledge revision training and semantic consistency across Arabic/English and media; maintain natural writing voice.",
+      "acceptance": "Fresh family and delayed assessment separation, localized equivalence, accurate visual qualifier and human-style writing sample; no human efficacy claim.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 9,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W03C",
+      "phase": "W03_CREATIVE_RESEARCH",
+      "title": "Generative scientific concepts and idea development",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W03B"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Turn verified operations into generative concepts, complementary research questions and useful new mechanisms; preserve conditional normalization and limits.",
+      "acceptance": "A valid abstraction with soundness bridge and a downstream consequence; compare alternatives without unsupported novelty or generic rankings.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 10,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W02E",
+      "phase": "W02_CONTEXT_AND_EXECUTION",
+      "title": "Adaptive reasoning effort and progression",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02A"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Choose useful next reasoning operations under incomplete evidence, sustained projects and alternative routes; avoid administrative proxy progress.",
+      "acceptance": "Demonstrate conditional branch switching, blocked-route independence, correct stop, and retained unresolved knowledge; do not force the controller on routine answers.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 11,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W02F",
+      "phase": "W02_CONTEXT_AND_EXECUTION",
+      "title": "Routing, semantic handoffs and reusable outcomes",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02A",
+        "W02C",
+        "W02D"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Reconcile triggers and nontriggers, semantic transfer and feedback-derived method reuse without redundant orchestration.",
+      "acceptance": "Fresh routine and specialist routing cases, same-meaning transformation anchors, bounded finding-to-action and rerun provenance; distinguish read traces and performance evidence.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 12,
+      "member_count": 7,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W04A",
+      "phase": "W04_ENGINEERING",
+      "title": "Software intent, sources and assumptions",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02B",
+        "W02D"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Reconcile W4d/W038D source-driven repair, exact version contracts, premise challenges and failure-first planning, including converted engineering baselines.",
+      "acceptance": "Atomic multi-layer migration/rollback case and simple mechanical-edit nontrigger; source-grounded requirements and no redundant planning.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 13,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W03D",
+      "phase": "W03_CREATIVE_RESEARCH",
+      "title": "Scientific review, provenance and semantic transfer",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02C",
+        "W03B"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Restore scientific scrutiny, exact citation/revision provenance and separation of structural identification, query sufficiency and actual receiver learning.",
+      "acceptance": "Retain valid restricted theorem on failed general claim, trace exact source version, and distinguish modeled receiver behavior from actual receiver observation.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 14,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W03E",
+      "phase": "W03_CREATIVE_RESEARCH",
+      "title": "Method evaluation and experimental governance",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02F",
+        "W03A"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve strong direct A*, matched opportunities, negative transfer and scope of business versus pure scientific research. Reconcile only reusable nonfrozen improvements.",
+      "acceptance": "Public/synthetic comparison-contract cases distinguish useful result from causal uplift, and routine invention from investment audit. No historical frozen trial rerun.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 15,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W05E",
+      "phase": "W05_APPLICATION_AND_DELIVERY",
+      "title": "Research applications and durable deliverables",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02D",
+        "W03B"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve fiducial-instrument calibration contract, practical realization and editable multi-format consistency.",
+      "acceptance": "Exact calibration revision and bounded error, physical-model vs measured result, data units and source-derived export identities.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 16,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W05B",
+      "phase": "W05_APPLICATION_AND_DELIVERY",
+      "title": "Human services, institutions and logistics",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02B",
+        "W02D"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Restore continuation after interruption, protected legitimate paths, institutional change and time/validity-aware case logistics.",
+      "acceptance": "Source-bound consent/capacity and missing-receipt countercases, protected path, document validity and shared pre-observation commitments.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 17,
+      "member_count": 6,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06D1",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Sensing, metrology and water networks",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W03B",
+        "W05E"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Restore target-specific sensing, calibration, shared measurement errors and physical-admission boundaries from WLD and related work.",
+      "acceptance": "Exact sensor/uncertainty discriminator; preserve WLD field evidence blocker, no arbitrary synthetic detector sweep or operational alarm claim.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 18,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06C1",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Causal and statistical design",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W03D",
+        "W03E"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Recover causal target identification, equivalent graph ambiguity, restricted allocation and nonpoolable mixed evidence.",
+      "acceptance": "Fresh source/model-conditioned identification or nonidentification case with assignment/evidence boundary; do not infer causality from association.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 19,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W02H",
+      "phase": "W02_CONTEXT_AND_EXECUTION",
+      "title": "Protected adaptive-orchestration resources",
+      "priority": "HOLD",
+      "mode": "HOLD_PROTECTED",
+      "preferred_after": [
+        "W02B",
+        "W02F"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Separate general consumer-bound orchestration and valid new mechanisms from protected evaluation fixtures.",
+      "acceptance": "Admit a self-contained safe source only if its full dependency closure excludes protected content; otherwise preserve exact offline original and HOLD.",
+      "admission_condition": "An authorized nonprotected resource closure is established; no evaluation fixture exposure.",
+      "default_rank": 20,
+      "member_count": 1,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "No automatic execution."
+    },
+    {
+      "id": "W04B",
+      "phase": "W04_ENGINEERING",
+      "title": "Implementation and regression engineering",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W04A"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve implementation/test/review ownership across converted package and current sources; introduce executable checks only for material gaps.",
+      "acceptance": "Reproduce and repair a declared defect, preserve API behavior and test meaningful adverse cases; no fabricated subagent runs.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 21,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W04E",
+      "phase": "W04_ENGINEERING",
+      "title": "Data, interfaces and recurring operations",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02D",
+        "W04B"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Restore exact record grain, stale-preview semantics, recurring effect revisions and source-bound architectural decisions.",
+      "acceptance": "Joint receipt/dedup or stale-selection case; interruption/retry with uncertain effects; revision-bound decision documentation.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 22,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W04C",
+      "phase": "W04_ENGINEERING",
+      "title": "Security, CI and production lifecycle",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W04A",
+        "W04B"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve actual authorization boundaries, scoped test execution, version migration, telemetry and release state.",
+      "acceptance": "Safe public fixture for permission denial, migration compatibility and CI evidence; no paid run, production deployment or automatic policy mutation.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 23,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W04D",
+      "phase": "W04_ENGINEERING",
+      "title": "Performance, frontend and browser verification",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W04B",
+        "W04C"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve correctness in refactoring and performance comparisons; reconcile real browser capability boundaries.",
+      "acceptance": "Matched baseline and observable outcome; distinguish local fixture rendering from live provider, and measured speed from assumption.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 24,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W05C",
+      "phase": "W05_APPLICATION_AND_DELIVERY",
+      "title": "Business discovery and communication",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02C",
+        "W03C"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Separate commercial evidence, feasible offers, strategic incentives and communication authorization; preserve complementary options.",
+      "acceptance": "Actual vs hypothetical commitment, shared cash/delivery feasibility and grounded audience-aware choice; no automatic purchases or outreach.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 25,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W05D1",
+      "phase": "W05_APPLICATION_AND_DELIVERY",
+      "title": "Narrative, scene and spatial sound",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W05A"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve branch state, actual asset/version binding, narration and visual/sound timing, and original musical material.",
+      "acceptance": "Reachable branch trace and source/representation distinctions; editable delivery where required; no inference of audience reception.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 26,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W05D2",
+      "phase": "W05_APPLICATION_AND_DELIVERY",
+      "title": "Language and cultural interpretation",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W05A"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Recover semantic distinctions, competing readings and object provenance without flattening context.",
+      "acceptance": "Discriminating ambiguity or historical reading; original versus representation status; no fabricated primary source.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 27,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06B1",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Algebraic, proof and formal semantics",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W03D",
+        "W06A"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Restore exact identities, theorem-to-intent meaning, finite semantics and topology-sensitive witnesses.",
+      "acceptance": "Check exact rational certificates and countermodels; kernel acceptance only if actually observed. No claims from a finite search alone.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 28,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06B2",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Algorithmic, numerical and optimization certificates",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06A",
+        "W06B1"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve exact target bounds, convergence and complexity guarantees, computational discovery versus proof.",
+      "acceptance": "Witness/bound or residual certificate and counterexample to an invalid inference; independently check small cases without generalizing enumeration.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 29,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06C2",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Probabilistic inference and calibrated evidence",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06C1"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve generative model assumptions, calibration/abstention and aggregate measurement identification.",
+      "acceptance": "Prior sensitivity, adaptive or shifted calibration case, protected missing observations; no clinical or individual diagnostic inference.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 30,
+      "member_count": 3,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06D2",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Optical, astronomical and multimodal observations",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06D1"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Recover exposure/phase and paraxial contracts, multimodal provenance and association uncertainty.",
+      "acceptance": "Construct discriminating observation or feasible ray-transfer witness and distinguish retrieved from inspected observation; no invented physical data.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 31,
+      "member_count": 3,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06E1",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Dynamical systems and control",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06B2"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve observed input-output state, feedback control, reachability and nonblocking distinctions.",
+      "acceptance": "Exact bounded-model witness/obstruction and changed-action counterexample; no untested plant safety claim.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 32,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06E2",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Reduced, coupled and asymptotic models",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06E1"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Reconcile closure/lumping, constrained scientific learning, conserved exchange and nonuniform scale relations, including recent near-critical operations.",
+      "acceptance": "Exact closure or counterexample, bounded approximation and coherent joint model; distinguish empirical fit and actual field law.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 33,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06I",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Ecological and biological systems",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06D1",
+        "W06E2"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Recover monitoring alternatives, population stages, spatial/time support and conservation/flux mechanisms.",
+      "acceptance": "Paired ecological alternatives or identifiable flux/transport result with explicit observation/admission limits; no field authorization.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 34,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06F1",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Continuum, electrical, energy and material mechanisms",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06B2",
+        "W06E2"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve first-principles physical models, interfaces, passivity, energy and nonlinear response certificates.",
+      "acceptance": "Derived balance/variational or constitutive witness with boundary cases; no safety certification or unverified material behavior.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 35,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06F2",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Constructive physical and spatial design",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06B2",
+        "W06F1"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve exact feasibility, coupled tolerance budgets and benign inverse design with real geometry boundaries.",
+      "acceptance": "Constructive geometry/tolerance or mixture witness with independent constraints and countercase; no fabrication or safety authorization.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 36,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06G1",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Joint feasibility, transport and network operations",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06B2"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Restore shared-resource feasibility, exact cuts/duals and nonanticipative stock decisions.",
+      "acceptance": "Primal feasible witness or scoped obstruction; protect shared scenarios and no automatic real-world allocation.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 37,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06G2",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Operational process and financial flows",
+      "priority": "P1",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W04E",
+        "W06G1"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Reconcile event grain, admission/service states and joint cash/delivery identities from source-bound examples.",
+      "acceptance": "Exact flow/receipt reconciliation and a waiting-versus-throughput distinction; no unsupported cash or service guarantee.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 38,
+      "member_count": 3,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06H",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Classical, quantum and distributed information",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06A",
+        "W06B2"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Restore channel admissibility, exact coding, collective knowledge, spectral and disclosure bounds.",
+      "acceptance": "Construct valid channel/decoder or leakage/indistinguishability witness; no physical certification or privacy promise beyond model.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 39,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06J1",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Experimental and dataset architecture",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W03E",
+        "W06C1"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Design discriminating experiments, provenance-safe partitions and scoped test oracles; diagnose existing comparisons.",
+      "acceptance": "Counterexample separating rival mechanisms, leakage-safe partition or matched comparison; distinguish planned from executed experiment.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 40,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06J2",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Source admission and qualitative inquiry",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W02B",
+        "W02C"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve historical information availability, consented qualitative evidence, safe source adoption and necessary clarification.",
+      "acceptance": "As-of revision and source intake case, rival qualitative account, genuinely needed question versus direct continuation.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 41,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06K",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Strategic, economic and argument structures",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06B2"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve strategic and normative distinctions, compatible preferences, coalition and argument witnesses.",
+      "acceptance": "Check equilibrium/obstruction or argument extension under explicit assumptions; no invented real-person preferences or authority.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 42,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06L1",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Coherent forecasts and reverse scenarios",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06C2",
+        "W06E2"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Restore joint scenarios, time-vintage constraints and feasible robust recourse; distinguish forward prediction from reverse construction.",
+      "acceptance": "Shared scenario and observation-dependent policy witness, separate model and real-world evidence.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 43,
+      "member_count": 3,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W06L2",
+      "phase": "W06_DOMAIN_SCIENCE",
+      "title": "Stochastic paths and reliability",
+      "priority": "P2",
+      "mode": "NORMAL",
+      "preferred_after": [
+        "W06E2",
+        "W06L1"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Recover adaptive policies, dependent failure models, path reversal and entropy-accounting semantics.",
+      "acceptance": "Exact finite conditional policy or path-law comparison and bounded reliability contrast; no operational safety guarantee.",
+      "admission_condition": "Per-owner source identity, applicable authorization and safe validation.",
+      "default_rank": 44,
+      "member_count": 3,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W07A",
+      "phase": "W07_PROJECT_OVERLAYS",
+      "title": "RaSeen strategy and communication owners",
+      "priority": "P2",
+      "mode": "PROJECT_SCOPED",
+      "preferred_after": [
+        "W02F",
+        "W05A",
+        "W05C"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Reconcile project-specific authority, public/private boundary and human-writing policy against actual current applicable source.",
+      "acceptance": "Current project law bound; claim-safe sample routing and legacy distinction. No publication or disclosure.",
+      "admission_condition": "Recover current scoped RaSeen strategy authority and source; no other-project protected records copied.",
+      "default_rank": 45,
+      "member_count": 6,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W07B",
+      "phase": "W07_PROJECT_OVERLAYS",
+      "title": "RaSeen research and quarantine",
+      "priority": "P2",
+      "mode": "PROJECT_SCOPED",
+      "preferred_after": [
+        "W07A",
+        "W03D",
+        "W06J1"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Separate Lab hypotheses, source mining, gap analysis and bounded proof questions from execution and release truth.",
+      "acceptance": "Source-to-finding route and explicit non-import/readiness boundary; no unapproved external transfer.",
+      "admission_condition": "Current RaSeen Lab/quarantine source authority; preserve no-import and same-tree rules.",
+      "default_rank": 46,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W07C",
+      "phase": "W07_PROJECT_OVERLAYS",
+      "title": "RaSeen governed coding and handoff",
+      "priority": "P2",
+      "mode": "PROJECT_SCOPED",
+      "preferred_after": [
+        "W07A",
+        "W04C"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Reconcile scoped branch/PR execution, founder handoffs and same-tree evidence without moving operational repo state.",
+      "acceptance": "Boundary and rollback cases from synthetic or admitted safe fixtures; no widened authority, actual code release or repo mutation outside FSDP-Skills.",
+      "admission_condition": "Current RaSeen execution authority and active wedge contract available.",
+      "default_rank": 47,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W07D",
+      "phase": "W07_PROJECT_OVERLAYS",
+      "title": "RaSeen audit and release boundary",
+      "priority": "P2",
+      "mode": "PROJECT_SCOPED",
+      "preferred_after": [
+        "W07C",
+        "W07B"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve one wedge/truth chain/trust boundary and source-grounded release/pilot status distinctions.",
+      "acceptance": "Correct evidence authority and refusal fixture; no readiness, countersign or compliance claim.",
+      "admission_condition": "Current same-tree/project law admitted for the relevant Skill change.",
+      "default_rank": 48,
+      "member_count": 6,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W07E",
+      "phase": "W07_PROJECT_OVERLAYS",
+      "title": "RaSeen continuity, performance and Skill routing",
+      "priority": "P2",
+      "mode": "PROJECT_SCOPED",
+      "preferred_after": [
+        "W07C",
+        "W07D"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Recover pinned benchmark and source continuity rules and current primary-owner routing; avoid legacy shadow activation.",
+      "acceptance": "Current-vs-stale path and scoped performance/roadmap decision; no unmeasured gains.",
+      "admission_condition": "Current source and lane authority; active-vs-legacy roles distinguished.",
+      "default_rank": 49,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W07G",
+      "phase": "W07_PROJECT_OVERLAYS",
+      "title": "REFLEX scientific and provenance overlays",
+      "priority": "P2",
+      "mode": "PROJECT_SCOPED",
+      "preferred_after": [
+        "W02C",
+        "W06E2",
+        "W06G2",
+        "W06J2"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve canonical physical/cash/loan/demographic writer semantics and vintage admission rules while updating general Skill functions.",
+      "acceptance": "Exact as-of/model scope fixture and current lane authority; no changes to protected REFLEX system/release state.",
+      "admission_condition": "Current REFLEX project source and vintage boundary, not an archived status.",
+      "default_rank": 50,
+      "member_count": 3,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W07H",
+      "phase": "W07_PROJECT_OVERLAYS",
+      "title": "FET engineering and continuity overlays",
+      "priority": "P2",
+      "mode": "PROJECT_SCOPED",
+      "preferred_after": [
+        "W02D",
+        "W06G1"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve FET-specific hard-policy semantics, native evidence distinctions, closure and reproducibility.",
+      "acceptance": "Finite fixture or actual authorized native evidence where available; distinguish static, constructive, native and reproducible statuses.",
+      "admission_condition": "Current FET source/constraints; native generator available only when actually observed.",
+      "default_rank": 51,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W07F1",
+      "phase": "W07_PROJECT_OVERLAYS",
+      "title": "RaSeen legacy enforcement and truth roles",
+      "priority": "P2",
+      "mode": "LEGACY_REVIEW",
+      "preferred_after": [
+        "W07D",
+        "W07E"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Review legacy operations for useful unique coverage and route to active core owners where supported.",
+      "acceptance": "Explicit KEEP_REFERENCE/MERGE/RETIRE proposal or unresolved legacy hold; no automatic activation or deletion.",
+      "admission_condition": "Active and legacy source comparison; preserve explicit historical opt-in restrictions.",
+      "default_rank": 52,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W07F2",
+      "phase": "W07_PROJECT_OVERLAYS",
+      "title": "RaSeen legacy coordination and packaging roles",
+      "priority": "P2",
+      "mode": "LEGACY_REVIEW",
+      "preferred_after": [
+        "W07D",
+        "W07E"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Review historical coordination, packaging and narrative operations against current active owners.",
+      "acceptance": "Individual legacy disposition, preserved historical source and no revival of retired routing by default.",
+      "admission_condition": "Active owner and applicable current project law established.",
+      "default_rank": 53,
+      "member_count": 6,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W05H",
+      "phase": "W05_APPLICATION_AND_DELIVERY",
+      "title": "Platform-managed capabilities",
+      "priority": "P2",
+      "mode": "HOST_REVIEW",
+      "preferred_after": [
+        "W05A",
+        "W05E"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Review interfaces and integration gaps against current supported platform skills; do not overwrite them or import platform bundles as custom owner code.",
+      "acceptance": "Five review-only dispositions; useful integrations assigned to existing custom owners, host update proposals distinct from installation.",
+      "admission_condition": "Read actual supported host interface; no platform-managed replacement or unauthorized export.",
+      "default_rank": 54,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W00A",
+      "phase": "W00_ALIAS",
+      "title": "Historical transfer aliases",
+      "priority": "P1",
+      "mode": "ALIAS_REVIEW",
+      "preferred_after": [],
+      "hard_prerequisites": [],
+      "focus": "Compare each historical transfer candidate with the corresponding canonical FSDP owner; recover unique valid operations without creating a second owner.",
+      "acceptance": "Four explicit alias dispositions and any genuinely distinct operation linked to W03A, W03B or W03E; no duplicate installation.",
+      "admission_condition": "Open only the alias needed by its canonical owner; retain unavailable originals as leads.",
+      "default_rank": 55,
+      "member_count": 4,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "1 complex owner or a small coupled subset; split if necessary, merge independent completed owners."
+    },
+    {
+      "id": "W03H1",
+      "phase": "W03_CREATIVE_RESEARCH",
+      "title": "Protected FSDP gate resources",
+      "priority": "HOLD",
+      "mode": "HOLD_PROTECTED",
+      "preferred_after": [
+        "W03E"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Recover general gate interfaces only if they can be separated from protected historical archive dependencies.",
+      "acceptance": "Record exact exclusion and reference/packaging boundary; preserve frozen protocols and offline original; no replacement absent complete safe closure.",
+      "admission_condition": "Safe gate-only resource closure and actual scoped authority; never reopen original 00-04/M1/v8.",
+      "default_rank": 56,
+      "member_count": 1,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "No automatic execution."
+    },
+    {
+      "id": "W03H2",
+      "phase": "W03_CREATIVE_RESEARCH",
+      "title": "Named BeCreative experimental variants",
+      "priority": "HOLD",
+      "mode": "EXPERIMENT_HOLD",
+      "preferred_after": [
+        "W03E"
+      ],
+      "hard_prerequisites": [
+        "W01"
+      ],
+      "focus": "Preserve exact separate U1-U5 variant identities and comparison framing, not merge them into the normal creativity owner.",
+      "acceptance": "Identity/disposition record only; no activation, tuning, scoring change, experiment execution or automatic installation.",
+      "admission_condition": "A new explicit owner-scoped experiment request is required for execution; historical protected contracts stay unchanged.",
+      "default_rank": 57,
+      "member_count": 5,
+      "member_rule": "Membership and current per-name status are in WORKFRONT.csv; no duplicate status here.",
+      "source_selection": "Open exact owner rows in backup/seed/atlas and actual current repo/reader; historical leads are navigation, not admission.",
+      "default_window": "No automatic execution."
+    }
+  ],
+  "readiness": {
+    "required_global": [
+      "current authorized repository head and accepted branch state",
+      "exact owner source available or independently sufficient bounded source",
+      "permission and protected-resource boundaries respected",
+      "declared shared-contract prerequisites for the operation actually attempted"
+    ],
+    "hard_prerequisites_semantics": "AND of named checkpoints; W01 observed merged. Never interpret preferred_after as a hard prerequisite. Add any newly established hard dependency to this plan with rationale and narrow scope before execution.",
+    "preferred_after_semantics": "Advisory shared-context/sequence preference; may proceed independently if an admitted result already satisfies the consumer contract or no such dependency matters.",
+    "hold_modes": [
+      "HOLD_PROTECTED",
+      "EXPERIMENT_HOLD"
+    ],
+    "review_only_modes": [
+      "ALIAS_REVIEW",
+      "HOST_REVIEW",
+      "LEGACY_REVIEW"
+    ],
+    "project_scoped_mode": "PROJECT_SCOPED requires current project-law/source admission; no automatic transfer."
+  },
+  "replan": {
+    "events": [
+      "new_exact_source",
+      "owner_correction",
+      "verified_functional_loss",
+      "failed_regression",
+      "source_or_tool_access_changed",
+      "shared_contract_changed",
+      "meaningful_new_research_result",
+      "task demand exposes a routing gap"
+    ],
+    "priority_bands": {
+      "P0": "Observed blocker or high-leverage prerequisite; resolve scoped gap first.",
+      "P1": "Evidence-backed recovery or substantial reusable scientific/application value.",
+      "P2": "Remaining useful owners and scoped reviews.",
+      "HOLD": "Condition-dependent, not in normal execution queue.",
+      "DONE": "Do not reopen without material new evidence."
+    },
+    "selection": "Honor owner correction and protected constraints first. Choose a ready task with a consequential functional gap, useful enabling effect or valuable distinct capability; default rank is a tiebreaker and starting proposal, not a forced order. Consider direct KEEP and independent ready work. No financial/token weighting of scientific value.",
+    "when_blocked": "Record exact missing source/tool/authority or failure and re-entry event. Continue an independent owner or batch. No blind retries, global stop or fabricated completion.",
+    "change_record": "For a material change record event/source, affected owners, old/new rank or dependency, preserved obligations, decision and evidence. Update existing WORKFRONT rows and this schedule only where needed; keep Git history. New names get unique rows and assigned batch; do not silently reset baseline.",
+    "parallelism": "Parallel read-only analysis or independent owners when actual agents/resources exist. Serialize catalog/workfront commits from current main; check merge head, same-tree CI and semantic conflicts. No assumed background agents."
+  },
+  "closure": {
+    "per_owner": [
+      "Source and revision bindings; classify every material historical operation as retained, restored, improved, superseded with evidence, not applicable or unresolved.",
+      "Choose KEEP/ENHANCE/MERGE/REFERENCE/NEW/HOLD or scoped legacy/host/alias decision. Preserve useful current functions, negative cases, and independent resources.",
+      "Run relevant safe structural/functional checks for admitted changes. Record known untested behaviors and rollback.",
+      "For repository admission verify actual merged exact tree/catalog and relevant CI. Preserve original sources offline; native installation and behavior are independent."
+    ],
+    "program_close": "All 255 baseline names have explicit evidenced disposition, including unresolved holds. Normal admissions verified individually; a blocked owner is not a completed Skill. Report admitted, keep/reference, deferred, blocked and unresolved separately; never use count alone as benefit or full recovery claim. A final W08 synthesis is a checkpoint, not an extra owner."
+  },
+  "limits": "No fixed calendar deadline or duration forecast; no automated polling, execution, publication, frozen trial, native install or protected archive import from this plan."
+}
