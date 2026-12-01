@@ -3,6 +3,21 @@
   "skills": [
     {
       "files": {
+        "SKILL.md": "f3840b9894b6377afd130f85e2cfa5ab7a39a86cbc10c6f4ac4a9894a321f7ea",
+        "agents/openai.yaml": "d4d0d07dca194a875077f8bd7ab450ba1efd3a161ed8ad49407607090206a40d",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/acceptance-matrix-example.md": "bfd21c31eca3460bea4c9ed5debe51ba323cb7b526b1e93a27721b88a32bd655",
+        "references/routing-cases.md": "8b4cde8f384c09e183c5ab6ea5fc0ebf90e87d8ce5ca7011b357dbcf18216772"
+      },
+      "last_change_note": "Exact backup, mount and cumulative package match. Retain criterion-to-observation binding, missing versus contradicted evidence, and separate acceptance/authority. Byte integrity or reported execution cannot substitute for a required observed action.",
+      "name": "acceptance-evidence-trace",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/acceptance-evidence-trace.json",
+      "status": "ADMITTED",
+      "version": "unversioned"
+    },
+    {
+      "files": {
         "SKILL.md": "4b334f3bc4c6d7527b5bd53c2b09ba3d31e4b79c0a22047e285fe4ad5edd5245",
         "agents/openai.yaml": "087e3119a2d31b1fc986358cfa48c69d5c3c04ce284b1910955cbd5127c7e66d",
         "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
@@ -48,6 +63,41 @@
       "source": "provenance/reconciliation/arithmetic-structure-and-obstructions.json",
       "status": "ADMITTED",
       "version": "1.0"
+    },
+    {
+      "files": {
+        "SKILL.md": "c6738026d33cd076b5a5471d12c26ceb5b816c0b887be88cc153c98400c38e52",
+        "agents/openai.yaml": "22320f61639da8f5df20ceeaef2f924608403955bf2490444512e95a70dc8d30",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/local/export.txt": "887af87b41e83a1b89410853f976e536f5272b7d18832591ab2e3e01f7c17e48",
+        "examples/local/master.txt": "b8616fc1dc05cfcc53008868d8ff29b00ec8aa513a0d245c75d2c06529ccd7a9",
+        "examples/manifest.json": "97e1b93913a1e27b104641ce2c4f902909687fcbc6e158f0e596055d27a64aaf",
+        "references/revision-bound-delivery.md": "1b9462763f73e1b23f50f5c6bbd9fa0abbe7b96c9ce9395ff9adfb2ff5646baa",
+        "references/trigger-cases.md": "778d759c6f6ff7e72c0ffb5116f2fe62d045ec858921d088ad0b8c899e7081e8",
+        "scripts/delivery_manifest.py": "9f3abe249507e495656b903e3cbbe75d0c1447ad5b45ce68f61088d5b283b540",
+        "tests/test_delivery_manifest.py": "e7e45e1ed9c65ca94ad15054bec15670e8227bbe62887aa31de1a2a983093f14"
+      },
+      "last_change_note": "Exact backup, mount and cumulative v1.1 package match. Preserve revision-bound helper, examples, all 15 tests, shallow format/parent/QA scope and separate semantic checks. Three historical containing archive records unavailable; all indexed objects verified, including two entrypoint-only records.",
+      "name": "artifact-delivery-integrity",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/artifact-delivery-integrity.json",
+      "status": "ADMITTED",
+      "version": "1.1"
+    },
+    {
+      "files": {
+        "SKILL.md": "65d98ce981e7743a66851b8d9688cf43c93de4ccd7e36fec6a4a3063b2a5d1ca",
+        "agents/openai.yaml": "b761e4039f84260fd288b0b34a40910b05bc3755f4df6dfa99493ca51385b927",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/premise-change-example.md": "ce789f4576810abdd58ed8c6e82d294319251b04b0c79ae685f63a597a486791",
+        "references/routing-cases.md": "a5dcaed7c6acaad32f0405548142381cc9a3605f03440a555c63c6c88bc2568f"
+      },
+      "last_change_note": "Exact backup, mount and cumulative package match. Preserve premise scope, actual dependency evidence, survives/rederive/counterexample/unresolved distinctions and domain routing. Historical functional bytes retained.",
+      "name": "assumption-change-impact",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/assumption-change-impact.json",
+      "status": "ADMITTED",
+      "version": "unversioned"
     },
     {
       "files": {
@@ -312,6 +362,21 @@
       "source": "provenance/reconciliation/cross-account-evidence-transfer.json",
       "status": "ADMITTED",
       "version": "1.1"
+    },
+    {
+      "files": {
+        "SKILL.md": "06e2c9cc0be4630ecea0d9a0834e35cbc9f43e56502cc713f606484012543931",
+        "agents/openai.yaml": "e61494c0c2cd72b645079092bf1a47442348b638bc73da14d8fc4c8d608970b1",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/anchor-matrix.md": "c44e83ac1d263f6dc434ca2992dc49075565e34a6dda7b354cd2d3054ce7ab6f",
+        "references/routing-cases.md": "9b3a2bf29631fcab3cc767a1b11801839c9e13526995d73058429005ff451816"
+      },
+      "last_change_note": "Exact backup, mount and cumulative package match. Preserve authoritative anchors, units, provenance, intended variation versus conflict, and selective revalidation. Do not conflate semantic agreement with byte integrity or acceptance.",
+      "name": "cross-artifact-consistency-auditor",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/cross-artifact-consistency-auditor.json",
+      "status": "ADMITTED",
+      "version": "unversioned"
     },
     {
       "files": {
@@ -707,6 +772,20 @@
     },
     {
       "files": {
+        "SKILL.md": "0bba538be8aabb790208687ffde0d0b5499f6b3b54896c01ca3f81ac789c1bbd",
+        "agents/openai.yaml": "b6bbd0f06cb4464d6226189722c4fe7e066273542775d8a57b3f7e21136d577b",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "references/repair-patterns.md": "c234559e83ce6281ada215437abf33989a2b6e675775e7dac8525d3d45744301"
+      },
+      "last_change_note": "Restore two concrete v2.0 witnesses (coupled scheduling and wrong predicate), append optional revision-bound acceptance contrast, and retain all v3.4 operations and trigger. Only heading and reference append changed; no new mandatory workflow.",
+      "name": "preserve-first-repair",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/preserve-first-repair.json",
+      "status": "ADMITTED",
+      "version": "3.5"
+    },
+    {
+      "files": {
         "SKILL.md": "81d1d291ba2d9488496bc3ab3039e5dd06272b0302932de861fbaaacacf83107",
         "agents/openai.yaml": "b933802e1a617c3d8eb060465e6a109a00b2b78d931b87fbffe7b2961b0de648",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -741,6 +820,20 @@
       "source": "provenance/reconciliation/representation-escape.json",
       "status": "ADMITTED",
       "version": "1.1"
+    },
+    {
+      "files": {
+        "SKILL.md": "ad3d146086cf0d84630d2074b9f351a9b662cb3376123698c59d218b992ed2bf",
+        "agents/openai.yaml": "4fdcbed4a65c3130ff9db98bc73d1fb2f6663e897cc608266594858ec687f389",
+        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "references/checkpoint-capsule.md": "e5ba54f1c2beec97a39922a1398833a6b41653b180673cb3d31b80ebf20caa57"
+      },
+      "last_change_note": "Exact backup, mount and cumulative package match. Retain baseline identities, actual revision and rollback limits, protected exclusions, independent checkpoints and observed post-state distinction. No transaction or authority claim.",
+      "name": "reversible-change-checkpoint",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/reversible-change-checkpoint.json",
+      "status": "ADMITTED",
+      "version": "unversioned"
     },
     {
       "files": {

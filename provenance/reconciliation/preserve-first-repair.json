@@ -1,0 +1,146 @@
+{
+  "skill": "preserve-first-repair",
+  "stage": "W02D.1",
+  "version": "3.5",
+  "version_basis": "Selected entrypoint heading",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "RESTORE_ENHANCE",
+  "base_main": "b47356a79eefcc122ef3e917d65b23eb814faf68",
+  "base_tree": "7402929cf89cd36f46f8b5ed791327c991085f96",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/preserve-first-repair/",
+    "backup_entry_sha256": "cf915265d3ad6992012c2871260d6b2ef64bf699755af1e959ca429f544f9dbd",
+    "mount_matches_backup": true,
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/preserve-first-repair/skill.zip",
+    "cumulative_member_sha256": "fa6cd02ed83027965020200c822aa2f36f05cf35d035665a54d70ac86183f01c",
+    "seed_entry_sha256": "cf915265d3ad6992012c2871260d6b2ef64bf699755af1e959ca429f544f9dbd",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned entry digest matched",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "crosswalk_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_records_count": 11
+  },
+  "historical_sources": [
+    {
+      "tree_sha256": "28d207ac1b7090a9546f2d9152a5b6a870fa69073b1ca43a5d5a6c60ebb93d1c",
+      "archive_sha256": "b071b0c5570388aaf855136c7dab4caa81d410945ffeeb5afc3854778827c88e",
+      "entry_sha256": "0c8ea6a922682efc7e634e3be5c6db9c4b19e0b7d6b528e18737a2dce319c8c6",
+      "indexed_file_count": 3,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "5a266b3c00ad19920f1528efd5e254ab0fe1264cd62aee208f88964af3854258",
+      "archive_sha256": "239f2a8b736119e7c55115c89b4b5357257f16a002360f5a71387dc58f4be7f9",
+      "entry_sha256": "a5de69ec12c14dcf1508ed8258e1e4c6b13b4c6cf8cd116e866cd50eaabb46db",
+      "indexed_file_count": 3,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "92fefcfaf254d2a17a9614b372c6d5ccf9449998dd1c3f56a9cb69dabf3c5496",
+      "archive_sha256": "d87a30252194c9cfa4167c4bdce47ec5ee061733162816acaded95e42f603ba5",
+      "entry_sha256": "09810bcb65213ba3b9a1b43e2b95a2a9080a42f290cea57cd90907516e3dbc47",
+      "indexed_file_count": 3,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "2cc99dfe69a37c0576c48d65f4650c2099e47fcdce7e49b63f66206f2c5b4cc2",
+      "archive_sha256": "27b13087e9e6f30f380a5092978d03cf15d961d31f125f8fdfe0d396fb1d484e",
+      "entry_sha256": "c105ebf85516a765962f47ee39e2ac5edad137eff898ba08f36faa9ed47202e8",
+      "indexed_file_count": 3,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "760a63671d01181f6d1f16fdba9545742b9d642fa27a7c0e8879b350f37d635d",
+      "archive_sha256": "2045318f11844b16ef5f4daa201dbcf54a5c0d8290196ba6e0311ec53b0d19c6",
+      "entry_sha256": "1b9287ba7a798100d3e5ba3f4027bf20d0a8aba618188a19f6733d1243179504",
+      "indexed_file_count": 3,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "2fbe701c7dbc4509630d010143c6cb6d72074e19bc586fa6403273ceee8c7779",
+      "archive_sha256": "cc8e8c6254a7cc58385838753946988cd16b55d87f083bf7ab27cba033c21ceb",
+      "entry_sha256": "f46fe42d20d546debd2ff6225ffc81ebc9e65c8d666414f43261c2cb91b3bd2f",
+      "indexed_file_count": 4,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "98daa6f52bacc1b5a715a19e87a05d93997f9c09b75495d3fef37aa7ed02f1e4",
+      "archive_sha256": "173ab30c31499e74d01df2759ab272d5bed912abcfd9917b61655bfbf94bf938",
+      "entry_sha256": "cf915265d3ad6992012c2871260d6b2ef64bf699755af1e959ca429f544f9dbd",
+      "indexed_file_count": 4,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    }
+  ],
+  "baseline_file_map": {
+    "SKILL.md": "cf915265d3ad6992012c2871260d6b2ef64bf699755af1e959ca429f544f9dbd",
+    "agents/openai.yaml": "b6bbd0f06cb4464d6226189722c4fe7e066273542775d8a57b3f7e21136d577b",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "references/repair-patterns.md": "24c81e373440026545b18056bc75ac6d2522e61aa19a173645c18aa258da01e6"
+  },
+  "selected_file_map": {
+    "SKILL.md": "0bba538be8aabb790208687ffde0d0b5499f6b3b54896c01ca3f81ac789c1bbd",
+    "agents/openai.yaml": "b6bbd0f06cb4464d6226189722c4fe7e066273542775d8a57b3f7e21136d577b",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "references/repair-patterns.md": "c234559e83ce6281ada215437abf33989a2b6e675775e7dac8525d3d45744301"
+  },
+  "selected_git_tree": "ff7437c15d7408191014278076387cbc0efa951f",
+  "package_sha256": "41e34f10bac9bce13cc4653f18de3775d0014c772c5f1d17f9831359b37f607e",
+  "delta_paths": [
+    "SKILL.md",
+    "references/repair-patterns.md"
+  ],
+  "delta": "Restore two concrete v2.0 witnesses (coupled scheduling and wrong predicate), append optional revision-bound acceptance contrast, and retain all v3.4 operations and trigger. Only heading and reference append changed; no new mandatory workflow.",
+  "tests": {
+    "legacy_delivery_test_methods": 15,
+    "composition_test_methods": 9,
+    "scope": "Batch counts not per-owner tests or model trials; six quick_validate checks and exact package closure. Synthetic exact predicates and observed local files. No claim of remote receipt authentication or semantic checker guarantee.",
+    "fixture": "tests/test_w02d_revision_composition.py",
+    "fixture_sha256": "5dcbae63896f3e48d4e877674ebd059007bb41d0956d125dfd219abdb7d5606c",
+    "fixture_git_blob": "f17c52e9d4a123d69c91fe8336a9da4bad63aa78",
+    "legacy_test_log_sha256": "000e587d84c919d8a85d71d93c18d61f535792296cc6dd0b3cc5a5f4712dd74f",
+    "composition_test_log_sha256": "5d48072d926281552915b4a1306d93a0148c60fe5546b1506f5ebc250063ede5"
+  },
+  "rollback": {
+    "baseline_package_sha256": "fa6cd02ed83027965020200c822aa2f36f05cf35d035665a54d70ac86183f01c",
+    "baseline_member": "packages/preserve-first-repair/skill.zip in cumulative archive",
+    "repo": "ordinary scoped revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED",
+  "restored_witness_source": {
+    "tree_sha256": "5a266b3c00ad19920f1528efd5e254ab0fe1264cd62aee208f88964af3854258",
+    "archive_sha256": "239f2a8b736119e7c55115c89b4b5357257f16a002360f5a71387dc58f4be7f9",
+    "member": "preserve-first-repair/references/repair-patterns.md",
+    "appended_content_sha256": "8293981bd2ea2e0f8ba0cbb4e5ec388ec13dc756500c752e55e8a9306321848d",
+    "retained_contract": "v3.4 with optional recovered witnesses and revision-bound acceptance contrast; no new mandatory procedure"
+  }
+}

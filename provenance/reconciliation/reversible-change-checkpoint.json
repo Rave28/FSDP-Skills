@@ -1,0 +1,86 @@
+{
+  "skill": "reversible-change-checkpoint",
+  "stage": "W02D.3",
+  "version": "unversioned",
+  "version_basis": "No numeric version in selected source; retain source label and exact digest",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "KEEP",
+  "base_main": "b47356a79eefcc122ef3e917d65b23eb814faf68",
+  "base_tree": "7402929cf89cd36f46f8b5ed791327c991085f96",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/reversible-change-checkpoint/",
+    "backup_entry_sha256": "ad3d146086cf0d84630d2074b9f351a9b662cb3376123698c59d218b992ed2bf",
+    "mount_matches_backup": true,
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/reversible-change-checkpoint/skill.zip",
+    "cumulative_member_sha256": "162036f215080cf4a92fa6c0dbeea153629bea9125da769275e0770ce72a010c",
+    "seed_entry_sha256": "ad3d146086cf0d84630d2074b9f351a9b662cb3376123698c59d218b992ed2bf",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned entry digest matched",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "crosswalk_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_records_count": 6
+  },
+  "historical_sources": [
+    {
+      "tree_sha256": "20ba0c57d617064beb43765f65b6632fdd5974fcdb549dd052de9dcc2eccc69b",
+      "archive_sha256": "162036f215080cf4a92fa6c0dbeea153629bea9125da769275e0770ce72a010c",
+      "entry_sha256": "ad3d146086cf0d84630d2074b9f351a9b662cb3376123698c59d218b992ed2bf",
+      "indexed_file_count": 4,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "87411fb21cf8dfb5231a51ea127c1deffca87c79b881e5ac014677939569c1ea",
+      "archive_sha256": "544e8e8bb72c70119b7bfbf624a996ec1e5349d9436f26c4ed040b2d00be2ee8",
+      "entry_sha256": "ad3d146086cf0d84630d2074b9f351a9b662cb3376123698c59d218b992ed2bf",
+      "indexed_file_count": 3,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    }
+  ],
+  "baseline_file_map": {
+    "SKILL.md": "ad3d146086cf0d84630d2074b9f351a9b662cb3376123698c59d218b992ed2bf",
+    "agents/openai.yaml": "4fdcbed4a65c3130ff9db98bc73d1fb2f6663e897cc608266594858ec687f389",
+    "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+    "references/checkpoint-capsule.md": "e5ba54f1c2beec97a39922a1398833a6b41653b180673cb3d31b80ebf20caa57"
+  },
+  "selected_file_map": {
+    "SKILL.md": "ad3d146086cf0d84630d2074b9f351a9b662cb3376123698c59d218b992ed2bf",
+    "agents/openai.yaml": "4fdcbed4a65c3130ff9db98bc73d1fb2f6663e897cc608266594858ec687f389",
+    "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+    "references/checkpoint-capsule.md": "e5ba54f1c2beec97a39922a1398833a6b41653b180673cb3d31b80ebf20caa57"
+  },
+  "selected_git_tree": "3a6cce2d1d3e836ae22ddc439ba659665db56404",
+  "package_sha256": "162036f215080cf4a92fa6c0dbeea153629bea9125da769275e0770ce72a010c",
+  "delta_paths": [],
+  "delta": "Exact backup, mount and cumulative package match. Retain baseline identities, actual revision and rollback limits, protected exclusions, independent checkpoints and observed post-state distinction. No transaction or authority claim.",
+  "tests": {
+    "legacy_delivery_test_methods": 15,
+    "composition_test_methods": 9,
+    "scope": "Batch counts not per-owner tests or model trials; six quick_validate checks and exact package closure. Synthetic exact predicates and observed local files. No claim of remote receipt authentication or semantic checker guarantee.",
+    "fixture": "tests/test_w02d_revision_composition.py",
+    "fixture_sha256": "5dcbae63896f3e48d4e877674ebd059007bb41d0956d125dfd219abdb7d5606c",
+    "fixture_git_blob": "f17c52e9d4a123d69c91fe8336a9da4bad63aa78",
+    "legacy_test_log_sha256": "000e587d84c919d8a85d71d93c18d61f535792296cc6dd0b3cc5a5f4712dd74f",
+    "composition_test_log_sha256": "5d48072d926281552915b4a1306d93a0148c60fe5546b1506f5ebc250063ede5"
+  },
+  "rollback": {
+    "baseline_package_sha256": "162036f215080cf4a92fa6c0dbeea153629bea9125da769275e0770ce72a010c",
+    "baseline_member": "packages/reversible-change-checkpoint/skill.zip in cumulative archive",
+    "repo": "ordinary scoped revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED"
+}

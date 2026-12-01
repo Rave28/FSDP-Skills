@@ -1,0 +1,148 @@
+{
+  "skill": "artifact-delivery-integrity",
+  "stage": "W02D.5",
+  "version": "1.1",
+  "version_basis": "Selected entrypoint heading",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "KEEP",
+  "base_main": "b47356a79eefcc122ef3e917d65b23eb814faf68",
+  "base_tree": "7402929cf89cd36f46f8b5ed791327c991085f96",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/artifact-delivery-integrity/",
+    "backup_entry_sha256": "c6738026d33cd076b5a5471d12c26ceb5b816c0b887be88cc153c98400c38e52",
+    "mount_matches_backup": true,
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/artifact-delivery-integrity/skill.zip",
+    "cumulative_member_sha256": "8b70a748392d859cbb8676a22c2f80357a4cb32f15e7358a67b7d8f600082817",
+    "seed_entry_sha256": "c6738026d33cd076b5a5471d12c26ceb5b816c0b887be88cc153c98400c38e52",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned entry digest matched",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "crosswalk_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_records_count": 12
+  },
+  "historical_sources": [
+    {
+      "tree_sha256": "3a09c65cbedb5f58b5878f26925f2122273528d1e53e641ad26afa7551044a04",
+      "archive_sha256": "b64f020273c26b98f0992360f142863d1023211795225c9fd8bb6742ce9370f9",
+      "entry_sha256": "d5628865b5377e2773a42aca621ad8a2327c8a4aee2aa0298b689de76e1763d3",
+      "indexed_file_count": 1,
+      "coverage": "ENTRYPOINT_ONLY",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": false,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "68150260fde07da2dfce80d7a3e888a55ff46fe812c4d71d1e0de7e4d81e1603",
+      "archive_sha256": "fca6e17c77c959f209848670be863d3dff362e5a1387abf9409ea263b3b5adb1",
+      "entry_sha256": "fd1811b8a8d813671b98309e7627e8fc7e937e1d0402b00db0911ac2d7ba5bc2",
+      "indexed_file_count": 3,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "cac38f704edf8717941b2858a07859c8808cf14b7ccd9e789ed8dd8eb763a355",
+      "archive_sha256": "9106868a6a29819f8bc8520ae293a1c9086ad64cbb5687b31f6773fa410560a8",
+      "entry_sha256": "fd1811b8a8d813671b98309e7627e8fc7e937e1d0402b00db0911ac2d7ba5bc2",
+      "indexed_file_count": 1,
+      "coverage": "ENTRYPOINT_ONLY",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": false,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "db8dfd00f3c9ad86ce6e5c501e8a3a2dfe8d75afc7ecfcb2646bf2d49bd8a033",
+      "archive_sha256": "9106868a6a29819f8bc8520ae293a1c9086ad64cbb5687b31f6773fa410560a8",
+      "entry_sha256": "fd1811b8a8d813671b98309e7627e8fc7e937e1d0402b00db0911ac2d7ba5bc2",
+      "indexed_file_count": 4,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": false,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "f27ef97adee263bb49abd3fd474583f65cefbaa419e484aad6f2df0fe8ffaa8d",
+      "archive_sha256": "58cdf6df29c91a8dd02cedc2680f4241a795d1a351397f33802a1ba1cf1fb34a",
+      "entry_sha256": "fd1811b8a8d813671b98309e7627e8fc7e937e1d0402b00db0911ac2d7ba5bc2",
+      "indexed_file_count": 4,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "9e1dc6a7b0f2ff6f92c065c5ddf8c42cfbeea06024d48dfeb8ac2b01aebcc6ef",
+      "archive_sha256": "8b70a748392d859cbb8676a22c2f80357a4cb32f15e7358a67b7d8f600082817",
+      "entry_sha256": "c6738026d33cd076b5a5471d12c26ceb5b816c0b887be88cc153c98400c38e52",
+      "indexed_file_count": 10,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "89d83889e4edbf26102e2871b99acbe8ffaca8f05a85a7dc6658b09f544e0c08",
+      "archive_sha256": "287770751c071158a16da37dc0894b74b075357d3a018aa9b57ee5574e572a62",
+      "entry_sha256": "7305975131d3fa16946a2998ced9ec2a736a7fb352c78206f373d61be5159970",
+      "indexed_file_count": 4,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    }
+  ],
+  "baseline_file_map": {
+    "SKILL.md": "c6738026d33cd076b5a5471d12c26ceb5b816c0b887be88cc153c98400c38e52",
+    "agents/openai.yaml": "22320f61639da8f5df20ceeaef2f924608403955bf2490444512e95a70dc8d30",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/local/export.txt": "887af87b41e83a1b89410853f976e536f5272b7d18832591ab2e3e01f7c17e48",
+    "examples/local/master.txt": "b8616fc1dc05cfcc53008868d8ff29b00ec8aa513a0d245c75d2c06529ccd7a9",
+    "examples/manifest.json": "97e1b93913a1e27b104641ce2c4f902909687fcbc6e158f0e596055d27a64aaf",
+    "references/revision-bound-delivery.md": "1b9462763f73e1b23f50f5c6bbd9fa0abbe7b96c9ce9395ff9adfb2ff5646baa",
+    "references/trigger-cases.md": "778d759c6f6ff7e72c0ffb5116f2fe62d045ec858921d088ad0b8c899e7081e8",
+    "scripts/delivery_manifest.py": "9f3abe249507e495656b903e3cbbe75d0c1447ad5b45ce68f61088d5b283b540",
+    "tests/test_delivery_manifest.py": "e7e45e1ed9c65ca94ad15054bec15670e8227bbe62887aa31de1a2a983093f14"
+  },
+  "selected_file_map": {
+    "SKILL.md": "c6738026d33cd076b5a5471d12c26ceb5b816c0b887be88cc153c98400c38e52",
+    "agents/openai.yaml": "22320f61639da8f5df20ceeaef2f924608403955bf2490444512e95a70dc8d30",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/local/export.txt": "887af87b41e83a1b89410853f976e536f5272b7d18832591ab2e3e01f7c17e48",
+    "examples/local/master.txt": "b8616fc1dc05cfcc53008868d8ff29b00ec8aa513a0d245c75d2c06529ccd7a9",
+    "examples/manifest.json": "97e1b93913a1e27b104641ce2c4f902909687fcbc6e158f0e596055d27a64aaf",
+    "references/revision-bound-delivery.md": "1b9462763f73e1b23f50f5c6bbd9fa0abbe7b96c9ce9395ff9adfb2ff5646baa",
+    "references/trigger-cases.md": "778d759c6f6ff7e72c0ffb5116f2fe62d045ec858921d088ad0b8c899e7081e8",
+    "scripts/delivery_manifest.py": "9f3abe249507e495656b903e3cbbe75d0c1447ad5b45ce68f61088d5b283b540",
+    "tests/test_delivery_manifest.py": "e7e45e1ed9c65ca94ad15054bec15670e8227bbe62887aa31de1a2a983093f14"
+  },
+  "selected_git_tree": "1761e411ecc39f724368ddd6553c60923ebc8354",
+  "package_sha256": "8b70a748392d859cbb8676a22c2f80357a4cb32f15e7358a67b7d8f600082817",
+  "delta_paths": [],
+  "delta": "Exact backup, mount and cumulative v1.1 package match. Preserve revision-bound helper, examples, all 15 tests, shallow format/parent/QA scope and separate semantic checks. Three historical containing archive records unavailable; all indexed objects verified, including two entrypoint-only records.",
+  "tests": {
+    "legacy_delivery_test_methods": 15,
+    "composition_test_methods": 9,
+    "scope": "Batch counts not per-owner tests or model trials; six quick_validate checks and exact package closure. Synthetic exact predicates and observed local files. No claim of remote receipt authentication or semantic checker guarantee.",
+    "fixture": "tests/test_w02d_revision_composition.py",
+    "fixture_sha256": "5dcbae63896f3e48d4e877674ebd059007bb41d0956d125dfd219abdb7d5606c",
+    "fixture_git_blob": "f17c52e9d4a123d69c91fe8336a9da4bad63aa78",
+    "legacy_test_log_sha256": "000e587d84c919d8a85d71d93c18d61f535792296cc6dd0b3cc5a5f4712dd74f",
+    "composition_test_log_sha256": "5d48072d926281552915b4a1306d93a0148c60fe5546b1506f5ebc250063ede5"
+  },
+  "rollback": {
+    "baseline_package_sha256": "8b70a748392d859cbb8676a22c2f80357a4cb32f15e7358a67b7d8f600082817",
+    "baseline_member": "packages/artifact-delivery-integrity/skill.zip in cumulative archive",
+    "repo": "ordinary scoped revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED"
+}

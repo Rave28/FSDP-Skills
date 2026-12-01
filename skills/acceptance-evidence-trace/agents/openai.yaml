@@ -1,0 +1,12 @@
+interface:
+  display_name: Acceptance Evidence Trace
+  short_description: Bind acceptance requirements to observed results and gaps.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

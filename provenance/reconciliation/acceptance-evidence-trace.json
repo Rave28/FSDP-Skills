@@ -1,0 +1,88 @@
+{
+  "skill": "acceptance-evidence-trace",
+  "stage": "W02D.4",
+  "version": "unversioned",
+  "version_basis": "No numeric version in selected source; retain source label and exact digest",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "KEEP",
+  "base_main": "b47356a79eefcc122ef3e917d65b23eb814faf68",
+  "base_tree": "7402929cf89cd36f46f8b5ed791327c991085f96",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_prefix": "skills/acceptance-evidence-trace/",
+    "backup_entry_sha256": "f3840b9894b6377afd130f85e2cfa5ab7a39a86cbc10c6f4ac4a9894a321f7ea",
+    "mount_matches_backup": true,
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_member": "packages/acceptance-evidence-trace/skill.zip",
+    "cumulative_member_sha256": "9ae256367d3aa64a050cfbb06e45cd8685c02ae7637127104c897756e68ecf47",
+    "seed_entry_sha256": "f3840b9894b6377afd130f85e2cfa5ab7a39a86cbc10c6f4ac4a9894a321f7ea",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; pinned entry digest matched",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "source_bundle_sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "crosswalk_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ],
+    "origin_records_count": 6
+  },
+  "historical_sources": [
+    {
+      "tree_sha256": "4989a0f6de5e59c7afb8ffaa5a217c3db410db9b7e0e6c4d6a5e392f303bbb33",
+      "archive_sha256": "6e6ee44635cb7ca1958588472db358386bbff94e93b71d4f1dd827d8aa0cc0b5",
+      "entry_sha256": "f3840b9894b6377afd130f85e2cfa5ab7a39a86cbc10c6f4ac4a9894a321f7ea",
+      "indexed_file_count": 4,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "a0748821f9c3288d6eef6a8e53f80da11488d07b82edc0387b42bf85537ddca4",
+      "archive_sha256": "9ae256367d3aa64a050cfbb06e45cd8685c02ae7637127104c897756e68ecf47",
+      "entry_sha256": "f3840b9894b6377afd130f85e2cfa5ab7a39a86cbc10c6f4ac4a9894a321f7ea",
+      "indexed_file_count": 5,
+      "coverage": "ALL_DECLARED_MEMBERS_READ",
+      "all_indexed_file_objects_verified": true,
+      "containing_archive_verified": true,
+      "index_key": "SKILL_TREE_FILES.csv and SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    }
+  ],
+  "baseline_file_map": {
+    "SKILL.md": "f3840b9894b6377afd130f85e2cfa5ab7a39a86cbc10c6f4ac4a9894a321f7ea",
+    "agents/openai.yaml": "d4d0d07dca194a875077f8bd7ab450ba1efd3a161ed8ad49407607090206a40d",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/acceptance-matrix-example.md": "bfd21c31eca3460bea4c9ed5debe51ba323cb7b526b1e93a27721b88a32bd655",
+    "references/routing-cases.md": "8b4cde8f384c09e183c5ab6ea5fc0ebf90e87d8ce5ca7011b357dbcf18216772"
+  },
+  "selected_file_map": {
+    "SKILL.md": "f3840b9894b6377afd130f85e2cfa5ab7a39a86cbc10c6f4ac4a9894a321f7ea",
+    "agents/openai.yaml": "d4d0d07dca194a875077f8bd7ab450ba1efd3a161ed8ad49407607090206a40d",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/acceptance-matrix-example.md": "bfd21c31eca3460bea4c9ed5debe51ba323cb7b526b1e93a27721b88a32bd655",
+    "references/routing-cases.md": "8b4cde8f384c09e183c5ab6ea5fc0ebf90e87d8ce5ca7011b357dbcf18216772"
+  },
+  "selected_git_tree": "754dc0177c60a7f2c766b1dbccc118ff1f91fec2",
+  "package_sha256": "9ae256367d3aa64a050cfbb06e45cd8685c02ae7637127104c897756e68ecf47",
+  "delta_paths": [],
+  "delta": "Exact backup, mount and cumulative package match. Retain criterion-to-observation binding, missing versus contradicted evidence, and separate acceptance/authority. Byte integrity or reported execution cannot substitute for a required observed action.",
+  "tests": {
+    "legacy_delivery_test_methods": 15,
+    "composition_test_methods": 9,
+    "scope": "Batch counts not per-owner tests or model trials; six quick_validate checks and exact package closure. Synthetic exact predicates and observed local files. No claim of remote receipt authentication or semantic checker guarantee.",
+    "fixture": "tests/test_w02d_revision_composition.py",
+    "fixture_sha256": "5dcbae63896f3e48d4e877674ebd059007bb41d0956d125dfd219abdb7d5606c",
+    "fixture_git_blob": "f17c52e9d4a123d69c91fe8336a9da4bad63aa78",
+    "legacy_test_log_sha256": "000e587d84c919d8a85d71d93c18d61f535792296cc6dd0b3cc5a5f4712dd74f",
+    "composition_test_log_sha256": "5d48072d926281552915b4a1306d93a0148c60fe5546b1506f5ebc250063ede5"
+  },
+  "rollback": {
+    "baseline_package_sha256": "9ae256367d3aa64a050cfbb06e45cd8685c02ae7637127104c897756e68ecf47",
+    "baseline_member": "packages/acceptance-evidence-trace/skill.zip in cumulative archive",
+    "repo": "ordinary scoped revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED"
+}

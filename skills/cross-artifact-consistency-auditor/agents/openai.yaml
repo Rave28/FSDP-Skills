@@ -1,0 +1,9 @@
+interface:
+  display_name: Cross-Artifact Consistency Auditor
+  short_description: Find semantic contradictions across related deliverables.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  allow_implicit_invocation: true

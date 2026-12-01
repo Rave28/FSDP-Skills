@@ -149,3 +149,9 @@
 
 - PR #22: exact source-bound five-owner admission, four KEEP and one RESTORE; PR CI 46583713432 and main CI 46583814691 succeeded at `3b686f315104fca1d405f207b99c61395250f1f5` with exact tree `07b6b7e1a7567ed4380641e6463cc7cde4aa5ae9`.
 - Close all five W06A rows; 36 reconciled, 203 pending, 16 special, denominator 255 unchanged. Preserve prior owner trees. Record source limits, 21 local checks, analytic proof notes and the next W02D.1 run card; no new installation or efficacy claim.
+
+## Reconciliation W02D (2026-12-01)
+
+- Reconcile six owners, five KEEP exact current/cumulative trees and Preserve First Repair v3.5 RESTORE_ENHANCE. Preserve 33 selected files, original v3.4 operations and trigger, recover v2.0 coupled-scheduling and incorrect-predicate witnesses, append optional revision-bound acceptance contrast. Four source headings have no numeric version: preserve unversioned identity rather than invent versions.
+- Verify all indexed file objects of 22 historical tree records, 47 origin records, 19 containing-archive bindings; three historical containing archive records unavailable (two entrypoint-only), with all indexed members recovered and hash checked. Source coverage limited to declared index; full seed archive unavailable, pinned entry hashes matched.
+- All 15 existing delivery-manifest tests and 9 new exact composition methods pass locally. Six selected packages structurally validated and matched; no claim of automatic routing, installation, scientific novelty or measured model benefit. New fixture exercises local/coupled repair, complete support routes, partial-write invariant, stale parent, semantic mismatch despite matching byte bindings, missing evidence, stale QA and protected rollback. No private archives or protected studies copied. Pending exact PR/main CI before row closure.
