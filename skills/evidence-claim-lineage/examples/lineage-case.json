@@ -1,0 +1,131 @@
+{
+  "target": {
+    "claim_id": "measurement-effect",
+    "scope": "declared bench model; sample group A; endpoint displacement; condition X; conditional measurement claim"
+  },
+  "nodes": [
+    {
+      "id": "reading-A",
+      "kind": "original",
+      "source": {
+        "locator": "synthetic/reading-A",
+        "revision": "r1",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "inspection": "OPENED_ORIGINAL",
+      "origin_id": "sample-A",
+      "parents": [],
+      "assumptions": [
+        "calibration-C"
+      ],
+      "dependencies_complete": true
+    },
+    {
+      "id": "reading-B",
+      "kind": "original",
+      "source": {
+        "locator": "synthetic/reading-B",
+        "revision": "r1",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "inspection": "OPENED_ORIGINAL",
+      "origin_id": "sample-B",
+      "parents": [],
+      "assumptions": [
+        "calibration-C"
+      ],
+      "dependencies_complete": true
+    },
+    {
+      "id": "combined-report",
+      "kind": "derived",
+      "source": {
+        "locator": "synthetic/combined-report",
+        "revision": "r1",
+        "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "inspection": "OPENED_ORIGINAL",
+      "origin_id": null,
+      "parents": [
+        "reading-A",
+        "reading-B"
+      ],
+      "assumptions": [],
+      "dependencies_complete": true
+    },
+    {
+      "id": "other-method",
+      "kind": "original",
+      "source": {
+        "locator": "synthetic/other-method",
+        "revision": "r1",
+        "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      },
+      "inspection": "OPENED_ORIGINAL",
+      "origin_id": "sample-C",
+      "parents": [],
+      "assumptions": [
+        "reference-D"
+      ],
+      "dependencies_complete": true
+    },
+    {
+      "id": "summary-copy",
+      "kind": "derived",
+      "source": {
+        "locator": "synthetic/summary-copy",
+        "revision": "r1",
+        "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+      },
+      "inspection": "OPENED_ORIGINAL",
+      "origin_id": null,
+      "parents": [
+        "combined-report"
+      ],
+      "assumptions": [],
+      "dependencies_complete": true
+    }
+  ],
+  "candidates": [
+    {
+      "node_id": "reading-A",
+      "target": {
+        "claim_id": "measurement-effect",
+        "scope": "declared bench model; sample group A; endpoint displacement; condition X; conditional measurement claim"
+      },
+      "relation": "SUPPORTS"
+    },
+    {
+      "node_id": "reading-B",
+      "target": {
+        "claim_id": "measurement-effect",
+        "scope": "declared bench model; sample group A; endpoint displacement; condition X; conditional measurement claim"
+      },
+      "relation": "SUPPORTS"
+    },
+    {
+      "node_id": "combined-report",
+      "target": {
+        "claim_id": "measurement-effect",
+        "scope": "declared bench model; sample group A; endpoint displacement; condition X; conditional measurement claim"
+      },
+      "relation": "SUPPORTS"
+    },
+    {
+      "node_id": "other-method",
+      "target": {
+        "claim_id": "measurement-effect",
+        "scope": "declared bench model; sample group A; endpoint displacement; condition X; conditional measurement claim"
+      },
+      "relation": "SUPPORTS"
+    },
+    {
+      "node_id": "summary-copy",
+      "target": {
+        "claim_id": "measurement-effect",
+        "scope": "declared bench model; sample group A; endpoint displacement; condition X; conditional measurement claim"
+      },
+      "relation": "SUPPORTS"
+    }
+  ]
+}

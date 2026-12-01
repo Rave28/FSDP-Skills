@@ -1,0 +1,106 @@
+{
+  "backup_seed_mount_match": true,
+  "base_files": {
+    "SKILL.md": "5bcbdf899d493e56439daa6c79ed4e46b4f9306b207ad8a6ec75937b84f76b19",
+    "agents/openai.yaml": "4bfdeb61eb0bf4cb0871b9414749f062a18d9ca6b753d56e24e99571d2944bc9",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/trigger-cases.md": "78124e2a8315ab7d6d4378a12e9a6a612e36cba1225f641b87cc9cdeff95e40f"
+  },
+  "base_main": "ea3c6ce4ee580296ec1f9ff9b694c646bc8e0d8a",
+  "historical_lineage_sha256": "5910f7d645ea025eb13859ea59816daaa8108b850d20b7eb8cebb769e5b6b807",
+  "historical_paths_preserved": true,
+  "historical_resource_paths": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "assets/icon.svg",
+    "references/trigger-cases.md"
+  ],
+  "historical_sources": [
+    {
+      "archive_sha256": null,
+      "entry_sha256": "5bcbdf899d493e56439daa6c79ed4e46b4f9306b207ad8a6ec75937b84f76b19",
+      "files": {
+        "SKILL.md": "5bcbdf899d493e56439daa6c79ed4e46b4f9306b207ad8a6ec75937b84f76b19"
+      },
+      "status": "ENTRYPOINT_ONLY",
+      "tree_sha256": "4cd23e88820971c4c8ebefa0ce2fc40340d7c428aa5629970eb49091a124363b"
+    },
+    {
+      "archive_sha256": "5709c8e81d2807fb255f20f92b31c46086adfddcbc9e3efb4021ffdd6b89daab",
+      "entry_sha256": "5bcbdf899d493e56439daa6c79ed4e46b4f9306b207ad8a6ec75937b84f76b19",
+      "files": {
+        "SKILL.md": "5bcbdf899d493e56439daa6c79ed4e46b4f9306b207ad8a6ec75937b84f76b19",
+        "agents/openai.yaml": "c0f62b10b8be229cd69f155445469d208a9a34a8f55680d1157eeba4fa8e802f",
+        "references/trigger-cases.md": "78124e2a8315ab7d6d4378a12e9a6a612e36cba1225f641b87cc9cdeff95e40f"
+      },
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "55b263d909c7723823939a8d1b6ffb1f4e5a976090d20e37d8b949e56c6bca2c"
+    },
+    {
+      "archive_sha256": null,
+      "entry_sha256": "dae0eb1ccb281caf6611fd997083b71f1481b5812ad40f47754d32822cd03bfa",
+      "files": {
+        "SKILL.md": "dae0eb1ccb281caf6611fd997083b71f1481b5812ad40f47754d32822cd03bfa"
+      },
+      "status": "ENTRYPOINT_ONLY",
+      "tree_sha256": "90f6a75d1131f4158c47898d5abec982f5b1bdd46515a95373ae635fdd3e6cfd"
+    },
+    {
+      "archive_sha256": "de0685d68a8c8f3cb1bb252929f62214b70d82f53a7adbfe37342732dff3d1c9",
+      "entry_sha256": "5bcbdf899d493e56439daa6c79ed4e46b4f9306b207ad8a6ec75937b84f76b19",
+      "files": {
+        "SKILL.md": "5bcbdf899d493e56439daa6c79ed4e46b4f9306b207ad8a6ec75937b84f76b19",
+        "agents/openai.yaml": "4bfdeb61eb0bf4cb0871b9414749f062a18d9ca6b753d56e24e99571d2944bc9",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/trigger-cases.md": "78124e2a8315ab7d6d4378a12e9a6a612e36cba1225f641b87cc9cdeff95e40f"
+      },
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "bac77b07f86d873149f81a19a33dd61e813ee76a544ae95b066d6b2a231cbc0f"
+    },
+    {
+      "archive_sha256": "6a67262eed3ec574b73f3559b2bc7eb6d5b3495ec027139ece2bee8ea63ab722",
+      "entry_sha256": "2567020870cf96f401d7adbfd895d8892592ceef8613ad1b5987f0cea0cbf496",
+      "files": {
+        "SKILL.md": "2567020870cf96f401d7adbfd895d8892592ceef8613ad1b5987f0cea0cbf496",
+        "agents/openai.yaml": "4bfdeb61eb0bf4cb0871b9414749f062a18d9ca6b753d56e24e99571d2944bc9",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/trigger-cases.md": "78124e2a8315ab7d6d4378a12e9a6a612e36cba1225f641b87cc9cdeff95e40f"
+      },
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "382a687a1d825568be101f59f544ce83b32562f1c4ecb6737d7343375b02a818"
+    }
+  ],
+  "limits": "Declared finite graph audit only; no authentication, statistical independence, automatic entailment, actual model benefit or frozen experiment mutation.",
+  "name": "evidence-claim-lineage",
+  "native_installation": "NOT_VERIFIED",
+  "new_operations": [
+    "scope-bound source DAG projection",
+    "nontransitive overlap witness",
+    "candidate-bound lineage identity",
+    "selective assumption/origin consumer map"
+  ],
+  "package_sha256": "7080219c12e1a8abd3cb22e317a98c5f36239407b8d9a111db102c661f63d004",
+  "restored_from_tree": "382a687a1d825568be101f59f544ce83b32562f1c4ecb6737d7343375b02a818",
+  "restored_operations": [
+    "W4h historical distinction between common origin and shared inferential assumptions; preserve limited independence and route premise-changing discriminator"
+  ],
+  "seed_package_sha256": "de0685d68a8c8f3cb1bb252929f62214b70d82f53a7adbfe37342732dff3d1c9",
+  "selected_file_map": {
+    "SKILL.md": "e5a26886dd3a04c05b1e1c4d4093b042ec2de84e1070f90c6f4ff50100067e0f",
+    "agents/openai.yaml": "4bfdeb61eb0bf4cb0871b9414749f062a18d9ca6b753d56e24e99571d2944bc9",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/lineage-case.json": "329b1cbfc0b8d94d4387d49c1f6182a5b280e8415040d84097c57cfaa7b4926d",
+    "references/dependency-lineage.md": "2a85a0f012b23f43eddc316e8619724b53a21dbc82e065e73a79eae4b4e48821",
+    "references/trigger-cases.md": "78124e2a8315ab7d6d4378a12e9a6a612e36cba1225f641b87cc9cdeff95e40f",
+    "scripts/lineage.py": "0de8ab0ffe5ed9c2901ebcc189043ca785e9c358a0e297ba59827619a0dc2e17",
+    "tests/test_lineage.py": "175ceb844b9fbbdc6fe1efbc307ce186bb98a49f49f366d0990e7182457036cd"
+  },
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "tests": {
+    "exhaustive_pair_combinations": 64,
+    "green_passed": 33,
+    "green_sha256": "821e6eb4582bfd49bcdc1149c91eda2bd5a9538eeb6dfea894e7fba50bf59930",
+    "selective_red_errors": 5
+  },
+  "version": "1.2"
+}

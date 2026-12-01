@@ -47,3 +47,10 @@
 - Admit Source Coverage Cartographer 1.1. Preserve all four historical resource paths, add revision-bound multi-surface accounting, exact text-span gap recovery and observation-set binding. The declared finite record checker does not authenticate sources or infer universe exhaustiveness.
 - Local verification: 49 contract test methods including two exhaustive 64-case subtests. Actual bounded source audit: four indexed historical entrypoints read (two distinct digests), two complete standalone packages available and read; two entrypoint-only records. Preserve all prior admitted Skill trees.
 - Record W02B.3-6 observed PR 6 merge and successful main push CI 46563466916. Native adoption and model benefit remain unverified.
+
+## Reconciliation W02C.2 (2026-12-01)
+
+- Admit Evidence Claim Lineage 1.2. Restore the W4h historical shared-inferential-assumption distinction lost from the cumulative seed. Preserve all historical resource paths.
+- Add optional scope-bound dependency lineage projection, pairwise ancestry/assumption overlap, unresolved-original handling, and selective review bindings. Distinct files and declared disjointness are not proof of independent evidence or claim validity.
+- Local verification: 33 contract test methods, including a 64-case exhaustive subtest, and five selective-binding tests reproduced before implementation. Inspect five archived entrypoints, three distinct contents and three complete packages; no independent original production inferred.
+- Record W02C.1 observed PR 7 merge and successful main CI 46564338983. Native adoption and model benefit remain unverified.
