@@ -17,3 +17,10 @@
 - Replace coarse phase scheduling with a source-bound 57-batch plan and exact assignments for all 255 existing workfront names; keep special modes and 91 historical source leads separate.
 - Record observed W01 merge and successful main CI. Keep remaining owner statuses unchanged; define dynamic re-entry, conditional dependencies, per-owner acceptance, and separate native adoption.
 - Pin the W02A run card, create a derived checklist, and preserve the existing per-owner status/catalog authorities. Planning only: no Skill contents or protected experiments changed.
+
+## Reconciliation W02A (2026-12-01)
+
+- Reconcile five owners: Context Engineering 2.4, Conversation Context Recovery 1.4, Long-Horizon Executor 1.9, Goal Continuation Sentinel 1.4 and Skill Library Governor 1.4. Review 52 indexed historical resource trees against the owner backup, seed and observed mount/read surfaces; retain all observed resource paths with reviewed supersessions.
+- Restore 26 resource paths absent from the backup, including later retained-support and captured-publication operations, cumulative closure references and an exact historical deployment-identity reference. Seven paths are additions relative to the prior seed (six authored resources and one historical restoration).
+- Add consumer-bound context projection with exact selected dependency closure, distinguish current and historical evidence, and connect it to existing workfront and return contracts without a new mandatory controller.
+- Local verification: 419 W02A owner tests, 195 unchanged W01 owner tests, 25 repository tests (12 cross-owner integration tests included). These are software contract tests, not model trials. Native adoption remains separate.

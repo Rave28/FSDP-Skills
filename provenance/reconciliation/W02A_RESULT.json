@@ -1,0 +1,77 @@
+{
+  "base_main": "512dedcdec2827e2efcfb65bdaa4116fde556b7f",
+  "claim_boundary": "Local exact resource closure and declared synthetic software contract tests; not native installation or independent measured efficacy. Frozen studies not executed. Remote completion requires observed merge and CI.",
+  "local_observations": {
+    "integration_test_log_sha256": "ca155697516047f9a69d0c87a4f1a6d33859709ea4a2ea639e97430e0b31f25d",
+    "local_tests_passed": true,
+    "no_resource_path_removed_from_observed_candidates": true,
+    "quick_validate": "5/5",
+    "w01_files_unchanged": 88,
+    "w01_owners_unchanged": 4
+  },
+  "owners": [
+    {
+      "backup_files": 49,
+      "fresh_tests": 175,
+      "historical_trees": 16,
+      "name": "context-engineering",
+      "new_paths_from_backup": 4,
+      "seed_files": 50,
+      "selected_files": 53,
+      "version": "2.4"
+    },
+    {
+      "backup_files": 24,
+      "fresh_tests": 59,
+      "historical_trees": 6,
+      "name": "conversation-context-recovery",
+      "new_paths_from_backup": 1,
+      "seed_files": 24,
+      "selected_files": 25,
+      "version": "1.4"
+    },
+    {
+      "backup_files": 23,
+      "fresh_tests": 126,
+      "historical_trees": 16,
+      "name": "long-horizon-executor",
+      "new_paths_from_backup": 8,
+      "seed_files": 30,
+      "selected_files": 31,
+      "version": "1.9"
+    },
+    {
+      "backup_files": 12,
+      "fresh_tests": 37,
+      "historical_trees": 6,
+      "name": "goal-continuation-sentinel",
+      "new_paths_from_backup": 1,
+      "seed_files": 12,
+      "selected_files": 13,
+      "version": "1.4"
+    },
+    {
+      "backup_files": 8,
+      "fresh_tests": 22,
+      "historical_trees": 8,
+      "name": "skill-library-governor",
+      "new_paths_from_backup": 12,
+      "seed_files": 19,
+      "selected_files": 20,
+      "version": "1.4"
+    }
+  ],
+  "phase": "W02A",
+  "state": "LOCAL_VALIDATED_MERGE_PENDING",
+  "totals": {
+    "historical_trees": 52,
+    "new_integration_tests": 12,
+    "new_owner_tests": 18,
+    "new_paths_from_backup": 26,
+    "preserved_w01_tests": 195,
+    "repository_tests": 25,
+    "selected_w02a_files": 142,
+    "total_fresh_distinct_test_methods": 639,
+    "w02a_owner_tests": 419
+  }
+}
