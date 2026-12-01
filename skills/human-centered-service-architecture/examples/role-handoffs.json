@@ -1,0 +1,199 @@
+{
+  "roles": {
+    "desk": {
+      "capacity": 3,
+      "channels": [
+        "desk",
+        "phone"
+      ],
+      "allowed": [
+        "need",
+        "reference",
+        "access"
+      ],
+      "required": [
+        "need"
+      ]
+    },
+    "specialist": {
+      "capacity": 1,
+      "channels": [
+        "phone"
+      ],
+      "allowed": [
+        "need",
+        "reference"
+      ],
+      "required": [
+        "need",
+        "reference"
+      ]
+    },
+    "appeal": {
+      "capacity": 2,
+      "channels": [
+        "desk",
+        "phone"
+      ],
+      "allowed": [
+        "need",
+        "reference"
+      ],
+      "required": [
+        "need"
+      ]
+    },
+    "observer": {
+      "capacity": 0,
+      "channels": [],
+      "allowed": [],
+      "required": []
+    }
+  },
+  "cases": [
+    {
+      "id": "A",
+      "owner": "desk",
+      "revision": "r1",
+      "channel": "phone",
+      "channels": [
+        "phone",
+        "desk"
+      ],
+      "fields": [
+        "need",
+        "reference",
+        "access"
+      ],
+      "verifier": "observer",
+      "disclosure": {
+        "specialist": [
+          "need",
+          "reference"
+        ],
+        "appeal": [
+          "need",
+          "reference"
+        ]
+      }
+    },
+    {
+      "id": "B",
+      "owner": "desk",
+      "revision": "r1",
+      "channel": "phone",
+      "channels": [
+        "phone",
+        "desk"
+      ],
+      "fields": [
+        "need",
+        "reference",
+        "access"
+      ],
+      "verifier": "observer",
+      "disclosure": {
+        "specialist": [
+          "need",
+          "reference"
+        ],
+        "appeal": [
+          "need",
+          "reference"
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "op": "offer",
+      "actor": "desk",
+      "case": "A",
+      "transfer": "T1",
+      "receiver": "specialist",
+      "revision": "r1",
+      "channel": "phone",
+      "fields": [
+        "need",
+        "reference"
+      ]
+    },
+    {
+      "op": "accept",
+      "actor": "specialist",
+      "case": "A",
+      "transfer": "T1",
+      "revision": "r1",
+      "evidence": "E1"
+    },
+    {
+      "op": "offer",
+      "actor": "desk",
+      "case": "B",
+      "transfer": "T2",
+      "receiver": "specialist",
+      "revision": "r1",
+      "channel": "phone",
+      "fields": [
+        "need",
+        "reference"
+      ]
+    },
+    {
+      "op": "accept",
+      "actor": "specialist",
+      "case": "B",
+      "transfer": "T2",
+      "revision": "r1",
+      "evidence": "E2"
+    },
+    {
+      "op": "decline",
+      "actor": "specialist",
+      "case": "B",
+      "transfer": "T2",
+      "revision": "r1",
+      "evidence": "E3"
+    },
+    {
+      "op": "offer",
+      "actor": "desk",
+      "case": "B",
+      "transfer": "T3",
+      "receiver": "appeal",
+      "revision": "r1",
+      "channel": "desk",
+      "fields": [
+        "need"
+      ]
+    },
+    {
+      "op": "accept",
+      "actor": "appeal",
+      "case": "B",
+      "transfer": "T3",
+      "revision": "r1",
+      "evidence": "E4"
+    },
+    {
+      "op": "verify",
+      "actor": "observer",
+      "case": "B",
+      "revision": "r1",
+      "owner": "appeal",
+      "target_met": true,
+      "evidence": "E5",
+      "epoch": 1
+    },
+    {
+      "op": "verify",
+      "actor": "observer",
+      "case": "A",
+      "revision": "r1",
+      "owner": "specialist",
+      "target_met": true,
+      "evidence": "E6",
+      "epoch": 1
+    }
+  ]
+}

@@ -289,3 +289,6 @@
 
 - PR #46 admitted five exact selected trees at `09ee88d9085c36accaf4e176043afe329336e133`, reviewed/main tree `ffbf285c4824d29412d78378229b887d07e6d2be`; PR CI 46716566706 and main CI 46716749140 succeeded. Record scoped closures, 11 indexed maps (nine complete, two partial)/119 exact available occurrences, 16 origins/ten verified containers, 85 selected files, five verified packages, 156 distinct local deterministic methods. Preserve unresolved historical identity and current independent benign fixture limits. No physical measurement, field trial, native installation, protected replay, excluded project work or measured model efficacy.
 - Receipt-only update preserves every Skill, catalog, original schedule, scope register and workflow byte. 80 active reconciled, 111 pending, 16 special, 48 excluded; 16/48 active batches complete. W05B.1 next, not started.
+
+## W05B candidate admission
+- Six service/institution/logistics owners; two enhanced, four retained; 81 selected files, 228 local methods, six packages. Exact historical source bindings and limitations recorded. Workfront closure awaits observed PR and main CI.

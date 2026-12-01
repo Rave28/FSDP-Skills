@@ -1,0 +1,1 @@
+{"evidence":{"identity":"SUPPORTED","completion":"SUPPORTED","invoice":"SUPPORTED","receipt":"MISSING","attestation":"AWAITING_DECISION"},"requirements":[{"id":"identity","alternatives":[["identity"]]},{"id":"training","alternatives":[["completion"]]},{"id":"payment","alternatives":[["invoice","receipt"],["attestation"]]}]}

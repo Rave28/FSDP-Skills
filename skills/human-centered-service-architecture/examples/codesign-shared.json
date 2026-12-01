@@ -1,0 +1,39 @@
+{
+  "stock": 1,
+  "slots": [
+    1
+  ],
+  "events": [
+    {
+      "op": "request",
+      "id": "desk-1",
+      "slot": 0,
+      "channel": "desk"
+    },
+    {
+      "op": "request",
+      "id": "desk-1",
+      "slot": 0,
+      "channel": "web-retry"
+    },
+    {
+      "op": "request",
+      "id": "web-2",
+      "slot": 0,
+      "channel": "web"
+    },
+    {
+      "op": "cancel",
+      "id": "desk-1"
+    },
+    {
+      "op": "status",
+      "id": "web-2",
+      "channel": "desk"
+    },
+    {
+      "op": "collect",
+      "id": "web-2"
+    }
+  ]
+}

@@ -145,3 +145,15 @@ jobs:
           python3 -B -m unittest discover -s skills/multi-format-deliverable-production/tests -v
       - name: W05E CSV declared unit regressions
         run: python3 -B -m unittest discover -s skills/csv-data-summarizer/tests -v
+      - name: W05B human service and organization regressions
+        run: |
+          python3 -B -m unittest discover -s skills/human-centered-service-architecture/tests -v
+          python3 -B -m unittest discover -s skills/organizational-learning-and-change/tests -v
+      - name: W05B institutional dialogue and normative regressions
+        run: |
+          python3 -B -m unittest discover -s skills/community-mediation-and-dialogue/tests -v
+          python3 -B -m unittest discover -s skills/normative-institutional-reasoning/tests -v
+      - name: W05B procedural and commitment logistics regressions
+        run: |
+          python3 -B -m unittest discover -s skills/procedural-case-navigation/tests -v
+          python3 -B -m unittest discover -s skills/commitment-aware-logistics/tests -v

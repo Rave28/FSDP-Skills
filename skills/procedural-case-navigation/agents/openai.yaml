@@ -1,0 +1,14 @@
+interface:
+  display_name: Procedural Case Navigation
+  short_description: Prepare source-grounded administrative cases and evidence paths.
+  default_prompt: Map this administrative procedure to my case, find legitimate evidence
+    alternatives, and prepare the next lawful step.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,235 @@
+{
+  "admission_scope": "Local verified candidate; remote admission and closure require observed exact Git tree and CI. No native installation, empirical model uplift, actual authorization or real-world service outcome.",
+  "batch": "W05B",
+  "decision": "KEEP",
+  "functional_delta": "Retain newer exact mounted revision including dossier verification and observation-conditioned common commitments; do not replace it with earlier reader.",
+  "local_test_methods": 71,
+  "mounted_source_files": {
+    "SKILL.md": "3e266433102a8d61b88fac432e60714b6027fbc14ceb3c5ce0ee9a9343ebaa5f",
+    "agents/openai.yaml": "d352983852a64dcc163a2ec71f17a12a015239c30c6d0ba12bcbc2a714da1edd",
+    "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+    "examples/checkpoint-menu.json": "04de0d9d560d98114270c810a049b12a84f10c685395cc84f03e84a977ef7281",
+    "examples/checkpoint-menu.sha256": "fb11ffb9f8c284b85d732aac6008ffb01817ce1f84d662c2ee7c5f14386b9c36",
+    "examples/day.json": "05233a6b067583ff848cf27ad4d6105b9a34d14c1d1512c83cd6404fdeb2960d",
+    "examples/dossier-day.json": "4417569cd7d9b9e9560db01c43bc1c912738b2c4a8008c620d6c97fa31d9015d",
+    "references/checkpoint-menu.md": "4c98b88c646b3808e13dc6a4a0342ad540d6d727895822c7987ac5a2d7513652",
+    "references/dossier-window-planning.md": "496116165a928a9e8ae2a5f6b2382994872f9610f0e58e51b233df8a4ecf3709",
+    "references/logistics-contract.md": "5f20412f8d34d17211271254b9ed68b71e75fd192b0c06929ca2f1e5ac25b2c8",
+    "scripts/checkpoint_menu.py": "0d251f01133cc8458356d5a25fa2371d6573b0fd3f0d670e3c58bea196041039",
+    "scripts/dossier_contract.py": "fd9e1126be135bf37e204a96dac3b7395370f388e19f8de5af833324059588b2",
+    "scripts/dossier_itinerary.py": "426ec0d6edfac7057397c746e0625fe95d0df97e76f963e05c02a1c767c9d1d9",
+    "scripts/logistics.py": "fefaf24e806c40458f97bcfb25e3215bf16e554885aaa3afb17712e5ff9918e3",
+    "tests/test_checkpoint_menu.py": "4aa3ac8fac017c200950cb56f03c9c69bde279c60e856507fc80a62d49b0b697",
+    "tests/test_dossier_itinerary.py": "b7ce13bbb4fba1e342efc411bf4ff68e151e89b403b5a33d72fe8b40d61fec28",
+    "tests/test_logistics.py": "8306b0e926eb9acacd4b1447b63801d8b33fbe085075199af18922d1f2197724"
+  },
+  "name": "commitment-aware-logistics",
+  "package_sha256": "f36b3685b8c3d5612ccc3e22fafb6b0e72d5acb53f0952faa0f13128b967bfa5",
+  "rollback": "Revert scoped admission PR; preserve prior main and historical evidence.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "3e266433102a8d61b88fac432e60714b6027fbc14ceb3c5ce0ee9a9343ebaa5f",
+    "agents/openai.yaml": "d352983852a64dcc163a2ec71f17a12a015239c30c6d0ba12bcbc2a714da1edd",
+    "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+    "examples/checkpoint-menu.json": "04de0d9d560d98114270c810a049b12a84f10c685395cc84f03e84a977ef7281",
+    "examples/checkpoint-menu.sha256": "fb11ffb9f8c284b85d732aac6008ffb01817ce1f84d662c2ee7c5f14386b9c36",
+    "examples/day.json": "05233a6b067583ff848cf27ad4d6105b9a34d14c1d1512c83cd6404fdeb2960d",
+    "examples/dossier-day.json": "4417569cd7d9b9e9560db01c43bc1c912738b2c4a8008c620d6c97fa31d9015d",
+    "references/checkpoint-menu.md": "4c98b88c646b3808e13dc6a4a0342ad540d6d727895822c7987ac5a2d7513652",
+    "references/dossier-window-planning.md": "496116165a928a9e8ae2a5f6b2382994872f9610f0e58e51b233df8a4ecf3709",
+    "references/logistics-contract.md": "5f20412f8d34d17211271254b9ed68b71e75fd192b0c06929ca2f1e5ac25b2c8",
+    "scripts/checkpoint_menu.py": "0d251f01133cc8458356d5a25fa2371d6573b0fd3f0d670e3c58bea196041039",
+    "scripts/dossier_contract.py": "fd9e1126be135bf37e204a96dac3b7395370f388e19f8de5af833324059588b2",
+    "scripts/dossier_itinerary.py": "426ec0d6edfac7057397c746e0625fe95d0df97e76f963e05c02a1c767c9d1d9",
+    "scripts/logistics.py": "fefaf24e806c40458f97bcfb25e3215bf16e554885aaa3afb17712e5ff9918e3",
+    "tests/test_checkpoint_menu.py": "4aa3ac8fac017c200950cb56f03c9c69bde279c60e856507fc80a62d49b0b697",
+    "tests/test_dossier_itinerary.py": "b7ce13bbb4fba1e342efc411bf4ff68e151e89b403b5a33d72fe8b40d61fec28",
+    "tests/test_logistics.py": "8306b0e926eb9acacd4b1447b63801d8b33fbe085075199af18922d1f2197724"
+  },
+  "source_binding": {
+    "backup_entry_sha256": "64b0cfa22ea967a8173568a144fe982d9a7829003f0cc9998c2c969a778f4abd",
+    "backup_entry_status": "INDEXED_ENTRY_PIN_MATCH",
+    "full_pinned_backup_or_seed_container_verified": false,
+    "historical_trees": [
+      {
+        "archive_sha256": "5c2c67a9fda41b20ada9f3aac5dbe7a36589e9adaa0c273ea84349d1d8fd9ce4",
+        "entry_sha256": "e091674a31128a766d6a92df220ca418c7638d3e9932017d1a18979e5787de7b",
+        "file_count": "7",
+        "file_dispositions": {
+          "SKILL.md": "PRESERVED_BY_REVIEWED_REVISION",
+          "agents/openai.yaml": "EXACT_SELECTED",
+          "assets/icon.svg": "EXACT_SELECTED",
+          "examples/day.json": "EXACT_SELECTED",
+          "references/logistics-contract.md": "EXACT_SELECTED",
+          "scripts/logistics.py": "EXACT_SELECTED",
+          "tests/test_logistics.py": "EXACT_SELECTED"
+        },
+        "file_sha256": {
+          "SKILL.md": "e091674a31128a766d6a92df220ca418c7638d3e9932017d1a18979e5787de7b",
+          "agents/openai.yaml": "d352983852a64dcc163a2ec71f17a12a015239c30c6d0ba12bcbc2a714da1edd",
+          "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+          "examples/day.json": "05233a6b067583ff848cf27ad4d6105b9a34d14c1d1512c83cd6404fdeb2960d",
+          "references/logistics-contract.md": "5f20412f8d34d17211271254b9ed68b71e75fd192b0c06929ca2f1e5ac25b2c8",
+          "scripts/logistics.py": "fefaf24e806c40458f97bcfb25e3215bf16e554885aaa3afb17712e5ff9918e3",
+          "tests/test_logistics.py": "8306b0e926eb9acacd4b1447b63801d8b33fbe085075199af18922d1f2197724"
+        },
+        "heading": "Commitment-Aware Logistics v1.0",
+        "tree_sha256": "8837a571dd0c584f01ecb43ace593dc120df08c4b2fc622ed5e4b90fbc90a37f",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "2a4432ef2823030fb05689094601964b4c33fa883856bcf9463fa6a43e6f8260",
+        "entry_sha256": "64b0cfa22ea967a8173568a144fe982d9a7829003f0cc9998c2c969a778f4abd",
+        "file_count": "12",
+        "file_dispositions": {
+          "SKILL.md": "PRESERVED_BY_REVIEWED_REVISION",
+          "agents/openai.yaml": "EXACT_SELECTED",
+          "assets/icon.svg": "EXACT_SELECTED",
+          "examples/day.json": "EXACT_SELECTED",
+          "examples/dossier-day.json": "EXACT_SELECTED",
+          "references/dossier-window-planning.md": "EXACT_SELECTED",
+          "references/logistics-contract.md": "EXACT_SELECTED",
+          "scripts/dossier_contract.py": "EXACT_SELECTED",
+          "scripts/dossier_itinerary.py": "EXACT_SELECTED",
+          "scripts/logistics.py": "EXACT_SELECTED",
+          "tests/test_dossier_itinerary.py": "EXACT_SELECTED",
+          "tests/test_logistics.py": "EXACT_SELECTED"
+        },
+        "file_sha256": {
+          "SKILL.md": "64b0cfa22ea967a8173568a144fe982d9a7829003f0cc9998c2c969a778f4abd",
+          "agents/openai.yaml": "d352983852a64dcc163a2ec71f17a12a015239c30c6d0ba12bcbc2a714da1edd",
+          "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+          "examples/day.json": "05233a6b067583ff848cf27ad4d6105b9a34d14c1d1512c83cd6404fdeb2960d",
+          "examples/dossier-day.json": "4417569cd7d9b9e9560db01c43bc1c912738b2c4a8008c620d6c97fa31d9015d",
+          "references/dossier-window-planning.md": "496116165a928a9e8ae2a5f6b2382994872f9610f0e58e51b233df8a4ecf3709",
+          "references/logistics-contract.md": "5f20412f8d34d17211271254b9ed68b71e75fd192b0c06929ca2f1e5ac25b2c8",
+          "scripts/dossier_contract.py": "fd9e1126be135bf37e204a96dac3b7395370f388e19f8de5af833324059588b2",
+          "scripts/dossier_itinerary.py": "426ec0d6edfac7057397c746e0625fe95d0df97e76f963e05c02a1c767c9d1d9",
+          "scripts/logistics.py": "fefaf24e806c40458f97bcfb25e3215bf16e554885aaa3afb17712e5ff9918e3",
+          "tests/test_dossier_itinerary.py": "b7ce13bbb4fba1e342efc411bf4ff68e151e89b403b5a33d72fe8b40d61fec28",
+          "tests/test_logistics.py": "8306b0e926eb9acacd4b1447b63801d8b33fbe085075199af18922d1f2197724"
+        },
+        "heading": "Commitment-Aware Logistics v1.1-local",
+        "tree_sha256": "b2194e609852163cf3bc41544d2a99ea3789bfc950a70159be615acec7c95366",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "3bf361fd8477d28d2d474ced2f4ee6173f684a74051d6da6b4909fda13e25b42",
+        "entry_sha256": "3e266433102a8d61b88fac432e60714b6027fbc14ceb3c5ce0ee9a9343ebaa5f",
+        "file_count": "17",
+        "file_dispositions": {
+          "SKILL.md": "EXACT_SELECTED",
+          "agents/openai.yaml": "EXACT_SELECTED",
+          "assets/icon.svg": "EXACT_SELECTED",
+          "examples/checkpoint-menu.json": "EXACT_SELECTED",
+          "examples/checkpoint-menu.sha256": "EXACT_SELECTED",
+          "examples/day.json": "EXACT_SELECTED",
+          "examples/dossier-day.json": "EXACT_SELECTED",
+          "references/checkpoint-menu.md": "EXACT_SELECTED",
+          "references/dossier-window-planning.md": "EXACT_SELECTED",
+          "references/logistics-contract.md": "EXACT_SELECTED",
+          "scripts/checkpoint_menu.py": "EXACT_SELECTED",
+          "scripts/dossier_contract.py": "EXACT_SELECTED",
+          "scripts/dossier_itinerary.py": "EXACT_SELECTED",
+          "scripts/logistics.py": "EXACT_SELECTED",
+          "tests/test_checkpoint_menu.py": "EXACT_SELECTED",
+          "tests/test_dossier_itinerary.py": "EXACT_SELECTED",
+          "tests/test_logistics.py": "EXACT_SELECTED"
+        },
+        "file_sha256": {
+          "SKILL.md": "3e266433102a8d61b88fac432e60714b6027fbc14ceb3c5ce0ee9a9343ebaa5f",
+          "agents/openai.yaml": "d352983852a64dcc163a2ec71f17a12a015239c30c6d0ba12bcbc2a714da1edd",
+          "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+          "examples/checkpoint-menu.json": "04de0d9d560d98114270c810a049b12a84f10c685395cc84f03e84a977ef7281",
+          "examples/checkpoint-menu.sha256": "fb11ffb9f8c284b85d732aac6008ffb01817ce1f84d662c2ee7c5f14386b9c36",
+          "examples/day.json": "05233a6b067583ff848cf27ad4d6105b9a34d14c1d1512c83cd6404fdeb2960d",
+          "examples/dossier-day.json": "4417569cd7d9b9e9560db01c43bc1c912738b2c4a8008c620d6c97fa31d9015d",
+          "references/checkpoint-menu.md": "4c98b88c646b3808e13dc6a4a0342ad540d6d727895822c7987ac5a2d7513652",
+          "references/dossier-window-planning.md": "496116165a928a9e8ae2a5f6b2382994872f9610f0e58e51b233df8a4ecf3709",
+          "references/logistics-contract.md": "5f20412f8d34d17211271254b9ed68b71e75fd192b0c06929ca2f1e5ac25b2c8",
+          "scripts/checkpoint_menu.py": "0d251f01133cc8458356d5a25fa2371d6573b0fd3f0d670e3c58bea196041039",
+          "scripts/dossier_contract.py": "fd9e1126be135bf37e204a96dac3b7395370f388e19f8de5af833324059588b2",
+          "scripts/dossier_itinerary.py": "426ec0d6edfac7057397c746e0625fe95d0df97e76f963e05c02a1c767c9d1d9",
+          "scripts/logistics.py": "fefaf24e806c40458f97bcfb25e3215bf16e554885aaa3afb17712e5ff9918e3",
+          "tests/test_checkpoint_menu.py": "4aa3ac8fac017c200950cb56f03c9c69bde279c60e856507fc80a62d49b0b697",
+          "tests/test_dossier_itinerary.py": "b7ce13bbb4fba1e342efc411bf4ff68e151e89b403b5a33d72fe8b40d61fec28",
+          "tests/test_logistics.py": "8306b0e926eb9acacd4b1447b63801d8b33fbe085075199af18922d1f2197724"
+        },
+        "heading": "Commitment-Aware Logistics v1.2-local",
+        "tree_sha256": "a4783bbed2d78829d2e3e02d0ac88df8462e02b4d57dace4101703c48020bcac",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "mount_entry_heading": "# Commitment-Aware Logistics v1.2-local",
+    "mount_seed_entry_pin_matched": true,
+    "origins": [
+      {
+        "archive_sha256": "2a4432ef2823030fb05689094601964b4c33fa883856bcf9463fa6a43e6f8260",
+        "observed_container_sha256": "2a4432ef2823030fb05689094601964b4c33fa883856bcf9463fa6a43e6f8260",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "b2194e609852163cf3bc41544d2a99ea3789bfc950a70159be615acec7c95366"
+      },
+      {
+        "archive_sha256": "3bf361fd8477d28d2d474ced2f4ee6173f684a74051d6da6b4909fda13e25b42",
+        "observed_container_sha256": "42b451080c2ca9255d392a80760a427b0933ad40ddfa2c7fef23a87bb182e866",
+        "original_container_identity_matched": false,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ALTERNATE_CONTAINER_IDENTITY",
+        "tree_sha256": "a4783bbed2d78829d2e3e02d0ac88df8462e02b4d57dace4101703c48020bcac"
+      },
+      {
+        "archive_sha256": "42b451080c2ca9255d392a80760a427b0933ad40ddfa2c7fef23a87bb182e866",
+        "observed_container_sha256": "42b451080c2ca9255d392a80760a427b0933ad40ddfa2c7fef23a87bb182e866",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "a4783bbed2d78829d2e3e02d0ac88df8462e02b4d57dace4101703c48020bcac"
+      },
+      {
+        "archive_sha256": "5fdba545a43504f65f0668cb832f5a13c263dca2e10233db00dd75076b085dfa",
+        "observed_container_sha256": "5fdba545a43504f65f0668cb832f5a13c263dca2e10233db00dd75076b085dfa",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "b2194e609852163cf3bc41544d2a99ea3789bfc950a70159be615acec7c95366"
+      },
+      {
+        "archive_sha256": "566fd42f62e0575d1119fbdb5c317c27f2e75f9543ddd4fe31adb8d79469d6c9",
+        "observed_container_sha256": "566fd42f62e0575d1119fbdb5c317c27f2e75f9543ddd4fe31adb8d79469d6c9",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "a4783bbed2d78829d2e3e02d0ac88df8462e02b4d57dace4101703c48020bcac"
+      },
+      {
+        "archive_sha256": "94c39366d3ce505f3ffd5cd1959f116b761230fcf43dca845c0b87f5e2e35f72",
+        "observed_container_sha256": "94c39366d3ce505f3ffd5cd1959f116b761230fcf43dca845c0b87f5e2e35f72",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "a4783bbed2d78829d2e3e02d0ac88df8462e02b4d57dace4101703c48020bcac"
+      },
+      {
+        "archive_sha256": "b7395ea2c5f851c4a673d21ec168a2bbe243f6d6aadf8fce685d510b03b9ef4c",
+        "observed_container_sha256": "b7395ea2c5f851c4a673d21ec168a2bbe243f6d6aadf8fce685d510b03b9ef4c",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "b2194e609852163cf3bc41544d2a99ea3789bfc950a70159be615acec7c95366"
+      },
+      {
+        "archive_sha256": "5c2c67a9fda41b20ada9f3aac5dbe7a36589e9adaa0c273ea84349d1d8fd9ce4",
+        "observed_container_sha256": "5c2c67a9fda41b20ada9f3aac5dbe7a36589e9adaa0c273ea84349d1d8fd9ce4",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "tree_sha256": "8837a571dd0c584f01ecb43ace593dc120df08c4b2fc622ed5e4b90fbc90a37f"
+      }
+    ],
+    "reader_observed_heading_version": "v1.1-local",
+    "seed_entry_sha256": "3e266433102a8d61b88fac432e60714b6027fbc14ceb3c5ce0ee9a9343ebaa5f"
+  },
+  "version": "1.2-local"
+}

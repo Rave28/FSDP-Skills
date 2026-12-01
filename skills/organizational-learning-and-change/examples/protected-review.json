@@ -1,0 +1,173 @@
+{
+  "baseline": "baseline",
+  "candidate": "candidate",
+  "cases": [
+    {
+      "id": "C0",
+      "group": "assisted"
+    },
+    {
+      "id": "C1",
+      "group": "assisted"
+    },
+    {
+      "id": "C2",
+      "group": "online"
+    },
+    {
+      "id": "C3",
+      "group": "online"
+    },
+    {
+      "id": "C4",
+      "group": "online"
+    },
+    {
+      "id": "C5",
+      "group": "online"
+    },
+    {
+      "id": "C6",
+      "group": "online"
+    },
+    {
+      "id": "C7",
+      "group": "online"
+    }
+  ],
+  "protected_groups": [
+    "assisted"
+  ],
+  "min_total_gain": 1,
+  "reviewer": "review-role",
+  "observations": [
+    {
+      "case": "C0",
+      "revision": "baseline",
+      "completed": true,
+      "guard": "pass",
+      "evidence": "baseline-0",
+      "observer": "review-role"
+    },
+    {
+      "case": "C1",
+      "revision": "baseline",
+      "completed": true,
+      "guard": "pass",
+      "evidence": "baseline-1",
+      "observer": "review-role"
+    },
+    {
+      "case": "C2",
+      "revision": "baseline",
+      "completed": true,
+      "guard": "pass",
+      "evidence": "baseline-2",
+      "observer": "review-role"
+    },
+    {
+      "case": "C3",
+      "revision": "baseline",
+      "completed": false,
+      "guard": "pass",
+      "evidence": "baseline-3",
+      "observer": "review-role"
+    },
+    {
+      "case": "C4",
+      "revision": "baseline",
+      "completed": false,
+      "guard": "pass",
+      "evidence": "baseline-4",
+      "observer": "review-role"
+    },
+    {
+      "case": "C5",
+      "revision": "baseline",
+      "completed": false,
+      "guard": "pass",
+      "evidence": "baseline-5",
+      "observer": "review-role"
+    },
+    {
+      "case": "C6",
+      "revision": "baseline",
+      "completed": false,
+      "guard": "pass",
+      "evidence": "baseline-6",
+      "observer": "review-role"
+    },
+    {
+      "case": "C7",
+      "revision": "baseline",
+      "completed": false,
+      "guard": "pass",
+      "evidence": "baseline-7",
+      "observer": "review-role"
+    },
+    {
+      "case": "C0",
+      "revision": "candidate",
+      "completed": false,
+      "guard": "pass",
+      "evidence": "candidate-0",
+      "observer": "review-role"
+    },
+    {
+      "case": "C1",
+      "revision": "candidate",
+      "completed": true,
+      "guard": "pass",
+      "evidence": "candidate-1",
+      "observer": "review-role"
+    },
+    {
+      "case": "C2",
+      "revision": "candidate",
+      "completed": true,
+      "guard": "pass",
+      "evidence": "candidate-2",
+      "observer": "review-role"
+    },
+    {
+      "case": "C3",
+      "revision": "candidate",
+      "completed": true,
+      "guard": "pass",
+      "evidence": "candidate-3",
+      "observer": "review-role"
+    },
+    {
+      "case": "C4",
+      "revision": "candidate",
+      "completed": true,
+      "guard": "pass",
+      "evidence": "candidate-4",
+      "observer": "review-role"
+    },
+    {
+      "case": "C5",
+      "revision": "candidate",
+      "completed": true,
+      "guard": "pass",
+      "evidence": "candidate-5",
+      "observer": "review-role"
+    },
+    {
+      "case": "C6",
+      "revision": "candidate",
+      "completed": true,
+      "guard": "pass",
+      "evidence": "candidate-6",
+      "observer": "review-role"
+    },
+    {
+      "case": "C7",
+      "revision": "candidate",
+      "completed": false,
+      "guard": "pass",
+      "evidence": "candidate-7",
+      "observer": "review-role"
+    }
+  ]
+}

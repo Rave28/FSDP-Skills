@@ -1,0 +1,12 @@
+interface:
+  display_name: Commitment-Aware Logistics
+  short_description: Repair practical itineraries without losing protected commitments
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
