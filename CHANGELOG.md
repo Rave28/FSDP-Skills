@@ -203,3 +203,8 @@
 - Inspect 34 indexed historical tree records and 66 origins; 30 containing-archive records verified, four refer to three unavailable distinct archives. All indexed file objects checked. Seven pinned seed entry hashes match mount; full seed unavailable. Reader/mount divergence on three owners is not native-dispatcher evidence. 63 selected files, seven validated packages. Preserve exact cumulative ZIP bytes for five unchanged owners.
 - 71 local deterministic test methods passed (38 composition, 21 semantic, 12 new). New proof of shared supplement graph criterion under finite lawful sender observations and consumer-specific retained context; 4607 direct decoder comparisons, including union conflict, sender aliasing, preserved-context and lost-context contrasts. Separate observed read, checked reuse, source-sensitive authority, prior receipt, and actual reexecution. See docs/W02F_SEMANTIC_HANDOFF_NOTES.md. No originality priority, protected study replay, receiver trial or efficacy claim.
 - Exact selected trees transferred through eight private Library staging packets and GitHub connector. No raw private corpus committed. Prior 57 owners unchanged; workfront pending exact PR and main CI. Native installation not performed.
+
+## W02F closure — routing, semantic handoffs and reusable outcomes
+
+- PR #32 merged at `c819a8a980e485557602afa70b87bbd5e9ff0a14` with exact reviewed tree `369b9e11b3ba84ec92edfbe9347c4682f1c31f01`; PR CI 46621831870 and main CI 46621975825 succeeded. Seven owner admissions and new composition regressions verified.
+- Close seven W02F rows; 64 reconciled, 175 pending, 16 special, denominator 255 unchanged. Record W04A.1 next run card. All Skill bytes and previous checkpoints preserved; no native installation or efficacy claim.
