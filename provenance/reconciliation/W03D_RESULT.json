@@ -1,0 +1,108 @@
+{
+  "batch": "W03D",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "scope_record": "provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json",
+  "baseline_members": 4,
+  "active_members": 2,
+  "excluded_members": 2,
+  "active_completed": 2,
+  "scope": "Close only the two in-scope owners under the explicit owner amendment; earlier 3LM/SERAG findings and guard receipts remain historical, not active completion.",
+  "owners": [
+    {
+      "name": "independent-scientific-advisor-reviewer",
+      "version": "3.2",
+      "decision": "RESTORE_ENHANCE",
+      "selected_git_tree": "da1f4479d30e47553524da02b1b61c519edd5e6c",
+      "selected_files": 15,
+      "package_sha256": "c3cc5e78dca20f6e52d6a1e67371a94def56c4d4ed6c12448f14c32f97697da6",
+      "source_record": "provenance/reconciliation/independent-scientific-advisor-reviewer.json",
+      "admission": {
+        "pr": 42,
+        "pr_head": "56e32c31198b319d89db5bbf517139897e07c59f",
+        "pr_ci": 46705744161,
+        "pr_ci_conclusion": "success",
+        "merge": "e633253e383278faeae96faeabe9f93f28a9552b",
+        "reviewed_repository_tree": "2ec63f3d33e3df55087a506cae4454774520dbe3",
+        "observed_main_tree": "2ec63f3d33e3df55087a506cae4454774520dbe3",
+        "main_ci": 46705942810,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Four indexed historical reviewer trees exact; selected v3.2 15-file tree; three of seven origin containers verified, remaining four unavailable. Owner exclusions observed in same main tree. No native installation or efficacy claim."
+      }
+    },
+    {
+      "name": "fsdp-source-provenance",
+      "version": "unversioned",
+      "decision": "ENHANCE",
+      "selected_git_tree": "98a292bae3ef2c8821ddbdbf0d4d3b589f481e16",
+      "selected_files": 5,
+      "package_sha256": "de907af40d8a334289979121f72e8631bda568b5fdae78d990204d7e7855e51c",
+      "source_record": "provenance/reconciliation/fsdp-source-provenance.json",
+      "admission": {
+        "pr": 40,
+        "pr_head": "24687596a4d3e501020f07e40aa72fc9d9c3c086",
+        "pr_ci": 46701024565,
+        "pr_ci_conclusion": "success",
+        "merge": "e2ccf444023ea9a818c80531201f56803aa79d63",
+        "reviewed_repository_tree": "fb24e43e0c14c303bf3250f84f31dd8ad94cb043",
+        "observed_main_tree": "fb24e43e0c14c303bf3250f84f31dd8ad94cb043",
+        "main_ci": 46701240519,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Three indexed historical tree contents exact, complete selected tree unchanged. Original archive containers and native installation unverified."
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "name": "scientific-reference-guard",
+      "status": "EXCLUDED_OWNER_SCOPE"
+    },
+    {
+      "name": "three-layer-semantic-learnability",
+      "status": "EXCLUDED_OWNER_SCOPE"
+    }
+  ],
+  "observed_source_vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+  "local_evidence": {
+    "reviewer_historical_trees": 4,
+    "reviewer_file_occurrences": 50,
+    "reviewer_origin_records": 7,
+    "reviewer_origin_containers_verified": 3,
+    "reviewer_structural_test_methods": 6,
+    "source_provenance_historical_trees": 3,
+    "common_public_semantic_methods": 8,
+    "finite_map_subset_checks": 3584,
+    "scope_note": "Retain general mathematical witnesses; not an evaluation of excluded project Skills or independent model experiments. Do not include excluded guard tests in effective W03D test totals."
+  },
+  "limits": [
+    "Full pinned backup container and some original containing archives unavailable; exact indexed reviewer and source-provenance tree contents recovered.",
+    "WTD/SERAG mappings conservative, recorded for owner correction. Excluded owners not modified or installed; previous guard bytes and receipts retained.",
+    "No independent model/receiver trial, measured uplift, real publication-priority certification, protected-study replay, or native adoption."
+  ],
+  "workfront_after_closure": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 71,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "REVIEW_PENDING": 120,
+    "EXCLUDED_OWNER_SCOPE": 48,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  },
+  "effective_scope": {
+    "names": 207,
+    "excluded": 48,
+    "batches": 48,
+    "excluded_batches": 9,
+    "closed_active_batches": 14,
+    "closed_active_names": 71
+  },
+  "next": {
+    "batch": "W03E",
+    "rank": 15,
+    "first_owner": "fsdp-skill-evaluation",
+    "action": "W03E_01_FSDP_SKILL_EVALUATION_CUMULATIVE_RECONCILIATION",
+    "scope": "Method-benefit evaluation, causal comparison design, experiment-comparison contract and dry-lab/CFO boundary; retain frozen protocols, direct reasoning, no forced experiment for ordinary discovery, no financial ranking of pure science. Not started."
+  }
+}

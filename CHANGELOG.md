@@ -263,3 +263,8 @@
 
 - Exclude 48 project Skill rows: RaSeen/AEGIS 37, FET five, REFLEX three, WTD/3LM/SERAG one each. Effective scope 207 names and 48 batches. Preserve prior guard bytes and evidence, excluded from active count. WTD/SERAG mapping conservative. Retain original schedule and all other owner content.
 - Pinned vault exact; reviewer four indexed trees and 50 occurrences, seven origins and three exact original containers. Restore exact W4c reference, preserve cumulative review and repaired ledger, conditional UI and useful goal-bound next action; v3.2 15 files, six structural tests. Remove excluded guard's dedicated CI step; preserve code, tests, prior receipts and generic synthetic witnesses. Add reviewer test suite. No native installation, protected replay or model uplift claim.
+
+## W03D effective-scope closure — 2026-12-01
+
+- Reviewer PR #42 merged at `e633253e383278faeae96faeabe9f93f28a9552b`, exact tree `2ec63f3d33e3df55087a506cae4454774520dbe3`; PR CI 46705744161 and main CI 46705942810 successful. Record four exact indexed historical trees, three verified original containers out of seven origin records, six structural methods and exact 15-file v3.2. Source Provenance earlier closure retained. W03D is 2/2 in-scope, two excluded per owner amendment; no excluded owner counted complete.
+- Scope unchanged: 207 active names, 48 batches, 48 excluded names and nine entirely excluded batches. 71 active reconciled, 120 pending, 16 special, 14 active batches closed. Preserve all Skill/catalog/schedule bytes in this receipt-only change. W03E.1 next, not started. No protected replay, installation or measured efficacy.

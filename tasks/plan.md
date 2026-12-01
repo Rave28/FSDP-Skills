@@ -1,5 +1,21 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W03D complete within corrected owner scope
+
+Owner excludes RaSeen/AEGIS (active and legacy), FET, WTD, 3LM, SERAG and REFLEX. See `provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json`; 48 exact names, nine whole batches excluded, W03D and W06D1 reduced. Preserve original 255 rows and 57 batches; current effective denominator 207 names, 48 batches. WTD/SERAG associations conservative. No further excluded project work, no deletion or installation.
+
+W03D.1 reviewer v3.2 RESTORE_ENHANCE admitted via PR #42 at `e633253e383278faeae96faeabe9f93f28a9552b`, exact reviewed/main tree `2ec63f3d33e3df55087a506cae4454774520dbe3`; PR CI 46705744161 and main CI 46705942810 successful. All four indexed reviewer historical trees and 50 file occurrences exact, seven origins with three verified containers, four unavailable. Exact W4c reference restored, six structural tests passed, 15-file package verified. W03D.2 source provenance already admitted PR #40/#41; three indexed trees exact. W03D.3/4 EXCLUDED_OWNER_SCOPE; preserve prior guard admission only historically. W03D effective closure 2/2, two excluded. `provenance/reconciliation/W03D_RESULT.json` records evidence and limits. No protected replay, actual model trial or native installation.
+
+71 active reconciled, 120 ordinary pending, 16 special, 48 excluded; no blocked/in-progress rows. 14/48 active batches closed. Original 255/57 traceability retained; excluded batches not completed.
+
+## Next exact run card — W03E.1 (not started)
+
+`W03E_01_FSDP_SKILL_EVALUATION_CUMULATIVE_RECONCILIATION`
+
+Follow W03E rank 15: fsdp-skill-evaluation, fsdp-causal-discovery, experiment-comparison-contract, dry-lab-breakthrough-and-cfo-auditor, in member order. Restore actual evaluation and causal-comparison functions, not frozen experiments; preserve strong direct comparator, matched opportunities, raw failures and prior negative evidence. No compulsory method experiment for an ordinary creative result, no financial prioritization of pure science. Respect updated scope and exact source/revision bindings. No excluded project Skill work. Do not start until requested.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — owner scope corrected; W03D.1 admission candidate
 
 Owner excludes six project Skill families; 48 exact names in `provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json`, nine entire W07 batches, W03D effective members 2 and W06D1 effective members 3. Preserve 255 baseline rows and 57 batches, effective denominator 207 names and 48 batches. WTD/SERAG mapped conservatively to water-network-sensor-research/scientific-reference-guard. Prior guard admission is historical only; no further excluded project work. PR #41 receipt CI 46701769359 succeeded.

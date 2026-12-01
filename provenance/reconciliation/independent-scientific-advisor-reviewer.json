@@ -7,7 +7,7 @@
     "No protected replay, native installation, actual model trial or performance claim.",
     "Excluded project histories and bytes preserved."
   ],
-  "next": "Observe exact PR and main CI, then close reviewer and the effective W03D batch.",
+  "next": "Reopen only on a material source or functional defect; no redundant review.",
   "operations": [
     "Reader-derived adaptive v3.2 candidate, W4c reconstructed guidance not claimed exact original bytes; shared interoperability from W04A.2 exact selected local reference; preserve all existing mounted paths.",
     "Scope financial historic contract to current authorized commercial work.",
@@ -88,7 +88,7 @@
     "source_vault_sha256_recorded_in_handoff": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
   },
   "stage": "W03D.1",
-  "state": "LOCAL_VALIDATED_INDEXED_SOURCE_RECOVERED_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_INDEXED_SOURCE_RECOVERY_MAIN_CI_SUCCESS",
   "validation": {
     "common_public_semantic_methods": 8,
     "finite_map_subset_comparisons": 3584,
@@ -243,5 +243,19 @@
       ]
     }
   },
-  "selected_git_tree": "da1f4479d30e47553524da02b1b61c519edd5e6c"
+  "selected_git_tree": "da1f4479d30e47553524da02b1b61c519edd5e6c",
+  "local_state_before_remote_admission": "LOCAL_VALIDATED_INDEXED_SOURCE_RECOVERED_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "pr": 42,
+    "pr_head": "56e32c31198b319d89db5bbf517139897e07c59f",
+    "pr_ci": 46705744161,
+    "pr_ci_conclusion": "success",
+    "merge": "e633253e383278faeae96faeabe9f93f28a9552b",
+    "reviewed_repository_tree": "2ec63f3d33e3df55087a506cae4454774520dbe3",
+    "observed_main_tree": "2ec63f3d33e3df55087a506cae4454774520dbe3",
+    "main_ci": 46705942810,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Four indexed historical reviewer trees exact; selected v3.2 15-file tree; three of seven origin containers verified, remaining four unavailable. Owner exclusions observed in same main tree. No native installation or efficacy claim."
+  }
 }
