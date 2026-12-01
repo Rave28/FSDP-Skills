@@ -1,0 +1,92 @@
+{
+  "contract": {
+    "scope": "fictional-repair-desk-schema2-epoch1",
+    "key": "case_id",
+    "fields": {
+      "case_id": {
+        "type": "string"
+      },
+      "team": {
+        "type": "string"
+      },
+      "outcome": {
+        "type": "string",
+        "enum": [
+          "OPEN",
+          "UNKNOWN",
+          "DONE",
+          "DEFERRED"
+        ]
+      },
+      "action": {
+        "type": "string",
+        "enum": [
+          "FOLLOW_UP",
+          "VERIFY_RECORD",
+          "NONE",
+          "RESCHEDULE"
+        ]
+      },
+      "effect_state": {
+        "type": "string",
+        "enum": [
+          "NOT_STARTED",
+          "APPLIED",
+          "UNCERTAIN"
+        ]
+      },
+      "due_min": {
+        "type": "integer",
+        "nullable": true,
+        "optional": true
+      },
+      "review_note": {
+        "type": "string",
+        "nullable": true,
+        "optional": true
+      },
+      "source_cutoff": {
+        "type": "integer"
+      }
+    },
+    "legacy_fields": {
+      "record_id": "case_id",
+      "team": "team",
+      "outcome": "outcome",
+      "proposed_action": "action"
+    },
+    "legacy_allowed": {
+      "outcome": [
+        "OPEN",
+        "UNKNOWN",
+        "DONE"
+      ],
+      "proposed_action": [
+        "FOLLOW_UP",
+        "VERIFY_RECORD",
+        "NONE"
+      ]
+    },
+    "writable": [
+      "team"
+    ],
+    "write_guard": {
+      "effect_state": "NOT_STARTED"
+    }
+  },
+  "legacy": {
+    "record_id": "001",
+    "team": "North",
+    "outcome": "OPEN",
+    "proposed_action": "FOLLOW_UP"
+  },
+  "additions": {
+    "effect_state": "NOT_STARTED",
+    "source_cutoff": 20,
+    "review_note": "Illustrative new field",
+    "due_min": null
+  },
+  "patch": {
+    "team": "East"
+  }
+}

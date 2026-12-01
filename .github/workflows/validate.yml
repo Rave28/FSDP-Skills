@@ -126,3 +126,5 @@ jobs:
           python3 -B -m unittest discover -s skills/semantic-transformation-integrity/tests -v
       - name: W02F cross-owner semantic handoff regressions
         run: python3 -B -m unittest discover -s tests -p 'test_w02f_semantic_composition.py' -v
+      - name: W04A.1 source-driven development contract regressions
+        run: python3 -B -m unittest discover -s skills/source-driven-development/tests -v
