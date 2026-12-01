@@ -1,0 +1,12 @@
+interface:
+  display_name: Feedback to Method Memory
+  short_description: Turn relevant feedback into bounded optional method cues
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

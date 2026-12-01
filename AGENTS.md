@@ -12,3 +12,5 @@ The current checked-out revision and user-authorized task control implementation
 - Git changes, CI, packaging, native installation, live invocation and measured method benefit are separate. Never install by overwriting a mounted host directory. Use actual supported native installation only under the user's authority and verify it separately.
 
 Keep progress substantive. Fix actual missing functions and stop repeating audits without new evidence. Continue independent useful work when a dependency is blocked. Preserve a short source-linked status for consequential incomplete work.
+
+For initial library population follow `docs/RECONCILIATION_ROADMAP.md`, not wholesale seed import. Admit only individually reconciled owners or genuinely coupled clusters. Use the supplied backup as observed baseline and preserve all source-linked improvements; source archive presence is not semantic admission.

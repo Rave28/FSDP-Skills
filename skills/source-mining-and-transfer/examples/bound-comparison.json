@@ -1,0 +1,176 @@
+{
+  "target": "final",
+  "replace": "lower",
+  "admitted_assumptions": [
+    "positive-D-m",
+    "coverage-alpha",
+    "M-and-errors-nonnegative",
+    "lower-inequality",
+    "upper-inequality"
+  ],
+  "nodes": [
+    {
+      "id": "lower",
+      "role": "bound common Q from below",
+      "provides": [
+        "Q>=D(M-Eminus)"
+      ],
+      "depends": [],
+      "assumptions": [
+        "lower-inequality"
+      ],
+      "source": {
+        "id": "FPMR supplied research export",
+        "revision": "2026-11-29",
+        "locator": "lines 526-567",
+        "evidence_unit": "FPMR-report-20261129",
+        "access": "reported"
+      }
+    },
+    {
+      "id": "upper",
+      "role": "bound same Q from above",
+      "provides": [
+        "Q<=n(M-mR+Eplus)+D*EI"
+      ],
+      "depends": [],
+      "assumptions": [
+        "upper-inequality"
+      ],
+      "source": {
+        "id": "FPMR supplied research export",
+        "revision": "2026-11-29",
+        "locator": "lines 526-567",
+        "evidence_unit": "FPMR-report-20261129",
+        "access": "reported"
+      }
+    },
+    {
+      "id": "combine",
+      "role": "subtract common bounds and cancel dominant term",
+      "provides": [
+        "nmR<=nEplus+D(Eminus+EI)"
+      ],
+      "depends": [
+        {
+          "node": "lower",
+          "property": "Q>=D(M-Eminus)"
+        },
+        {
+          "node": "upper",
+          "property": "Q<=n(M-mR+Eplus)+D*EI"
+        }
+      ],
+      "assumptions": [
+        "positive-D-m",
+        "coverage-alpha",
+        "M-and-errors-nonnegative"
+      ],
+      "source": {
+        "id": "FPMR supplied research export",
+        "revision": "2026-11-29",
+        "locator": "lines 526-567",
+        "evidence_unit": "FPMR-report-20261129",
+        "access": "reported"
+      }
+    },
+    {
+      "id": "final",
+      "role": "divide and apply coverage bound",
+      "provides": [
+        "R<=conditional-bound"
+      ],
+      "depends": [
+        {
+          "node": "combine",
+          "property": "nmR<=nEplus+D(Eminus+EI)"
+        }
+      ],
+      "assumptions": [
+        "positive-D-m",
+        "coverage-alpha",
+        "M-and-errors-nonnegative"
+      ],
+      "source": {
+        "id": "FPMR supplied research export",
+        "revision": "2026-11-29",
+        "locator": "lines 526-567",
+        "evidence_unit": "FPMR-report-20261129",
+        "access": "reported"
+      }
+    },
+    {
+      "id": "alternate",
+      "role": "candidate lower bound",
+      "provides": [
+        "Q>=D(M-Eminus)"
+      ],
+      "depends": [],
+      "assumptions": [
+        "alternate-measurement-law"
+      ],
+      "source": {
+        "id": "W031A authored example",
+        "revision": "2026-11-29",
+        "locator": "hypothetical alternative",
+        "evidence_unit": null,
+        "access": "hypothesis"
+      }
+    },
+    {
+      "id": "circular",
+      "role": "invalid route",
+      "provides": [
+        "Q>=D(M-Eminus)"
+      ],
+      "depends": [
+        {
+          "node": "final",
+          "property": "R<=conditional-bound"
+        }
+      ],
+      "assumptions": [],
+      "source": {
+        "id": "W031A authored example",
+        "revision": "2026-11-29",
+        "locator": "deliberate circular countercase",
+        "evidence_unit": null,
+        "access": "hypothesis"
+      }
+    },
+    {
+      "id": "wrong-property",
+      "role": "upper bound also a bound",
+      "provides": [
+        "Q<=D(M-Eminus)"
+      ],
+      "depends": [],
+      "assumptions": [],
+      "source": {
+        "id": "W031A authored example",
+        "revision": "2026-11-29",
+        "locator": "opposite inequality countercase",
+        "evidence_unit": null,
+        "access": "hypothesis"
+      }
+    },
+    {
+      "id": "same-source",
+      "role": "same reported premise in another annotation",
+      "provides": [
+        "Q>=D(M-Eminus)"
+      ],
+      "depends": [],
+      "assumptions": [
+        "lower-inequality"
+      ],
+      "source": {
+        "id": "FPMR supplied research export",
+        "revision": "2026-11-29",
+        "locator": "lines 526-567",
+        "evidence_unit": "FPMR-report-20261129",
+        "access": "reported"
+      }
+    }
+  ]
+}

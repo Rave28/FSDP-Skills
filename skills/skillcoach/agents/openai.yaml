@@ -1,0 +1,14 @@
+interface:
+  display_name: SkillCoach
+  short_description: Audit skill use with evidence and gated rubric revisions
+  default_prompt: Use $skillcoach to evaluate this agent trace against its skills
+    and propose a validation-gated rubric improvement.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

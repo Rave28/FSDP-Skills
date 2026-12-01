@@ -1,0 +1,6 @@
+{
+  "base_hash": "a1e337a8adabd9f1341aa5c2e97386c13900b488022006b41c686df72084575c",
+  "criterion_id": "compare",
+  "add_action": "benchmark_compare",
+  "source": "DEMO: simulated reviewer confirms this alias denotes the same matched comparison; not real annotation"
+}

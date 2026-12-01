@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "project_id": "REPLACE_WITH_ESTABLISHED_PROJECT_ID",
+  "findings": [],
+  "field_guide": [
+    "finding_id",
+    "statement",
+    "assumptions",
+    "evidence_type",
+    "source_anchors",
+    "limitations",
+    "dependencies",
+    "status"
+  ]
+}

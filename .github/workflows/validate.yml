@@ -21,3 +21,9 @@ jobs:
         run: python3 -B -m unittest discover -s tests -v
       - name: Validate selected library structure
         run: python3 -B tools/library.py check
+      - name: W01 admitted Skill contract regressions
+        run: |
+          python3 -B -m unittest discover -s skills/feedback-to-method-memory/tests -v
+          python3 -B -m unittest discover -s skills/source-mining-and-transfer/tests -v
+          python3 -B -m unittest discover -s skills/context-continuity/scripts -p 'test_*.py' -v
+          python3 -B -m unittest discover -s skills/skillcoach/scripts -p 'test_*.py' -v

@@ -1,0 +1,207 @@
+{
+  "admitted_assumptions": [
+    "signed-order-admitted",
+    "capacity-sufficient",
+    "supplier-payment-480"
+  ],
+  "edits": [
+    {
+      "consumer": "orders",
+      "new": "signed",
+      "old": "interest",
+      "property": "commitment-evidence"
+    }
+  ],
+  "nodes": [
+    {
+      "assumptions": [
+        "interest-proves-obligation"
+      ],
+      "depends": [],
+      "id": "interest",
+      "provides": [
+        "commitment-evidence"
+      ],
+      "role": "Unverified inference from interest to commitment",
+      "source": {
+        "access": "hypothesis",
+        "evidence_unit": "synthetic:interest",
+        "id": "W032A-R1 fictional development",
+        "locator": "interest",
+        "revision": "r1"
+      }
+    },
+    {
+      "assumptions": [
+        "signed-order-admitted"
+      ],
+      "depends": [],
+      "id": "signed",
+      "provides": [
+        "commitment-evidence"
+      ],
+      "role": "Synthetic signed order under explicit admission",
+      "source": {
+        "access": "derived",
+        "evidence_unit": "synthetic:signed",
+        "id": "W032A-R1 fictional development",
+        "locator": "signed",
+        "revision": "r1"
+      }
+    },
+    {
+      "assumptions": [],
+      "depends": [
+        {
+          "node": "interest",
+          "property": "commitment-evidence"
+        }
+      ],
+      "id": "orders",
+      "provides": [
+        "quantity-schedule"
+      ],
+      "role": "Build order schedule",
+      "source": {
+        "access": "derived",
+        "evidence_unit": "synthetic:orders",
+        "id": "W032A-R1 fictional development",
+        "locator": "orders",
+        "revision": "r1"
+      }
+    },
+    {
+      "assumptions": [
+        "capacity-sufficient"
+      ],
+      "depends": [
+        {
+          "node": "orders",
+          "property": "quantity-schedule"
+        }
+      ],
+      "id": "capacity",
+      "provides": [
+        "capacity-ready"
+      ],
+      "role": "Check delivery capacity",
+      "source": {
+        "access": "derived",
+        "evidence_unit": "synthetic:capacity",
+        "id": "W032A-R1 fictional development",
+        "locator": "capacity",
+        "revision": "r1"
+      }
+    },
+    {
+      "assumptions": [
+        "promise-is-cash"
+      ],
+      "depends": [],
+      "id": "promise",
+      "provides": [
+        "cash-before-payment"
+      ],
+      "role": "Invalid assumption that a promised deposit is cash",
+      "source": {
+        "access": "hypothesis",
+        "evidence_unit": "synthetic:promise",
+        "id": "W032A-R1 fictional development",
+        "locator": "promise",
+        "revision": "r1"
+      }
+    },
+    {
+      "assumptions": [
+        "early-deposit-settled"
+      ],
+      "depends": [],
+      "id": "deposit",
+      "provides": [
+        "cash-before-payment"
+      ],
+      "role": "Conditional early settlement of deposit",
+      "source": {
+        "access": "derived",
+        "evidence_unit": "synthetic:deposit",
+        "id": "W032A-R1 fictional development",
+        "locator": "deposit",
+        "revision": "r1"
+      }
+    },
+    {
+      "assumptions": [
+        "supplier-payment-480"
+      ],
+      "depends": [
+        {
+          "node": "promise",
+          "property": "cash-before-payment"
+        }
+      ],
+      "id": "funding",
+      "provides": [
+        "funding-ready"
+      ],
+      "role": "Check cash at supplier payment",
+      "source": {
+        "access": "derived",
+        "evidence_unit": "synthetic:funding",
+        "id": "W032A-R1 fictional development",
+        "locator": "funding",
+        "revision": "r1"
+      }
+    },
+    {
+      "assumptions": [],
+      "depends": [
+        {
+          "node": "orders",
+          "property": "quantity-schedule"
+        },
+        {
+          "node": "capacity",
+          "property": "capacity-ready"
+        },
+        {
+          "node": "funding",
+          "property": "funding-ready"
+        }
+      ],
+      "id": "dispatch",
+      "provides": [
+        "dispatch-conditions"
+      ],
+      "role": "Check declared dispatch prerequisites",
+      "source": {
+        "access": "derived",
+        "evidence_unit": "synthetic:dispatch",
+        "id": "W032A-R1 fictional development",
+        "locator": "dispatch",
+        "revision": "r1"
+      }
+    },
+    {
+      "assumptions": [],
+      "depends": [
+        {
+          "node": "dispatch",
+          "property": "dispatch-conditions"
+        }
+      ],
+      "id": "after-dispatch",
+      "provides": [
+        "cash-before-payment"
+      ],
+      "role": "Deliberately invalid annotation: use later proceeds before dispatch",
+      "source": {
+        "access": "hypothesis",
+        "evidence_unit": "synthetic:after-dispatch",
+        "id": "W032A-R1 fictional development",
+        "locator": "after-dispatch",
+        "revision": "r1"
+      }
+    }
+  ],
+  "target": "dispatch"
+}

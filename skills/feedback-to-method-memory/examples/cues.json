@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rebase-cue",
+    "scope": {
+      "project": "lab",
+      "branch": "work",
+      "operation": "plan-repair"
+    },
+    "move": "rebase",
+    "choice_group": "method",
+    "when": {
+      "priority_changed": "YES"
+    },
+    "unless": [
+      {
+        "closed_study": "YES"
+      }
+    ],
+    "source": "correction-1",
+    "observations": [
+      {
+        "unit": "incident-1",
+        "verdict": "SUPPORT",
+        "regime": "OWNER_REPORTED",
+        "when": {
+          "priority_changed": "YES"
+        },
+        "ref": "owner correction"
+      }
+    ]
+  }
+]

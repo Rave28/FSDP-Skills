@@ -1,0 +1,44 @@
+{
+  "provenance": {
+    "archive_sha256": "294eb350532e9e94486bc555583aaec00e0cc5a9f4e7d9656cd052df91823faa",
+    "member": "evidence/source_replays.json",
+    "member_sha256": "0940a4aa6c86bcadd7c8595ff6515f6f0ccd17399fa52127edb9a8d7274b08e0",
+    "projection": "service stdout old_retry, before_collection, after_collection"
+  },
+  "old_retry": "RETIRED_REVISION",
+  "before_collection": {
+    "case": "A",
+    "revision": "r2",
+    "owner": "desk",
+    "epoch": 2,
+    "channel": "desk",
+    "effect": "APPLIED",
+    "observed_pickup": {
+      "as_of": 3,
+      "status": "HELD"
+    },
+    "service_outcome": "OPEN",
+    "actions": [
+      "SHOW_RECEIPT",
+      "LOOKUP_PICKUP_STATUS",
+      "CHECK_AND_COLLECT"
+    ]
+  },
+  "after_collection": {
+    "case": "A",
+    "revision": "r2",
+    "owner": "desk",
+    "epoch": 2,
+    "channel": "desk",
+    "effect": "APPLIED",
+    "observed_pickup": {
+      "as_of": 5,
+      "status": "COLLECTED"
+    },
+    "service_outcome": "COMPLETED_IN_MODEL",
+    "actions": [
+      "SHOW_COMPLETION"
+    ]
+  },
+  "regime": "EXPOSED_LOCAL_MODEL"
+}

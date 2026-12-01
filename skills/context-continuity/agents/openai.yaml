@@ -1,0 +1,13 @@
+interface:
+  display_name: Context Continuity
+  short_description: Source-grounded retrieval and task resume across ChatGPT projects
+  brand_color: '#475569'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

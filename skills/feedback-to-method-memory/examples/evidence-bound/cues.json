@@ -1,0 +1,89 @@
+[
+  {
+    "id": "retired-generation-new-revision",
+    "scope": {
+      "project": "FSDP",
+      "branch": "development-reference",
+      "operation": "service-recovery"
+    },
+    "move": "new-revision",
+    "choice_group": "recovery",
+    "when": {
+      "generation_retired": true,
+      "atomic_retirement": true,
+      "absence_verified": true,
+      "serialized_model": true
+    },
+    "unless": [],
+    "source": "service-observation",
+    "observations": [
+      {
+        "unit": "EV01-service-model",
+        "verdict": "SUPPORT",
+        "regime": "LOCAL_CHECKED",
+        "when": {
+          "generation_retired": true,
+          "atomic_retirement": true,
+          "absence_verified": true,
+          "serialized_model": true
+        },
+        "ref": "service-observation"
+      }
+    ]
+  },
+  {
+    "id": "verify-human-completion",
+    "scope": {
+      "project": "FSDP",
+      "branch": "development-reference",
+      "operation": "service-recovery"
+    },
+    "move": "check-collection",
+    "choice_group": "completion",
+    "when": {
+      "collection_verified": false,
+      "serialized_model": true
+    },
+    "unless": [],
+    "source": "service-observation",
+    "observations": [
+      {
+        "unit": "EV01-service-model",
+        "verdict": "SUPPORT",
+        "regime": "LOCAL_CHECKED",
+        "when": {
+          "collection_verified": false,
+          "serialized_model": true
+        },
+        "ref": "service-observation"
+      }
+    ]
+  },
+  {
+    "id": "retired-generation-old-retry",
+    "scope": {
+      "project": "FSDP",
+      "branch": "development-reference",
+      "operation": "service-recovery"
+    },
+    "move": "retry-live-generation",
+    "choice_group": "recovery",
+    "when": {
+      "generation_retired": true,
+      "serialized_model": true
+    },
+    "unless": [],
+    "source": "service-observation",
+    "observations": [
+      {
+        "unit": "EV01-service-model",
+        "verdict": "COUNTER",
+        "regime": "LOCAL_CHECKED",
+        "when": {
+          "generation_retired": true
+        },
+        "ref": "service-observation"
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "source_bundle": {
+    "name": "SKILL_DEVELOPMENT_SOURCES_2026-12-01 (1).zip",
+    "sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+    "verified_members": 59
+  },
+  "installed_snapshot": {
+    "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+    "sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+  },
+  "previous_seed": {
+    "name": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+    "sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b"
+  },
+  "coverage": {
+    "backup_entrypoints": 241,
+    "direct": 228,
+    "nested": 13,
+    "seed_additional_names": [
+      "algebraic-structure-and-exactness",
+      "arithmetic-structure-and-obstructions",
+      "extremal-combinatorial-reasoning",
+      "functional-analytic-operator-reasoning",
+      "model-theoretic-logic-reasoning"
+    ],
+    "historical_only_names": [
+      "fsdp-creativity-first-transfer-candidate",
+      "fsdp-lab-router-transfer-candidate",
+      "fsdp-observability-design-transfer-candidate",
+      "fsdp-skill-evaluation-transfer-candidate"
+    ],
+    "initial_snapshot_and_atlas_names": 250,
+    "explicit_comparison_variants": 5,
+    "workfront_names": 255,
+    "historical_91_source_records": 91,
+    "historical_91_scope": "Separate source-mining candidates, not 91 additional installed Skills"
+  },
+  "scope": "Source metadata and actual bytes; no entire-account coverage or historical execution implied."
+}
