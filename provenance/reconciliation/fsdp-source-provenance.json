@@ -8,7 +8,7 @@
     "No protected task/answer/checker or actual historic receiver run used.",
     "Synthetic tests do not certify priority, external publication chronology, real receiver learning or model uplift."
   ],
-  "next": "Exact-tree PR and main CI; record closure scoped to the recovered indexed historical source set.",
+  "next": "Reopen only if a distinct recovered original backup resource or actual defect changes the selected owner.",
   "operations": [
     "Preserve original dated V3 authority card bytes, qualify stale authority and financial priority.",
     "Bind source revision to dependent claim, independent conditional proof survives."
@@ -60,7 +60,7 @@
     "source_vault_sha256_recorded_in_handoff": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
   },
   "stage": "W03D.2",
-  "state": "LOCAL_VALIDATED_INDEXED_SOURCE_RECOVERED_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_INDEXED_SOURCE_RECOVERY_MAIN_CI_SUCCESS",
   "validation": {
     "common_public_semantic_methods": 8,
     "finite_map_subset_comparisons": 3584,
@@ -99,5 +99,19 @@
   "previous_candidate_state": "BLOCKED_HISTORICAL_SOURCE_LOCAL_CANDIDATE_VALIDATED",
   "previous_candidate_decision": "ENHANCE_CANDIDATE",
   "previous_candidate_version": "unversioned-local",
-  "selected_git_tree": "98a292bae3ef2c8821ddbdbf0d4d3b589f481e16"
+  "selected_git_tree": "98a292bae3ef2c8821ddbdbf0d4d3b589f481e16",
+  "local_state_before_remote_admission": "LOCAL_VALIDATED_INDEXED_SOURCE_RECOVERED_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "pr": 40,
+    "pr_head": "24687596a4d3e501020f07e40aa72fc9d9c3c086",
+    "pr_ci": 46701024565,
+    "pr_ci_conclusion": "success",
+    "merge": "e2ccf444023ea9a818c80531201f56803aa79d63",
+    "reviewed_repository_tree": "fb24e43e0c14c303bf3250f84f31dd8ad94cb043",
+    "observed_main_tree": "fb24e43e0c14c303bf3250f84f31dd8ad94cb043",
+    "main_ci": 46701240519,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Three indexed historical tree contents exact, complete selected tree unchanged. Original archive containers and native installation unverified."
+  }
 }

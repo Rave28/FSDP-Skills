@@ -253,3 +253,8 @@
 
 - Verify receipt CI 46653079918. Recover five of nine indexed historical tree contents via exact hashes from available owner files and earlier reader text. All three Source Provenance tree contents matched, including complete five-file base and pinned backup/seed entry. Original ZIP identities and complete backup container not reverified. See W03D_SOURCE_RECOVERY.json.
 - Select unchanged validated Source Provenance ENHANCE candidate: preserve four resources and revise only entrypoint for historical authority and revision-bound claim invalidation. Recheck exact package/map, no unnecessary local test replay. One row IN_PROGRESS; retain reviewer and 3LM BLOCKED with 1/4 and 1/2 matched trees. No previous owner, schedule, protected study, installation or model-performance change.
+
+## W03D.2 verified indexed recovery closure
+
+- PR #40 admitted the unchanged five-file Source Provenance candidate at `e2ccf444023ea9a818c80531201f56803aa79d63`, exact reviewed/main tree `fb24e43e0c14c303bf3250f84f31dd8ad94cb043`; PR CI 46701024565 and main CI 46701240519 succeeded. Three historical indexed tree contents exact; original ZIPs and full backup container unverified. Record only that owner's closure.
+- Preserve two historical-source blockers, all catalog and Skill bytes and original schedule in this receipt-only change. 71 scoped reconciled admissions, 166 review-pending, two blocked, 16 special. W03D not complete; W03E not started. No native installation, protected replay or causal efficacy claim.
