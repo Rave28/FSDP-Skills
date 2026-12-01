@@ -344,6 +344,25 @@
     },
     {
       "files": {
+        "SKILL.md": "1e8cbbcfa2aa26e33c38fe829f382db2eb1bcd4118b4ec599682cda31e2fecfa",
+        "agents/openai.yaml": "c7c85ec0f9bced3d0f421baab3244a0964b91db516fa5eb4fa3d9061a8bf7a1a",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/coverage-snapshot.json": "e9044c29e3f950b66b8cfd4651b98a639ba9802d1e1bc4953bb99ff38f40d42a",
+        "references/revision-bound-coverage.md": "7068ddac34c652edca5ee090ba7ada1ebba3d4007c9504d351fc637c9f967f41",
+        "references/trigger-cases.md": "02bad00e3d0dc37fd6b108daaa7da8e96e3161c8fe4d260a9e8c977081ae3e1f",
+        "scripts/coverage_projection.py": "0641fcd7919029ac8b50ec066df51b939b2cd3799c8ec5e28b94210b905fb4e9",
+        "tests/test_coverage.py": "416aec31fe1965d30be5131b886a36791cdc74a3d33ffd3b7be5cbf7e865bdd7",
+        "tests/test_text_ranges.py": "3a0199362de78f359ac6915affe429fb05eec06ae1e79dca3837cd55aee26221"
+      },
+      "last_change_note": "Preserve historical source-coverage operations and add revision-bound multi-surface accounting and exact text-gap recovery; 49 local contract tests.",
+      "name": "source-coverage-cartographer",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/source-coverage-cartographer.json",
+      "status": "ADMITTED",
+      "version": "1.1"
+    },
+    {
+      "files": {
         "SKILL.md": "47200723eca08d4a22382c389598629b355807124e6bcf944b8615dda7634f29",
         "agents/openai.yaml": "d5d6c3881f0e93877e6d736b190308a2b7eaea18c122d9ba20a168bea7dcf842",
         "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",

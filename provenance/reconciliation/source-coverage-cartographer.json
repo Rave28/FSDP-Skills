@@ -1,0 +1,100 @@
+{
+  "added_from_base": [
+    "examples/coverage-snapshot.json",
+    "references/revision-bound-coverage.md",
+    "scripts/coverage_projection.py",
+    "tests/test_coverage.py",
+    "tests/test_text_ranges.py"
+  ],
+  "backup_and_cumulative_tree_match": true,
+  "base_files": {
+    "SKILL.md": "012ae8c1568b17c22d395febb03443b2420ad0022dd89f63fec1e0798a3bdcb2",
+    "agents/openai.yaml": "c7c85ec0f9bced3d0f421baab3244a0964b91db516fa5eb4fa3d9061a8bf7a1a",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/trigger-cases.md": "02bad00e3d0dc37fd6b108daaa7da8e96e3161c8fe4d260a9e8c977081ae3e1f"
+  },
+  "base_main": "0dcbc5b16562915f1b1733e16c13f8afaf0d6624",
+  "base_tree_sha256": "3c6069b0234e09f0054bbb5d0b6f9d39b03abb3f87cd4cc78112f1959d7ba080",
+  "changed_from_base": [
+    "SKILL.md"
+  ],
+  "historical_paths_preserved": true,
+  "historical_sources": [
+    {
+      "archive_sha256": "e91493acce7bcc638d7e50507af77fa8362a7bd93db32d335edf65e6d161337d",
+      "entry_sha256": "012ae8c1568b17c22d395febb03443b2420ad0022dd89f63fec1e0798a3bdcb2",
+      "files": {
+        "SKILL.md": "012ae8c1568b17c22d395febb03443b2420ad0022dd89f63fec1e0798a3bdcb2",
+        "agents/openai.yaml": "c532bd21d178c8a1c4b2c0c2a3f4e1ba14bf966d259a6cbfaa8295b78d3d0e99",
+        "references/trigger-cases.md": "02bad00e3d0dc37fd6b108daaa7da8e96e3161c8fe4d260a9e8c977081ae3e1f"
+      },
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "1ff26b4be02fbf64dde2b0e11008676ef5ec6b95417a1798552d21df53ff77a4"
+    },
+    {
+      "archive_sha256": "5234a0d6ab416714d3329cb70b8d42d688a732ea4a68f0e36976ff4671bf189a",
+      "entry_sha256": "012ae8c1568b17c22d395febb03443b2420ad0022dd89f63fec1e0798a3bdcb2",
+      "files": {
+        "SKILL.md": "012ae8c1568b17c22d395febb03443b2420ad0022dd89f63fec1e0798a3bdcb2",
+        "agents/openai.yaml": "c7c85ec0f9bced3d0f421baab3244a0964b91db516fa5eb4fa3d9061a8bf7a1a",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/trigger-cases.md": "02bad00e3d0dc37fd6b108daaa7da8e96e3161c8fe4d260a9e8c977081ae3e1f"
+      },
+      "status": "ALL_DECLARED_MEMBERS_READ",
+      "tree_sha256": "3c6069b0234e09f0054bbb5d0b6f9d39b03abb3f87cd4cc78112f1959d7ba080"
+    },
+    {
+      "archive_sha256": null,
+      "entry_sha256": "ca58810f0d11877d0fe7de1a3a2c3c14fa6d5e8c92c03e762a8bfbc04f227f44",
+      "files": {
+        "SKILL.md": "ca58810f0d11877d0fe7de1a3a2c3c14fa6d5e8c92c03e762a8bfbc04f227f44"
+      },
+      "status": "ENTRYPOINT_ONLY",
+      "tree_sha256": "71fd630ecce307a0a898d740179c6a8ce1d8a7cbd30fde00b99ef0dec7ad11da"
+    },
+    {
+      "archive_sha256": null,
+      "entry_sha256": "012ae8c1568b17c22d395febb03443b2420ad0022dd89f63fec1e0798a3bdcb2",
+      "files": {
+        "SKILL.md": "012ae8c1568b17c22d395febb03443b2420ad0022dd89f63fec1e0798a3bdcb2"
+      },
+      "status": "ENTRYPOINT_ONLY",
+      "tree_sha256": "cad5052d425bb9fa8d3f4aea4127c530fc8ccab0bf4c6f54113c099b2adce881"
+    }
+  ],
+  "limits": "Advisory finite declared-observation projection; does not retrieve, authenticate, or establish true corpus exhaustiveness, model benefit, or independent research evidence. No protected studies executed.",
+  "name": "source-coverage-cartographer",
+  "native_installation": "NOT_VERIFIED",
+  "observed_source_audit": {
+    "audit_sha256": "334ad01d6d1e740101533f149e6f1b262934610bcf0e042a26e004ad1e6219e0",
+    "distinct_entrypoint_digests": 2,
+    "entrypoints_read": 4,
+    "exact_standalone_packages_read": 2,
+    "indexed_candidates": 4
+  },
+  "package_sha256": "ec192a70103e8bdd62f0db22177a8a434e05d8cbc6bc43746c92f968d7fc5e7f",
+  "phase": "W02C.1",
+  "selected_file_map": {
+    "SKILL.md": "1e8cbbcfa2aa26e33c38fe829f382db2eb1bcd4118b4ec599682cda31e2fecfa",
+    "agents/openai.yaml": "c7c85ec0f9bced3d0f421baab3244a0964b91db516fa5eb4fa3d9061a8bf7a1a",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/coverage-snapshot.json": "e9044c29e3f950b66b8cfd4651b98a639ba9802d1e1bc4953bb99ff38f40d42a",
+    "references/revision-bound-coverage.md": "7068ddac34c652edca5ee090ba7ada1ebba3d4007c9504d351fc637c9f967f41",
+    "references/trigger-cases.md": "02bad00e3d0dc37fd6b108daaa7da8e96e3161c8fe4d260a9e8c977081ae3e1f",
+    "scripts/coverage_projection.py": "0641fcd7919029ac8b50ec066df51b939b2cd3799c8ec5e28b94210b905fb4e9",
+    "tests/test_coverage.py": "416aec31fe1965d30be5131b886a36791cdc74a3d33ffd3b7be5cbf7e865bdd7",
+    "tests/test_text_ranges.py": "3a0199362de78f359ac6915affe429fb05eec06ae1e79dca3837cd55aee26221"
+  },
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "tests": {
+    "baseline_executable_tests": 0,
+    "exhaustive_assignments": 64,
+    "exhaustive_interval_subsets": 64,
+    "green_passed": 49,
+    "range_red_log_sha256": "166a7e40cad91db554063360ef8ad4c6f9cfa1b37e116b43cf6b1abd124b67ea",
+    "selective_recovery_red_failures": 2,
+    "selective_red_log_sha256": "92591c8d73143ff0ae0f9cad344f98b8576ff8cb304b3026c276e735b678968d",
+    "test_log_sha256": "4792abb2cff472f3fcd12d1ab53230979a683bfaad7367d236bbf54682a54224"
+  },
+  "version": "1.1"
+}

@@ -25,6 +25,17 @@
       "main_ci_conclusion": "success",
       "merge": "316b1a3842327406a12247e60ed7da198c8dddb2",
       "pr": 5
+    },
+    "W02B.3-6": {
+      "main_ci": 46563466916,
+      "main_ci_conclusion": "success",
+      "main_ci_event": "push",
+      "main_tree": "db7c34ec09f318a58c503f22d66bfac8ecc53b6d",
+      "merge": "0dcbc5b16562915f1b1733e16c13f8afaf0d6624",
+      "pr": 6,
+      "pr_ci": 46563400751,
+      "pr_ci_conclusion": "success",
+      "pr_head": "80e8c20e05900b6812e3fd33edcc8ae733f2453b"
     }
   },
   "owners": [
@@ -84,5 +95,6 @@
     }
   ],
   "phase": "W02B",
-  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING"
+  "state": "RECONCILED_MERGED",
+  "state_at_local_validation": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING"
 }
