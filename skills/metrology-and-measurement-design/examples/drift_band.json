@@ -1,0 +1,93 @@
+{
+  "mode": "calibration-band",
+  "times": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "numerator_weights": [
+    "-1/2",
+    "1/2",
+    0,
+    "1/2",
+    "-1/2"
+  ],
+  "denominator_weights": [
+    "-1/2",
+    0,
+    1,
+    0,
+    "-1/2"
+  ],
+  "readings": [
+    14,
+    23,
+    30,
+    29,
+    26
+  ],
+  "curvature": "1/10",
+  "bounded_factors": [
+    {
+      "id": "error-0",
+      "loadings": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "radius": "1/10"
+    },
+    {
+      "id": "error-1",
+      "loadings": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "radius": "1/10"
+    },
+    {
+      "id": "error-2",
+      "loadings": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "radius": "1/10"
+    },
+    {
+      "id": "error-3",
+      "loadings": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "radius": "1/10"
+    },
+    {
+      "id": "error-4",
+      "loadings": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "radius": "1/10"
+    }
+  ],
+  "band": [
+    "23/40",
+    "5/8"
+  ]
+}

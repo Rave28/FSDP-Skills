@@ -1,0 +1,147 @@
+{
+  "expected_packet_sha256": "76596a86ea2c12fc479a1084df2f9346208f7f3a7468b098ff34fad56ab15c2b",
+  "model": {
+    "operator": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "operator_id": "two-depth-readings",
+    "packet_sha256": "76596a86ea2c12fc479a1084df2f9346208f7f3a7468b098ff34fad56ab15c2b",
+    "revision": "r1",
+    "row_ids": [
+      "o1",
+      "o2"
+    ],
+    "row_quantity": "depth",
+    "row_unit": "mm",
+    "target": [
+      -1,
+      1
+    ],
+    "target_id": "gap",
+    "target_unit": "mm"
+  },
+  "packet": {
+    "body": {
+      "calibration_set_sha256": "0934c4f9a06a284e786a60b7af6460788d78b3819fb726859334d5f1fd372b1b",
+      "cutoff": "2026-11-29T12:00:00+00:00",
+      "factors": [
+        {
+          "basis": "SHARED_DECLARED",
+          "id": "common-reference",
+          "loadings": [
+            "1",
+            "1"
+          ],
+          "source": "synthetic declared primitive common-reference"
+        },
+        {
+          "basis": "ROW_LOCAL_OUTER",
+          "id": "o1-mounting",
+          "loadings": [
+            "0",
+            "0"
+          ],
+          "source": "synthetic declared primitive o1-mounting"
+        },
+        {
+          "basis": "ROW_LOCAL_OUTER",
+          "id": "o1-reading",
+          "loadings": [
+            "1/10",
+            "0"
+          ],
+          "source": "synthetic declared primitive o1-reading"
+        },
+        {
+          "basis": "ROW_LOCAL_OUTER",
+          "id": "o2-mounting",
+          "loadings": [
+            "0",
+            "0"
+          ],
+          "source": "synthetic declared primitive o2-mounting"
+        },
+        {
+          "basis": "ROW_LOCAL_OUTER",
+          "id": "o2-reading",
+          "loadings": [
+            "0",
+            "1/10"
+          ],
+          "source": "synthetic declared primitive o2-reading"
+        }
+      ],
+      "policy_sha256": "9f71be19125e63d87b7accb39cca09ead4556ff4e11387ee1c7d0d327974ed48",
+      "receipt_sha256": "f86b264d75e42e9e586df930df4c17167acceb350db483a7dff62c3d20e3ad4a",
+      "record_set_sha256": "0b647e7c93a04d3d5c6f887dbe013bdc961b15149ad88a2666a70b302beaaa6f",
+      "rows": [
+        {
+          "calibration_id": "cal-A",
+          "calibration_sha256": "b63aa279398eef5a69e7619165f77a170bd1bff3371912b692695ecb737a0c27",
+          "configuration_id": "config-A",
+          "corrected_value": "10",
+          "event_id": "e1",
+          "evidence_kind": "SYNTHETIC",
+          "hard_radius": "11/10",
+          "observation_id": "o1",
+          "observed_at": "2026-11-29T10:00:00+00:00",
+          "quantity": "depth",
+          "record_sha256": "331272f7dbb19ef4b18ec1c8bd470b5dec567f852b48b918acb398bcd1fd699c",
+          "terms": {
+            "mounting": {
+              "factor_id": "o1-mounting",
+              "loading": "0"
+            },
+            "reading": {
+              "factor_id": "o1-reading",
+              "loading": "1/10"
+            },
+            "reference": {
+              "factor_id": "common-reference",
+              "loading": "1"
+            }
+          },
+          "unit": "mm"
+        },
+        {
+          "calibration_id": "cal-A",
+          "calibration_sha256": "b63aa279398eef5a69e7619165f77a170bd1bff3371912b692695ecb737a0c27",
+          "configuration_id": "config-A",
+          "corrected_value": "23/2",
+          "event_id": "e2",
+          "evidence_kind": "SYNTHETIC",
+          "hard_radius": "11/10",
+          "observation_id": "o2",
+          "observed_at": "2026-11-29T10:00:00+00:00",
+          "quantity": "depth",
+          "record_sha256": "5797e9f5f2d3f4327b27118b77607e6fc325f8315e7b4ac7150c9780884d468e",
+          "terms": {
+            "mounting": {
+              "factor_id": "o2-mounting",
+              "loading": "0"
+            },
+            "reading": {
+              "factor_id": "o2-reading",
+              "loading": "1/10"
+            },
+            "reference": {
+              "factor_id": "common-reference",
+              "loading": "1"
+            }
+          },
+          "unit": "mm"
+        }
+      ],
+      "schema": "joint-hard-field/v1",
+      "scope": "Declared additive normalized box; physical sharing and adequacy require independent evidence; no stochastic independence inferred."
+    },
+    "sha256": "76596a86ea2c12fc479a1084df2f9346208f7f3a7468b098ff34fad56ab15c2b"
+  }
+}

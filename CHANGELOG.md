@@ -297,3 +297,10 @@
 
 - PR #48 admitted six exact owner trees at `0c9daa8d7ce8a20e75ea516d41af97ddd8f4fe52`, reviewed/main tree `b26da34e8258d37dd17772c0e07b53d6e2f2cf20`; PR CI 46730968394 and main CI 46731217026 succeeded. Record 18 indexed maps (17 full declared-member and one entrypoint-only), 181 occurrences, 25 origins/23 matching original containers, 81 files, six packages and 228 distinct local methods. Clarify entrypoint-only coverage; preserve original evidence and unresolved source identity.
 - Receipt-only update preserves every Skill, catalog, schedule, scope register and workflow byte. 86 active reconciled, 105 pending, 16 special, 48 excluded; 17/48 active batches complete. W06D1.1 next, not started; excluded WTD unchanged. No native installation or measured model efficacy.
+
+## W06D1 joint measurement bridge — DRAFT candidate
+
+- Three current-source enhancements, 145 local deterministic methods passed; three exact packages. Preserve 58 mounted files; add 12 resources and update three entrypoints. Eight historical maps remain uninspected because original archive raw-byte materialization is unavailable. Candidate catalog is branch-only; do not merge, close workfront rows or claim installation or field validation before cumulative source reconciliation.
+
+## W06D1 historical reconciliation
+- Exact uploaded vault verified. All eight indexed maps/146 occurrences reviewed; seven complete maps, one entrypoint-only. Nine of 13 original containers matched; four parent identities and full backup/seed containers remain unresolved. Preserve all 70 selected Skill files and prior local result. Source hold lifted for scoped admission; actual PR/main CI and separate workfront closure still required.

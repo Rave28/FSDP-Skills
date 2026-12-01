@@ -1,0 +1,120 @@
+{
+  "base_main": "90f0bde0eba7dbec3c21633c08fb053d863e10c1",
+  "base_tree": "e62d11f8ad6e9e0a3e53a989397e263e319f9c8b",
+  "baseline_test_methods": 14,
+  "decision": "ENHANCE_CANDIDATE",
+  "functional_delta": "Preserve covariance-based inverse operators and add record-conditioned exact hard-target intervals and witnesses with consistency, identifiability and bounded search distinctions.",
+  "limits": [
+    "Full original backup and seed containers unavailable; their per-owner entrypoint pins match exact recovered indexed entrypoints and earlier observed source.",
+    "Four historical parent archive identities not recovered; exact indexed member bytes verified, including one entrypoint-only map.",
+    "No historical code executed, no field or model validation, no installation claim.",
+    "Prior local full checkout unavailable; use exact-tree repository CI. Prior 145 local tests retained; no rerun of unchanged owner code."
+  ],
+  "local_test_methods": 24,
+  "mounted_source_files": {
+    "SKILL.md": "74ea4fd091016a0bbc06f312b90a76cf93b7d010e3ba1e80d0f3705bf370733e",
+    "agents/openai.yaml": "6f965304cb5cce9b52d0eeb041fe377ea9c37e0542e6964e010805f0c48597eb",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/aliased.json": "fcadd745e287b6307985b50f908f4d1bb2cfdab630bd9c2ae9c23ca155c605d3",
+    "examples/deconvolution.json": "2d1f2949d80e586ee56894e96d55dcfe09adad50d215de0178ccf4c52fbaa62e",
+    "examples/fir.json": "a048e476417832a279a27440b2a9da3a0f59a454f7988763312c101a3ef1d627",
+    "references/operator-contract.md": "bb75e057b575c6b284b0b88a44905b5bb2c6bda2278eb0035a8b6c353d4c3381",
+    "scripts/common.py": "bdd5f214a8aaaac8a8a5caf15f8d259771eefcc24b0f4595918293adbacbf536",
+    "scripts/signal_design.py": "b043bc2fd838c4457be4f88d13639b48dc3c26069a9c60d61cbe665346f6b64b",
+    "tests/test_signal.py": "164acc9a33a5e506b444d1fbf5656dd93e2c763e9cd85d07e202ff376b5b6990"
+  },
+  "name": "signal-inverse-operator-design",
+  "package_sha256": "7b27934ad5869a25aa2b12a430baaf85e85a1bab3622433360f2e6d6f6e99f04",
+  "rollback": "Candidate remains on a scoped draft branch; leave main and original mount unchanged. Reconcile historical sources before any admission or closure.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "f8cb31f9d190dc22c8ab6a89c09fe7cf717cb3f8297938e651831603694900c3",
+    "agents/openai.yaml": "6f965304cb5cce9b52d0eeb041fe377ea9c37e0542e6964e010805f0c48597eb",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/aliased.json": "fcadd745e287b6307985b50f908f4d1bb2cfdab630bd9c2ae9c23ca155c605d3",
+    "examples/deconvolution.json": "2d1f2949d80e586ee56894e96d55dcfe09adad50d215de0178ccf4c52fbaa62e",
+    "examples/fir.json": "a048e476417832a279a27440b2a9da3a0f59a454f7988763312c101a3ef1d627",
+    "examples/hard-target-packet.json": "aa13ba7af890cdcd7b0d8c1b0dcd2d51d143a92e5729431a7b6ae6e58f21b37b",
+    "references/hard-target-range.md": "5e1033a751cce41ba1cfe4079dc77365f77467e2b516ae0d7aff08f05ac00729",
+    "references/operator-contract.md": "bb75e057b575c6b284b0b88a44905b5bb2c6bda2278eb0035a8b6c353d4c3381",
+    "scripts/common.py": "bdd5f214a8aaaac8a8a5caf15f8d259771eefcc24b0f4595918293adbacbf536",
+    "scripts/hard_target.py": "29625d84d32bc0765013d6a9dfc9621fd01c8a276a9c6ba8a93018869e941f2b",
+    "scripts/signal_design.py": "b043bc2fd838c4457be4f88d13639b48dc3c26069a9c60d61cbe665346f6b64b",
+    "tests/test_hard_target.py": "9d8949030411647f54c1992de5765cb1f40fbfaf6ac3344944d77443d1724ebd",
+    "tests/test_signal.py": "164acc9a33a5e506b444d1fbf5656dd93e2c763e9cd85d07e202ff376b5b6990"
+  },
+  "source_binding": {
+    "backup_and_seed_entry_pins_matched": true,
+    "historical_disposition": "INDEXED_MEMBERS_VERIFIED_FUNCTIONAL_OPERATIONS_RETAINED",
+    "historical_maps_indexed": 1,
+    "historical_maps_inspected": 1,
+    "mount_entry_sha256": "74ea4fd091016a0bbc06f312b90a76cf93b7d010e3ba1e80d0f3705bf370733e",
+    "original_containers": [
+      {
+        "access": "DIRECT_UPLOAD_BYTES_VERIFIED",
+        "container_identity_verified": true,
+        "name": "SKILL_DEVELOPMENT_SOURCE_VAULT_20261201.zip",
+        "sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+      },
+      {
+        "access": "METADATA_LOCATED_RAW_MATERIALIZATION_NOT_AUTHORIZED",
+        "container_identity_verified": false,
+        "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+        "sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+      },
+      {
+        "access": "METADATA_LOCATED_RAW_MATERIALIZATION_NOT_AUTHORIZED",
+        "container_identity_verified": false,
+        "name": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+        "sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b"
+      }
+    ],
+    "reader_observed_hashes_matching_mount": {
+      "SKILL.md:body": "79c93ac9ac1332dd3b8bdc3e6c27aed4f0140946d225782df010b4d02ac0ba9e",
+      "references/operator-contract.md": "bb75e057b575c6b284b0b88a44905b5bb2c6bda2278eb0035a8b6c353d4c3381",
+      "scripts/signal_design.py": "b043bc2fd838c4457be4f88d13639b48dc3c26069a9c60d61cbe665346f6b64b"
+    },
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "historical_trees": [
+      {
+        "tree_sha256": "990c8ac99de5b2816fd2935b581fb7972dff33c736bd251011937d93f41ffddb",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ",
+        "entry_sha256": "74ea4fd091016a0bbc06f312b90a76cf93b7d010e3ba1e80d0f3705bf370733e",
+        "file_count": 9,
+        "changed_paths": [
+          "SKILL.md",
+          "agents/openai.yaml"
+        ],
+        "all_declared_bytes_verified": true,
+        "disposition": "All original body operations retained; only entrypoint heading/frontmatter and metadata/icon differ; executable and reference bytes exact.",
+        "file_sha256": {
+          "SKILL.md": "74ea4fd091016a0bbc06f312b90a76cf93b7d010e3ba1e80d0f3705bf370733e",
+          "agents/openai.yaml": "8e7d086d4aa99057dce811a864254e481fd2cb740d0d26a776abc643671a2374",
+          "examples/aliased.json": "fcadd745e287b6307985b50f908f4d1bb2cfdab630bd9c2ae9c23ca155c605d3",
+          "examples/deconvolution.json": "2d1f2949d80e586ee56894e96d55dcfe09adad50d215de0178ccf4c52fbaa62e",
+          "examples/fir.json": "a048e476417832a279a27440b2a9da3a0f59a454f7988763312c101a3ef1d627",
+          "references/operator-contract.md": "bb75e057b575c6b284b0b88a44905b5bb2c6bda2278eb0035a8b6c353d4c3381",
+          "scripts/common.py": "bdd5f214a8aaaac8a8a5caf15f8d259771eefcc24b0f4595918293adbacbf536",
+          "scripts/signal_design.py": "b043bc2fd838c4457be4f88d13639b48dc3c26069a9c60d61cbe665346f6b64b",
+          "tests/test_signal.py": "164acc9a33a5e506b444d1fbf5656dd93e2c763e9cd85d07e202ff376b5b6990"
+        }
+      }
+    ],
+    "origins": [
+      {
+        "tree_sha256": "990c8ac99de5b2816fd2935b581fb7972dff33c736bd251011937d93f41ffddb",
+        "archive_sha256": "3fb887ae494a9dc89fd3e2b84f6190a96bd7264073643be9731631e4089c89a1",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "status": "ORIGINAL_CONTAINER_IDENTITY_MATCHED",
+        "locator": "New folder (3).zip!/skill (308).zip!/signal-inverse-operator-design/"
+      }
+    ],
+    "current_mount_matches_candidate": true,
+    "current_mount_differences": {}
+  },
+  "stage": "W06D1.2",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "version": "1.1-local",
+  "admission_scope": "All available indexed owner files inspected; seven complete declared-member maps and one entrypoint-only across batch; parent container gaps explicit. Current selected code unchanged."
+}

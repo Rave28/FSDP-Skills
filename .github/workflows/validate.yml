@@ -157,3 +157,10 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/procedural-case-navigation/tests -v
           python3 -B -m unittest discover -s skills/commitment-aware-logistics/tests -v
+      - name: W06D1 joint field metrology candidate regressions
+        run: python3 -B -m unittest discover -s skills/metrology-and-measurement-design/scripts -p 'test_*.py' -v
+      - name: W06D1 inverse and field claim candidate regressions
+        run: |
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/signal-inverse-operator-design/tests -v
+          python3 -B -m unittest discover -s skills/simulation-to-field-admission/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s tests/w06d1 -v

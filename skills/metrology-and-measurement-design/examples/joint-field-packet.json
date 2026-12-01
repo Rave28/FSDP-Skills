@@ -1,0 +1,185 @@
+{
+  "calibrations": [
+    {
+      "available_at": "2026-11-29T08:30:00Z",
+      "binding": {
+        "configuration_signature": "sig-1",
+        "datum_id": "base-mark",
+        "instrument_serial": "serial-A"
+      },
+      "established_at": "2026-11-29T08:00:00Z",
+      "evidence_kind": "SYNTHETIC",
+      "hard_errors": {
+        "mounting": "0",
+        "reading": "1/10",
+        "reference": "1"
+      },
+      "id": "cal-A",
+      "offset": "-1",
+      "quantity": "depth",
+      "raw_range": [
+        0,
+        100
+      ],
+      "scale": "1",
+      "source": "fixture/cal-A",
+      "status": "ADMITTED",
+      "unit": "mm",
+      "valid_from": "2026-11-29T09:00:00Z",
+      "valid_until": "2026-11-29T11:00:00Z"
+    }
+  ],
+  "cutoff": "2026-11-29T12:00:00+00:00",
+  "factors": {
+    "common-reference": {
+      "basis": "SHARED_DECLARED",
+      "source": "synthetic declared primitive common-reference"
+    },
+    "o1-mounting": {
+      "basis": "ROW_LOCAL_OUTER",
+      "source": "synthetic declared primitive o1-mounting"
+    },
+    "o1-reading": {
+      "basis": "ROW_LOCAL_OUTER",
+      "source": "synthetic declared primitive o1-reading"
+    },
+    "o2-mounting": {
+      "basis": "ROW_LOCAL_OUTER",
+      "source": "synthetic declared primitive o2-mounting"
+    },
+    "o2-reading": {
+      "basis": "ROW_LOCAL_OUTER",
+      "source": "synthetic declared primitive o2-reading"
+    }
+  },
+  "mappings": [
+    {
+      "calibration_sha256": "b63aa279398eef5a69e7619165f77a170bd1bff3371912b692695ecb737a0c27",
+      "observation_id": "o1",
+      "record_sha256": "331272f7dbb19ef4b18ec1c8bd470b5dec567f852b48b918acb398bcd1fd699c",
+      "terms": {
+        "mounting": {
+          "factor_id": "o1-mounting",
+          "sign": 1
+        },
+        "reading": {
+          "factor_id": "o1-reading",
+          "sign": 1
+        },
+        "reference": {
+          "factor_id": "common-reference",
+          "sign": 1
+        }
+      }
+    },
+    {
+      "calibration_sha256": "b63aa279398eef5a69e7619165f77a170bd1bff3371912b692695ecb737a0c27",
+      "observation_id": "o2",
+      "record_sha256": "5797e9f5f2d3f4327b27118b77607e6fc325f8315e7b4ac7150c9780884d468e",
+      "terms": {
+        "mounting": {
+          "factor_id": "o2-mounting",
+          "sign": 1
+        },
+        "reading": {
+          "factor_id": "o2-reading",
+          "sign": 1
+        },
+        "reference": {
+          "factor_id": "common-reference",
+          "sign": 1
+        }
+      }
+    }
+  ],
+  "policy": {
+    "configurations": [
+      {
+        "binding": {
+          "configuration_signature": "sig-1",
+          "datum_id": "base-mark",
+          "instrument_serial": "serial-A"
+        },
+        "id": "config-A",
+        "max_setup_age_seconds": 7200,
+        "quantity": "depth",
+        "required_error_terms": [
+          "reference",
+          "reading",
+          "mounting"
+        ],
+        "unit": "mm"
+      }
+    ],
+    "policy_id": "depth",
+    "revision": "p1"
+  },
+  "records": [
+    {
+      "available_at": "2026-11-29T10:02:00Z",
+      "binding": {
+        "configuration_signature": "sig-1",
+        "datum_id": "base-mark",
+        "instrument_serial": "serial-A"
+      },
+      "calibration_id": "cal-A",
+      "configuration_id": "config-A",
+      "event_id": "e1",
+      "evidence_kind": "SYNTHETIC",
+      "observation_id": "o1",
+      "observed_at": "2026-11-29T10:00:00+00:00",
+      "quantity": "depth",
+      "reading": 11,
+      "result_at": "2026-11-29T10:01:00Z",
+      "setup_check": {
+        "available_at": "2026-11-29T09:01:00Z",
+        "binding": {
+          "configuration_signature": "sig-1",
+          "datum_id": "base-mark",
+          "instrument_serial": "serial-A"
+        },
+        "checked_at": "2026-11-29T09:00:00Z",
+        "evidence_kind": "SYNTHETIC",
+        "source": "fixture/check-A",
+        "status": "PASS"
+      },
+      "source": "fixture/o1",
+      "unit": "mm"
+    },
+    {
+      "available_at": "2026-11-29T10:02:00Z",
+      "binding": {
+        "configuration_signature": "sig-1",
+        "datum_id": "base-mark",
+        "instrument_serial": "serial-A"
+      },
+      "calibration_id": "cal-A",
+      "configuration_id": "config-A",
+      "event_id": "e2",
+      "evidence_kind": "SYNTHETIC",
+      "observation_id": "o2",
+      "observed_at": "2026-11-29T10:00:00+00:00",
+      "quantity": "depth",
+      "reading": "25/2",
+      "result_at": "2026-11-29T10:01:00Z",
+      "setup_check": {
+        "available_at": "2026-11-29T09:01:00Z",
+        "binding": {
+          "configuration_signature": "sig-1",
+          "datum_id": "base-mark",
+          "instrument_serial": "serial-A"
+        },
+        "checked_at": "2026-11-29T09:00:00Z",
+        "evidence_kind": "SYNTHETIC",
+        "source": "fixture/check-A",
+        "status": "PASS"
+      },
+      "source": "fixture/o2",
+      "unit": "mm"
+    }
+  ],
+  "selected_ids": [
+    "o1",
+    "o2"
+  ]
+}

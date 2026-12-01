@@ -1,0 +1,1 @@
+{"mode":"deconvolution","kernel":[1,1],"source_length":2,"sample_indices":[0,1,2],"target":[1,-1],"covariance":[[1,"1/2",0],["1/2",2,"1/2"],[0,"1/2",1]],"readings":[2,5,3]}

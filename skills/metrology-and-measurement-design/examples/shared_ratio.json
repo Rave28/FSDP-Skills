@@ -1,0 +1,50 @@
+{
+  "mode": "ratio",
+  "factors": [
+    {
+      "id": "error-0",
+      "lower": "-1/10",
+      "upper": "1/10"
+    },
+    {
+      "id": "error-1",
+      "lower": "-1/10",
+      "upper": "1/10"
+    },
+    {
+      "id": "error-2",
+      "lower": "-1/10",
+      "upper": "1/10"
+    },
+    {
+      "id": "error-3",
+      "lower": "-1/10",
+      "upper": "1/10"
+    },
+    {
+      "id": "error-4",
+      "lower": "-1/10",
+      "upper": "1/10"
+    }
+  ],
+  "numerator": {
+    "constant": 6,
+    "coefficients": [
+      "-1/2",
+      "1/2",
+      0,
+      "1/2",
+      "-1/2"
+    ]
+  },
+  "denominator": {
+    "constant": 10,
+    "coefficients": [
+      "-1/2",
+      0,
+      1,
+      0,
+      "-1/2"
+    ]
+  }
+}
