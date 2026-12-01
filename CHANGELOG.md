@@ -144,3 +144,8 @@
 - Admit five seed-only mathematical foundation owners after reading 12 indexed historical trees and their 24 origin records. Four exact mounted/cumulative v1.0 trees retained; restore Functional-Analytic Operator Reasoning v1.3 with the four W039 common-reference resources and cumulative entrypoint. Preserve all 31 selected files, existing mathematical contracts and current UI metadata. Seed archive itself unavailable locally; selected entry digests match WORKFRONT. No native install.
 - Add 11 exact constructive/bounded regression methods, retain 10 restored two-target reference tests, and record analytic proofs/counterexamples plus the restricted-accessible-subspace consequence in docs/W06A_PROOF_NOTES.md. Local checks: 21 passed; exact package closure and five entrypoint validations passed. No finite verification presented as an infinite proof; no independent model trials or protected study replay.
 - New workfront rows remain IN_PROGRESS until exact reviewed PR and main CI observed. No schedule/denominator changes.
+
+## W06A closure — mathematical foundations
+
+- PR #22: exact source-bound five-owner admission, four KEEP and one RESTORE; PR CI 46583713432 and main CI 46583814691 succeeded at `3b686f315104fca1d405f207b99c61395250f1f5` with exact tree `07b6b7e1a7567ed4380641e6463cc7cde4aa5ae9`.
+- Close all five W06A rows; 36 reconciled, 203 pending, 16 special, denominator 255 unchanged. Preserve prior owner trees. Record source limits, 21 local checks, analytic proof notes and the next W02D.1 run card; no new installation or efficacy claim.
