@@ -1,0 +1,109 @@
+{
+  "base_main": "c07c701f05c57b2b395fffebccfb3545a820807b",
+  "base_tree": "9975f5cea99e90334bc7ca20faf3b05c421c6202",
+  "decision": "KEEP_NEWER",
+  "functional_delta": "Retain exact current 20-file v1.2 tree: asynchronous read response and selective atomic commit guard; older v1.0/v1.1 capabilities retained, superseded icons not restored.",
+  "limits": [
+    "Exact Data Quality backup entry remains unavailable; complete original backup and seed containers not rebound. Four Documentation origin records lack parent-container identities. Exact indexed member trees are independently sufficient for the selected candidates.",
+    "Actual Data Quality mount now has 13 files matching candidate except icon.svg; reader remains v1.1. Treat the newer local candidate, reader and mount as separate source surfaces; no installation inferred.",
+    "Local suites test declared synthetic contracts, not actual UI behavior, backend atomicity, distributed exactly-once delivery, or model performance. No live effects, protected replay, or native installation.",
+    "Container DNS cannot resolve github.com; full repository checkout and full repository regressions locally unavailable. Exact candidate tree checked using actual GitHub CI before closure."
+  ],
+  "local_test_methods": 11,
+  "name": "human-factors-and-usability-engineering",
+  "package_sha256": "6689cfbe9ef799628c70b44afe88183a79016263798eafbf0020dd409ce16b1e",
+  "rollback": "Revert the scoped owner admission and dependent receipt updates through reviewed branch/PR; preserve original sources and do not alter installed copies.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "c8012bc028e441a34037a3dcb23d6ea62452eb15dd9c3b019b112a66bbebb203",
+    "agents/openai.yaml": "2f691b9c4c7467591f91515059fa677faab09d3ee00c96574b3428c6b1edfa79",
+    "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+    "examples/color-only.json": "b8a9c101c1b9c1e89194c0354672bcd88674a072f8c6a17c7310185c98b90e72",
+    "examples/missing-token.json": "d915d69368a0bc683e6c648f64606320f8d5aafcdf890d228f13fa82e08c1268",
+    "examples/required-benign-commit.json": "efe5568ddb62b0bb66afab7292d48f610756a69523ccc96a799fffcac50ce6cd",
+    "examples/selective-commit.json": "063a5ff9f70c494db3aab88c6f787e8973627f6c3719080ecf50dcfd18c5d505",
+    "examples/triangle.json": "3a2d1bd603b0a450e2bed455c01e757b2985c4b18ce810f7af48124ed03ed2ed",
+    "examples/undo.json": "d92727ae64131ddf9a20c8f60c0b56edc360ba102cb0e11afd6e3d20948b21b2",
+    "references/asynchronous-read-feedback.md": "4fbd839cdd365709903d5e5b98c94ee8cc9cdac241983e61b03001b44faa1216",
+    "references/evaluation-design.md": "60a90634c24718f8f5756fc35dac2a3cb503d8912fd6566b50a964f9fa46c0c9",
+    "references/helper-contract.md": "129dd45945249d39a9635911779119991af2aefe8f9bcfa8a7ef816385de547b",
+    "references/interaction-information.md": "4e81306624e4bb40daff7834e020de5d1ea5bcf4f47d762732ea8c61dfa0e333",
+    "references/selective-commit-guards.md": "48340f943b0461fd54ad4deefb6357c284e13e6592521af24adfd6b7cb41b413",
+    "references/sources.md": "80eac95f1adf27d214c45811aa95dd93c03fa0944b617f1d59435ed21f156d8d",
+    "references/timing-and-recovery.md": "c6826c21df01fa2939262af1fc34bebf73c1067a753396b326d0639fd722fd15",
+    "scripts/commit_guard.py": "b29117c70361bfe3b2c72ec6d72a1f8cb4d7ff304ac97090732fbbf547b9a119",
+    "scripts/interaction.py": "a82dcdb9d2f1df49e72141a21c48fb212cc3b8b8bc708ca32fd648fff98940bc",
+    "scripts/practical_exact.py": "1477a5836e30c772977bcf9c7da14926da3416b58e2ff2858d0a466d643f0084",
+    "tests/test_commit_guard.py": "f1447096ca626302e3b6928dc7ae06ef1411f5ad449945ab4779af87091028c0"
+  },
+  "selected_git_tree": "f68c55a847e2e752eecb92e92e90e1ce5b814d91",
+  "source_binding": {
+    "backup_entry_sha256": "7796d4bdea932c2cc954ce36dff1e6df89464bec119fcad12ca35d57e48b8224",
+    "backup_entrypoint": "skills/human-factors-and-usability-engineering/SKILL.md",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": "c8012bc028e441a34037a3dcb23d6ea62452eb15dd9c3b019b112a66bbebb203",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "7cbea9cea8a63e380e040e0bd617c46e316b425bff6b3d3e7ca745b65a3e5d89",
+    "reader_body_matches_mount": true,
+    "reader_matching_historical_tree": "8a7e2d0322aa8380145a24c195ad07f430b4394b3605eb4d631ca082c5f9452b",
+    "mounted_source_files": {
+      "SKILL.md": "c8012bc028e441a34037a3dcb23d6ea62452eb15dd9c3b019b112a66bbebb203",
+      "agents/openai.yaml": "2f691b9c4c7467591f91515059fa677faab09d3ee00c96574b3428c6b1edfa79",
+      "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+      "examples/color-only.json": "b8a9c101c1b9c1e89194c0354672bcd88674a072f8c6a17c7310185c98b90e72",
+      "examples/missing-token.json": "d915d69368a0bc683e6c648f64606320f8d5aafcdf890d228f13fa82e08c1268",
+      "examples/required-benign-commit.json": "efe5568ddb62b0bb66afab7292d48f610756a69523ccc96a799fffcac50ce6cd",
+      "examples/selective-commit.json": "063a5ff9f70c494db3aab88c6f787e8973627f6c3719080ecf50dcfd18c5d505",
+      "examples/triangle.json": "3a2d1bd603b0a450e2bed455c01e757b2985c4b18ce810f7af48124ed03ed2ed",
+      "examples/undo.json": "d92727ae64131ddf9a20c8f60c0b56edc360ba102cb0e11afd6e3d20948b21b2",
+      "references/asynchronous-read-feedback.md": "4fbd839cdd365709903d5e5b98c94ee8cc9cdac241983e61b03001b44faa1216",
+      "references/evaluation-design.md": "60a90634c24718f8f5756fc35dac2a3cb503d8912fd6566b50a964f9fa46c0c9",
+      "references/helper-contract.md": "129dd45945249d39a9635911779119991af2aefe8f9bcfa8a7ef816385de547b",
+      "references/interaction-information.md": "4e81306624e4bb40daff7834e020de5d1ea5bcf4f47d762732ea8c61dfa0e333",
+      "references/selective-commit-guards.md": "48340f943b0461fd54ad4deefb6357c284e13e6592521af24adfd6b7cb41b413",
+      "references/sources.md": "80eac95f1adf27d214c45811aa95dd93c03fa0944b617f1d59435ed21f156d8d",
+      "references/timing-and-recovery.md": "c6826c21df01fa2939262af1fc34bebf73c1067a753396b326d0639fd722fd15",
+      "scripts/commit_guard.py": "b29117c70361bfe3b2c72ec6d72a1f8cb4d7ff304ac97090732fbbf547b9a119",
+      "scripts/interaction.py": "a82dcdb9d2f1df49e72141a21c48fb212cc3b8b8bc708ca32fd648fff98940bc",
+      "scripts/practical_exact.py": "1477a5836e30c772977bcf9c7da14926da3416b58e2ff2858d0a466d643f0084",
+      "tests/test_commit_guard.py": "f1447096ca626302e3b6928dc7ae06ef1411f5ad449945ab4779af87091028c0"
+    },
+    "original_owner_container_sha256": [
+      "82c52818a8cf189238cc5f5110e47f9b633ce1b19bc83c13062f0093df1f9a5d",
+      "e5a79413590750d05d555c5e99b03888f6187ffa5b5435829919740b05c0d166",
+      "abfadba88fb039923e926d4b134425aecc0de8b4daf9842f25a6d9695db5fd5a"
+    ],
+    "historical_maps_inspected": 3,
+    "historical_maps_indexed": 3,
+    "historical_file_occurrences": 51,
+    "historical_trees": [
+      {
+        "tree_sha256": "12b39ed734c5eccbe7f9211c2fc4dcd636f462d1ab37b41d09c1cf03c868dbe3",
+        "entry_sha256": "3fe23e2a2436588786027469ad1b3c9a8c234ab7321c3390fbafb7137cab3951",
+        "file_count": 12,
+        "archive_sha256": "abfadba88fb039923e926d4b134425aecc0de8b4daf9842f25a6d9695db5fd5a"
+      },
+      {
+        "tree_sha256": "3dd2dc4f50329eeafd72be58d816cea6788aa26e44168c3e51da68e347789998",
+        "entry_sha256": "7796d4bdea932c2cc954ce36dff1e6df89464bec119fcad12ca35d57e48b8224",
+        "file_count": 19,
+        "archive_sha256": "e5a79413590750d05d555c5e99b03888f6187ffa5b5435829919740b05c0d166"
+      },
+      {
+        "tree_sha256": "8a7e2d0322aa8380145a24c195ad07f430b4394b3605eb4d631ca082c5f9452b",
+        "entry_sha256": "c8012bc028e441a34037a3dcb23d6ea62452eb15dd9c3b019b112a66bbebb203",
+        "file_count": 20,
+        "archive_sha256": "82c52818a8cf189238cc5f5110e47f9b633ce1b19bc83c13062f0093df1f9a5d"
+      }
+    ],
+    "handoff_locator": "FSDP-RM1-W04B-20261202:L1/W04E/SOURCE_BINDINGS.json:human-factors-and-usability-engineering",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "disposition": "EXACT_CURRENT_READER_MOUNT_AND_SEED; OLDER_BACKUP_INDEXED"
+  },
+  "stage": "W04E.2",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "validation": "Owner tests passed; exact package and selected Git tree verified; shared synthetic suite tests declared composition separately.",
+  "version": "1.2"
+}

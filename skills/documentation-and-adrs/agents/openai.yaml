@@ -1,0 +1,14 @@
+interface:
+  display_name: Documentation And ADRS
+  short_description: Records decisions and documentation. Use when making architectural
+    decisions, changing public APIs, shipping features, or when you need to record
+    context that future engineers a...
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

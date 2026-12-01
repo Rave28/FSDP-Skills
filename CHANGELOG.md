@@ -329,3 +329,8 @@
 
 - PR #54 admitted five exact owner trees at `81d3005a22dc98c22078b6d1570efd96b261d8d5`, reviewed/main tree `cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73`; PR CI 46755355652 and main CI 46759718337 succeeded. Five nested backup entrypoint pins and reader body matches; 24 mounted files, 30 selected files, five exact packages, one shared 18-method synthetic suite. No standalone historical maps indexed; preserve full parent-container limitations. No claim of production defect or model efficacy.
 - Receipt-only closure preserves all Skill, catalog, scope, schedule, workflow and local evidence bytes. 98 active reconciled, 93 ordinary pending, 16 special, 48 excluded; 20/48 active batches complete. W02H protected hold unchanged; W04E.1 next, not started.
+
+## Reconciliation W04E (2026-12-02)
+
+- Admit four locally reconciled owners in one coupled revision/evidence composition: Revision-bound enrichment: separate entity, revision and evidence-specific joins, retain protected population and receipt multiplicity; existing executable helpers unchanged. Retain exact current 20-file v1.2 tree: asynchronous read response and selective atomic commit guard; older v1.0/v1.1 capabilities retained, superseded icons not restored. Select exact seed-pinned historical v1.2-local over older current mount/reader v1.1; retain the three newer attempt-recovery resources and all ten prior non-entrypoint files. Select exact historical/reader v1.1 over older nested converted mount; retain revision-bound decision and rollback reference; no fabricated implementation or authority.
+- Local 130/130 distinct methods, four exact packages; scoped source gaps retained. Admission pending actual CI; no installation, external effect or model uplift.

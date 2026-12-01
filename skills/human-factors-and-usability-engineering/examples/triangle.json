@@ -1,0 +1,1 @@
+{"mode":"cue-design","contexts":[{"id":"A","views":{"visual":["same"],"speech":["same"]},"goals":{"copy":["save","export"]}},{"id":"B","views":{"visual":["same"],"speech":["same"]},"goals":{"copy":["export","duplicate"]}},{"id":"C","views":{"visual":["same"],"speech":["same"]},"goals":{"copy":["save","duplicate"]}}]}

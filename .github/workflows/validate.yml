@@ -172,3 +172,9 @@ jobs:
           python3 -B -m unittest discover -s skills/scientific-evidence-synthesis/tests -v
       - name: W04B stateful regression and exact trace-reduction contracts
         run: python3 -B -m unittest discover -s skills/debugging-and-error-recovery/tests -v
+      - name: W04E revision-bound data, interaction and recovery regressions
+        run: |
+          python3 -B -m unittest discover -s skills/data-quality-and-integration/tests -v
+          python3 -B -m unittest discover -s skills/human-factors-and-usability-engineering/tests -v
+          python3 -B -m unittest discover -s skills/recurring-workflow-design/tests -v
+          python3 -B -m unittest discover -s tests/w04e -v

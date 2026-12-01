@@ -1,0 +1,46 @@
+{
+  "events": [
+    {
+      "key": "weekly-report:2026-11-27",
+      "revision": "r1",
+      "event": "prepare",
+      "payload": "demo-digest-01"
+    },
+    {
+      "key": "weekly-report:2026-11-27",
+      "revision": "r1",
+      "event": "attempt"
+    },
+    {
+      "key": "weekly-report:2026-11-27",
+      "revision": "r1",
+      "event": "timeout"
+    },
+    {
+      "key": "weekly-report:2026-11-27",
+      "revision": "r1",
+      "event": "attempt"
+    },
+    {
+      "key": "weekly-report:2026-11-27",
+      "revision": "r1",
+      "event": "observed_absent",
+      "quiescent": true
+    },
+    {
+      "key": "weekly-report:2026-11-27",
+      "revision": "r1",
+      "event": "attempt"
+    },
+    {
+      "key": "weekly-report:2026-11-27",
+      "revision": "r1",
+      "event": "observed_applied"
+    },
+    {
+      "key": "weekly-report:2026-11-27",
+      "revision": "r1",
+      "event": "attempt"
+    }
+  ]
+}

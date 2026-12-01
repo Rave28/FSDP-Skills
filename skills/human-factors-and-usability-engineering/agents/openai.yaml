@@ -1,0 +1,12 @@
+interface:
+  display_name: Human Factors & Usability Engineering
+  short_description: Design understandable, accessible, correctable interactions
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

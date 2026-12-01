@@ -1,0 +1,19 @@
+# W04E: revision-bound data, interaction, effect and decision composition
+
+## Source-bound decisions
+
+The four owner trees are admitted as a coupled, reviewable subset of rank 22. Data Quality v1.2-local is ENHANCE; the other three are KEEP_NEWER, not newly invented methods. All 52 selected files match the locally inspected and packaged trees, and each owner Git tree was reconstructed exactly through the GitHub interface. Nine indexed historical trees (103 file occurrences) were rechecked against their exact carried member bytes; 16 of 20 original owner-container records were rebound. The Data Quality historical backup entry and four Documentation parent-origin records remain unresolved. Current mount/reader divergence is recorded rather than treated as installation evidence.
+
+## Worked ADR: revision-specific service-record acceptance (synthetic)
+
+Decision ID W04E-SYNTH-01; proposed only for the fictional model in tests/w04e/test_revision_composition.py, not an actual service policy. Bind the authoritative stream, record ID, record revision, source cutoff and independently admitted decision contract. Record 001 changes from revision 1 to revision 2 without a value change; 002 is retracted and 003 is not observed. The revision-specific receipt for revision 1 does not authorize or establish acceptance of revision 2. The alternative business-key-only join gives a syntactically valid but false association. Retain the entire audit population and historical receipt. If a consumer only needs entity-level facts, do not add revision keys gratuitously.
+
+For the accept command, the two contexts display DONE but their legitimate revision-specific actions differ; the modeled cue of revision makes the action sets distinguishable. A selective atomic guard on record revision and permission preserves the required benign global change and blocks the corrected/revoked transitions. Without an atomic check-and-effect premise, this guarantee is withheld. Independently preserve request/response query scope and generation: a late valid response for the old selection must not overwrite the new result; a new generation alone does not prove source freshness. These are structural conditions, not observed human comprehension or browser behavior.
+
+If the notification for revision 1 timed out, retain its uncertain effect. A revision-2 notification must reconcile; a dependent close waits, while an independent draft is ready for preflight. A captured local computation is not an external-effect receipt. A saved old raw result cannot publish under revision 2, even when its value is unchanged. The SQLite attempt journal validates only the admitted local publication contract. Actual effect reconciliation and authorization remain separate.
+
+Record the decision's authority as fictional model assumptions only, implementation as synthetic executable witness, and rollback as preservation of old record/contract plus explicit reconciliation of actual effects. Do not infer permission from an accepted ADR, restore an earlier actual effect by restoring a file, or claim the actual system changed. No native deployment, installation, model uplift or field result.
+
+## Verification
+
+51 Data Quality tests, 11 Human Factors tests, 63 Recurring Workflow tests and five separate cross-owner tests passed locally (130 distinct methods). Documentation has no executable owner suite. The five synthetic composition tests use the existing helpers; no new runtime integration engine or dependencies. The shared suite is isolated in tests/w04e to avoid cross-suite module imports. Local Skill packaging validated all four owners; actual repository-wide validation requires CI. The preserved source and local package identities are in the owner receipts and W04E_LOCAL_EVIDENCE.json. Do not interpret test counts as a human error rate or independent model runs.

@@ -1,0 +1,92 @@
+{
+  "base_main": "c07c701f05c57b2b395fffebccfb3545a820807b",
+  "base_tree": "9975f5cea99e90334bc7ca20faf3b05c421c6202",
+  "decision": "ENHANCE",
+  "functional_delta": "Revision-bound enrichment: separate entity, revision and evidence-specific joins, retain protected population and receipt multiplicity; existing executable helpers unchanged.",
+  "limits": [
+    "Exact Data Quality backup entry remains unavailable; complete original backup and seed containers not rebound. Four Documentation origin records lack parent-container identities. Exact indexed member trees are independently sufficient for the selected candidates.",
+    "Actual Data Quality mount now has 13 files matching candidate except icon.svg; reader remains v1.1. Treat the newer local candidate, reader and mount as separate source surfaces; no installation inferred.",
+    "Local suites test declared synthetic contracts, not actual UI behavior, backend atomicity, distributed exactly-once delivery, or model performance. No live effects, protected replay, or native installation.",
+    "Container DNS cannot resolve github.com; full repository checkout and full repository regressions locally unavailable. Exact candidate tree checked using actual GitHub CI before closure."
+  ],
+  "local_test_methods": 51,
+  "name": "data-quality-and-integration",
+  "package_sha256": "a59d3c8aaef9e2142b90945bbaefedc91fdfbfdccc32b3ba5531c602fa569ef9",
+  "rollback": "Revert the scoped owner admission and dependent receipt updates through reviewed branch/PR; preserve original sources and do not alter installed copies.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "e5d267b55d17d22a15bc23fe868743c6c6e1711c65d9b87c8e1160518d2ebbc9",
+    "agents/openai.yaml": "3c978cb869a4bccf86f05dc68ce343381401a77d87a0006640328c6f3765d50d",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/invoices.json": "f08710aab1f849edad8d00ab778d7b7fe0c686d43869675be132ddd48420fbca",
+    "examples/revised-service-records.json": "3d5efb8ddf2af47f1910964308124fe24830b224cfcd1e36c341831137f6defa",
+    "references/exact-enrichment.md": "da2efc3cf7de10031e3a2cc92d635e116e056c80c518adbed3eff3324a3cc442",
+    "references/revision-bound-enrichment.md": "e3c1241eb9bee474cf1ad37fd443bef8046d4f2a6f79ae78b7f91a24ea7058b9",
+    "references/revision-projection.md": "68be574dd01107541d25253ce1202bdf2869ca00099336115c7aa3c58ad53efa",
+    "scripts/integrate.py": "76506b50b964f7204e71f2127ccbd97a16e4499a02c4f17a4ed729d59935bb24",
+    "scripts/revision_projection.py": "88bf0e8a503f3478ee91849f9ffa7457be00e30368b5ee40f1bd5c3deb4b823c",
+    "tests/test_integrate.py": "554319b06dc881eb5421839b32f2f64640918673dba4760f28ce3fd22e1cce75",
+    "tests/test_revision_enrichment.py": "07a35a6973291da6adec7148beaf2cb0789e812a816ec2e15ea1766f826a47fc",
+    "tests/test_revision_projection.py": "b9b6943053c754d605c1cc62c9992ebce570534e44b098438bf39a941ab3edc2"
+  },
+  "selected_git_tree": "1f74dc0d197a8bfe3fbdf16697fef60f367cc6ff",
+  "source_binding": {
+    "backup_entry_sha256": "f46cfa528db851f25b76adab2607db053421ec3e88f19fe83ed6cbcaa8dfc6e8",
+    "backup_entrypoint": "skills/data-quality-and-integration/SKILL.md",
+    "backup_entry_pin_matched": false,
+    "backup_container_verified": false,
+    "seed_entry_sha256": "8717ad0cd2a5b7dbdefc18c53196f8ee3e5b616cd4458fa6aa4136a728a1f756",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "2cdd5f094fc077980e6c4e2378cfd589264452226dd5d5fcc13152b60f1c9f2c",
+    "reader_body_matches_mount": false,
+    "reader_matching_historical_tree": "e5d8a818930c1ded27c032ebeeec80aca810a8e6348758444b4cf2bd96d207ad",
+    "mounted_source_files": {
+      "SKILL.md": "e5d267b55d17d22a15bc23fe868743c6c6e1711c65d9b87c8e1160518d2ebbc9",
+      "agents/openai.yaml": "3c978cb869a4bccf86f05dc68ce343381401a77d87a0006640328c6f3765d50d",
+      "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+      "examples/invoices.json": "f08710aab1f849edad8d00ab778d7b7fe0c686d43869675be132ddd48420fbca",
+      "examples/revised-service-records.json": "3d5efb8ddf2af47f1910964308124fe24830b224cfcd1e36c341831137f6defa",
+      "references/exact-enrichment.md": "da2efc3cf7de10031e3a2cc92d635e116e056c80c518adbed3eff3324a3cc442",
+      "references/revision-bound-enrichment.md": "e3c1241eb9bee474cf1ad37fd443bef8046d4f2a6f79ae78b7f91a24ea7058b9",
+      "references/revision-projection.md": "68be574dd01107541d25253ce1202bdf2869ca00099336115c7aa3c58ad53efa",
+      "scripts/integrate.py": "76506b50b964f7204e71f2127ccbd97a16e4499a02c4f17a4ed729d59935bb24",
+      "scripts/revision_projection.py": "88bf0e8a503f3478ee91849f9ffa7457be00e30368b5ee40f1bd5c3deb4b823c",
+      "tests/test_integrate.py": "554319b06dc881eb5421839b32f2f64640918673dba4760f28ce3fd22e1cce75",
+      "tests/test_revision_enrichment.py": "07a35a6973291da6adec7148beaf2cb0789e812a816ec2e15ea1766f826a47fc",
+      "tests/test_revision_projection.py": "b9b6943053c754d605c1cc62c9992ebce570534e44b098438bf39a941ab3edc2"
+    },
+    "original_owner_container_sha256": [
+      "199b864600095ab908077517d5327a89529ecec80ca79b3f97fc5de87ea4c090",
+      "553c4e780dee594b62193f33540e4d4b1b0a02aa00d34e280f1504a2d7bdbbde",
+      "38cc61e121975f92f9ee46f594e3ebf9f0b97f12aaed79d544d1c1150db938e1",
+      "2a6499bdcf767e39ad5d92e3dbffd072ed4eb36d32b3d98189579c3eeeb2c64e",
+      "d36f2cab3533b741040e2cd4a368b0a4124b82bbc61c9f3fe0ccc4270e3340e8",
+      "f92bd5fb5434c5bb4345e03d5e258fd72c9185469d928702b21338563e55b19f"
+    ],
+    "historical_maps_inspected": 2,
+    "historical_maps_indexed": 2,
+    "historical_file_occurrences": 18,
+    "historical_trees": [
+      {
+        "tree_sha256": "14170c5e0bceca4781b3fa614eaf3fb6db057b633e7a75d7023542818c26337f",
+        "entry_sha256": "05e703ac0ab50627051f3d226cb0ade75b9f661c542e5675b9b908ea7a122376",
+        "file_count": 7,
+        "archive_sha256": "2a6499bdcf767e39ad5d92e3dbffd072ed4eb36d32b3d98189579c3eeeb2c64e"
+      },
+      {
+        "tree_sha256": "e5d8a818930c1ded27c032ebeeec80aca810a8e6348758444b4cf2bd96d207ad",
+        "entry_sha256": "8717ad0cd2a5b7dbdefc18c53196f8ee3e5b616cd4458fa6aa4136a728a1f756",
+        "file_count": 11,
+        "archive_sha256": "199b864600095ab908077517d5327a89529ecec80ca79b3f97fc5de87ea4c090"
+      }
+    ],
+    "handoff_locator": "FSDP-RM1-W04B-20261202:L1/W04E/SOURCE_BINDINGS.json:data-quality-and-integration",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "disposition": "PRIOR_EXACT_MOUNT_SEED_AND_NEWER_TREE; CURRENT_MOUNT_CANDIDATE_EXCEPT_ICON; READER_OLDER; EXACT_BACKUP_UNRESOLVED"
+  },
+  "stage": "W04E.1",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "validation": "Owner tests passed; exact package and selected Git tree verified; shared synthetic suite tests declared composition separately.",
+  "version": "1.2-local"
+}
