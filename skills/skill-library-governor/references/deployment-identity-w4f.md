@@ -1,0 +1,17 @@
+# Deployment identity and dependency change
+
+## Separate canonical design from deployment and activation
+
+Use a stable capability identifier and intended owner name. A canonical design can have account-specific deployment profiles and multiple recoverable revisions without identical installations. Record original/source package hash, exact entrypoint and supporting-file identities, destination scope, observed catalog visibility, actual retrieved body and invocation-affecting metadata. Distinguish identical source, metadata-only difference (including potentially meaningful implicit invocation changes), changed reasoning contract, missing source and unresolved runtime selection. Icons and UI metadata are not automatically behavioral changes; equally, a metadata change controlling activation is not merely visual. Do not assert runtime version from a directory alone.
+
+Example: the mounted entrypoint is v3.1 while the read interface returns v2.2. Preserve both observations and exact sources where obtainable. Draft against the named authorized baseline, inspect the other version for material non-regression needs, and mark loader identity unresolved. A package validator and a visible exact name do not establish that v3.1 was used. Do not overwrite the destination until its actual source and authorized replacement scope are reconciled.
+
+## Review only affected contracts
+
+For a producer output P under premises A and a consumer needing Q under B, record the necessary interface: B must imply A under the valid domain map, and P must support Q. A producer wording revision that leaves this property and evidence unchanged need not modify the consumer. Changed units, quantifiers, shared variables, timing, source authority, evidence level or intervention-specific histories can break a consequential bridge. Re-evaluate affected edges rather than automatically update every downstream Skill. Distinguish true required dependency, optional use and alternative path; the existing impact mapper walks declared `consumes` edges conservatively and cannot prove an edge is required or invalid. A suggested DEPENDENCY_REVIEW is not an edit or evidence of damage.
+
+Identical shared reference bytes can justify a pinned common authoring source; materialize self-contained copies and verify the intended versions. Do not introduce shared runtime imports or automatic updates unless the user specifically authorizes and the host supports them. Optional peer Skills may be absent; preserve direct reasoning and lawful equivalent use without falsely reporting the peer invoked.
+
+## Changes and rollback
+
+Keep decisions and actual actions separate. Prefer KEEP when substantive source and ownership already suffice. A new distinct operation can justify an independent candidate even if topic overlap exists. Do not turn one rare use, low usage count, passing validator or another account's status into an installation, merge or retirement decision. For a separately authorized revision preserve exact rollback baseline and affected dependency contract. Structural validation in authoring-only scope is not a route test. Do not force behavioral evaluation while the owner excludes it; record it NOT_RUN and keep the appropriate later claim open. The Governor cannot authorize its own edit or deployment. Use the native authoring process for a named change; no new mandatory supervisor or automatic cross-account synchronization.

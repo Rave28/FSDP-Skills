@@ -13,6 +13,8 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     timeout-minutes: 8
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -27,3 +29,10 @@ jobs:
           python3 -B -m unittest discover -s skills/source-mining-and-transfer/tests -v
           python3 -B -m unittest discover -s skills/context-continuity/scripts -p 'test_*.py' -v
           python3 -B -m unittest discover -s skills/skillcoach/scripts -p 'test_*.py' -v
+      - name: W02A context and execution contract regressions
+        run: |
+          python3 -B -m unittest discover -s skills/context-engineering/scripts -p 'test_*.py' -v
+          python3 -B -m unittest discover -s skills/conversation-context-recovery/scripts -p 'test_*.py' -v
+          python3 -B -m unittest discover -s skills/long-horizon-executor/scripts -p 'test_*.py' -v
+          python3 -B -m unittest discover -s skills/goal-continuation-sentinel/scripts -p 'test_*.py' -v
+          python3 -B -m unittest discover -s skills/skill-library-governor/tests -v

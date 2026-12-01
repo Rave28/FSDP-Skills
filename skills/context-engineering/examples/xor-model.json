@@ -1,0 +1,87 @@
+{
+  "actions": {
+    "even": {
+      "authority": "permitted",
+      "goal": "G",
+      "scope": "demo",
+      "source": "owner:1"
+    },
+    "odd": {
+      "authority": "permitted",
+      "goal": "G",
+      "scope": "demo",
+      "source": "owner:1"
+    }
+  },
+  "anchors": {},
+  "context_id": "demo",
+  "coverage": "declared_complete",
+  "coverage_basis": "explicit synthetic enumeration",
+  "decision_id": "D",
+  "goal_revision": "g1",
+  "probes": {
+    "x": {
+      "access": "available",
+      "authority": "permitted",
+      "cost": 2,
+      "outcomes": {
+        "00": "0",
+        "01": "0",
+        "10": "1",
+        "11": "1"
+      },
+      "read_only": true,
+      "scope": "demo",
+      "source": "source check"
+    },
+    "y": {
+      "access": "available",
+      "authority": "permitted",
+      "cost": 3,
+      "outcomes": {
+        "00": "0",
+        "01": "1",
+        "10": "0",
+        "11": "1"
+      },
+      "read_only": true,
+      "scope": "demo",
+      "source": "source check"
+    }
+  },
+  "schema_version": 1,
+  "worlds": {
+    "00": {
+      "basis": "synthetic witness",
+      "outcomes": {
+        "even": "progress",
+        "odd": "not_progress"
+      },
+      "values": {}
+    },
+    "01": {
+      "basis": "synthetic witness",
+      "outcomes": {
+        "even": "not_progress",
+        "odd": "progress"
+      },
+      "values": {}
+    },
+    "10": {
+      "basis": "synthetic witness",
+      "outcomes": {
+        "even": "not_progress",
+        "odd": "progress"
+      },
+      "values": {}
+    },
+    "11": {
+      "basis": "synthetic witness",
+      "outcomes": {
+        "even": "progress",
+        "odd": "not_progress"
+      },
+      "values": {}
+    }
+  }
+}

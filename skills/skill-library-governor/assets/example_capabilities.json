@@ -1,0 +1,9 @@
+{
+  "example_only": true,
+  "capabilities": [
+    {"id": "GP04", "owner": "source-coverage-cartographer", "consumes": []},
+    {"id": "GP01", "owner": "evidence-claim-lineage", "consumes": ["GP04"]},
+    {"id": "GP02", "owner": "artifact-delivery-integrity", "consumes": []},
+    {"id": "GP06", "owner": "skill-library-governor", "consumes": ["GP01"]}
+  ]
+}

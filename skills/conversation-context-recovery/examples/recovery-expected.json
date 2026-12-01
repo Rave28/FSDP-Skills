@@ -1,0 +1,398 @@
+{
+  "action_authorized": false,
+  "ancestry_authenticated": false,
+  "annotation_completeness_verified": false,
+  "authority_verified": false,
+  "case_sha256": "23e70150681bc7d9775cbe1af0b0121f963db3d9494d10bb04d34c166cbbe687",
+  "declared_lineage": {
+    "action_readiness_verified": false,
+    "ancestry_authenticated": false,
+    "authority_verified": false,
+    "chain_current_to_ancestors": [
+      {
+        "access": "PARTIAL",
+        "branch_id": "branch",
+        "missing_ranges_in_prefix": [
+          [
+            2,
+            2
+          ]
+        ],
+        "revision": "5786b294e8449ca9c7325c373776c5d4cadfcdf5ef7347be0b7d0908f17e2a5b",
+        "segment": "B",
+        "source_ref": "B-source",
+        "through": 5
+      },
+      {
+        "access": "OPENED",
+        "branch_id": "main",
+        "missing_ranges_in_prefix": [],
+        "revision": "2a988d73e74699d6f631e54ce05a74ebd7709bd27814fc84a919aec967742d1c",
+        "segment": "P",
+        "source_ref": "P-source",
+        "through": 4
+      }
+    ],
+    "declared_prefix_fully_observed_to_recorded_root": false,
+    "native_history_complete_verified": false,
+    "records": [
+      {
+        "classification": "WITHIN_DECLARED_PREFIX",
+        "id": "p-goal",
+        "position": 1,
+        "role": "LINEAGE",
+        "segment": "P"
+      },
+      {
+        "classification": "WITHIN_DECLARED_PREFIX",
+        "id": "p-method",
+        "position": 2,
+        "role": "LINEAGE",
+        "segment": "P"
+      },
+      {
+        "classification": "WITHIN_DECLARED_PREFIX",
+        "id": "p-negative",
+        "position": 3,
+        "role": "LINEAGE",
+        "segment": "P"
+      },
+      {
+        "classification": "AFTER_DECLARED_CUTOFF",
+        "id": "p-later",
+        "position": 5,
+        "role": "LINEAGE",
+        "segment": "P"
+      },
+      {
+        "classification": "OUTSIDE_DECLARED_LINEAGE",
+        "id": "s-goal",
+        "position": 1,
+        "role": "LINEAGE",
+        "segment": "S"
+      },
+      {
+        "classification": "WITHIN_DECLARED_PREFIX",
+        "id": "b-method",
+        "position": 3,
+        "role": "LINEAGE",
+        "segment": "B"
+      },
+      {
+        "classification": "WITHIN_DECLARED_PREFIX",
+        "id": "b-derived",
+        "position": 4,
+        "role": "LINEAGE",
+        "segment": "B"
+      },
+      {
+        "classification": "SEPARATE_ADMISSION_REQUIRED",
+        "id": "g-rule",
+        "position": 1,
+        "role": "GOVERNING_CANDIDATE",
+        "segment": "G"
+      },
+      {
+        "classification": "SEPARATE_ADMISSION_REQUIRED",
+        "id": "d-check",
+        "position": 1,
+        "role": "DEPENDENCY_CANDIDATE",
+        "segment": "D"
+      }
+    ],
+    "semantic_admission_verified": false,
+    "status": "DECLARED_GRAPH_CLASSIFIED",
+    "termination": {
+      "segment": "P",
+      "status": "ROOT_RECORDED"
+    }
+  },
+  "effective_prefix_fully_observed_to_recorded_root": false,
+  "gaps": [
+    {
+      "possible_affected_slots": [
+        "derived",
+        "goal",
+        "method",
+        "negative"
+      ],
+      "range": [
+        2,
+        2
+      ],
+      "segment": "B"
+    }
+  ],
+  "intent_sha256": "3a35017ffc8f875dca3ea03eba22ad9f1c5070ff5ba0db2ef63dc1599d167aa9",
+  "native_history_complete_verified": false,
+  "records": {
+    "b-derived": {
+      "admission": "EXACT_SOURCE_SPAN",
+      "classification": "WITHIN_DECLARED_PREFIX",
+      "declared_evidence": "SOURCE_REPORTED",
+      "event_sha256": "3044f0a8651c2dd9cf1e1e22abdde75a551d7fc6fb1274047bc46d36b48a63e5",
+      "excerpt": "branch derived\n",
+      "excerpt_sha256": "13c13a78a0033b199cc6c67ca0cd9c0206eb9d721c6e2396b98a8fae9ef9f54b",
+      "mode": "SET",
+      "position": 4,
+      "requires": {
+        "method": "b-method"
+      },
+      "segment": "B",
+      "slot": "derived",
+      "source_ref": "B-source",
+      "source_sha256": "5786b294e8449ca9c7325c373776c5d4cadfcdf5ef7347be0b7d0908f17e2a5b",
+      "span": [
+        4,
+        4
+      ],
+      "value": "d2"
+    },
+    "b-method": {
+      "admission": "EXACT_SOURCE_SPAN",
+      "classification": "WITHIN_DECLARED_PREFIX",
+      "declared_evidence": "SOURCE_REPORTED",
+      "event_sha256": "ebbd9618c5b185c1721bd881d9a67ced4b62c84d593f024605d145a50cf6574a",
+      "excerpt": "branch method\n",
+      "excerpt_sha256": "85dbcdf371c920fa8e00865cef2217f9ad9aeddd4e40602ca0bc9cee8de930d3",
+      "mode": "SET",
+      "position": 3,
+      "requires": {},
+      "segment": "B",
+      "slot": "method",
+      "source_ref": "B-source",
+      "source_sha256": "5786b294e8449ca9c7325c373776c5d4cadfcdf5ef7347be0b7d0908f17e2a5b",
+      "span": [
+        3,
+        3
+      ],
+      "value": "m2"
+    },
+    "d-check": {
+      "admission": "EXACT_SOURCE_SPAN",
+      "classification": "SEPARATE_ADMISSION_REQUIRED",
+      "declared_evidence": "SOURCE_REPORTED",
+      "event_sha256": "86294f7501e4905a1e53cb712cfd2c56cefe81c6e0831ad5d37de9192f68ce7f",
+      "excerpt": "immutable checked evidence\n",
+      "excerpt_sha256": "97062d614d61b61972cb48e1c85d7511800d75422283e30cccb81027b50aa3e1",
+      "mode": "SET",
+      "position": 1,
+      "requires": {},
+      "segment": "D",
+      "slot": "artifact",
+      "source_ref": "D-source",
+      "source_sha256": "97062d614d61b61972cb48e1c85d7511800d75422283e30cccb81027b50aa3e1",
+      "span": [
+        1,
+        1
+      ],
+      "value": "hash-checked"
+    },
+    "g-rule": {
+      "admission": "EXACT_SOURCE_SPAN",
+      "classification": "SEPARATE_ADMISSION_REQUIRED",
+      "declared_evidence": "SOURCE_REPORTED",
+      "event_sha256": "76752e15d19cbeb4503d24f26113287de7065bb0e0bfc4a65dbcd39360408dc9",
+      "excerpt": "current explicit rule\n",
+      "excerpt_sha256": "64e3f341f2916063fa2a1b390f547c1244247ea485a4d830019216de6ee4520c",
+      "mode": "SET",
+      "position": 1,
+      "requires": {},
+      "segment": "G",
+      "slot": "governing",
+      "source_ref": "G-source",
+      "source_sha256": "64e3f341f2916063fa2a1b390f547c1244247ea485a4d830019216de6ee4520c",
+      "span": [
+        1,
+        1
+      ],
+      "value": "core"
+    },
+    "p-goal": {
+      "admission": "EXACT_SOURCE_SPAN",
+      "classification": "WITHIN_DECLARED_PREFIX",
+      "declared_evidence": "SOURCE_REPORTED",
+      "event_sha256": "2fce1e6316a0e9ddab5f99aa7824244660102557bac58fb082f21c2f2ad09dfd",
+      "excerpt": "parent goal\n",
+      "excerpt_sha256": "251c92d7f83035edda8511362ec2da888f73a5bb86bafe5f95b90026d8c59c7c",
+      "mode": "SET",
+      "position": 1,
+      "requires": {},
+      "segment": "P",
+      "slot": "goal",
+      "source_ref": "P-source",
+      "source_sha256": "2a988d73e74699d6f631e54ce05a74ebd7709bd27814fc84a919aec967742d1c",
+      "span": [
+        1,
+        1
+      ],
+      "value": "old"
+    },
+    "p-later": {
+      "admission": "NOT_ACTIVE",
+      "classification": "AFTER_DECLARED_CUTOFF",
+      "event_sha256": "62a49828f91adcaf8a9b4c69e54afa7c63cf918d579922e12b03260a134e0aec",
+      "position": 5,
+      "segment": "P",
+      "slot": "goal"
+    },
+    "p-method": {
+      "admission": "EXACT_SOURCE_SPAN",
+      "classification": "WITHIN_DECLARED_PREFIX",
+      "declared_evidence": "SOURCE_REPORTED",
+      "event_sha256": "0d2f64e5033fac135a832d937d7d90efc232851cff303d6f3c3fe378d17d8ab0",
+      "excerpt": "parent method\n",
+      "excerpt_sha256": "9f6a1c7fab148e0526068860a9b89702c4a061c3e623d2539c2d2fc3a74d4a57",
+      "mode": "SET",
+      "position": 2,
+      "requires": {},
+      "segment": "P",
+      "slot": "method",
+      "source_ref": "P-source",
+      "source_sha256": "2a988d73e74699d6f631e54ce05a74ebd7709bd27814fc84a919aec967742d1c",
+      "span": [
+        2,
+        2
+      ],
+      "value": "m1"
+    },
+    "p-negative": {
+      "admission": "EXACT_SOURCE_SPAN",
+      "classification": "WITHIN_DECLARED_PREFIX",
+      "declared_evidence": "SOURCE_REPORTED",
+      "event_sha256": "80eaf840ba4c0f8685ae34119abcb7ee0bedc726a841f34e0ed468da99f912f7",
+      "excerpt": "parent negative\n",
+      "excerpt_sha256": "b3d88da50d1bc331b820d95ac8c81eaf81a42747a193de2eca69c44a5c4caf53",
+      "mode": "SET",
+      "position": 3,
+      "requires": {},
+      "segment": "P",
+      "slot": "negative",
+      "source_ref": "P-source",
+      "source_sha256": "2a988d73e74699d6f631e54ce05a74ebd7709bd27814fc84a919aec967742d1c",
+      "span": [
+        3,
+        3
+      ],
+      "value": "counterexample"
+    },
+    "s-goal": {
+      "admission": "NOT_ACTIVE",
+      "classification": "OUTSIDE_DECLARED_LINEAGE",
+      "event_sha256": "633e8ca63594956dc9ec3b0461e5e30a5132050293913ce863297a3469e9ea8d",
+      "position": 1,
+      "segment": "S",
+      "slot": "goal"
+    }
+  },
+  "schema_version": 1,
+  "scope": {
+    "branch_id": "branch",
+    "goal_revision": "current-goal",
+    "project_id": "project",
+    "target_segment": "B",
+    "target_through": 5
+  },
+  "semantic_admission_verified": false,
+  "slots": {
+    "artifact": {
+      "declared_evidence": "SOURCE_REPORTED",
+      "event_sha256": "86294f7501e4905a1e53cb712cfd2c56cefe81c6e0831ad5d37de9192f68ce7f",
+      "last_verified_record": "d-check",
+      "record_id": "d-check",
+      "source_sha256": "97062d614d61b61972cb48e1c85d7511800d75422283e30cccb81027b50aa3e1",
+      "status": "RECOVERED",
+      "value": "hash-checked"
+    },
+    "derived": {
+      "declared_evidence": "SOURCE_REPORTED",
+      "event_sha256": "3044f0a8651c2dd9cf1e1e22abdde75a551d7fc6fb1274047bc46d36b48a63e5",
+      "last_verified_record": "b-derived",
+      "record_id": "b-derived",
+      "source_sha256": "5786b294e8449ca9c7325c373776c5d4cadfcdf5ef7347be0b7d0908f17e2a5b",
+      "status": "RECOVERED",
+      "value": "d2"
+    },
+    "goal": {
+      "detail": {
+        "possible_affected_slots": [
+          "derived",
+          "goal",
+          "method",
+          "negative"
+        ],
+        "range": [
+          2,
+          2
+        ],
+        "segment": "B"
+      },
+      "last_verified_record": "p-goal",
+      "record_id": null,
+      "status": "GAP"
+    },
+    "governing": {
+      "declared_evidence": "SOURCE_REPORTED",
+      "event_sha256": "76752e15d19cbeb4503d24f26113287de7065bb0e0bfc4a65dbcd39360408dc9",
+      "last_verified_record": "g-rule",
+      "record_id": "g-rule",
+      "source_sha256": "64e3f341f2916063fa2a1b390f547c1244247ea485a4d830019216de6ee4520c",
+      "status": "RECOVERED",
+      "value": "core"
+    },
+    "method": {
+      "declared_evidence": "SOURCE_REPORTED",
+      "event_sha256": "ebbd9618c5b185c1721bd881d9a67ced4b62c84d593f024605d145a50cf6574a",
+      "last_verified_record": "b-method",
+      "record_id": "b-method",
+      "source_sha256": "5786b294e8449ca9c7325c373776c5d4cadfcdf5ef7347be0b7d0908f17e2a5b",
+      "status": "RECOVERED",
+      "value": "m2"
+    },
+    "negative": {
+      "detail": {
+        "possible_affected_slots": [
+          "derived",
+          "goal",
+          "method",
+          "negative"
+        ],
+        "range": [
+          2,
+          2
+        ],
+        "segment": "B"
+      },
+      "last_verified_record": "p-negative",
+      "record_id": null,
+      "status": "GAP"
+    }
+  },
+  "source_checks": {
+    "B": {
+      "line_count": 5,
+      "observed_sha256": "5786b294e8449ca9c7325c373776c5d4cadfcdf5ef7347be0b7d0908f17e2a5b",
+      "status": "MATCH"
+    },
+    "D": {
+      "line_count": 1,
+      "observed_sha256": "97062d614d61b61972cb48e1c85d7511800d75422283e30cccb81027b50aa3e1",
+      "status": "MATCH"
+    },
+    "G": {
+      "line_count": 1,
+      "observed_sha256": "64e3f341f2916063fa2a1b390f547c1244247ea485a4d830019216de6ee4520c",
+      "status": "MATCH"
+    },
+    "P": {
+      "line_count": 6,
+      "observed_sha256": "2a988d73e74699d6f631e54ce05a74ebd7709bd27814fc84a919aec967742d1c",
+      "status": "MATCH"
+    }
+  },
+  "status": "DECLARED_PROJECTION_RECOVERED_OR_SCOPED_GAPS",
+  "unresolved_slots": [
+    "goal",
+    "negative"
+  ]
+}

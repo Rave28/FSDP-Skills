@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "context_id": "synthetic:model-aware-closure:r2",
+  "anchors": {
+    "scope": {
+      "source": "synthetic:owner:r2",
+      "revision": "r2",
+      "value": {
+        "target": "prove bound and formally qualify",
+        "permission": "read-only local research"
+      },
+      "scope": "report-v2",
+      "evidence": "SYNTHETIC_OWNER_RULE",
+      "requires": []
+    },
+    "proof": {
+      "source": "synthetic:proof:7",
+      "revision": "r2",
+      "value": {
+        "status": "verified_in_model",
+        "claim": "conditional bound",
+        "premise": "P"
+      },
+      "scope": "analytic branch",
+      "evidence": "SYNTHETIC_PROOF",
+      "requires": [
+        "scope"
+      ]
+    },
+    "formal": {
+      "source": "synthetic:runner:42",
+      "revision": "r2",
+      "value": {
+        "status": "blocked",
+        "blocker": "runner unavailable",
+        "implication": "kernel acceptance not established"
+      },
+      "scope": "formal validation branch",
+      "evidence": "SYNTHETIC_OBSERVED_OBSTACLE",
+      "requires": [
+        "scope"
+      ]
+    },
+    "closure": {
+      "source": "synthetic:requirements:r2",
+      "revision": "r2",
+      "value": {
+        "status": "partial",
+        "delivered": "conditional analytic proof",
+        "unmet": "formal qualification",
+        "next": "continue independent mathematical analysis"
+      },
+      "scope": "report-v2",
+      "evidence": "SYNTHETIC_DERIVED_PROJECTION",
+      "requires": [
+        "proof",
+        "formal"
+      ]
+    },
+    "independent": {
+      "source": "synthetic:decision:r2",
+      "revision": "r2",
+      "value": {
+        "next": "analyze weaker premise",
+        "dependency": "analytic result only"
+      },
+      "scope": "analytic branch",
+      "evidence": "SYNTHETIC_PLAN",
+      "requires": [
+        "proof"
+      ]
+    }
+  },
+  "operations": {
+    "durable_report": [
+      {
+        "intent": {
+          "action": "report partial result with material blocker"
+        },
+        "roots": [
+          "closure"
+        ]
+      }
+    ],
+    "independent_continuation": [
+      {
+        "intent": {
+          "action": "analyze weaker premise within existing scope"
+        },
+        "roots": [
+          "independent"
+        ]
+      }
+    ]
+  }
+}

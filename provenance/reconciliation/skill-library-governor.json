@@ -1,0 +1,299 @@
+{
+  "added_from_backup": [
+    "assets/example_snapshot.json",
+    "examples/convergence.json",
+    "references/convergence-review.md",
+    "references/cross-surface-functional-convergence.md",
+    "references/cumulative-functional-closure.md",
+    "references/deployment-identity-w4f.md",
+    "references/portfolio-coverage-and-integration.md",
+    "references/qualified-record-reconciliation.md",
+    "scripts/convergence.py",
+    "scripts/snapshot_reconcile.py",
+    "tests/test_convergence.py",
+    "tests/test_snapshot_reconcile.py"
+  ],
+  "added_from_seed": [
+    "references/deployment-identity-w4f.md"
+  ],
+  "backup_file_map": {
+    "SKILL.md": "c2fb2fd824d34d3dd03182e02b286df177edc2e9bd06304dac62c8073eab98ff",
+    "agents/openai.yaml": "3a4c932a25779b4faa3691a78ebad53c4575552910e68f4102c04deb4c84bf43",
+    "assets/example_capabilities.json": "ce78671316d6517d860649ce5d5f91f983a3104405b48652550e8fce22478e2b",
+    "assets/example_event.json": "f40e6af071e43641d5e4bd878f6f1add3d34ba966a1fbbb32825aee7282ada65",
+    "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+    "references/dynamic-change-and-rollback.md": "0b6b404727ff6c7688165ddfcc59d38581696780f2acfb99fa29d9b200e7ee52",
+    "references/trigger-cases.md": "8ba86bdf266bd25ebf4debc334f0aa4533936d3edcc3cd95f98e3af5b398f4b0",
+    "scripts/impact_map.py": "a9a0d4b3ee06509cf9525ffe527f56ee8d5df7fad1dcddd53c520325300944d7"
+  },
+  "claim_boundary": "Source tree reconciliation, declared contract checks and tested software behavior only; no exhaustive historical semantic coverage, native activation or measured model efficacy.",
+  "cross_owner_check": "tests/test_w02a_consumer_handoff.py (12 local public synthetic contract tests)",
+  "decision": "ENHANCE",
+  "fresh_local_tests": {
+    "count": 22,
+    "inherited": 22,
+    "log_sha256": "75ee8b56756ec015afa4fd280bb379b87cce99972b01a57d85200b54ade31299",
+    "new": 0,
+    "result": "PASS"
+  },
+  "historical_changed_relative_paths": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "assets/example_snapshot.json",
+    "references/qualified-record-reconciliation.md",
+    "scripts/snapshot_reconcile.py"
+  ],
+  "historical_resource_trees": [
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "agents/openai.yaml"
+      ],
+      "entry_sha256": "c2fb2fd824d34d3dd03182e02b286df177edc2e9bd06304dac62c8073eab98ff",
+      "exact_selected_members": 6,
+      "heading": "Skill Library Governor",
+      "locator": "New folder (3).zip!/skill-library-governor-mounted-baseline.zip!/skill-library-governor/",
+      "observed_members": 8,
+      "source_archive_sha256": "39b285affaa3467bc3a1b583cbe08a7c729e935307d9097de076bb817ddda71b",
+      "tree_sha256": "31330918e476d058202aa9249277d9da55885ce53764bb9d8688b72af7660302",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "59f04c06529f860ecd9f86dc946a4181b0f2672413a6e686e7c255abace172d2",
+      "exact_selected_members": 0,
+      "heading": "Skill Library Governor",
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILL_ARCHITECTURE_DESIGN_001_STAGED.zip!/skill-library-governor/",
+      "observed_members": 1,
+      "source_archive_sha256": "b64f020273c26b98f0992360f142863d1023211795225c9fd8bb6742ce9370f9",
+      "tree_sha256": "56925393348dfcfd2e28e0f778c89ae440b94c6a4fdff1c0608b282463abb87e",
+      "tree_status": "ENTRYPOINT_ONLY"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "agents/openai.yaml"
+      ],
+      "entry_sha256": "c2fb2fd824d34d3dd03182e02b286df177edc2e9bd06304dac62c8073eab98ff",
+      "exact_selected_members": 5,
+      "heading": "Skill Library Governor",
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILLS_READY_FOR_INSTALL_20261123.zip!/packages/skill-library-governor/skill.zip!/skill-library-governor/",
+      "observed_members": 7,
+      "source_archive_sha256": "468b9d5692f37326af4f29f89a7e8f1730fa0318b2578db3308dfe6c25a5fa89",
+      "tree_sha256": "c625072e3c0c42b7746765120d50178e76790fc16736f49d5ec2d93b0e4caa1d",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "dacd22a0080e669ac34366b27ce136fc7863f69c9f7ffbe96087612ac63ac21a",
+      "exact_selected_members": 17,
+      "heading": "Skill Library Governor v1.2-local cumulative functional closure",
+      "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/skill-library-governor/skill.zip!/skill-library-governor/",
+      "observed_members": 18,
+      "source_archive_sha256": "035efe8e2f7488cde80ac2a0817d1d18b893f1f20c7a6c2e070abeb6993bf2bb",
+      "tree_sha256": "9410f5d01311ab17c77878d271a5758f1f618af354f34c76a09ddd5212dea708",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "2ac02256bed021b367fe0cb954491dcb80ab5dacd900c46acaedc059ce724ecc",
+      "exact_selected_members": 18,
+      "heading": "Skill Library Governor v1.3-local (functional and cross-surface convergence)",
+      "locator": "FSDP_FUNCTIONAL_RECOVERY_UPDATE_20261201.zip!/updates/skill-library-governor/skill.zip!/skill-library-governor/",
+      "observed_members": 19,
+      "source_archive_sha256": "0e1d6f36ba784e48b7e38b97e0f9f9383a611f6fdea6bca0c843610dc57c4164",
+      "tree_sha256": "fd9259120a94b8cd687f386b003e6abb0e6d9592ffc669b9cfd51ab04e447822",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/example_snapshot.json",
+        "references/qualified-record-reconciliation.md",
+        "scripts/snapshot_reconcile.py"
+      ],
+      "entry_sha256": "cb11c263312c5c50971506ce58d87691d03bcc7ee592da7c2ff289d0c6d07161",
+      "exact_selected_members": 6,
+      "heading": "Skill Library Governor — MCP transfer candidate (2026-11-27)",
+      "locator": "New folder (3).zip!/skill(64).zip!/skill-library-governor/",
+      "observed_members": 11,
+      "source_archive_sha256": "139a1b88d0161fe9cddbc3339193477da54f5b7ad5b23b3fb09763810ab64adf",
+      "tree_sha256": "e94d985fb25a9e50cf02e91920fe8bffca6744d91bcf403d3cc1dd807010284f",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "agents/openai.yaml"
+      ],
+      "entry_sha256": "7a2c994fa7d994e8281330130b6dae1b30e1ee6c1ef518c27060768ddce50480",
+      "exact_selected_members": 7,
+      "heading": "Skill Library Governor — v1.1 development candidate (2026-11-24)",
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/FSDP_SKILLS_AND_SOURCES_20261125.zip!/01_SKILLS/03_GENERAL_AND_RESEARCH/skill-library-governor/skill.zip!/skill-library-governor/",
+      "observed_members": 9,
+      "source_archive_sha256": "0373738b0f9ae3cd8dc6c42eb0c84802221a1189c102377bcb43bf68b6fe803a",
+      "tree_sha256": "f9ef11d2bdb119f72978d1a31f6ee1d75ba90026cc3f5a8fd37f9ae3aaa742cd",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "721b852f0dbb13e5d8261f9b85f23fdfd9f3b3e227ab846cd02f8ad8fd0f5e68",
+      "exact_selected_members": 16,
+      "heading": "Skill Library Governor — v1.1 portfolio-convergence candidate (2026-11-29)",
+      "locator": "FSDP_BALANCED_LIBRARY_R3_COMPLETE_LOCAL_20261130.zip!/originals/FSDP_BALANCED_LIBRARY_R3_EXACT_BASE_RECONCILIATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_W039_R3_RESIDUAL_20261130.zip!/sources/skill-library-governor/",
+      "observed_members": 17,
+      "source_archive_sha256": "3bf361fd8477d28d2d474ced2f4ee6173f684a74051d6da6b4909fda13e25b42",
+      "tree_sha256": "914ae998b747c5c02f50309ae80b35a552e80b04bff8e0a2d2fa6099187a986b",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    }
+  ],
+  "name": "skill-library-governor",
+  "native_installation": "NOT_VERIFIED",
+  "observed_mount_file_map": {
+    "SKILL.md": "721b852f0dbb13e5d8261f9b85f23fdfd9f3b3e227ab846cd02f8ad8fd0f5e68",
+    "agents/openai.yaml": "e04547587f1c259e32b20c0dbc0ec39ecfdb2bdf5733c9c698e6e24409a863ab",
+    "assets/example_capabilities.json": "ce78671316d6517d860649ce5d5f91f983a3104405b48652550e8fce22478e2b",
+    "assets/example_event.json": "f40e6af071e43641d5e4bd878f6f1add3d34ba966a1fbbb32825aee7282ada65",
+    "assets/example_snapshot.json": "3e3fbc73f901d2dff3a3fc1809ac1fe9a32a465d0820866080c8be10587c5825",
+    "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+    "examples/convergence.json": "e65a48b34ad512371fbda1f53db37466ba6f9271baecb4f53553ba2a3fdc0393",
+    "references/convergence-review.md": "867cbf9d91770aaccee6acb4d2cbc7c3e8fc6f14b8120624b9b08d46e1934f54",
+    "references/dynamic-change-and-rollback.md": "0b6b404727ff6c7688165ddfcc59d38581696780f2acfb99fa29d9b200e7ee52",
+    "references/portfolio-coverage-and-integration.md": "66f59c8f3378fe34fd04ad76fcf3fa8830d425233e9545b1e60a11729f20f325",
+    "references/qualified-record-reconciliation.md": "bf91544511c8280c16763ef5a6d1f4c942ce58b8d5e9c8ef96f7db0cf3ad9361",
+    "references/trigger-cases.md": "8ba86bdf266bd25ebf4debc334f0aa4533936d3edcc3cd95f98e3af5b398f4b0",
+    "scripts/convergence.py": "8d638b68f378e463e22a781d9c210e62d8bac60f04a59e122a2891a00c267b88",
+    "scripts/impact_map.py": "a9a0d4b3ee06509cf9525ffe527f56ee8d5df7fad1dcddd53c520325300944d7",
+    "scripts/snapshot_reconcile.py": "468fbccc3c6a52f37c9dab84f2658ad9dc78b10472935996c5c50198ce711556",
+    "tests/test_convergence.py": "59bb892f801b4dabf22200a2f0a2c13965e216d84506ab9c772d7bad01942baa",
+    "tests/test_snapshot_reconcile.py": "6d7ee847c26db0e129ed4eebe3c45a3fa2ad41d7babda6a032cb88fb983d4514"
+  },
+  "observed_reader": {
+    "normalized_body_matches": [
+      "backup"
+    ],
+    "observed_body_fingerprint_fnv64": "a64cfab0058925d1",
+    "reported_heading_version": "unnumbered",
+    "scope": "Read entrypoint body only; no complete runtime identity or installation observation."
+  },
+  "operation": "Retain cumulative closure and cross-surface convergence; restore deployment identity reference, DIRECT decision and consumer-specific dependency review.",
+  "prior_seed_file_map": {
+    "SKILL.md": "2ac02256bed021b367fe0cb954491dcb80ab5dacd900c46acaedc059ce724ecc",
+    "agents/openai.yaml": "e04547587f1c259e32b20c0dbc0ec39ecfdb2bdf5733c9c698e6e24409a863ab",
+    "assets/example_capabilities.json": "ce78671316d6517d860649ce5d5f91f983a3104405b48652550e8fce22478e2b",
+    "assets/example_event.json": "f40e6af071e43641d5e4bd878f6f1add3d34ba966a1fbbb32825aee7282ada65",
+    "assets/example_snapshot.json": "3e3fbc73f901d2dff3a3fc1809ac1fe9a32a465d0820866080c8be10587c5825",
+    "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+    "examples/convergence.json": "e65a48b34ad512371fbda1f53db37466ba6f9271baecb4f53553ba2a3fdc0393",
+    "references/convergence-review.md": "867cbf9d91770aaccee6acb4d2cbc7c3e8fc6f14b8120624b9b08d46e1934f54",
+    "references/cross-surface-functional-convergence.md": "e77e7e26e2ab6594060e790802c04fefa075ad6b32ebd3cc6736bf0d650d7a72",
+    "references/cumulative-functional-closure.md": "5bb2849d026c2529aba7ae60f8179f8ccb4058ef8ee1358b082ee0d908f542e1",
+    "references/dynamic-change-and-rollback.md": "0b6b404727ff6c7688165ddfcc59d38581696780f2acfb99fa29d9b200e7ee52",
+    "references/portfolio-coverage-and-integration.md": "66f59c8f3378fe34fd04ad76fcf3fa8830d425233e9545b1e60a11729f20f325",
+    "references/qualified-record-reconciliation.md": "bf91544511c8280c16763ef5a6d1f4c942ce58b8d5e9c8ef96f7db0cf3ad9361",
+    "references/trigger-cases.md": "8ba86bdf266bd25ebf4debc334f0aa4533936d3edcc3cd95f98e3af5b398f4b0",
+    "scripts/convergence.py": "8d638b68f378e463e22a781d9c210e62d8bac60f04a59e122a2891a00c267b88",
+    "scripts/impact_map.py": "a9a0d4b3ee06509cf9525ffe527f56ee8d5df7fad1dcddd53c520325300944d7",
+    "scripts/snapshot_reconcile.py": "468fbccc3c6a52f37c9dab84f2658ad9dc78b10472935996c5c50198ce711556",
+    "tests/test_convergence.py": "59bb892f801b4dabf22200a2f0a2c13965e216d84506ab9c772d7bad01942baa",
+    "tests/test_snapshot_reconcile.py": "6d7ee847c26db0e129ed4eebe3c45a3fa2ad41d7babda6a032cb88fb983d4514"
+  },
+  "removed_from_any_observed_tree": [],
+  "restored_exact_resource": {
+    "path": "references/deployment-identity-w4f.md",
+    "sha256": "4993bb82be6378336f8d638335edbbc36bb465ddbc3d14825583904e996644c9",
+    "tree_sha256": "f9ef11d2bdb119f72978d1a31f6ee1d75ba90026cc3f5a8fd37f9ae3aaa742cd"
+  },
+  "rollback": {
+    "baseline_archive": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+    "prefix": "skills/skill-library-governor/",
+    "prior_seed_archive": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+    "selected_previous_map": {
+      "SKILL.md": "2ac02256bed021b367fe0cb954491dcb80ab5dacd900c46acaedc059ce724ecc",
+      "agents/openai.yaml": "e04547587f1c259e32b20c0dbc0ec39ecfdb2bdf5733c9c698e6e24409a863ab",
+      "assets/example_capabilities.json": "ce78671316d6517d860649ce5d5f91f983a3104405b48652550e8fce22478e2b",
+      "assets/example_event.json": "f40e6af071e43641d5e4bd878f6f1add3d34ba966a1fbbb32825aee7282ada65",
+      "assets/example_snapshot.json": "3e3fbc73f901d2dff3a3fc1809ac1fe9a32a465d0820866080c8be10587c5825",
+      "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+      "examples/convergence.json": "e65a48b34ad512371fbda1f53db37466ba6f9271baecb4f53553ba2a3fdc0393",
+      "references/convergence-review.md": "867cbf9d91770aaccee6acb4d2cbc7c3e8fc6f14b8120624b9b08d46e1934f54",
+      "references/cross-surface-functional-convergence.md": "e77e7e26e2ab6594060e790802c04fefa075ad6b32ebd3cc6736bf0d650d7a72",
+      "references/cumulative-functional-closure.md": "5bb2849d026c2529aba7ae60f8179f8ccb4058ef8ee1358b082ee0d908f542e1",
+      "references/dynamic-change-and-rollback.md": "0b6b404727ff6c7688165ddfcc59d38581696780f2acfb99fa29d9b200e7ee52",
+      "references/portfolio-coverage-and-integration.md": "66f59c8f3378fe34fd04ad76fcf3fa8830d425233e9545b1e60a11729f20f325",
+      "references/qualified-record-reconciliation.md": "bf91544511c8280c16763ef5a6d1f4c942ce58b8d5e9c8ef96f7db0cf3ad9361",
+      "references/trigger-cases.md": "8ba86bdf266bd25ebf4debc334f0aa4533936d3edcc3cd95f98e3af5b398f4b0",
+      "scripts/convergence.py": "8d638b68f378e463e22a781d9c210e62d8bac60f04a59e122a2891a00c267b88",
+      "scripts/impact_map.py": "a9a0d4b3ee06509cf9525ffe527f56ee8d5df7fad1dcddd53c520325300944d7",
+      "scripts/snapshot_reconcile.py": "468fbccc3c6a52f37c9dab84f2658ad9dc78b10472935996c5c50198ce711556",
+      "tests/test_convergence.py": "59bb892f801b4dabf22200a2f0a2c13965e216d84506ab9c772d7bad01942baa",
+      "tests/test_snapshot_reconcile.py": "6d7ee847c26db0e129ed4eebe3c45a3fa2ad41d7babda6a032cb88fb983d4514"
+    }
+  },
+  "selected_file_map": {
+    "SKILL.md": "fef3cc3efcc6b309ca3993623c99d18e5ea34251cf5e1ffd536a8dc7b507b202",
+    "agents/openai.yaml": "e04547587f1c259e32b20c0dbc0ec39ecfdb2bdf5733c9c698e6e24409a863ab",
+    "assets/example_capabilities.json": "ce78671316d6517d860649ce5d5f91f983a3104405b48652550e8fce22478e2b",
+    "assets/example_event.json": "f40e6af071e43641d5e4bd878f6f1add3d34ba966a1fbbb32825aee7282ada65",
+    "assets/example_snapshot.json": "3e3fbc73f901d2dff3a3fc1809ac1fe9a32a465d0820866080c8be10587c5825",
+    "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+    "examples/convergence.json": "e65a48b34ad512371fbda1f53db37466ba6f9271baecb4f53553ba2a3fdc0393",
+    "references/convergence-review.md": "867cbf9d91770aaccee6acb4d2cbc7c3e8fc6f14b8120624b9b08d46e1934f54",
+    "references/cross-surface-functional-convergence.md": "e77e7e26e2ab6594060e790802c04fefa075ad6b32ebd3cc6736bf0d650d7a72",
+    "references/cumulative-functional-closure.md": "5bb2849d026c2529aba7ae60f8179f8ccb4058ef8ee1358b082ee0d908f542e1",
+    "references/deployment-identity-w4f.md": "4993bb82be6378336f8d638335edbbc36bb465ddbc3d14825583904e996644c9",
+    "references/dynamic-change-and-rollback.md": "0b6b404727ff6c7688165ddfcc59d38581696780f2acfb99fa29d9b200e7ee52",
+    "references/portfolio-coverage-and-integration.md": "66f59c8f3378fe34fd04ad76fcf3fa8830d425233e9545b1e60a11729f20f325",
+    "references/qualified-record-reconciliation.md": "bf91544511c8280c16763ef5a6d1f4c942ce58b8d5e9c8ef96f7db0cf3ad9361",
+    "references/trigger-cases.md": "8ba86bdf266bd25ebf4debc334f0aa4533936d3edcc3cd95f98e3af5b398f4b0",
+    "scripts/convergence.py": "8d638b68f378e463e22a781d9c210e62d8bac60f04a59e122a2891a00c267b88",
+    "scripts/impact_map.py": "a9a0d4b3ee06509cf9525ffe527f56ee8d5df7fad1dcddd53c520325300944d7",
+    "scripts/snapshot_reconcile.py": "468fbccc3c6a52f37c9dab84f2658ad9dc78b10472935996c5c50198ce711556",
+    "tests/test_convergence.py": "59bb892f801b4dabf22200a2f0a2c13965e216d84506ab9c772d7bad01942baa",
+    "tests/test_snapshot_reconcile.py": "6d7ee847c26db0e129ed4eebe3c45a3fa2ad41d7babda6a032cb88fb983d4514"
+  },
+  "semantic_dispositions": [
+    "Restore exact historical deployment-identity-w4f.md from f9ef11d2bdb1 tree. Separate account source, metadata, mounted and loader identities; reference linked from entrypoint.",
+    "Use latest qualified-record and snapshot/convergence implementations instead of older variants; preserve explicit unresolved partial overlap and independent qualified same-name records. No newest-wins or self authorization.",
+    "Retain cumulative-functional-closure and cross-surface-functional-convergence refs absent from mount, and reintroduce DIRECT decision previously dropped from decision list.",
+    "Review actual consumer contract only when required property/evidence/payload changes; no universal mandatory workflow or platform installation."
+  ],
+  "sources": {
+    "backup": {
+      "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+      "sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+    },
+    "derived_history": {
+      "archive": {
+        "name": "SKILL_DEVELOPMENT_SOURCES_2026-12-01 (1).zip",
+        "sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+        "verified_members": 59
+      },
+      "member": "03_RECOVERED_HISTORY/DEVELOPMENT_HISTORY_EN.md",
+      "scope": "Derived source report; not a full native history or independently observed historical experiment.",
+      "sha256": "db8842ed1d08885fbcd60233f3cc8e158004842a81215da3794ac8e43b0597fd"
+    },
+    "seed": {
+      "name": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+      "sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b"
+    }
+  },
+  "version": "1.4"
+}

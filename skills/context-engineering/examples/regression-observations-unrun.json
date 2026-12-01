@@ -1,0 +1,18 @@
+{
+  "baseline": {
+    "input_id": "original",
+    "label": null,
+    "run_id": null,
+    "status": "unrun"
+  },
+  "case_id": "C",
+  "configuration": "same-settings",
+  "context_id": "demo",
+  "schema_version": 1,
+  "variant": {
+    "input_id": "changed",
+    "label": null,
+    "run_id": null,
+    "status": "unrun"
+  }
+}

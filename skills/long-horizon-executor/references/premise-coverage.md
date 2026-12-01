@@ -1,0 +1,20 @@
+# Review a shared premise in a trajectory
+
+Use this only where the same premise could explain why materially different operations do not settle a consequential question, or where a source-grounded premise correction affects previously accepted work. A manual two-case check is enough when the dependency is obvious. This extension to the existing trajectory inspector gives advisory evidence coverage and impact. Use the applicable specialist to check the evidence, the goal owner to choose the next operation, and the existing workfront to compile a reviewed plan.
+
+1. Pin one target and one exact premise revision. Check what would differ if the premise were false. Review observed evidence for that contrast. Two correct checks that both assume the premise leave it open. A reproduced check can still be valuable within its stated purpose.
+2. Define the next operation by its consequence. A discriminator predicts distinct observations for the two cases. Preserve purposeful reproduction and authorized exploration. Route pertinent adverse evidence to the actual claim owner even while separate work proceeds.
+3. For a corrected or challenged premise, trace affected previously accepted results through known dependencies. Keep the original records. Change the current applicability of affected receipts and compile the existing workfront only after reviewing the interpretation. The inspector does not write receipts or change intake state.
+
+## Optional input
+
+Add a `premise_review` object to an otherwise ordinary v1 trajectory:
+
+- `target_id`, `premise_id` and `revision` identify the exact question within the proposal's target. If the premise materially changed, supply `changed_from` and a concrete `change_ref`. Old evidence remains visible. If a specialist establishes direct transfer, it needs an explicitly reviewed evidence row for the revised premise.
+- `evidence` lists linked `event_id`, original evidence `unit`, premise `revision`, and `bearing`. Use `CONDITIONAL` for evidence conditional on the premise, `INCONCLUSIVE` for an attempted discriminator that did not settle it, `SUPPORTS` or `REFUTES` for evidence directly bearing on it. Rows must reference observed trace results for this target. Give retellings the original unit ID. The earliest recorded event for each unit owns its operation ID, and a contradictory classification of one unit requires reconciliation.
+- `proposal` declares `kind` as `CONDITIONAL`, `DISCRIMINATOR`, `REPRODUCTION` or `EXPLORATION`. Give each of the last three a concrete `purpose`. A discriminator also declares `if_supported` and `if_refuted`. Exploration requires the existing declared authorized exploration bridge, and a label cannot clear a goal or access warning.
+- `dependencies` maps previously supported output IDs to their direct dependencies. Use the premise ID or another declared output ID as a dependency, an empty list to declare no relevant parents, and null when dependency coverage is unknown. Provide an acyclic graph for the reviewed slice.
+
+With different operations and distinct evidence units that leave the premise open, another conditional operation produces `SHARED_PREMISE_UNRESOLVED`. A current refutation produces `COUNTEREVIDENCE`; existing support beside it produces `EVIDENCE_CONFLICT`. A declared revision change or current refutation populates `recheck` for all known transitive dependents. `dependency_unknown` includes the downstream effects of unknown edges. `outside_declared_impact` describes the supplied graph and grants no new evidentiary status. A source correction, null edge, missing signal, or declared future discriminator proves no claim by itself. The trace report retains its existing authorization and execution limits.
+
+The review uses caller-supplied semantic identities, evidence judgments, and dependencies. Read source artifacts when those judgments matter. Do not infer actual fixation, decide whether an observed method is independent, or automatically trigger another tool from these signals.

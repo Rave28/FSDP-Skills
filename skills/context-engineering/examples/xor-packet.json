@@ -1,0 +1,8 @@
+{
+  "context_id": "demo",
+  "decision_id": "D",
+  "goal_revision": "g1",
+  "observations": {},
+  "proposed_action": null,
+  "schema_version": 1
+}

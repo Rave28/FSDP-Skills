@@ -1,0 +1,7 @@
+{
+  "task": "tilt",
+  "producer": "EV06-local-math",
+  "revision": "bb2193ce9ec0fdbc0d741950ad671c8c158dfb97f99d88ec0b30dbd18890dd80",
+  "input_sha256": "355078810e02e10e9e9e1fa2c947590243252de20c6193253b8fd1ef976f9e2c",
+  "output": "published.json"
+}

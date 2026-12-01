@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "scope": {
+    "project": "lab",
+    "branch": "capability",
+    "goal_revision": "new"
+  },
+  "tasks": [
+    {
+      "id": "base",
+      "state": "ACTIVE",
+      "contract": {
+        "subject": "base",
+        "input_revision": "r1",
+        "property": "checked result"
+      },
+      "needs": [],
+      "required_skills": [],
+      "reuse_goal_revisions": [
+        "old",
+        "new"
+      ],
+      "allowed_evidence": [
+        "LOCAL_CHECKED"
+      ]
+    },
+    {
+      "id": "build",
+      "state": "ACTIVE",
+      "contract": {
+        "subject": "build",
+        "input_revision": "r1",
+        "property": "checked result"
+      },
+      "needs": [
+        "base"
+      ],
+      "required_skills": [
+        {
+          "id": "domain",
+          "revision": "v2",
+          "kind": "SKILL"
+        }
+      ],
+      "reuse_goal_revisions": [
+        "new"
+      ],
+      "allowed_evidence": [
+        "LOCAL_CHECKED"
+      ]
+    },
+    {
+      "id": "other",
+      "state": "ACTIVE",
+      "contract": {
+        "subject": "other",
+        "input_revision": "r1",
+        "property": "checked result"
+      },
+      "needs": [],
+      "required_skills": [],
+      "reuse_goal_revisions": [
+        "new"
+      ],
+      "allowed_evidence": [
+        "LOCAL_CHECKED"
+      ]
+    },
+    {
+      "id": "commercial",
+      "state": "DEFERRED",
+      "contract": {
+        "subject": "commercial",
+        "input_revision": "r1",
+        "property": "checked result"
+      },
+      "needs": [],
+      "required_skills": [],
+      "reuse_goal_revisions": [
+        "new"
+      ],
+      "allowed_evidence": [
+        "LOCAL_CHECKED"
+      ]
+    },
+    {
+      "id": "frozen",
+      "state": "PROTECTED",
+      "contract": {
+        "subject": "frozen",
+        "input_revision": "r1",
+        "property": "checked result"
+      },
+      "needs": [],
+      "required_skills": [],
+      "reuse_goal_revisions": [
+        "new"
+      ],
+      "allowed_evidence": [
+        "LOCAL_CHECKED"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "recover",
+      "task": "base",
+      "operation": "recover",
+      "goal_revision": "new",
+      "needs": [],
+      "capabilities": [],
+      "admission": "LOCAL_ALLOWED",
+      "effect_key": null,
+      "payload_inputs": {}
+    },
+    {
+      "id": "build",
+      "task": "build",
+      "operation": "build",
+      "goal_revision": "new",
+      "needs": [],
+      "capabilities": [
+        {
+          "id": "domain",
+          "revision": "v2",
+          "kind": "SKILL"
+        },
+        {
+          "id": "runtime",
+          "revision": "v1",
+          "kind": "TOOL"
+        }
+      ],
+      "admission": "LOCAL_ALLOWED",
+      "effect_key": null,
+      "payload_inputs": {}
+    },
+    {
+      "id": "direct",
+      "task": "other",
+      "operation": "derive",
+      "goal_revision": "new",
+      "needs": [],
+      "capabilities": [],
+      "admission": "LOCAL_ALLOWED",
+      "effect_key": null,
+      "payload_inputs": {}
+    },
+    {
+      "id": "old",
+      "task": "commercial",
+      "operation": "sell",
+      "goal_revision": "new",
+      "needs": [],
+      "capabilities": [],
+      "admission": "LOCAL_ALLOWED",
+      "effect_key": null,
+      "payload_inputs": {}
+    },
+    {
+      "id": "protected",
+      "task": "frozen",
+      "operation": "rerun",
+      "goal_revision": "new",
+      "needs": [],
+      "capabilities": [],
+      "admission": "LOCAL_ALLOWED",
+      "effect_key": null,
+      "payload_inputs": {}
+    }
+  ]
+}

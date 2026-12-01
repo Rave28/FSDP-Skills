@@ -1,0 +1,81 @@
+{
+  "actions": {
+    "advance": {
+      "authority": "permitted",
+      "goal": "G",
+      "scope": "demo",
+      "source": "owner:1"
+    },
+    "recover": {
+      "authority": "permitted",
+      "goal": "G",
+      "scope": "demo",
+      "source": "owner:1"
+    }
+  },
+  "anchors": {
+    "a": {
+      "cost": 3,
+      "retention": "recoverable",
+      "revision": "r1",
+      "scope": "demo",
+      "source": "original:1"
+    },
+    "b": {
+      "cost": 2,
+      "retention": "recoverable",
+      "revision": "r1",
+      "scope": "demo",
+      "source": "original:1"
+    },
+    "g": {
+      "cost": 1,
+      "retention": "protected",
+      "revision": "r1",
+      "scope": "demo",
+      "source": "original:1"
+    },
+    "r": {
+      "cost": 1,
+      "retention": "uncertain_reentry",
+      "revision": "r1",
+      "scope": "demo",
+      "source": "original:1"
+    }
+  },
+  "context_id": "demo",
+  "coverage": "declared_complete",
+  "coverage_basis": "explicit synthetic enumeration",
+  "decision_id": "D",
+  "goal_revision": "g1",
+  "probes": {},
+  "schema_version": 1,
+  "worlds": {
+    "bad": {
+      "basis": "synthetic witness",
+      "outcomes": {
+        "advance": "prohibited",
+        "recover": "progress"
+      },
+      "values": {
+        "a": 0,
+        "b": 0,
+        "g": "G",
+        "r": "proof"
+      }
+    },
+    "good": {
+      "basis": "synthetic witness",
+      "outcomes": {
+        "advance": "progress",
+        "recover": "not_progress"
+      },
+      "values": {
+        "a": 1,
+        "b": 1,
+        "g": "G",
+        "r": "proof"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+interface:
+  display_name: Goal Continuation Sentinel
+  short_description: Align consequential continuations and return to the live parent
+    goal.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+  default_prompt: Use $goal-continuation-sentinel to resolve the next consequential
+    action against the governing goal.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

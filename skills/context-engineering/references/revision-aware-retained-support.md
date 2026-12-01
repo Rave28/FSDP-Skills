@@ -1,0 +1,33 @@
+# Revision-aware retained support
+
+## When to use
+
+Use after a consequential revision, interrupted work, or handoff where a useful result has several already justified ways to establish it. Context Engineering owns the current question and sufficiency of the representation. Conversation Context Recovery owns historical reconstruction; Context Continuity owns authorized retrieval; Long-Horizon Executor owns the actual next work. The helper does not replace these operations or the existing exact-anchor/change checkers. No additional check for an ordinary direct solution.
+
+## Conditional support algebra
+
+For a fixed claim c, let each reviewed route R be a conjunction of required observations and already supported dependent claims. Retain the declared support iff at least one whole route survives. Evaluate the acyclic dependency graph from roots. A changed source can invalidate one route while another survives. The result is exact for the declared Boolean support graph and fixed contracts, not a proof that the reviewed routes are logically sufficient, independent, complete or true. In particular retain shared guards in every route that consumes them. If a hidden assumption is discovered, revise the receiving contract and re-adjudicate affected supports; do not simply change the hash. Do not infer falsity from missing evidence. For alternative coupled worlds, preserve the joint relation: {(0,0),(1,1)} and {(0,1),(1,0)} have the same marginals and different answers to x=y. A projection of marginal values alone is insufficient for that question.
+
+The target-fiber principle is: C(r)=C(s) implies A_q(r)=A_q(s) for every admitted r,s. Establish it by derivation or an appropriately scoped verification before relying on a projected field set. Hash equality implements the declared matching condition; it is not the implication itself. A provider-identity query must retain provider identity. The old result remains historically valid under its original premises even when its current use is held.
+
+## Concrete contract
+
+Use `python -B scripts/retained_support.py ROOT CONTRACT.json SNAPSHOT.json --contract-sha256 PIN --snapshot-sha256 PIN`. Both pins are SHA-256 of canonical UTF-8 JSON (`sort_keys=True`, `separators=(',',':')`, `ensure_ascii=False`, `allow_nan=False`). Independently select the receiving contract and current source observations; never build them merely by copying the producer result. Use trusted local sources only. A matching digest establishes an association, not source authenticity.
+
+Contract schema: `schema_version:1`, `scope:{project,branch,goal}`, `facts:{fact_id:{source,mode,keys,fields}}`, `claims:{claim_id:{claim:{...},routes:[{id,facts:{fact_id:expected_digest},depends:{claim_id:expected_claim_digest},witness:fact_id}]}}`. `claim` explicitly describes the property, value, units and scope as needed. A route requires a byte-bound witness fact included among its facts. The witness is an already reviewed supporting record, not automatically a mathematical certificate. Facts and dependencies are AND within a route, OR across routes. The claim graph must be acyclic; cyclic reasoning is not decided by this helper. Keep contracts immutable between snapshots; a change of claim or scope requires new review, not automatic re-pinning. The helper binds dependencies to exact claim content and the survival of at least one support.
+
+Snapshot schema: `schema_version:1`, same `scope`, `sources:{source_id:{state,path,sha256,ref}}`. State `ADMITTED` requires a selected relative local path and exact raw SHA-256. `HELD`, `WITHDRAWN`, `UNAVAILABLE` require null path/hash. `ref` is the declared locator of the source, not authenticated provenance. Missing sources are unobserved. The helper opens only used, admitted files within ROOT; rejects path traversal and symlinks; bounds input and read bytes. Do not use it as a sandbox for hostile concurrent filesystem mutation. No network access, writing or execution of source content.
+
+Fact modes:
+
+- `BYTES`: hash raw bytes, empty keys/fields; appropriate only if content equivalence is sufficient.
+- `IDENTITY_BYTES`: canonical digest of `{ref:observed_ref,sha256:actual_byte_digest}`, empty keys/fields. The locator must be independently admitted. This retains identity in addition to bytes, not authentication.
+- `JSON_FIELDS`: exact top-level `keys` must match parsed object keys (reject unknown fields and duplicate JSON keys); `fields` selects a nonempty subset. Hash the typed selected dictionary. This deliberately limited projection is not a general parser or semantic matcher. Retain full source digest and actual selected locator in the result. New schema fields require review even when they look irrelevant.
+
+Read `RETAINED_DECLARED_SUPPORT` as at least one declared route matched under the pinned receiving contract. `REVIEW_REQUIRED` means no such route matched; the historical result is not refuted. The report records fact-level source statuses, routes/reasons, current scope and pins. It does not prove scientific validity, permission, independent evidence, native history, actual model exposure, or that a subsequent task executed.
+
+## Worked restricted example
+
+Two mandatory unit-slot orders, A forced into slot 1 and B into slot 2. Available advance 2 arrives before A, costs 6 and 2, A receives residual 8 at completion and B receives 5 at completion; no other outflow. Relative to opening free cash, the relevant prefixes are 0,2,-4,4,2,7. Minimum opening cash is 4 in this declared model. The threshold depends on the event sequence, costs, settlement, availability and acceptance conditions, not the proposed opening cash. The instance-bound policy/receipt, however, depends on the full model input. If proposed opening changes from 4 to 5, keep the threshold via the reviewed forced-order proof and re-evaluate the instance. The old exact-input receipt remains historical, not current evidence. If settlement timing, acceptance, costs or availability change, the retained projection must reflect the change; the old threshold proof may no longer apply. In a non-forced calendar with an information-dependent policy, the example is not sufficient: solve the actual model. Do not equate threshold preservation with complete financial feasibility or accounting validation.
+
+For each meaningful change, prefer to perform the newly eligible actual operation. Save only the needed source/contract locators, surviving support, scoped open obligation and next action in the existing continuation record. Use Feedback to Method Memory to retain a conditional cue only when it adds reusable value; do not change the native Memory setting or claim a measured behavioral benefit.

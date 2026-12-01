@@ -1,0 +1,20 @@
+{
+  "admissions": {
+    "artifact": "86294f7501e4905a1e53cb712cfd2c56cefe81c6e0831ad5d37de9192f68ce7f",
+    "governing": "76752e15d19cbeb4503d24f26113287de7065bb0e0bfc4a65dbcd39360408dc9"
+  },
+  "branch_id": "branch",
+  "goal_revision": "current-goal",
+  "project_id": "project",
+  "schema_version": 1,
+  "slots": {
+    "artifact": "DEPENDENCY",
+    "derived": "BRANCH",
+    "goal": "BRANCH",
+    "governing": "GOVERNING",
+    "method": "BRANCH",
+    "negative": "BRANCH"
+  },
+  "target_segment": "B",
+  "target_through": 5
+}

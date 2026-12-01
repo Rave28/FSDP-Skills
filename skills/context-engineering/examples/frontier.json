@@ -1,0 +1,28 @@
+{
+  "branches": {
+    "B": {
+      "deferrals": 0,
+      "goal_revision": "g1",
+      "reason": "await milestone",
+      "review_after_deferrals": null,
+      "reviewed_deferrals": 0,
+      "reviewed_events": {},
+      "source": "plan:1",
+      "state": "deferred",
+      "triggers": [
+        "milestone"
+      ]
+    }
+  },
+  "context_id": "demo",
+  "events": {
+    "milestone": {
+      "seq": 6,
+      "source": "milestone receipt",
+      "state": "met"
+    }
+  },
+  "frontier_seq": 8,
+  "goal_revision": "g1",
+  "schema_version": 1
+}

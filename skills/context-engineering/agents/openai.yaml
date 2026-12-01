@@ -1,0 +1,13 @@
+interface:
+  display_name: Context Engineering
+  short_description: Preserve task-relevant meaning, dependencies and evidence; proactively
+    prevent context loss and repair drift.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
