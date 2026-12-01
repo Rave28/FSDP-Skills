@@ -1353,6 +1353,22 @@
     },
     {
       "files": {
+        "SKILL.md": "5dc9e749510a87de9b08bf777da5c856346a2f879b171c3f22fc294ea33810ff",
+        "agents/openai.yaml": "fdc91b5be5ba6cf6887a03cbce7ad327460497eedc90087f6b03a1e31c199ec8",
+        "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+        "scripts/linkage_guard.py": "29a43bbe2e3cdbf151425969983ec529ea0280333acf724cbbb59d292219e327",
+        "tests/test_linkage_guard.py": "cd9fdb819b6e56e8fde270542c332486c5560046bdf7cb7fb78e5c258d445a1c",
+        "tests/test_revision_binding.py": "f72e2b61c68db37efe3763fcd7bdedc0855afa09e50eb728e7ac7fd27b73311a"
+      },
+      "last_change_note": "ENHANCE v1.1, scoped current-source repair. Exact identifier and declared target/revision binding, conservative abstention; original 11 plus 21 new synthetic tests. Complete mounted source and pinned entry match; unavailable full backup resource comparison explicitly open.",
+      "name": "scientific-reference-guard",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/scientific-reference-guard.json",
+      "status": "ADMITTED",
+      "version": "1.1"
+    },
+    {
+      "files": {
         "SKILL.md": "58a1b8ce41c259f08800a90220b8e3796239ca4b7a2388e35628136ceb021815",
         "agents/openai.yaml": "ab56ec37872f4c2a0046b55ae22d37cfdffc5acbde2effe21bde99269a891e1d",
         "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",

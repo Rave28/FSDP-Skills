@@ -1,0 +1,75 @@
+{
+  "admission_scope": "Not admitted. Cumulative closure blocked by inaccessible indexed historical trees. Local candidate available, not installed.",
+  "base_main_observed": "d4ca6da34dba288512090a4f1c9311be56bdd687",
+  "decision": "ENHANCE_CANDIDATE",
+  "limits": [
+    "Mount/reader are distinct surfaces; native activation not verified.",
+    "Backup resource bytes and inaccessible original archives not verified.",
+    "No protected task/answer/checker or actual historic receiver run used.",
+    "Synthetic tests do not certify priority, external publication chronology, real receiver learning or model uplift."
+  ],
+  "next": "Recover exact backup/resource tree, seed if applicable, and indexed historical owner maps plus origin records; compare to candidate and resolve material differences.",
+  "operations": [
+    "Preserve original dated V3 authority card bytes, qualify stale authority and financial priority.",
+    "Bind source revision to dependent claim, independent conditional proof survives."
+  ],
+  "package_sha256": "de907af40d8a334289979121f72e8631bda568b5fdae78d990204d7e7855e51c",
+  "preservation": {
+    "added": [],
+    "deleted": [],
+    "intentionally_changed": [
+      "SKILL.md"
+    ],
+    "unchanged": [
+      "agents/openai.yaml",
+      "assets/icon.svg",
+      "references/project-authority.md",
+      "references/source-protocol.md"
+    ]
+  },
+  "rollback": "Retain exact mounted source map, previous main and local package; revert scoped candidate if recovered historical functions conflict.",
+  "selected_files": {
+    "SKILL.md": "2f25806e451510fc1afdafeb46a248c16a8cc6290d854e685cdaceffc9dabfc8",
+    "agents/openai.yaml": "38e4cf207c8f1f35321dc04993b0d7d341152580c26455adcf13e2c7264a6371",
+    "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+    "references/project-authority.md": "dece4c4865756b77afd6ff4890ccdf85c7866f3113bbf621d16002985b8344aa",
+    "references/source-protocol.md": "15fa1e18b938c83e0a863cd539da6e6eba0a26b9680a531387dcf3c9d364c5b1"
+  },
+  "skill": "fsdp-source-provenance",
+  "source_binding": {
+    "authority": "actual repo WORKFRONT and live owner task; no historical permission revival",
+    "backup_archive_sha256_recorded_in_workfront": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_full_tree_verified": false,
+    "historical_trees_compared_in_current_turn": 0,
+    "mount_matches_backup_entry": true,
+    "mount_matches_seed_entry": true,
+    "mounted_entry_sha256": "4aaece6df24383d63f9dd2d87c0453931ceb0b311712c5d43e48db56cac07ff1",
+    "mounted_file_map": {
+      "SKILL.md": "4aaece6df24383d63f9dd2d87c0453931ceb0b311712c5d43e48db56cac07ff1",
+      "agents/openai.yaml": "38e4cf207c8f1f35321dc04993b0d7d341152580c26455adcf13e2c7264a6371",
+      "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+      "references/project-authority.md": "dece4c4865756b77afd6ff4890ccdf85c7866f3113bbf621d16002985b8344aa",
+      "references/source-protocol.md": "15fa1e18b938c83e0a863cd539da6e6eba0a26b9680a531387dcf3c9d364c5b1"
+    },
+    "pinned_backup_entry_sha256": "4aaece6df24383d63f9dd2d87c0453931ceb0b311712c5d43e48db56cac07ff1",
+    "pinned_historical_tree_count": 3,
+    "pinned_seed_entry_sha256": "4aaece6df24383d63f9dd2d87c0453931ceb0b311712c5d43e48db56cac07ff1",
+    "raw_archive_access": "DENIED_OR_NO_AUTHORIZED_MATERIALIZATION_PATH",
+    "reader_observation": "reader matches exposed current entrypoint body",
+    "source_vault_name": "SKILL_DEVELOPMENT_SOURCE_VAULT_20261201(2).zip",
+    "source_vault_sha256_recorded_in_handoff": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "stage": "W03D.2",
+  "state": "BLOCKED_HISTORICAL_SOURCE_LOCAL_CANDIDATE_VALIDATED",
+  "validation": {
+    "common_public_semantic_methods": 8,
+    "finite_map_subset_comparisons": 3584,
+    "full_repository_local": "Not executed: direct local checkout previously DNS-blocked. Remote CI required.",
+    "guard_methods": null,
+    "observed_model_trials": 0,
+    "package": "PASS: exact member digests and CRC; validator passed",
+    "reviewer_ledger_methods": null,
+    "runtime": "Python 3.13.5; PyMuPDF 1.26.7 for guard"
+  },
+  "version": "unversioned-local"
+}

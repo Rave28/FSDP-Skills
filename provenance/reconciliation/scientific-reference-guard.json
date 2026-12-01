@@ -1,0 +1,81 @@
+{
+  "admission_scope": "Independent current-source repair only: no indexed historical tree or seed alternative; actual complete mount and pinned backup entry identity. Full backup resource comparison remains unavailable; reopen on a distinct recovered resource.",
+  "base_main_observed": "d4ca6da34dba288512090a4f1c9311be56bdd687",
+  "decision": "ENHANCE",
+  "limits": [
+    "Mount/reader are distinct surfaces; native activation not verified.",
+    "Backup resource bytes and inaccessible original archives not verified.",
+    "No protected task/answer/checker or actual historic receiver run used.",
+    "Synthetic tests do not certify priority, external publication chronology, real receiver learning or model uplift."
+  ],
+  "operations": [
+    "Preserve original 11 tests and five source paths.",
+    "Strict DOI/arXiv token and raw span identity; full author names; ambiguous entry/identifier abstention; malformed record handling.",
+    "Declared target binding, unique/ordered numbered revision sequence, conditional absence scope; retain legacy valid result labels.",
+    "21 additional tests; baseline first red 9 failures and 7 errors across 15 methods/subtests; follow-up red five failures across 21 methods; final 32/32 with actual exit 0.",
+    "Official history and entry-boundary authentication remain external prerequisites."
+  ],
+  "package_sha256": "f6c4f9353a55b338745e0a030543a598a71e64f892f2f3e827645c2056717033",
+  "preservation": {
+    "added": [
+      "tests/test_revision_binding.py"
+    ],
+    "deleted": [],
+    "intentionally_changed": [
+      "SKILL.md",
+      "scripts/linkage_guard.py"
+    ],
+    "unchanged": [
+      "agents/openai.yaml",
+      "assets/icon.svg",
+      "tests/test_linkage_guard.py"
+    ]
+  },
+  "rollback": "Retain exact mounted source map, previous main and local package; revert scoped candidate if recovered historical functions conflict.",
+  "selected_files": {
+    "SKILL.md": "5dc9e749510a87de9b08bf777da5c856346a2f879b171c3f22fc294ea33810ff",
+    "agents/openai.yaml": "fdc91b5be5ba6cf6887a03cbce7ad327460497eedc90087f6b03a1e31c199ec8",
+    "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+    "scripts/linkage_guard.py": "29a43bbe2e3cdbf151425969983ec529ea0280333acf724cbbb59d292219e327",
+    "tests/test_linkage_guard.py": "cd9fdb819b6e56e8fde270542c332486c5560046bdf7cb7fb78e5c258d445a1c",
+    "tests/test_revision_binding.py": "f72e2b61c68db37efe3763fcd7bdedc0855afa09e50eb728e7ac7fd27b73311a"
+  },
+  "selected_git_tree": "835c6c6d4ab35f7647ce2e64681492ec102984e4",
+  "skill": "scientific-reference-guard",
+  "source_binding": {
+    "authority": "actual repo WORKFRONT and live owner task; no historical permission revival",
+    "backup_archive_sha256_recorded_in_workfront": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_full_tree_verified": false,
+    "historical_trees_compared_in_current_turn": 0,
+    "mount_matches_backup_entry": true,
+    "mount_matches_seed_entry": null,
+    "mounted_entry_sha256": "a155020e4ee8560626c1d2a9c8aa969e0d98338d030b6cceafaf526e37206eec",
+    "mounted_file_map": {
+      "SKILL.md": "a155020e4ee8560626c1d2a9c8aa969e0d98338d030b6cceafaf526e37206eec",
+      "agents/openai.yaml": "fdc91b5be5ba6cf6887a03cbce7ad327460497eedc90087f6b03a1e31c199ec8",
+      "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+      "scripts/linkage_guard.py": "24fc9fb4136b843b631cbdbc51d299d7d1cab05008cf22940eb0b5d800248058",
+      "tests/test_linkage_guard.py": "cd9fdb819b6e56e8fde270542c332486c5560046bdf7cb7fb78e5c258d445a1c"
+    },
+    "pinned_backup_entry_sha256": "a155020e4ee8560626c1d2a9c8aa969e0d98338d030b6cceafaf526e37206eec",
+    "pinned_historical_tree_count": 0,
+    "pinned_seed_entry_sha256": null,
+    "raw_archive_access": "DENIED_OR_NO_AUTHORIZED_MATERIALIZATION_PATH",
+    "reader_observation": "reader matches exposed current entrypoint body",
+    "source_vault_name": "SKILL_DEVELOPMENT_SOURCE_VAULT_20261201(2).zip",
+    "source_vault_sha256_recorded_in_handoff": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "stage": "W03D.3",
+  "state": "LOCAL_VALIDATED_SCOPED_CURRENT_SOURCE_ADMISSION_PENDING",
+  "validation": {
+    "common_public_semantic_methods": 8,
+    "finite_map_subset_comparisons": 3584,
+    "full_repository_local": "Not executed: direct local checkout previously DNS-blocked. Remote CI required.",
+    "guard_methods": 32,
+    "observed_model_trials": 0,
+    "package": "PASS: exact member digests and CRC; validator passed",
+    "reviewer_ledger_methods": null,
+    "runtime": "Python 3.13.5; PyMuPDF 1.26.7 for guard"
+  },
+  "version": "1.1"
+}

@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W03D partial, source recovery required
+
+W04A remains closed. W03D has four scheduled owners. Authorized raw materialization of the pinned source vault, backup, seed and alternative archives returned no bytes; nine indexed historical trees (reviewer 4, provenance 3, 3LM 2) remain unreviewed. The current-source local candidates of those three owners are validated but BLOCKED for cumulative historical reconciliation, not admitted to the library. No protected materials were replayed. Scientific Reference Guard has zero indexed historical trees and no seed alternative, with complete mounted source and a matching pinned backup entrypoint; select scoped current-source v1.1 repair independently. Full backup resource identity remains unverified; reopen if new distinct resources emerge. Guard status IN_PROGRESS until exact PR/main CI.
+
+46 distinct local deterministic test methods (32 guard, six reviewer ledger, eight common semantic methods); 3,584 finite map/subset comparisons. Four locally validated packages, only guard submitted for admission. See owner records and `docs/W03D_SEMANTIC_REVIEW_NOTES.md`. Counts: 69 closed, 166 review-pending, three blocked, one in progress, 16 special. Original 255 names and 57 batches unchanged.
+
+## Next exact run card — W03D source recovery and continuation
+
+`W03D_01_RECOVER_EXACT_HISTORICAL_OWNER_SOURCES_AND_CONTINUE_RECONCILIATION`
+
+Finish scoped guard admission and its observed CI closure independently. Recover only the exact W03D owner slice of the authorized backup and historical object maps, origin records and nine indexed trees (or pinned source vault and backup); compare with the prepared local candidates, then admit the three remaining owners. Reuse unchanged local tests, rerun only if selected code, contracts or runtime change. No claim of complete W03D, no W03E execution in this stage window. Respect the source access denial; do not repeat it without changed access.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W04A complete
 
 All five W04A owners reconciled and admitted: Source-Driven Development 1.4 KEEP_NEWER (PR #34, main CI 46645579892); Doubt-Driven Development 1.2 RESTORE_ENHANCE (PR #35, main CI 46646597836); Premortem 1.2 RESTORE_ENHANCE, Spec-Driven Development unversioned KEEP and Planning and Task Breakdown 1.1 ENHANCE (PR #36, exact main `d0c7097360bb648297d8bd248eb121665b0491da`, tree `a1821144f366c0ab893fbda21d05b09a8341c99a`, PR CI 46648422729 and main CI 46648562069 successful). 54 selected files, five exact validated packages, 106 distinct local deterministic test methods (80 original helper + 26 public fixtures; combined fixtures rechecked 26/26). See `provenance/reconciliation/W04A_RESULT.json`. Four historical containing archives unavailable at the record level; retained exact indexed trees and three alternate packages; full seed unavailable. Native installation and actual model benefit remain unverified.
