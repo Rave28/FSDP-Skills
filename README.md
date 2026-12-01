@@ -1,13 +1,24 @@
 # FSDP Skills
 
-Private development repository for the FSDP Cognitive Discovery Skill library.
+Private, version-controlled development library for FSDP Cognitive Discovery.
 
-**Bootstrap state: INITIALIZING.** This repository is the intended source of truth for maintained Skill sources, not a claim that all historical packages are imported or that any host has installed them.
+## Mission
 
-Mission: develop useful, valid, original and transferable cognitive, scientific, engineering and professional capabilities. Prefer strong direct reasoning when sufficient. Preserve useful independent operations, negative results, applicability conditions and rollback versions. Do not rank pure scientific discovery by financial cost or require a causal method experiment for ordinary invention.
+Develop useful, valid, original and transferable scientific, mathematical, engineering and professional reasoning operations. Direct reasoning is a valid success. Preserve independent useful capabilities, failure cases, corrected mechanisms and scientific value without financial ranking of pure research. A verified artifact or successful local test is not proof of model uplift.
 
-The historical Skill Development Source Vault remains a separate read-only evidence corpus. Raw conversations, private account identifiers, credentials, protected evaluations and held-out answers must not be committed here.
+## Start here
 
-Each maintained Skill will live under `skills/<name>/`, with its complete admitted entrypoint and resources. Git history is the revision record. A generated catalog identifies source revisions, validation scope, holds and native-installation status. See AGENTS.md and docs/WORKFLOW.md once the bootstrap is complete.
+- `AGENTS.md`: rules for ChatGPT, Codex and other authorized development agents.
+- `docs/WORKFLOW.md`: contribution, validation, release and rollback.
+- `docs/ARCHITECTURE.md`: library structure and source authority.
+- `docs/SECURITY.md`: scope and protected evidence exclusions.
+- `docs/INITIAL_IMPORT.md`: exact seed, import procedure and remaining holds.
+- `catalog/library.json`: authoritative inventory for this checked-out revision. `BOOTSTRAP_EMPTY` means infrastructure only; `IMPORTED` identifies the admitted trees, not native installation.
 
-Repository changes, local packages, host installation, real invocation and measured model benefit are distinct states.
+```bash
+python -B tools/library.py check
+python -B -m unittest discover -s tests
+python -B tools/library.py package context-continuity --out dist
+```
+
+The package command requires an admitted source tree and produces `dist/context-continuity/skill.zip`. See the import guide before using it on an empty bootstrap. The historical Skill Development Source Vault is retained separately. Never commit raw private conversations, account exports, credentials or held-out evaluation materials.

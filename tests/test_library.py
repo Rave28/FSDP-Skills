@@ -1,0 +1,77 @@
+import hashlib
+import json
+import pathlib
+import sys
+import tempfile
+import unittest
+import zipfile
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'tools'))
+import library
+
+class LibraryTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = pathlib.Path(self.temp.name)
+        self.skill = self.root / 'skills' / 'demo-skill'
+        (self.skill / 'agents').mkdir(parents=True)
+        (self.skill / 'SKILL.md').write_text('---\nname: demo-skill\ndescription: A test fixture.\n---\n# Demo\n', encoding='utf-8')
+        (self.skill / 'agents/openai.yaml').write_text('interface:\n  display_name: Demo\n', encoding='utf-8')
+        (self.root / 'catalog').mkdir()
+        self.catalog = {'schema': 1, 'state': 'IMPORTED', 'skills': [{'name':'demo-skill','status':'ADMITTED','source':'fixture','files':library.file_map(self.skill)}]}
+        self.save()
+    def save(self):
+        (self.root/'catalog/library.json').write_text(json.dumps(self.catalog),encoding='utf-8')
+    def test_valid(self):
+        self.assertEqual(library.check(self.root)['admitted'],1)
+    def test_tamper(self):
+        (self.skill/'SKILL.md').write_text('changed',encoding='utf-8')
+        with self.assertRaises(ValueError): library.check(self.root)
+    def test_extra(self):
+        (self.skill/'extra.txt').write_text('extra',encoding='utf-8')
+        with self.assertRaises(ValueError): library.check(self.root)
+    def test_missing(self):
+        (self.skill/'agents/openai.yaml').unlink()
+        with self.assertRaises(ValueError): library.check(self.root)
+    def test_duplicate(self):
+        self.catalog['skills'] *= 2; self.save()
+        with self.assertRaises(ValueError): library.check(self.root)
+    def test_wrong_name_even_when_rehashed(self):
+        p=self.skill/'SKILL.md'; p.write_text(p.read_text().replace('demo-skill','wrong-skill'))
+        self.catalog['skills'][0]['files']=library.file_map(self.skill); self.save()
+        with self.assertRaises(ValueError): library.check(self.root)
+    def test_hold_no_tree(self):
+        self.catalog['skills'].append({'name':'held-skill','status':'HOLD','reason':'protected source','files':{}}); self.save()
+        self.assertEqual(library.check(self.root)['held'],1)
+        with self.assertRaises(ValueError): library.package(self.root,'held-skill',self.root/'dist')
+    def test_traversal(self):
+        for p in ['../x','a/../x','/abs','a\\b','a//b','C:/secret']:
+            with self.subTest(p=p), self.assertRaises(ValueError): library.safe_path(p)
+    def test_symlink(self):
+        (self.skill/'link').symlink_to(self.skill/'SKILL.md')
+        with self.assertRaises(ValueError): library.file_map(self.skill)
+    def test_protected_member(self):
+        (self.skill/'heldout_frozen.json').write_text('{}')
+        with self.assertRaises(ValueError): library.file_map(self.skill)
+    def test_package_exact_and_reproducible(self):
+        a=library.package(self.root,'demo-skill',self.root/'out1')
+        b=library.package(self.root,'demo-skill',self.root/'out2')
+        self.assertEqual(a.read_bytes(),b.read_bytes())
+        with zipfile.ZipFile(a) as z:
+            self.assertEqual(z.testzip(),None)
+            for fn,digest in library.file_map(self.skill).items():
+                self.assertEqual(hashlib.sha256(z.read('demo-skill/'+fn)).hexdigest(),digest)
+    def test_bad_seed_rejected_before_write(self):
+        p=self.root/'bad.zip'
+        with zipfile.ZipFile(p,'w') as z: z.writestr('../x','x')
+        with self.assertRaises(ValueError): library.read_seed(p)
+    def test_seed_import(self):
+        p=self.root/'good.zip'; data={f'skills/demo-skill/{fn}':(self.skill/fn).read_bytes() for fn in library.file_map(self.skill)}
+        data['catalog/library.json']=json.dumps(self.catalog).encode(); data['provenance/initial-import.json']=b'{}'
+        with zipfile.ZipFile(p,'w') as z:
+            for n,b in data.items(): z.writestr(n,b)
+            z.writestr('SEED_MANIFEST.json',json.dumps({n:hashlib.sha256(b).hexdigest() for n,b in data.items()}))
+        dest=self.root/'dest'; dest.mkdir(); library.import_seed(dest,p,hashlib.sha256(p.read_bytes()).hexdigest())
+        self.assertEqual(library.check(dest)['admitted'],1)
+        self.assertRaises(ValueError,library.import_seed,dest,p,hashlib.sha256(p.read_bytes()).hexdigest())
+if __name__=='__main__': unittest.main()
