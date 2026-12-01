@@ -324,3 +324,8 @@
 
 - Reconcile five nested converted owners against exact backup entrypoint pins, actual reader bodies and 24 mounted files. All five entrypoint and reader matches verified; no standalone historical trees indexed for these owners; full backup/seed container identities remain unresolved. 19 mounted files retained, five entrypoints enhanced and six new resources; 30 selected files and five exact packages.
 - Preserve existing workflows while qualifying behavioral RED evidence, externally valid publication boundaries, error-effect semantics and review of consumer-visible continuation. Add signature-preserving exact bounded local trace reduction; synthetic bad/fixed API contrast and 18 distinct methods passed. Seven-event trace reduces to three ordered operations under the declared probe (51 calls); no production defect, native installation, runtime routing or measured model improvement claimed. Workfront closure requires exact-tree PR and main CI.
+
+## W04B verified closure — 2026-12-01
+
+- PR #54 admitted five exact owner trees at `81d3005a22dc98c22078b6d1570efd96b261d8d5`, reviewed/main tree `cf4f1de7cf4ec20ae7764c031e3fffc5bc8dcd73`; PR CI 46755355652 and main CI 46759718337 succeeded. Five nested backup entrypoint pins and reader body matches; 24 mounted files, 30 selected files, five exact packages, one shared 18-method synthetic suite. No standalone historical maps indexed; preserve full parent-container limitations. No claim of production defect or model efficacy.
+- Receipt-only closure preserves all Skill, catalog, scope, schedule, workflow and local evidence bytes. 98 active reconciled, 93 ordinary pending, 16 special, 48 excluded; 20/48 active batches complete. W02H protected hold unchanged; W04E.1 next, not started.
