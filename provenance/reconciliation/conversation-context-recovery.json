@@ -1,0 +1,289 @@
+{
+  "added_from_backup": [
+    "references/selective-consumer-handoff.md"
+  ],
+  "added_from_seed": [
+    "references/selective-consumer-handoff.md"
+  ],
+  "backup_file_map": {
+    "SKILL.md": "93118d3b164c64d153ec63f639d384650dbb168c464a1107d213af22555ee08e",
+    "agents/openai.yaml": "8d8f589379390aef1ee7611421d04620cad0b626ab2110078db4c4272f4f59b1",
+    "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+    "examples/recovery-case.json": "5eb3dc575fe4c880d07a751dfff1ed9e586de53480e28a8e075ff3fbf113d37e",
+    "examples/recovery-expected.json": "9b344cff44d0704a9f4b9d04f4db5875db36b25049628f6209c136317f0794dd",
+    "examples/recovery-intent.json": "bbc094a986b139c4d08beb5f5d6ecf521f36d250ad9321e74e1df4671ece0102",
+    "examples/recovery-pins.json": "13726f487d0292b252603773fbf8be85f2e035b60160d563b95758a6cc87bcb7",
+    "examples/recovery-sources/B.txt": "5786b294e8449ca9c7325c373776c5d4cadfcdf5ef7347be0b7d0908f17e2a5b",
+    "examples/recovery-sources/D.txt": "97062d614d61b61972cb48e1c85d7511800d75422283e30cccb81027b50aa3e1",
+    "examples/recovery-sources/G.txt": "64e3f341f2916063fa2a1b390f547c1244247ea485a4d830019216de6ee4520c",
+    "examples/recovery-sources/P.txt": "2a988d73e74699d6f631e54ce05a74ebd7709bd27814fc84a919aec967742d1c",
+    "examples/recovery-sources/S.txt": "0cabad7a41811a52ea1295399f2ee22853e00ad1fbbf856e2cc374602a83e711",
+    "references/declared-lineage-checker.md": "e2a874d021f0f41d82ec185927fea53730548e3199bd439c00ac38a5ef8e1f80",
+    "references/gap-aware-recovery.md": "0a197daa0373aa6648af1da0d983e0ec42c780d57b4991980ded2486c49b3a4a",
+    "references/index-and-artifacts.md": "7b934ffdb8482572e616549f9d00d7d0dcd79be1971780547d7f091b4f86621c",
+    "references/lineage-recovery-method.md": "73033ae83982b5d7f73c43c690ee465f6dcb2982610b2f2aaa5752ff30bca10e",
+    "references/reconstruction.md": "0c376610548c8ad8ad5234787d1b7631a549c1d6f42e9c5ac08cc993a8cda541",
+    "references/recovery-capsule.md": "c6597451862d70252cbc66a2abdc638d8ff16ffa49cc1543d7a59e6a2a772a6b",
+    "references/scoped-access-recovery.md": "6dcc1a887322aac088b12b3036d0aa7c7dab2349c83560f7a4bcfd7e408bc1a7",
+    "scripts/inspect_lineage.py": "ae37dcf05fabccd04dcaaffa4e986648daf9b6ba3967cbf0be355df5e776ba71",
+    "scripts/recover_context.py": "0d148ce26b9ad1fef9b52718db0a260ba9da0de0f7a83a476bfb07a3468b905c",
+    "scripts/recover_projection.py": "e39125cee92fcebbeb2f9b0914da70a3e7b9c74b03a458a111804dadad4c271b",
+    "scripts/test_inspect_lineage.py": "a1f1addc8dbf79c0b46cdc1e51f6c427803393f89e16e1e37c49fdf42287be4e",
+    "scripts/test_recover_projection.py": "8742ab365ecaf13e70e6ab44ded95b6a288108510aca9be179764bcf630362bf"
+  },
+  "claim_boundary": "Source tree reconciliation, declared contract checks and tested software behavior only; no exhaustive historical semantic coverage, native activation or measured model efficacy.",
+  "cross_owner_check": "tests/test_w02a_consumer_handoff.py (12 local public synthetic contract tests)",
+  "decision": "ENHANCE",
+  "fresh_local_tests": {
+    "count": 59,
+    "inherited": 59,
+    "log_sha256": "5065d99a7a9bf9e31e2f85becba1dcae8ef2adf02b0dfdce79e6708eb32f38d6",
+    "new": 0,
+    "result": "PASS"
+  },
+  "historical_changed_relative_paths": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "assets/icon.svg"
+  ],
+  "historical_resource_trees": [
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "agents/openai.yaml"
+      ],
+      "entry_sha256": "3a2f351b0491017aea66e04dd01582bdb48ed9f2b297aaa26045c1f56c2b1934",
+      "exact_selected_members": 4,
+      "heading": "Conversation Context Recovery — v1.0",
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V2.zip!/records/FSDP Cognitive Discovery Lab/skill(20261125-200018).zip!/conversation-context-recovery/",
+      "observed_members": 6,
+      "source_archive_sha256": "40904bd3033a5971599751aa9e8d9d5f11ff609cca89d918452d614580012dbb",
+      "tree_sha256": "94c0e0c91a6be94c228e646d31f916feeb20ef71aa82835b0692efa5079b82b3",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "agents/openai.yaml"
+      ],
+      "entry_sha256": "a11e92ab349c56fa90826d8ff54ba4a52d736e17f14d4c1d2ffc63e665b77df4",
+      "exact_selected_members": 5,
+      "heading": "Conversation Context Recovery — v1.1",
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V2.zip!/originals/skill(20261125-201508).zip!/conversation-context-recovery/",
+      "observed_members": 7,
+      "source_archive_sha256": "0039ce4f5371c3d1305cb82af0cee66c0ad594987515487ae06bb5e162f60e9d",
+      "tree_sha256": "d6a2fabb14986fa72c31d0281d223767df96f15cbbbe75bf144d2913b2ff2e1a",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg"
+      ],
+      "entry_sha256": "5b4fa8525a70938fbaec12570376f83928788e83d52b977f8946b834500ede5e",
+      "exact_selected_members": 10,
+      "heading": "Conversation Context Recovery — v1.2 lineage-aware reconstruction candidate",
+      "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/originals/W036B.zip!/rollback/conversation-context-recovery-mounted.zip!/conversation-context-recovery/",
+      "observed_members": 12,
+      "source_archive_sha256": "59d87efc21f03ddc4a38307891687b50cdb370f20b8dcdce270a03996bfd6615",
+      "tree_sha256": "5a86e6ce8816e8e994c7659ac178fcf834e4ea26e9b2e3a23795f3db148eec07",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "5b4fa8525a70938fbaec12570376f83928788e83d52b977f8946b834500ede5e",
+      "exact_selected_members": 11,
+      "heading": "Conversation Context Recovery — v1.2 lineage-aware reconstruction candidate",
+      "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/resource_snapshots/conversation-context-recovery.zip!/conversation-context-recovery/",
+      "observed_members": 12,
+      "source_archive_sha256": "7eeebf377c1330c09b9ee39347e4532c1fb09c9f17f67846b379989c577eea0b",
+      "tree_sha256": "999bb35c3e6567e076791e20ff3f595fc69df254e3b65b9b924f6acf9fec231d",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "93118d3b164c64d153ec63f639d384650dbb168c464a1107d213af22555ee08e",
+      "exact_selected_members": 23,
+      "heading": "Conversation Context Recovery — v1.3-local gap-aware reconstruction candidate",
+      "locator": "FSDP_BALANCED_LIBRARY_R3_COMPLETE_LOCAL_20261130.zip!/originals/FSDP_BALANCED_LIBRARY_WAVE_037A.zip!/packages/conversation-context-recovery/skill.zip!/conversation-context-recovery/",
+      "observed_members": 24,
+      "source_archive_sha256": "5ee3b34fec3efaa6d9d714c34f4bbd20c9df068d2b570900072bf77c75427523",
+      "tree_sha256": "6157f7cf723eaa64d9e14a990c66c201053cc6ea9858c8018b568202ae307415",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg"
+      ],
+      "entry_sha256": "93118d3b164c64d153ec63f639d384650dbb168c464a1107d213af22555ee08e",
+      "exact_selected_members": 22,
+      "heading": "Conversation Context Recovery — v1.3-local gap-aware reconstruction candidate",
+      "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/originals/W036B.zip!/packages/conversation-context-recovery/skill.zip!/conversation-context-recovery/",
+      "observed_members": 24,
+      "source_archive_sha256": "438455e4ab2aebae7fc7bfee0e65dd8d1d54f5aa30e7f63e30641c5e17e5aa7a",
+      "tree_sha256": "ce28d153aeb16e0a0407085e06d9ff419304651ae352271991852fe41b591b9d",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    }
+  ],
+  "name": "conversation-context-recovery",
+  "native_installation": "NOT_VERIFIED",
+  "observed_mount_file_map": {
+    "SKILL.md": "93118d3b164c64d153ec63f639d384650dbb168c464a1107d213af22555ee08e",
+    "agents/openai.yaml": "8d8f589379390aef1ee7611421d04620cad0b626ab2110078db4c4272f4f59b1",
+    "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+    "examples/recovery-case.json": "5eb3dc575fe4c880d07a751dfff1ed9e586de53480e28a8e075ff3fbf113d37e",
+    "examples/recovery-expected.json": "9b344cff44d0704a9f4b9d04f4db5875db36b25049628f6209c136317f0794dd",
+    "examples/recovery-intent.json": "bbc094a986b139c4d08beb5f5d6ecf521f36d250ad9321e74e1df4671ece0102",
+    "examples/recovery-pins.json": "13726f487d0292b252603773fbf8be85f2e035b60160d563b95758a6cc87bcb7",
+    "examples/recovery-sources/B.txt": "5786b294e8449ca9c7325c373776c5d4cadfcdf5ef7347be0b7d0908f17e2a5b",
+    "examples/recovery-sources/D.txt": "97062d614d61b61972cb48e1c85d7511800d75422283e30cccb81027b50aa3e1",
+    "examples/recovery-sources/G.txt": "64e3f341f2916063fa2a1b390f547c1244247ea485a4d830019216de6ee4520c",
+    "examples/recovery-sources/P.txt": "2a988d73e74699d6f631e54ce05a74ebd7709bd27814fc84a919aec967742d1c",
+    "examples/recovery-sources/S.txt": "0cabad7a41811a52ea1295399f2ee22853e00ad1fbbf856e2cc374602a83e711",
+    "references/declared-lineage-checker.md": "e2a874d021f0f41d82ec185927fea53730548e3199bd439c00ac38a5ef8e1f80",
+    "references/gap-aware-recovery.md": "0a197daa0373aa6648af1da0d983e0ec42c780d57b4991980ded2486c49b3a4a",
+    "references/index-and-artifacts.md": "7b934ffdb8482572e616549f9d00d7d0dcd79be1971780547d7f091b4f86621c",
+    "references/lineage-recovery-method.md": "73033ae83982b5d7f73c43c690ee465f6dcb2982610b2f2aaa5752ff30bca10e",
+    "references/reconstruction.md": "0c376610548c8ad8ad5234787d1b7631a549c1d6f42e9c5ac08cc993a8cda541",
+    "references/recovery-capsule.md": "c6597451862d70252cbc66a2abdc638d8ff16ffa49cc1543d7a59e6a2a772a6b",
+    "references/scoped-access-recovery.md": "6dcc1a887322aac088b12b3036d0aa7c7dab2349c83560f7a4bcfd7e408bc1a7",
+    "scripts/inspect_lineage.py": "ae37dcf05fabccd04dcaaffa4e986648daf9b6ba3967cbf0be355df5e776ba71",
+    "scripts/recover_context.py": "0d148ce26b9ad1fef9b52718db0a260ba9da0de0f7a83a476bfb07a3468b905c",
+    "scripts/recover_projection.py": "e39125cee92fcebbeb2f9b0914da70a3e7b9c74b03a458a111804dadad4c271b",
+    "scripts/test_inspect_lineage.py": "a1f1addc8dbf79c0b46cdc1e51f6c427803393f89e16e1e37c49fdf42287be4e",
+    "scripts/test_recover_projection.py": "8742ab365ecaf13e70e6ab44ded95b6a288108510aca9be179764bcf630362bf"
+  },
+  "observed_reader": {
+    "normalized_body_matches": [
+      "backup",
+      "seed",
+      "mount"
+    ],
+    "observed_body_fingerprint_fnv64": "36994b02fcd338da",
+    "reported_heading_version": "1.3",
+    "scope": "Read entrypoint body only; no complete runtime identity or installation observation."
+  },
+  "operation": "Retain exact gap-aware recovery and lineage reconstruction; add selective consumer handoff preserving current slot, dependency and evidence identity.",
+  "prior_seed_file_map": {
+    "SKILL.md": "93118d3b164c64d153ec63f639d384650dbb168c464a1107d213af22555ee08e",
+    "agents/openai.yaml": "8d8f589379390aef1ee7611421d04620cad0b626ab2110078db4c4272f4f59b1",
+    "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+    "examples/recovery-case.json": "5eb3dc575fe4c880d07a751dfff1ed9e586de53480e28a8e075ff3fbf113d37e",
+    "examples/recovery-expected.json": "9b344cff44d0704a9f4b9d04f4db5875db36b25049628f6209c136317f0794dd",
+    "examples/recovery-intent.json": "bbc094a986b139c4d08beb5f5d6ecf521f36d250ad9321e74e1df4671ece0102",
+    "examples/recovery-pins.json": "13726f487d0292b252603773fbf8be85f2e035b60160d563b95758a6cc87bcb7",
+    "examples/recovery-sources/B.txt": "5786b294e8449ca9c7325c373776c5d4cadfcdf5ef7347be0b7d0908f17e2a5b",
+    "examples/recovery-sources/D.txt": "97062d614d61b61972cb48e1c85d7511800d75422283e30cccb81027b50aa3e1",
+    "examples/recovery-sources/G.txt": "64e3f341f2916063fa2a1b390f547c1244247ea485a4d830019216de6ee4520c",
+    "examples/recovery-sources/P.txt": "2a988d73e74699d6f631e54ce05a74ebd7709bd27814fc84a919aec967742d1c",
+    "examples/recovery-sources/S.txt": "0cabad7a41811a52ea1295399f2ee22853e00ad1fbbf856e2cc374602a83e711",
+    "references/declared-lineage-checker.md": "e2a874d021f0f41d82ec185927fea53730548e3199bd439c00ac38a5ef8e1f80",
+    "references/gap-aware-recovery.md": "0a197daa0373aa6648af1da0d983e0ec42c780d57b4991980ded2486c49b3a4a",
+    "references/index-and-artifacts.md": "7b934ffdb8482572e616549f9d00d7d0dcd79be1971780547d7f091b4f86621c",
+    "references/lineage-recovery-method.md": "73033ae83982b5d7f73c43c690ee465f6dcb2982610b2f2aaa5752ff30bca10e",
+    "references/reconstruction.md": "0c376610548c8ad8ad5234787d1b7631a549c1d6f42e9c5ac08cc993a8cda541",
+    "references/recovery-capsule.md": "c6597451862d70252cbc66a2abdc638d8ff16ffa49cc1543d7a59e6a2a772a6b",
+    "references/scoped-access-recovery.md": "6dcc1a887322aac088b12b3036d0aa7c7dab2349c83560f7a4bcfd7e408bc1a7",
+    "scripts/inspect_lineage.py": "ae37dcf05fabccd04dcaaffa4e986648daf9b6ba3967cbf0be355df5e776ba71",
+    "scripts/recover_context.py": "0d148ce26b9ad1fef9b52718db0a260ba9da0de0f7a83a476bfb07a3468b905c",
+    "scripts/recover_projection.py": "e39125cee92fcebbeb2f9b0914da70a3e7b9c74b03a458a111804dadad4c271b",
+    "scripts/test_inspect_lineage.py": "a1f1addc8dbf79c0b46cdc1e51f6c427803393f89e16e1e37c49fdf42287be4e",
+    "scripts/test_recover_projection.py": "8742ab365ecaf13e70e6ab44ded95b6a288108510aca9be179764bcf630362bf"
+  },
+  "removed_from_any_observed_tree": [],
+  "rollback": {
+    "baseline_archive": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+    "prefix": "skills/conversation-context-recovery/",
+    "prior_seed_archive": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+    "selected_previous_map": {
+      "SKILL.md": "93118d3b164c64d153ec63f639d384650dbb168c464a1107d213af22555ee08e",
+      "agents/openai.yaml": "8d8f589379390aef1ee7611421d04620cad0b626ab2110078db4c4272f4f59b1",
+      "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+      "examples/recovery-case.json": "5eb3dc575fe4c880d07a751dfff1ed9e586de53480e28a8e075ff3fbf113d37e",
+      "examples/recovery-expected.json": "9b344cff44d0704a9f4b9d04f4db5875db36b25049628f6209c136317f0794dd",
+      "examples/recovery-intent.json": "bbc094a986b139c4d08beb5f5d6ecf521f36d250ad9321e74e1df4671ece0102",
+      "examples/recovery-pins.json": "13726f487d0292b252603773fbf8be85f2e035b60160d563b95758a6cc87bcb7",
+      "examples/recovery-sources/B.txt": "5786b294e8449ca9c7325c373776c5d4cadfcdf5ef7347be0b7d0908f17e2a5b",
+      "examples/recovery-sources/D.txt": "97062d614d61b61972cb48e1c85d7511800d75422283e30cccb81027b50aa3e1",
+      "examples/recovery-sources/G.txt": "64e3f341f2916063fa2a1b390f547c1244247ea485a4d830019216de6ee4520c",
+      "examples/recovery-sources/P.txt": "2a988d73e74699d6f631e54ce05a74ebd7709bd27814fc84a919aec967742d1c",
+      "examples/recovery-sources/S.txt": "0cabad7a41811a52ea1295399f2ee22853e00ad1fbbf856e2cc374602a83e711",
+      "references/declared-lineage-checker.md": "e2a874d021f0f41d82ec185927fea53730548e3199bd439c00ac38a5ef8e1f80",
+      "references/gap-aware-recovery.md": "0a197daa0373aa6648af1da0d983e0ec42c780d57b4991980ded2486c49b3a4a",
+      "references/index-and-artifacts.md": "7b934ffdb8482572e616549f9d00d7d0dcd79be1971780547d7f091b4f86621c",
+      "references/lineage-recovery-method.md": "73033ae83982b5d7f73c43c690ee465f6dcb2982610b2f2aaa5752ff30bca10e",
+      "references/reconstruction.md": "0c376610548c8ad8ad5234787d1b7631a549c1d6f42e9c5ac08cc993a8cda541",
+      "references/recovery-capsule.md": "c6597451862d70252cbc66a2abdc638d8ff16ffa49cc1543d7a59e6a2a772a6b",
+      "references/scoped-access-recovery.md": "6dcc1a887322aac088b12b3036d0aa7c7dab2349c83560f7a4bcfd7e408bc1a7",
+      "scripts/inspect_lineage.py": "ae37dcf05fabccd04dcaaffa4e986648daf9b6ba3967cbf0be355df5e776ba71",
+      "scripts/recover_context.py": "0d148ce26b9ad1fef9b52718db0a260ba9da0de0f7a83a476bfb07a3468b905c",
+      "scripts/recover_projection.py": "e39125cee92fcebbeb2f9b0914da70a3e7b9c74b03a458a111804dadad4c271b",
+      "scripts/test_inspect_lineage.py": "a1f1addc8dbf79c0b46cdc1e51f6c427803393f89e16e1e37c49fdf42287be4e",
+      "scripts/test_recover_projection.py": "8742ab365ecaf13e70e6ab44ded95b6a288108510aca9be179764bcf630362bf"
+    }
+  },
+  "selected_file_map": {
+    "SKILL.md": "69d2ed709d73493630c01debf5c83c410c5d4fb955bae5e12d951df5792fc22e",
+    "agents/openai.yaml": "8d8f589379390aef1ee7611421d04620cad0b626ab2110078db4c4272f4f59b1",
+    "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+    "examples/recovery-case.json": "5eb3dc575fe4c880d07a751dfff1ed9e586de53480e28a8e075ff3fbf113d37e",
+    "examples/recovery-expected.json": "9b344cff44d0704a9f4b9d04f4db5875db36b25049628f6209c136317f0794dd",
+    "examples/recovery-intent.json": "bbc094a986b139c4d08beb5f5d6ecf521f36d250ad9321e74e1df4671ece0102",
+    "examples/recovery-pins.json": "13726f487d0292b252603773fbf8be85f2e035b60160d563b95758a6cc87bcb7",
+    "examples/recovery-sources/B.txt": "5786b294e8449ca9c7325c373776c5d4cadfcdf5ef7347be0b7d0908f17e2a5b",
+    "examples/recovery-sources/D.txt": "97062d614d61b61972cb48e1c85d7511800d75422283e30cccb81027b50aa3e1",
+    "examples/recovery-sources/G.txt": "64e3f341f2916063fa2a1b390f547c1244247ea485a4d830019216de6ee4520c",
+    "examples/recovery-sources/P.txt": "2a988d73e74699d6f631e54ce05a74ebd7709bd27814fc84a919aec967742d1c",
+    "examples/recovery-sources/S.txt": "0cabad7a41811a52ea1295399f2ee22853e00ad1fbbf856e2cc374602a83e711",
+    "references/declared-lineage-checker.md": "e2a874d021f0f41d82ec185927fea53730548e3199bd439c00ac38a5ef8e1f80",
+    "references/gap-aware-recovery.md": "0a197daa0373aa6648af1da0d983e0ec42c780d57b4991980ded2486c49b3a4a",
+    "references/index-and-artifacts.md": "7b934ffdb8482572e616549f9d00d7d0dcd79be1971780547d7f091b4f86621c",
+    "references/lineage-recovery-method.md": "73033ae83982b5d7f73c43c690ee465f6dcb2982610b2f2aaa5752ff30bca10e",
+    "references/reconstruction.md": "0c376610548c8ad8ad5234787d1b7631a549c1d6f42e9c5ac08cc993a8cda541",
+    "references/recovery-capsule.md": "c6597451862d70252cbc66a2abdc638d8ff16ffa49cc1543d7a59e6a2a772a6b",
+    "references/scoped-access-recovery.md": "6dcc1a887322aac088b12b3036d0aa7c7dab2349c83560f7a4bcfd7e408bc1a7",
+    "references/selective-consumer-handoff.md": "6feb9d59415d39fa0b8fc37f3ec2fc083a6eb434caff0f1a80bc40e7508e13b1",
+    "scripts/inspect_lineage.py": "ae37dcf05fabccd04dcaaffa4e986648daf9b6ba3967cbf0be355df5e776ba71",
+    "scripts/recover_context.py": "0d148ce26b9ad1fef9b52718db0a260ba9da0de0f7a83a476bfb07a3468b905c",
+    "scripts/recover_projection.py": "e39125cee92fcebbeb2f9b0914da70a3e7b9c74b03a458a111804dadad4c271b",
+    "scripts/test_inspect_lineage.py": "a1f1addc8dbf79c0b46cdc1e51f6c427803393f89e16e1e37c49fdf42287be4e",
+    "scripts/test_recover_projection.py": "8742ab365ecaf13e70e6ab44ded95b6a288108510aca9be179764bcf630362bf"
+  },
+  "semantic_dispositions": [
+    "All earlier resource paths retained; later v1.3 full-slot and lineage logic subsumes older entrypoint instructions without reintroducing a mandatory global reconstruction.",
+    "Current and last_verified are distinct; exact later full replacement can recover a slot without asserting complete ancestry. Keep source-reported labels, independent source admission and original bytes bound.",
+    "Derived historical wrong-target correction is evidence for independent receiving question, not a fresh observed trial."
+  ],
+  "sources": {
+    "backup": {
+      "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+      "sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+    },
+    "derived_history": {
+      "archive": {
+        "name": "SKILL_DEVELOPMENT_SOURCES_2026-12-01 (1).zip",
+        "sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+        "verified_members": 59
+      },
+      "member": "03_RECOVERED_HISTORY/DEVELOPMENT_HISTORY_EN.md",
+      "scope": "Derived source report; not a full native history or independently observed historical experiment.",
+      "sha256": "db8842ed1d08885fbcd60233f3cc8e158004842a81215da3794ac8e43b0597fd"
+    },
+    "seed": {
+      "name": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+      "sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b"
+    }
+  },
+  "version": "1.4"
+}
