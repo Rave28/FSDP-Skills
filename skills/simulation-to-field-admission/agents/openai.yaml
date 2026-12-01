@@ -1,0 +1,13 @@
+interface:
+  display_name: Simulation to Field Admission
+  short_description: Specify the field evidence required to support simulation-based
+    claims
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

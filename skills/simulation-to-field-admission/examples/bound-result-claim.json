@@ -1,0 +1,67 @@
+{
+  "claim_id": "synthetic-gap-threshold",
+  "comparison": ">",
+  "expected": {
+    "cutoff": "2026-11-29T12:00:00+00:00",
+    "evidence_kind": "SYNTHETIC",
+    "model_sha256": "05c7287be63991f28629c5375fcc59eddfff2e9bb5808335e7484a304740d3d1",
+    "packet_sha256": "76596a86ea2c12fc479a1084df2f9346208f7f3a7468b098ff34fad56ab15c2b",
+    "result_sha256": "b517441de2dad12e995e4fbf1e810b835cd668f5877a7eacf0b05ee0dbe66a94",
+    "target_id": "gap",
+    "target_unit": "mm"
+  },
+  "result": {
+    "body": {
+      "compatible_vertex_occurrences": 8,
+      "cutoff": "2026-11-29T12:00:00+00:00",
+      "evidence_kind": "SYNTHETIC",
+      "interval": [
+        "13/10",
+        "17/10"
+      ],
+      "lower_witness": {
+        "x": [
+          "111/10",
+          "62/5"
+        ],
+        "z": [
+          "-1",
+          "0",
+          "-1",
+          "0",
+          "1"
+        ]
+      },
+      "model_sha256": "05c7287be63991f28629c5375fcc59eddfff2e9bb5808335e7484a304740d3d1",
+      "packet_sha256": "76596a86ea2c12fc479a1084df2f9346208f7f3a7468b098ff34fad56ab15c2b",
+      "row_ids": [
+        "o1",
+        "o2"
+      ],
+      "schema": "hard-target-result/v1",
+      "scope": "Exact for declared linear operator, unrestricted state and additive primitive box; actual physical sharing and completeness not authenticated.",
+      "status": "EXACT_DECLARED_RANGE",
+      "target_contrast": [
+        "-1",
+        "1"
+      ],
+      "target_id": "gap",
+      "target_unit": "mm",
+      "upper_witness": {
+        "x": [
+          "109/10",
+          "63/5"
+        ],
+        "z": [
+          "-1",
+          "0",
+          "1",
+          "0",
+          "-1"
+        ]
+      }
+    },
+    "sha256": "b517441de2dad12e995e4fbf1e810b835cd668f5877a7eacf0b05ee0dbe66a94"
+  },
+  "threshold": "6/5"
+}

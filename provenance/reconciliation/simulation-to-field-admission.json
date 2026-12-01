@@ -1,0 +1,72 @@
+{
+  "base_main": "90f0bde0eba7dbec3c21633c08fb053d863e10c1",
+  "base_tree": "e62d11f8ad6e9e0a3e53a989397e263e319f9c8b",
+  "baseline_test_methods": 0,
+  "decision": "ENHANCE_CANDIDATE",
+  "functional_delta": "Preserve field admission guidance and add optional result-bound conditional claim projection, exact threshold semantics and separate evidence status.",
+  "limits": [
+    "Historical source identity and cumulative operation comparison remain unresolved: 8 indexed maps, 0 inspected. Raw materialization of the exact located archives returned an authorization-path failure. Do not infer historical completeness from current mount or entrypoint hashes.",
+    "No native installation, empirical model uplift, measured field validation, or real deployment authorization. Shared factors and completeness require independent physical justification.",
+    "Local full GitHub checkout unavailable; full library and repository regression verification requires actual CI."
+  ],
+  "local_test_methods": 6,
+  "mounted_source_files": {
+    "SKILL.md": "d5256150b19854c17d1b5209de268865b8d999df8b047f943fd9a122eee49f90",
+    "agents/openai.yaml": "edc1c5da8af58c01e5a8aca0a06a894ea8abfc0d68bc0d24c2417c41339d7e96",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/contrast-cases.md": "8b4e64abdfce7fcaee2014c1c59c96ec014e3052f4cc98d306ebcd870f93eb8c",
+    "references/measurement-contract.md": "a1a0872a872c750f972fe7061f7a44994442a1ee66271a1626f237f46d1cca2b",
+    "references/routing-cases.md": "a272292fd945a2833534541dd550f5a19383b4f63f9ec274f4e6365797034dad"
+  },
+  "name": "simulation-to-field-admission",
+  "package_sha256": "cf7ffc3997108b865dda79bdbdee8fe4df04c1f52e1582fff4281dcde8785717",
+  "rollback": "Candidate remains on a scoped draft branch; leave main and original mount unchanged. Reconcile historical sources before any admission or closure.",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "f51de26e6cad9fe606a7bbc2d7e51df795d3ff74e5101a4b4254ae475cae8724",
+    "agents/openai.yaml": "edc1c5da8af58c01e5a8aca0a06a894ea8abfc0d68bc0d24c2417c41339d7e96",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/bound-result-claim.json": "965d733c4b0387eabc6cdc950f46ef1e0bb877c49246d43ba2b4a01f55d79854",
+    "references/bound-result-claim.md": "db4233c2243f3fe6bbbc59c9ba77424543661fd79e8e84711da0e0707733171c",
+    "references/contrast-cases.md": "8b4e64abdfce7fcaee2014c1c59c96ec014e3052f4cc98d306ebcd870f93eb8c",
+    "references/measurement-contract.md": "a1a0872a872c750f972fe7061f7a44994442a1ee66271a1626f237f46d1cca2b",
+    "references/routing-cases.md": "a272292fd945a2833534541dd550f5a19383b4f63f9ec274f4e6365797034dad",
+    "scripts/field_claim_gate.py": "4260d616eb58986fcd8c0db50b0744288a4dc3d8b78b235d47aa8bfdd1ccf358",
+    "tests/test_field_claim_gate.py": "225d41d2e849ae723a3089f57caf924f4e696cff8a58c3265443cb3092c4f332"
+  },
+  "source_binding": {
+    "backup_and_seed_entry_pins_matched": true,
+    "historical_disposition": "UNRESOLVED_ORIGINAL_BYTES_NOT_ADMITTED",
+    "historical_maps_indexed": 3,
+    "historical_maps_inspected": 0,
+    "mount_entry_sha256": "d5256150b19854c17d1b5209de268865b8d999df8b047f943fd9a122eee49f90",
+    "original_containers": [
+      {
+        "access": "METADATA_LOCATED_RAW_MATERIALIZATION_NOT_AUTHORIZED",
+        "container_identity_verified": false,
+        "name": "SKILL_DEVELOPMENT_SOURCE_VAULT_20261201.zip",
+        "sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+      },
+      {
+        "access": "METADATA_LOCATED_RAW_MATERIALIZATION_NOT_AUTHORIZED",
+        "container_identity_verified": false,
+        "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+        "sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+      },
+      {
+        "access": "METADATA_LOCATED_RAW_MATERIALIZATION_NOT_AUTHORIZED",
+        "container_identity_verified": false,
+        "name": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+        "sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b"
+      }
+    ],
+    "reader_observed_hashes_matching_mount": {
+      "SKILL.md:body": "43d8169cea2cb9940bbc13a251f1af398cf3fbfa0d23c99416033b723daaec31",
+      "references/contrast-cases.md": "8b4e64abdfce7fcaee2014c1c59c96ec014e3052f4cc98d306ebcd870f93eb8c",
+      "references/measurement-contract.md": "a1a0872a872c750f972fe7061f7a44994442a1ee66271a1626f237f46d1cca2b"
+    }
+  },
+  "stage": "W06D1.4",
+  "state": "LOCAL_FUNCTIONAL_VERIFIED_HISTORICAL_SOURCE_HOLD",
+  "version": "1.1-local"
+}

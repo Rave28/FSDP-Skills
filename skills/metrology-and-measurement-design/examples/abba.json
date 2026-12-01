@@ -1,0 +1,82 @@
+{
+  "mode": "contrast",
+  "times": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "weights": [
+    "1/2",
+    "-1/2",
+    "-1/2",
+    "1/2"
+  ],
+  "signal": [
+    1,
+    0,
+    0,
+    1
+  ],
+  "readings": [
+    10,
+    4,
+    5,
+    13
+  ],
+  "curvature": "1/10",
+  "bounded_factors": [
+    {
+      "id": "common-bias",
+      "loadings": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "radius": 10
+    }
+  ],
+  "random_factors": [
+    {
+      "id": "noise-0",
+      "loadings": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "sd": "1/5"
+    },
+    {
+      "id": "noise-1",
+      "loadings": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "sd": "1/5"
+    },
+    {
+      "id": "noise-2",
+      "loadings": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "sd": "1/5"
+    },
+    {
+      "id": "noise-3",
+      "loadings": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "sd": "1/5"
+    }
+  ]
+}
