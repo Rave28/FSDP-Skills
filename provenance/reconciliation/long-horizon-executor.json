@@ -1,0 +1,511 @@
+{
+  "added_from_backup": [
+    "examples/captured-result/capture-pin.txt",
+    "examples/captured-result/capture.json",
+    "examples/captured-result/intent-pin.txt",
+    "examples/captured-result/intent.json",
+    "references/captured-result-recovery.md",
+    "references/consumer-bound-workfront-handoff.md",
+    "scripts/recover_local_publication.py",
+    "scripts/test_recover_local_publication.py"
+  ],
+  "added_from_seed": [
+    "references/consumer-bound-workfront-handoff.md"
+  ],
+  "backup_file_map": {
+    "SKILL.md": "711c3e69c252d37642ab03ab4da47966802f7010af007b76a2d52a72961d95e2",
+    "agents/openai.yaml": "7dbdebc94bfbd70481109f5463e96670c4e595e405d75e9afc8ecb97d47fdf99",
+    "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+    "examples/workfront-observations.json": "81ff751a1cd16cc3e34032cb03c05a717934567350e7093931e66ecfba949847",
+    "examples/workfront-plan.json": "bed95dd96649009ac2a0a9aa151f8511ceba07e5bbfbc93aaf3e45bd40257d12",
+    "references/branch-recovery.md": "483c59d0b648414f7a74a2ae67544008cdf6065d74975a94ea437c94926aad3e",
+    "references/checkpoint-format.md": "84c5d71c118813a52aa7c84cdaa002934159428b122d313cf3e33e9b8b3066a6",
+    "references/continuation-evidence-w4e.md": "37557cf3b9d973c514f2c70034e9485bb92c9bb10f012ac04ab056e4836de3ac",
+    "references/current-workfront.md": "184c8cbf632e859d9ffeebd13b90bc7e15f3b8ecd1f3429877ae38320182c372",
+    "references/premise-coverage.md": "3098024aa867050346d944525187ae87a00d4252170165263945a38b6fa07799",
+    "references/progress-view.md": "e1d8a5924422970658ff64634fea3cb7d4ead8c484f2fe3d526f1bc4daa55ddc",
+    "references/test-cases.md": "09fa0f504f1220efa786f832a130adbc425cba46bcf6610901a9cf717ee2cf70",
+    "references/trajectory-recovery-gdci.md": "82a5a52b858361554696fac9b8a4e1bea39d3f413c314c26f72bea7540b8cc72",
+    "scripts/inspect_trajectory.py": "ee1aa5eefe66825a21368f442818b4af47ef09fbe42bc7093df142983978b845",
+    "scripts/render_progress.py": "f01ac738a9849c9da276e892da87dd490ac67ec488edbc6d14941b3a0d3e16be",
+    "scripts/test_checkpoint_boundaries.py": "acaa3cead13f88056762c824cd51a3b144bd63d130f0d3847b542d7eff25a0d1",
+    "scripts/test_inspect_trajectory.py": "f380042959f7c276c4146db1073a43ab3c269d339a08ed2b43fca495e8b7c2fd",
+    "scripts/test_premise_coverage.py": "1e47717705fc4aa61d78fa01369b6e8d7346a8818eea598fd5a7996d3b3456aa",
+    "scripts/test_render_progress.py": "b61e9b5ae9bef813cd6935cfd3f30e766de8d5aba5a0223120c7ac89f7704df7",
+    "scripts/test_validate_checkpoint.py": "1d5e7eceee4c23b7d34e09bffcf725843929d2150bb2b3791746aebdfd2b53a1",
+    "scripts/test_workfront.py": "4d0259757e55a054023a64188770aee4672df9b794b9ff666269577faf90ef1a",
+    "scripts/validate_checkpoint.py": "de5184879d5709e7a58ae58092f8ae552b79b6e3b0303c1807667c88b4c6c7ca",
+    "scripts/workfront.py": "2650925cdd2aace0503fd5283249284c5fe3bc64711446ed486a45d575910bbc"
+  },
+  "claim_boundary": "Source tree reconciliation, declared contract checks and tested software behavior only; no exhaustive historical semantic coverage, native activation or measured model efficacy.",
+  "cross_owner_check": "tests/test_w02a_consumer_handoff.py (12 local public synthetic contract tests)",
+  "decision": "ENHANCE",
+  "fresh_local_tests": {
+    "count": 126,
+    "inherited": 126,
+    "log_sha256": "958be82fed7346dc18e6d2125b777484024077dea36d59838b7ba9ffe28b3d17",
+    "new": 0,
+    "result": "PASS"
+  },
+  "historical_changed_relative_paths": [
+    "SKILL.md",
+    "assets/icon.svg",
+    "references/checkpoint-format.md",
+    "references/continuation-evidence-w4e.md",
+    "references/progress-view.md",
+    "scripts/inspect_trajectory.py",
+    "scripts/render_progress.py",
+    "scripts/validate_checkpoint.py"
+  ],
+  "historical_resource_trees": [
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg",
+        "references/checkpoint-format.md",
+        "scripts/validate_checkpoint.py"
+      ],
+      "entry_sha256": "0c49f9afa6ff8ecbb80d406fb2116be2b9f7aab4d134824a395b0cf4cfa95570",
+      "exact_selected_members": 4,
+      "heading": "Long-Horizon Executor",
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/WORKSPACE_P1_CONTEXT_GDCI_20261125.zip!/parents/local-snapshot/long-horizon-executor/skill.zip!/long-horizon-executor/",
+      "observed_members": 8,
+      "source_archive_sha256": "69ab7bdef7e98bef39f8a67c1e168660698e305da2420561bd1ae7218270f395",
+      "tree_sha256": "65c9dead51cccf9cd84ce13bfd38e73893bb2b9079f4461a557d544d36f9f9cb",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg",
+        "references/checkpoint-format.md",
+        "scripts/validate_checkpoint.py"
+      ],
+      "entry_sha256": "7a8ddc0d30519c909eb9d5b32883037b359a625be250dfb6188313d3e6587e2b",
+      "exact_selected_members": 3,
+      "heading": "Long-Horizon Executor",
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/skill(20261124-044737).zip!/long-horizon-executor/",
+      "observed_members": 7,
+      "source_archive_sha256": "e0ad39ea98a8d6ee400e90763e308f4cf5f4d83e3f898378fc72d080dffec6ce",
+      "tree_sha256": "8423cc2d865bf20cf4651622824a1caa17bf57bd44f79b140408c5d2d676ced7",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg",
+        "references/checkpoint-format.md",
+        "scripts/validate_checkpoint.py"
+      ],
+      "entry_sha256": "0c49f9afa6ff8ecbb80d406fb2116be2b9f7aab4d134824a395b0cf4cfa95570",
+      "exact_selected_members": 4,
+      "heading": "Long-Horizon Executor",
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/skill(20261124-044735).zip!/long-horizon-executor/",
+      "observed_members": 8,
+      "source_archive_sha256": "42d0a673cf461bc6710669d407bd3deccf16e09475f4442b96c9a875ff456263",
+      "tree_sha256": "e07b0e9c115bba50458bd7b42c0d23719c5c2d19e0f5df3d5742df144809d263",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "7a8ddc0d30519c909eb9d5b32883037b359a625be250dfb6188313d3e6587e2b",
+      "exact_selected_members": 0,
+      "heading": "Long-Horizon Executor",
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/continuity/FSDP_PROJECT_HANDOFF_CONTINUITY_20261123_V2.zip!/skill_sources/long-horizon-executor/skill-6aff57294af48191a00fa7675dd59f68/",
+      "observed_members": 1,
+      "source_archive_sha256": "1e6f7e0d912bc6f50fcc1b053be73fe11cbf2217d7d12c5fe2e28ddfeb922207",
+      "tree_sha256": "fbebf94c35a1b0b0b0069d4e67c508a96d2acd023210c1207af0916fb8922d38",
+      "tree_status": "ENTRYPOINT_ONLY"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg",
+        "references/checkpoint-format.md",
+        "references/continuation-evidence-w4e.md",
+        "scripts/inspect_trajectory.py",
+        "scripts/validate_checkpoint.py"
+      ],
+      "entry_sha256": "a15659dd59884547bb59e1c52d50f0d575973f79ada019039657508486e4e928",
+      "exact_selected_members": 5,
+      "heading": "Long-Horizon Executor - v1.2 GDCI candidate",
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/FSDP_SKILLS_AND_SOURCES_20261125.zip!/01_SKILLS/01_GDCI_AND_CONTINUITY/long-horizon-executor/skill.zip!/long-horizon-executor/",
+      "observed_members": 11,
+      "source_archive_sha256": "1f0ab8567f5a5a4a2dab7f6da05514f64da330ecb105afde3df56b533fa7fb3f",
+      "tree_sha256": "2723f0ea3f5aae8ea75b942e1796568d1e124d1d2cb10a531837d2ccb356484b",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg",
+        "references/checkpoint-format.md",
+        "references/continuation-evidence-w4e.md",
+        "scripts/inspect_trajectory.py",
+        "scripts/validate_checkpoint.py"
+      ],
+      "entry_sha256": "504737a3ec06f1aeddf09e470cdcd08e36e28175de824cf0627026a119b514fc",
+      "exact_selected_members": 6,
+      "heading": "Long-Horizon Executor - v1.3 reconciled candidate, 25 November 2026",
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/WORKSPACE_P1_CONTEXT_GDCI_20261125.zip!/revised/long-horizon-executor/skill.zip!/long-horizon-executor/",
+      "observed_members": 12,
+      "source_archive_sha256": "9fd92116f19e0380ad71e1ee41774837a29c81eb13605883f873137879c46fc3",
+      "tree_sha256": "e8365532e8aa777d4234d02a24a0a2bc817b59af7a878857f97663ca09d9f33c",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg",
+        "references/checkpoint-format.md",
+        "references/continuation-evidence-w4e.md",
+        "references/progress-view.md",
+        "scripts/inspect_trajectory.py",
+        "scripts/render_progress.py",
+        "scripts/validate_checkpoint.py"
+      ],
+      "entry_sha256": "3ecf764ded898d18679a2b83588376bf967166578ab9c0b19bb12b21c26d6209",
+      "exact_selected_members": 7,
+      "heading": "Long-Horizon Executor - v1.4 progress-view candidate, 25 November 2026",
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V2.zip!/originals/FSDP_EXPANDED_INTERACTIONS_005_20261125.zip!/install/long-horizon-executor/skill.zip!/long-horizon-executor/",
+      "observed_members": 15,
+      "source_archive_sha256": "a383287d85e6cfef2ca0d52b2a1506cea0d1e8cc599462cb7f8875930034e144",
+      "tree_sha256": "b7b6885be00b326d89d42a81a9a3e3cf2aab08f5e4c169de8fe0353a4d5477c8",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg",
+        "scripts/inspect_trajectory.py"
+      ],
+      "entry_sha256": "ea32ce1c17e8fe72349989a9e74dde14d6376bafe90fe78596b9b245bbe310ae",
+      "exact_selected_members": 13,
+      "heading": "Long-Horizon Executor - v1.5 checkpoint-boundary repair candidate, 25 November 2026",
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LIBRARY_RECOVERY/PRE_SKILLS_A/skill(20261126-014556).zip!/long-horizon-executor/",
+      "observed_members": 16,
+      "source_archive_sha256": "3de3377741b696d73eb6582182ef384e8ca29018136711dfa0c6537c76ca22dc",
+      "tree_sha256": "1871fd7dc17672e5d91c4499cb968396d9deb4af06c3c653f6928a498edd83f3",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg",
+        "references/continuation-evidence-w4e.md",
+        "scripts/inspect_trajectory.py"
+      ],
+      "entry_sha256": "ea32ce1c17e8fe72349989a9e74dde14d6376bafe90fe78596b9b245bbe310ae",
+      "exact_selected_members": 12,
+      "heading": "Long-Horizon Executor - v1.5 checkpoint-boundary repair candidate, 25 November 2026",
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V2.zip!/originals/FSDP_EXPANDED_INTERACTIONS_006_20261125.zip!/install/long-horizon-executor/skill.zip!/long-horizon-executor/",
+      "observed_members": 16,
+      "source_archive_sha256": "c9a0e953fd83c3dac600a4b7105f1dd523f92975e8ba6052d4422e34b99a6fee",
+      "tree_sha256": "2229baadc9351c4aecfe22fc65402ab0a52128bb14ac734a66823b3791463085",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg",
+        "scripts/inspect_trajectory.py"
+      ],
+      "entry_sha256": "7a6b5c8e2ad3cf42c7167b4242ec5209b8c1b6aa73186f2cbb5a11f0163aecf8",
+      "exact_selected_members": 13,
+      "heading": "Long-Horizon Executor - v1.6 reconciled adoption and obligation candidate, 28 November 2026",
+      "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/originals/W036A.zip!/rollback/long-horizon-executor-mounted.zip!/long-horizon-executor/",
+      "observed_members": 16,
+      "source_archive_sha256": "89781cb42557837b85f973ed1159fd8559fd04e0f7a31a11c7abf891c28ea92d",
+      "tree_sha256": "a9e330a5dfe3dc93ea54e8a95f5b2c6e8f7803014fca1ff51608ec1a1dc4a670",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg",
+        "scripts/inspect_trajectory.py"
+      ],
+      "entry_sha256": "922f650b6b0d68175ea5335cf5e0fa85fc03c1d2a4630effef49ae861ee0643d",
+      "exact_selected_members": 18,
+      "heading": "Long-Horizon Executor - v1.7-local current-workfront candidate",
+      "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/originals/W036A.zip!/packages/long-horizon-executor/skill.zip!/long-horizon-executor/",
+      "observed_members": 21,
+      "source_archive_sha256": "cae2a80dcb5196c0d2bc7652880a14c417ebd11b03475108b69c5ebeec555478",
+      "tree_sha256": "5a98b29bea3c004c8098a8ec4825454348cc4e7dce12713cf160c8ceb292b5d8",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg"
+      ],
+      "entry_sha256": "7101b709c3ae27dd9638ca12dc8e6a1adece1770636a5267e5b78730c4d40ee7",
+      "exact_selected_members": 28,
+      "heading": "Long-Horizon Executor - v1.8-local workfront and trajectory candidate",
+      "locator": "FSDP_BALANCED_LIBRARY_R3_COMPLETE_LOCAL_20261130.zip!/originals/FSDP_SKILL_ENRICHMENT_V1_4a_20261130.zip!/dist/long-horizon-executor/skill.zip!/long-horizon-executor/",
+      "observed_members": 30,
+      "source_archive_sha256": "44add2a81084f5ae7a3465e7d28b32fc4c3c73224facc51bd39c69f08ef6af0a",
+      "tree_sha256": "0285c39905e4440fc9f2b13ffe68fce447cc914f81aaf560dadc1bfce613e1d6",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "7101b709c3ae27dd9638ca12dc8e6a1adece1770636a5267e5b78730c4d40ee7",
+      "exact_selected_members": 29,
+      "heading": "Long-Horizon Executor - v1.8-local workfront and trajectory candidate",
+      "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/resource_snapshots/long-horizon-executor.zip!/long-horizon-executor/",
+      "observed_members": 30,
+      "source_archive_sha256": "4e8a483843d8adfc08041aa500a566465bd8f743ad70ce153bc12a49402b5b21",
+      "tree_sha256": "51d2d1624fbca3c45617f3f36c7eb54cd30a4f2944d1d1e305a5c5c52d48afed",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg"
+      ],
+      "entry_sha256": "711c3e69c252d37642ab03ab4da47966802f7010af007b76a2d52a72961d95e2",
+      "exact_selected_members": 21,
+      "heading": "Long-Horizon Executor - v1.8-local workfront and trajectory candidate",
+      "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/originals/W036E.zip!/packages/long-horizon-executor/skill.zip!/long-horizon-executor/",
+      "observed_members": 23,
+      "source_archive_sha256": "c6f03be55c4487167e9cf392513228d4f4bdfa1cbbc6f8beffcbaaf29699c8e0",
+      "tree_sha256": "7cb70cc1266298c651a4edb5cc686098e7ef546e4a8161ca2d8f9cbf93908c78",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg",
+        "references/checkpoint-format.md",
+        "references/continuation-evidence-w4e.md",
+        "scripts/validate_checkpoint.py"
+      ],
+      "entry_sha256": "0390beec64ff29a3877a60c43e8496db9aca6a1bf93945d41c090efca030a12b",
+      "exact_selected_members": 3,
+      "heading": "Long-Horizon Executor — v1.1 authoring candidate",
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/FSDP_SKILLS_AND_SOURCES_20261125.zip!/03_DEVELOPMENT_SOURCES/ORIGINAL_ARCHIVES/FSDP_GP_V7_W5A_CANDIDATE_DEPLOYMENT_20261124.zip!/FSDP_GP_V7_W5A_CANDIDATE_DEPLOYMENT_20261124/mounted-variants/long-horizon-executor/",
+      "observed_members": 8,
+      "source_archive_sha256": "fa16f615cbf40d1faa5ec377c0a674b57cdd9f031d015c46edb1d565baea095a",
+      "tree_sha256": "3d0e1ae875fbf94bfdb355a742f11892fcaeffabc3c86335328222c667c5d4b9",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "absent_selected_paths": [],
+      "changed_relative_paths": [
+        "SKILL.md",
+        "assets/icon.svg",
+        "references/checkpoint-format.md",
+        "references/continuation-evidence-w4e.md",
+        "scripts/validate_checkpoint.py"
+      ],
+      "entry_sha256": "0390beec64ff29a3877a60c43e8496db9aca6a1bf93945d41c090efca030a12b",
+      "exact_selected_members": 3,
+      "heading": "Long-Horizon Executor — v1.1 authoring candidate",
+      "locator": "fsdp_skill_source_atlas_20261201/recovered/FSDP_PROJECT_HANDOFF_CONTINUITY_20261125_V1.zip!/originals/FSDP_SKILLS_AND_SOURCES_20261125.zip!/03_DEVELOPMENT_SOURCES/ORIGINAL_ARCHIVES/FSDP_GDCI_V1_20261124.zip!/FSDP_GDCI_V1_20261124/baseline/long-horizon-executor/",
+      "observed_members": 8,
+      "source_archive_sha256": "be11f00e8e9d277a8e7c45011e359f9549149c253446d874b8476bffba6bff50",
+      "tree_sha256": "ec895b3ad2730928152688f551d430351aaa8d1d52ba2aebee0e87c45db5d44e",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    }
+  ],
+  "name": "long-horizon-executor",
+  "native_installation": "NOT_VERIFIED",
+  "observed_mount_file_map": {
+    "SKILL.md": "7101b709c3ae27dd9638ca12dc8e6a1adece1770636a5267e5b78730c4d40ee7",
+    "agents/openai.yaml": "7dbdebc94bfbd70481109f5463e96670c4e595e405d75e9afc8ecb97d47fdf99",
+    "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+    "examples/captured-result/capture-pin.txt": "ea317ebf4fefe805f4c8f8fae22a35c87fa37830822967049ca94a98c9a9202a",
+    "examples/captured-result/capture.json": "a33d179805c1c2a3832cf57852b0635d660ea30fe2c442bddee1afb5ca100e91",
+    "examples/captured-result/intent-pin.txt": "a222f20f86fca74a0593d316034e4c4aac1751a842ae693351648246f0cbf8e2",
+    "examples/captured-result/intent.json": "cf70f1fb0aa76e68d3b157bc7a67adf6fa1bdc05b117b8831870b8dc4d78911f",
+    "examples/workfront-observations.json": "81ff751a1cd16cc3e34032cb03c05a717934567350e7093931e66ecfba949847",
+    "examples/workfront-plan.json": "bed95dd96649009ac2a0a9aa151f8511ceba07e5bbfbc93aaf3e45bd40257d12",
+    "references/branch-recovery.md": "483c59d0b648414f7a74a2ae67544008cdf6065d74975a94ea437c94926aad3e",
+    "references/captured-result-recovery.md": "cfcec04f60fe872ce73b6f0001d463f9ce56b0a4e2ea4687579ebca182176632",
+    "references/checkpoint-format.md": "84c5d71c118813a52aa7c84cdaa002934159428b122d313cf3e33e9b8b3066a6",
+    "references/continuation-evidence-w4e.md": "37557cf3b9d973c514f2c70034e9485bb92c9bb10f012ac04ab056e4836de3ac",
+    "references/current-workfront.md": "184c8cbf632e859d9ffeebd13b90bc7e15f3b8ecd1f3429877ae38320182c372",
+    "references/premise-coverage.md": "3098024aa867050346d944525187ae87a00d4252170165263945a38b6fa07799",
+    "references/progress-view.md": "e1d8a5924422970658ff64634fea3cb7d4ead8c484f2fe3d526f1bc4daa55ddc",
+    "references/test-cases.md": "09fa0f504f1220efa786f832a130adbc425cba46bcf6610901a9cf717ee2cf70",
+    "references/trajectory-recovery-gdci.md": "82a5a52b858361554696fac9b8a4e1bea39d3f413c314c26f72bea7540b8cc72",
+    "scripts/inspect_trajectory.py": "ee1aa5eefe66825a21368f442818b4af47ef09fbe42bc7093df142983978b845",
+    "scripts/recover_local_publication.py": "b16792b5385d1bcd1334cadbd03dc85fd53ed68b8a6207a941571fd4960d9f0e",
+    "scripts/render_progress.py": "f01ac738a9849c9da276e892da87dd490ac67ec488edbc6d14941b3a0d3e16be",
+    "scripts/test_checkpoint_boundaries.py": "acaa3cead13f88056762c824cd51a3b144bd63d130f0d3847b542d7eff25a0d1",
+    "scripts/test_inspect_trajectory.py": "f380042959f7c276c4146db1073a43ab3c269d339a08ed2b43fca495e8b7c2fd",
+    "scripts/test_premise_coverage.py": "1e47717705fc4aa61d78fa01369b6e8d7346a8818eea598fd5a7996d3b3456aa",
+    "scripts/test_recover_local_publication.py": "b7073c44e304d2c1f4e435ba769215cfb19269d25038175c7a40cd184e1b7a30",
+    "scripts/test_render_progress.py": "b61e9b5ae9bef813cd6935cfd3f30e766de8d5aba5a0223120c7ac89f7704df7",
+    "scripts/test_validate_checkpoint.py": "1d5e7eceee4c23b7d34e09bffcf725843929d2150bb2b3791746aebdfd2b53a1",
+    "scripts/test_workfront.py": "4d0259757e55a054023a64188770aee4672df9b794b9ff666269577faf90ef1a",
+    "scripts/validate_checkpoint.py": "de5184879d5709e7a58ae58092f8ae552b79b6e3b0303c1807667c88b4c6c7ca",
+    "scripts/workfront.py": "2650925cdd2aace0503fd5283249284c5fe3bc64711446ed486a45d575910bbc"
+  },
+  "observed_reader": {
+    "normalized_body_matches": [
+      "backup"
+    ],
+    "observed_body_fingerprint_fnv64": "be759effb5459395",
+    "reported_heading_version": "1.8",
+    "scope": "Read entrypoint body only; no complete runtime identity or installation observation."
+  },
+  "operation": "Retain workfront, trajectory, partial execution, captured local publication recovery and checkpoint hardening; bind exact selected payload without rerunning producer unnecessarily.",
+  "prior_seed_file_map": {
+    "SKILL.md": "7101b709c3ae27dd9638ca12dc8e6a1adece1770636a5267e5b78730c4d40ee7",
+    "agents/openai.yaml": "7dbdebc94bfbd70481109f5463e96670c4e595e405d75e9afc8ecb97d47fdf99",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/captured-result/capture-pin.txt": "ea317ebf4fefe805f4c8f8fae22a35c87fa37830822967049ca94a98c9a9202a",
+    "examples/captured-result/capture.json": "a33d179805c1c2a3832cf57852b0635d660ea30fe2c442bddee1afb5ca100e91",
+    "examples/captured-result/intent-pin.txt": "a222f20f86fca74a0593d316034e4c4aac1751a842ae693351648246f0cbf8e2",
+    "examples/captured-result/intent.json": "cf70f1fb0aa76e68d3b157bc7a67adf6fa1bdc05b117b8831870b8dc4d78911f",
+    "examples/workfront-observations.json": "81ff751a1cd16cc3e34032cb03c05a717934567350e7093931e66ecfba949847",
+    "examples/workfront-plan.json": "bed95dd96649009ac2a0a9aa151f8511ceba07e5bbfbc93aaf3e45bd40257d12",
+    "references/branch-recovery.md": "483c59d0b648414f7a74a2ae67544008cdf6065d74975a94ea437c94926aad3e",
+    "references/captured-result-recovery.md": "cfcec04f60fe872ce73b6f0001d463f9ce56b0a4e2ea4687579ebca182176632",
+    "references/checkpoint-format.md": "84c5d71c118813a52aa7c84cdaa002934159428b122d313cf3e33e9b8b3066a6",
+    "references/continuation-evidence-w4e.md": "37557cf3b9d973c514f2c70034e9485bb92c9bb10f012ac04ab056e4836de3ac",
+    "references/current-workfront.md": "184c8cbf632e859d9ffeebd13b90bc7e15f3b8ecd1f3429877ae38320182c372",
+    "references/premise-coverage.md": "3098024aa867050346d944525187ae87a00d4252170165263945a38b6fa07799",
+    "references/progress-view.md": "e1d8a5924422970658ff64634fea3cb7d4ead8c484f2fe3d526f1bc4daa55ddc",
+    "references/test-cases.md": "09fa0f504f1220efa786f832a130adbc425cba46bcf6610901a9cf717ee2cf70",
+    "references/trajectory-recovery-gdci.md": "82a5a52b858361554696fac9b8a4e1bea39d3f413c314c26f72bea7540b8cc72",
+    "scripts/inspect_trajectory.py": "ee1aa5eefe66825a21368f442818b4af47ef09fbe42bc7093df142983978b845",
+    "scripts/recover_local_publication.py": "b16792b5385d1bcd1334cadbd03dc85fd53ed68b8a6207a941571fd4960d9f0e",
+    "scripts/render_progress.py": "f01ac738a9849c9da276e892da87dd490ac67ec488edbc6d14941b3a0d3e16be",
+    "scripts/test_checkpoint_boundaries.py": "acaa3cead13f88056762c824cd51a3b144bd63d130f0d3847b542d7eff25a0d1",
+    "scripts/test_inspect_trajectory.py": "f380042959f7c276c4146db1073a43ab3c269d339a08ed2b43fca495e8b7c2fd",
+    "scripts/test_premise_coverage.py": "1e47717705fc4aa61d78fa01369b6e8d7346a8818eea598fd5a7996d3b3456aa",
+    "scripts/test_recover_local_publication.py": "b7073c44e304d2c1f4e435ba769215cfb19269d25038175c7a40cd184e1b7a30",
+    "scripts/test_render_progress.py": "b61e9b5ae9bef813cd6935cfd3f30e766de8d5aba5a0223120c7ac89f7704df7",
+    "scripts/test_validate_checkpoint.py": "1d5e7eceee4c23b7d34e09bffcf725843929d2150bb2b3791746aebdfd2b53a1",
+    "scripts/test_workfront.py": "4d0259757e55a054023a64188770aee4672df9b794b9ff666269577faf90ef1a",
+    "scripts/validate_checkpoint.py": "de5184879d5709e7a58ae58092f8ae552b79b6e3b0303c1807667c88b4c6c7ca",
+    "scripts/workfront.py": "2650925cdd2aace0503fd5283249284c5fe3bc64711446ed486a45d575910bbc"
+  },
+  "removed_from_any_observed_tree": [],
+  "rollback": {
+    "baseline_archive": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+    "prefix": "skills/long-horizon-executor/",
+    "prior_seed_archive": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+    "selected_previous_map": {
+      "SKILL.md": "7101b709c3ae27dd9638ca12dc8e6a1adece1770636a5267e5b78730c4d40ee7",
+      "agents/openai.yaml": "7dbdebc94bfbd70481109f5463e96670c4e595e405d75e9afc8ecb97d47fdf99",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/captured-result/capture-pin.txt": "ea317ebf4fefe805f4c8f8fae22a35c87fa37830822967049ca94a98c9a9202a",
+      "examples/captured-result/capture.json": "a33d179805c1c2a3832cf57852b0635d660ea30fe2c442bddee1afb5ca100e91",
+      "examples/captured-result/intent-pin.txt": "a222f20f86fca74a0593d316034e4c4aac1751a842ae693351648246f0cbf8e2",
+      "examples/captured-result/intent.json": "cf70f1fb0aa76e68d3b157bc7a67adf6fa1bdc05b117b8831870b8dc4d78911f",
+      "examples/workfront-observations.json": "81ff751a1cd16cc3e34032cb03c05a717934567350e7093931e66ecfba949847",
+      "examples/workfront-plan.json": "bed95dd96649009ac2a0a9aa151f8511ceba07e5bbfbc93aaf3e45bd40257d12",
+      "references/branch-recovery.md": "483c59d0b648414f7a74a2ae67544008cdf6065d74975a94ea437c94926aad3e",
+      "references/captured-result-recovery.md": "cfcec04f60fe872ce73b6f0001d463f9ce56b0a4e2ea4687579ebca182176632",
+      "references/checkpoint-format.md": "84c5d71c118813a52aa7c84cdaa002934159428b122d313cf3e33e9b8b3066a6",
+      "references/continuation-evidence-w4e.md": "37557cf3b9d973c514f2c70034e9485bb92c9bb10f012ac04ab056e4836de3ac",
+      "references/current-workfront.md": "184c8cbf632e859d9ffeebd13b90bc7e15f3b8ecd1f3429877ae38320182c372",
+      "references/premise-coverage.md": "3098024aa867050346d944525187ae87a00d4252170165263945a38b6fa07799",
+      "references/progress-view.md": "e1d8a5924422970658ff64634fea3cb7d4ead8c484f2fe3d526f1bc4daa55ddc",
+      "references/test-cases.md": "09fa0f504f1220efa786f832a130adbc425cba46bcf6610901a9cf717ee2cf70",
+      "references/trajectory-recovery-gdci.md": "82a5a52b858361554696fac9b8a4e1bea39d3f413c314c26f72bea7540b8cc72",
+      "scripts/inspect_trajectory.py": "ee1aa5eefe66825a21368f442818b4af47ef09fbe42bc7093df142983978b845",
+      "scripts/recover_local_publication.py": "b16792b5385d1bcd1334cadbd03dc85fd53ed68b8a6207a941571fd4960d9f0e",
+      "scripts/render_progress.py": "f01ac738a9849c9da276e892da87dd490ac67ec488edbc6d14941b3a0d3e16be",
+      "scripts/test_checkpoint_boundaries.py": "acaa3cead13f88056762c824cd51a3b144bd63d130f0d3847b542d7eff25a0d1",
+      "scripts/test_inspect_trajectory.py": "f380042959f7c276c4146db1073a43ab3c269d339a08ed2b43fca495e8b7c2fd",
+      "scripts/test_premise_coverage.py": "1e47717705fc4aa61d78fa01369b6e8d7346a8818eea598fd5a7996d3b3456aa",
+      "scripts/test_recover_local_publication.py": "b7073c44e304d2c1f4e435ba769215cfb19269d25038175c7a40cd184e1b7a30",
+      "scripts/test_render_progress.py": "b61e9b5ae9bef813cd6935cfd3f30e766de8d5aba5a0223120c7ac89f7704df7",
+      "scripts/test_validate_checkpoint.py": "1d5e7eceee4c23b7d34e09bffcf725843929d2150bb2b3791746aebdfd2b53a1",
+      "scripts/test_workfront.py": "4d0259757e55a054023a64188770aee4672df9b794b9ff666269577faf90ef1a",
+      "scripts/validate_checkpoint.py": "de5184879d5709e7a58ae58092f8ae552b79b6e3b0303c1807667c88b4c6c7ca",
+      "scripts/workfront.py": "2650925cdd2aace0503fd5283249284c5fe3bc64711446ed486a45d575910bbc"
+    }
+  },
+  "selected_file_map": {
+    "SKILL.md": "6c0c11a92b3a53ed77430ff9ad7c12d827f9eae6a4399a17f9a0e993c5dc254d",
+    "agents/openai.yaml": "7dbdebc94bfbd70481109f5463e96670c4e595e405d75e9afc8ecb97d47fdf99",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/captured-result/capture-pin.txt": "ea317ebf4fefe805f4c8f8fae22a35c87fa37830822967049ca94a98c9a9202a",
+    "examples/captured-result/capture.json": "a33d179805c1c2a3832cf57852b0635d660ea30fe2c442bddee1afb5ca100e91",
+    "examples/captured-result/intent-pin.txt": "a222f20f86fca74a0593d316034e4c4aac1751a842ae693351648246f0cbf8e2",
+    "examples/captured-result/intent.json": "cf70f1fb0aa76e68d3b157bc7a67adf6fa1bdc05b117b8831870b8dc4d78911f",
+    "examples/workfront-observations.json": "81ff751a1cd16cc3e34032cb03c05a717934567350e7093931e66ecfba949847",
+    "examples/workfront-plan.json": "bed95dd96649009ac2a0a9aa151f8511ceba07e5bbfbc93aaf3e45bd40257d12",
+    "references/branch-recovery.md": "483c59d0b648414f7a74a2ae67544008cdf6065d74975a94ea437c94926aad3e",
+    "references/captured-result-recovery.md": "cfcec04f60fe872ce73b6f0001d463f9ce56b0a4e2ea4687579ebca182176632",
+    "references/checkpoint-format.md": "84c5d71c118813a52aa7c84cdaa002934159428b122d313cf3e33e9b8b3066a6",
+    "references/consumer-bound-workfront-handoff.md": "ae11dc931ef78cdcdd78430d39956274c687b3ec9cc4d85e27ec8413384daa5b",
+    "references/continuation-evidence-w4e.md": "37557cf3b9d973c514f2c70034e9485bb92c9bb10f012ac04ab056e4836de3ac",
+    "references/current-workfront.md": "184c8cbf632e859d9ffeebd13b90bc7e15f3b8ecd1f3429877ae38320182c372",
+    "references/premise-coverage.md": "3098024aa867050346d944525187ae87a00d4252170165263945a38b6fa07799",
+    "references/progress-view.md": "e1d8a5924422970658ff64634fea3cb7d4ead8c484f2fe3d526f1bc4daa55ddc",
+    "references/test-cases.md": "09fa0f504f1220efa786f832a130adbc425cba46bcf6610901a9cf717ee2cf70",
+    "references/trajectory-recovery-gdci.md": "82a5a52b858361554696fac9b8a4e1bea39d3f413c314c26f72bea7540b8cc72",
+    "scripts/inspect_trajectory.py": "ee1aa5eefe66825a21368f442818b4af47ef09fbe42bc7093df142983978b845",
+    "scripts/recover_local_publication.py": "b16792b5385d1bcd1334cadbd03dc85fd53ed68b8a6207a941571fd4960d9f0e",
+    "scripts/render_progress.py": "f01ac738a9849c9da276e892da87dd490ac67ec488edbc6d14941b3a0d3e16be",
+    "scripts/test_checkpoint_boundaries.py": "acaa3cead13f88056762c824cd51a3b144bd63d130f0d3847b542d7eff25a0d1",
+    "scripts/test_inspect_trajectory.py": "f380042959f7c276c4146db1073a43ab3c269d339a08ed2b43fca495e8b7c2fd",
+    "scripts/test_premise_coverage.py": "1e47717705fc4aa61d78fa01369b6e8d7346a8818eea598fd5a7996d3b3456aa",
+    "scripts/test_recover_local_publication.py": "b7073c44e304d2c1f4e435ba769215cfb19269d25038175c7a40cd184e1b7a30",
+    "scripts/test_render_progress.py": "b61e9b5ae9bef813cd6935cfd3f30e766de8d5aba5a0223120c7ac89f7704df7",
+    "scripts/test_validate_checkpoint.py": "1d5e7eceee4c23b7d34e09bffcf725843929d2150bb2b3791746aebdfd2b53a1",
+    "scripts/test_workfront.py": "4d0259757e55a054023a64188770aee4672df9b794b9ff666269577faf90ef1a",
+    "scripts/validate_checkpoint.py": "de5184879d5709e7a58ae58092f8ae552b79b6e3b0303c1807667c88b4c6c7ca",
+    "scripts/workfront.py": "2650925cdd2aace0503fd5283249284c5fe3bc64711446ed486a45d575910bbc"
+  },
+  "semantic_dispositions": [
+    "Earlier checkpoint-format, progress-view and continuation-evidence variants superseded by later bounded/hardened contracts. Retain checkpoint and progress ownership; no compulsory task ledger for direct work.",
+    "Earlier validate_checkpoint/render_progress/inspect_trajectory implementations superseded by hardened parsers, nonrecursive dependency check and premise-coverage/trajectory extension. Final regressions preserve supported and blocked routes.",
+    "Recover EV04 captured local publication helper, four examples, reference and test absent from backup; capture does not authenticate destination or certify native effect.",
+    "Use existing workfront payload inputs and dependency_bindings for exact selected packet; unrelated report changes need not repeat prior work. No new scheduler."
+  ],
+  "sources": {
+    "backup": {
+      "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+      "sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+    },
+    "derived_history": {
+      "archive": {
+        "name": "SKILL_DEVELOPMENT_SOURCES_2026-12-01 (1).zip",
+        "sha256": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+        "verified_members": 59
+      },
+      "member": "03_RECOVERED_HISTORY/DEVELOPMENT_HISTORY_EN.md",
+      "scope": "Derived source report; not a full native history or independently observed historical experiment.",
+      "sha256": "db8842ed1d08885fbcd60233f3cc8e158004842a81215da3794ac8e43b0597fd"
+    },
+    "seed": {
+      "name": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+      "sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b"
+    },
+    "v1_4a": {
+      "archive": "FSDP_SKILL_ENRICHMENT_V1_4a_20261130.zip",
+      "member": "dist/long-horizon-executor/skill.zip",
+      "member_sha256": "44add2a81084f5ae7a3465e7d28b32fc4c3c73224facc51bd39c69f08ef6af0a",
+      "operation_map_sha256": "8bddb83d70d6d687e108448569ce5c2f9340a3052215a56343c98ac7bd516ab8",
+      "sha256": "f131405f418e9ecf3c9444cf9aa192dced38210f710c0a8e584d2aa037ea151f"
+    }
+  },
+  "version": "1.9"
+}

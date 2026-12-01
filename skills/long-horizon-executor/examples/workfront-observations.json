@@ -1,0 +1,38 @@
+{
+  "receipts": [
+    {
+      "id": "base-r",
+      "task": "base",
+      "scope": {
+        "project": "lab",
+        "branch": "capability",
+        "goal_revision": "old"
+      },
+      "contract_sha256": "d0b94ce2413a2225c8a27fdb9266ddbac3c01676696533c85eca81a73df69a62",
+      "kind": "LOCAL_CHECKED",
+      "verdict": "SUPPORTED",
+      "applicability": "ADMITTED",
+      "ref": "old-result.json",
+      "applied_skills": [],
+      "dependency_bindings": {},
+      "payload_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "domain",
+      "revision": "v2",
+      "kind": "SKILL",
+      "status": "AVAILABLE",
+      "ref": "catalog"
+    },
+    {
+      "id": "runtime",
+      "revision": "v1",
+      "kind": "TOOL",
+      "status": "READY",
+      "ref": "local runtime check"
+    }
+  ],
+  "attempts": []
+}
