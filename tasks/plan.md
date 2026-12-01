@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W05A complete
+
+All five W05A owners are admitted. PR #26 merged at `ade728b7c37f815fb69b8ccb16d3bdee39677908`, exact reviewed tree `c429918a9aa7c3b77d34edb69222d9bb0a73b02f`; PR CI 46587048439 and main CI 46587242191 succeeded. See `provenance/reconciliation/W05A_RESULT.json` and live WORKFRONT. Three KEEP decisions (including adaptive v1.6 KEEP_NEWER), Curriculum v1.3 restoring the 15-file revision workshop, and Human Writing Craft v1.3 restoring scoped author-correction guidance preserve 159 selected files. All 211 deterministic tests passed, and writing static validation covered 24 proposed fixtures. All indexed members of 18 historical trees and 32 origin records reviewed; 17 containing archives verified and one repacked tree verified at member level. Native installation, human outcomes and model benefit remain distinct. Exact byte transfer used private Library staging packets and the GitHub connector after local DNS failure.
+
+There are 47 reconciled names, 192 pending ordinary reviews and 16 special names. The 255-name denominator and 57-window schedule are unchanged.
+
+## Next exact run card — W03C.1 (not started)
+
+`W03C_01_CERTIFIED_GENERATIVE_OBSERVER_CUMULATIVE_RECONCILIATION`
+
+W03C is rank 10: generative scientific concepts and idea development. Reconcile certified-generative-observer, idea-refine, discover-project-ideas, gap-to-innovation and research-frontier-selector in scheduled member order. Bind each owner to current reader/mount, backup, seed entries, atlas and applicable history. Preserve exact constructive mechanisms and their scope; test a valid abstraction with a soundness bridge and useful downstream consequence, including a negative case and comparison of meaningful alternatives without unsupported novelty. Protected studies and prior owner files remain unchanged. No W03C execution is implied by this checkpoint.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W02D complete
 
 All six W02D owners are admitted. PR #24 merged at `c35ad81d53b7c334016471bcd345bef8997b9f61`, exact reviewed tree `4a19eb07034fd4e91a354e77fdb3f77a99f2eff8`; PR CI 46585384477 and main CI 46585488107 succeeded. See `provenance/reconciliation/W02D_RESULT.json` and the live WORKFRONT. Five exact KEEP owners and Preserve First Repair v3.5 (recovered v2.0 concrete contrasts and optional revision-bound acceptance contrast) preserve 33 selected files. All 24 scoped tests passed. All indexed objects of 22 historical tree records and 47 origin records were reviewed; three containing-archive records remain unavailable. Full seed archive access remains limited, with matching pinned baseline entry hashes. Native installation and model benefit remain distinct.

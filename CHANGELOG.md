@@ -167,3 +167,8 @@
 - Compare 18 indexed historical trees and 32 origin records, 17 exact containing archives plus one content-equivalent repacked historical tree (not the containing archive). All indexed member objects verified. 159 selected files and five validated exact packages. Full seed archive not locally available; retain pinned workfront entry identity. The private source vault stays offline.
 - Local deterministic tests: 162 adaptive learning, 30 curriculum, 7 localization, 5 visual, 7 new composition = 211. Writing static validation checks 24 proposed fixtures, not model responses. The initial composition failure compared Arabic withdrawal label literally with RETRACT; explicit canonical state mapping fixed the fixture only. See docs/W05A_LEARNING_DELIVERY_NOTES.md and W05A_LANGUAGE_SAMPLE.md. No measured learning, equivalence or writing-effect claim.
 - Transfer exact selected bytes through private Library file packets and GitHub connector after local DNS failure; all five staged Git tree IDs match local Git tree IDs. No private chat, raw source archive, protected study, native installation or previous owner changes. Workfront pending until PR/main CI.
+
+## W05A closure — learning, language and visual explanation
+
+- PR #26 merged at `ade728b7c37f815fb69b8ccb16d3bdee39677908` with exact reviewed tree `c429918a9aa7c3b77d34edb69222d9bb0a73b02f`; PR CI 46587048439 and main CI 46587242191 succeeded. Five owner admissions and new cross-owner regressions verified.
+- Close five W05A rows; 47 reconciled, 192 pending, 16 special, denominator 255 unchanged. Record W03C.1 next run card. All Skill bytes and previous checkpoints preserved; no native installation or efficacy claim.

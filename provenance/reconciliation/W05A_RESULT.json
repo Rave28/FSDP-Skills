@@ -1,0 +1,145 @@
+{
+  "batch": "W05A",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+  "scope": "Five source-bound learning and language owners admitted; exact reviewed tree and PR/push CI success. Repository reconciliation only.",
+  "base_before_admission": "e6e2cb6403d41830a8fb8884972d5060ecbcdeea",
+  "observed_admission_main": "ade728b7c37f815fb69b8ccb16d3bdee39677908",
+  "observed_admission_tree": "c429918a9aa7c3b77d34edb69222d9bb0a73b02f",
+  "owners": [
+    {
+      "name": "adaptive-diagnostic-learning",
+      "version": "1.6",
+      "stage": "W05A.1",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "1ea8fbc1fa7f6e45c38761bb531b127533898e7c",
+      "selected_files": 51,
+      "package_sha256": "b3b2c5a6435ff90d960c3fb90231d16a62f90044c6e08e40a4407bd9f87d1f16",
+      "evidence_ref": "provenance/reconciliation/adaptive-diagnostic-learning.json",
+      "merge": "ade728b7c37f815fb69b8ccb16d3bdee39677908",
+      "pr": 26,
+      "pr_ci": 46587048439,
+      "main_ci": 46587242191
+    },
+    {
+      "name": "curriculum-and-training-design",
+      "version": "1.3",
+      "stage": "W05A.2",
+      "decision": "RESTORE_MERGE",
+      "selected_git_tree": "6f8c750701bb20cc26f854041fa21f1206b21a4d",
+      "selected_files": 67,
+      "package_sha256": "11f00ce8908b1b8155040e7cac1dc9f0fd95c84215d8c56cda56eb8ab3b552f6",
+      "evidence_ref": "provenance/reconciliation/curriculum-and-training-design.json",
+      "merge": "ade728b7c37f815fb69b8ccb16d3bdee39677908",
+      "pr": 26,
+      "pr_ci": 46587048439,
+      "main_ci": 46587242191
+    },
+    {
+      "name": "multilingual-localization-terminology",
+      "version": "1.2",
+      "stage": "W05A.3",
+      "decision": "KEEP",
+      "selected_git_tree": "bb6d5c3c2f69102146d4e6a0b3a6d745057980cf",
+      "selected_files": 11,
+      "package_sha256": "ca63ed44644e1561e5bcc980b0c39e3b1cd0a8242cc096401f1cc0351d656709",
+      "evidence_ref": "provenance/reconciliation/multilingual-localization-terminology.json",
+      "merge": "ade728b7c37f815fb69b8ccb16d3bdee39677908",
+      "pr": 26,
+      "pr_ci": 46587048439,
+      "main_ci": 46587242191
+    },
+    {
+      "name": "visual-explanation-and-info-design",
+      "version": "1.1",
+      "stage": "W05A.4",
+      "decision": "KEEP",
+      "selected_git_tree": "4277bbc5d9668169c99269befd26b1635a9c3419",
+      "selected_files": 8,
+      "package_sha256": "bcb697b5a549e28f938ab772f1ab14c5ad97dc2c729c6f7b8f01286fae46a1ff",
+      "evidence_ref": "provenance/reconciliation/visual-explanation-and-info-design.json",
+      "merge": "ade728b7c37f815fb69b8ccb16d3bdee39677908",
+      "pr": 26,
+      "pr_ci": 46587048439,
+      "main_ci": 46587242191
+    },
+    {
+      "name": "human-writing-craft",
+      "version": "1.3",
+      "stage": "W05A.5",
+      "decision": "RESTORE_ENHANCE",
+      "selected_git_tree": "c9eb8284077b2c375c36bf4732293da49ea51540",
+      "selected_files": 22,
+      "package_sha256": "1e73d8035409da1847e146f9bc6910cca60319080337905d19449b0bfdd1a15d",
+      "evidence_ref": "provenance/reconciliation/human-writing-craft.json",
+      "merge": "ade728b7c37f815fb69b8ccb16d3bdee39677908",
+      "pr": 26,
+      "pr_ci": 46587048439,
+      "main_ci": 46587242191
+    }
+  ],
+  "observed_remote": {
+    "pr": 26,
+    "pr_head": "95066eeb569d0383a9264a518a78e219f1b56680",
+    "pr_ci": 46587048439,
+    "pr_ci_conclusion": "success",
+    "merge": "ade728b7c37f815fb69b8ccb16d3bdee39677908",
+    "main_ci": 46587242191,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "main_tree": "c429918a9aa7c3b77d34edb69222d9bb0a73b02f",
+    "all_w05a_steps": "success"
+  },
+  "local_observations": {
+    "historical_tree_records": 18,
+    "origin_records": 32,
+    "all_indexed_file_objects_verified": true,
+    "containing_archives_verified": 17,
+    "one_repacked_tree_member_equivalent": true,
+    "selected_files": 159,
+    "exact_packages": 5,
+    "package_validations_passed": 5,
+    "owner_test_methods": 204,
+    "composition_test_methods": 7,
+    "total_test_methods": 211,
+    "writing_static_fixtures": 24,
+    "writing_static_fixtures_not_model_trials": true,
+    "fixture": {
+      "path": "tests/test_w05a_learning_delivery.py",
+      "sha256": "00e7351b5da10eb5869b0c95d0ef634fc819495bd53d685ebda8ba336cf6c6e8",
+      "git_blob": "d96dbeca2c0d94a834e274b9e1d448a47d2eddcb"
+    },
+    "notes": [
+      "docs/W05A_LEARNING_DELIVERY_NOTES.md",
+      "docs/W05A_LANGUAGE_SAMPLE.md"
+    ],
+    "local_visual_render_review": "Both fictional endpoint PNGs inspected; labels, margins, qualifier and endpoint counts match source."
+  },
+  "acceptance": {
+    "assessment": "Fresh-family reserve, adaptive pair versus fixed pair, exposure across locales, actual delayed time requirement.",
+    "curriculum": "Restore 15 revision-workshop files while preserving revision-contrast packet; observed zero, retraction, unknown and completeness distinguished.",
+    "localization": "Canonical mapping of declared translated withdrawal state; preserve event and knowledge times; same-family exposure across language.",
+    "visual": "Sharp changed-count set {2,4,6,8,10} from fictional fixed-population margins; both endpoint witnesses and hypothetical qualification; do not expose worked answers during assessment.",
+    "writing": "Restore scoped author-correction cue and opposite-polarity negative case while preserving manuscript integrity; authored Arabic, English and French samples not rated."
+  },
+  "limits": [
+    "One historical containing archive unavailable; repacked tree members match all indexed digests. Full seed archive unavailable locally; source entrypoint bindings recorded per owner.",
+    "Direct local Git network DNS failed. Exact selected bytes transferred through six private Library staging packets and the GitHub connector; all local/remote tree hashes matched. Staging packets retained, no deletion performed.",
+    "Initial composition fixture compared Arabic withdrawal label literally to RETRACT; corrected declared semantic state mapping in fixture only, not source. A connector branch call initially failed argument schema validation; corrected and observed actual branch creation.",
+    "Deterministic tests and package checks are not observed human learning, measured writing quality, semantic-equivalence certification, native installation, model uplift or protected study execution. Individual local validation records precede this observed batch receipt."
+  ],
+  "workfront_after_closure": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 47,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "REVIEW_PENDING": 192,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  },
+  "next": {
+    "batch": "W03C",
+    "rank": 10,
+    "first_owner": "certified-generative-observer",
+    "action": "W03C_01_CERTIFIED_GENERATIVE_OBSERVER_CUMULATIVE_RECONCILIATION",
+    "scope": "Reconcile reusable generative concepts and idea-development mechanisms; require soundness bridge and useful downstream consequence. Preserve verified scope and avoid unsupported novelty. Do not start until requested."
+  }
+}
