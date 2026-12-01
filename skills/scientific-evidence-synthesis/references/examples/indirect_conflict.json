@@ -1,0 +1,57 @@
+{
+  "variables": [
+    {
+      "id": "B_minus_A",
+      "lower": -5,
+      "upper": 5
+    },
+    {
+      "id": "C_minus_A",
+      "lower": -5,
+      "upper": 5
+    }
+  ],
+  "evidence": [
+    {
+      "id": "B_A",
+      "coefficients": [
+        1,
+        0
+      ],
+      "lower": 1,
+      "upper": 1,
+      "basis": "synthetic test"
+    },
+    {
+      "id": "C_B",
+      "coefficients": [
+        -1,
+        1
+      ],
+      "lower": 1,
+      "upper": 1,
+      "basis": "synthetic test"
+    },
+    {
+      "id": "C_A",
+      "coefficients": [
+        0,
+        1
+      ],
+      "lower": 3,
+      "upper": 3,
+      "basis": "synthetic test"
+    }
+  ],
+  "targets": [
+    {
+      "id": "C_A",
+      "coefficients": [
+        0,
+        1
+      ]
+    }
+  ],
+  "candidates": [],
+  "ablate": false
+}

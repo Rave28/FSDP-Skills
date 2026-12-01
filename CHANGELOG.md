@@ -309,3 +309,8 @@
 
 - PR #50 admitted three exact owner trees at `2fff94dcbead442239e6276096d0ce794f643b23`, reviewed/main tree `42d1e2c0efa7166b02b26864e32f2156e75b4063`; PR CI 46748766976 and main CI 46748948859 succeeded. Exact vault, eight indexed maps (seven full declared-member maps and one entrypoint-only), 146 occurrences, 13 origins/nine original containers, 70 selected files, three packages and 145 distinct local methods. All indexed historical functional resources retained. Preserve parent-container and backup/seed identity gaps.
 - Receipt-only closure preserves all Skill, catalog, scope, schedule and workflow bytes. 89 active reconciled, 102 pending, 16 special, 48 excluded; 18/48 active batches complete. W06C1.1 next, not started. WTD excluded owner unchanged. No native installation, field evidence or measured model efficacy.
+
+## W06C1 finite causal evidence bridge
+
+- Reconcile four scoped owners against the exact vault, five complete indexed maps, 56 historical occurrences and eight verified original package containers. All four reader bodies and backup entrypoint pins matched; two seed pins matched, two absent; full backup/seed containers remain unverified. Preserve 52 mounted files, add 12 and update three entrypoints; 67 selected files and four exact validated packages.
+- Enhance finite binary logical support, heterogeneous weighted-design joint confidence regions with missing factual outcomes, and finite joint evidence composition. Keep causal structure discovery exact. 58 distinct local methods passed (31 baseline, 20 new owner, seven composition/preservation); 16 original CLI examples executed. No empirical causal, field, installation or model-uplift claim. Workfront closure awaits successful exact-tree PR and main CI.

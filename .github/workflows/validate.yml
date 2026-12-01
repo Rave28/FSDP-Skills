@@ -164,3 +164,9 @@ jobs:
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/signal-inverse-operator-design/tests -v
           python3 -B -m unittest discover -s skills/simulation-to-field-admission/tests -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s tests/w06d1 -v
+      - name: W06C1 causal and statistical owner regressions
+        run: |
+          python3 -B -m unittest discover -s skills/causal-effect-identification/tests -v
+          python3 -B -m unittest discover -s skills/causal-structure-discovery/tests -v
+          python3 -B -m unittest discover -s skills/statistical-design-and-randomization/tests -v
+          python3 -B -m unittest discover -s skills/scientific-evidence-synthesis/tests -v

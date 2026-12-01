@@ -1,0 +1,238 @@
+{
+  "base_main": "310fc982b1c1436397961f8beae1e56d4160cf9b",
+  "base_tree": "4046673dafc871677f50a4a688cbac577c1c129a",
+  "baseline_test_methods": 19,
+  "decision": "KEEP",
+  "functional_delta": "Keep exact mounted newer corrective-inquiry package; distinguish graph structure from numerical effect, retain query-sensitive intervention design and conditional deletion reopening.",
+  "limits": [
+    "Full original installed backup and seed containers not opened; exact backup entrypoint pin matches mounted bytes, seed entrypoint matches where present. No seed entrypoint claimed for owners without a pin.",
+    "All indexed historical resources compared; no claim of complete account history. Current mounted newer extensions retained; reader body matched before editing.",
+    "Local deterministic tests and synthetic examples do not establish native installation, model uplift, empirical causal findings, source authenticity of future inputs, or field/clinical validity."
+  ],
+  "local_test_methods": 19,
+  "mounted_source_files": {
+    "SKILL.md": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+    "agents/openai.yaml": "b94bc8fbf10008709515f133472130dbcdcfae19917a9d31ea638a70ee2fa073",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/conditional-deletion-reopening.md": "d6718e673f4fb3f21a94dbb88bf7677daa1d231e6b7609720866371f3e073417",
+    "references/evidence-and-boundaries.md": "8b67cc397d9eaa31f767978b17e2d611307c97120ecb6b8fa5be93919e4f21d1",
+    "references/examples/chain.json": "7732f9583ae73f2e674de36fdfa97d8073a95ada316080d8afdcee691513427f",
+    "references/examples/two-neighbors.json": "8c89c8ba25e2addd98e181ce4473f8da46da522fbee7ef9af447579be2c3ac6c",
+    "references/examples/uncuttable.json": "933c48a4de527ae1c6ef9624ed42307da97bd39157dc49e649e8f534d3db055c",
+    "references/helper-contract.md": "98f0537eac1ec0b5483b2eafc7b0fe0fa21cead430871bc82618e3bdee1397ed",
+    "references/query-sensitive-cuts.md": "3a3cc516fd35b1493cfec747d12105bad902ebee78cee232ebecea21c2a10bc4",
+    "scripts/conditional_reopening.py": "aed39788f55cae82b5010a22347e9609702c3bfdf8250e353b3541f6c014e408",
+    "scripts/target_design.py": "32e7376a53f80e1f15b356a813f07b3c027b961f06ebd7924676fc367c504195",
+    "tests/test_conditional_reopening.py": "6bb182650c80428347e2cb4b5b974b90f04f443bf7e9705ba41899b7e866a5d6"
+  },
+  "name": "causal-structure-discovery",
+  "package_sha256": "e3028a5d4fa2cadee7e67c2030b21f2a3ef65ce11a1458ae2c9d79387847f315",
+  "rollback": {
+    "base_main": "310fc982b1c1436397961f8beae1e56d4160cf9b",
+    "mounted_entry_sha256": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+    "preserve_original_historical_maps": true,
+    "reopen_condition": "Material new historical source, consumer defect or false scientific claim."
+  },
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+    "agents/openai.yaml": "b94bc8fbf10008709515f133472130dbcdcfae19917a9d31ea638a70ee2fa073",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/conditional-deletion-reopening.md": "d6718e673f4fb3f21a94dbb88bf7677daa1d231e6b7609720866371f3e073417",
+    "references/evidence-and-boundaries.md": "8b67cc397d9eaa31f767978b17e2d611307c97120ecb6b8fa5be93919e4f21d1",
+    "references/examples/chain.json": "7732f9583ae73f2e674de36fdfa97d8073a95ada316080d8afdcee691513427f",
+    "references/examples/two-neighbors.json": "8c89c8ba25e2addd98e181ce4473f8da46da522fbee7ef9af447579be2c3ac6c",
+    "references/examples/uncuttable.json": "933c48a4de527ae1c6ef9624ed42307da97bd39157dc49e649e8f534d3db055c",
+    "references/helper-contract.md": "98f0537eac1ec0b5483b2eafc7b0fe0fa21cead430871bc82618e3bdee1397ed",
+    "references/query-sensitive-cuts.md": "3a3cc516fd35b1493cfec747d12105bad902ebee78cee232ebecea21c2a10bc4",
+    "scripts/conditional_reopening.py": "aed39788f55cae82b5010a22347e9609702c3bfdf8250e353b3541f6c014e408",
+    "scripts/target_design.py": "32e7376a53f80e1f15b356a813f07b3c027b961f06ebd7924676fc367c504195",
+    "tests/test_conditional_reopening.py": "6bb182650c80428347e2cb4b5b974b90f04f443bf7e9705ba41899b7e866a5d6"
+  },
+  "source_binding": {
+    "backup_entry_pin_matched": true,
+    "backup_entry_sha256": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+    "historical_differences": [
+      {
+        "functional_resource_bytes_retained": true,
+        "metadata_or_entrypoint_differences": [
+          "SKILL.md"
+        ],
+        "tree_sha256": "7f014b6c147914a073414b239169ba02dd4d2458c667a604802dcc76198e0b81"
+      },
+      {
+        "functional_resource_bytes_retained": true,
+        "metadata_or_entrypoint_differences": [],
+        "tree_sha256": "afc7b9279897129f6ce3558c0d5ca3c2c0dfdd401334d75c1cf7f3e3438fa9e1"
+      }
+    ],
+    "historical_disposition": "ALL_INDEXED_MEMBERS_VERIFIED_FUNCTIONAL_RESOURCES_RETAINED",
+    "historical_maps_indexed": 2,
+    "historical_maps_inspected": 2,
+    "historical_trees": [
+      {
+        "all_declared_bytes_verified": true,
+        "archive_sha256": "2d907720986bc75787ffe7ab34e479b612af7d7e653e8ec770012dcd0e0ac6f0",
+        "differences_from_mount": [
+          "SKILL.md"
+        ],
+        "entry_sha256": "f6e988023d7a3812d52597f71400dd79a6e31798d451c3594bc198245e47e4da",
+        "exact_original_package": "objects/2d/2d907720986bc75787ffe7ab34e479b612af7d7e653e8ec770012dcd0e0ac6f0.zip",
+        "expected_members": "10",
+        "file_count": 10,
+        "file_sha256": {
+          "SKILL.md": "f6e988023d7a3812d52597f71400dd79a6e31798d451c3594bc198245e47e4da",
+          "agents/openai.yaml": "b94bc8fbf10008709515f133472130dbcdcfae19917a9d31ea638a70ee2fa073",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "references/evidence-and-boundaries.md": "8b67cc397d9eaa31f767978b17e2d611307c97120ecb6b8fa5be93919e4f21d1",
+          "references/examples/chain.json": "7732f9583ae73f2e674de36fdfa97d8073a95ada316080d8afdcee691513427f",
+          "references/examples/two-neighbors.json": "8c89c8ba25e2addd98e181ce4473f8da46da522fbee7ef9af447579be2c3ac6c",
+          "references/examples/uncuttable.json": "933c48a4de527ae1c6ef9624ed42307da97bd39157dc49e649e8f534d3db055c",
+          "references/helper-contract.md": "98f0537eac1ec0b5483b2eafc7b0fe0fa21cead430871bc82618e3bdee1397ed",
+          "references/query-sensitive-cuts.md": "3a3cc516fd35b1493cfec747d12105bad902ebee78cee232ebecea21c2a10bc4",
+          "scripts/target_design.py": "32e7376a53f80e1f15b356a813f07b3c027b961f06ebd7924676fc367c504195"
+        },
+        "heading": "Causal Structure Discovery \u2014 v1.0 candidate",
+        "locator": "FSDP_BALANCED_LIBRARY_R3_COMPLETE_LOCAL_20261130.zip!/originals/FSDP_BALANCED_LIBRARY_WAVE_038A.zip!/rollback/causal-structure-discovery.zip!/causal-structure-discovery/",
+        "skill": "causal-structure-discovery",
+        "tree_root": "causal-structure-discovery",
+        "tree_sha256": "7f014b6c147914a073414b239169ba02dd4d2458c667a604802dcc76198e0b81",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "all_declared_bytes_verified": true,
+        "archive_sha256": "7f220162b7a1c8e40ebdf86bd17fb0e2c9be5be22934938890be1f7180f7f77a",
+        "differences_from_mount": [],
+        "entry_sha256": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+        "exact_original_package": "objects/7f/7f220162b7a1c8e40ebdf86bd17fb0e2c9be5be22934938890be1f7180f7f77a.zip",
+        "expected_members": "13",
+        "file_count": 13,
+        "file_sha256": {
+          "SKILL.md": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+          "agents/openai.yaml": "b94bc8fbf10008709515f133472130dbcdcfae19917a9d31ea638a70ee2fa073",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "references/conditional-deletion-reopening.md": "d6718e673f4fb3f21a94dbb88bf7677daa1d231e6b7609720866371f3e073417",
+          "references/evidence-and-boundaries.md": "8b67cc397d9eaa31f767978b17e2d611307c97120ecb6b8fa5be93919e4f21d1",
+          "references/examples/chain.json": "7732f9583ae73f2e674de36fdfa97d8073a95ada316080d8afdcee691513427f",
+          "references/examples/two-neighbors.json": "8c89c8ba25e2addd98e181ce4473f8da46da522fbee7ef9af447579be2c3ac6c",
+          "references/examples/uncuttable.json": "933c48a4de527ae1c6ef9624ed42307da97bd39157dc49e649e8f534d3db055c",
+          "references/helper-contract.md": "98f0537eac1ec0b5483b2eafc7b0fe0fa21cead430871bc82618e3bdee1397ed",
+          "references/query-sensitive-cuts.md": "3a3cc516fd35b1493cfec747d12105bad902ebee78cee232ebecea21c2a10bc4",
+          "scripts/conditional_reopening.py": "aed39788f55cae82b5010a22347e9609702c3bfdf8250e353b3541f6c014e408",
+          "scripts/target_design.py": "32e7376a53f80e1f15b356a813f07b3c027b961f06ebd7924676fc367c504195",
+          "tests/test_conditional_reopening.py": "6bb182650c80428347e2cb4b5b974b90f04f443bf7e9705ba41899b7e866a5d6"
+        },
+        "heading": "Causal Structure Discovery \u2014 v1.1-local corrective inquiry candidate",
+        "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/resource_snapshots/causal-structure-discovery.zip!/causal-structure-discovery/",
+        "skill": "causal-structure-discovery",
+        "tree_root": "causal-structure-discovery",
+        "tree_sha256": "afc7b9279897129f6ce3558c0d5ca3c2c0dfdd401334d75c1cf7f3e3438fa9e1",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "mount_entry_sha256": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+    "original_containers": [
+      {
+        "container_identity_verified": true,
+        "name": "SKILL_DEVELOPMENT_SOURCE_VAULT_20261201.zip",
+        "sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+      },
+      {
+        "container_identity_verified": false,
+        "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+        "sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+      },
+      {
+        "container_identity_verified": false,
+        "name": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+        "sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b"
+      }
+    ],
+    "origins": [
+      {
+        "archive_sha256": "7f220162b7a1c8e40ebdf86bd17fb0e2c9be5be22934938890be1f7180f7f77a",
+        "entry_sha256": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+        "exact_original_package": "objects/7f/7f220162b7a1c8e40ebdf86bd17fb0e2c9be5be22934938890be1f7180f7f77a.zip",
+        "expected_members": "13",
+        "file_count": "13",
+        "heading": "Causal Structure Discovery \u2014 v1.1-local corrective inquiry candidate",
+        "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/resource_snapshots/causal-structure-discovery.zip!/causal-structure-discovery/",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "skill": "causal-structure-discovery",
+        "tree_root": "causal-structure-discovery",
+        "tree_sha256": "afc7b9279897129f6ce3558c0d5ca3c2c0dfdd401334d75c1cf7f3e3438fa9e1",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "13cbd1aa66aa36047e26249fb9a7976777dd810d18504b99b6c046db97fdd3b9",
+        "entry_sha256": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+        "exact_original_package": "objects/13/13cbd1aa66aa36047e26249fb9a7976777dd810d18504b99b6c046db97fdd3b9.zip",
+        "expected_members": "13",
+        "file_count": "13",
+        "heading": "Causal Structure Discovery \u2014 v1.1-local corrective inquiry candidate",
+        "locator": "FSDP_BALANCED_LIBRARY_R3_COMPLETE_LOCAL_20261130.zip!/originals/FSDP_BALANCED_LIBRARY_R3_EXACT_BASE_RECONCILIATION_20261130.zip!/packages/causal-structure-discovery/skill.zip!/causal-structure-discovery/",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "skill": "causal-structure-discovery",
+        "tree_root": "causal-structure-discovery",
+        "tree_sha256": "afc7b9279897129f6ce3558c0d5ca3c2c0dfdd401334d75c1cf7f3e3438fa9e1",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "570b49396ffe12debd0496d11c0dac34b2bb48ed14665f88a69977e01e8a20f1",
+        "entry_sha256": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+        "exact_original_package": "objects/57/570b49396ffe12debd0496d11c0dac34b2bb48ed14665f88a69977e01e8a20f1.zip",
+        "expected_members": "13",
+        "file_count": "13",
+        "heading": "Causal Structure Discovery \u2014 v1.1-local corrective inquiry candidate",
+        "locator": "FSDP_BALANCED_LIBRARY_R3_COMPLETE_LOCAL_20261130.zip!/originals/FSDP_BALANCED_LIBRARY_WAVE_038A.zip!/packages/causal-structure-discovery/skill.zip!/causal-structure-discovery/",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "skill": "causal-structure-discovery",
+        "tree_root": "causal-structure-discovery",
+        "tree_sha256": "afc7b9279897129f6ce3558c0d5ca3c2c0dfdd401334d75c1cf7f3e3438fa9e1",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "2d907720986bc75787ffe7ab34e479b612af7d7e653e8ec770012dcd0e0ac6f0",
+        "entry_sha256": "f6e988023d7a3812d52597f71400dd79a6e31798d451c3594bc198245e47e4da",
+        "exact_original_package": "objects/2d/2d907720986bc75787ffe7ab34e479b612af7d7e653e8ec770012dcd0e0ac6f0.zip",
+        "expected_members": "10",
+        "file_count": "10",
+        "heading": "Causal Structure Discovery \u2014 v1.0 candidate",
+        "locator": "FSDP_BALANCED_LIBRARY_R3_COMPLETE_LOCAL_20261130.zip!/originals/FSDP_BALANCED_LIBRARY_WAVE_038A.zip!/rollback/causal-structure-discovery.zip!/causal-structure-discovery/",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "skill": "causal-structure-discovery",
+        "tree_root": "causal-structure-discovery",
+        "tree_sha256": "7f014b6c147914a073414b239169ba02dd4d2458c667a604802dcc76198e0b81",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "archive_sha256": "79168d4fa65efaf72e0562e989cc67d3b4da61d55b404bcaf9992cc274d779a9",
+        "entry_sha256": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+        "exact_original_package": "objects/79/79168d4fa65efaf72e0562e989cc67d3b4da61d55b404bcaf9992cc274d779a9.zip",
+        "expected_members": "13",
+        "file_count": "13",
+        "heading": "Causal Structure Discovery \u2014 v1.1-local corrective inquiry candidate",
+        "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/causal-structure-discovery/skill.zip!/causal-structure-discovery/",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "skill": "causal-structure-discovery",
+        "tree_root": "causal-structure-discovery",
+        "tree_sha256": "afc7b9279897129f6ce3558c0d5ca3c2c0dfdd401334d75c1cf7f3e3438fa9e1",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "reader_body_matches_mount": true,
+    "reader_body_sha256": "bfe30edcecf33ec4e0fef741e7f362c6675b257ffad8fac566189522b9be2796",
+    "seed_entry_pin_matched": true,
+    "seed_entry_sha256": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+    "vault_identity_verified": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "stage": "W06C1.2",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "version": "1.1-local"
+}

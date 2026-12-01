@@ -1,0 +1,149 @@
+{
+  "base_main": "310fc982b1c1436397961f8beae1e56d4160cf9b",
+  "base_tree": "4046673dafc871677f50a4a688cbac577c1c129a",
+  "baseline_test_methods": 0,
+  "decision": "ENHANCE",
+  "functional_delta": "Exact logical support of finite binary stratum effect totals, retaining missing factual outcomes and fixed target denominator; endpoint response schedules. Preserve all historical population-law modes.",
+  "limits": [
+    "Full original installed backup and seed containers not opened; exact backup entrypoint pin matches mounted bytes, seed entrypoint matches where present. No seed entrypoint claimed for owners without a pin.",
+    "All indexed historical resources compared; no claim of complete account history. Current mounted newer extensions retained; reader body matched before editing.",
+    "Local deterministic tests and synthetic examples do not establish native installation, model uplift, empirical causal findings, source authenticity of future inputs, or field/clinical validity."
+  ],
+  "local_test_methods": 4,
+  "mounted_source_files": {
+    "SKILL.md": "c63e98f89d022f53bda36eacfb3c914949b7b1c47959a7159a8c0795eb01e86a",
+    "agents/openai.yaml": "23269688cebb8372aea5fb411d4995cbba8db7333ca94db631f9b1de6cc11195",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/causal-bridge.md": "e3775dd46268a383e94fb8d116e851dcb9f0984ef2566c06cf5fa17a0b56f665",
+    "references/examples/bridge.json": "addc1c4b4b09411c40137ffc3faaf97e844eea8a42ec38bc1807b670459f9cf5",
+    "references/examples/iv.json": "ee6f5985d0ad009473b2125488bad93d7c9c9d66ae7546243616e35764b9273b",
+    "references/examples/observational.json": "2bc7f74275193bd7cad9680ef1cba2f511f548af9d762aeb29f6cd0756d977d0",
+    "references/identification-routes.md": "8944e840f483e3421c194c5b705e694c5d4bad6c119a9bc22b64755a73dabdf0",
+    "references/response-types.md": "d708cd3d6da1424d57025ea893114d1f1d5e4c13b03b51dd7092ba9f1ded3db5",
+    "references/sources.md": "9a561921ed59386a28c0207a7313bf3f1a5448440d5012ddcb57421732e49e96",
+    "references/tool-contract.md": "748ef24a617e85d8f3399b27af1aabab4fdb96b43e2e04b70e50a634faf723d0",
+    "scripts/causal_bounds.py": "2cece745eb774671406c2ee33891762a45a744cb7445d228748cd97ce14c7de7"
+  },
+  "name": "causal-effect-identification",
+  "package_sha256": "43b57c870f6bb2ca961fba0334e7c6a32906614434976e04f99102fa0086bb9c",
+  "rollback": {
+    "base_main": "310fc982b1c1436397961f8beae1e56d4160cf9b",
+    "mounted_entry_sha256": "c63e98f89d022f53bda36eacfb3c914949b7b1c47959a7159a8c0795eb01e86a",
+    "preserve_original_historical_maps": true,
+    "reopen_condition": "Material new historical source, consumer defect or false scientific claim."
+  },
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "874d2b0af7b6c66db0b719796463887816eb6e72c5d23de6c51575f7d1cf5cd2",
+    "agents/openai.yaml": "23269688cebb8372aea5fb411d4995cbba8db7333ca94db631f9b1de6cc11195",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/causal-bridge.md": "e3775dd46268a383e94fb8d116e851dcb9f0984ef2566c06cf5fa17a0b56f665",
+    "references/examples/bridge.json": "addc1c4b4b09411c40137ffc3faaf97e844eea8a42ec38bc1807b670459f9cf5",
+    "references/examples/finite_binary.json": "308f20d8ba45b45fed65598b52cdbdc898947cc64fa30f0e63d9e07b1d2bd0f7",
+    "references/examples/iv.json": "ee6f5985d0ad009473b2125488bad93d7c9c9d66ae7546243616e35764b9273b",
+    "references/examples/observational.json": "2bc7f74275193bd7cad9680ef1cba2f511f548af9d762aeb29f6cd0756d977d0",
+    "references/finite-binary-support.md": "bd554d220b07b4309439fafcec219419bf77137c04aa3122b2928dea5ed1a314",
+    "references/identification-routes.md": "8944e840f483e3421c194c5b705e694c5d4bad6c119a9bc22b64755a73dabdf0",
+    "references/response-types.md": "d708cd3d6da1424d57025ea893114d1f1d5e4c13b03b51dd7092ba9f1ded3db5",
+    "references/sources.md": "9a561921ed59386a28c0207a7313bf3f1a5448440d5012ddcb57421732e49e96",
+    "references/tool-contract.md": "748ef24a617e85d8f3399b27af1aabab4fdb96b43e2e04b70e50a634faf723d0",
+    "scripts/causal_bounds.py": "2cece745eb774671406c2ee33891762a45a744cb7445d228748cd97ce14c7de7",
+    "scripts/finite_binary.py": "c0c0601a3a35db73d1a744ccbd336850101bc888055962d03c11cce228d4b4b2",
+    "tests/test_finite_binary.py": "a7826979d4fdf07b75890cfabb70fc93ba8cd63dabba7baa87c5d860cacb5835"
+  },
+  "source_binding": {
+    "backup_entry_pin_matched": true,
+    "backup_entry_sha256": "c63e98f89d022f53bda36eacfb3c914949b7b1c47959a7159a8c0795eb01e86a",
+    "historical_differences": [
+      {
+        "functional_resource_bytes_retained": true,
+        "metadata_or_entrypoint_differences": [
+          "agents/openai.yaml",
+          "assets/icon.svg"
+        ],
+        "tree_sha256": "7d17fccf44408b699df7eb03b4db989e64b9b942d56aa0122680e50ec53f8cee"
+      }
+    ],
+    "historical_disposition": "ALL_INDEXED_MEMBERS_VERIFIED_FUNCTIONAL_RESOURCES_RETAINED",
+    "historical_maps_indexed": 1,
+    "historical_maps_inspected": 1,
+    "historical_trees": [
+      {
+        "all_declared_bytes_verified": true,
+        "archive_sha256": "37187e9c1eb1f1b1c87b6842c491f8c3ac01d8bfd0b67ba2f7bb6aefb428cc79",
+        "differences_from_mount": [
+          "agents/openai.yaml",
+          "assets/icon.svg"
+        ],
+        "entry_sha256": "c63e98f89d022f53bda36eacfb3c914949b7b1c47959a7159a8c0795eb01e86a",
+        "exact_original_package": "objects/37/37187e9c1eb1f1b1c87b6842c491f8c3ac01d8bfd0b67ba2f7bb6aefb428cc79.zip",
+        "expected_members": "12",
+        "file_count": 12,
+        "file_sha256": {
+          "SKILL.md": "c63e98f89d022f53bda36eacfb3c914949b7b1c47959a7159a8c0795eb01e86a",
+          "agents/openai.yaml": "4dfa51507a08c4c2f41ae9076a26fe007a8b322c264d47d769bb7a9aa0da8264",
+          "assets/icon.svg": "b3712d73b33d56c4795fa4e739bd174f96387e9e794c3bdff0fc2a575ae2fcb2",
+          "references/causal-bridge.md": "e3775dd46268a383e94fb8d116e851dcb9f0984ef2566c06cf5fa17a0b56f665",
+          "references/examples/bridge.json": "addc1c4b4b09411c40137ffc3faaf97e844eea8a42ec38bc1807b670459f9cf5",
+          "references/examples/iv.json": "ee6f5985d0ad009473b2125488bad93d7c9c9d66ae7546243616e35764b9273b",
+          "references/examples/observational.json": "2bc7f74275193bd7cad9680ef1cba2f511f548af9d762aeb29f6cd0756d977d0",
+          "references/identification-routes.md": "8944e840f483e3421c194c5b705e694c5d4bad6c119a9bc22b64755a73dabdf0",
+          "references/response-types.md": "d708cd3d6da1424d57025ea893114d1f1d5e4c13b03b51dd7092ba9f1ded3db5",
+          "references/sources.md": "9a561921ed59386a28c0207a7313bf3f1a5448440d5012ddcb57421732e49e96",
+          "references/tool-contract.md": "748ef24a617e85d8f3399b27af1aabab4fdb96b43e2e04b70e50a634faf723d0",
+          "scripts/causal_bounds.py": "2cece745eb774671406c2ee33891762a45a744cb7445d228748cd97ce14c7de7"
+        },
+        "heading": "Causal Effect Identification \u2014 v1.0",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LOCAL/awesome_ai_apps_capability_expansion_009/packages/causal-effect-identification/skill.zip!/causal-effect-identification/",
+        "skill": "causal-effect-identification",
+        "tree_root": "causal-effect-identification",
+        "tree_sha256": "7d17fccf44408b699df7eb03b4db989e64b9b942d56aa0122680e50ec53f8cee",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "mount_entry_sha256": "c63e98f89d022f53bda36eacfb3c914949b7b1c47959a7159a8c0795eb01e86a",
+    "original_containers": [
+      {
+        "container_identity_verified": true,
+        "name": "SKILL_DEVELOPMENT_SOURCE_VAULT_20261201.zip",
+        "sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+      },
+      {
+        "container_identity_verified": false,
+        "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+        "sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+      },
+      {
+        "container_identity_verified": false,
+        "name": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+        "sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b"
+      }
+    ],
+    "origins": [
+      {
+        "archive_sha256": "37187e9c1eb1f1b1c87b6842c491f8c3ac01d8bfd0b67ba2f7bb6aefb428cc79",
+        "entry_sha256": "c63e98f89d022f53bda36eacfb3c914949b7b1c47959a7159a8c0795eb01e86a",
+        "exact_original_package": "objects/37/37187e9c1eb1f1b1c87b6842c491f8c3ac01d8bfd0b67ba2f7bb6aefb428cc79.zip",
+        "expected_members": "12",
+        "file_count": "12",
+        "heading": "Causal Effect Identification \u2014 v1.0",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LOCAL/awesome_ai_apps_capability_expansion_009/packages/causal-effect-identification/skill.zip!/causal-effect-identification/",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "skill": "causal-effect-identification",
+        "tree_root": "causal-effect-identification",
+        "tree_sha256": "7d17fccf44408b699df7eb03b4db989e64b9b942d56aa0122680e50ec53f8cee",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "reader_body_matches_mount": true,
+    "reader_body_sha256": "9f15d84d32203fb36e8f3f89a8689a288be926cb3ffeecff29c06872db220230",
+    "seed_entry_pin_matched": null,
+    "seed_entry_sha256": null,
+    "vault_identity_verified": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "stage": "W06C1.1",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "version": "1.1-local"
+}

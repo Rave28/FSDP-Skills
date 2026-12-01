@@ -286,6 +286,55 @@
     },
     {
       "files": {
+        "SKILL.md": "874d2b0af7b6c66db0b719796463887816eb6e72c5d23de6c51575f7d1cf5cd2",
+        "agents/openai.yaml": "23269688cebb8372aea5fb411d4995cbba8db7333ca94db631f9b1de6cc11195",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/causal-bridge.md": "e3775dd46268a383e94fb8d116e851dcb9f0984ef2566c06cf5fa17a0b56f665",
+        "references/examples/bridge.json": "addc1c4b4b09411c40137ffc3faaf97e844eea8a42ec38bc1807b670459f9cf5",
+        "references/examples/finite_binary.json": "308f20d8ba45b45fed65598b52cdbdc898947cc64fa30f0e63d9e07b1d2bd0f7",
+        "references/examples/iv.json": "ee6f5985d0ad009473b2125488bad93d7c9c9d66ae7546243616e35764b9273b",
+        "references/examples/observational.json": "2bc7f74275193bd7cad9680ef1cba2f511f548af9d762aeb29f6cd0756d977d0",
+        "references/finite-binary-support.md": "bd554d220b07b4309439fafcec219419bf77137c04aa3122b2928dea5ed1a314",
+        "references/identification-routes.md": "8944e840f483e3421c194c5b705e694c5d4bad6c119a9bc22b64755a73dabdf0",
+        "references/response-types.md": "d708cd3d6da1424d57025ea893114d1f1d5e4c13b03b51dd7092ba9f1ded3db5",
+        "references/sources.md": "9a561921ed59386a28c0207a7313bf3f1a5448440d5012ddcb57421732e49e96",
+        "references/tool-contract.md": "748ef24a617e85d8f3399b27af1aabab4fdb96b43e2e04b70e50a634faf723d0",
+        "scripts/causal_bounds.py": "2cece745eb774671406c2ee33891762a45a744cb7445d228748cd97ce14c7de7",
+        "scripts/finite_binary.py": "c0c0601a3a35db73d1a744ccbd336850101bc888055962d03c11cce228d4b4b2",
+        "tests/test_finite_binary.py": "a7826979d4fdf07b75890cfabb70fc93ba8cd63dabba7baa87c5d860cacb5835"
+      },
+      "last_change_note": "Exact logical support of finite binary stratum effect totals, retaining missing factual outcomes and fixed target denominator; endpoint response schedules. Preserve all historical population-law modes. All indexed historical resources reconciled; original backup/seed container limits recorded.",
+      "name": "causal-effect-identification",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/causal-effect-identification.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
+        "SKILL.md": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
+        "agents/openai.yaml": "b94bc8fbf10008709515f133472130dbcdcfae19917a9d31ea638a70ee2fa073",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/conditional-deletion-reopening.md": "d6718e673f4fb3f21a94dbb88bf7677daa1d231e6b7609720866371f3e073417",
+        "references/evidence-and-boundaries.md": "8b67cc397d9eaa31f767978b17e2d611307c97120ecb6b8fa5be93919e4f21d1",
+        "references/examples/chain.json": "7732f9583ae73f2e674de36fdfa97d8073a95ada316080d8afdcee691513427f",
+        "references/examples/two-neighbors.json": "8c89c8ba25e2addd98e181ce4473f8da46da522fbee7ef9af447579be2c3ac6c",
+        "references/examples/uncuttable.json": "933c48a4de527ae1c6ef9624ed42307da97bd39157dc49e649e8f534d3db055c",
+        "references/helper-contract.md": "98f0537eac1ec0b5483b2eafc7b0fe0fa21cead430871bc82618e3bdee1397ed",
+        "references/query-sensitive-cuts.md": "3a3cc516fd35b1493cfec747d12105bad902ebee78cee232ebecea21c2a10bc4",
+        "scripts/conditional_reopening.py": "aed39788f55cae82b5010a22347e9609702c3bfdf8250e353b3541f6c014e408",
+        "scripts/target_design.py": "32e7376a53f80e1f15b356a813f07b3c027b961f06ebd7924676fc367c504195",
+        "tests/test_conditional_reopening.py": "6bb182650c80428347e2cb4b5b974b90f04f443bf7e9705ba41899b7e866a5d6"
+      },
+      "last_change_note": "Keep exact mounted newer corrective-inquiry package; distinguish graph structure from numerical effect, retain query-sensitive intervention design and conditional deletion reopening. All indexed historical resources reconciled; original backup/seed container limits recorded.",
+      "name": "causal-structure-discovery",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/causal-structure-discovery.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "adf6733a73d165db5a0eca063db3a81b5ae6bca74c02f174ca3aaac6b181d072",
         "agents/openai.yaml": "584fedf33782cfac50a6fc3f383462d4c054fcc48bdd1b9217d885be23372b0c",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -1818,6 +1867,41 @@
     },
     {
       "files": {
+        "SKILL.md": "fa0f4582e0917d063a10852fac45bee15875e7f12173ceecf0b965d0a80b49ca",
+        "agents/openai.yaml": "395eaea155127065d207bedcffd56b60b620edb5bdd3192d88e532c7b2143e97",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/constructive-synthesis.md": "664eff6a677db138cbbe28bdc813af2b069ece7bcce9821cfe83a28d83b45e4c",
+        "references/examples/finite_joint_region.json": "84469e3699b77662d9e1844c7cdae77418be866a0ca434e3c392034367f32cc1",
+        "references/examples/indirect_conflict.json": "b6b5ae6525b2af3caee2cdd3d99437eb2f5260683a6538db545a7f1826be1cd2",
+        "references/examples/interior_worst_reading.json": "81ca765e1b9c3e706141a3c87b6d8874de23acb34a520a3454780563def318b3",
+        "references/examples/mixed_order_hypothesis.json": "41c86d226635d25a9bfeb830680164bc8a0cd122beaa46def7b3767a6a413585",
+        "references/examples/mixed_sign_gap.json": "ef85d996469deea5f3c907269b6c006ca6b637d91e8fdc8d4f67c18e14ee1256",
+        "references/examples/mixed_tie.json": "aee556da5bd6e7172e67ca07ac8d17ac6709d8419dadcec6fb32f14b65495f15",
+        "references/examples/separate_bias_mixture.json": "745bd495bd90c8c4f0c80e094fa81be85b5d873d57569c29548d958dde7f60c7",
+        "references/examples/shared_bias_mixture.json": "ba035d6844becc57d6e714182c6ee05a38311e68c430a0f51e7bd323a323ac91",
+        "references/finite-region-composition.md": "42665f5197b2304081527ed52021eeed54a78c551ec45083522bc7a7f63a358d",
+        "references/mixed-evidence-construction.md": "9f784c78837658e28753b14ec565c6c98be51f5fb00049b50d2eb86a213bddce",
+        "references/mixed-helper-contract.md": "75c356b1c8cd1cdd43c00280ed6669d9b3ede24dbf81b8f4f7c0d418dc46cb2a",
+        "references/mixed-source-example.md": "549045c507b643b6bb202428b36c3aef88180cde9939fff6dcb510afbc0b0f28",
+        "references/mixed-sources.md": "d4d420d94b3e072e50505ed54900cd54da407c78830c09711bcc515406964be4",
+        "references/prospective-design.md": "9a246eb51b96eb357bf0d227af3f928cb295d43b3eefab669fe659f11f39a703",
+        "references/sources.md": "32ca2b7f7ce47933e9eca678ab6732e07bc24724df779dbabbd83a97d094ec7c",
+        "references/synthesis-admission.md": "f87746c88c43aeed88e71e88719c81d4f6f4d2cfe7d6dc4739f0eb1afa78936f",
+        "references/tool-contract.md": "f5cb8dabea25b0d9d5a84d54a4e606020a5fa7d81b302549c91a3b328d54a431",
+        "scripts/finite_regions.py": "4ce1ed7f9940c0ffefbe03596c1e23ff064abd37f77334b53b87e6899e16fdaf",
+        "scripts/mixed_evidence.py": "4ca8cf6a3a34d5d7525b5f8d904e9d494fd0ceb2b9ed4a234ef69af428eca930",
+        "scripts/synthesize_evidence.py": "ec63d5cce34b3be615213287d597d9154b0a4baf55ab93c0f6d92e69d84908c1",
+        "tests/test_finite_regions.py": "68b9cd1aba10ee8324c255b266139a622f04b09f1bb2a20e8549194311affa87"
+      },
+      "last_change_note": "Compose finite joint effect regions with exact target and membership bindings, preserve discrete support, conditional union-bound coverage without source independence, and validate result-bound producer projection. Retain newer mixed-evidence and original affine operators. All indexed historical resources reconciled; original backup/seed container limits recorded.",
+      "name": "scientific-evidence-synthesis",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/scientific-evidence-synthesis.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
+    },
+    {
+      "files": {
         "SKILL.md": "5dc9e749510a87de9b08bf777da5c856346a2f879b171c3f22fc294ea33810ff",
         "agents/openai.yaml": "fdc91b5be5ba6cf6887a03cbce7ad327460497eedc90087f6b03a1e31c199ec8",
         "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
@@ -2111,6 +2195,29 @@
       "source": "provenance/reconciliation/spec-driven-development.json",
       "status": "ADMITTED",
       "version": "unversioned"
+    },
+    {
+      "files": {
+        "SKILL.md": "7e3bb9ae322c0a2c8dddd5c99ee5ddc9aebe6da930a46ea09314d31a3385be2f",
+        "agents/openai.yaml": "158959a6a7c7cbc5a6e62d06d0aac1770bf41f9232a15539b91f1889ebeacc9b",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/binary-schedules.json": "242e187944dffc17b46caf4fee00a4edf5bc267151d2ec2fb6647c998fef89f0",
+        "examples/blocked.json": "af73e3496dd8070c5f6615b589493c572f353e671a38627f24a43020d0c2e8bc",
+        "examples/invert.json": "fa34ed8fc7b9414a8a086855f420975cb04174e904eb2a7edf1934d74f41601b",
+        "examples/low-resolution.json": "58aaf5508cd63750b94d9c7a16ef3f19a017a83f6dd2aee99903346289d03473",
+        "references/binary-schedule-confidence.md": "29595bfeb34928ee613c3a7f1be0882ee4fad645d282c6fd974b9d076ec7fe48",
+        "references/randomization-contract.md": "d5db898cf63b7854f897aef269ab66ff699424f5fa35698420d8162c547ad947",
+        "scripts/binary_schedules.py": "e0e6a470537a5c7c67f4ca1e7577e9f5f357d2fdf7d21cc4167bf48be76ad479",
+        "scripts/randomization.py": "ae0b5bc5201876127f896114a38bf881109e54f44f1f09bcfd8b485b79c7c829",
+        "tests/test_binary_schedules.py": "0edfb530c27f7d348f1ef0215125a1edbd0c8be37e3d0e4cbc4b3e363d48031d",
+        "tests/test_randomization.py": "bfdd16a17747d61acb9395d60fa8cf53f492df5417d8de8ab65c6313cb15ee9f"
+      },
+      "last_change_note": "Add exact finite joint confidence region for heterogeneous binary effects under explicit weighted assignment law, including arbitrary missing factual outcomes through conservative compatible-schedule maximization. Retain constant-additive sharp null test and exact inversion. All indexed historical resources reconciled; original backup/seed container limits recorded.",
+      "name": "statistical-design-and-randomization",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/statistical-design-and-randomization.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {
