@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W04A complete
+
+All five W04A owners reconciled and admitted: Source-Driven Development 1.4 KEEP_NEWER (PR #34, main CI 46645579892); Doubt-Driven Development 1.2 RESTORE_ENHANCE (PR #35, main CI 46646597836); Premortem 1.2 RESTORE_ENHANCE, Spec-Driven Development unversioned KEEP and Planning and Task Breakdown 1.1 ENHANCE (PR #36, exact main `d0c7097360bb648297d8bd248eb121665b0491da`, tree `a1821144f366c0ab893fbda21d05b09a8341c99a`, PR CI 46648422729 and main CI 46648562069 successful). 54 selected files, five exact validated packages, 106 distinct local deterministic test methods (80 original helper + 26 public fixtures; combined fixtures rechecked 26/26). See `provenance/reconciliation/W04A_RESULT.json`. Four historical containing archives unavailable at the record level; retained exact indexed trees and three alternate packages; full seed unavailable. Native installation and actual model benefit remain unverified.
+
+69 reconciled, 170 review-pending, 16 special; 255 names, 57 batches unchanged. All 13 preceding RM1 batches closed.
+
+## Next exact run card — W03D.1 (not started)
+
+`W03D_01_INDEPENDENT_SCIENTIFIC_ADVISOR_REVIEWER_CUMULATIVE_RECONCILIATION`
+
+W03D rank 14, scientific review, provenance and semantic transfer. Reconcile independent-scientific-advisor-reviewer, fsdp-source-provenance, scientific-reference-guard, then three-layer-semantic-learnability in member order, subject to actual source closure and authorization. Read current source/reader, pinned backup, seed/atlas and historical origin evidence for each. Acceptance: retain valid restricted theorem when the general claim fails, bind exact source revision, and distinguish structural identification, query sufficiency, modeled receiver behavior and actual receiver observation. Preserve protected studies and no compulsory external review or replay. Do not start until requested.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W04A.1-2 complete; remaining three admission candidates
 
 W04A.2 Doubt-Driven Development 1.2 RESTORE_ENHANCE merged by PR #35 at `affa0a09c8d3015f375a3ed0003064bd3d0bfcd8`; reviewed and main tree `de3ac3f3e7400f217e455ffd7425e56c336fcb55`; PR CI 46646396807 and main CI 46646597836 succeeded. Six public receiver/worker regressions, two restored references. W04A.1 remains closed.

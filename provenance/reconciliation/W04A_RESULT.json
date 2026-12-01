@@ -1,0 +1,191 @@
+{
+  "batch": "W04A",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+  "scope": "Five engineering owners reconciled and admitted through three exact-tree PRs, with PR and main CI success. Repository reconciliation only. No installation or measured model uplift.",
+  "base_before_admission": "fb8ba5e7fce087421d52e58ceb2845011280d76e",
+  "observed_admission_main": "d0c7097360bb648297d8bd248eb121665b0491da",
+  "observed_admission_tree": "a1821144f366c0ab893fbda21d05b09a8341c99a",
+  "owners": [
+    {
+      "name": "source-driven-development",
+      "version": "1.4",
+      "stage": "W04A.1",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "aa0f2fbfc2b62ce902d4af608bc2ac833f653564",
+      "selected_files": 18,
+      "package_sha256": "59d5f6ae17d4e4c5ae1850f1a23ff6687ece3a6bb087336848bf37ae0580dd95",
+      "evidence_ref": "provenance/reconciliation/source-driven-development.json",
+      "merge": "81f01d5b814940f792797eef4245cf958c5b8e0b",
+      "pr": 34,
+      "pr_ci": 46645399098,
+      "main_ci": 46645579892
+    },
+    {
+      "name": "doubt-driven-development",
+      "version": "1.2",
+      "stage": "W04A.2",
+      "decision": "RESTORE_ENHANCE",
+      "selected_git_tree": "e27986565b2ed1de23030342a19c4a376426da88",
+      "selected_files": 11,
+      "package_sha256": "82b3133dc0d24285e82722aec30d65399dae8969ef5976bc95ef42a2c5914f71",
+      "evidence_ref": "provenance/reconciliation/doubt-driven-development.json",
+      "merge": "affa0a09c8d3015f375a3ed0003064bd3d0bfcd8",
+      "pr": 35,
+      "pr_ci": 46646396807,
+      "main_ci": 46646597836
+    },
+    {
+      "name": "premortem",
+      "version": "1.2",
+      "stage": "W04A.3",
+      "decision": "RESTORE_ENHANCE",
+      "selected_git_tree": "26eefe2e2afa07bb753dc1de1e3177b74073e259",
+      "selected_files": 7,
+      "package_sha256": "ccdcadf0d038e6cbc484dc3aa4b577822636cbdcde5c5093a31d809faed76ffe",
+      "evidence_ref": "provenance/reconciliation/premortem.json",
+      "merge": "d0c7097360bb648297d8bd248eb121665b0491da",
+      "pr": 36,
+      "pr_ci": 46648422729,
+      "main_ci": 46648562069
+    },
+    {
+      "name": "spec-driven-development",
+      "version": "unversioned",
+      "stage": "W04A.4",
+      "decision": "KEEP",
+      "selected_git_tree": "6fc2a01a5998e5dc70dfd95e04b384224a390e10",
+      "selected_files": 12,
+      "package_sha256": "49f908a1a7859b23a4f713612abdbaab78ef72e4e76025c8eb8d114a229c92e8",
+      "evidence_ref": "provenance/reconciliation/spec-driven-development.json",
+      "merge": "d0c7097360bb648297d8bd248eb121665b0491da",
+      "pr": 36,
+      "pr_ci": 46648422729,
+      "main_ci": 46648562069
+    },
+    {
+      "name": "planning-and-task-breakdown",
+      "version": "1.1",
+      "stage": "W04A.5",
+      "decision": "ENHANCE",
+      "selected_git_tree": "3d62412b505c18f4cd3c6f89082b9e2320c42410",
+      "selected_files": 6,
+      "package_sha256": "6ab76d64f883ca39bc94447002903c82de475bec882f489e0cf75b00bc685577",
+      "evidence_ref": "provenance/reconciliation/planning-and-task-breakdown.json",
+      "merge": "d0c7097360bb648297d8bd248eb121665b0491da",
+      "pr": 36,
+      "pr_ci": 46648422729,
+      "main_ci": 46648562069
+    }
+  ],
+  "observed_remote": {
+    "admissions": [
+      {
+        "pr": 34,
+        "pr_head": "e15c4579b62ef6ae13ad3783609f1592276455a1",
+        "pr_ci": 46645399098,
+        "pr_ci_conclusion": "success",
+        "merge": "81f01d5b814940f792797eef4245cf958c5b8e0b",
+        "reviewed_repository_tree": "8b2c57738db5ac6bf2edcb1c644aa162e869982c",
+        "observed_main_tree": "8b2c57738db5ac6bf2edcb1c644aa162e869982c",
+        "main_ci": 46645579892,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "One owner admitted; exact reviewed tree; no native installation or efficacy claim."
+      },
+      {
+        "pr": 35,
+        "pr_head": "56bc525465dec77867ffbba4f3b40aead95d9079",
+        "pr_ci": 46646396807,
+        "pr_ci_conclusion": "success",
+        "merge": "affa0a09c8d3015f375a3ed0003064bd3d0bfcd8",
+        "reviewed_repository_tree": "de3ac3f3e7400f217e455ffd7425e56c336fcb55",
+        "observed_main_tree": "de3ac3f3e7400f217e455ffd7425e56c336fcb55",
+        "main_ci": 46646597836,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Exact tree; no native installation or efficacy claim."
+      },
+      {
+        "pr": 36,
+        "pr_head": "1aab448cac82a3c7dba4f60de0f9626a7fad7d4a",
+        "pr_ci": 46648422729,
+        "pr_ci_conclusion": "success",
+        "merge": "d0c7097360bb648297d8bd248eb121665b0491da",
+        "reviewed_repository_tree": "a1821144f366c0ab893fbda21d05b09a8341c99a",
+        "observed_main_tree": "a1821144f366c0ab893fbda21d05b09a8341c99a",
+        "main_ci": 46648562069,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Three remaining owners admitted on exact reviewed tree; no native installation, deployment or model efficacy claim."
+      }
+    ],
+    "main_tree": "a1821144f366c0ab893fbda21d05b09a8341c99a",
+    "all_w04a_admission_ci": "success"
+  },
+  "local_observations": {
+    "historical_tree_records": 14,
+    "origin_records": 37,
+    "all_indexed_file_objects_verified": true,
+    "containing_archive_records_verified_at_handoff_construction": 10,
+    "containing_archive_records_unavailable": 4,
+    "alternate_exact_owner_packages": 3,
+    "indexed_tree_without_original_or_alternate_container": 1,
+    "selected_files": 54,
+    "exact_packages": 5,
+    "package_validations_passed": 5,
+    "original_source_helper_test_methods": 80,
+    "source_integration_methods": 6,
+    "doubt_integration_methods": 6,
+    "remaining_owner_methods": 14,
+    "combined_public_fixture_methods": 26,
+    "total_distinct_test_methods": 106,
+    "combined_fixture_recheck": "26/26 in one process on five local owner trees; not counted twice",
+    "fixtures": [
+      {
+        "path": "tests/test_w04a_source_migration.py",
+        "git_blob": "a2db6db7ea4ba950b442bb2d033ad910a8f3e5db"
+      },
+      {
+        "path": "tests/test_w04a_doubt_contract.py",
+        "git_blob": "e9d9356a062ab826fc5802b6374134d8723e024b"
+      },
+      {
+        "path": "tests/test_w04a_remaining_contracts.py",
+        "git_blob": "a9ded68f1771f234f89431d52573ac4461bf74db"
+      }
+    ],
+    "notes": [
+      "docs/W04A_SOURCE_MIGRATION_NOTES.md",
+      "docs/W04A_REMAINING_OWNER_NOTES.md"
+    ]
+  },
+  "acceptance": {
+    "source_binding": "Keep exact current v1.4 and verify a source-bound atomic multi-layer migration and rollback on public synthetic SQLite; stale intent and old/new compatibility checked.",
+    "premise_challenge": "Lost acknowledgement distinguishes local worker success from receiver effects; receiver-local atomic identity/effect binding prevents duplicate effects in tested traces. Preserve unknown and actual evidence boundaries.",
+    "failure_first": "Restore W4d coupled failure and semantic transfer. Show shared capacity conflict and time-of-warning cutoff; normalize report rating semantics and preserve unknown. No invented probability.",
+    "specification": "Keep exact unversioned finite tools; demonstrate per-key response versus aggregate, conditional recurrence deadline, impossible justice/vacuity and hidden stutter. No general implementation or refinement guarantee.",
+    "planning": "Restore nested baseline, preserve DoD and independent staging, combine atomic publication when needed, honor actual approval and rollback conditions, no redundant mandatory planning. Mechanical-edit nontrigger is analytical, not observed native routing."
+  },
+  "limits": [
+    "Full seed and external source archives unavailable. Ten original-container observations are from construction-time intake, not a fresh full-archive recheck; four historical tree records have unavailable original containers. All indexed owner bytes retained; three alternate owner packages matched exact tree, one indexed tree has no verified container.",
+    "Reader/mount discrepancy for source-driven-development, doubt-driven-development, and premortem. Planning reader available, nested backup selected, no standalone mount. Native installation and dispatcher selection remain unverified.",
+    "Full repository local checkout unavailable after prior DNS failure; exact GitHub PR/main CI used for repository-wide validation. Local package/member checks performed. Stage packets retained privately; no raw private corpus committed.",
+    "Initial source integration error concerned test lifecycle and was repaired. Initial remaining fixture had six failing assertions/subtests; shared rating validation repaired them; extra invalid-premise case added before final 14/14. Tests are deterministic local/finite model evidence, not independent ChatGPT trials, production deployment, measured efficacy or scientific novelty.",
+    "Preserve original 00–04, M1/FSDP-META-001, frozen v8, protected answers and studies. No native installation or production changes."
+  ],
+  "workfront_after_closure": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 69,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "REVIEW_PENDING": 170,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  },
+  "next": {
+    "batch": "W03D",
+    "rank": 14,
+    "first_owner": "independent-scientific-advisor-reviewer",
+    "action": "W03D_01_INDEPENDENT_SCIENTIFIC_ADVISOR_REVIEWER_CUMULATIVE_RECONCILIATION",
+    "scope": "Scientific review, provenance and semantic transfer. Four scheduled members in order. Retain a valid restricted theorem when a general claim fails, bind exact source version, and distinguish modeled receiver behavior from actual receiver observation. No protected study replay. Not started within W04A."
+  }
+}

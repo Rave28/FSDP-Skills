@@ -61,7 +61,7 @@
     "seed_entry_sha256": ""
   },
   "stage": "W04A.5",
-  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "validation": {
     "fixture_git_blob": "a9ded68f1771f234f89431d52573ac4461bf74db",
     "fixture_sha256": "0132460e5ab08a963a52c45f06df620d2ff66c726b6e65f374c3ea1ce3e9e76c",
@@ -76,5 +76,19 @@
     "shared_fixture_total_tests": 14
   },
   "version": "1.1",
-  "version_basis": "nested converted baseline; reader available, no standalone mounted tree"
+  "version_basis": "nested converted baseline; reader available, no standalone mounted tree",
+  "local_state_before_remote_admission": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "pr": 36,
+    "pr_head": "1aab448cac82a3c7dba4f60de0f9626a7fad7d4a",
+    "pr_ci": 46648422729,
+    "pr_ci_conclusion": "success",
+    "merge": "d0c7097360bb648297d8bd248eb121665b0491da",
+    "reviewed_repository_tree": "a1821144f366c0ab893fbda21d05b09a8341c99a",
+    "observed_main_tree": "a1821144f366c0ab893fbda21d05b09a8341c99a",
+    "main_ci": 46648562069,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Three remaining owners admitted on exact reviewed tree; no native installation, deployment or model efficacy claim."
+  }
 }
