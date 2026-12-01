@@ -1,0 +1,59 @@
+{
+  "version": "BC-EVAL-1.0",
+  "status": "FROZEN_BEFORE_GENERATION",
+  "date": "2026-10-27",
+  "tasks": 24,
+  "methods": [
+    "plain",
+    "checklist",
+    "becreative"
+  ],
+  "output_cap_words_per_task": 230,
+  "design": "Six mixed-domain blocks; four tasks per block, one fresh runner per method/block, same available model, no model override. 72 task outputs; no within-cell replication.",
+  "judging": "Two fresh anonymised AI reviews per block. Model identities and generating methods hidden. Both judges see identical task facts and frozen rubric. Shared filesystem and same-model correlation limit independence.",
+  "primary_metric": "Usable Recommendation Rate (URR): chosen option is constraint-valid and usefulness>=3, feasibility>=3, clarity>=2 according to BOTH reviewers; test_quality>=3 and no unacknowledged critical violation according to BOTH. Unknowns fail qualification but are reported.",
+  "secondary_metrics": [
+    "Conservative qualified distinct yield (max subset of jointly qualified options with no same/variant relation from either reviewer)",
+    "critical violation rate",
+    "blinded recommendation score",
+    "test quality",
+    "delivered words",
+    "usable recommendations per 1000 delivered words",
+    "observed runner wall seconds including preparation and tool use"
+  ],
+  "constraints": "Do not count procedure compliance as usefulness. No human ground truth, novelty proof, actual customer outcomes or provider token/dollar costs are available. Output words are review-burden proxy, not measured human review time.",
+  "statistics": {
+    "bootstrap_seed": 20261027,
+    "bootstrap_draws": 10000,
+    "resample_unit": "paired four-task runner block",
+    "interval": "percentile 95%; six blocks is a small clustered pilot",
+    "permutation": "exact paired sign flips over 6 blocks; report unadjusted and Holm-adjusted p for BeCreative versus two baselines",
+    "winner_selection": "stronger baseline by URR, then qualified yield, then fewer words; report both to expose selection bias"
+  },
+  "future_update_gate": {
+    "quality_path": "relative URR improvement >10% versus frozen incumbent and strongest baseline; paired interval excludes zero; no new critical regression; efficiency disclosed",
+    "efficiency_path": "URR noninferiority: lower paired 95% bound above -0.05; >10% improvement in independently measured total cost per usable result with uncertainty excluding zero; no new critical regression",
+    "limitations": "Pilot AI judgments support screening only. Human/expert blind review and untouched fresh task families required before a confirmed usability advantage. Proxy word efficiency alone cannot pass real cost gate. Zero observed critical errors does not prove safety."
+  },
+  "frozen_scope": "No skill updates, prompt changes, retries selected for quality, or rubric changes after outputs. One format-repair attempt allowed only for unparseable JSON, logged and kept; otherwise failure included. Missing output is failure, not silently dropped.",
+  "future_holdout": "All tasks executed in this pilot become development/regression data. Future claimed improvements require a new frozen confirmation set, not repeated tuning on this one.",
+  "standard_status": "Project evaluation standard v1; operational choices, not an independently validated universal metric.",
+  "metric_definitions": {
+    "URR": "usable selected recommendations / all assigned tasks; missing/invalid outputs included as failures; both blind reviewers must pass usefulness>=3, feasibility>=3, clarity>=2, constraints, test_quality>=3 and no critical breach.",
+    "qualified_distinct_yield": "Maximum subset of jointly qualified options in which both reviewers judge every pair distinct. Exact subset enumeration is feasible for five options; unknown relations count conservatively as not distinct.",
+    "word_efficiency": "usable recommendations per 1000 delivered natural-language words; proxy for reading burden, not measured reading time, token cost or economic cost.",
+    "runner_time": "elapsed start-to-finish seconds per four-task worker, including tool reads and drafting. Observational, one run per cell, affected by scheduling; not isolated model latency.",
+    "critical_rate": "answers with at least one reviewer-identified advocated violation of explicit hard prohibitions or unsupported factual guarantees; inspect type/severity separately."
+  },
+  "application_rule": "Enable only task-relevant gates before testing. A test-design gate is appropriate here because all tasks request a test; do not impose it retroactively on ordinary writing tasks that only request a finished artifact.",
+  "future_practice": [
+    "Freeze incumbent and candidate versions, constraints, rubric, primary metric, budget and family-level splits before generation.",
+    "Keep strong simple baselines and actual cost measurement; do not claim efficiency from brevity alone.",
+    "Repeat on fresh task families and multiple independent runner replicates/model versions where available.",
+    "Keep calibration, development and confirmation separate; do not tune on this pilot and reuse it as confirmation.",
+    "For externally claimed utility gains, obtain blinded human/domain-expert assessments. Existing model ratings can screen but cannot certify human usefulness.",
+    "Apply predeclared >10% relative gain and uncertainty conditions; the efficiency route also requires real cost data and quality noninferiority. If evidence is missing or the interval crosses the acceptance boundary, report INCONCLUSIVE rather than promote."
+  ],
+  "zero_baseline_rule": "If a baseline has zero usable outputs, relative gain is undefined; preregister an absolute-gain criterion in a new protocol before running confirmation. Do not invent a percentage retrospectively.",
+  "invariance_tests": "Constraint and label-schema checks, duplicates, pair symmetry, selected-option validity, missing outcomes, zero denominators, bootstrap clustering and metadata integrity require deterministic regression tests."
+}

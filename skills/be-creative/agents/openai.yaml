@@ -1,0 +1,14 @@
+interface:
+  display_name: BeCreative
+  short_description: Develop useful ideas with meaningful creative differences
+  default_prompt: Use $be-creative to develop this idea using any useful approach;
+    retain distinct alternatives only when they add value.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
