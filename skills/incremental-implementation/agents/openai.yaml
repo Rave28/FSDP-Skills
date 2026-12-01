@@ -1,0 +1,14 @@
+interface:
+  display_name: Incremental Implementation
+  short_description: Delivers changes incrementally. Use when implementing any feature
+    or change that touches more than one file. Use when you're about to write a large
+    amount of code at once, or wh...
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
