@@ -1,0 +1,142 @@
+{
+  "skill": "functional-analytic-operator-reasoning",
+  "stage": "W06A.4",
+  "version": "1.3",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "RESTORE",
+  "base_main": "0351961d78f6394261d83abca0dc1c487c6ba801",
+  "base_tree": "c9d1c80371e1d71479dee472c858b818faa81bec",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_status": "ABSENT_FROM_PINNED_BACKUP",
+    "seed_archive_sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; selected entry matches live WORKFRONT seed digest",
+    "seed_entry_sha256": "e51de91e6a8c9610f4146139885871f1c6a4cb25f00369ab187646035858ea22",
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "member": "packages/functional-analytic-operator-reasoning/skill.zip",
+    "member_sha256": "59cd3fa062a3198926ed8a56ab0b6b72b3269aa152307df54d43d96e728edcf7",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ]
+  },
+  "historical_sources": [
+    {
+      "tree_sha256": "54d0d31f89673b686d76918b3bd638eed98ad1bd37625ec7e1c8e0e8fcd894f1",
+      "archive_sha256": "9ff45804c4f5d253d836c2999f9fd45b08e73f21874f024b1ae66dd312f7a84b",
+      "archive_object": "objects/9f/9ff45804c4f5d253d836c2999f9fd45b08e73f21874f024b1ae66dd312f7a84b.zip",
+      "entry_sha256": "568e85faff47381dbeece8ad835d06b8eabc8bcf394c44117e24afd4c9dc1fcc",
+      "file_sha256": {
+        "SKILL.md": "568e85faff47381dbeece8ad835d06b8eabc8bcf394c44117e24afd4c9dc1fcc",
+        "agents/openai.yaml": "ec61814d940585caf5c69ecc5d2c694b664af66ef413cf42b9e5c2a0a716c15d",
+        "references/operator-witnesses.md": "a33746e43d6553d830e4c09b7e4537f58d24f76b70ce4b98b22cecb9e8271ce5",
+        "scripts/diagonal_target.py": "6e641c5f15c60f9f03d7167ee4a9b948c402ada743948c0339a38349da09aecb"
+      },
+      "coverage": "ALL_DECLARED_MEMBERS_READ; indexed file map and individual vault objects matched",
+      "origin": "SKILL_VERSIONS.csv / SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "9ffacd35834b5f957c722ebc559ff43ec82bca93400c2318199d5d4448a10d20",
+      "archive_sha256": "a7de76f1c5c1a0a3415fbd2a48e240856e64067024952cdd6dcb88cf50185183",
+      "archive_object": "objects/a7/a7de76f1c5c1a0a3415fbd2a48e240856e64067024952cdd6dcb88cf50185183.zip",
+      "entry_sha256": "cdc13eab61f3cb9d12e5dee0344a6d1ee94875bd582f2fd1e932135880c13891",
+      "file_sha256": {
+        "SKILL.md": "cdc13eab61f3cb9d12e5dee0344a6d1ee94875bd582f2fd1e932135880c13891",
+        "agents/openai.yaml": "ec61814d940585caf5c69ecc5d2c694b664af66ef413cf42b9e5c2a0a716c15d",
+        "references/bounded-state-recovery.md": "5c0d3b54eb49905a63fc50c268a9c04f3c2fc5406727986f7caf560dfa7cabb0",
+        "references/operator-witnesses.md": "a33746e43d6553d830e4c09b7e4537f58d24f76b70ce4b98b22cecb9e8271ce5",
+        "scripts/diagonal_target.py": "6e641c5f15c60f9f03d7167ee4a9b948c402ada743948c0339a38349da09aecb"
+      },
+      "coverage": "ALL_DECLARED_MEMBERS_READ; indexed file map and individual vault objects matched",
+      "origin": "SKILL_VERSIONS.csv / SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "ff499ee1f6cd6cbd6229f9df4e1efa3f827b75178f7b286dc7992dfa9c8e2430",
+      "archive_sha256": "347fe03d01d99d779e831fea9b6b690ea9764aa83668e25634e786b2d1d74a6e",
+      "archive_object": "objects/34/347fe03d01d99d779e831fea9b6b690ea9764aa83668e25634e786b2d1d74a6e.zip",
+      "entry_sha256": "351abec6461ac7ab4fca6330aef0b4ffadc9972a35c9fbd0228d8e8c04feb3f6",
+      "file_sha256": {
+        "SKILL.md": "351abec6461ac7ab4fca6330aef0b4ffadc9972a35c9fbd0228d8e8c04feb3f6",
+        "agents/openai.yaml": "ec61814d940585caf5c69ecc5d2c694b664af66ef413cf42b9e5c2a0a716c15d",
+        "references/bounded-state-recovery.md": "5c0d3b54eb49905a63fc50c268a9c04f3c2fc5406727986f7caf560dfa7cabb0",
+        "references/free-mode-conditional-recovery.md": "297aea66be5e15ebb99d5d2894559d75e653bbbbbedb11eeda011445b34e91c1",
+        "references/operator-witnesses.md": "a33746e43d6553d830e4c09b7e4537f58d24f76b70ce4b98b22cecb9e8271ce5",
+        "scripts/diagonal_target.py": "6e641c5f15c60f9f03d7167ee4a9b948c402ada743948c0339a38349da09aecb"
+      },
+      "coverage": "ALL_DECLARED_MEMBERS_READ; indexed file map and individual vault objects matched",
+      "origin": "SKILL_VERSIONS.csv / SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "4bddec2961ae515d78ac10541ca45f505ae4e9679c3deef4e465341b3dcb87b8",
+      "archive_sha256": "59cd3fa062a3198926ed8a56ab0b6b72b3269aa152307df54d43d96e728edcf7",
+      "archive_object": "objects/59/59cd3fa062a3198926ed8a56ab0b6b72b3269aa152307df54d43d96e728edcf7.zip",
+      "entry_sha256": "e51de91e6a8c9610f4146139885871f1c6a4cb25f00369ab187646035858ea22",
+      "file_sha256": {
+        "SKILL.md": "e51de91e6a8c9610f4146139885871f1c6a4cb25f00369ab187646035858ea22",
+        "agents/openai.yaml": "456328972c9aaeaf1785d74b7782679783152367ce7353bd177aef2cae612efe",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/two-target-reference.json": "cfd380a034de4db3888b2284435fb2cf6b4575acc2a87533514f18cf1af42bb3",
+        "references/bounded-state-recovery.md": "5c0d3b54eb49905a63fc50c268a9c04f3c2fc5406727986f7caf560dfa7cabb0",
+        "references/free-mode-conditional-recovery.md": "297aea66be5e15ebb99d5d2894559d75e653bbbbbedb11eeda011445b34e91c1",
+        "references/operator-witnesses.md": "a33746e43d6553d830e4c09b7e4537f58d24f76b70ce4b98b22cecb9e8271ce5",
+        "references/shared-exact-reference.md": "7d3db598c3bff460ab388570d80820dd5b3cf15ed517c4d6260d201fedfde75f",
+        "scripts/diagonal_target.py": "6e641c5f15c60f9f03d7167ee4a9b948c402ada743948c0339a38349da09aecb",
+        "scripts/two_target_reference.py": "34795905673e6c6067023aaf92b7df884ddf26e43bca038f89c0d5d8109d8664",
+        "tests/test_two_target_reference.py": "42d87ec97cdbf721cfd08a26d3a38d509b581385cb3cd2a4f9dd9583882e1a89"
+      },
+      "coverage": "ALL_DECLARED_MEMBERS_READ; indexed file map and individual vault objects matched",
+      "origin": "SKILL_VERSIONS.csv / SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    }
+  ],
+  "mount_file_map": {
+    "SKILL.md": "351abec6461ac7ab4fca6330aef0b4ffadc9972a35c9fbd0228d8e8c04feb3f6",
+    "agents/openai.yaml": "456328972c9aaeaf1785d74b7782679783152367ce7353bd177aef2cae612efe",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/bounded-state-recovery.md": "5c0d3b54eb49905a63fc50c268a9c04f3c2fc5406727986f7caf560dfa7cabb0",
+    "references/free-mode-conditional-recovery.md": "297aea66be5e15ebb99d5d2894559d75e653bbbbbedb11eeda011445b34e91c1",
+    "references/operator-witnesses.md": "a33746e43d6553d830e4c09b7e4537f58d24f76b70ce4b98b22cecb9e8271ce5",
+    "scripts/diagonal_target.py": "6e641c5f15c60f9f03d7167ee4a9b948c402ada743948c0339a38349da09aecb"
+  },
+  "selected_file_map": {
+    "SKILL.md": "e51de91e6a8c9610f4146139885871f1c6a4cb25f00369ab187646035858ea22",
+    "agents/openai.yaml": "456328972c9aaeaf1785d74b7782679783152367ce7353bd177aef2cae612efe",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/two-target-reference.json": "cfd380a034de4db3888b2284435fb2cf6b4575acc2a87533514f18cf1af42bb3",
+    "references/bounded-state-recovery.md": "5c0d3b54eb49905a63fc50c268a9c04f3c2fc5406727986f7caf560dfa7cabb0",
+    "references/free-mode-conditional-recovery.md": "297aea66be5e15ebb99d5d2894559d75e653bbbbbedb11eeda011445b34e91c1",
+    "references/operator-witnesses.md": "a33746e43d6553d830e4c09b7e4537f58d24f76b70ce4b98b22cecb9e8271ce5",
+    "references/shared-exact-reference.md": "7d3db598c3bff460ab388570d80820dd5b3cf15ed517c4d6260d201fedfde75f",
+    "scripts/diagonal_target.py": "6e641c5f15c60f9f03d7167ee4a9b948c402ada743948c0339a38349da09aecb",
+    "scripts/two_target_reference.py": "34795905673e6c6067023aaf92b7df884ddf26e43bca038f89c0d5d8109d8664",
+    "tests/test_two_target_reference.py": "42d87ec97cdbf721cfd08a26d3a38d509b581385cb3cd2a4f9dd9583882e1a89"
+  },
+  "selected_git_tree": "bdb6e110e25895b2ae492353f2447806e1f16460",
+  "package_sha256": "59cd3fa062a3198926ed8a56ab0b6b72b3269aa152307df54d43d96e728edcf7",
+  "delta": "RESTORE exact W039 cumulative v1.3. Preserve six unchanged mounted paths, replace only entrypoint to add optional common reference, recover four resources (reference, helper, test, example). Retain target-specific stable recovery, centered-ball minimax, free-mode and observation-conditioned recovery. Restricted accessible-subspace consequence in W06A proof notes, not a claim that the helper optimizes arbitrary restrictions.",
+  "tests": {
+    "new_fixture": "tests/test_w06a_mathematical_foundations.py",
+    "fixture_sha256": "cf4f266c62c3737d7980f5f801fb448e7b7e33524ef23dfac0ed6ad4d001d54b",
+    "proof_notes": "docs/W06A_PROOF_NOTES.md",
+    "proof_notes_sha256": "ba39354b3f812b8003bfb4973cb626b3adebc2d0373e5145d171be0b87b65230",
+    "local_new_methods": 11,
+    "local_restored_methods": 10,
+    "scope": "Batch counts, not per-owner counts or model trials. Exact bounded checks supplement analytic derivations. Five quick_validate checks and exact ZIP closure passed."
+  },
+  "rollback": {
+    "source_member": "rollback/functional-analytic-operator-reasoning/selected-base/skill.zip",
+    "sha256": "5eeb414789caff4aa524cfe67acda26c02dbf5c52c899dcffb95380a03a3faeb",
+    "repo": "ordinary revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED",
+  "novelty": "UNVERIFIED",
+  "W039_source": {
+    "member": "development/CUMULATIVE_DISCOVERY.md",
+    "archive_sha256": "3bf361fd8477d28d2d474ced2f4ee6173f684a74051d6da6b4909fda13e25b42",
+    "object": "objects/2c/2c7277f8d543506c007c4e4e8744fe97608068ed32da78459ebcc3a0941058a0.md",
+    "sha256": "2c7277f8d543506c007c4e4e8744fe97608068ed32da78459ebcc3a0941058a0"
+  }
+}

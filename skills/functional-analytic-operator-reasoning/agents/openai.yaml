@@ -1,0 +1,22 @@
+interface:
+  display_name: Functional Analytic Operator Reasoning
+  short_description: Derive functional-analytic conclusions when topology, norm, completeness,
+    weak versus strong convergence, compactness, spectrum, operator ranges, duality,
+    or infinite-dimensional limits determine a result. Use for bounded/unbounded linear
+    operators on declared normed/Hilbert spaces, target-specific stable recovery,
+    nonclosed-range witnesses, bounded-state deterministic minimax target recovery,
+    unbounded affine modes with bounded residuals, observation-conditioned sharp target
+    intervals, and finite approximation versus uniform estimates. Separate injectivity,
+    dense/closed range, continuous inverse, compactness and finite-dimensional evidence.
+    Not routine linear algebra, numerical eigenvalue computation alone, ordinary PDE
+    discretization, statistical estimation without an operator question, or treating
+    a finite truncation as an infinite-dimensional proof.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

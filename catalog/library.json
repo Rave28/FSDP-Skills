@@ -21,6 +21,36 @@
     },
     {
       "files": {
+        "SKILL.md": "4ea81e463f418850ded2c364cb6a4afd8d28161608cb506062a948f9761ed072",
+        "agents/openai.yaml": "28468ad1a7f6615fe34c631b45681df34a75f439ab542316180a1a41ef5b3f0f",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "references/structural-witnesses.md": "f7dc028721d7cd3cc0ef61ba6efe94466c2f01c06838e9d46a7dcb664cb2f059",
+        "scripts/exactness_witnesses.py": "ad0f594caf0eb995e72fe206566f736f038d81f97e55dfc0f4a717b1e858d2ce"
+      },
+      "last_change_note": "KEEP exact cumulative and mounted v1.0; cyclic augmentation section equation, quotient descent and actual tensor kernel/image. Historical four-file source has identical functional bytes, earlier UI metadata; retain current metadata/icon. No generic splitting or exactness claim.",
+      "name": "algebraic-structure-and-exactness",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/algebraic-structure-and-exactness.json",
+      "status": "ADMITTED",
+      "version": "1.0"
+    },
+    {
+      "files": {
+        "SKILL.md": "53ecbd1413c14240a6a1b92f6d59f57b3690494a20af42ebab6806b4ff7757d7",
+        "agents/openai.yaml": "58ca4a6fdcd4ec5f4761fd95925fa6580b46c52ddbbeb1f9ad21a0b3f9d4cd86",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/arithmetic-witnesses.md": "8912b010a1f8cbb6e0ef648c181e802554bf9b32510258d8b57a8db45cdf3228",
+        "scripts/arithmetic_witnesses.py": "319468423c30576042b5768aa97bb1a61c80339d8320f3c3d6ebf7f4d1e1a859"
+      },
+      "last_change_note": "KEEP exact cumulative and mounted v1.0; Mobius squarefree coprime progression count, explicit remainder, norm obstruction and ideal-lattice identities. Retain nonunit boundary; historical four-file source differs only in UI metadata.",
+      "name": "arithmetic-structure-and-obstructions",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/arithmetic-structure-and-obstructions.json",
+      "status": "ADMITTED",
+      "version": "1.0"
+    },
+    {
+      "files": {
         "SKILL.md": "6ad447b2344b9f902e209cccc4a6b5597a259c2fd75501fd1cd17782e450b728",
         "agents/openai.yaml": "8c4318c8d311e4806ece928448ab8f03ec5c78bae0ad57186507af40c44881a9",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -333,6 +363,21 @@
     },
     {
       "files": {
+        "SKILL.md": "d57caf22a5ad14e5c62474645a5dac25498982b2963c1a6e90e4820aede1119e",
+        "agents/openai.yaml": "ee6389ee63c8e974d4abf1a249cd8ceea765b53c5cb9d9f7998044ff7a92e632",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/extremal-witnesses.md": "55d44ba6f52ed64134d07bae6a0be544f0da11edbb69baa6d33899cdcabec641",
+        "scripts/extremal_witnesses.py": "d0b2b798fbe26f2d61f0dcccd55b90012f7da5c52b0cd20f42c2d37b24bdc9f9"
+      },
+      "last_change_note": "KEEP exact cumulative and mounted v1.0; singleton/k-level shadows, sharp profile realizability, star/triangle classification and adverse LYM relaxation. Historical four-file source differs only in UI metadata.",
+      "name": "extremal-combinatorial-reasoning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/extremal-combinatorial-reasoning.json",
+      "status": "ADMITTED",
+      "version": "1.0"
+    },
+    {
+      "files": {
         "SKILL.md": "cba9222db32e426df006288dd500aa0d6f0758e02042ba21d6ae5d807c0dbbec",
         "agents/openai.yaml": "6d8f559d09ae16a2d7926e71e05d4bf7353b5ff25557667d3a0b80c558bd95d6",
         "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
@@ -520,6 +565,27 @@
     },
     {
       "files": {
+        "SKILL.md": "e51de91e6a8c9610f4146139885871f1c6a4cb25f00369ab187646035858ea22",
+        "agents/openai.yaml": "456328972c9aaeaf1785d74b7782679783152367ce7353bd177aef2cae612efe",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/two-target-reference.json": "cfd380a034de4db3888b2284435fb2cf6b4575acc2a87533514f18cf1af42bb3",
+        "references/bounded-state-recovery.md": "5c0d3b54eb49905a63fc50c268a9c04f3c2fc5406727986f7caf560dfa7cabb0",
+        "references/free-mode-conditional-recovery.md": "297aea66be5e15ebb99d5d2894559d75e653bbbbbedb11eeda011445b34e91c1",
+        "references/operator-witnesses.md": "a33746e43d6553d830e4c09b7e4537f58d24f76b70ce4b98b22cecb9e8271ce5",
+        "references/shared-exact-reference.md": "7d3db598c3bff460ab388570d80820dd5b3cf15ed517c4d6260d201fedfde75f",
+        "scripts/diagonal_target.py": "6e641c5f15c60f9f03d7167ee4a9b948c402ada743948c0339a38349da09aecb",
+        "scripts/two_target_reference.py": "34795905673e6c6067023aaf92b7df884ddf26e43bca038f89c0d5d8109d8664",
+        "tests/test_two_target_reference.py": "42d87ec97cdbf721cfd08a26d3a38d509b581385cb3cd2a4f9dd9583882e1a89"
+      },
+      "last_change_note": "RESTORE exact W039 cumulative v1.3. Preserve six unchanged mounted paths, replace only entrypoint to add optional common reference, recover four resources (reference, helper, test, example). Retain target-specific stable recovery, centered-ball minimax, free-mode and observation-conditioned recovery. Restricted accessible-subspace consequence in W06A proof notes, not a claim that the helper optimizes arbitrary restrictions.",
+      "name": "functional-analytic-operator-reasoning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/functional-analytic-operator-reasoning.json",
+      "status": "ADMITTED",
+      "version": "1.3"
+    },
+    {
+      "files": {
         "SKILL.md": "dac2babfb862b5144acaf93ec048d8df7d86a241f0b10c3aed4bfe1ee2202dde",
         "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -604,6 +670,21 @@
       "source": "provenance/reconciliation/mechanism-bridge-validator.json",
       "status": "ADMITTED",
       "version": "1.5"
+    },
+    {
+      "files": {
+        "SKILL.md": "94bd1237357861866c94d440f4274ea5cb521ccac9713dab39c0fd013c9e23e9",
+        "agents/openai.yaml": "1258f528966fbc0e61b28aa5b2e06a807bc1bbe788cda50a5b557f8374681fd7",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/logic-witnesses.md": "423149d1849c51d995628921aa791e1f03f82c5929821165b86b6c4c7dd0bfd0",
+        "scripts/finite_ef.py": "3a17e489de26de58077ddcff962afadc22118c617b2895e36737b43b28563df2"
+      },
+      "last_change_note": "KEEP exact cumulative and mounted v1.0; arbitrary-rank signed offset invariant and bounded EF game, negative controls and richer-signature boundary. Historical four-file source differs only in UI metadata.",
+      "name": "model-theoretic-logic-reasoning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/model-theoretic-logic-reasoning.json",
+      "status": "ADMITTED",
+      "version": "1.0"
     },
     {
       "files": {

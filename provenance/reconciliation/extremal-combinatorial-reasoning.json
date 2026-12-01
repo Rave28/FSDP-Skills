@@ -1,0 +1,91 @@
+{
+  "skill": "extremal-combinatorial-reasoning",
+  "stage": "W06A.3",
+  "version": "1.0",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "KEEP",
+  "base_main": "0351961d78f6394261d83abca0dc1c487c6ba801",
+  "base_tree": "c9d1c80371e1d71479dee472c858b818faa81bec",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_status": "ABSENT_FROM_PINNED_BACKUP",
+    "seed_archive_sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; selected entry matches live WORKFRONT seed digest",
+    "seed_entry_sha256": "d57caf22a5ad14e5c62474645a5dac25498982b2963c1a6e90e4820aede1119e",
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "member": "packages/extremal-combinatorial-reasoning/skill.zip",
+    "member_sha256": "6ba5537f6339f677909432a218be87c7eb3a53e4fb8ae936931ea0822b9b784c",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ]
+  },
+  "historical_sources": [
+    {
+      "tree_sha256": "6c79d9c10c3a75fd0f20a25c1ed8e1563a2842ed9f1b399d2d44509516affff9",
+      "archive_sha256": "6ba5537f6339f677909432a218be87c7eb3a53e4fb8ae936931ea0822b9b784c",
+      "archive_object": "objects/6b/6ba5537f6339f677909432a218be87c7eb3a53e4fb8ae936931ea0822b9b784c.zip",
+      "entry_sha256": "d57caf22a5ad14e5c62474645a5dac25498982b2963c1a6e90e4820aede1119e",
+      "file_sha256": {
+        "SKILL.md": "d57caf22a5ad14e5c62474645a5dac25498982b2963c1a6e90e4820aede1119e",
+        "agents/openai.yaml": "ee6389ee63c8e974d4abf1a249cd8ceea765b53c5cb9d9f7998044ff7a92e632",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/extremal-witnesses.md": "55d44ba6f52ed64134d07bae6a0be544f0da11edbb69baa6d33899cdcabec641",
+        "scripts/extremal_witnesses.py": "d0b2b798fbe26f2d61f0dcccd55b90012f7da5c52b0cd20f42c2d37b24bdc9f9"
+      },
+      "coverage": "ALL_DECLARED_MEMBERS_READ; indexed file map and individual vault objects matched",
+      "origin": "SKILL_VERSIONS.csv / SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "c51b02f60e7c946335285bd90e509220f8f8e20d407266e3669b00b50253f8e9",
+      "archive_sha256": "3ba54a95c33ff12a1bbd97be540b5ce2b71a21987f2bc80379ee98e0fa4b007e",
+      "archive_object": "objects/3b/3ba54a95c33ff12a1bbd97be540b5ce2b71a21987f2bc80379ee98e0fa4b007e.zip",
+      "entry_sha256": "d57caf22a5ad14e5c62474645a5dac25498982b2963c1a6e90e4820aede1119e",
+      "file_sha256": {
+        "SKILL.md": "d57caf22a5ad14e5c62474645a5dac25498982b2963c1a6e90e4820aede1119e",
+        "agents/openai.yaml": "2f380b5fc8071dda14911b8729566124062f47cc7ce7a77a0be949100d0cb0af",
+        "references/extremal-witnesses.md": "55d44ba6f52ed64134d07bae6a0be544f0da11edbb69baa6d33899cdcabec641",
+        "scripts/extremal_witnesses.py": "d0b2b798fbe26f2d61f0dcccd55b90012f7da5c52b0cd20f42c2d37b24bdc9f9"
+      },
+      "coverage": "ALL_DECLARED_MEMBERS_READ; indexed file map and individual vault objects matched",
+      "origin": "SKILL_VERSIONS.csv / SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    }
+  ],
+  "mount_file_map": {
+    "SKILL.md": "d57caf22a5ad14e5c62474645a5dac25498982b2963c1a6e90e4820aede1119e",
+    "agents/openai.yaml": "ee6389ee63c8e974d4abf1a249cd8ceea765b53c5cb9d9f7998044ff7a92e632",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/extremal-witnesses.md": "55d44ba6f52ed64134d07bae6a0be544f0da11edbb69baa6d33899cdcabec641",
+    "scripts/extremal_witnesses.py": "d0b2b798fbe26f2d61f0dcccd55b90012f7da5c52b0cd20f42c2d37b24bdc9f9"
+  },
+  "selected_file_map": {
+    "SKILL.md": "d57caf22a5ad14e5c62474645a5dac25498982b2963c1a6e90e4820aede1119e",
+    "agents/openai.yaml": "ee6389ee63c8e974d4abf1a249cd8ceea765b53c5cb9d9f7998044ff7a92e632",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/extremal-witnesses.md": "55d44ba6f52ed64134d07bae6a0be544f0da11edbb69baa6d33899cdcabec641",
+    "scripts/extremal_witnesses.py": "d0b2b798fbe26f2d61f0dcccd55b90012f7da5c52b0cd20f42c2d37b24bdc9f9"
+  },
+  "selected_git_tree": "6b6b41f08b369436896b0baf78c23eb94f6fb932",
+  "package_sha256": "6ba5537f6339f677909432a218be87c7eb3a53e4fb8ae936931ea0822b9b784c",
+  "delta": "KEEP exact cumulative and mounted v1.0; singleton/k-level shadows, sharp profile realizability, star/triangle classification and adverse LYM relaxation. Historical four-file source differs only in UI metadata.",
+  "tests": {
+    "new_fixture": "tests/test_w06a_mathematical_foundations.py",
+    "fixture_sha256": "cf4f266c62c3737d7980f5f801fb448e7b7e33524ef23dfac0ed6ad4d001d54b",
+    "proof_notes": "docs/W06A_PROOF_NOTES.md",
+    "proof_notes_sha256": "ba39354b3f812b8003bfb4973cb626b3adebc2d0373e5145d171be0b87b65230",
+    "local_new_methods": 11,
+    "local_restored_methods": 10,
+    "scope": "Batch counts, not per-owner counts or model trials. Exact bounded checks supplement analytic derivations. Five quick_validate checks and exact ZIP closure passed."
+  },
+  "rollback": {
+    "source_member": "rollback/extremal-combinatorial-reasoning/selected-base/skill.zip",
+    "sha256": "a413dd74d1492f5ee2c144eac4591cbf5da554028a5e757bca02cf52c2719700",
+    "repo": "ordinary revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED",
+  "novelty": "UNVERIFIED"
+}

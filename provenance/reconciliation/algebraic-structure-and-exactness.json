@@ -1,0 +1,91 @@
+{
+  "skill": "algebraic-structure-and-exactness",
+  "stage": "W06A.1",
+  "version": "1.0",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "decision": "KEEP",
+  "base_main": "0351961d78f6394261d83abca0dc1c487c6ba801",
+  "base_tree": "c9d1c80371e1d71479dee472c858b818faa81bec",
+  "source_binding": {
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_status": "ABSENT_FROM_PINNED_BACKUP",
+    "seed_archive_sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b",
+    "seed_archive_status": "NOT_LOCALLY_AVAILABLE; selected entry matches live WORKFRONT seed digest",
+    "seed_entry_sha256": "4ea81e463f418850ded2c364cb6a4afd8d28161608cb506062a948f9761ed072",
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "member": "packages/algebraic-structure-and-exactness/skill.zip",
+    "member_sha256": "0a4510000733189ea6bb401afe13679b54d9d20d310c30b79956601cb38994e9",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "indexes": [
+      "SKILL_VERSIONS.csv",
+      "SKILL_VERSION_ORIGINS.csv",
+      "SKILL_TREE_FILES.csv"
+    ]
+  },
+  "historical_sources": [
+    {
+      "tree_sha256": "4c79fab7885e01fc242928f957b127920f3cdadd59aacc3acf3df06f0fc2db66",
+      "archive_sha256": "0a4510000733189ea6bb401afe13679b54d9d20d310c30b79956601cb38994e9",
+      "archive_object": "objects/0a/0a4510000733189ea6bb401afe13679b54d9d20d310c30b79956601cb38994e9.zip",
+      "entry_sha256": "4ea81e463f418850ded2c364cb6a4afd8d28161608cb506062a948f9761ed072",
+      "file_sha256": {
+        "SKILL.md": "4ea81e463f418850ded2c364cb6a4afd8d28161608cb506062a948f9761ed072",
+        "agents/openai.yaml": "28468ad1a7f6615fe34c631b45681df34a75f439ab542316180a1a41ef5b3f0f",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "references/structural-witnesses.md": "f7dc028721d7cd3cc0ef61ba6efe94466c2f01c06838e9d46a7dcb664cb2f059",
+        "scripts/exactness_witnesses.py": "ad0f594caf0eb995e72fe206566f736f038d81f97e55dfc0f4a717b1e858d2ce"
+      },
+      "coverage": "ALL_DECLARED_MEMBERS_READ; indexed file map and individual vault objects matched",
+      "origin": "SKILL_VERSIONS.csv / SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    },
+    {
+      "tree_sha256": "6846e95531f8dfbdeaa00e3e75d03be2bff9fb6cc577f0171bb862c257381d51",
+      "archive_sha256": "e397a836a4ca3338904c9816fb156b009622735b6c42df7919c95de946a5e897",
+      "archive_object": "objects/e3/e397a836a4ca3338904c9816fb156b009622735b6c42df7919c95de946a5e897.zip",
+      "entry_sha256": "4ea81e463f418850ded2c364cb6a4afd8d28161608cb506062a948f9761ed072",
+      "file_sha256": {
+        "SKILL.md": "4ea81e463f418850ded2c364cb6a4afd8d28161608cb506062a948f9761ed072",
+        "agents/openai.yaml": "fb423f0b1f834c9250a541748a213d1cca09a2c75ac71639e59d92d8aa9a273a",
+        "references/structural-witnesses.md": "f7dc028721d7cd3cc0ef61ba6efe94466c2f01c06838e9d46a7dcb664cb2f059",
+        "scripts/exactness_witnesses.py": "ad0f594caf0eb995e72fe206566f736f038d81f97e55dfc0f4a717b1e858d2ce"
+      },
+      "coverage": "ALL_DECLARED_MEMBERS_READ; indexed file map and individual vault objects matched",
+      "origin": "SKILL_VERSIONS.csv / SKILL_VERSION_ORIGINS.csv by skill and tree_sha256"
+    }
+  ],
+  "mount_file_map": {
+    "SKILL.md": "4ea81e463f418850ded2c364cb6a4afd8d28161608cb506062a948f9761ed072",
+    "agents/openai.yaml": "28468ad1a7f6615fe34c631b45681df34a75f439ab542316180a1a41ef5b3f0f",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "references/structural-witnesses.md": "f7dc028721d7cd3cc0ef61ba6efe94466c2f01c06838e9d46a7dcb664cb2f059",
+    "scripts/exactness_witnesses.py": "ad0f594caf0eb995e72fe206566f736f038d81f97e55dfc0f4a717b1e858d2ce"
+  },
+  "selected_file_map": {
+    "SKILL.md": "4ea81e463f418850ded2c364cb6a4afd8d28161608cb506062a948f9761ed072",
+    "agents/openai.yaml": "28468ad1a7f6615fe34c631b45681df34a75f439ab542316180a1a41ef5b3f0f",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "references/structural-witnesses.md": "f7dc028721d7cd3cc0ef61ba6efe94466c2f01c06838e9d46a7dcb664cb2f059",
+    "scripts/exactness_witnesses.py": "ad0f594caf0eb995e72fe206566f736f038d81f97e55dfc0f4a717b1e858d2ce"
+  },
+  "selected_git_tree": "2fcd2fea8dcce629d9ade506e73cea9790102c2b",
+  "package_sha256": "0a4510000733189ea6bb401afe13679b54d9d20d310c30b79956601cb38994e9",
+  "delta": "KEEP exact cumulative and mounted v1.0; cyclic augmentation section equation, quotient descent and actual tensor kernel/image. Historical four-file source has identical functional bytes, earlier UI metadata; retain current metadata/icon. No generic splitting or exactness claim.",
+  "tests": {
+    "new_fixture": "tests/test_w06a_mathematical_foundations.py",
+    "fixture_sha256": "cf4f266c62c3737d7980f5f801fb448e7b7e33524ef23dfac0ed6ad4d001d54b",
+    "proof_notes": "docs/W06A_PROOF_NOTES.md",
+    "proof_notes_sha256": "ba39354b3f812b8003bfb4973cb626b3adebc2d0373e5145d171be0b87b65230",
+    "local_new_methods": 11,
+    "local_restored_methods": 10,
+    "scope": "Batch counts, not per-owner counts or model trials. Exact bounded checks supplement analytic derivations. Five quick_validate checks and exact ZIP closure passed."
+  },
+  "rollback": {
+    "source_member": "rollback/algebraic-structure-and-exactness/selected-base/skill.zip",
+    "sha256": "5ae5bddba0bcd94a1a9cff826a712e71526b375b6cb321562925b0d44a73a641",
+    "repo": "ordinary revert"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "model_benefit": "NOT_MEASURED",
+  "protected_studies": "UNCHANGED",
+  "novelty": "UNVERIFIED"
+}

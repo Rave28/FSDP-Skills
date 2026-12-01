@@ -1,0 +1,20 @@
+interface:
+  display_name: Arithmetic Structure And Obstructions
+  short_description: Construct exact arithmetic obstructions, counting identities
+    with explicit error bounds, and number-theoretic witnesses when integrality, congruences,
+    divisibility, prime powers, algebraic integer norms, or ideal versus element factorization
+    changes the conclusion. Use for analytic or algebraic number theory where a residue
+    restriction, Mobius inversion, local-to-global gap, arithmetic invariant, or ideal
+    lattice is the decisive mechanism. Distinguish finite verification, asymptotic
+    estimates, necessary local conditions, sufficient global arguments, and ring-specific
+    factorization. Not routine arithmetic, generic polynomial elimination over the
+    reals, cryptographic attack design, or claiming a new theorem from bounded enumeration.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
