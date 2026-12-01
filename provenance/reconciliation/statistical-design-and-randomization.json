@@ -1,0 +1,137 @@
+{
+  "base_main": "310fc982b1c1436397961f8beae1e56d4160cf9b",
+  "base_tree": "4046673dafc871677f50a4a688cbac577c1c129a",
+  "baseline_test_methods": 12,
+  "decision": "ENHANCE",
+  "functional_delta": "Add exact finite joint confidence region for heterogeneous binary effects under explicit weighted assignment law, including arbitrary missing factual outcomes through conservative compatible-schedule maximization. Retain constant-additive sharp null test and exact inversion.",
+  "limits": [
+    "Full original installed backup and seed containers not opened; exact backup entrypoint pin matches mounted bytes, seed entrypoint matches where present. No seed entrypoint claimed for owners without a pin.",
+    "All indexed historical resources compared; no claim of complete account history. Current mounted newer extensions retained; reader body matched before editing.",
+    "Local deterministic tests and synthetic examples do not establish native installation, model uplift, empirical causal findings, source authenticity of future inputs, or field/clinical validity."
+  ],
+  "local_test_methods": 20,
+  "mounted_source_files": {
+    "SKILL.md": "c6c544655a8e06fca9b2711931ce8d8659cc37b140ac82fbd29d02bf7108ec90",
+    "agents/openai.yaml": "158959a6a7c7cbc5a6e62d06d0aac1770bf41f9232a15539b91f1889ebeacc9b",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/blocked.json": "af73e3496dd8070c5f6615b589493c572f353e671a38627f24a43020d0c2e8bc",
+    "examples/invert.json": "fa34ed8fc7b9414a8a086855f420975cb04174e904eb2a7edf1934d74f41601b",
+    "examples/low-resolution.json": "58aaf5508cd63750b94d9c7a16ef3f19a017a83f6dd2aee99903346289d03473",
+    "references/randomization-contract.md": "d5db898cf63b7854f897aef269ab66ff699424f5fa35698420d8162c547ad947",
+    "scripts/randomization.py": "ae0b5bc5201876127f896114a38bf881109e54f44f1f09bcfd8b485b79c7c829",
+    "tests/test_randomization.py": "bfdd16a17747d61acb9395d60fa8cf53f492df5417d8de8ab65c6313cb15ee9f"
+  },
+  "name": "statistical-design-and-randomization",
+  "package_sha256": "af5028c615c82dec2fdbe85ee2c40369df1e7b90be3dd2e135065dfcdf57d6a6",
+  "rollback": {
+    "base_main": "310fc982b1c1436397961f8beae1e56d4160cf9b",
+    "mounted_entry_sha256": "c6c544655a8e06fca9b2711931ce8d8659cc37b140ac82fbd29d02bf7108ec90",
+    "preserve_original_historical_maps": true,
+    "reopen_condition": "Material new historical source, consumer defect or false scientific claim."
+  },
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "7e3bb9ae322c0a2c8dddd5c99ee5ddc9aebe6da930a46ea09314d31a3385be2f",
+    "agents/openai.yaml": "158959a6a7c7cbc5a6e62d06d0aac1770bf41f9232a15539b91f1889ebeacc9b",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/binary-schedules.json": "242e187944dffc17b46caf4fee00a4edf5bc267151d2ec2fb6647c998fef89f0",
+    "examples/blocked.json": "af73e3496dd8070c5f6615b589493c572f353e671a38627f24a43020d0c2e8bc",
+    "examples/invert.json": "fa34ed8fc7b9414a8a086855f420975cb04174e904eb2a7edf1934d74f41601b",
+    "examples/low-resolution.json": "58aaf5508cd63750b94d9c7a16ef3f19a017a83f6dd2aee99903346289d03473",
+    "references/binary-schedule-confidence.md": "29595bfeb34928ee613c3a7f1be0882ee4fad645d282c6fd974b9d076ec7fe48",
+    "references/randomization-contract.md": "d5db898cf63b7854f897aef269ab66ff699424f5fa35698420d8162c547ad947",
+    "scripts/binary_schedules.py": "e0e6a470537a5c7c67f4ca1e7577e9f5f357d2fdf7d21cc4167bf48be76ad479",
+    "scripts/randomization.py": "ae0b5bc5201876127f896114a38bf881109e54f44f1f09bcfd8b485b79c7c829",
+    "tests/test_binary_schedules.py": "0edfb530c27f7d348f1ef0215125a1edbd0c8be37e3d0e4cbc4b3e363d48031d",
+    "tests/test_randomization.py": "bfdd16a17747d61acb9395d60fa8cf53f492df5417d8de8ab65c6313cb15ee9f"
+  },
+  "source_binding": {
+    "backup_entry_pin_matched": true,
+    "backup_entry_sha256": "c6c544655a8e06fca9b2711931ce8d8659cc37b140ac82fbd29d02bf7108ec90",
+    "historical_differences": [
+      {
+        "functional_resource_bytes_retained": true,
+        "metadata_or_entrypoint_differences": [
+          "agents/openai.yaml"
+        ],
+        "tree_sha256": "6cb4336ccc45d1e6e9a3bdd072fba20dfd566a1cab471762f7cdba85323c43f2"
+      }
+    ],
+    "historical_disposition": "ALL_INDEXED_MEMBERS_VERIFIED_FUNCTIONAL_RESOURCES_RETAINED",
+    "historical_maps_indexed": 1,
+    "historical_maps_inspected": 1,
+    "historical_trees": [
+      {
+        "all_declared_bytes_verified": true,
+        "archive_sha256": "b9c56c8519bc6203d6afab30be92fe961b321194af39d73a591722dc445157f6",
+        "differences_from_mount": [
+          "agents/openai.yaml"
+        ],
+        "entry_sha256": "c6c544655a8e06fca9b2711931ce8d8659cc37b140ac82fbd29d02bf7108ec90",
+        "exact_original_package": "objects/b9/b9c56c8519bc6203d6afab30be92fe961b321194af39d73a591722dc445157f6.zip",
+        "expected_members": "8",
+        "file_count": 8,
+        "file_sha256": {
+          "SKILL.md": "c6c544655a8e06fca9b2711931ce8d8659cc37b140ac82fbd29d02bf7108ec90",
+          "agents/openai.yaml": "86db2fa746842e0d4537dd77c40b4caa7c7655e14515689bbab593077b222c30",
+          "examples/blocked.json": "af73e3496dd8070c5f6615b589493c572f353e671a38627f24a43020d0c2e8bc",
+          "examples/invert.json": "fa34ed8fc7b9414a8a086855f420975cb04174e904eb2a7edf1934d74f41601b",
+          "examples/low-resolution.json": "58aaf5508cd63750b94d9c7a16ef3f19a017a83f6dd2aee99903346289d03473",
+          "references/randomization-contract.md": "d5db898cf63b7854f897aef269ab66ff699424f5fa35698420d8162c547ad947",
+          "scripts/randomization.py": "ae0b5bc5201876127f896114a38bf881109e54f44f1f09bcfd8b485b79c7c829",
+          "tests/test_randomization.py": "bfdd16a17747d61acb9395d60fa8cf53f492df5417d8de8ab65c6313cb15ee9f"
+        },
+        "heading": "Statistical Design & Randomization v1.0",
+        "locator": "New folder (3).zip!/skill (285).zip!/statistical-design-and-randomization/",
+        "skill": "statistical-design-and-randomization",
+        "tree_root": "statistical-design-and-randomization",
+        "tree_sha256": "6cb4336ccc45d1e6e9a3bdd072fba20dfd566a1cab471762f7cdba85323c43f2",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "mount_entry_sha256": "c6c544655a8e06fca9b2711931ce8d8659cc37b140ac82fbd29d02bf7108ec90",
+    "original_containers": [
+      {
+        "container_identity_verified": true,
+        "name": "SKILL_DEVELOPMENT_SOURCE_VAULT_20261201.zip",
+        "sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+      },
+      {
+        "container_identity_verified": false,
+        "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+        "sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+      },
+      {
+        "container_identity_verified": false,
+        "name": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+        "sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b"
+      }
+    ],
+    "origins": [
+      {
+        "archive_sha256": "b9c56c8519bc6203d6afab30be92fe961b321194af39d73a591722dc445157f6",
+        "entry_sha256": "c6c544655a8e06fca9b2711931ce8d8659cc37b140ac82fbd29d02bf7108ec90",
+        "exact_original_package": "objects/b9/b9c56c8519bc6203d6afab30be92fe961b321194af39d73a591722dc445157f6.zip",
+        "expected_members": "8",
+        "file_count": "8",
+        "heading": "Statistical Design & Randomization v1.0",
+        "locator": "New folder (3).zip!/skill (285).zip!/statistical-design-and-randomization/",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "skill": "statistical-design-and-randomization",
+        "tree_root": "statistical-design-and-randomization",
+        "tree_sha256": "6cb4336ccc45d1e6e9a3bdd072fba20dfd566a1cab471762f7cdba85323c43f2",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "reader_body_matches_mount": true,
+    "reader_body_sha256": "a211593895210d386b9ba386ca5879f7dbdc5c62423f6c145224fbe8dbe70975",
+    "seed_entry_pin_matched": true,
+    "seed_entry_sha256": "c6c544655a8e06fca9b2711931ce8d8659cc37b140ac82fbd29d02bf7108ec90",
+    "vault_identity_verified": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "stage": "W06C1.3",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "version": "1.1-local"
+}

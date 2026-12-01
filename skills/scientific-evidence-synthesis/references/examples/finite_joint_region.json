@@ -1,0 +1,136 @@
+{
+  "scope": {
+    "population_id": "synthetic-P",
+    "intervention_id": "T",
+    "comparator_id": "C",
+    "outcome_id": "binary-Y",
+    "horizon_id": "H"
+  },
+  "strata": [
+    {
+      "id": "g0",
+      "units": [
+        "u0",
+        "u1",
+        "u2"
+      ]
+    },
+    {
+      "id": "g1",
+      "units": [
+        "u3",
+        "u4",
+        "u5"
+      ]
+    }
+  ],
+  "target_coefficients": [
+    "1/6",
+    "1/6"
+  ],
+  "regions": [
+    {
+      "source_id": "synthetic-experiment",
+      "source_sha256": "533779a6cc05d1ede32d725ad550c481477262682cec178522b1e81446bef08e",
+      "basis": "Actual synthetic producer result; no field observation",
+      "scope": {
+        "population_id": "synthetic-P",
+        "intervention_id": "T",
+        "comparator_id": "C",
+        "outcome_id": "binary-Y",
+        "horizon_id": "H"
+      },
+      "strata": [
+        {
+          "id": "g0",
+          "units": [
+            "u0",
+            "u1",
+            "u2"
+          ]
+        },
+        {
+          "id": "g1",
+          "units": [
+            "u3",
+            "u4",
+            "u5"
+          ]
+        }
+      ],
+      "total_vectors": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ]
+      ],
+      "kind": "DESIGN_CONFIDENCE",
+      "risk": "1/5"
+    },
+    {
+      "source_id": "hypothetical-extra",
+      "source_sha256": "1a86805528c2946bc82cbf5cf1d36b3756a4e6edfbca58a908e2a3b70ded352a",
+      "basis": "Hypothetical exact first-stratum total, not an observed study",
+      "scope": {
+        "population_id": "synthetic-P",
+        "intervention_id": "T",
+        "comparator_id": "C",
+        "outcome_id": "binary-Y",
+        "horizon_id": "H"
+      },
+      "strata": [
+        {
+          "id": "g0",
+          "units": [
+            "u0",
+            "u1",
+            "u2"
+          ]
+        }
+      ],
+      "total_vectors": [
+        [
+          3
+        ]
+      ],
+      "kind": "HARD_CONDITIONAL",
+      "risk": "0"
+    }
+  ]
+}

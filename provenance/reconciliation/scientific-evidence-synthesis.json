@@ -1,0 +1,170 @@
+{
+  "base_main": "310fc982b1c1436397961f8beae1e56d4160cf9b",
+  "base_tree": "4046673dafc871677f50a4a688cbac577c1c129a",
+  "baseline_test_methods": 0,
+  "decision": "ENHANCE",
+  "functional_delta": "Compose finite joint effect regions with exact target and membership bindings, preserve discrete support, conditional union-bound coverage without source independence, and validate result-bound producer projection. Retain newer mixed-evidence and original affine operators.",
+  "limits": [
+    "Full original installed backup and seed containers not opened; exact backup entrypoint pin matches mounted bytes, seed entrypoint matches where present. No seed entrypoint claimed for owners without a pin.",
+    "All indexed historical resources compared; no claim of complete account history. Current mounted newer extensions retained; reader body matched before editing.",
+    "Local deterministic tests and synthetic examples do not establish native installation, model uplift, empirical causal findings, source authenticity of future inputs, or field/clinical validity."
+  ],
+  "local_test_methods": 8,
+  "mounted_source_files": {
+    "SKILL.md": "0cb174bb18956df8419d4f480b222015747d6feb7d8b071644e65d7c659cfca4",
+    "agents/openai.yaml": "395eaea155127065d207bedcffd56b60b620edb5bdd3192d88e532c7b2143e97",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/constructive-synthesis.md": "664eff6a677db138cbbe28bdc813af2b069ece7bcce9821cfe83a28d83b45e4c",
+    "references/examples/indirect_conflict.json": "b6b5ae6525b2af3caee2cdd3d99437eb2f5260683a6538db545a7f1826be1cd2",
+    "references/examples/interior_worst_reading.json": "81ca765e1b9c3e706141a3c87b6d8874de23acb34a520a3454780563def318b3",
+    "references/examples/mixed_order_hypothesis.json": "41c86d226635d25a9bfeb830680164bc8a0cd122beaa46def7b3767a6a413585",
+    "references/examples/mixed_sign_gap.json": "ef85d996469deea5f3c907269b6c006ca6b637d91e8fdc8d4f67c18e14ee1256",
+    "references/examples/mixed_tie.json": "aee556da5bd6e7172e67ca07ac8d17ac6709d8419dadcec6fb32f14b65495f15",
+    "references/examples/separate_bias_mixture.json": "745bd495bd90c8c4f0c80e094fa81be85b5d873d57569c29548d958dde7f60c7",
+    "references/examples/shared_bias_mixture.json": "ba035d6844becc57d6e714182c6ee05a38311e68c430a0f51e7bd323a323ac91",
+    "references/mixed-evidence-construction.md": "9f784c78837658e28753b14ec565c6c98be51f5fb00049b50d2eb86a213bddce",
+    "references/mixed-helper-contract.md": "75c356b1c8cd1cdd43c00280ed6669d9b3ede24dbf81b8f4f7c0d418dc46cb2a",
+    "references/mixed-source-example.md": "549045c507b643b6bb202428b36c3aef88180cde9939fff6dcb510afbc0b0f28",
+    "references/mixed-sources.md": "d4d420d94b3e072e50505ed54900cd54da407c78830c09711bcc515406964be4",
+    "references/prospective-design.md": "9a246eb51b96eb357bf0d227af3f928cb295d43b3eefab669fe659f11f39a703",
+    "references/sources.md": "32ca2b7f7ce47933e9eca678ab6732e07bc24724df779dbabbd83a97d094ec7c",
+    "references/synthesis-admission.md": "f87746c88c43aeed88e71e88719c81d4f6f4d2cfe7d6dc4739f0eb1afa78936f",
+    "references/tool-contract.md": "f5cb8dabea25b0d9d5a84d54a4e606020a5fa7d81b302549c91a3b328d54a431",
+    "scripts/mixed_evidence.py": "4ca8cf6a3a34d5d7525b5f8d904e9d494fd0ceb2b9ed4a234ef69af428eca930",
+    "scripts/synthesize_evidence.py": "ec63d5cce34b3be615213287d597d9154b0a4baf55ab93c0f6d92e69d84908c1"
+  },
+  "name": "scientific-evidence-synthesis",
+  "package_sha256": "fef60032893b606a48d987ef584f881c52feebc6f8f92cea12331dec78ad67cc",
+  "rollback": {
+    "base_main": "310fc982b1c1436397961f8beae1e56d4160cf9b",
+    "mounted_entry_sha256": "0cb174bb18956df8419d4f480b222015747d6feb7d8b071644e65d7c659cfca4",
+    "preserve_original_historical_maps": true,
+    "reopen_condition": "Material new historical source, consumer defect or false scientific claim."
+  },
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "fa0f4582e0917d063a10852fac45bee15875e7f12173ceecf0b965d0a80b49ca",
+    "agents/openai.yaml": "395eaea155127065d207bedcffd56b60b620edb5bdd3192d88e532c7b2143e97",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/constructive-synthesis.md": "664eff6a677db138cbbe28bdc813af2b069ece7bcce9821cfe83a28d83b45e4c",
+    "references/examples/finite_joint_region.json": "84469e3699b77662d9e1844c7cdae77418be866a0ca434e3c392034367f32cc1",
+    "references/examples/indirect_conflict.json": "b6b5ae6525b2af3caee2cdd3d99437eb2f5260683a6538db545a7f1826be1cd2",
+    "references/examples/interior_worst_reading.json": "81ca765e1b9c3e706141a3c87b6d8874de23acb34a520a3454780563def318b3",
+    "references/examples/mixed_order_hypothesis.json": "41c86d226635d25a9bfeb830680164bc8a0cd122beaa46def7b3767a6a413585",
+    "references/examples/mixed_sign_gap.json": "ef85d996469deea5f3c907269b6c006ca6b637d91e8fdc8d4f67c18e14ee1256",
+    "references/examples/mixed_tie.json": "aee556da5bd6e7172e67ca07ac8d17ac6709d8419dadcec6fb32f14b65495f15",
+    "references/examples/separate_bias_mixture.json": "745bd495bd90c8c4f0c80e094fa81be85b5d873d57569c29548d958dde7f60c7",
+    "references/examples/shared_bias_mixture.json": "ba035d6844becc57d6e714182c6ee05a38311e68c430a0f51e7bd323a323ac91",
+    "references/finite-region-composition.md": "42665f5197b2304081527ed52021eeed54a78c551ec45083522bc7a7f63a358d",
+    "references/mixed-evidence-construction.md": "9f784c78837658e28753b14ec565c6c98be51f5fb00049b50d2eb86a213bddce",
+    "references/mixed-helper-contract.md": "75c356b1c8cd1cdd43c00280ed6669d9b3ede24dbf81b8f4f7c0d418dc46cb2a",
+    "references/mixed-source-example.md": "549045c507b643b6bb202428b36c3aef88180cde9939fff6dcb510afbc0b0f28",
+    "references/mixed-sources.md": "d4d420d94b3e072e50505ed54900cd54da407c78830c09711bcc515406964be4",
+    "references/prospective-design.md": "9a246eb51b96eb357bf0d227af3f928cb295d43b3eefab669fe659f11f39a703",
+    "references/sources.md": "32ca2b7f7ce47933e9eca678ab6732e07bc24724df779dbabbd83a97d094ec7c",
+    "references/synthesis-admission.md": "f87746c88c43aeed88e71e88719c81d4f6f4d2cfe7d6dc4739f0eb1afa78936f",
+    "references/tool-contract.md": "f5cb8dabea25b0d9d5a84d54a4e606020a5fa7d81b302549c91a3b328d54a431",
+    "scripts/finite_regions.py": "4ce1ed7f9940c0ffefbe03596c1e23ff064abd37f77334b53b87e6899e16fdaf",
+    "scripts/mixed_evidence.py": "4ca8cf6a3a34d5d7525b5f8d904e9d494fd0ceb2b9ed4a234ef69af428eca930",
+    "scripts/synthesize_evidence.py": "ec63d5cce34b3be615213287d597d9154b0a4baf55ab93c0f6d92e69d84908c1",
+    "tests/test_finite_regions.py": "68b9cd1aba10ee8324c255b266139a622f04b09f1bb2a20e8549194311affa87"
+  },
+  "source_binding": {
+    "backup_entry_pin_matched": true,
+    "backup_entry_sha256": "0cb174bb18956df8419d4f480b222015747d6feb7d8b071644e65d7c659cfca4",
+    "historical_differences": [
+      {
+        "functional_resource_bytes_retained": true,
+        "metadata_or_entrypoint_differences": [
+          "SKILL.md",
+          "agents/openai.yaml",
+          "assets/icon.svg"
+        ],
+        "tree_sha256": "c8f149bba39121e33ddb9f782757dd4fb7fbfb55dc5f7cfbccaf69190b824b8e"
+      }
+    ],
+    "historical_disposition": "ALL_INDEXED_MEMBERS_VERIFIED_FUNCTIONAL_RESOURCES_RETAINED",
+    "historical_maps_indexed": 1,
+    "historical_maps_inspected": 1,
+    "historical_trees": [
+      {
+        "all_declared_bytes_verified": true,
+        "archive_sha256": "87c1b49bdf228a9f286621f00c64a961c7a81218a55efb2c7fd12879d8c30c81",
+        "differences_from_mount": [
+          "SKILL.md",
+          "agents/openai.yaml",
+          "assets/icon.svg"
+        ],
+        "entry_sha256": "dd33e34a50374faa8ab95bbe3a6b761b5bbad05240fffee93965ed0e2ea00156",
+        "exact_original_package": "objects/87/87c1b49bdf228a9f286621f00c64a961c7a81218a55efb2c7fd12879d8c30c81.zip",
+        "expected_members": "13",
+        "file_count": 13,
+        "file_sha256": {
+          "SKILL.md": "dd33e34a50374faa8ab95bbe3a6b761b5bbad05240fffee93965ed0e2ea00156",
+          "agents/openai.yaml": "e1a8c5e3d980b000db2dcc881eba224f1bc45d40f229bb7ba547971a22242f28",
+          "assets/icon.svg": "b8790aa0f88a63781be6531ecb5d65bd152cbf0189714c5e79e00af37d911f8c",
+          "references/constructive-synthesis.md": "664eff6a677db138cbbe28bdc813af2b069ece7bcce9821cfe83a28d83b45e4c",
+          "references/examples/indirect_conflict.json": "b6b5ae6525b2af3caee2cdd3d99437eb2f5260683a6538db545a7f1826be1cd2",
+          "references/examples/interior_worst_reading.json": "81ca765e1b9c3e706141a3c87b6d8874de23acb34a520a3454780563def318b3",
+          "references/examples/separate_bias_mixture.json": "745bd495bd90c8c4f0c80e094fa81be85b5d873d57569c29548d958dde7f60c7",
+          "references/examples/shared_bias_mixture.json": "ba035d6844becc57d6e714182c6ee05a38311e68c430a0f51e7bd323a323ac91",
+          "references/prospective-design.md": "9a246eb51b96eb357bf0d227af3f928cb295d43b3eefab669fe659f11f39a703",
+          "references/sources.md": "32ca2b7f7ce47933e9eca678ab6732e07bc24724df779dbabbd83a97d094ec7c",
+          "references/synthesis-admission.md": "f87746c88c43aeed88e71e88719c81d4f6f4d2cfe7d6dc4739f0eb1afa78936f",
+          "references/tool-contract.md": "f5cb8dabea25b0d9d5a84d54a4e606020a5fa7d81b302549c91a3b328d54a431",
+          "scripts/synthesize_evidence.py": "ec63d5cce34b3be615213287d597d9154b0a4baf55ab93c0f6d92e69d84908c1"
+        },
+        "heading": "Scientific Evidence Synthesis \u2014 v1.0",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LOCAL/awesome_ai_apps_capability_expansion_013/packages/scientific-evidence-synthesis/skill.zip!/scientific-evidence-synthesis/",
+        "skill": "scientific-evidence-synthesis",
+        "tree_root": "scientific-evidence-synthesis",
+        "tree_sha256": "c8f149bba39121e33ddb9f782757dd4fb7fbfb55dc5f7cfbccaf69190b824b8e",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "mount_entry_sha256": "0cb174bb18956df8419d4f480b222015747d6feb7d8b071644e65d7c659cfca4",
+    "original_containers": [
+      {
+        "container_identity_verified": true,
+        "name": "SKILL_DEVELOPMENT_SOURCE_VAULT_20261201.zip",
+        "sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+      },
+      {
+        "container_identity_verified": false,
+        "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+        "sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+      },
+      {
+        "container_identity_verified": false,
+        "name": "FSDP_SKILLS_REPOSITORY_SEED_20261201.zip",
+        "sha256": "5a68260a47358442ed70fe86f8477e661bf2d79206bf9b9c6e672def1459179b"
+      }
+    ],
+    "origins": [
+      {
+        "archive_sha256": "87c1b49bdf228a9f286621f00c64a961c7a81218a55efb2c7fd12879d8c30c81",
+        "entry_sha256": "dd33e34a50374faa8ab95bbe3a6b761b5bbad05240fffee93965ed0e2ea00156",
+        "exact_original_package": "objects/87/87c1b49bdf228a9f286621f00c64a961c7a81218a55efb2c7fd12879d8c30c81.zip",
+        "expected_members": "13",
+        "file_count": "13",
+        "heading": "Scientific Evidence Synthesis \u2014 v1.0",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LOCAL/awesome_ai_apps_capability_expansion_013/packages/scientific-evidence-synthesis/skill.zip!/scientific-evidence-synthesis/",
+        "original_container_identity_matched": true,
+        "owner_tree_content_matched_in_container": true,
+        "skill": "scientific-evidence-synthesis",
+        "tree_root": "scientific-evidence-synthesis",
+        "tree_sha256": "c8f149bba39121e33ddb9f782757dd4fb7fbfb55dc5f7cfbccaf69190b824b8e",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "reader_body_matches_mount": true,
+    "reader_body_sha256": "7df62d19c2270f0bf7e3843fb9a0abc0eeeb2009f780af92991df88d1022c516",
+    "seed_entry_pin_matched": null,
+    "seed_entry_sha256": null,
+    "vault_identity_verified": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "stage": "W06C1.4",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "version": "1.2-local"
+}

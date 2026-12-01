@@ -1,0 +1,1 @@
+{"nodes":["A","B","C","D","E"],"representative":[["A","B"],["A","C"],["A","D"],["A","E"],["B","C"],["B","D"]],"queries":[{"type":"ancestor","source":"C","target":"D"}],"actions":[["A"],["B"],["D"],["E"],["A","B"]]}

@@ -1,0 +1,98 @@
+{
+  "composition_contract": "INDEPENDENT_CONDITIONAL_CHOICES",
+  "variables": [
+    {
+      "id": "A",
+      "lower": -1,
+      "upper": 1
+    },
+    {
+      "id": "B",
+      "lower": -1,
+      "upper": 1
+    },
+    {
+      "id": "b",
+      "lower": "-1/10",
+      "upper": "1/10"
+    }
+  ],
+  "regimes": [
+    "A",
+    "B"
+  ],
+  "orders": [],
+  "evidence": [],
+  "studies": [
+    {
+      "id": "balanced",
+      "weight_lower": [
+        "1/2",
+        "1/2"
+      ],
+      "weight_upper": [
+        "1/2",
+        "1/2"
+      ],
+      "offset": [
+        0,
+        0,
+        1
+      ],
+      "lower": 0,
+      "upper": 0,
+      "basis": "synthetic exact mean"
+    },
+    {
+      "id": "uncertain",
+      "weight_lower": [
+        "1/10",
+        "1/10"
+      ],
+      "weight_upper": [
+        "9/10",
+        "9/10"
+      ],
+      "offset": [
+        0,
+        0,
+        1
+      ],
+      "lower": "1/2",
+      "upper": "1/2",
+      "basis": "synthetic independent composition"
+    }
+  ],
+  "targets": [
+    {
+      "id": "gap",
+      "coefficients": [
+        1,
+        -1,
+        0
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "repeat",
+      "coefficients": [
+        "1/2",
+        "1/2",
+        1
+      ],
+      "error": 0,
+      "basis": "same composition and offset"
+    },
+    {
+      "id": "newmix",
+      "coefficients": [
+        "3/4",
+        "1/4",
+        1
+      ],
+      "error": "1/20",
+      "basis": "synthetic new controlled composition"
+    }
+  ]
+}

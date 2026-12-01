@@ -1,0 +1,13 @@
+interface:
+  display_name: Scientific Evidence Synthesis
+  short_description: Combine study evidence, explain disagreement, and derive new
+    scientific constraints.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

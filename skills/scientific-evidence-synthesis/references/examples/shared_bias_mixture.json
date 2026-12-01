@@ -1,0 +1,110 @@
+{
+  "variables": [
+    {
+      "id": "A",
+      "lower": -1,
+      "upper": 1
+    },
+    {
+      "id": "B",
+      "lower": -1,
+      "upper": 1
+    },
+    {
+      "id": "bias",
+      "lower": "-1/5",
+      "upper": "1/5"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "study1",
+      "coefficients": [
+        "4/5",
+        "1/5",
+        1
+      ],
+      "lower": "2/5",
+      "upper": "2/5",
+      "basis": "Synthetic exact population mean difference; mix 80% A and 20% B; common additive method bias."
+    },
+    {
+      "id": "study2",
+      "coefficients": [
+        "1/5",
+        "4/5",
+        1
+      ],
+      "lower": "-1/5",
+      "upper": "-1/5",
+      "basis": "Synthetic exact population mean difference; mix 20% A and 80% B; common additive method bias."
+    }
+  ],
+  "targets": [
+    {
+      "id": "T",
+      "coefficients": [
+        "1/2",
+        "1/2",
+        0
+      ]
+    },
+    {
+      "id": "difference",
+      "coefficients": [
+        1,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "A",
+      "coefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "B",
+      "coefficients": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "same_method",
+      "coefficients": [
+        "1/2",
+        "1/2",
+        1
+      ],
+      "error": 0,
+      "basis": "Prospective synthetic design; the same latent population response is assumed; bounded reading error."
+    },
+    {
+      "id": "calibrate",
+      "coefficients": [
+        0,
+        0,
+        1
+      ],
+      "error": "1/20",
+      "basis": "Prospective synthetic design; the same latent population response is assumed; bounded reading error."
+    },
+    {
+      "id": "direct",
+      "coefficients": [
+        "1/2",
+        "1/2",
+        0
+      ],
+      "error": 0,
+      "basis": "Prospective synthetic design; the same latent population response is assumed; bounded reading error."
+    }
+  ],
+  "ablate": true
+}

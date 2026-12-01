@@ -1,0 +1,974 @@
+{
+  "design": {
+    "scope": {
+      "population_id": "synthetic-P",
+      "intervention_id": "T",
+      "comparator_id": "C",
+      "outcome_id": "binary-Y",
+      "horizon_id": "H"
+    },
+    "units": [
+      "u0",
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "strata": [
+      {
+        "id": "g0",
+        "units": [
+          "u0",
+          "u1",
+          "u2",
+          "u3",
+          "u4",
+          "u5",
+          "u6",
+          "u7"
+        ]
+      }
+    ],
+    "assignments": [
+      {
+        "assignment": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      },
+      {
+        "assignment": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": "1/70"
+      }
+    ],
+    "alpha": "1/20",
+    "statistic": "MAX_STRATUM_HT_DEVIATION"
+  },
+  "record": {
+    "design_sha256": "cfc408f16274d0fdf9f61053964bb18efa46f04ba81a4d11abfc96bee659f613",
+    "assignment": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "outcomes": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "expected_design_sha256": "cfc408f16274d0fdf9f61053964bb18efa46f04ba81a4d11abfc96bee659f613"
+}
