@@ -36,3 +36,5 @@ jobs:
           python3 -B -m unittest discover -s skills/long-horizon-executor/scripts -p 'test_*.py' -v
           python3 -B -m unittest discover -s skills/goal-continuation-sentinel/scripts -p 'test_*.py' -v
           python3 -B -m unittest discover -s skills/skill-library-governor/tests -v
+      - name: W02B.1 environment capability contract regressions
+        run: python3 -B -m unittest discover -s skills/environment-capability-engineer/scripts -p 'test_*.py' -v

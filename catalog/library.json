@@ -126,6 +126,36 @@
     },
     {
       "files": {
+        "SKILL.md": "75d670006373a5c362aa8a490b268f330b6c9738a66bd77daf588664fa753a3d",
+        "agents/openai.yaml": "62e2301b5498ac70df4a1d994ced50e0821e09fec24c58009f9c0f087a7b28b5",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/actual-resource-rebinding-case.md": "afe01ec4bf054725f6a21f753ff7d2c29370de44cf2f781667ad90ea615b18be",
+        "references/browser-runtime-substitution.md": "4c613eb16ed98005b1ed55f2d502c801fa274d49e99ceb4fb7194973aa867e84",
+        "references/environment-mapping.md": "5afd0888cad791e3a192f7017bf99ff8e1ed4f3acf3ba80b1aa0c7a76050d134",
+        "references/integration-cases.md": "843a38368cb8efc9939cba3c7e1f77b5199d23616a4be649aaa4276e90004cb5",
+        "references/revision-aware-local-resolution.md": "2d7afced36c9aac04ef1a7209def74e7118b47208c50072a87845b18af29adfa",
+        "references/source-bound-adoption.md": "ca0e89c483c7a60e82384138fb321d5df106411d371402ee7354df3053ba9818",
+        "references/substitution-patterns.md": "0cb23c99c9266df8d16467a8a5b9fa1c615c402bd95559ca8ad6a9241bedabd8",
+        "references/task-bound-route-admission.md": "98ab4a4f1e6bdded1f55cb8b4939dde0916b512149044b7f21edd8eb3f356284",
+        "scripts/local_inventory.py": "d1560c5cdece0e7ef3a33c4e52c849c2b1fb8e78f47b859e1a0c85a1f8fedb08",
+        "scripts/resource_resolution.py": "3a038315809d2b2295607b7b5d6b0be854d374ba21b5383652fc808fbe9e7f60",
+        "scripts/revision_delta.py": "29a470c7eeb602ad9b798f49509d1eb3998a2c89596820686ef42c113c81d4e2",
+        "scripts/route_admission.py": "af057f6853938064820f79f67fa79bacc5b610dde6c91473e13e67a69bd5f645",
+        "scripts/test_attempt_admission.py": "f9eef0b4253dc19829774042a91b3e632165f330848740c062a2fa74baa5d7da",
+        "scripts/test_local_inventory.py": "8437e542d11af9493aa9ae26fc11a55b737050eee25a826ba65fca7cde28ca72",
+        "scripts/test_resource_resolution.py": "add9a53075e7dbc79c48ac0b78097b87aa02d9931daae842970b0c766a25f467",
+        "scripts/test_revision_delta.py": "196f02a761e4a8402f925f75db359fa704e0f9bfc8aa6b05f001d38cc7bf0b11",
+        "scripts/test_route_admission.py": "77b714622da63bf526dd4b9d5f92cb616a20d566379241e6f4bb3b9ddeb74ba4"
+      },
+      "last_change_note": "Retain historical resource closure and add attempt-bound route admission with compatible legacy mode; 60 local contract tests passed.",
+      "name": "environment-capability-engineer",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/environment-capability-engineer.json",
+      "status": "ADMITTED",
+      "version": "1.6"
+    },
+    {
+      "files": {
         "SKILL.md": "cba9222db32e426df006288dd500aa0d6f0758e02042ba21d6ae5d807c0dbbec",
         "agents/openai.yaml": "6d8f559d09ae16a2d7926e71e05d4bf7353b5ff25557667d3a0b80c558bd95d6",
         "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",

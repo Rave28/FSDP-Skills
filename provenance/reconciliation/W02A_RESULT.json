@@ -62,7 +62,18 @@
     }
   ],
   "phase": "W02A",
-  "state": "LOCAL_VALIDATED_MERGE_PENDING",
+  "remote_observation": {
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_ci_run": 46557104087,
+    "main_tree": "438e66d5c3416a988ad5375cff040a0ab564ca35",
+    "merge_commit": "61a3b9cfaa4af85c453c03b9088848a0ddd79697",
+    "pr": 3,
+    "pr_ci_run": 46557024977,
+    "pr_head": "60fa12345274a32a78c03da4ec3dbec0a73c0b3b"
+  },
+  "state": "RECONCILED_MERGED",
+  "state_at_local_validation": "LOCAL_VALIDATED_MERGE_PENDING",
   "totals": {
     "historical_trees": 52,
     "new_integration_tests": 12,
