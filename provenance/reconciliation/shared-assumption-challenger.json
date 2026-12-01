@@ -1,0 +1,97 @@
+{
+  "added_files": [
+    "examples/calibration-worlds.json",
+    "references/finite-challenger.md",
+    "scripts/challenger.py",
+    "tests/test_challenger.py"
+  ],
+  "backup_files": {
+    "SKILL.md": "9b38dd261d1d9704fa093caa2d42ac22f3781946a417468be16902ca08851221",
+    "agents/openai.yaml": "64d83b5650e1a4dd9d4a655f5653efaad2fbd4a1f5c723028a1d7f5bc2ec8ae9",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/premise-map.md": "a7c94bdb379f0163cc52b0a4f5c6fbe1edfac932679cc104cd9a680ef8796084",
+    "references/routing-cases.md": "8ddf388cd6e80dcde9385c787205c7c7fbad4ae1c7315e4b8ec35db3a1ee109e"
+  },
+  "backup_seed_differences": [
+    "assets/icon.svg"
+  ],
+  "base_main": "be89d8061dbf6c3265298f14d59314466a504e77",
+  "example_result_sha256": "5ac255ec01c6f50978478689780088a66326fa4751396f922228a97164961b00",
+  "historical_resource_paths_preserved": 5,
+  "historical_sources": [
+    {
+      "archive_sha256": "a52516b74a192fec2cee31a132d1f5bf61d187b279846ffd17394c864593e495",
+      "entry_sha256": "9b38dd261d1d9704fa093caa2d42ac22f3781946a417468be16902ca08851221",
+      "exact_original_package": "objects/a5/a52516b74a192fec2cee31a132d1f5bf61d187b279846ffd17394c864593e495.zip",
+      "expected_members": "4",
+      "file_count": "4",
+      "heading": "Shared Assumption Challenger",
+      "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILLS_STAGE_C_20261124.zip!/FSDP_GP_STAGE_C_20261124/packages/shared-assumption-challenger/skill.zip!/shared-assumption-challenger/",
+      "skill": "shared-assumption-challenger",
+      "tree_root": "shared-assumption-challenger",
+      "tree_sha256": "34b860fc45bcc60ad40be2b20735129a3fa874db5123601af4feeddd6b9fe8ea",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "verified_files": {
+        "SKILL.md": "9b38dd261d1d9704fa093caa2d42ac22f3781946a417468be16902ca08851221",
+        "agents/openai.yaml": "779a633aa1330a89abb728f8a78d1f606f287f80c2f8351690025211ddf839c8",
+        "references/premise-map.md": "a7c94bdb379f0163cc52b0a4f5c6fbe1edfac932679cc104cd9a680ef8796084",
+        "references/routing-cases.md": "8ddf388cd6e80dcde9385c787205c7c7fbad4ae1c7315e4b8ec35db3a1ee109e"
+      }
+    },
+    {
+      "archive_sha256": "b37491d9a9fd46d261b9c505758e5bfe324288cdb83c2022290510b0a06c577a",
+      "entry_sha256": "9b38dd261d1d9704fa093caa2d42ac22f3781946a417468be16902ca08851221",
+      "exact_original_package": "objects/b3/b37491d9a9fd46d261b9c505758e5bfe324288cdb83c2022290510b0a06c577a.zip",
+      "expected_members": "5",
+      "file_count": "5",
+      "heading": "Shared Assumption Challenger",
+      "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/shared-assumption-challenger/skill.zip!/shared-assumption-challenger/",
+      "skill": "shared-assumption-challenger",
+      "tree_root": "shared-assumption-challenger",
+      "tree_sha256": "6759f68b2f647ad4b520b73da4e49e2c9fe2f8f9ac15020f30178f85ce3fecfd",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ",
+      "verified_files": {
+        "SKILL.md": "9b38dd261d1d9704fa093caa2d42ac22f3781946a417468be16902ca08851221",
+        "agents/openai.yaml": "64d83b5650e1a4dd9d4a655f5653efaad2fbd4a1f5c723028a1d7f5bc2ec8ae9",
+        "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "references/premise-map.md": "a7c94bdb379f0163cc52b0a4f5c6fbe1edfac932679cc104cd9a680ef8796084",
+        "references/routing-cases.md": "8ddf388cd6e80dcde9385c787205c7c7fbad4ae1c7315e4b8ec35db3a1ee109e"
+      }
+    }
+  ],
+  "limits": "Finite declared worlds and protocols, not authenticated shared assumptions, independent replication, proof of general claim, actual measurement or native adoption. Preserve baseline and do not infer model uplift.",
+  "modified_backup_files": [
+    "SKILL.md"
+  ],
+  "name": "shared-assumption-challenger",
+  "package_sha256": "9bf9b6db1b77432f1520a25da411fb588fda60fff9cb99fa3e10aa1eb6112a7f",
+  "seed_files": {
+    "SKILL.md": "9b38dd261d1d9704fa093caa2d42ac22f3781946a417468be16902ca08851221",
+    "agents/openai.yaml": "64d83b5650e1a4dd9d4a655f5653efaad2fbd4a1f5c723028a1d7f5bc2ec8ae9",
+    "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+    "references/premise-map.md": "a7c94bdb379f0163cc52b0a4f5c6fbe1edfac932679cc104cd9a680ef8796084",
+    "references/routing-cases.md": "8ddf388cd6e80dcde9385c787205c7c7fbad4ae1c7315e4b8ec35db3a1ee109e"
+  },
+  "selected_file_map": {
+    "SKILL.md": "a2fc03cd39c46eab5cec21e832f244a724b361a4fc96f239d70c310353f35c05",
+    "agents/openai.yaml": "64d83b5650e1a4dd9d4a655f5653efaad2fbd4a1f5c723028a1d7f5bc2ec8ae9",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/calibration-worlds.json": "794e71b7664e114f3ed5587f0d0090f06011ffd6e3468f2d7fdd8e98b6564a60",
+    "references/finite-challenger.md": "e2ccc53ceba00e1072c9d51545c0e39d71cdc55fbe6caf91455e41bd4508e246",
+    "references/premise-map.md": "a7c94bdb379f0163cc52b0a4f5c6fbe1edfac932679cc104cd9a680ef8796084",
+    "references/routing-cases.md": "8ddf388cd6e80dcde9385c787205c7c7fbad4ae1c7315e4b8ec35db3a1ee109e",
+    "scripts/challenger.py": "361c115c07e8324e09eaaf60642366afd281123370f01c21af6e97967eb0cab0",
+    "tests/test_challenger.py": "24e44d00d132e29aad26d12579a0bdf691605542c7fa2f4274350b90e14e06ea"
+  },
+  "tests": {
+    "binding_red_errors": 3,
+    "binding_red_log_sha256": "6acce96223b46a8710ffe582af0fe971d8fd709f79ad543b4ffa585dc63654ee",
+    "exact_zip_closure": true,
+    "finite_outcome_oracle_cases": 64,
+    "green_log_sha256": "4fa042b56b95409db7caa8d0e5a1bbc52855da6710520815319d6dcffe66817d",
+    "green_passed": 26,
+    "package_tests_passed": 26,
+    "red_module_missing": true
+  },
+  "version": "1.1"
+}

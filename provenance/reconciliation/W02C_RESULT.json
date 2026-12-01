@@ -1,0 +1,176 @@
+{
+  "base_main": "be89d8061dbf6c3265298f14d59314466a504e77",
+  "base_tree": "6254eaccdd9cf2ef0d286c237529caf4cc9ec1bd",
+  "claim_boundary": "Exact local packages and synthetic six-owner composition checks. No physical measurement, authenticated independence, actual cross-account transfer, model benefit, native installation, authority change or protected experiment replay.",
+  "local_observations": {
+    "exact_package_closure": true,
+    "integration_log_sha256": "511cd073df582313ab163d7131aad7910bed5cd8238c2f5b6942b73eab4c7284",
+    "integration_test_methods": 12,
+    "integration_test_sha256": "a6cb3cfa71de509bc7da0a5234e1733764af391f35fa7b83d350772856397dc4",
+    "one_owner_exhaustive_outcome_cases": 64,
+    "six_owner_log_sha256": "caea8047c9ccee63c9325f6ec3bf1b517d68359a05485a7563e395cca9afb284",
+    "six_owner_test_methods": 239,
+    "total_test_methods": 251
+  },
+  "observed_remote": {
+    "W02C.1": {
+      "main_ci": 46564338983,
+      "main_ci_conclusion": "success",
+      "main_ci_event": "push",
+      "merge": "ea3c6ce4ee580296ec1f9ff9b694c646bc8e0d8a",
+      "pr": 7
+    },
+    "W02C.2": {
+      "main_ci": 46565053494,
+      "main_ci_conclusion": "success",
+      "main_ci_event": "push",
+      "merge": "46c46b470f24a8eea277c4f576e62c32660a9516",
+      "pr": 8
+    },
+    "W02C.3": {
+      "main_ci": 46565813519,
+      "main_ci_conclusion": "success",
+      "main_ci_event": "push",
+      "merge": "e4e11e5001ee89a5b8fad96a9602e330b6cfe976",
+      "pr": 9
+    },
+    "W02C.4": {
+      "main_ci": 46566587262,
+      "main_ci_conclusion": "success",
+      "main_ci_event": "push",
+      "merge": "f724cc9a17ecf7391a178baa20e519835fb55d95",
+      "pr": 10
+    },
+    "W02C.5": {
+      "main_ci": 46567394893,
+      "main_ci_conclusion": "success",
+      "main_ci_event": "push",
+      "merge": "be89d8061dbf6c3265298f14d59314466a504e77",
+      "pr": 11
+    }
+  },
+  "owners": [
+    {
+      "files": 9,
+      "historical_trees": 4,
+      "name": "source-coverage-cartographer",
+      "package_sha256": "ec192a70103e8bdd62f0db22177a8a434e05d8cbc6bc43746c92f968d7fc5e7f",
+      "provenance_sha256": "98154ca9bd6798b4ce809d1f57fb96a9b224f89458f2a05a94a30a2456e50356",
+      "selected_file_map": {
+        "SKILL.md": "1e8cbbcfa2aa26e33c38fe829f382db2eb1bcd4118b4ec599682cda31e2fecfa",
+        "agents/openai.yaml": "c7c85ec0f9bced3d0f421baab3244a0964b91db516fa5eb4fa3d9061a8bf7a1a",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/coverage-snapshot.json": "e9044c29e3f950b66b8cfd4651b98a639ba9802d1e1bc4953bb99ff38f40d42a",
+        "references/revision-bound-coverage.md": "7068ddac34c652edca5ee090ba7ada1ebba3d4007c9504d351fc637c9f967f41",
+        "references/trigger-cases.md": "02bad00e3d0dc37fd6b108daaa7da8e96e3161c8fe4d260a9e8c977081ae3e1f",
+        "scripts/coverage_projection.py": "0641fcd7919029ac8b50ec066df51b939b2cd3799c8ec5e28b94210b905fb4e9",
+        "tests/test_coverage.py": "416aec31fe1965d30be5131b886a36791cdc74a3d33ffd3b7be5cbf7e865bdd7",
+        "tests/test_text_ranges.py": "3a0199362de78f359ac6915affe429fb05eec06ae1e79dca3837cd55aee26221"
+      },
+      "tests_passed": 49,
+      "version": "1.1"
+    },
+    {
+      "files": 8,
+      "historical_trees": 5,
+      "name": "evidence-claim-lineage",
+      "package_sha256": "7080219c12e1a8abd3cb22e317a98c5f36239407b8d9a111db102c661f63d004",
+      "provenance_sha256": "427775cea657b7bd5c09b16c8a22e724d2a17471c4d0e82ee59f3cf67962082b",
+      "selected_file_map": {
+        "SKILL.md": "e5a26886dd3a04c05b1e1c4d4093b042ec2de84e1070f90c6f4ff50100067e0f",
+        "agents/openai.yaml": "4bfdeb61eb0bf4cb0871b9414749f062a18d9ca6b753d56e24e99571d2944bc9",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/lineage-case.json": "329b1cbfc0b8d94d4387d49c1f6182a5b280e8415040d84097c57cfaa7b4926d",
+        "references/dependency-lineage.md": "2a85a0f012b23f43eddc316e8619724b53a21dbc82e065e73a79eae4b4e48821",
+        "references/trigger-cases.md": "78124e2a8315ab7d6d4378a12e9a6a612e36cba1225f641b87cc9cdeff95e40f",
+        "scripts/lineage.py": "0de8ab0ffe5ed9c2901ebcc189043ca785e9c358a0e297ba59827619a0dc2e17",
+        "tests/test_lineage.py": "175ceb844b9fbbdc6fe1efbc307ce186bb98a49f49f366d0990e7182457036cd"
+      },
+      "tests_passed": 33,
+      "version": "1.2"
+    },
+    {
+      "files": 9,
+      "historical_trees": 2,
+      "name": "temporal-attribution-auditor",
+      "package_sha256": "6393c722bcac93b22448248406f1ddf796bf97f7051a760dfd0888e1149a1708",
+      "provenance_sha256": "7ee2e8dba9d60d921c288262342486c2e7b536e8de82569b24967fe08a6da7c1",
+      "selected_file_map": {
+        "SKILL.md": "13b34808e2080f5ec7290470e7d7208fda84fde0467008fc2202f64cc3fa3972",
+        "agents/openai.yaml": "7bbd1b9b3491ef980d96e4ed7f6d1f8ab27a00dfcc832c8199810aa4667132b1",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/temporal-case.json": "fd377dda7eb637665669ad3ef48cc2383c87a4496ecf633b90a1f80057f0c203",
+        "references/attribution-timeline.md": "99514861674bb37fff7bdbdd0796d4f7da1ea1a2bf6c043eb1cd4016dc4bac50",
+        "references/joint-temporal-feasibility.md": "10befee9590981ffdff1bc720ce90b2f7174f79083b38b7eedc03a39a6bb0a84",
+        "scripts/temporal_projection.py": "03743746c83d432c68fada98298d17c6c8b047dae200899356b0af49c1829933",
+        "tests/test_relational_oracle.py": "af387a116693f66611637400cf4cff28a0533a53d3f710b404519d322cf67ef7",
+        "tests/test_temporal.py": "0e3917386b6eb95609a01efd991d6f502d8e2682ea40036d56403b90e15e0117"
+      },
+      "tests_passed": 39,
+      "version": "1.1"
+    },
+    {
+      "files": 9,
+      "historical_trees": 2,
+      "name": "operational-state-reconciler",
+      "package_sha256": "31c825dc823016c4337c79ad8319c0b60cf94c7cb13c3623e1f3d1c2c8520890",
+      "provenance_sha256": "ac35f2a10cf8ee7b6e578f3f9ef70dd0451b150b65bc045ac33b9d4ce10454d2",
+      "selected_file_map": {
+        "SKILL.md": "771a9a92d267e5730315f030aa3c8dd3ca259cfaea0cf72f58a1e0a2239bbbaa",
+        "agents/openai.yaml": "d555ab4bc44a32afad72fe30922a86a616d103499aa2f7796b776dbf75984c5b",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/state-case.json": "1f9580342394d58cbb1bbb4a09dbae2a292b6b995bbac54a38834d013d3b6619",
+        "references/revision-bound-state-projection.md": "a49b452d3875bae3617f7ad1eeb7c93e63a806e5a103ab70c37083a47124e490",
+        "references/routing-cases.md": "dea7d19b94558e7c80eccce0a2b0633880dc7ca810775c0770bb3ebb391cef88",
+        "references/state-ledger-example.md": "4bf7eeccf357543b222a4967929a5a0301b388f2b5652f96f0072764dc7c67be",
+        "scripts/state_projection.py": "8aee5feb35b2c748310ed8be0c63b985c0450b955b9ff86b7d915c9866ef13ea",
+        "tests/test_projection.py": "4a793612f2af9186e9c2fe9683554a9827c460d8816592459a6f5d351f963484"
+      },
+      "tests_passed": 45,
+      "version": "1.1"
+    },
+    {
+      "files": 10,
+      "historical_trees": 3,
+      "name": "cross-account-evidence-transfer",
+      "package_sha256": "91d78b9ed66c1eafcfeeac30d2aa165406cb4ffb1bc010c301dd821d112b1e67",
+      "provenance_sha256": "a784f8138390b6a6c1bfa09fecc2c5dc244d3e27a69cee07fff7f02304e89078",
+      "selected_file_map": {
+        "SKILL.md": "d0f614a8caf67317df8681004cd2c6f8ff08a4b2bd568a537ee48ad5398750c4",
+        "agents/openai.yaml": "e092d1d5b871f848f596e45654cf83003902538188649e10304a35cb0566e7d5",
+        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "examples/receiver-closure.json": "ed1831cd0fa8dcfd7364a16bcadb91b7de52d3471557f4cffc334a67fe24f961",
+        "references/receiver-admission.md": "f83745a1b5548803d44de18bfa602ddfd388ac215ec965f49e29e2d761d1c0ca",
+        "references/receiver-bound-closure.md": "a905284d87f7b6cdd110864e2a1fc5ad735cea81537f6b607dc1901b70077af7",
+        "references/routing-cases.md": "189af136e6db02fa485a08be33f85db484a79a9eea118f9ae5620feb7f4ae08a",
+        "references/transfer-contract.md": "d33c391de689c2b7ea189300ff319e53b4a1e028a7dfd3f62dca6e25b9e56c6b",
+        "scripts/transfer_projection.py": "ec8f91ea4152a5e86e4f16fb0b7e3401a8f89efc1aa51406af2633bb683f5c00",
+        "tests/test_transfer.py": "8b5bed4d7318cb18b5036aad88070454bbf1270d8ac2a89bd213589e04f877f0"
+      },
+      "tests_passed": 47,
+      "version": "1.1"
+    },
+    {
+      "files": 9,
+      "historical_trees": 2,
+      "name": "shared-assumption-challenger",
+      "package_sha256": "9bf9b6db1b77432f1520a25da411fb588fda60fff9cb99fa3e10aa1eb6112a7f",
+      "provenance_sha256": "b28c68779f3be5d674b3f2351ff4577340a21c14892cc82a048f0033c90bba0a",
+      "selected_file_map": {
+        "SKILL.md": "a2fc03cd39c46eab5cec21e832f244a724b361a4fc96f239d70c310353f35c05",
+        "agents/openai.yaml": "64d83b5650e1a4dd9d4a655f5653efaad2fbd4a1f5c723028a1d7f5bc2ec8ae9",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/calibration-worlds.json": "794e71b7664e114f3ed5587f0d0090f06011ffd6e3468f2d7fdd8e98b6564a60",
+        "references/finite-challenger.md": "e2ccc53ceba00e1072c9d51545c0e39d71cdc55fbe6caf91455e41bd4508e246",
+        "references/premise-map.md": "a7c94bdb379f0163cc52b0a4f5c6fbe1edfac932679cc104cd9a680ef8796084",
+        "references/routing-cases.md": "8ddf388cd6e80dcde9385c787205c7c7fbad4ae1c7315e4b8ec35db3a1ee109e",
+        "scripts/challenger.py": "361c115c07e8324e09eaaf60642366afd281123370f01c21af6e97967eb0cab0",
+        "tests/test_challenger.py": "24e44d00d132e29aad26d12579a0bdf691605542c7fa2f4274350b90e14e06ea"
+      },
+      "tests_passed": 26,
+      "version": "1.1"
+    }
+  ],
+  "phase": "W02C",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING"
+}

@@ -1,0 +1,131 @@
+{
+  "claim_id": "calibration-example",
+  "scope": "finite integer sensor model; x in 3..5 and b in 0..2; y1=y2=x+b",
+  "premise": "zero_bias",
+  "required": [
+    "zero_bias",
+    "law"
+  ],
+  "relaxable": [
+    "zero_bias"
+  ],
+  "observed": {
+    "y1": 5,
+    "y2": 5
+  },
+  "asserted_target": 5,
+  "checks": [
+    {
+      "id": "declared-solver-A",
+      "status": "PLAUSIBLE_SHARED",
+      "source": "hypothetical model A"
+    },
+    {
+      "id": "declared-solver-B",
+      "status": "PLAUSIBLE_SHARED",
+      "source": "hypothetical model B"
+    }
+  ],
+  "worlds": [
+    {
+      "id": "x3-b2",
+      "premises": {
+        "zero_bias": false,
+        "law": true
+      },
+      "observations": {
+        "y1": 5,
+        "y2": 5
+      },
+      "target": 3
+    },
+    {
+      "id": "x4-b1",
+      "premises": {
+        "zero_bias": false,
+        "law": true
+      },
+      "observations": {
+        "y1": 5,
+        "y2": 5
+      },
+      "target": 4
+    },
+    {
+      "id": "x5-b0",
+      "premises": {
+        "zero_bias": true,
+        "law": true
+      },
+      "observations": {
+        "y1": 5,
+        "y2": 5
+      },
+      "target": 5
+    }
+  ],
+  "protocols": [
+    {
+      "id": "repeat",
+      "outcomes": {
+        "x3-b2": [
+          5
+        ],
+        "x4-b1": [
+          5
+        ],
+        "x5-b0": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "zero-test",
+      "outcomes": {
+        "x3-b2": [
+          false
+        ],
+        "x4-b1": [
+          false
+        ],
+        "x5-b0": [
+          true
+        ]
+      }
+    },
+    {
+      "id": "reference",
+      "outcomes": {
+        "x3-b2": [
+          2
+        ],
+        "x4-b1": [
+          1
+        ],
+        "x5-b0": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "noisy-reference",
+      "outcomes": {
+        "x3-b2": [
+          1,
+          2,
+          3
+        ],
+        "x4-b1": [
+          0,
+          1,
+          2
+        ],
+        "x5-b0": [
+          -1,
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}

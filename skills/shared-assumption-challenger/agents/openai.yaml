@@ -1,0 +1,9 @@
+interface:
+  display_name: Shared Assumption Challenger
+  short_description: Challenge hidden shared premises behind agreeing checks.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  allow_implicit_invocation: true
