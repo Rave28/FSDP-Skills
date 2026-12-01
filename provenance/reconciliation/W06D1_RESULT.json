@@ -1,0 +1,196 @@
+{
+  "batch": "W06D1",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "scope_record": "provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json",
+  "baseline_members": 4,
+  "active_members": 3,
+  "excluded_members": [
+    "water-network-sensor-research"
+  ],
+  "active_completed": 3,
+  "base_before_admission": "90f0bde0eba7dbec3c21633c08fb053d863e10c1",
+  "observed_admission": {
+    "pr": 50,
+    "pr_head": "71f19262f7e7b9512c423e4c8570ed5712f12a6e",
+    "pr_ci": 46748766976,
+    "pr_ci_conclusion": "success",
+    "merge": "2fff94dcbead442239e6276096d0ce794f643b23",
+    "reviewed_repository_tree": "42d1e2c0efa7166b02b26864e32f2156e75b4063",
+    "observed_main_tree": "42d1e2c0efa7166b02b26864e32f2156e75b4063",
+    "main_ci": 46748948859,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact three selected owner trees, scoped historical recovery and deterministic local/CI evidence only. No native installation, empirical model uplift, field validation or real deployment authority."
+  },
+  "owners": [
+    {
+      "name": "metrology-and-measurement-design",
+      "stage": "W06D1.1",
+      "version": "1.11-local",
+      "decision": "ENHANCE_CANDIDATE",
+      "selected_git_tree": "08e88f9df3dfceb5f976982d32474562f69e4f0a",
+      "selected_files": 46,
+      "package_sha256": "bb5ac562d980c8b28c59d46ddddf586077be54bf4bdbbbf7bf4e3e93b0bd3aa3",
+      "evidence_ref": "provenance/reconciliation/metrology-and-measurement-design.json",
+      "historical_tree_count": 4,
+      "full_declared_member_maps": 4,
+      "entrypoint_only_maps": 0,
+      "historical_file_occurrences": 125,
+      "origin_records": 5,
+      "origin_containers_verified": 5,
+      "local_test_methods": 107,
+      "admission": {
+        "pr": 50,
+        "pr_head": "71f19262f7e7b9512c423e4c8570ed5712f12a6e",
+        "pr_ci": 46748766976,
+        "pr_ci_conclusion": "success",
+        "merge": "2fff94dcbead442239e6276096d0ce794f643b23",
+        "reviewed_repository_tree": "42d1e2c0efa7166b02b26864e32f2156e75b4063",
+        "observed_main_tree": "42d1e2c0efa7166b02b26864e32f2156e75b4063",
+        "main_ci": 46748948859,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Exact three selected owner trees, scoped historical recovery and deterministic local/CI evidence only. No native installation, empirical model uplift, field validation or real deployment authority."
+      }
+    },
+    {
+      "name": "signal-inverse-operator-design",
+      "stage": "W06D1.2",
+      "version": "1.1-local",
+      "decision": "ENHANCE_CANDIDATE",
+      "selected_git_tree": "66652fde569d51d332ea80b97d6c2c1e0baa837f",
+      "selected_files": 14,
+      "package_sha256": "7b27934ad5869a25aa2b12a430baaf85e85a1bab3622433360f2e6d6f6e99f04",
+      "evidence_ref": "provenance/reconciliation/signal-inverse-operator-design.json",
+      "historical_tree_count": 1,
+      "full_declared_member_maps": 1,
+      "entrypoint_only_maps": 0,
+      "historical_file_occurrences": 9,
+      "origin_records": 1,
+      "origin_containers_verified": 1,
+      "local_test_methods": 24,
+      "admission": {
+        "pr": 50,
+        "pr_head": "71f19262f7e7b9512c423e4c8570ed5712f12a6e",
+        "pr_ci": 46748766976,
+        "pr_ci_conclusion": "success",
+        "merge": "2fff94dcbead442239e6276096d0ce794f643b23",
+        "reviewed_repository_tree": "42d1e2c0efa7166b02b26864e32f2156e75b4063",
+        "observed_main_tree": "42d1e2c0efa7166b02b26864e32f2156e75b4063",
+        "main_ci": 46748948859,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Exact three selected owner trees, scoped historical recovery and deterministic local/CI evidence only. No native installation, empirical model uplift, field validation or real deployment authority."
+      }
+    },
+    {
+      "name": "simulation-to-field-admission",
+      "stage": "W06D1.4",
+      "version": "1.1-local",
+      "decision": "ENHANCE_CANDIDATE",
+      "selected_git_tree": "74d161c83208c52e6fc63c6fd82f646c8720875e",
+      "selected_files": 10,
+      "package_sha256": "cf7ffc3997108b865dda79bdbdee8fe4df04c1f52e1582fff4281dcde8785717",
+      "evidence_ref": "provenance/reconciliation/simulation-to-field-admission.json",
+      "historical_tree_count": 3,
+      "full_declared_member_maps": 2,
+      "entrypoint_only_maps": 1,
+      "historical_file_occurrences": 12,
+      "origin_records": 7,
+      "origin_containers_verified": 3,
+      "local_test_methods": 6,
+      "admission": {
+        "pr": 50,
+        "pr_head": "71f19262f7e7b9512c423e4c8570ed5712f12a6e",
+        "pr_ci": 46748766976,
+        "pr_ci_conclusion": "success",
+        "merge": "2fff94dcbead442239e6276096d0ce794f643b23",
+        "reviewed_repository_tree": "42d1e2c0efa7166b02b26864e32f2156e75b4063",
+        "observed_main_tree": "42d1e2c0efa7166b02b26864e32f2156e75b4063",
+        "main_ci": 46748948859,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "scope": "Exact three selected owner trees, scoped historical recovery and deterministic local/CI evidence only. No native installation, empirical model uplift, field validation or real deployment authority."
+      }
+    }
+  ],
+  "source_evidence": {
+    "evidence_ref": "provenance/reconciliation/W06D1_HISTORICAL_EVIDENCE.json",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "entrypoint_only_maps": 1,
+    "file_occurrences": 146,
+    "full_maps": 7,
+    "maps": 8,
+    "original_containers_matched": 9,
+    "origins": 13,
+    "selected_files": 70
+  },
+  "local_evidence": {
+    "evidence_ref": "provenance/reconciliation/W06D1_LOCAL_EVIDENCE.json",
+    "baseline_methods": 110,
+    "new_owner_methods": 27,
+    "cross_owner_methods": 8,
+    "distinct_local_methods": 145,
+    "analytic_scalar_cases_in_one_cross_owner_method": 48,
+    "exact_validated_packages": 3,
+    "synthetic_example": {
+      "comparison": ">",
+      "field_status": "SIMULATION_ONLY",
+      "readings_mm": [
+        "10",
+        "11.5"
+      ],
+      "row_local_decision": "UNRESOLVED_THRESHOLD",
+      "row_local_outer_interval_mm": [
+        "-0.7",
+        "3.7"
+      ],
+      "shared_decision": "SUPPORTED_CONDITIONAL",
+      "shared_interval_mm": [
+        "1.3",
+        "1.7"
+      ],
+      "threshold_mm": "1.2"
+    },
+    "scope": "Previous executed deterministic checks and observed exact-tree CI; no local rerun of unchanged owner code."
+  },
+  "limits": [
+    "Full original backup and seed containers unavailable; their per-owner entrypoint pins match exact recovered indexed entrypoints and earlier observed source.",
+    "Four historical parent archive identities not recovered; exact indexed member bytes verified, including one entrypoint-only map.",
+    "No historical code executed, no field or model validation, no installation claim.",
+    "Historical source record supersedes only prior access hold. Seven full declared-member maps plus one entrypoint-only map; no claim of complete parent archive coverage.",
+    "Current mount differed by metrology display icon only. No native installation, empirical uplift or field performance established.",
+    "Receipt-only closure preserves all Skill, catalog, scope, schedule and workflow bytes."
+  ],
+  "workfront_after_closure": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 89,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "EXCLUDED_OWNER_SCOPE": 48,
+    "REVIEW_PENDING": 102,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  },
+  "effective_scope": {
+    "names": 207,
+    "excluded": 48,
+    "batches": 48,
+    "excluded_batches": 9,
+    "closed_active_batches": 18,
+    "closed_active_names": 89
+  },
+  "next": {
+    "batch": "W06C1",
+    "rank": 19,
+    "first_owner": "causal-effect-identification",
+    "action": "W06C1_01_CAUSAL_EFFECT_IDENTIFICATION_CUMULATIVE_RECONCILIATION",
+    "members": [
+      "causal-effect-identification",
+      "causal-structure-discovery",
+      "statistical-design-and-randomization",
+      "scientific-evidence-synthesis"
+    ],
+    "scope": "Causal identification, causal graph equivalence, restricted randomization and nonpoolable evidence synthesis. Preserve exact assignment/evidence boundaries, protected experiments and excluded owners. Not started."
+  }
+}
