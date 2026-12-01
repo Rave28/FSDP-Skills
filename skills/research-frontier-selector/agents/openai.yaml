@@ -1,0 +1,12 @@
+interface:
+  display_name: Research Frontier Selector
+  short_description: Choose consequential next scientific questions across branches
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

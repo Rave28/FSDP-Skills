@@ -1,0 +1,13 @@
+interface:
+  display_name: Certified Generative Observer
+  short_description: Generate reusable scientific concepts with original-system proof
+    bridges
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

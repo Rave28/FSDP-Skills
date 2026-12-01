@@ -246,6 +246,51 @@
     },
     {
       "files": {
+        "SKILL.md": "adf6733a73d165db5a0eca063db3a81b5ae6bca74c02f174ca3aaac6b181d072",
+        "agents/openai.yaml": "584fedf33782cfac50a6fc3f383462d4c054fcc48bdd1b9217d885be23372b0c",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/failed-induction.json": "308a67ee13ace49c985015234a4ac4d3202711bb6334e02f9c02ed55b6a94ec5",
+        "examples/interaction-chain.json": "5dff85de8d73ef3941d965114b78fdb876098c7157bb783c21e5bbcc2103799d",
+        "examples/interaction-protected.json": "b2e6813252bc373ba216e6578af94f9e0c5a59c6542b954016a9fc97b0857158",
+        "examples/interaction-tied-cancellation.json": "1129a778105072fdc57803401b453ea1af69c7f53053fd7f48fc31feb7337565",
+        "examples/mixed-thinning.json": "22ea50a77ff87b5758a5869aee26ba953beb1106c005ce6a64cda069d6693ec3",
+        "examples/policy-moments.json": "1a0b3807900d9d8021752cf65df8f93523361c90177e52ad78cce2062fd110f0",
+        "examples/shared-lemma.json": "2f97cb6d9b0846ba35fd073e333b1325cc2260f55952ef30cd04183570365354",
+        "examples/weighted-signed.json": "e0c0066d63d4145ccc89fc3584e80e5044a93631928925d914646f49a1856241",
+        "examples/weighted-zero.json": "915983ac823c3c51dc5d289cbb8eae26fe8808b96ce4bc37584016a33f8e973d",
+        "references/certificate-contract.md": "6c32565ca5384d6c7b82b5517ba000bb54f8a9ff5307f99c8365aa0f73184bb3",
+        "references/conditional-normalization-generators.md": "4f9c14c7380bc237c253c471adcc470fd7caa2ea207e557b54661e91d9058833",
+        "references/graph-bridge.md": "1dda4c47e7bf8e3ab54e1bf8e6320367d7049ff88ef94b44cab6ded8925301e8",
+        "references/induction-closure.md": "03fb84050ffd6b3c6b4ab78d98f8b7045ae85b2b7527b354f13a2e6af576952e",
+        "references/interaction-order.md": "6e491d866cfeecab989b78233a4bce6a02c55d33bb2ecea777f4fae14de7bb8c",
+        "references/mixed-factorial-stopping.md": "863e44a1d9cffd8d648cf8f67e963fc31885deb5a90873954bcf132ebea154c4",
+        "references/output-pattern.md": "d0ef7b37c27d700d8447f6f6f281fdc0ced3531ae9678a6fe044ddc51f669128",
+        "references/policy-moment-generator.md": "be2b38dffd6af5836c4cfa9156e1bfc852171bd2e2e258a7f93843ca5855deea",
+        "references/proof-guided-theory.md": "11069a51b9eb61208d584a36af9c45ddb4ddf9cfc6894fb533445d7867e273a8",
+        "references/routing-cases.md": "c604763fe4b0fdb3359fa15f762b5760e56ada42cf5160d15a39bd97ac445403",
+        "references/theory-sources.md": "97ef1b4ebef02bd2b8332c541bb73924e1ca1bc948515523113f46f8aed36700",
+        "references/theory-tool.md": "b9ba9f4582a12dd197a1b07cc3af6b2b2167eda4ed3f4afc3e23aeaf3fd189b8",
+        "references/transfer-and-failure.md": "1b79d8ee1a51fff61ee23f3c286fb8cbfe79feeb3202599b226be9284b94d2e9",
+        "references/weighted-path-generator.md": "b4a82022872f64e20126d7dcb0b0af7134f17410d350391fc4f3fee9930caeda",
+        "scripts/interaction_order.py": "858ac347ab835b964a19b608aa6e19ecd747148ffbd03afcb62f59890b9e43d8",
+        "scripts/mixed_thinning.py": "34b8cf6c5fa005d3046282745312f021310416c539ebae7ec42866dd8bb9360f",
+        "scripts/policy_moments.py": "4f8b54b091f4e66e15ea9ae51160c9381bdc5192a13a6089de47415907ae8fba",
+        "scripts/theory_explore.py": "806413facf2f9f121437801279beeba5f472d30799839a8d309d13a3f4d866fe",
+        "scripts/weighted_path.py": "58c87aa8a87676589ba1cfee80ec6fecaa1da342c3bd5b91b28f6af121b6c68a",
+        "tests/test_interaction.py": "47cb1b3cb7ba214983e3c4b1e6c0679c73017e7c8ce0c63f94acba092278eaa9",
+        "tests/test_mixed_thinning.py": "447004fc6ef6521e04dece33070d75cfbee031f3301d3f4e3f587ba3dafe1329",
+        "tests/test_policy_moments.py": "691ec348a67e62219176d28e9f4392914fc0f5fce303af6cb8a42ffd1f9cd0ca",
+        "tests/test_weighted_path.py": "f332b76ead5cdfa65b491a998bbbe0fbdd84ff4107224c9fb445d9be101d48ff"
+      },
+      "last_change_note": "Restore cumulative v1.5 conditional-normalization reference; add optional weighted-path policy invariant theorem, helper, two examples and tests. Preserve every prior resource and operation; history-dependent signed/zero-weight scope.",
+      "name": "certified-generative-observer",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/certified-generative-observer.json",
+      "status": "ADMITTED",
+      "version": "1.6"
+    },
+    {
+      "files": {
         "SKILL.md": "43a3411183f313a785199b405c183168a784574ec7df16b148f4ee3479b92d3f",
         "agents/openai.yaml": "bcb567daa7fbe07bba85d1e901a0a4e93bae38054f951b60390c705f32f5a0e7",
         "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
@@ -513,6 +558,21 @@
       "name": "curriculum-and-training-design",
       "native_installation": "NOT_VERIFIED",
       "source": "provenance/reconciliation/curriculum-and-training-design.json",
+      "status": "ADMITTED",
+      "version": "1.3"
+    },
+    {
+      "files": {
+        "SKILL.md": "5a4162a0fc4ba21c87592b888b231ce06910abfaf51698cc542d209c430a100c",
+        "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
+        "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "references/discovery-moves.md": "0602bd7dab6b2a37c726ffdf742caee2ce9a4cf78006ae36c1b89f8a26e1a0f6",
+        "references/latent-opportunity-mining-w4b.md": "836f968feae2d3780d030d98c0eaa15070a4242eaa76c92575b250993208af3e"
+      },
+      "last_change_note": "Restore exact cumulative v1.3 result-to-use handoff over mounted v1.2 and backup v1.1; preserve all resources and relation-directed discovery.",
+      "name": "discover-project-ideas",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/discover-project-ideas.json",
       "status": "ADMITTED",
       "version": "1.3"
     },
@@ -789,6 +849,29 @@
     },
     {
       "files": {
+        "SKILL.md": "013ddc9a635e0c5daeba92ef603f3d25701fe05eb5c664544b45c19b36c933e3",
+        "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
+        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "examples/continuous-readiness.json": "827c3ec68af0e726b7fb4609757fc3fecf2b6c6980df9c1f00fecb8f632259c5",
+        "examples/expensive-start.json": "6177631e828549d317ae5341108506417ace19f69c51ff464907eef7ff939210",
+        "examples/limited-peak.json": "546859c21dc812e4f3eaa2684693216ae22c4e8909be28a0b1051c9e7b2dcc19",
+        "examples/sampled-readiness.json": "cc8b200866334899bbc13bce29963b15a6a5f73d139e2c8b8991460b1dd6f990",
+        "references/functional-design-sources.md": "bbc0a5546787c1c1afcddc4e32c4fa7d0f32641583aa1fd1ae5e9e33da02e91d",
+        "references/functional-separation.md": "e6c365c85a292536d351906e8ef5ce51fa71d062918e3b7013dd8701d1acb12c",
+        "references/gap-lenses.md": "ab7f5af592391486e80b1d5cf9f409eb15e42db7d10a6236e0eea97720777574",
+        "references/inventive-operators.md": "4e62c46c436b1ca5136a19917ecde683b67adc5436c51c7faef8d2ea2d66516e",
+        "references/morphological-composition.md": "c861c336cd50add1f2be413836951ae46d8275199fa9ed0025144d7694f4dbf8",
+        "scripts/functional_split.py": "f8ab6501043512f1774d8b9f5aa8f12be940e6bb957e14f50b795b4c27c62b33"
+      },
+      "last_change_note": "Retain v3.5 mount/backup; append recovered historical scheduling missing-evidence contrast to gap-lenses and advance heading. Preserve temporal separation, structural design, real failure domains and selective guarantees.",
+      "name": "gap-to-innovation",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/gap-to-innovation.json",
+      "status": "ADMITTED",
+      "version": "3.6"
+    },
+    {
+      "files": {
         "SKILL.md": "dac2babfb862b5144acaf93ec048d8df7d86a241f0b10c3aed4bfe1ee2202dde",
         "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -841,6 +924,29 @@
       "source": "provenance/reconciliation/human-writing-craft.json",
       "status": "ADMITTED",
       "version": "1.3"
+    },
+    {
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "d4c9a97e18573314fa9e4da060848996f5be89cd6ad22c9f534f2a21bc648495",
+        "agents/openai.yaml": "32fc6258e746827d8ba4cbbefa01279bc4b7dc5481e80e2d45bc0a12150393a9",
+        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "examples.md": "563204bfbf2f80a444151695205af4cb759e722b3d1e5460e08f278a69c89ba1",
+        "frameworks.md": "161ebc18fdf2d996bc62a87a2d747cf1bf53548354f8925de25c732c27f00309",
+        "references/constructive-refinement-w4d.md": "6cbb47bce5c955052e367c9e609fd1646a410444aa54288014c66666297c2f11",
+        "references/mechanism-refinement.md": "17f17bdccceb4615c1a76a7dce64445ef5dd913d433b91526a81a777c0aceb62",
+        "references/order-sensitive-refinement.md": "522ae3cf9f47b45490aa756b9ec8265e028c44bd2eb63014005d573b32d51b2b",
+        "references/product-dialogue.md": "c556495ff71b3a34eb6f60b236b01d88d82644323e6e4ada2b0e35ec91c515fb",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "refinement-criteria.md": "1ca2973a4d01b5cb37ab7ddb2eff77fa4e792634a33d0ce44961c068fc88d51a",
+        "scripts/idea-refine.sh": "f02a52408a4218047c032d221483abfbb48d11f090bb4915965c7419bf2e0e47"
+      },
+      "last_change_note": "Exact mount/backup/cumulative match. Preserve product workflow as optional, mechanism-level refinement, coordinated coverage, compensating changes, order-sensitive refinement and semantic interface.",
+      "name": "idea-refine",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/idea-refine.json",
+      "status": "ADMITTED",
+      "version": "2.2"
     },
     {
       "files": {
@@ -1009,6 +1115,20 @@
       "name": "representation-escape",
       "native_installation": "NOT_VERIFIED",
       "source": "provenance/reconciliation/representation-escape.json",
+      "status": "ADMITTED",
+      "version": "1.1"
+    },
+    {
+      "files": {
+        "SKILL.md": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
+        "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/frontier-contrasts.md": "f7ae8ed079e5cf782e487e066a760b0f1355047f9139d587f29f1ce2879bc196"
+      },
+      "last_change_note": "Exact mount/backup/cumulative match. Retain answer-conditioned downstream consequence comparison, complementary branches and distinction between validity, novelty, scientific and practical value.",
+      "name": "research-frontier-selector",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/research-frontier-selector.json",
       "status": "ADMITTED",
       "version": "1.1"
     },
