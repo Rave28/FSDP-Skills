@@ -29,3 +29,8 @@
 
 - Admit Environment Capability Engineer 1.6 with all historical resource paths and attempt-bound route evidence. Keep the prior contract compatible; 60 local synthetic contract tests passed on the exact package tree. Native adoption and actual model effect remain unverified.
 - Reconcile W02A's previously pending status against observed PR 3 merge and successful main push CI 46557104087. Preserve all previously admitted owner files.
+
+## Reconciliation W02B.2 (2026-12-01)
+
+- Admit Tool Action Preflight 1.2: retain action binding and refresh attempt-specific native observations without treating previous approval or uncertain side effects as fresh permission. 30 local contract tests passed; native adoption and model efficacy remain unverified.
+- Close W02B.1 ledger against observed merge PR 4 and main push CI 46561769208.
