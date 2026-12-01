@@ -402,6 +402,29 @@
     },
     {
       "files": {
+        "SKILL.md": "44dfe45d32a5faa9f4bbdedd830bda60748ca69386b78dc1330a5426b2faf666",
+        "agents/openai.yaml": "5cb776afa136bf531d35dd53e86451bb72806020035198c42990f98cb72bb896",
+        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
+        "references/capability-conditioned-reentry.md": "d5306a73be7f69b3f8e793238ca36e20ff083a78b556fc74dc3dcf388b171a71",
+        "references/consumer-bound-composition.md": "a1a57d3f01d156a7de9be31974227e248aea7a8fef3d608e8e0f52b51bc34b63",
+        "references/historical-guard.md": "86045ca0efc7313f59e21a157d2ea7329bf4399dc3344d1313f2df0e2ad53f35",
+        "references/research-state-and-handoff-v12.md": "10d6858a40bb431aa7744325de4fa9edf74193a77df6dadd4389063bae18f071",
+        "references/research-transitions.md": "2c62aad685f5c959adef848ecf4f03b84d3592f5078e31fadf594d033bcd5a96",
+        "references/router-regressions.md": "93a75199415471b4a13ba98bb5826aff007d966847186e88bd64729083af7126",
+        "references/routing-and-continuation-w4a.md": "d5b123efe7669922fa22add4d26788f783d05e329ff04ccb3e76db9f23449687",
+        "references/routing-cases.md": "b034494d7f2a8dc2f93f06a6282b1b645d3a83de8bee7def31d53c8d5b13581b",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
+      },
+      "last_change_note": "Reconcile 13 indexed historical trees with all 12 paths retained; add optional consumer-bound composition and cross-owner exact worked-example verification (8 tests). No mandatory dispatcher or measured cognitive claim.",
+      "name": "fsdp-lab-router",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/fsdp-lab-router.json",
+      "status": "ADMITTED",
+      "version": "3.5"
+    },
+    {
+      "files": {
         "SKILL.md": "dac2babfb862b5144acaf93ec048d8df7d86a241f0b10c3aed4bfe1ee2202dde",
         "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
