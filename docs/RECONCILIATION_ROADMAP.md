@@ -2,6 +2,10 @@
 
 **Purpose:** maximize valid, useful, original, generative and transferable functions across the actual Skill library, not its size, file count or audit count. Preserve the user's installed snapshot, historical positive and negative results, and independently useful later functions. Adopt GitHub as the maintained development source after individual reconciliation, not as evidence of native installation or model efficacy. This is an execution schedule, not permission to execute a protected study or a background automation.
 
+## Owner scope amendment — 2026-12-01
+
+Exclude RaSeen/AEGIS, FET, WTD, 3LM, SERAG and REFLEX project Skills. [Scope register](../provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json). Preserve original inventory 255 and schedule 57 for history; 48 rows and nine W07 batches now excluded, leaving 207 effective names and 48 batches. W03D effective owners are reviewer and source provenance only; W06D1 retains general sensing/metrology but excludes water-network-sensor-research. WTD/SERAG mappings are conservative; preserve all earlier results and admitted bytes without counting excluded work. No further excluded-owner reconciliation, dedicated testing or adoption. Baseline sections below are historical.
+
 ## Observed starting point
 
 - Main: `45e4602943b6a48f030e0d1277573aacae212775`; exact tree `f9ba2f003b196a312da76708ab050fdcadf1b011`.

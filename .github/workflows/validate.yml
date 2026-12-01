@@ -128,11 +128,6 @@ jobs:
         run: python3 -B -m unittest discover -s tests -p 'test_w02f_semantic_composition.py' -v
       - name: W04A.1 source-driven development contract regressions
         run: python3 -B -m unittest discover -s skills/source-driven-development/tests -v
-      - name: W03D scientific reference guard contract regressions
-        run: |
-          python3 -m venv "$RUNNER_TEMP/w03d-reference-venv"
-          printf '%s\n' 'PyMuPDF==1.26.7 --hash=sha256:69dfc78f206a96e5b3ac22741263ebab945fdf51f0dbe7c5757c3511b23d9d72' > "$RUNNER_TEMP/w03d-reference-requirements.txt"
-          "$RUNNER_TEMP/w03d-reference-venv/bin/python" -m pip --disable-pip-version-check install --index-url https://pypi.org/simple --only-binary=:all: --require-hashes --no-deps --no-cache-dir -r "$RUNNER_TEMP/w03d-reference-requirements.txt"
-          "$RUNNER_TEMP/w03d-reference-venv/bin/python" -m pip check
-          "$RUNNER_TEMP/w03d-reference-venv/bin/python" -B -c 'import fitz; assert fitz.VersionBind == "1.26.7"'
-          PYTHONPATH=skills/scientific-reference-guard/scripts "$RUNNER_TEMP/w03d-reference-venv/bin/python" -B -m unittest discover -s skills/scientific-reference-guard/tests -v
+      # Prior guard regression receipts preserved; excluded SERAG has no active dedicated suite.
+      - name: W03D independent scientific advisor ledger regressions
+        run: python3 -B -m unittest discover -s skills/independent-scientific-advisor-reviewer/tests -v

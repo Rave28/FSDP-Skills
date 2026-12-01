@@ -258,3 +258,8 @@
 
 - PR #40 admitted the unchanged five-file Source Provenance candidate at `e2ccf444023ea9a818c80531201f56803aa79d63`, exact reviewed/main tree `fb24e43e0c14c303bf3250f84f31dd8ad94cb043`; PR CI 46701024565 and main CI 46701240519 succeeded. Three historical indexed tree contents exact; original ZIPs and full backup container unverified. Record only that owner's closure.
 - Preserve two historical-source blockers, all catalog and Skill bytes and original schedule in this receipt-only change. 71 scoped reconciled admissions, 166 review-pending, two blocked, 16 special. W03D not complete; W03E not started. No native installation, protected replay or causal efficacy claim.
+
+## RM1 owner scope correction and W03D.1 admission candidate (2026-12-01)
+
+- Exclude 48 project Skill rows: RaSeen/AEGIS 37, FET five, REFLEX three, WTD/3LM/SERAG one each. Effective scope 207 names and 48 batches. Preserve prior guard bytes and evidence, excluded from active count. WTD/SERAG mapping conservative. Retain original schedule and all other owner content.
+- Pinned vault exact; reviewer four indexed trees and 50 occurrences, seven origins and three exact original containers. Restore exact W4c reference, preserve cumulative review and repaired ledger, conditional UI and useful goal-bound next action; v3.2 15 files, six structural tests. Remove excluded guard's dedicated CI step; preserve code, tests, prior receipts and generic synthetic witnesses. Add reviewer test suite. No native installation, protected replay or model uplift claim.
