@@ -248,3 +248,8 @@
 
 - PR #38 admitted v1.1 at `99e6bf90cc73e4d3ec2c54adc839fb4f87ef17b8`, exact tree `699a72717b3e479a1067a7dd2e3293806d06dc00`; PR CI 46652482799 and main CI 46652621477 successful including the isolated pinned guard suite. Close the one scoped current-source row; full backup resource identity remains unverified. The three historical-source blockers remain open, and the batch is not closed.
 - Preserve catalog, schedule, Skill and fixture bytes unchanged in this receipt-only change. 70 scoped reconciled admissions, 166 review-pending, three blocked, 16 special. No W03E execution, native installation, protected replay, actual receiver experiment or model benefit claim.
+
+## W03D indexed source recovery — Source Provenance admission candidate
+
+- Verify receipt CI 46653079918. Recover five of nine indexed historical tree contents via exact hashes from available owner files and earlier reader text. All three Source Provenance tree contents matched, including complete five-file base and pinned backup/seed entry. Original ZIP identities and complete backup container not reverified. See W03D_SOURCE_RECOVERY.json.
+- Select unchanged validated Source Provenance ENHANCE candidate: preserve four resources and revise only entrypoint for historical authority and revision-bound claim invalidation. Recheck exact package/map, no unnecessary local test replay. One row IN_PROGRESS; retain reviewer and 3LM BLOCKED with 1/4 and 1/2 matched trees. No previous owner, schedule, protected study, installation or model-performance change.

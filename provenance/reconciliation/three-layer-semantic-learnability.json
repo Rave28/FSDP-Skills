@@ -8,7 +8,7 @@
     "No protected task/answer/checker or actual historic receiver run used.",
     "Synthetic tests do not certify priority, external publication chronology, real receiver learning or model uplift."
   ],
-  "next": "Recover exact backup/resource tree, seed if applicable, and indexed historical owner maps plus origin records; compare to candidate and resolve material differences.",
+  "next": "Recover identity and bytes of the second indexed 3LM tree; existing cumulative tree recovered exactly. Preserve current four-file candidate and no receiver study replay.",
   "operations": [
     "KEEP exact current four files; no historical run; finite public witness distinguishes law, query, source integrity and receiver observation."
   ],
@@ -66,5 +66,27 @@
     "reviewer_ledger_methods": null,
     "runtime": "Python 3.13.5; PyMuPDF 1.26.7 for guard"
   },
-  "version": "unversioned"
+  "version": "unversioned",
+  "recovery_observation": {
+    "source": "provenance/reconciliation/W03D_SOURCE_RECOVERY.json",
+    "source_git_blob": "73cf1e99b9f70a188cf746abe189a235556f9266",
+    "indexed_tree_count": 2,
+    "recovered_exact_tree_count": 1,
+    "recovered_tree_sha256": [
+      "c33868c862ff948692a156a34cdef45fc0123f5a7223db8b429cdf784f5861cf"
+    ],
+    "original_containing_archives_verified": 0,
+    "selected_git_tree": "ca755df6e6815106ff9d396b995b836b659a0b81",
+    "selected_package_unchanged": true,
+    "actual_mounted_map": {
+      "SKILL.md": "217831d2dfb0462c5b285bcc5901876679b3809b78a2146185f631b0083ef604",
+      "agents/openai.yaml": "c2ca502823436e77b6127514776e64c5c2ae25bf4ac4240d1f859d8c2de031e0",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/most-v0-source-boundary.md": "9cacd84b11bdfb52c7343461415e4b3265bd3510fd2ecfa5092a4cb5984d8d8e"
+    },
+    "method": "Content identity against exact indexed tree digest; compact sorted path/hash serialization reproduced on 14 prior W04A pairs. Original ZIP and complete pinned backup container not reverified.",
+    "remaining": [
+      "second indexed historical tree; locator not in visible index slice"
+    ]
+  }
 }
