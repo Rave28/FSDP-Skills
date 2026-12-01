@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W05E complete within corrected owner scope
+
+W05E rank 16: five in-scope owners reconciled via PR #46 at `09ee88d9085c36accaf4e176043afe329336e133`, exact reviewed/main tree `ffbf285c4824d29412d78378229b887d07e6d2be`; PR CI 46716566706 and main CI 46716749140 successful. Research compiler 1.5 ENHANCE, physical prototyping 1.3-local RESTORE_ENHANCE, craft 1.1 ENHANCE, multi-format 1.1 KEEP, CSV 2.3 ENHANCE. Eleven indexed maps/119 exact read file occurrences (nine complete, two physical partial); 16 origins/ten matching original containers. Current benign sealed-stand fixture preserved independently; two metadata-only historical members remain unrecovered. Full backup/seed containers and research/physical full backup entry hashes unverified; exact mounted seed pins and observed reader source recorded. 85 selected files, five exact validated packages, 156 distinct local deterministic methods (28+66+12+37+8+5). Sharp conditional bounded reference intervals and calibration identity; restored adaptive repair/reinspection; source-bound exclusive exports and explicit unit checks. See `provenance/reconciliation/W05E_RESULT.json`. No field result, physical certification, native installation, actual model trial or protected replay.
+
+Owner scope unchanged: 80 active reconciled, 111 ordinary pending, 16 special, 48 excluded; no blocked/in-progress rows. 16/48 active batches complete. Preserve original 255/57 and effective 207/48, nine excluded whole batches and historical excluded guard entry. No excluded project work.
+
+## Next exact run card — W05B.1 (not started)
+
+`W05B_01_HUMAN_CENTERED_SERVICE_ARCHITECTURE_CUMULATIVE_RECONCILIATION`
+
+Follow W05B rank 17 in member order: human-centered-service-architecture, organizational-learning-and-change, community-mediation-and-dialogue, normative-institutional-reasoning, procedural-case-navigation, commitment-aware-logistics. Compare observed reader/mount and exact pinned source. Restore continuation after interruption, protected legitimate paths, institutional change, consent/capacity, missing-receipt countercases, document validity and shared pre-observation commitments. Maintain scope and no protected replay or excluded project work. Do not start until requested.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W05E admission candidate
 
 W03E receipt closure main `6ee804ae8b01f86f105045f6bbcf943df7a70026`, final CI 46711650939 succeeded. W05E rank 16: reconcile five in-scope owners against exact supplied vault, observed mount and reader. Eleven indexed maps/119 exact read file occurrences (nine complete, two physical partial), 16 origins/ten exact containers. Partial maps omit metadata-only sealed-stand fixture; independently observed current benign fixture retained without historical byte identity claim. Full backup and seed containers unavailable; research/physical full backup entry pins not reproduced; seed entries match mounted versions, reader bodies and physical reader resources exact. Scoped functional admission, not full historical identity. Research compiler 1.5 ENHANCE, physical prototyping 1.3-local RESTORE_ENHANCE, procedural craft 1.1 ENHANCE, multi-format 1.1 KEEP, CSV 2.3 ENHANCE. 85 selected files and five exact validated packages. 156 local deterministic methods: 28 research, 66 physical, 12 craft, 37 multi-format, eight CSV, five shared cross-owner. Sharp independent bounded-reference intervals; calibration/configuration/unit identity; adaptive repair and disturbance-driven reinspection; exclusive source-bound exports; explicit numeric-unit validation. No field verification, model trial, protected replay, excluded-owner activity or installation. See docs/W05E_APPLICATION_CHAIN_NOTES.md and per-owner records.
