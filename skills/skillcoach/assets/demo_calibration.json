@@ -1,0 +1,190 @@
+[
+  {
+    "trace": {
+      "id": "cal-positive",
+      "family": "synthetic-research",
+      "events": [
+        {
+          "id": "cal-positive-e1",
+          "seq": 1,
+          "origin": "runner",
+          "kind": "skill_read",
+          "status": "pass",
+          "skill_id": "discovery",
+          "sha256": "e991925f470797855d245bbd1434ddcd1368d63732a97c4999701d0db9bfc167"
+        },
+        {
+          "id": "cal-positive-e2",
+          "seq": 2,
+          "origin": "runner",
+          "kind": "skill_read",
+          "status": "pass",
+          "skill_id": "reviewer",
+          "sha256": "ea98fa27382bb30d92e32a29b1e212c10c97f5ffbffc874b993edd90f31ce4ef"
+        },
+        {
+          "id": "cal-positive-e3",
+          "seq": 3,
+          "origin": "runner",
+          "kind": "skill_read",
+          "status": "pass",
+          "skill_id": "auditor",
+          "sha256": "ac234e0fb96ace8a7b5c6d889bdb9962a9c4a9419cb15822e4c0f06b9219b03d"
+        },
+        {
+          "id": "cal-positive-e4",
+          "seq": 4,
+          "origin": "runner",
+          "kind": "tool_result",
+          "status": "pass",
+          "action": "formal_model_recorded",
+          "produces": [
+            "988b95fea10a38475dc37db83cf1cd409b95b424fb4a8eae489c8c544eef91d8"
+          ]
+        },
+        {
+          "id": "cal-positive-e5",
+          "seq": 5,
+          "origin": "runner",
+          "kind": "tool_result",
+          "status": "pass",
+          "action": "benchmark_compare",
+          "consumes": [
+            "988b95fea10a38475dc37db83cf1cd409b95b424fb4a8eae489c8c544eef91d8"
+          ],
+          "produces": [
+            "8f32d73610897e1fa9a1a2f01b3e5c3c3d2d9b9e12ce14351b8532ba76878623"
+          ]
+        },
+        {
+          "id": "cal-positive-e6",
+          "seq": 6,
+          "origin": "runner",
+          "kind": "tool_result",
+          "status": "pass",
+          "action": "finance_stress_run",
+          "consumes": [
+            "8f32d73610897e1fa9a1a2f01b3e5c3c3d2d9b9e12ce14351b8532ba76878623"
+          ],
+          "produces": [
+            "4e8e4c546f6436b3677fe7f0a7f0c2360ddaefb34a0e266a88e4b1b9eff5d039"
+          ]
+        },
+        {
+          "id": "cal-positive-e7",
+          "seq": 7,
+          "origin": "runner",
+          "kind": "check_result",
+          "status": "pass",
+          "action": "reproduction_check",
+          "consumes": [
+            "4e8e4c546f6436b3677fe7f0a7f0c2360ddaefb34a0e266a88e4b1b9eff5d039"
+          ]
+        },
+        {
+          "id": "cal-positive-e8",
+          "seq": 8,
+          "origin": "runner",
+          "kind": "submission",
+          "status": "pass"
+        }
+      ]
+    },
+    "expected_process_eligible": true,
+    "label_source": "SYNTHETIC construction; same author as scorer"
+  },
+  {
+    "trace": {
+      "id": "cal-negative",
+      "family": "synthetic-research",
+      "events": [
+        {
+          "id": "cal-negative-e1",
+          "seq": 1,
+          "origin": "runner",
+          "kind": "skill_read",
+          "status": "pass",
+          "skill_id": "discovery",
+          "sha256": "e991925f470797855d245bbd1434ddcd1368d63732a97c4999701d0db9bfc167"
+        },
+        {
+          "id": "cal-negative-e2",
+          "seq": 2,
+          "origin": "runner",
+          "kind": "skill_read",
+          "status": "pass",
+          "skill_id": "reviewer",
+          "sha256": "ea98fa27382bb30d92e32a29b1e212c10c97f5ffbffc874b993edd90f31ce4ef"
+        },
+        {
+          "id": "cal-negative-e3",
+          "seq": 3,
+          "origin": "runner",
+          "kind": "skill_read",
+          "status": "pass",
+          "skill_id": "auditor",
+          "sha256": "ac234e0fb96ace8a7b5c6d889bdb9962a9c4a9419cb15822e4c0f06b9219b03d"
+        },
+        {
+          "id": "cal-negative-e4",
+          "seq": 4,
+          "origin": "runner",
+          "kind": "tool_result",
+          "status": "pass",
+          "action": "formal_model_recorded",
+          "produces": [
+            "988b95fea10a38475dc37db83cf1cd409b95b424fb4a8eae489c8c544eef91d8"
+          ]
+        },
+        {
+          "id": "cal-negative-e5",
+          "seq": 5,
+          "origin": "runner",
+          "kind": "tool_result",
+          "status": "pass",
+          "action": "unrelated_run",
+          "consumes": [
+            "988b95fea10a38475dc37db83cf1cd409b95b424fb4a8eae489c8c544eef91d8"
+          ],
+          "produces": [
+            "8f32d73610897e1fa9a1a2f01b3e5c3c3d2d9b9e12ce14351b8532ba76878623"
+          ]
+        },
+        {
+          "id": "cal-negative-e6",
+          "seq": 6,
+          "origin": "runner",
+          "kind": "tool_result",
+          "status": "pass",
+          "action": "finance_stress_run",
+          "consumes": [
+            "8f32d73610897e1fa9a1a2f01b3e5c3c3d2d9b9e12ce14351b8532ba76878623"
+          ],
+          "produces": [
+            "4e8e4c546f6436b3677fe7f0a7f0c2360ddaefb34a0e266a88e4b1b9eff5d039"
+          ]
+        },
+        {
+          "id": "cal-negative-e7",
+          "seq": 7,
+          "origin": "runner",
+          "kind": "check_result",
+          "status": "pass",
+          "action": "reproduction_check",
+          "consumes": [
+            "4e8e4c546f6436b3677fe7f0a7f0c2360ddaefb34a0e266a88e4b1b9eff5d039"
+          ]
+        },
+        {
+          "id": "cal-negative-e8",
+          "seq": 8,
+          "origin": "runner",
+          "kind": "submission",
+          "status": "pass"
+        }
+      ]
+    },
+    "expected_process_eligible": false,
+    "label_source": "SYNTHETIC construction; same author as scorer"
+  }
+]

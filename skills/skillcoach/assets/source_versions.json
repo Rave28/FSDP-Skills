@@ -1,0 +1,14 @@
+{
+  "discovery": {
+    "sha256": "e991925f470797855d245bbd1434ddcd1368d63732a97c4999701d0db9bfc167",
+    "name": "skill-6adcc022472c8191b70ad9e6d5e97662"
+  },
+  "reviewer": {
+    "sha256": "ea98fa27382bb30d92e32a29b1e212c10c97f5ffbffc874b993edd90f31ce4ef",
+    "name": "skill-6adcc01d8c848191811813b5de8e507f"
+  },
+  "auditor": {
+    "sha256": "ac234e0fb96ace8a7b5c6d889bdb9962a9c4a9419cb15822e4c0f06b9219b03d",
+    "name": "skill-6ae01067ec988191ae61b86f709aa0bc"
+  }
+}

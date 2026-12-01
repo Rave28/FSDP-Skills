@@ -1,0 +1,25 @@
+# Trace, scope and feedback boundaries
+
+## Evidence states
+
+Keep these observations separate: catalog availability; actual successful read and source/version; host selection event (if exposed); performed operation supported by visible events/artifacts; task outcome; causal advantage. An assistant can directly derive the right answer without a Skill read; it can also read a Skill and ignore a critical operation. Neither observation licenses an inferred hidden decision. A workflow heading or confidence statement is not a tool result. Use NOT OBSERVED when the collector lacks the relevant event class, not CONTRADICTED. A complete trusted trace can support a specific omission when the requirement and relevant observation coverage are established.
+
+Example (illustrative, not a run): an authoring request needs a new package and its structural check. A log contains a Skill read and a package checksum but no domain test. That can satisfy a structural-only request; it cannot establish behavioral efficacy. Do not penalize the missing domain test if the owner excluded it. Conversely, a report of 'tests passed' without the relevant observed execution or artifacts cannot earn independent verification credit.
+
+## Bind an assertion to the observed execution path
+
+When process evidence comes from automated checks or trace assertions, inspect the actual assertion and the path that generated its input. A test name, comment, budget, nonempty output, span name or string match can establish at most its tested predicate. Determine whether the relevant event class is observable in that path and whether the assertion distinguishes the required semantic alternatives. A replay of a recorded trace tests the replay/checker contract, not current live activation. A direct component call can establish scoped component behavior but does not establish invocation through its intended orchestrator. A skipped or missing trace is not a passed behavioral test.
+
+Use the exact run, tested path, input/trace revision, actual predicate and outcome when those distinctions affect a criterion. If a test claims the agent must invoke a tool, a check that the agent ran does not discharge that criterion. If a result must express an affirmative decision, a substring such as "approve" is not sufficient: both "approve" and "do not approve" contain it. Use an appropriate structured decision predicate, independently justified semantic check, or qualified qualitative assessment; do not modify a frozen rubric simply to produce a desired score.
+
+For the smallest useful evaluation, distinguish a missing observation from an inadequate assertion over an observed event. Repair the instrumentation only when required evidence is unavailable; repair the assertion when the available trace already distinguishes valid and invalid behavior. Keep source-reported outcomes and actual observed checks separate. Existing sufficient typed checks need no duplicate rubric or instrumentation. No fresh live trial is required for a task that explicitly asks only to audit a recorded trace.
+
+## Scope of the existing scorer
+
+Read data-contract.md when executing a scored replay. The binary scorer has one exact gold set, accepts runner-labelled reads with matching source hashes as selection evidence, checks the latest successful dependency events and first successful submission, and uses the rubric's threshold. It cannot infer actual mental use, authenticate runner labels or distinguish alternative valid sets. Its output cannot certify a hidden action, source authority or every input consumed by a hash-matching handoff. If missing visibility would change a score, use a qualified narrative or unscored result rather than fabricate normalized events. Preserve the original frozen calibration and validation protocol when reproducing it.
+
+## Convert a real finding into a useful correction
+
+Anchor a concrete mismatch to the actual requirement and observed evidence; identify what caused the wrong result or unnecessary procedure. Separate wrong selection, unavailable implementation, stale version, violated mandatory step, legitimate alternative, incomplete visibility, evaluator error, and valid process with a failed outcome. The most useful correction may be to retain a good direct method or remove a redundant instruction, not add another criterion. Only call an unexplored alternative a missed creative opportunity if the input and actual failure support that judgment; otherwise label it a candidate.
+
+When the user explicitly wants a reusable method, retain: trigger; changed operation; consequential result and its evidence; applicability; failure boundary; proposed destination. Keep it optional unless a separate justified policy requires it. Feedback-to-Method Memory owns the general operation passport. A formal rubric change belongs to the separate calibration gate; a change to a Skill belongs to authorized authoring. A reported failure episode may motivate cross-project pattern analysis, but the other episodes and their mechanisms must be recovered. No automatic skill edit, saved memory, outside reviewer, retraining or general improvement claim.

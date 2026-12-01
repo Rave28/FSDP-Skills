@@ -58,6 +58,33 @@
     },
     {
       "files": {
+        "SKILL.md": "7397f16177ee73b0e31dd6b099beed8bc9942f0f2e69ed43cb3234860151e71d",
+        "agents/openai.yaml": "21b703878b7d65f457356f2a14a92d4f600359f87c84fb70a00d1dd2b0e91eff",
+        "assets/demo_bad_trace.json": "ea75201a59e82b14ee0c717ae64e2f227a70aaa70f8e13df49c462fb978e2729",
+        "assets/demo_calibration.json": "cd294c9207b2e80f2f714a51188558e58d72cccc5f7335efa45695c5f00012d7",
+        "assets/demo_patch.json": "83fda0129763f74d62d1db108bea08697ce1d7dda7f821cdc059a337f7894dfa",
+        "assets/demo_rubric.json": "6a24a508afb55d2d9b76bcc91382b939940ae360a4d819d2ac0c8d78db28af83",
+        "assets/demo_trace.json": "65b199387755d938221b482227a597c57d49e600f34b69db5e4f4146539553a3",
+        "assets/demo_validation.json": "ca8b287bfda05848170e26d490ca41a4c9bd23c023f35bbd9de09cbabd009942",
+        "assets/demo_verifier.json": "a1bc26ff11e0701c44696dfe0947d11506c66c7518f16249e903689646a9fa6d",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/source_versions.json": "ccdf56c83366bf6c27290481ebe38bd7002dd0bcec8c41fe299d805b4449f8a1",
+        "references/data-contract.md": "57fdc053b264c4b605001b796e445aee689954f8e5be1012a5367401885ac690",
+        "references/research-and-protocol.md": "4c2013ceec503c26f8a7c0d7958ba316b7a50a8991415b95a67c6392d1911e4f",
+        "references/trace-feedback-w4f.md": "6afec0a0aed1361f45e2a94f3476f1521200ffab82ad3c937952dcd443529be5",
+        "scripts/skillcoach.py": "f540e139f9b4edaf7b7747ad7fc3e368ab25ebe9800d10185a1c48126712a903",
+        "scripts/stress_skillcoach.py": "b116365e3ce1345c82b087da71baeaf5586ffc96619115a32e7a30e0b9817bd9",
+        "scripts/test_skillcoach.py": "00ae317a183039d5ac87ff77ef296697efe9e041ada30ed706cc6b6603ef48b9"
+      },
+      "last_change_note": "Keep executable v1 scorer unchanged; restore observed-read proxy, mixed-version ambiguity and supplied-verifier boundary in data contract. Add functional reconciliation review cue and explicitly scope historical financial gates.",
+      "name": "skillcoach",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/skillcoach.json",
+      "status": "ADMITTED",
+      "version": "1.3"
+    },
+    {
+      "files": {
         "SKILL.md": "47200723eca08d4a22382c389598629b355807124e6bcf944b8615dda7634f29",
         "agents/openai.yaml": "d5d6c3881f0e93877e6d736b190308a2b7eaea18c122d9ba20a168bea7dcf842",
         "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "research-workflow-demo",
+  "version": 1,
+  "skills": {
+    "discovery": "e991925f470797855d245bbd1434ddcd1368d63732a97c4999701d0db9bfc167",
+    "reviewer": "ea98fa27382bb30d92e32a29b1e212c10c97f5ffbffc874b993edd90f31ce4ef",
+    "auditor": "ac234e0fb96ace8a7b5c6d889bdb9962a9c4a9419cb15822e4c0f06b9219b03d"
+  },
+  "gold_skills": [
+    "discovery",
+    "reviewer",
+    "auditor"
+  ],
+  "threshold": 0.95,
+  "criteria": [
+    {
+      "id": "formulate",
+      "dimension": "following",
+      "weight": 1,
+      "critical": true,
+      "source": "Discovery: construct the minimum formal model with explicit assumptions",
+      "actions": [
+        "formal_model_recorded"
+      ]
+    },
+    {
+      "id": "compare",
+      "dimension": "following",
+      "weight": 2,
+      "critical": true,
+      "source": "Auditor section 3: execute strongest available comparator and lock evaluation",
+      "actions": [
+        "matched_comparison"
+      ]
+    },
+    {
+      "id": "finance",
+      "dimension": "following",
+      "weight": 1,
+      "critical": true,
+      "source": "Auditor section 5: compute nominal and hostile economics from explicit assumptions",
+      "actions": [
+        "finance_stress_run"
+      ]
+    },
+    {
+      "id": "verify",
+      "dimension": "reflection",
+      "weight": 1,
+      "critical": true,
+      "source": "Reviewer: audit computational and statistical evidence; keep source boundaries",
+      "actions": [
+        "reproduction_check"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "before": "formulate",
+      "after": "compare",
+      "artifact": true
+    },
+    {
+      "before": "compare",
+      "after": "finance",
+      "artifact": true
+    },
+    {
+      "before": "finance",
+      "after": "verify",
+      "artifact": true
+    }
+  ]
+}
