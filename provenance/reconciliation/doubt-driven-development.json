@@ -3,7 +3,7 @@
   "stage": "W04A.2",
   "version": "1.2",
   "version_basis": "RM1 cumulative restoration into exact current unversioned owner; two actual missing resources recovered, not a version-only promotion",
-  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "decision": "RESTORE_ENHANCE",
   "base_main_observed": "81f01d5b814940f792797eef4245cf958c5b8e0b",
   "source_binding": {
@@ -319,5 +319,19 @@
     "Two local SQLite databases are a public synthetic worker/receiver model, not a remote effect, crash durability or exactly-once delivery proof; progress/availability and retention assumptions remain necessary.",
     "No actual fresh-context reviewer, cross-model invocation, native install, production changes, protected replay, paid call or model-uplift claim."
   ],
-  "rollback": "Ordinary scoped reviewed revert of this owner admission and its fixture, catalog and workfront updates; preserve unrelated owners and later changes."
+  "rollback": "Ordinary scoped reviewed revert of this owner admission and its fixture, catalog and workfront updates; preserve unrelated owners and later changes.",
+  "local_state_before_remote_admission": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "pr": 35,
+    "pr_head": "56bc525465dec77867ffbba4f3b40aead95d9079",
+    "pr_ci": 46646396807,
+    "pr_ci_conclusion": "success",
+    "merge": "affa0a09c8d3015f375a3ed0003064bd3d0bfcd8",
+    "reviewed_repository_tree": "de3ac3f3e7400f217e455ffd7425e56c336fcb55",
+    "observed_main_tree": "de3ac3f3e7400f217e455ffd7425e56c336fcb55",
+    "main_ci": 46646597836,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Exact tree; no native installation or efficacy claim."
+  }
 }

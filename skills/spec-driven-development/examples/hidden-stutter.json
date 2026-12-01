@@ -1,0 +1,97 @@
+{
+  "concrete": {
+    "states": [
+      "i",
+      "p",
+      "q",
+      "f"
+    ],
+    "initial": [
+      "i"
+    ],
+    "edges": [
+      [
+        "i",
+        "p",
+        [
+          "req"
+        ]
+      ],
+      [
+        "p",
+        "q",
+        [
+          "internal"
+        ]
+      ],
+      [
+        "q",
+        "q",
+        [
+          "internal"
+        ]
+      ],
+      [
+        "q",
+        "f",
+        [
+          "ack"
+        ]
+      ]
+    ],
+    "terminal": [
+      "f"
+    ]
+  },
+  "abstract": {
+    "states": [
+      "i",
+      "p",
+      "f"
+    ],
+    "initial": [
+      "i"
+    ],
+    "edges": [
+      [
+        "i",
+        "p",
+        [
+          "req"
+        ]
+      ],
+      [
+        "p",
+        "f",
+        [
+          "ack"
+        ]
+      ]
+    ],
+    "terminal": [
+      "f"
+    ],
+    "intent": {
+      "responses": [
+        {
+          "id": "r",
+          "trigger": [
+            "req"
+          ],
+          "response": [
+            "ack"
+          ]
+        }
+      ]
+    }
+  },
+  "state_map": {
+    "i": "i",
+    "p": "p",
+    "q": "p",
+    "f": "f"
+  },
+  "hidden": [
+    "internal"
+  ]
+}

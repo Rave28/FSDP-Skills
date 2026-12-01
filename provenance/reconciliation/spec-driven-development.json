@@ -1,0 +1,109 @@
+{
+  "base_main_observed": "affa0a09c8d3015f375a3ed0003064bd3d0bfcd8",
+  "base_tree": "de3ac3f3e7400f217e455ffd7425e56c336fcb55",
+  "decision": "KEEP",
+  "historical_sources": [],
+  "limits": [
+    "Repository owner admission is not native installation or actual Skill routing.",
+    "Synthetic finite and local tests do not establish measured model uplift or production deployment.",
+    "Only scoped handoff sources available; external root archives and historical containing archive identities not reverified."
+  ],
+  "operations": [
+    "Keep exact 12-file tree including all three examples and finite verification tools.",
+    "Verify aggregate versus per-key, bounded versus qualitative progress, impossible fairness, vacuity and hidden-stutter obstruction. No new helper or logic changes."
+  ],
+  "origin_records": [],
+  "package_sha256": "49f908a1a7859b23a4f713612abdbaab78ef72e4e76025c8eb8d114a229c92e8",
+  "preservation": {
+    "added_paths": [],
+    "all_observed_historical_paths_retained": true,
+    "reviewed_changed_paths": [],
+    "unchanged_baseline_files": [
+      "LICENSE",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "assets/icon.svg",
+      "examples/aggregate-response.json",
+      "examples/bounded-progress.json",
+      "examples/hidden-stutter.json",
+      "references/finite-trace-contract.md",
+      "references/semantic-verification.md",
+      "references/sources-and-scope.md",
+      "scripts/refinement_map.py",
+      "scripts/temporal_bridge.py"
+    ]
+  },
+  "rollback": "Restore prior entrypoint/resources and the pinned parent/affected catalog/workfront changes via a scoped reviewed revert; do not revert independent owners or newer legitimate state.",
+  "selected_files": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "3fcdcdd63b1b375fa76d7b01d8086eb3b173d96ef9f061ad2b2983b4dc4bfcd5",
+    "agents/openai.yaml": "202707e9189bb7542771b352946d262c5b0bf4a3a7d1682a6f8c877a2ce0da45",
+    "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+    "examples/aggregate-response.json": "1367de765b13f302453e15267573dfae3b1856ae7157f1e308b3ee9b5a9a495c",
+    "examples/bounded-progress.json": "5f363e939f9d125fca25184e6687a2bc924db941e7ba4502f3c23650c90977bf",
+    "examples/hidden-stutter.json": "321529629c67443b45c54ed79f33a338071ef94149a2a5a69d0264f11c5af4f3",
+    "references/finite-trace-contract.md": "b661bd6236ae08e44c05e88deb08b019f380c14d06529516c4337166e7621635",
+    "references/semantic-verification.md": "9c057c3502837c11b835ad6009eeec436b632a1ade810326519cbdc76bc9d394",
+    "references/sources-and-scope.md": "2d285fe7ee2e3d702ad1eb6bee7d70247ed9f661cd582f90479c7622c8d304bb",
+    "scripts/refinement_map.py": "d58d69d2bccf0c3590316019a853b92df8e2ba6f25ac88f0a94b0a66724a6eb5",
+    "scripts/temporal_bridge.py": "597c17b0f423e832eb89f19d86af82f40c21769cb0cf762966c20d778b200ba2"
+  },
+  "selected_git_tree": "6fc2a01a5998e5dc70dfd95e04b384224a390e10",
+  "skill": "spec-driven-development",
+  "source_binding": {
+    "backup_file_map": {
+      "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "SKILL.md": "3fcdcdd63b1b375fa76d7b01d8086eb3b173d96ef9f061ad2b2983b4dc4bfcd5",
+      "agents/openai.yaml": "202707e9189bb7542771b352946d262c5b0bf4a3a7d1682a6f8c877a2ce0da45",
+      "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+      "examples/aggregate-response.json": "1367de765b13f302453e15267573dfae3b1856ae7157f1e308b3ee9b5a9a495c",
+      "examples/bounded-progress.json": "5f363e939f9d125fca25184e6687a2bc924db941e7ba4502f3c23650c90977bf",
+      "examples/hidden-stutter.json": "321529629c67443b45c54ed79f33a338071ef94149a2a5a69d0264f11c5af4f3",
+      "references/finite-trace-contract.md": "b661bd6236ae08e44c05e88deb08b019f380c14d06529516c4337166e7621635",
+      "references/semantic-verification.md": "9c057c3502837c11b835ad6009eeec436b632a1ade810326519cbdc76bc9d394",
+      "references/sources-and-scope.md": "2d285fe7ee2e3d702ad1eb6bee7d70247ed9f661cd582f90479c7622c8d304bb",
+      "scripts/refinement_map.py": "d58d69d2bccf0c3590316019a853b92df8e2ba6f25ac88f0a94b0a66724a6eb5",
+      "scripts/temporal_bridge.py": "597c17b0f423e832eb89f19d86af82f40c21769cb0cf762966c20d778b200ba2"
+    },
+    "backup_prefix": "skills/spec-driven-development/",
+    "cumulative": null,
+    "mount_available": true,
+    "mount_file_map": {
+      "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "SKILL.md": "3fcdcdd63b1b375fa76d7b01d8086eb3b173d96ef9f061ad2b2983b4dc4bfcd5",
+      "agents/openai.yaml": "202707e9189bb7542771b352946d262c5b0bf4a3a7d1682a6f8c877a2ce0da45",
+      "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+      "examples/aggregate-response.json": "1367de765b13f302453e15267573dfae3b1856ae7157f1e308b3ee9b5a9a495c",
+      "examples/bounded-progress.json": "5f363e939f9d125fca25184e6687a2bc924db941e7ba4502f3c23650c90977bf",
+      "examples/hidden-stutter.json": "321529629c67443b45c54ed79f33a338071ef94149a2a5a69d0264f11c5af4f3",
+      "references/finite-trace-contract.md": "b661bd6236ae08e44c05e88deb08b019f380c14d06529516c4337166e7621635",
+      "references/semantic-verification.md": "9c057c3502837c11b835ad6009eeec436b632a1ade810326519cbdc76bc9d394",
+      "references/sources-and-scope.md": "2d285fe7ee2e3d702ad1eb6bee7d70247ed9f661cd582f90479c7622c8d304bb",
+      "scripts/refinement_map.py": "d58d69d2bccf0c3590316019a853b92df8e2ba6f25ac88f0a94b0a66724a6eb5",
+      "scripts/temporal_bridge.py": "597c17b0f423e832eb89f19d86af82f40c21769cb0cf762966c20d778b200ba2"
+    },
+    "native_dispatcher_version": "UNVERIFIED",
+    "reader_body_characters": 13168,
+    "reader_heading_observed": "unversioned",
+    "reader_mount_divergence": false,
+    "seed_archive_status": "Full seed unavailable; exact pinned entry if present; no independent seed admission claimed.",
+    "seed_entry_sha256": ""
+  },
+  "stage": "W04A.4",
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "validation": {
+    "fixture_git_blob": "a9ded68f1771f234f89431d52573ac4461bf74db",
+    "fixture_sha256": "0132460e5ab08a963a52c45f06df620d2ff66c726b6e65f374c3ea1ce3e9e76c",
+    "full_repository_local": "Not available: prior direct Git HTTPS DNS failure; exact-tree PR/main CI required",
+    "historical_trees_checked": 0,
+    "indexed_member_maps": "all matched; historical original-container checks not rerun; available alternate owner package exact map rechecked",
+    "local_tests_in_shared_fixture": 5,
+    "mechanical_nontrigger": "Direct mechanical edit with no behavior or contract change; analytical, not observed native dispatch.",
+    "origin_records": 0,
+    "package_validation": "PASS: Skill Creator validator, exact member digests, local link closure, syntax",
+    "runtime": "3.13.5",
+    "shared_fixture_total_tests": 14
+  },
+  "version": "unversioned",
+  "version_basis": "exact backup/mount and reader content; no invented version"
+}
