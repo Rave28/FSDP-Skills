@@ -305,6 +305,25 @@
     },
     {
       "files": {
+        "SKILL.md": "771a9a92d267e5730315f030aa3c8dd3ca259cfaea0cf72f58a1e0a2239bbbaa",
+        "agents/openai.yaml": "d555ab4bc44a32afad72fe30922a86a616d103499aa2f7796b776dbf75984c5b",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/state-case.json": "1f9580342394d58cbb1bbb4a09dbae2a292b6b995bbac54a38834d013d3b6619",
+        "references/revision-bound-state-projection.md": "a49b452d3875bae3617f7ad1eeb7c93e63a806e5a103ab70c37083a47124e490",
+        "references/routing-cases.md": "dea7d19b94558e7c80eccce0a2b0633880dc7ca810775c0770bb3ebb391cef88",
+        "references/state-ledger-example.md": "4bf7eeccf357543b222a4967929a5a0301b388f2b5652f96f0072764dc7c67be",
+        "scripts/state_projection.py": "8aee5feb35b2c748310ed8be0c63b985c0450b955b9ff86b7d915c9866ef13ea",
+        "tests/test_projection.py": "4a793612f2af9186e9c2fe9683554a9827c460d8816592459a6f5d351f963484"
+      },
+      "last_change_note": "Add revision-bound operational state projection, evidence-kind-specific action predicates and completion/activity discrepancy reporting; 45 local contract tests.",
+      "name": "operational-state-reconciler",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/operational-state-reconciler.json",
+      "status": "ADMITTED",
+      "version": "1.1"
+    },
+    {
+      "files": {
         "SKILL.md": "fef3cc3efcc6b309ca3993623c99d18e5ea34251cf5e1ffd536a8dc7b507b202",
         "agents/openai.yaml": "e04547587f1c259e32b20c0dbc0ec39ecfdb2bdf5733c9c698e6e24409a863ab",
         "assets/example_capabilities.json": "ce78671316d6517d860649ce5d5f91f983a3104405b48652550e8fce22478e2b",
