@@ -427,6 +427,25 @@
     },
     {
       "files": {
+        "SKILL.md": "13b34808e2080f5ec7290470e7d7208fda84fde0467008fc2202f64cc3fa3972",
+        "agents/openai.yaml": "7bbd1b9b3491ef980d96e4ed7f6d1f8ab27a00dfcc832c8199810aa4667132b1",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/temporal-case.json": "fd377dda7eb637665669ad3ef48cc2383c87a4496ecf633b90a1f80057f0c203",
+        "references/attribution-timeline.md": "99514861674bb37fff7bdbdd0796d4f7da1ea1a2bf6c043eb1cd4016dc4bac50",
+        "references/joint-temporal-feasibility.md": "10befee9590981ffdff1bc720ce90b2f7174f79083b38b7eedc03a39a6bb0a84",
+        "scripts/temporal_projection.py": "03743746c83d432c68fada98298d17c6c8b047dae200899356b0af49c1829933",
+        "tests/test_relational_oracle.py": "af387a116693f66611637400cf4cff28a0533a53d3f710b404519d322cf67ef7",
+        "tests/test_temporal.py": "0e3917386b6eb95609a01efd991d6f502d8e2682ea40036d56403b90e15e0117"
+      },
+      "last_change_note": "Add exact joint temporal feasibility, relative lag witnesses and revision/consumer-bound as-of checks; 39 local contract tests.",
+      "name": "temporal-attribution-auditor",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/temporal-attribution-auditor.json",
+      "status": "ADMITTED",
+      "version": "1.1"
+    },
+    {
+      "files": {
         "SKILL.md": "135aadfb8e85c7c4bcfa4a1ff7edad449b15d1198c6fc8737d64397430ffd3cb",
         "agents/openai.yaml": "dcf29b91a797b0accec49a5d7a47aa9fab57c22b87c08887b269b123e6aa07e7",
         "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",

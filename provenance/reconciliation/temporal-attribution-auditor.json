@@ -1,0 +1,74 @@
+{
+  "actual_timeline_sha256": "bb0198413e2b46cab870f713a9628d87b4a02dc51f769c8905027147b2a1f3ce",
+  "backup_seed_mount_match": true,
+  "base_files": {
+    "SKILL.md": "e71943e76268d716693332e1652245c8c8d3699c71ea47081cb21ed91746b706",
+    "agents/openai.yaml": "7bbd1b9b3491ef980d96e4ed7f6d1f8ab27a00dfcc832c8199810aa4667132b1",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/attribution-timeline.md": "99514861674bb37fff7bdbdd0796d4f7da1ea1a2bf6c043eb1cd4016dc4bac50"
+  },
+  "base_main": "46c46b470f24a8eea277c4f576e62c32660a9516",
+  "historical_paths_preserved": true,
+  "historical_resource_paths": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "assets/icon.svg",
+    "references/attribution-timeline.md"
+  ],
+  "historical_sources": [
+    {
+      "archive_sha256": "34dc8fcc1a07839985210c694d44dbedbae925b5f2f04aa70913473f5ced357e",
+      "entry_sha256": "e71943e76268d716693332e1652245c8c8d3699c71ea47081cb21ed91746b706",
+      "file_hashes": {
+        "SKILL.md": "e71943e76268d716693332e1652245c8c8d3699c71ea47081cb21ed91746b706",
+        "agents/openai.yaml": "19b6886baf232fc45e1d214d27498c6130a7101c83ddfaca594f278be7f79d7a",
+        "references/attribution-timeline.md": "99514861674bb37fff7bdbdd0796d4f7da1ea1a2bf6c043eb1cd4016dc4bac50"
+      },
+      "tree_sha256": "41d95c0735ed12fe1ec28bd878ce6e386654bc92a26615bb5ebccdfd5e69b0ba",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    },
+    {
+      "archive_sha256": "fbf60214ad3b6de2a72e754ff80d2607e08413858ca93bf189c9152cb3b86237",
+      "entry_sha256": "e71943e76268d716693332e1652245c8c8d3699c71ea47081cb21ed91746b706",
+      "file_hashes": {
+        "SKILL.md": "e71943e76268d716693332e1652245c8c8d3699c71ea47081cb21ed91746b706",
+        "agents/openai.yaml": "7bbd1b9b3491ef980d96e4ed7f6d1f8ab27a00dfcc832c8199810aa4667132b1",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/attribution-timeline.md": "99514861674bb37fff7bdbdd0796d4f7da1ea1a2bf6c043eb1cd4016dc4bac50"
+      },
+      "tree_sha256": "99c9e2d58fd280c8aaefa472513d69e3b0440aff9c5e025e2e5b2fb2bfb75094",
+      "tree_status": "ALL_DECLARED_MEMBERS_READ"
+    }
+  ],
+  "limits": "Advisory integer difference-constraint model only. No source authentication, clock calibration, causal identification, actual recipient access, native installation or model benefit claim.",
+  "name": "temporal-attribution-auditor",
+  "native_installation": "NOT_VERIFIED",
+  "new_operations": [
+    "exact joint feasibility of necessary temporal inequalities",
+    "shortest-path lag bounds and compatible/violating schedule witnesses",
+    "distinguish inconsistent evidence from impossible claim",
+    "revision and recipient bound AS_OF query"
+  ],
+  "package_sha256": "6393c722bcac93b22448248406f1ddf796bf97f7051a760dfd0888e1149a1708",
+  "seed_package_sha256": "fbf60214ad3b6de2a72e754ff80d2607e08413858ca93bf189c9152cb3b86237",
+  "selected_file_map": {
+    "SKILL.md": "13b34808e2080f5ec7290470e7d7208fda84fde0467008fc2202f64cc3fa3972",
+    "agents/openai.yaml": "7bbd1b9b3491ef980d96e4ed7f6d1f8ab27a00dfcc832c8199810aa4667132b1",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/temporal-case.json": "fd377dda7eb637665669ad3ef48cc2383c87a4496ecf633b90a1f80057f0c203",
+    "references/attribution-timeline.md": "99514861674bb37fff7bdbdd0796d4f7da1ea1a2bf6c043eb1cd4016dc4bac50",
+    "references/joint-temporal-feasibility.md": "10befee9590981ffdff1bc720ce90b2f7174f79083b38b7eedc03a39a6bb0a84",
+    "scripts/temporal_projection.py": "03743746c83d432c68fada98298d17c6c8b047dae200899356b0af49c1829933",
+    "tests/test_relational_oracle.py": "af387a116693f66611637400cf4cff28a0533a53d3f710b404519d322cf67ef7",
+    "tests/test_temporal.py": "0e3917386b6eb95609a01efd991d6f502d8e2682ea40036d56403b90e15e0117"
+  },
+  "state": "LOCAL_VALIDATED_REMOTE_ADMISSION_PENDING",
+  "tests": {
+    "exhaustive_relative_models": 432,
+    "exhaustive_window_models": 375,
+    "green_passed": 39,
+    "green_sha256": "e3c90fa401ffc3561bedb0adf129b716a701b01645fd8402eb5c04ba14a5d497",
+    "red_status": "new module not yet present; import failure, not an old-algorithm regression"
+  },
+  "version": "1.1"
+}

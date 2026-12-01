@@ -54,3 +54,10 @@
 - Add optional scope-bound dependency lineage projection, pairwise ancestry/assumption overlap, unresolved-original handling, and selective review bindings. Distinct files and declared disjointness are not proof of independent evidence or claim validity.
 - Local verification: 33 contract test methods, including a 64-case exhaustive subtest, and five selective-binding tests reproduced before implementation. Inspect five archived entrypoints, three distinct contents and three complete packages; no independent original production inferred.
 - Record W02C.1 observed PR 7 merge and successful main CI 46564338983. Native adoption and model benefit remain unverified.
+
+## Reconciliation W02C.3 (2026-12-01)
+
+- Admit Temporal Attribution Auditor 1.1, preserving both historical package trees' resource paths and the existing typed-timeline procedure.
+- Add optional exact integer difference-constraint checks, jointly necessary order, baseline inconsistency separation, lag bounds and counterexample schedules, and exact revision/recipient-bound availability checks. These do not authenticate source timestamps, calibrate clocks, prove causal effects or imply actual use.
+- Local verification: 39 contract test methods including 375 bounded-window and 432 relative-constraint model combinations checked by direct enumeration. New checker RED was module absence, not a historical implementation regression. A local audit of observed PR 8 timestamps separated premerge CI from later main CI.
+- Record W02C.2 observed PR 8 merge and successful main CI 46565053494. Native adoption and model benefit remain unverified.

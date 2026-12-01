@@ -1,0 +1,69 @@
+{
+  "claim": "Both transfers need two ticks within a three-tick observation window",
+  "clock": "declared synthetic integer seconds",
+  "events": [
+    {
+      "id": "a",
+      "kind": "event",
+      "window": [
+        0,
+        2
+      ],
+      "evidence": {
+        "locator": "synthetic/fixture",
+        "revision": "v1",
+        "inspection": "OPENED",
+        "admitted": true
+      }
+    },
+    {
+      "id": "b",
+      "kind": "event",
+      "window": [
+        0,
+        2
+      ],
+      "evidence": {
+        "locator": "synthetic/fixture",
+        "revision": "v1",
+        "inspection": "OPENED",
+        "admitted": true
+      }
+    },
+    {
+      "id": "c",
+      "kind": "event",
+      "window": [
+        0,
+        2
+      ],
+      "evidence": {
+        "locator": "synthetic/fixture",
+        "revision": "v1",
+        "inspection": "OPENED",
+        "admitted": true
+      }
+    }
+  ],
+  "relations": [],
+  "requirements": [
+    {
+      "id": "ab",
+      "before": "a",
+      "after": "b",
+      "min": 2,
+      "max": null,
+      "kind": "ORDER",
+      "reason": "declared minimum transfer lag"
+    },
+    {
+      "id": "bc",
+      "before": "b",
+      "after": "c",
+      "min": 2,
+      "max": null,
+      "kind": "ORDER",
+      "reason": "declared minimum transfer lag"
+    }
+  ]
+}
