@@ -237,3 +237,9 @@
 
 - W04A.3–5 admitted by PR #36 at `d0c7097360bb648297d8bd248eb121665b0491da`, exact reviewed tree `a1821144f366c0ab893fbda21d05b09a8341c99a`; PR CI 46648422729 and main CI 46648562069 successful. Record prior PR #34/#35 closures; close all remaining W04A rows and record batch receipt. 54 selected files; five validated packages; 106 distinct local deterministic methods, with all 26 fixture methods rechecked together. No production deployment, independent model trial, protected replay, or native installation.
 - Preserve catalog and admitted Skill bytes unchanged in this closure-only change. 69 reconciled, 170 review-pending, 16 special; 255 names and 57-batch schedule unchanged. Next W03D.1, not started.
+
+## W03D scoped current-source repair (2026-12-01) — partial admission
+
+- Current-source reviewer and provenance repairs and exact 3LM candidate validated locally. Nine indexed historical trees remain unavailable via authorized raw-byte access; three owners BLOCKED, not admitted. Preserve all previous owners and the original schedule. No full W03D closure.
+- Scientific Reference Guard v1.1: complete mounted baseline and matching pinned backup entry, zero indexed historical trees and no seed alternative. Scope admission to current-source repair; full backup resource comparison remains open. Fix exact identifier and declared revision/target matching, conservative ambiguity abstention and malformed-record handling. Preserve original 11 tests; add 21 public synthetic cases.
+- Restricted separating-query theorem and source revision/origin contrast: eight local common methods, 3,584 finite checks. Six local reviewer ledger tests. Total 46 distinct local methods; no independent receiver trial, priority certification, protected replay, installation or model-uplift claim. Guard CI adds isolated PyMuPDF 1.26.7 pinned public wheel; no new production dependency or binary committed.

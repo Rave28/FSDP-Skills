@@ -1,0 +1,12 @@
+interface:
+  display_name: Scientific Reference Guard (Experimental)
+  short_description: Source-linked citation evidence with conservative abstention
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
