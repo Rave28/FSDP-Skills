@@ -1,0 +1,62 @@
+{
+  "axiom_report": null,
+  "declarations": [
+    {
+      "body_availability": "available",
+      "declaration_id": "Demo.goal",
+      "direct_body_refs": [
+        "Demo.implicit"
+      ],
+      "direct_type_refs": [
+        "Demo.Type"
+      ],
+      "kind": "theorem",
+      "origin": "Fixture.lean",
+      "statement_sha256": null
+    },
+    {
+      "body_availability": "available",
+      "declaration_id": "Demo.Type",
+      "direct_body_refs": [
+        "Demo.ax"
+      ],
+      "direct_type_refs": [],
+      "kind": "definition",
+      "origin": "Fixture.lean",
+      "statement_sha256": null
+    },
+    {
+      "body_availability": "available",
+      "declaration_id": "Demo.implicit",
+      "direct_body_refs": [
+        "Demo.ax"
+      ],
+      "direct_type_refs": [],
+      "kind": "theorem",
+      "origin": "Fixture.lean",
+      "statement_sha256": null
+    },
+    {
+      "body_availability": "not_applicable",
+      "declaration_id": "Demo.ax",
+      "direct_body_refs": null,
+      "direct_type_refs": [],
+      "kind": "axiom",
+      "origin": "Fixture.lean",
+      "statement_sha256": null
+    }
+  ],
+  "roots": [
+    "Demo.goal"
+  ],
+  "source": {
+    "environment_sha256": null,
+    "evidence_class": "declared_fixture",
+    "exporter_revision": "fixture1",
+    "library_revision": "not_applicable",
+    "repository": "fixture:proof",
+    "revision": "fixture1",
+    "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "toolchain": "none"
+  }
+}

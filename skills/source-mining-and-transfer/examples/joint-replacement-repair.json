@@ -1,0 +1,126 @@
+{
+  "nodes": [
+    {
+      "id": "A",
+      "role": "A",
+      "provides": [
+        "p"
+      ],
+      "depends": [],
+      "assumptions": [],
+      "source": {
+        "id": "A",
+        "revision": "1",
+        "locator": "development fixture",
+        "access": "derived",
+        "evidence_unit": "unit"
+      }
+    },
+    {
+      "id": "B",
+      "role": "B",
+      "provides": [
+        "q"
+      ],
+      "depends": [],
+      "assumptions": [],
+      "source": {
+        "id": "B",
+        "revision": "1",
+        "locator": "development fixture",
+        "access": "derived",
+        "evidence_unit": "unit"
+      }
+    },
+    {
+      "id": "T",
+      "role": "T",
+      "provides": [
+        "result"
+      ],
+      "depends": [
+        {
+          "node": "A",
+          "property": "p"
+        },
+        {
+          "node": "B",
+          "property": "q"
+        }
+      ],
+      "assumptions": [],
+      "source": {
+        "id": "T",
+        "revision": "1",
+        "locator": "development fixture",
+        "access": "derived",
+        "evidence_unit": "unit"
+      }
+    },
+    {
+      "id": "AA",
+      "role": "AA",
+      "provides": [
+        "p"
+      ],
+      "depends": [
+        {
+          "node": "B",
+          "property": "q"
+        }
+      ],
+      "assumptions": [],
+      "source": {
+        "id": "AA",
+        "revision": "1",
+        "locator": "development fixture",
+        "access": "derived",
+        "evidence_unit": "unit"
+      }
+    },
+    {
+      "id": "BB",
+      "role": "BB",
+      "provides": [
+        "q"
+      ],
+      "depends": [
+        {
+          "node": "A",
+          "property": "p"
+        }
+      ],
+      "assumptions": [],
+      "source": {
+        "id": "BB",
+        "revision": "1",
+        "locator": "development fixture",
+        "access": "derived",
+        "evidence_unit": "unit"
+      }
+    },
+    {
+      "id": "C",
+      "role": "C",
+      "provides": [
+        "p",
+        "q"
+      ],
+      "depends": [],
+      "assumptions": [],
+      "source": {
+        "id": "C",
+        "revision": "1",
+        "locator": "development fixture",
+        "access": "derived",
+        "evidence_unit": "unit"
+      }
+    }
+  ],
+  "target": "T",
+  "admitted_assumptions": [],
+  "replacements": {
+    "A": "AA",
+    "B": "C"
+  }
+}

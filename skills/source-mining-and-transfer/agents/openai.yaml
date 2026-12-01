@@ -1,0 +1,13 @@
+interface:
+  display_name: Source Mining and Transfer
+  short_description: Discover usable knowledge by composing and transferring source
+    relations.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
