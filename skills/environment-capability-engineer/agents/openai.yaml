@@ -1,0 +1,13 @@
+interface:
+  display_name: Environment Capability Engineer
+  short_description: Discover actual tools and construct lawful substitutes for missing
+    capabilities.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

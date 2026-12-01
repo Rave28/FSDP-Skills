@@ -1,0 +1,11 @@
+# Resource re-resolution after an actual revision change (EV05)
+
+Use the existing `resource_resolution.py` only when a named resource's exact revision materially determines the consumer result. A complete mounted tree, a reader entrypoint, a catalog title and a candidate ZIP are different surfaces. A version heading does not prove byte equality or runtime attribution. Read exact named resources only; do not list every Skill, require a new system inventory, or equate retrieval with execution authority.
+
+## Concrete EV05 case
+
+A consumer needed a portfolio operation from an admitted revision with an independently pinned exact closure. In the observed local re-resolution, the original source-matched copy was selected over a deliberately modified copy. After both available copies were changed, the resolver returned `NO_LOCAL_MATCH` and `authority:NOT_GRANTED`, `execution:NOT_RUN`. This is evidence of the tested local resources, not of global absence. Use the matching original if it is still accessible and execution is separately authorized; otherwise reconcile/recover only the necessary files, or use a proved equivalent for the exact target. Do not silently substitute the newest heading, bless new bytes by deriving expected hashes from them, or execute a foreign package because it has matching filenames. An unchanged verified mathematical result may remain useful despite a missing script.
+
+For candidate Skills, compare the full destination file closure against the candidate's declared base, including its entrypoint, required references, code and metadata. If different, preserve both and inspect semantic/functional deltas before proposing a merge. Do not install a full package from an older base over a newer reader-only version; if exact current resources cannot be obtained, offer the reference as an additive candidate and report `REBASE_REQUIRED`. A successful local package validation is not evidence of native adoption. No bypass of denied actions, no automatic replacement or execution.
+
+Source: V1.4a `evidence/recovery_results.json` EV05 and `PHASE_RESULT.md`. This adds a concrete use and a failure boundary to the existing resource-resolution reference; the original helper and tests are unchanged. Not a requirement for ordinary direct tasks.

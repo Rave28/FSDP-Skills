@@ -1,0 +1,296 @@
+{
+  "added_from_backup": [
+    "references/actual-resource-rebinding-case.md",
+    "references/source-bound-adoption.md",
+    "references/task-bound-route-admission.md",
+    "scripts/revision_delta.py",
+    "scripts/route_admission.py",
+    "scripts/test_attempt_admission.py",
+    "scripts/test_revision_delta.py",
+    "scripts/test_route_admission.py"
+  ],
+  "added_from_seed": [
+    "scripts/test_attempt_admission.py"
+  ],
+  "backup_file_map": {
+    "SKILL.md": "19d257e6f5c5838acd5c369748425913915915f54c355585799e81eff2e44b0c",
+    "agents/openai.yaml": "62e2301b5498ac70df4a1d994ced50e0821e09fec24c58009f9c0f087a7b28b5",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "references/browser-runtime-substitution.md": "4c613eb16ed98005b1ed55f2d502c801fa274d49e99ceb4fb7194973aa867e84",
+    "references/environment-mapping.md": "5afd0888cad791e3a192f7017bf99ff8e1ed4f3acf3ba80b1aa0c7a76050d134",
+    "references/integration-cases.md": "843a38368cb8efc9939cba3c7e1f77b5199d23616a4be649aaa4276e90004cb5",
+    "references/revision-aware-local-resolution.md": "2d7afced36c9aac04ef1a7209def74e7118b47208c50072a87845b18af29adfa",
+    "references/substitution-patterns.md": "0cb23c99c9266df8d16467a8a5b9fa1c615c402bd95559ca8ad6a9241bedabd8",
+    "scripts/local_inventory.py": "d1560c5cdece0e7ef3a33c4e52c849c2b1fb8e78f47b859e1a0c85a1f8fedb08",
+    "scripts/resource_resolution.py": "3a038315809d2b2295607b7b5d6b0be854d374ba21b5383652fc808fbe9e7f60",
+    "scripts/test_local_inventory.py": "8437e542d11af9493aa9ae26fc11a55b737050eee25a826ba65fca7cde28ca72",
+    "scripts/test_resource_resolution.py": "add9a53075e7dbc79c48ac0b78097b87aa02d9931daae842970b0c766a25f467"
+  },
+  "changed_from_seed": [
+    "SKILL.md",
+    "references/task-bound-route-admission.md",
+    "scripts/route_admission.py",
+    "scripts/test_attempt_admission.py"
+  ],
+  "decision": "ENHANCE",
+  "historical_trees": [
+    {
+      "archive_sha256": "1ada6e8f0c3626c5228469aeaf8b17f91d5cc74df48eace75c70090c63dfe603",
+      "changed_relative_to_v1_5": [],
+      "entry_sha256": "3f3bd7524ada75fe9a4509a42bb36d4b269c5b7db281e46a3dbdde16c3c82149",
+      "file_count": 19,
+      "file_map_sha256": "45c3f43fb25cca7d9cb21d04730d1198ff458b7527431f82482bae5df6f81a4d",
+      "heading": "Environment Capability Engineer - v1.5-local cumulative resource and route candidate",
+      "missing_from_v1_5": [],
+      "vault_object": "objects/1a/1ada6e8f0c3626c5228469aeaf8b17f91d5cc74df48eace75c70090c63dfe603.zip",
+      "vault_tree_id": "5ce5bcfcf2291d5cd8768cbbdb0ba7dacfa436223c4ffd3cdae0da87101742e2"
+    },
+    {
+      "archive_sha256": "6a6946bb15fcba0ab5b5c54b03d97f1107fd14e1d6764ba2eabfbe491d220c00",
+      "changed_relative_to_v1_5": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "entry_sha256": "1a40901ace6fe483f147622206030d282e2537cf04c1ef01e38442bdf768fd0d",
+      "file_count": 8,
+      "file_map_sha256": "cd12578fad79b676dc850bf3befc57fc5eee6009cfaee38d05866f0599862ed8",
+      "heading": "Environment Capability Engineer — v1.0 candidate",
+      "missing_from_v1_5": [],
+      "vault_object": "objects/6a/6a6946bb15fcba0ab5b5c54b03d97f1107fd14e1d6764ba2eabfbe491d220c00.zip",
+      "vault_tree_id": "2e3d11982df9109629ce5f5812e8535366156b635f71811bf88f8ac14d66b464"
+    },
+    {
+      "archive_sha256": "f0ef20d3c857375763b8b0693e38766b3c8e263a21cb56c7ad36f94f7aca6c8f",
+      "changed_relative_to_v1_5": [
+        "SKILL.md",
+        "assets/icon.svg"
+      ],
+      "entry_sha256": "1a40901ace6fe483f147622206030d282e2537cf04c1ef01e38442bdf768fd0d",
+      "file_count": 8,
+      "file_map_sha256": "f57bfc841f1afd9e4e4652ff508b1f30c8bbe6a95075cf40773bc921f6bb7dac",
+      "heading": "Environment Capability Engineer — v1.0 candidate",
+      "missing_from_v1_5": [],
+      "vault_object": "objects/f0/f0ef20d3c857375763b8b0693e38766b3c8e263a21cb56c7ad36f94f7aca6c8f.zip",
+      "vault_tree_id": "c5d3e7ec982edad2c10af08330cb9923999a481eba3b14b5702f6a217a0e4609"
+    },
+    {
+      "archive_sha256": "35b80310eceff148284efe853baa96bd7454dac8b3415d1e808f25a2180ed2e1",
+      "changed_relative_to_v1_5": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "90276c0f457b7560409c8501e95123382db631b3e5a59317ae7c3f6a03ba529d",
+      "file_count": 9,
+      "file_map_sha256": "b8cb78a92e476cc4533aea47b88a83039c77be29bff5777fe6fd29c9e997f0bb",
+      "heading": "Environment Capability Engineer — v1.1 candidate (runtime substitution scope)",
+      "missing_from_v1_5": [],
+      "vault_object": "objects/35/35b80310eceff148284efe853baa96bd7454dac8b3415d1e808f25a2180ed2e1.zip",
+      "vault_tree_id": "5ed608cee804f6cae6f4bdee126480bec06ebbf56f4415b3ba67158ad9909ee3"
+    },
+    {
+      "archive_sha256": "5b67e4a49555253d629f6afc207230e602bb97a20e1c1ab5d25f470b7798cd8f",
+      "changed_relative_to_v1_5": [
+        "SKILL.md",
+        "assets/icon.svg"
+      ],
+      "entry_sha256": "90276c0f457b7560409c8501e95123382db631b3e5a59317ae7c3f6a03ba529d",
+      "file_count": 9,
+      "file_map_sha256": "24dbe438f6037d0ccb8cf4eb1435baee2ae0fa53cd6c9034f7866e6b21620e1d",
+      "heading": "Environment Capability Engineer — v1.1 candidate (runtime substitution scope)",
+      "missing_from_v1_5": [],
+      "vault_object": "objects/5b/5b67e4a49555253d629f6afc207230e602bb97a20e1c1ab5d25f470b7798cd8f.zip",
+      "vault_tree_id": "c5d810bad0165312a56b25bb32af6e3a61308a06d79e70d2a894385b404a22ef"
+    },
+    {
+      "archive_sha256": "19bd83d16e185a092af5f1b089be781fdc795473784eadcaecac0be2e5aebeef",
+      "changed_relative_to_v1_5": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "19d257e6f5c5838acd5c369748425913915915f54c355585799e81eff2e44b0c",
+      "file_count": 12,
+      "file_map_sha256": "1c56dd3779d24ad9366408690278cb7781e5903ac567248fe90a0ad8b209d79e",
+      "heading": "Environment Capability Engineer — v1.2-local consumer-bound resource candidate",
+      "missing_from_v1_5": [],
+      "vault_object": "objects/19/19bd83d16e185a092af5f1b089be781fdc795473784eadcaecac0be2e5aebeef.zip",
+      "vault_tree_id": "556f99d2a3bb2ef140cf945df93a06fbd11cad8537c812b8cbdae4263cc18487"
+    },
+    {
+      "archive_sha256": "a9bdd46d76fe7b6f787c00db36e8f25a67a74f4fd081522010dc605a6614c086",
+      "changed_relative_to_v1_5": [
+        "SKILL.md",
+        "assets/icon.svg"
+      ],
+      "entry_sha256": "f0659b7317f7cf6dec271fce6ea5b00eb5aec9c751dcf7c79c921a67084ae0cd",
+      "file_count": 13,
+      "file_map_sha256": "70d71a4d52324e5ed573108e5d9b62bbf01257788d130630e2d5a6ebe53800f6",
+      "heading": "Environment Capability Engineer — v1.2-local consumer-bound resource candidate",
+      "missing_from_v1_5": [],
+      "vault_object": "objects/a9/a9bdd46d76fe7b6f787c00db36e8f25a67a74f4fd081522010dc605a6614c086.zip",
+      "vault_tree_id": "dbd2b5894f89332cac4bd6c527e4e26177c97017f07e07930c5d40cc7d273435"
+    },
+    {
+      "archive_sha256": "16569385f95ef80f25aaa4bb55e3077d397fffd7de450a1126ab9afce3a212dd",
+      "changed_relative_to_v1_5": [
+        "SKILL.md",
+        "assets/icon.svg"
+      ],
+      "entry_sha256": "19d257e6f5c5838acd5c369748425913915915f54c355585799e81eff2e44b0c",
+      "file_count": 12,
+      "file_map_sha256": "fadae2af84c21163f6edd6c2de24420dbe8c4ce09fcbdfc885454edeeb359a2a",
+      "heading": "Environment Capability Engineer — v1.2-local consumer-bound resource candidate",
+      "missing_from_v1_5": [],
+      "vault_object": "objects/16/16569385f95ef80f25aaa4bb55e3077d397fffd7de450a1126ab9afce3a212dd.zip",
+      "vault_tree_id": "e1aa6e2990f229155c1e4a8a014a228f5973ee3a7d307a4de80761a68050af2f"
+    },
+    {
+      "archive_sha256": "d3a445307c7e141dbd0dc28b79845487c065833c0567b3d1665c6624648977b6",
+      "changed_relative_to_v1_5": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "a377ef824beda5e556f7b4e28f712f668dd9274f4ecb86a99a3a56c419360284",
+      "file_count": 15,
+      "file_map_sha256": "9cfb7f3d0d2f6f7ae04b3b5c707d1ce32ef54f9f688089bde663dd0ad6b3942c",
+      "heading": "Environment Capability Engineer — v1.3-local source-bound adoption candidate",
+      "missing_from_v1_5": [],
+      "vault_object": "objects/d3/d3a445307c7e141dbd0dc28b79845487c065833c0567b3d1665c6624648977b6.zip",
+      "vault_tree_id": "e6ee6e7102e0acccd9136d96595308ae02d7319c605fab9b404b8cc2e005073f"
+    },
+    {
+      "archive_sha256": "9d0c1df5d0f5f9841f30600f5183b8017645d516e1deff2a4c55dbe6e1be3150",
+      "changed_relative_to_v1_5": [
+        "SKILL.md"
+      ],
+      "entry_sha256": "c097378baa312f411c4516bad09aa47399e1c4d36763599c2d9c25fbe3f01cdc",
+      "file_count": 18,
+      "file_map_sha256": "7453e2da55036237ce62f801169d9efac4cb44eae82a513f893ec31794dea46a",
+      "heading": "Environment Capability Engineer — v1.4-local task-bound route candidate",
+      "missing_from_v1_5": [],
+      "vault_object": "objects/9d/9d0c1df5d0f5f9841f30600f5183b8017645d516e1deff2a4c55dbe6e1be3150.zip",
+      "vault_tree_id": "6cd262d950a8508e5f63f258594895784209e7629a52a22d43a535d1261a38d6"
+    }
+  ],
+  "name": "environment-capability-engineer",
+  "nontriggers": [
+    "routine known tool call",
+    "ordinary sufficient direct reasoning",
+    "single permission check",
+    "historical interface comparison alone"
+  ],
+  "operation_decisions": [
+    {
+      "disposition": "RETAINED",
+      "operation": "Actual capability discovery, lawful functional substitution and semantic scope",
+      "source": "v1.0; preserved v1.5 core body"
+    },
+    {
+      "disposition": "RETAINED",
+      "operation": "Browser and connector alternatives scoped to evidence and access",
+      "source": "v1.1"
+    },
+    {
+      "disposition": "RESTORED_RELATIVE_TO_BACKUP",
+      "operation": "Exact consumer-bound resource closure and revision rebinding",
+      "source": "v1.2 variant dbd2b589 and cumulative v1.5; core already in backup, additive rebinding reference restored"
+    },
+    {
+      "disposition": "RESTORED_RELATIVE_TO_BACKUP",
+      "operation": "Classify file differences before source restoration; strict resolver unchanged",
+      "source": "v1.3 revision_delta.py and reference/tests"
+    },
+    {
+      "disposition": "RESTORED_RELATIVE_TO_BACKUP",
+      "operation": "Task-bound route admission for read/local-compute with direct-route sufficiency",
+      "source": "v1.4 route_admission.py and reference/tests"
+    },
+    {
+      "adverse_case": "same stable host and request input can retain old reviews when no attempt change is represented; explicit-mode whole old request rejected against fresh receiver ID; old observations unresolved after attempt change",
+      "disposition": "ENHANCED",
+      "operation": "Attempt-bound route review freshness",
+      "scope": "Caller-owned truthful unique ID. No real permission, current access, runtime or external execution is authenticated.",
+      "source": "v1.6 explicit attempt_id and independently supplied current_attempt; backward-compatible legacy mode"
+    }
+  ],
+  "package": {
+    "bytes": 39836,
+    "exact_zip_tree_verified": true,
+    "member_count": 20,
+    "sha256": "7cb588f85495b816cc43b8f083e0da06d305ac5e8e2755f648632fafa6cda1ac"
+  },
+  "phase": "W02B.1",
+  "repo_base_main_observed": "61a3b9cfaa4af85c453c03b9088848a0ddd79697",
+  "rollback": {
+    "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130(2).zip!/packages/environment-capability-engineer/skill.zip",
+    "package_sha256": "1ada6e8f0c3626c5228469aeaf8b17f91d5cc74df48eace75c70090c63dfe603"
+  },
+  "seed_file_map": {
+    "SKILL.md": "3f3bd7524ada75fe9a4509a42bb36d4b269c5b7db281e46a3dbdde16c3c82149",
+    "agents/openai.yaml": "62e2301b5498ac70df4a1d994ced50e0821e09fec24c58009f9c0f087a7b28b5",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/actual-resource-rebinding-case.md": "afe01ec4bf054725f6a21f753ff7d2c29370de44cf2f781667ad90ea615b18be",
+    "references/browser-runtime-substitution.md": "4c613eb16ed98005b1ed55f2d502c801fa274d49e99ceb4fb7194973aa867e84",
+    "references/environment-mapping.md": "5afd0888cad791e3a192f7017bf99ff8e1ed4f3acf3ba80b1aa0c7a76050d134",
+    "references/integration-cases.md": "843a38368cb8efc9939cba3c7e1f77b5199d23616a4be649aaa4276e90004cb5",
+    "references/revision-aware-local-resolution.md": "2d7afced36c9aac04ef1a7209def74e7118b47208c50072a87845b18af29adfa",
+    "references/source-bound-adoption.md": "ca0e89c483c7a60e82384138fb321d5df106411d371402ee7354df3053ba9818",
+    "references/substitution-patterns.md": "0cb23c99c9266df8d16467a8a5b9fa1c615c402bd95559ca8ad6a9241bedabd8",
+    "references/task-bound-route-admission.md": "70913459ae609aef1d734139c48d09a28af8d02941ef7e2aab3c6e49cb2c0bed",
+    "scripts/local_inventory.py": "d1560c5cdece0e7ef3a33c4e52c849c2b1fb8e78f47b859e1a0c85a1f8fedb08",
+    "scripts/resource_resolution.py": "3a038315809d2b2295607b7b5d6b0be854d374ba21b5383652fc808fbe9e7f60",
+    "scripts/revision_delta.py": "29a470c7eeb602ad9b798f49509d1eb3998a2c89596820686ef42c113c81d4e2",
+    "scripts/route_admission.py": "645b7b34e6a93715a7a6177e46c6f88681706341bedf30416501c8539a469812",
+    "scripts/test_local_inventory.py": "8437e542d11af9493aa9ae26fc11a55b737050eee25a826ba65fca7cde28ca72",
+    "scripts/test_resource_resolution.py": "add9a53075e7dbc79c48ac0b78097b87aa02d9931daae842970b0c766a25f467",
+    "scripts/test_revision_delta.py": "196f02a761e4a8402f925f75db359fa704e0f9bfc8aa6b05f001d38cc7bf0b11",
+    "scripts/test_route_admission.py": "77b714622da63bf526dd4b9d5f92cb616a20d566379241e6f4bb3b9ddeb74ba4"
+  },
+  "selected_file_map": {
+    "SKILL.md": "75d670006373a5c362aa8a490b268f330b6c9738a66bd77daf588664fa753a3d",
+    "agents/openai.yaml": "62e2301b5498ac70df4a1d994ced50e0821e09fec24c58009f9c0f087a7b28b5",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/actual-resource-rebinding-case.md": "afe01ec4bf054725f6a21f753ff7d2c29370de44cf2f781667ad90ea615b18be",
+    "references/browser-runtime-substitution.md": "4c613eb16ed98005b1ed55f2d502c801fa274d49e99ceb4fb7194973aa867e84",
+    "references/environment-mapping.md": "5afd0888cad791e3a192f7017bf99ff8e1ed4f3acf3ba80b1aa0c7a76050d134",
+    "references/integration-cases.md": "843a38368cb8efc9939cba3c7e1f77b5199d23616a4be649aaa4276e90004cb5",
+    "references/revision-aware-local-resolution.md": "2d7afced36c9aac04ef1a7209def74e7118b47208c50072a87845b18af29adfa",
+    "references/source-bound-adoption.md": "ca0e89c483c7a60e82384138fb321d5df106411d371402ee7354df3053ba9818",
+    "references/substitution-patterns.md": "0cb23c99c9266df8d16467a8a5b9fa1c615c402bd95559ca8ad6a9241bedabd8",
+    "references/task-bound-route-admission.md": "98ab4a4f1e6bdded1f55cb8b4939dde0916b512149044b7f21edd8eb3f356284",
+    "scripts/local_inventory.py": "d1560c5cdece0e7ef3a33c4e52c849c2b1fb8e78f47b859e1a0c85a1f8fedb08",
+    "scripts/resource_resolution.py": "3a038315809d2b2295607b7b5d6b0be854d374ba21b5383652fc808fbe9e7f60",
+    "scripts/revision_delta.py": "29a470c7eeb602ad9b798f49509d1eb3998a2c89596820686ef42c113c81d4e2",
+    "scripts/route_admission.py": "af057f6853938064820f79f67fa79bacc5b610dde6c91473e13e67a69bd5f645",
+    "scripts/test_attempt_admission.py": "f9eef0b4253dc19829774042a91b3e632165f330848740c062a2fa74baa5d7da",
+    "scripts/test_local_inventory.py": "8437e542d11af9493aa9ae26fc11a55b737050eee25a826ba65fca7cde28ca72",
+    "scripts/test_resource_resolution.py": "add9a53075e7dbc79c48ac0b78097b87aa02d9931daae842970b0c766a25f467",
+    "scripts/test_revision_delta.py": "196f02a761e4a8402f925f75db359fa704e0f9bfc8aa6b05f001d38cc7bf0b11",
+    "scripts/test_route_admission.py": "77b714622da63bf526dd4b9d5f92cb616a20d566379241e6f4bb3b9ddeb74ba4"
+  },
+  "sources": {
+    "backup_archive": "INSTALLED_SKILLS_BACKUP_2026-12-01(2).zip",
+    "backup_archive_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "cumulative_archive": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130(2).zip",
+    "cumulative_archive_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "reader_boundary": "Reader text observed; native loader and complete runtime resource tree not authenticated.",
+    "reader_observed_heading": "Environment Capability Engineer — v1.2-local consumer-bound resource candidate",
+    "selected_base_package_sha256": "1ada6e8f0c3626c5228469aeaf8b17f91d5cc74df48eace75c70090c63dfe603",
+    "vault_archive": "SKILL_DEVELOPMENT_SOURCE_VAULT_20261201(1).zip",
+    "vault_archive_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "state": "LOCAL_VALIDATED_REPOSITORY_ADMISSION_PENDING",
+  "tests": {
+    "command": "python -B -m unittest discover -v (working directory scripts)",
+    "inherited": 47,
+    "log_sha256": "cb2ccc9d71aeca597067bf95662d36eca73e02fb851c7c09d9367d11ba684a46",
+    "new": 13,
+    "red_before_implementation": "10 initial tests, 8 errors due to unsupported current_attempt keyword (new contract absent), 2 controls passed",
+    "scope": "Local synthetic contract tests only; no independent model trials or native installation",
+    "structure": "skill-creator package validator passed; Python syntax, link closure, secret-pattern/path check and ZIP byte-map passed",
+    "total_passed": 60
+  },
+  "unresolved": [
+    "Native install and measured model efficacy not established.",
+    "Historical development-mention leads not exhaustively semantically audited; all ten indexed resource trees inspected.",
+    "Repository admission requires branch, exact transferred tree and CI."
+  ],
+  "version": "1.6"
+}

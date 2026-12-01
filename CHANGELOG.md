@@ -24,3 +24,8 @@
 - Restore 26 resource paths absent from the backup, including later retained-support and captured-publication operations, cumulative closure references and an exact historical deployment-identity reference. Seven paths are additions relative to the prior seed (six authored resources and one historical restoration).
 - Add consumer-bound context projection with exact selected dependency closure, distinguish current and historical evidence, and connect it to existing workfront and return contracts without a new mandatory controller.
 - Local verification: 419 W02A owner tests, 195 unchanged W01 owner tests, 25 repository tests (12 cross-owner integration tests included). These are software contract tests, not model trials. Native adoption remains separate.
+
+## Reconciliation W02B.1 (2026-12-01)
+
+- Admit Environment Capability Engineer 1.6 with all historical resource paths and attempt-bound route evidence. Keep the prior contract compatible; 60 local synthetic contract tests passed on the exact package tree. Native adoption and actual model effect remain unverified.
+- Reconcile W02A's previously pending status against observed PR 3 merge and successful main push CI 46557104087. Preserve all previously admitted owner files.
