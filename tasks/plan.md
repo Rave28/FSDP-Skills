@@ -1,5 +1,17 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W03D partial; three historical-source blockers remain
+
+Scientific Reference Guard v1.1 scoped current-source repair merged by PR #38 at `99e6bf90cc73e4d3ec2c54adc839fb4f87ef17b8`; exact reviewed and main tree `699a72717b3e479a1067a7dd2e3293806d06dc00`; PR CI 46652482799 and main CI 46652621477 successful. 32 local and CI guard test methods (11 original + 21 new); no native installation or verified actual manuscript priority. Full backup resource identity remains open. The other three W03D owners remain BLOCKED despite validated local candidates: four reviewer, three provenance, two 3LM indexed historical trees not available through authorized raw-byte materialization. No claim of full W03D closure. Preserve W04A and all 69 prior owners. Counts: 70 admitted and reconciled within recorded scope, 166 review-pending, three blocked, 16 special. No IN_PROGRESS rows; 255 names, 57-batch schedule unchanged.
+
+## Next exact run card — W03D recovery and completion
+
+`W03D_01_RECOVER_EXACT_HISTORICAL_OWNER_SOURCES_AND_CONTINUE_RECONCILIATION`
+
+Recover the authorized exact W03D backup/historical owner slice, containing nine indexed historical trees, origin records and maps, or the original pinned source vault and backup. Compare only the affected resources to the prepared candidates, preserve improvements and negative evidence, then admit the three remaining owners and close W03D on observed CI. Reuse unchanged tested candidates; no replay of historical protected experiments or unnecessary reexecution. The scoped guard admission need not be repeated unless recovered source evidence warrants review. W03E not started.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W03D partial, source recovery required
 
 W04A remains closed. W03D has four scheduled owners. Authorized raw materialization of the pinned source vault, backup, seed and alternative archives returned no bytes; nine indexed historical trees (reviewer 4, provenance 3, 3LM 2) remain unreviewed. The current-source local candidates of those three owners are validated but BLOCKED for cumulative historical reconciliation, not admitted to the library. No protected materials were replayed. Scientific Reference Guard has zero indexed historical trees and no seed alternative, with complete mounted source and a matching pinned backup entrypoint; select scoped current-source v1.1 repair independently. Full backup resource identity remains unverified; reopen if new distinct resources emerge. Guard status IN_PROGRESS until exact PR/main CI.
