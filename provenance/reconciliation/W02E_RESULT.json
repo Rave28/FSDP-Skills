@@ -1,0 +1,143 @@
+{
+  "batch": "W02E",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+  "scope": "Five adaptive reasoning and progression owners admitted. Exact reviewed tree and PR/push CI success. Repository reconciliation only.",
+  "base_before_admission": "598e8553aefd5b390a7cc295b5e24c53dba032b3",
+  "observed_admission_main": "7a9a29a24a1331ee46b99f902ca84991be5733d4",
+  "observed_admission_tree": "d4c2485df79442beceedfcda5e97b402e60eb971",
+  "owners": [
+    {
+      "name": "adaptive-intellectual-effort",
+      "version": "1.1",
+      "stage": "W02E.1",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "5423890e0fa315de18d27791435cd288a54f919d",
+      "selected_files": 13,
+      "package_sha256": "fa7ef4dcf8fbc42adb728efbe978d50126bdf24cdb6db75d2ecb77a741440e66",
+      "evidence_ref": "provenance/reconciliation/adaptive-intellectual-effort.json",
+      "merge": "7a9a29a24a1331ee46b99f902ca84991be5733d4",
+      "pr": 30,
+      "pr_ci": 46595470380,
+      "main_ci": 46595571039
+    },
+    {
+      "name": "conversation-continuity-monitor",
+      "version": "1.0.0",
+      "stage": "W02E.2",
+      "decision": "KEEP",
+      "selected_git_tree": "12299fbf680a1b17d7a162a832c482d75ef16330",
+      "selected_files": 11,
+      "package_sha256": "84312a555308b69eafdc5765c8b16a5fc0b5aa3cbb509a3989aefad869445a5a",
+      "evidence_ref": "provenance/reconciliation/conversation-continuity-monitor.json",
+      "merge": "7a9a29a24a1331ee46b99f902ca84991be5733d4",
+      "pr": 30,
+      "pr_ci": 46595470380,
+      "main_ci": 46595571039
+    },
+    {
+      "name": "obligation-graph-router",
+      "version": "1.2",
+      "stage": "W02E.3",
+      "decision": "RESTORE_ENHANCE",
+      "selected_git_tree": "df2370e4c486fa15572ccd802a059c6bc07765d4",
+      "selected_files": 5,
+      "package_sha256": "5b1163f0adf0e6d75c7ce3bcbedbee8404b667ff9ceb9468292640ed23cfe60d",
+      "evidence_ref": "provenance/reconciliation/obligation-graph-router.json",
+      "merge": "7a9a29a24a1331ee46b99f902ca84991be5733d4",
+      "pr": 30,
+      "pr_ci": 46595470380,
+      "main_ci": 46595571039
+    },
+    {
+      "name": "epistemic-debt-tracker",
+      "version": "unversioned",
+      "stage": "W02E.4",
+      "decision": "KEEP",
+      "selected_git_tree": "dfb4cddf80c18bb677ef4621f34f68569e11862d",
+      "selected_files": 5,
+      "package_sha256": "ff48b1e897aa4d31ca33d36817bb80b7f1f1bf925a3e35cc857826b4dee0c4d0",
+      "evidence_ref": "provenance/reconciliation/epistemic-debt-tracker.json",
+      "merge": "7a9a29a24a1331ee46b99f902ca84991be5733d4",
+      "pr": 30,
+      "pr_ci": 46595470380,
+      "main_ci": 46595571039
+    },
+    {
+      "name": "goal-proxy-drift-auditor",
+      "version": "unversioned",
+      "stage": "W02E.5",
+      "decision": "KEEP",
+      "selected_git_tree": "794263f00831dd6352c2d3093a6bfd19ccb335d7",
+      "selected_files": 5,
+      "package_sha256": "06bbf69ddd750129138cf50e28142a4b59fd075919515990ad932649b4fec060",
+      "evidence_ref": "provenance/reconciliation/goal-proxy-drift-auditor.json",
+      "merge": "7a9a29a24a1331ee46b99f902ca84991be5733d4",
+      "pr": 30,
+      "pr_ci": 46595470380,
+      "main_ci": 46595571039
+    }
+  ],
+  "observed_remote": {
+    "pr": 30,
+    "pr_head": "532d27eaf3d979a538dd12b153b04229f3c46dc6",
+    "pr_ci": 46595470380,
+    "pr_ci_conclusion": "success",
+    "merge": "7a9a29a24a1331ee46b99f902ca84991be5733d4",
+    "main_ci": 46595571039,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "main_tree": "d4c2485df79442beceedfcda5e97b402e60eb971",
+    "all_w02e_steps": "success"
+  },
+  "local_observations": {
+    "historical_tree_records": 13,
+    "origin_records": 29,
+    "all_indexed_file_objects_verified": true,
+    "containing_archive_records_verified": 11,
+    "containing_archive_records_unavailable": 2,
+    "unavailable_distinct_containing_archives": 1,
+    "selected_files": 39,
+    "exact_packages": 5,
+    "package_validations_passed": 5,
+    "prior_ace_methods": 34,
+    "prior_monitor_methods": 11,
+    "composition_methods": 9,
+    "total_test_methods": 54,
+    "finite_decoder_instances": 18944,
+    "fixture": {
+      "path": "tests/test_w02e_effort_composition.py",
+      "sha256": "4abca0842c9555f575f51e605aa273d7f421392c738d50c35facfee03b3bd960",
+      "git_blob": "cc1b1a6111cb81342838a39cd75d1ebfe091eb8f"
+    },
+    "notes": "docs/W02E_REASONING_PROGRESSION_NOTES.md",
+    "reference": "skills/obligation-graph-router/references/joint-obligations-w4h.md"
+  },
+  "acceptance": {
+    "effort": "Retain exact ACE v1.1; existing solver selects sufficient observation, avoids unavailable recovery, stops with a common valid terminal, and rejects incompatible revision replay.",
+    "continuity": "Preserve unknown capacity and observed trace distinctions; byte-verified temporary checkpoint does not establish missing permission or acceptance.",
+    "obligations": "Restore W4h joint-realization clause and reference prefix; prove finite minimal-conflict characterization of passive decision-sufficient observations, with pairwise-not-joint and singleton-empty obstructions.",
+    "epistemic_debt": "Distinguish decision-nonblocking residual uncertainty from genuine material unknown for another target, preserve unaffected branch after premise change.",
+    "goal_proxy": "Completion of a byte manifest or passing tests does not imply native install, observed authority, scientific method benefit, or changed real outcome."
+  },
+  "limits": [
+    "Two indexed tree records refer to one unavailable historical containing archive; all indexed objects recovered and verified. Full seed archive unavailable, five pinned seed entry digests match current mount. ACE v1.1 absent from cumulative archive but exact original historical package matches mount.",
+    "Exact selected bytes transferred through six private Library staging packets and GitHub connector; packets retained, no deletion or raw protected corpus transfer.",
+    "Initial reference-closure regression failed as expected because historical reference and link were absent. All nine composition checks passed after restoration. No existing helper behavior changed.",
+    "54 deterministic tests and 18,944 finite decoder instances do not establish measured model behavior, method advantage, scientific priority, real measurement capability or native installation. Frozen studies unchanged; individual local validation records precede this observed batch receipt."
+  ],
+  "workfront_after_closure": {
+    "HISTORICAL_ALIAS_REVIEW": 4,
+    "RECONCILED_MERGED": 57,
+    "HOLD_PROTECTED_RESOURCE": 2,
+    "REVIEW_PENDING": 182,
+    "HOLD_EXPERIMENT_VARIANT": 5,
+    "HOST_MANAGED_REVIEW_ONLY": 5
+  },
+  "next": {
+    "batch": "W02F",
+    "rank": 12,
+    "first_owner": "using-agent-skills",
+    "action": "W02F_01_USING_AGENT_SKILLS_CUMULATIVE_RECONCILIATION",
+    "scope": "Reconcile routing, semantic handoffs and reusable outcomes. Verify fresh routine/specialist cases, semantic anchors, bounded finding-to-action and rerun provenance; distinguish read traces from performance evidence. Do not start until requested."
+  }
+}

@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W02E complete
+
+All five W02E owners are admitted. PR #30 merged at `7a9a29a24a1331ee46b99f902ca84991be5733d4`, exact reviewed tree `d4c2485df79442beceedfcda5e97b402e60eb971`; PR CI 46595470380 and main CI 46595571039 succeeded. See `provenance/reconciliation/W02E_RESULT.json` and live WORKFRONT. Retain ACE v1.1 and three other exact current owners; Obligation Graph Router v1.2 restores W4h joint-realization obligations and adds the optional minimal-conflict characterization for finite decision-sufficient passive observations. 39 selected files, five validated packages, 54 deterministic tests and 18,944 finite direct decoder comparisons. All indexed objects of 13 historical tree records and 29 origin records verified; two tree records share one unavailable containing archive. Native installation, scientific priority and measured model benefit remain distinct.
+
+There are 57 reconciled names, 182 pending ordinary reviews and 16 special names. The 255-name denominator and 57-window schedule are unchanged.
+
+## Next exact run card — W02F.1 (not started)
+
+`W02F_01_USING_AGENT_SKILLS_CUMULATIVE_RECONCILIATION`
+
+W02F is rank 12: routing, semantic handoffs and reusable outcomes. Reconcile using-agent-skills, skill-optimizer, adaptive-semantic-compiler, semantic-transformation-integrity, evidence-to-action-translation, cross-project-failure-miner and reproducibility-capsule-builder in scheduled member order. Bind each owner to actual reader/mount, backup, pinned seed entries, atlas and relevant historical trees. Demonstrate fresh routine and specialist routing cases, source-to-target meaning anchors, bounded finding-to-action and rerun provenance; distinguish actual reads from observed performance. Preserve existing owners, protected studies and direct reasoning, with no redundant mandatory stack. No W02F execution is implied by this checkpoint.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W03C complete
 
 All five W03C owners are admitted. PR #28 merged at `44c7a36465e3987408bbb7f7cce1d66ec43e8e22`, exact reviewed tree `0d1e9099da1c55d7eb08e5d4efb6ed4c1c400d29`; PR CI 46593826572 and main CI 46593938595 succeeded. See `provenance/reconciliation/W03C_RESULT.json` and live WORKFRONT. Certified Generative Observer v1.6 restores conditional normalization and adds an optional proved weighted-path generator; Project Discovery v1.3 restores result-to-use handoff; Gap to Innovation v3.6 restores missing-evidence contrast; two KEEP owners remain exact. 70 selected files, five exact packages, 53 deterministic tests, 81 exact weight combinations, 100 supplemental local synthetic-model comparisons. All indexed objects of 32 historical tree records and 56 origin records verified; three containing archives unavailable. Native installation, originality and measured model benefit remain distinct.
