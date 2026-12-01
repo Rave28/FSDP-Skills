@@ -66,7 +66,7 @@
     "source_vault_sha256_recorded_in_handoff": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
   },
   "stage": "W03D.3",
-  "state": "LOCAL_VALIDATED_SCOPED_CURRENT_SOURCE_ADMISSION_PENDING",
+  "state": "SCOPED_CURRENT_SOURCE_RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "validation": {
     "common_public_semantic_methods": 8,
     "finite_map_subset_comparisons": 3584,
@@ -77,5 +77,19 @@
     "reviewer_ledger_methods": null,
     "runtime": "Python 3.13.5; PyMuPDF 1.26.7 for guard"
   },
-  "version": "1.1"
+  "version": "1.1",
+  "local_state_before_remote_admission": "LOCAL_VALIDATED_SCOPED_CURRENT_SOURCE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "pr": 38,
+    "pr_head": "f0bd03f0a093206cbc378acb322a3c5effaf8595",
+    "pr_ci": 46652482799,
+    "pr_ci_conclusion": "success",
+    "merge": "99e6bf90cc73e4d3ec2c54adc839fb4f87ef17b8",
+    "reviewed_repository_tree": "699a72717b3e479a1067a7dd2e3293806d06dc00",
+    "observed_main_tree": "699a72717b3e479a1067a7dd2e3293806d06dc00",
+    "main_ci": 46652621477,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "scope": "Only scoped current-source repair. No complete historical backup reconciliation, native installation or model efficacy claim."
+  }
 }
