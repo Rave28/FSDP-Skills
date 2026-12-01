@@ -58,3 +58,7 @@ jobs:
         run: python3 -B -m unittest discover -s skills/cross-account-evidence-transfer/tests -v
       - name: W02C.6 shared assumption contract regressions
         run: python3 -B -m unittest discover -s skills/shared-assumption-challenger/tests -v
+      - name: W03A.1 creativity first worked construction regressions
+        run: |
+          python3 -B skills/fsdp-creativity-first/scripts/check_construction_patterns.py
+          python3 -B -m unittest discover -s skills/fsdp-creativity-first/tests -v

@@ -1,0 +1,14 @@
+interface:
+  display_name: FSDP Creativity First
+  short_description: Develop useful scientific ideas and constructive consequences
+  default_prompt: Use $fsdp-creativity-first to develop this question using any useful
+    strategy and check its consequential claims.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

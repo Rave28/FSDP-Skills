@@ -1,0 +1,31 @@
+# Constructive operation atlas — W4a, 24 November 2026
+
+Use these optional operations when they change a consequential scientific relationship. Do not load this atlas for an already adequate direct answer or apply every row. It extends existing operations, not a mandatory staged process. The examples are authored analytical illustrations, not new experiments, model-output observations or evidence of causal creativity gain.
+
+## Choose a missing constructive operation
+
+| Intellectual obstruction or opportunity | Changed operation | Useful consequence and boundary |
+|---|---|---|
+| Several related questions share a structural bottleneck | Invent an intermediate object Q with explicit admissibility, computability and a sound map or lift back to the original problem. Derive distinct consequences when available. | A generative lemma, invariant, observer or representation. Preserve a single useful result if no second consequence follows. Do not label a proxy as the target or mistake an abstraction witness for a realizable original one. |
+| The allowed language or operations cannot express the target | Show the obstruction relative to the actual primitive set; add or change one lawful primitive, representation, observation or operation; construct a witness in the changed class. | An expressive capability, not a cosmetic rename. Mark changed assumptions and whether original-world realization exists. A proof for a restricted grammar does not exclude all algorithms. |
+| A mechanism from another field appears useful | Map states, relations, constraints and allowed interventions; derive a target-side consequence or a boundary on transfer. | Separate structural analogy, observational correspondence and intervention-preserving mechanism. A passive fit alone does not transport a policy guarantee. |
+| A desired outcome is reachable by several histories | Construct admissible predecessor paths backward, then replay their transition law forward with shared latent parameters and resource constraints. | A precursor, obstruction, or early discriminator. A possible path does not establish the historical cause or its probability. |
+| A correct theorem or mechanism lacks practical realization | Extract its functional property; invent the missing sensing, actuation, computation or coordination arrangement; check operating envelope and feedback. | A conditional application architecture. Distinguish inherited guarantees from engineered assumptions and real performance. Commercial value is a separate question. |
+| A solution benefits one objective but hides another | Preserve a valid complementary candidate with its distinct mechanism and downstream consequence. Compare in the same admissible worlds where possible. | Keep useful scientific diversity and alternatives; do not count notational variants or force arbitrary weights. |
+| Knowledge of the state is not needed to decide | Seek a target-specific invariant or common feasible action; if a distinction still matters, design a feasible timely measurement or policy. | Useful partial identification or control. Do not assume a guarantee transfers from passive data to an intervention. |
+
+Use direct reasoning or, for a genuinely separate specialist operation, consult Certified Generative Observer, Representation Escape, Mechanism Bridge Validator, Reverse Scenario Discovery, Research-to-Application Compiler, Target-First Inference, Robust Intervention Designer or Observability Design as appropriate. No dependency on their availability; do not make a second Skill repeat work already done. For consequential transfer, [semantic-interoperability.md](semantic-interoperability.md) is a pinned explanatory resource, not a required schema.
+
+## Example 1: invent a reusable intermediate, not just another answer
+
+Consider a finite sequence of known, ordered, signed cash flows d_1,...,d_n in one unit, with no borrowing and cash never negative. Define S_0=0 and S_k=sum_{i<=k} d_i. The prefix-deficit functional B*=max_{0<=k<=n}(-S_k) is a sufficient and necessary initial buffer: B+S_k>=0 for every k iff B>=B*. This is a construction and its certificate in the same admissible class.
+
+It yields distinct consequences from one object. (1) A terminal surplus does not imply intermediate feasibility. (2) If a new obligation c>=0 enters at event j, with no other changes, the new minimum is max(max_{0<=k<j}(-S_k), c+max_{j<=k<=n}(-S_k)). Thus the timing-sensitive buffer effect need not equal c. This supplies a concrete design target: move or reserve funding before the binding prefix, if such actions are lawful. The example does not model credit creation, competing reservations or default; adding those changes the state and may invalidate the scalar sufficiency. A net total is not a substitute for the ordered trajectory.
+
+## Example 2: escape a representation with a legitimate new observable
+
+Take three labeled states on an oriented ring, initially uniformly distributed, with deterministic clockwise or counterclockwise steps. At every time both laws yield the same one-time population marginals, even with exact observations. The signed oriented one-step transition observable differs (+1 versus -1). To infer the direction, propose linked consecutive state observations or an actual transition counter, not an algebraic transformation of the original marginal record. This is a change of available observation capability, not a proof that the original data determine the hidden direction. Check tracking, temporal resolution and physical preparation in an application. If those observations cannot be obtained, retain the nonidentifiability result or investigate a different target.
+
+## Reuse and provenance
+
+The prefix construction is an elementary stock-flow illustration motivated by the recovered REFLEX liquidity and timing research (W2b archived-model-lessons and 2026-11-21 actionable-information note). The ring illustration is an elementary model motivated by FSDP hidden-current / observation-equivalence reports, not a reproduction of their physical models. The existing constructive-transfer.md contains distinct earlier fiber-preservation and complementary-action derivations; use them when needed. These examples add concrete ways to choose or invent an operation; no claim of new mathematical priority or skill benefit follows.
