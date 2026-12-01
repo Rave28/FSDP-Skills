@@ -1,0 +1,34 @@
+# Finite temporal bridge — tool contract
+
+## Model JSON
+
+The model is a bounded, explicit nondeterministic event-labelled directed graph. It represents **all** choices, not a controller or strategy game. Fields:
+
+- `states`: distinct nonempty string names; `initial`: nonempty subset.
+- `edges`: triples `[source,destination,[event labels]]`; event labels are sets, with simultaneity within a step. Empty label set means silence. Parallel edges allowed. `terminal`: optional states without outgoing edges. Totalization appends one self-loop per sink in `states` order: `__stop__` for declared terminal and `__deadlock__` otherwise. Do not put those two reserved labels on input edges. The terminal event is repeated on the artificial suffix; do not use it as evidence of repeated physical completion. A contract may forbid `__deadlock__`. Fairness can exclude such a path, so examine the unconditional case as well.
+- `spec`, `intent`: each optional object with `forbidden` list of labels (none may occur anywhere) and `responses` list. Each rule has distinct `id` within its contract, `trigger` nonempty list and `response` nonempty list. Lists are disjunctions; semantics is `G(any trigger -> F(any response))`, inclusive same-edge response. An acknowledgement satisfies all earlier coalesced matching triggers in that rule, not one acknowledgement per request occurrence. Rules do not require a trigger to occur, acknowledgement authenticity or exclusivity. Model those explicitly if needed. The two contracts can use different rules. They are conjunctive contracts, not arbitrary LTL.
+- `justice`: list of nonempty event-label sets; each must occur infinitely often (GF disjunction). Default none. This is unconditional event recurrence, **not** weak/strong enabled-action fairness. `justice_windows`, if supplied, is a list of positive integer B aligned with justice groups; in every B consecutive edges that group's event appears. All qualitative audits use only `justice`, not windows. Windows add a separate conditional quantitative guarantee and an independent existence check. Even one feasible bounded-justice trace is not a proof of realizability by an actual scheduler. An artificial stop suffix may make a justice group infeasible; do not conceal termination.
+
+## Output
+
+`implementation_spec` and `implementation_intent` are universal over all admitted fair infinite traces in the given graph. `spec_to_intent` is the implication restricted to the *supplied universe* of graph paths satisfying the written spec under the same justice; `intent_to_spec` reverses it. If the graph is just one implementation, the implication is only about that implementation, not arbitrary implementations. A broader claim needs an independently justified common universe.
+
+`HOLDS` means no counterexample in a nonempty admitted set. `VIOLATED` has a replayable lasso. `NO_ADMITTED_TRACE` means no trace satisfying assumptions (including antecedent contract for implication). `trigger_possible` separately reports reachability of a trigger on admitted paths, not full vacuity/mutation analysis. Missing trigger means a response obligation may hold trivially. An admitted trace witness does not show every individual obligation was triggered.
+
+Lasso format `{ "start": "state", "prefix": [edge indices], "cycle": [edge indices] }`. Indices are zero-based in input edges followed by the totalization edges. Cycle nonempty, closes at its starting original state; repeated forever. `temporal_bridge.py MODEL.json WITNESS.json` replays path and evaluates each contract using prefix and repeated-cycle event semantics rather than the SCC computation. It also checks bounded justice when supplied. A negative result can be exact in model without deciding why the actual code fails.
+
+`deadlines`: per intent response, on the base model under qualitative justice. False qualitative response -> `QUALITATIVE_RESPONSE_FALSE` (no bound from this operation, not a proof of failure under strengthened windows). No admitted trace -> `NO_ADMITTED_TRACE`. No pending state on a fair path -> zero delay if a trigger occurred; otherwise vacuity. If pending cycles can be pumped on a fair-extendable path and no windows given -> `QUALITATIVE_ONLY`, no finite uniform edge bound. Otherwise `CONDITIONAL_EDGE_BOUND`: upper bound on subsequent edges after an unanswered trigger, plus SCC decomposition and missing justice groups. Without windows and with an acyclic fair-live pending graph the bound is exact; with windows it is conservative in general. `bounded_justice_feasibility` checks for an actual infinite path under the windows alone, with `SEARCH_LIMIT` if too large. Do not report conditional deadline as meaningful when no such path exists. The output says nothing about elapsed seconds without a valid edge-duration bound.
+
+## Refinement map JSON
+
+`concrete`, `abstract`: models in the above schema. Declare `intent` only on abstract; concrete may have its own justice but not contracts or bounded windows. `state_map`: total mapping concrete states to abstract states. `hidden`: event labels to erase, none named by abstract transition/intent/justice, or concrete justice, and no reserved events. Local checks require mapped initial states, and every concrete edge maps either to an exact abstract edge with the projected event set or a silent stutter with unchanged abstract state. This is a local stutter-step simulation condition, not full language inclusion under fairness. Even unreachable concrete edges are checked. The tool evaluates abstract intent on the abstract model and on the projected concrete graph preserving concrete histories; it separately checks whether every abstract justice condition holds along every admitted concrete path. An implication for the entire real system needs source-to-model correspondence, correct hidden-event selection and scheduling semantics. Abstract justice is not automatically imported into the concrete model. The witness indices for projected concrete results retain original edge indexing and totalization order. No arbitrary state predicates, quantitative clock refinement, general trace-language inclusion or strategy synthesis.
+
+## Limits and commands
+
+Standard-library Python. Input graph <=128 states, <=2048 explicitly listed edges, <=10 combined response rules, <=16 justice sets; reachable products capped at 30,000 vertices and 300,000 edges. Output on invalid input or search limit is explicit; neither is infeasibility. A candidate graph with no concrete execution evidence does not certify the code. This helper is not a protected FSDP checker and must not be used to change frozen evaluation protocols.
+
+```sh
+python -B scripts/temporal_bridge.py examples/aggregate-response.json
+python -B scripts/temporal_bridge.py examples/bounded-progress.json
+python -B scripts/refinement_map.py examples/hidden-stutter.json
+```

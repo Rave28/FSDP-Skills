@@ -1,0 +1,13 @@
+interface:
+  display_name: Spec Driven Development
+  short_description: Specify testable requirements and critical stateful obligations;
+    preserve actual approvals.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

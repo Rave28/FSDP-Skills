@@ -1,0 +1,77 @@
+{
+  "states": [
+    "s",
+    "a",
+    "b"
+  ],
+  "initial": [
+    "s"
+  ],
+  "edges": [
+    [
+      "s",
+      "a",
+      [
+        "reqA"
+      ]
+    ],
+    [
+      "a",
+      "b",
+      [
+        "reqB"
+      ]
+    ],
+    [
+      "b",
+      "a",
+      [
+        "ackB"
+      ]
+    ],
+    [
+      "a",
+      "a",
+      [
+        "ackA"
+      ]
+    ]
+  ],
+  "spec": {
+    "responses": [
+      {
+        "id": "aggregate",
+        "trigger": [
+          "reqA",
+          "reqB"
+        ],
+        "response": [
+          "ackA",
+          "ackB"
+        ]
+      }
+    ]
+  },
+  "intent": {
+    "responses": [
+      {
+        "id": "A",
+        "trigger": [
+          "reqA"
+        ],
+        "response": [
+          "ackA"
+        ]
+      },
+      {
+        "id": "B",
+        "trigger": [
+          "reqB"
+        ],
+        "response": [
+          "ackB"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+interface:
+  display_name: Planning And Task Breakdown
+  short_description: Breaks work into ordered tasks. Use when you have a spec or clear
+    requirements and need to break work into implementable tasks. Use when a task
+    feels too large to start, when yo...
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

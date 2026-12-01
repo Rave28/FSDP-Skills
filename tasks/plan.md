@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W04A.1-2 complete; remaining three admission candidates
+
+W04A.2 Doubt-Driven Development 1.2 RESTORE_ENHANCE merged by PR #35 at `affa0a09c8d3015f375a3ed0003064bd3d0bfcd8`; reviewed and main tree `de3ac3f3e7400f217e455ffd7425e56c336fcb55`; PR CI 46646396807 and main CI 46646597836 succeeded. Six public receiver/worker regressions, two restored references. W04A.1 remains closed.
+
+W04A.3 Premortem 1.2 RESTORE_ENHANCE: restore two exact W4d resources; fix rating/premise divergence across report formats. W04A.4 Spec-Driven Development unversioned KEEP: preserve exact 12-file owner. W04A.5 Planning and Task Breakdown 1.1 ENHANCE: admit nested converted baseline, correct unconditional planning/approval/file-count constraints and add coupled activation acceptance. All three packages locally validated. Shared public fixture 14 tests passed; see `docs/W04A_REMAINING_OWNER_NOTES.md`. The three rows remain IN_PROGRESS pending exact PR/main CI. 66 reconciled, 170 review-pending, three in progress, 16 special; denominator 255 and 57 batches unchanged.
+
+## Next exact run card — W04A remaining-owner admission and batch closure
+
+`W04A_03_05_EXACT_TREE_ADMISSION_AND_BATCH_CLOSURE`
+
+Confirm PR and main CI for the three coupled remaining owners, then record exact-tree closure of their workfront rows and W04A batch result. Preserve all source, uncertainty, and native-installation limits. After closure, W03D rank 14 is next; do not execute W03D within this W04A window.
+
+## Previous checkpoints and planning record (retained for provenance)
+
 ## Current checkpoint — W04A.1 complete; W04A.2 admission candidate
 
 Source-Driven Development v1.4 KEEP_NEWER admitted through PR #34 at `81f01d5b814940f792797eef4245cf958c5b8e0b`; exact reviewed and main tree `8b2c57738db5ac6bf2edcb1c644aa162e869982c`; PR CI 46645399098 and main CI 46645579892 successful. Preserve all 18 selected files, 80 existing tests and six public SQLite integration tests. Local evidence and remote admission remain distinguished in the owner record. W02F remains closed.

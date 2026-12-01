@@ -223,3 +223,12 @@
 
 - Restore Doubt-Driven Development 1.2 from the current unversioned cumulative owner and two missing exact W4d references. Keep eight current non-entrypoint files unchanged; clarify shared-premise challenge, conditional semantic transfer, egress/credential boundaries and escalation without waiving necessary checks. Review four historical trees and eight origin records; preserve the unavailable-container boundary.
 - Add a six-case public synthetic SQLite worker/receiver fixture. Local checks can agree despite a duplicated receiver effect after lost acknowledgement; atomic receiver-local deduplication and effect plus payload binding prevent duplication in the tested traces. No independent model review, production guarantee, native installation or measured efficacy. W04A.2 remains IN_PROGRESS pending CI and observed admission.
+
+## Reconciliation W04A.2 — verified closure
+
+- PR #35 merged at `affa0a09c8d3015f375a3ed0003064bd3d0bfcd8`; exact reviewed tree `de3ac3f3e7400f217e455ffd7425e56c336fcb55`; PR CI 46646396807 and main CI 46646597836 succeeded. Close only the verified row.
+
+## Reconciliation W04A.3-5 (2026-12-01) — admission candidate
+
+- Premortem 1.2 restores two exact W4d references and fixes HTML/Markdown disagreement: explicit invalid ratings and invalid supplied premises are rejected; legacy omitted medium is marked not assessed. Preserve all valid explicit labels and prior layout. Spec-Driven Development KEEP exact 12-file unversioned owner; verify supplied finite examples and liveness/fairness negative cases without helper changes. Planning and Task Breakdown 1.1 reconciles the nested baseline, preserves DoD and decomposition, makes planning/approval/file-count constraints scope-sensitive and adds optional coupled activation acceptance.
+- 25 selected files and three validated packages. 14 local public test methods passed; initial baseline exposed six failed assertions/subtests before repair. Shared resource and atomic visibility witnesses remain conditional on declared models; no production or model-performance claim. See docs/W04A_REMAINING_OWNER_NOTES.md. 66 prior catalog owners unchanged. Three workfront rows IN_PROGRESS until exact PR/main CI. No protected study replay or native installation.

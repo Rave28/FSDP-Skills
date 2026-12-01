@@ -1,0 +1,121 @@
+{
+  "states": [
+    "s",
+    "p0",
+    "p1",
+    "p2",
+    "p3",
+    "done"
+  ],
+  "initial": [
+    "s"
+  ],
+  "edges": [
+    [
+      "s",
+      "p0",
+      [
+        "req",
+        "tick"
+      ]
+    ],
+    [
+      "p0",
+      "p0",
+      [
+        "idle"
+      ]
+    ],
+    [
+      "p0",
+      "p1",
+      [
+        "tick"
+      ]
+    ],
+    [
+      "p1",
+      "p1",
+      [
+        "idle"
+      ]
+    ],
+    [
+      "p1",
+      "p2",
+      [
+        "tick"
+      ]
+    ],
+    [
+      "p2",
+      "p2",
+      [
+        "idle"
+      ]
+    ],
+    [
+      "p2",
+      "p3",
+      [
+        "tick"
+      ]
+    ],
+    [
+      "p3",
+      "p3",
+      [
+        "idle"
+      ]
+    ],
+    [
+      "p3",
+      "done",
+      [
+        "tick",
+        "ack"
+      ]
+    ],
+    [
+      "done",
+      "done",
+      [
+        "tick"
+      ]
+    ]
+  ],
+  "justice": [
+    [
+      "tick"
+    ]
+  ],
+  "justice_windows": [
+    3
+  ],
+  "spec": {
+    "responses": [
+      {
+        "id": "reply",
+        "trigger": [
+          "req"
+        ],
+        "response": [
+          "ack"
+        ]
+      }
+    ]
+  },
+  "intent": {
+    "responses": [
+      {
+        "id": "reply",
+        "trigger": [
+          "req"
+        ],
+        "response": [
+          "ack"
+        ]
+      }
+    ]
+  }
+}
