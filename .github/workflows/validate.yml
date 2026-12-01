@@ -72,3 +72,5 @@ jobs:
         run: python3 -B -m unittest discover -s tests -p 'test_w03a_consumer_composition.py' -v
       - name: W03A.5 recursive scientific offspring regressions
         run: python3 -B -m unittest discover -s tests -p 'test_w03a_recursive_offspring.py' -v
+      - name: W03B.1 target first aggregate contract regressions
+        run: python3 -B -m unittest discover -s skills/target-first-inference/tests -v

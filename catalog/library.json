@@ -670,6 +670,33 @@
     },
     {
       "files": {
+        "SKILL.md": "5fb2aaa22709cb7302386794293468166011a0498934a0a0e2b8109f3c265831",
+        "agents/openai.yaml": "7a15d6dffb73fdba7df6a38caf274cd6bbe398723d79fca89a2b1c53e7cb37da",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/aggregate-target.json": "b435a7c0cfedb58a3e910b33bc0496b4d58b662bc7c9e4b95b3a30a831f08297",
+        "references/affine-contract.md": "544949d10ec7f98ee74a6bff28595979635c0b95e375d93aacc5966707365568",
+        "references/aggregate-target-certificates.md": "2c5ae5ad361843946fac21a4b009774c2f0ad017753578545e1e2023b8ebfb70",
+        "references/boundaries-and-examples.md": "2ae2bed2bcd952c810827bea8b3279a63f548a7138e4d60e0068bc11b78c817d",
+        "references/decision-time-sufficiency-w4h.md": "ea6508b940c559929fd36b50b439332f6a9ba74bae4db0d2787ca4b485372428",
+        "references/finite-contract.md": "05f2214a8826fa11756dddb7ad06dbcbe9ad2b56da0b0e0a7175af5dabe3f01d",
+        "references/joint-history-invariants.md": "e83fb994b5cb2df402c1cb0af1695c4631622e9c08bcb5862a13dac0dc3cdb17",
+        "references/linear-contract.md": "489826af051b3f5504833e5bd1a4941c87782887fd2a1066f54b0ac94358b105",
+        "references/provenance.md": "decb1ae44827be6a0e863f25e63e1277100422d5d1ccb75922668efb5f67bd50",
+        "scripts/affine_decision.py": "78a3b7a7152a8ce7e7a5ce48cefc267966fa19c2ca2ec93f6c9508a8691ff6cb",
+        "scripts/aggregate_target.py": "7ce4cd2339b64a985027e4955253f0a56d47bc1e330e87483cd4f4fcd5310a50",
+        "scripts/finite_target.py": "c2fa0fde0a03067842dae7edd4a3fcec875c98d0b67f84f14831988ff5e37600",
+        "scripts/linear_target.py": "f4102c1f9bbb170f69bde9cfca5d8d9b498cab4fe4696946c2a849f0c3c8ae91",
+        "tests/test_aggregate_target.py": "ca5c63dd2d9188dc8d3b382f8a8e107bbe8d5099f0771064af6899ee79a63b0a"
+      },
+      "last_change_note": "Reconcile four historical maps, preserve all 13 paths, add optional exact one-aggregate target interval with attained endpoint witnesses, dual certificates and precision boundary. 21 contract tests, 4,374 finite oracle cases and unchanged legacy helpers.",
+      "name": "target-first-inference",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/target-first-inference.json",
+      "status": "ADMITTED",
+      "version": "1.3"
+    },
+    {
+      "files": {
         "SKILL.md": "13b34808e2080f5ec7290470e7d7208fda84fde0467008fc2202f64cc3fa3972",
         "agents/openai.yaml": "7bbd1b9b3491ef980d96e4ed7f6d1f8ab27a00dfcc832c8199810aa4667132b1",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
