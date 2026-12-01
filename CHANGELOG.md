@@ -67,3 +67,10 @@
 - Admit Operational State Reconciler 1.1, preserving the historical state-conflict workflow and all five resource paths. Add optional exact-scope state-slot projection with declared precedence, as-of filtering, provisional controlling records and distinct completion versus activity assessments.
 - Keep evidence-kind-specific action predicates: observed execution cannot replace a required owner decision and vice versa. Local verification: 45 contract test methods, including a 36-case exhaustive truth-table subtest; six additional tests exposed gaps in the new prototype and passed after repair. Exact package tested independently after extraction.
 - Apply to the observed W02C.3 snapshot: merge and main CI criteria met, recorded activity still IN_PROGRESS, native installation NOT_VERIFIED. Record PR 9 merge and successful main CI 46565813519. No automatic authority, execution, native installation or measured model benefit.
+
+## Reconciliation W02C.5 (2026-12-01)
+
+- Admit Cross-Account Evidence Transfer 1.1. Preserve three historical packages and all six resource paths; retain backup icon where the cumulative seed differs only cosmetically.
+- Add optional receiver-bound dependency closure: distinguish scoped transfer review, packet inspection, original-byte access, retained evidence class and actual native authority. Bind exact item, dependency and destination scope; preserve alternative support routes, reject cyclic declared graphs, and report blocked dependencies without inferring claim validity or authorizing disclosure.
+- Local verification: 47 contract test methods, including 64 finite support-route combinations checked against a Boolean oracle; exact package tested after extraction. Prior W02C.4 package and test-log hashes matched local provenance. Receiving-side receipts in the worked case are synthetic; no actual cross-account transfer, native install, privacy certification or measured model benefit.
+- Record observed W02C.4 PR 10 merge and successful main CI 46566587262.

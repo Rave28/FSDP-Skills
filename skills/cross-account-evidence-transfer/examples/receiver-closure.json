@@ -1,0 +1,131 @@
+{
+  "items": [
+    {
+      "classification": "ORDINARY",
+      "evidence_class": "LOCALLY_CHECKED",
+      "id": "a",
+      "kind": "SOURCE",
+      "mode": "POINTER_ONLY",
+      "original_sha256": "3660f65c16bfd44f6a8b541b250152c9a03336b5f001beb246175a2073cd2d7c",
+      "payload_sha256": "7758f07dc8726146fe649f4c080e7f95f8e045250b3e64197ed5f33442bf742d",
+      "revision": "r1",
+      "source_status": "OPENED_ORIGINAL_BYTES"
+    },
+    {
+      "classification": "ORDINARY",
+      "evidence_class": "LOCALLY_CHECKED",
+      "id": "b",
+      "kind": "SOURCE",
+      "mode": "COPIED_ALLOWED",
+      "original_sha256": "aecc43a059b5080a4048bc69686d286da1b7193ffc140a84581f8efaa107ae4c",
+      "payload_sha256": "aecc43a059b5080a4048bc69686d286da1b7193ffc140a84581f8efaa107ae4c",
+      "revision": "r1",
+      "source_status": "OPENED_ORIGINAL_BYTES"
+    },
+    {
+      "classification": "ORDINARY",
+      "evidence_class": "CONDITIONAL",
+      "id": "c",
+      "kind": "CLAIM",
+      "mode": "SANITIZED_DERIVATIVE",
+      "payload_sha256": "7758f07dc8726146fe649f4c080e7f95f8e045250b3e64197ed5f33442bf742d",
+      "revision": "r1",
+      "routes": [
+        [
+          {
+            "basis": "ORIGINAL",
+            "id": "a",
+            "record_sha256": "6ed27228e58ac5acad881c1ba936963419ff62dce22c0e4efa0a1ef55a7bfdab"
+          }
+        ],
+        [
+          {
+            "basis": "ORIGINAL",
+            "id": "b",
+            "record_sha256": "e0c0ab63019637a7294ee54b745a8c9c708d968ec883b17962df31d5ea6c7ea5"
+          }
+        ]
+      ]
+    },
+    {
+      "classification": "ORDINARY",
+      "evidence_class": "CONDITIONAL",
+      "id": "h",
+      "kind": "AUTHORITY",
+      "mode": "SANITIZED_DERIVATIVE",
+      "payload_sha256": "7758f07dc8726146fe649f4c080e7f95f8e045250b3e64197ed5f33442bf742d",
+      "revision": "r1",
+      "routes": [
+        [
+          {
+            "basis": "REFERENCE",
+            "id": "c",
+            "record_sha256": "69064c00e062ed94a200760f6a3079c8281c6ba3a150608596e8d227ce9d3288"
+          }
+        ]
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "binding": "5a9abf472bcaaefbd5db2cb31316ac9359b9fcb0e1e9f601be90230d165d36ed",
+      "kind": "TRANSFER_REVIEW",
+      "outcome": "PASS",
+      "sha256": null
+    },
+    {
+      "binding": "5a9abf472bcaaefbd5db2cb31316ac9359b9fcb0e1e9f601be90230d165d36ed",
+      "kind": "PACKET_CHECK",
+      "outcome": "PASS",
+      "sha256": "7758f07dc8726146fe649f4c080e7f95f8e045250b3e64197ed5f33442bf742d"
+    },
+    {
+      "binding": "cfaa69b73c73e6c339cf6f49eb67ba82d7df9934dee719c3767e95722703b057",
+      "kind": "TRANSFER_REVIEW",
+      "outcome": "PASS",
+      "sha256": null
+    },
+    {
+      "binding": "cfaa69b73c73e6c339cf6f49eb67ba82d7df9934dee719c3767e95722703b057",
+      "kind": "PACKET_CHECK",
+      "outcome": "PASS",
+      "sha256": "aecc43a059b5080a4048bc69686d286da1b7193ffc140a84581f8efaa107ae4c"
+    },
+    {
+      "binding": "7b9a6ec189e710fb11cd345fe11b3aef0c564e848fc67a3341b5dd874c75cb47",
+      "kind": "TRANSFER_REVIEW",
+      "outcome": "PASS",
+      "sha256": null
+    },
+    {
+      "binding": "7b9a6ec189e710fb11cd345fe11b3aef0c564e848fc67a3341b5dd874c75cb47",
+      "kind": "PACKET_CHECK",
+      "outcome": "PASS",
+      "sha256": "7758f07dc8726146fe649f4c080e7f95f8e045250b3e64197ed5f33442bf742d"
+    },
+    {
+      "binding": "787f35053258ea5bb02aa00fef628a6ac224b2d11c0a4120d942ca88da16db3d",
+      "kind": "TRANSFER_REVIEW",
+      "outcome": "PASS",
+      "sha256": null
+    },
+    {
+      "binding": "787f35053258ea5bb02aa00fef628a6ac224b2d11c0a4120d942ca88da16db3d",
+      "kind": "PACKET_CHECK",
+      "outcome": "PASS",
+      "sha256": "7758f07dc8726146fe649f4c080e7f95f8e045250b3e64197ed5f33442bf742d"
+    },
+    {
+      "binding": "cfaa69b73c73e6c339cf6f49eb67ba82d7df9934dee719c3767e95722703b057",
+      "kind": "ORIGINAL_CHECK",
+      "outcome": "PASS",
+      "sha256": "aecc43a059b5080a4048bc69686d286da1b7193ffc140a84581f8efaa107ae4c"
+    }
+  ],
+  "scope": {
+    "destination": "lab-b",
+    "origin": "lab-a",
+    "packet_id": "synthetic-1",
+    "purpose": "reference-continuity"
+  }
+}

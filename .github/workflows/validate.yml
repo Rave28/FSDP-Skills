@@ -54,3 +54,5 @@ jobs:
         run: python3 -B -m unittest discover -s skills/temporal-attribution-auditor/tests -v
       - name: W02C.4 operational state contract regressions
         run: python3 -B -m unittest discover -s skills/operational-state-reconciler/tests -v
+      - name: W02C.5 cross account transfer contract regressions
+        run: python3 -B -m unittest discover -s skills/cross-account-evidence-transfer/tests -v
