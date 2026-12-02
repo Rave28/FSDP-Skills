@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "id": "unit",
+      "capacity": 1,
+      "order_cost": 1,
+      "holding_cost": 0,
+      "shortage_cost": 4,
+      "terminal_cost": 0
+    }
+  ],
+  "initial": [
+    0
+  ],
+  "lead_time": 0,
+  "shared_capacity": [
+    0,
+    1
+  ],
+  "scenarios": [
+    {
+      "id": "low",
+      "probability": "1/2",
+      "periods": [
+        {
+          "signal": "unknown",
+          "demand": [
+            0
+          ],
+          "supply": [
+            1
+          ]
+        },
+        {
+          "signal": "unknown",
+          "demand": [
+            0
+          ],
+          "supply": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "high",
+      "probability": "1/2",
+      "periods": [
+        {
+          "signal": "unknown",
+          "demand": [
+            1
+          ],
+          "supply": [
+            1
+          ]
+        },
+        {
+          "signal": "unknown",
+          "demand": [
+            1
+          ],
+          "supply": [
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

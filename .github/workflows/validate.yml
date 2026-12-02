@@ -332,3 +332,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/network-resilience-and-design/tests -v
           python3 -B skills/network-resilience-and-design/scripts/observation_network.py skills/network-resilience-and-design/examples/outage-observation.json
+      - name: W06G1.4 correlated scenario-tree inventory and preserved stock regressions
+        run: |
+          python3 -B -m unittest discover -s skills/inventory-production-system-design/tests -v
+          python3 -B skills/inventory-production-system-design/scripts/scenario_inventory.py skills/inventory-production-system-design/examples/correlated-regimes.json

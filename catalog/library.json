@@ -2341,6 +2341,31 @@
     },
     {
       "files": {
+        "SKILL.md": "85123d441b4e17234242c2b59bdaf8a15008beb4b39ee463956107485fd24e2c",
+        "agents/openai.yaml": "8777cc804f645d478f734e4b9ce748535bec350357958a4537e8da8ae3fa5146",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/adaptive-stock.json": "2413cd61e8ab6b81dea4a1d668f7e85ab86cc061dc6994a5d5c795f3cef99353",
+        "examples/correlated-regimes.json": "6bffbc3cfb2be32ed334dd9701f5b5a5c8cca57b1ad21d89beb99005eea3c383",
+        "examples/joint-supply.json": "d0199b1bf045c3e6e145fd72e56856bb14f485818897406020a2c08dc7420c0a",
+        "examples/lead-time.json": "9d041b49b7c1536338f46f9209bbce165964d709e40323fc4e76c2e6f2b47c12",
+        "examples/shared-production.json": "2f1d425018637c45f3f7bac2ee0610b4224b59037203785f8a5d9c6a7624ccfa",
+        "references/inventory-contract.md": "e67de17943b76a6051d3c9af7f2b4ed587394a264b149314494554d12b537549",
+        "references/scenario-inventory-contract.md": "d3558447c814277bcd9486150f414a5a94625910ceae2f6aed04379ab4a3e7c9",
+        "scripts/inventory.py": "5a7e8ff48eb13522d8b597e5f4e2b5639f45804a1ea7cd98a368087d6a57af75",
+        "scripts/practical_exact.py": "1477a5836e30c772977bcf9c7da14926da3416b58e2ff2858d0a466d643f0084",
+        "scripts/scenario_inventory.py": "7e3297e68f5dab223caa5e3cf184ad1365815389bdea2f8c0199137d09a648eb",
+        "tests/test_inventory.py": "8eb86a7e4bcbd13ba727b0b48737684327e5be84d403a31a65008af5e7410021",
+        "tests/test_scenario_inventory.py": "02c82750651437617e712205bfcb6d5f421b9af540f0718db41d0c0f42f47193"
+      },
+      "last_change_note": "Preserve independent-period inventory DP and its stock-flow semantics; add finite correlated scenario paths with explicit predecision signals, full observed past demand/offered supply, nonanticipative orders and exact forward replay.",
+      "name": "inventory-production-system-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/inventory-production-system-design.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "894b746f09191be6a25db58a7bc5f923760dd094da015b1c7d14e55add688c95",
         "agents/openai.yaml": "7b2cb860ec74fe63b1591b136a03e48f969187e81801f46a69f82481cbfd8e88",
         "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
