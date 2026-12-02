@@ -6,7 +6,7 @@
   "base_main": "9e79b9d8c54c36dbf12b44293f43c6e8d4b17b73",
   "base_tree": "da5a8f4dbc522fb7613639b1bb84589e876d236b",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
-  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
   "source_binding": {
     "backup_entrypoint": "skills/chatgpt-compatible-agent-skills/converted-skills/code-simplification/SKILL.md",
     "backup_entry_sha256": "c93385de2c94982e47336aef0e47a786db20da0db0dd2938444a3e0baf12b915",
@@ -52,5 +52,23 @@
     "Benchmark uses existing unchanged algorithms, two local synthetic graphs, 15 paired alternating warm repetitions per case, exact output equality; no universal speedup/crossover, new algorithm, hardware or model-performance claim.",
     "Full local repository clone unavailable; actual exact-tree repository-wide CI required. No new installed dependencies, paid actions, native installation, protected replay or deployment."
   ],
-  "rollback": "Revert scoped owner admission and dependent receipts/status by reviewed branch/PR; preserve historical bytes and native installation."
+  "rollback": "Revert scoped owner admission and dependent receipts/status by reviewed branch/PR; preserve historical bytes and native installation.",
+  "local_state_before_remote_admission": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 60,
+    "pr_head": "b7416f6aae8ca66ef081c1f9100fdd27892b5803",
+    "pr_ci": 46778112360,
+    "pr_ci_conclusion": "success",
+    "merge": "aa1705478c9682324a6b7d44edf01966e1c7fde1",
+    "reviewed_repository_tree": "c39bcc4bc9acc70fa33820f6c8982a21d01b8d36",
+    "observed_main_tree": "c39bcc4bc9acc70fa33820f6c8982a21d01b8d36",
+    "main_ci": 46778237234,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_new_step": "W04D preserved scientific and observable state contracts",
+    "required_new_step_conclusion": "success",
+    "scope": "Four exact selected owner trees, 108 prior owner trees unchanged. Local and actual CI deterministic scientific, state and synthetic HTTP protocol checks; no browser rendering, live provider, native installation or model-performance validation."
+  },
+  "admission_scope": "Source reconciliation, exact package and Git tree identities, scoped deterministic tests and actual CI; no native installation or live runtime claim.",
+  "next": "Reopen only upon a material new source, functional defect or unsupported claim."
 }
