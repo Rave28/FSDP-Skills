@@ -1,0 +1,143 @@
+{
+  "minimum_commitment": "1/4",
+  "arms": [
+    {
+      "id": "A-self-serve",
+      "opportunities": [
+        {
+          "id": "A-self-serve1",
+          "eligible": true,
+          "exposed": true,
+          "interest": "yes",
+          "completion": "yes",
+          "commitment": "yes"
+        },
+        {
+          "id": "A-self-serve2",
+          "eligible": true,
+          "exposed": true,
+          "interest": "yes",
+          "completion": "yes",
+          "commitment": "unknown"
+        },
+        {
+          "id": "A-self-serve3",
+          "eligible": true,
+          "exposed": true,
+          "interest": "yes",
+          "completion": "no",
+          "commitment": "not_reached"
+        },
+        {
+          "id": "A-self-serve4",
+          "eligible": true,
+          "exposed": true,
+          "interest": "yes",
+          "completion": "no",
+          "commitment": "not_reached"
+        },
+        {
+          "id": "A-self-serve5",
+          "eligible": true,
+          "exposed": true,
+          "interest": "yes",
+          "completion": "no",
+          "commitment": "not_reached"
+        },
+        {
+          "id": "A-self-serve6",
+          "eligible": true,
+          "exposed": true,
+          "interest": "yes",
+          "completion": "no",
+          "commitment": "not_reached"
+        },
+        {
+          "id": "A-self-serve7",
+          "eligible": true,
+          "exposed": true,
+          "interest": "no",
+          "completion": "not_reached",
+          "commitment": "not_reached"
+        },
+        {
+          "id": "A-self-serve8",
+          "eligible": true,
+          "exposed": true,
+          "interest": "no",
+          "completion": "not_reached",
+          "commitment": "not_reached"
+        }
+      ]
+    },
+    {
+      "id": "B-assisted",
+      "opportunities": [
+        {
+          "id": "B-assisted1",
+          "eligible": true,
+          "exposed": true,
+          "interest": "yes",
+          "completion": "yes",
+          "commitment": "yes"
+        },
+        {
+          "id": "B-assisted2",
+          "eligible": true,
+          "exposed": true,
+          "interest": "yes",
+          "completion": "yes",
+          "commitment": "yes"
+        },
+        {
+          "id": "B-assisted3",
+          "eligible": true,
+          "exposed": true,
+          "interest": "yes",
+          "completion": "yes",
+          "commitment": "yes"
+        },
+        {
+          "id": "B-assisted4",
+          "eligible": true,
+          "exposed": true,
+          "interest": "yes",
+          "completion": "no",
+          "commitment": "not_reached"
+        },
+        {
+          "id": "B-assisted5",
+          "eligible": true,
+          "exposed": true,
+          "interest": "no",
+          "completion": "not_reached",
+          "commitment": "not_reached"
+        },
+        {
+          "id": "B-assisted6",
+          "eligible": true,
+          "exposed": true,
+          "interest": "no",
+          "completion": "not_reached",
+          "commitment": "not_reached"
+        },
+        {
+          "id": "B-assisted7",
+          "eligible": true,
+          "exposed": true,
+          "interest": "no",
+          "completion": "not_reached",
+          "commitment": "not_reached"
+        },
+        {
+          "id": "B-assisted8",
+          "eligible": true,
+          "exposed": true,
+          "interest": "no",
+          "completion": "not_reached",
+          "commitment": "not_reached"
+        }
+      ]
+    }
+  ]
+}

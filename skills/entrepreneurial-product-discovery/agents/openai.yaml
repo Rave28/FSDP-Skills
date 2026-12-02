@@ -1,0 +1,12 @@
+interface:
+  display_name: Evidence-Led Entrepreneurial Product Discovery
+  short_description: Turn concrete needs into discriminating offer tests
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

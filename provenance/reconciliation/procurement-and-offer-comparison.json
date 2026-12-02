@@ -1,0 +1,79 @@
+{
+  "name": "procurement-and-offer-comparison",
+  "stage": "W05C.3",
+  "version": "1.1-local",
+  "decision": "ENHANCE",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "base_main": "463e0cadf97c247cff53fd0f2c31a83cef6ed0c0",
+  "base_tree": "34f94485ed117d7f1ea46043534a2e4696542435",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "mount_entry_sha256": "8ef27ad65e4f30017a26abc0ee4117461268cb0c0aa18609bc94b03fb2b44c71",
+    "reader_mount_body_sha256": "56f0718fe5df2cc5479bda1ab5e5de23dea93f3999c3eda639b5f2010ff8ef50",
+    "mount_files": {
+      "SKILL.md": "8ef27ad65e4f30017a26abc0ee4117461268cb0c0aa18609bc94b03fb2b44c71",
+      "agents/openai.yaml": "a0ca9a794ac7491c1e23f7d2ede810a3fe5dc76763028796728d949bd67cfd2f",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/clinic.json": "0fbb8e787c5e09d27c557cf40b605df80d88782c18da797302abe0e5a9225182",
+      "references/quote-bundle-contract.md": "691895aab31d6198394eeabd21fb970677912471fd73557b10a7f51825b776fb",
+      "scripts/offers.py": "942811083c9b0badab91ff7540cfbe8ee088f833f858cf1bbbb2703490f98d01",
+      "tests/test_offers.py": "2184b658b95e9463c8e3d66efd73688ffed047f12944b44f03f73d3f1e237911"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "585539b7dd5710bbf9d0b432afb9e1022525a1a7cc68877005a70761da459519",
+        "entry_sha256": "8ef27ad65e4f30017a26abc0ee4117461268cb0c0aa18609bc94b03fb2b44c71",
+        "file_count": 7,
+        "heading": "Procurement & Offer Comparison v1.0"
+      }
+    ],
+    "origin_records": 1,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "0892156d558bedcfc34b39754c112db51baabec956494fc7bf48394b7ea7dee4",
+        "tree_sha256": "585539b7dd5710bbf9d0b432afb9e1022525a1a7cc68877005a70761da459519"
+      }
+    ],
+    "unresolved_origin_records": [],
+    "backup_entrypoint": "skills/procurement-and-offer-comparison/SKILL.md",
+    "backup_entry_sha256": "8ef27ad65e4f30017a26abc0ee4117461268cb0c0aa18609bc94b03fb2b44c71",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": "8ef27ad65e4f30017a26abc0ee4117461268cb0c0aa18609bc94b03fb2b44c71",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "56f0718fe5df2cc5479bda1ab5e5de23dea93f3999c3eda639b5f2010ff8ef50",
+    "reader_body_matches_mount": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 7,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "selected_files": {
+    "SKILL.md": "16767380b42480d3c2224f7835ca1fdd4864b0125fcb79d95e6022f30d7f7159",
+    "agents/openai.yaml": "a0ca9a794ac7491c1e23f7d2ede810a3fe5dc76763028796728d949bd67cfd2f",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/clinic.json": "0fbb8e787c5e09d27c557cf40b605df80d88782c18da797302abe0e5a9225182",
+    "references/quote-bundle-contract.md": "691895aab31d6198394eeabd21fb970677912471fd73557b10a7f51825b776fb",
+    "scripts/offers.py": "942811083c9b0badab91ff7540cfbe8ee088f833f858cf1bbbb2703490f98d01",
+    "tests/test_offers.py": "2184b658b95e9463c8e3d66efd73688ffed047f12944b44f03f73d3f1e237911"
+  },
+  "selected_git_tree": "444c0cb6d8e72e47763508bc0bae517cc47c59fe",
+  "package_sha256": "ebfbb2874372b5ac4c7cad3fde5c180d30941aba43933e23356ee6d8b204ad10",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths": [],
+  "unchanged_mount_files": 6,
+  "functional_delta": "Bind the jointly feasible exact quote basket and shared fees to payment timing, currency and available funds; preserve acquisition evidence when funding is unresolved, unchanged finite basket helper.",
+  "local_test_methods": 20,
+  "shared_suite_ref": "tests/w05c/test_commitment_composition.py",
+  "validation": "Complete package/CRC/member hashes and selected Git tree; unchanged original applicable helper regressions, shared fictional composition suite and source-bound desk contrast.",
+  "limits": [
+    "16 exact indexed member maps (106 file occurrences), 18 exact owner ZIPs, 27 origin records; nine parent-origin containers remain unverified. Full parent backup and seed containers not rebound. No exhaustive source claim.",
+    "Three actual reader bodies differ from the mount; EPD and Multi-Objective readers match older historical bodies, Market reader matches historical backup. Reconciliation preserves selected newer mounted operations and restores exact missing references. Reader/mount observations are not native installation evidence.",
+    "70 original helper tests and 11 shared synthetic tests plus eight original CLI examples. All original executable code and tests byte-preserved. Market and communication are instruction/resource skills; no separate executable suites. Communication case desk assessment only, not recipient comprehension.",
+    "Synthetic commitment, quote and cash ledgers are declared assumptions, not actual funds, demand, customer behavior, contractual authority or transactions. Finite incentive/subsidy model is conditional. No purchase, spending, contact, publication, native install, protected replay or measured model-benefit claim.",
+    "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
+  ],
+  "rollback": "Revert scoped admission and dependent receipts/status by reviewed branch/PR. Original historical source and installed host untouched."
+}

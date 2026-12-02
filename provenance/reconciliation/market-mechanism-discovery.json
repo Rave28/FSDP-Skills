@@ -1,0 +1,123 @@
+{
+  "name": "market-mechanism-discovery",
+  "stage": "W05C.2",
+  "version": "1.1-local",
+  "decision": "ENHANCE",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "base_main": "463e0cadf97c247cff53fd0f2c31a83cef6ed0c0",
+  "base_tree": "34f94485ed117d7f1ea46043534a2e4696542435",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "mount_entry_sha256": "52e9fea0058d9283a7f88306aaf542370839fba11a06551334b32698d7d4d063",
+    "reader_mount_body_sha256": "423752d3273b5fd26996163f3f7d8b2c1d29df22a7b8af63bef3358c7f6d63c5",
+    "mount_files": {
+      "SKILL.md": "52e9fea0058d9283a7f88306aaf542370839fba11a06551334b32698d7d4d063",
+      "agents/openai.yaml": "38956fb2d1f4ab877e04dcd90f73c73e0df461e5c6f90c4bd19587c88218492a",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/mechanism-construction.md": "afaca8abb5d459d28440e4b3ebd44078cd8f3a234ec2fbfd264a0634bc95f768"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "2f65e8d51217e28fb28963e3209c5656cf748112b94df0e90d556693b94dd42e",
+        "entry_sha256": "52e9fea0058d9283a7f88306aaf542370839fba11a06551334b32698d7d4d063",
+        "file_count": 3,
+        "heading": "Market Mechanism Discovery"
+      },
+      {
+        "tree_sha256": "d9691e83d5d48a3e31969235c4037e269182499f075f2afd6b0afbb85dfa9e31",
+        "entry_sha256": "52e9fea0058d9283a7f88306aaf542370839fba11a06551334b32698d7d4d063",
+        "file_count": 4,
+        "heading": "Market Mechanism Discovery"
+      },
+      {
+        "tree_sha256": "987b3834571ab9aa000e4ab045c8e30c087703702e657514b4ce243c466e56da",
+        "entry_sha256": "bc57b7b667cf45cd34fb45e15768eda03e1c3da49df2a26c3a231a4164712f05",
+        "file_count": 5,
+        "heading": "Market Mechanism Discovery — v1.0"
+      },
+      {
+        "tree_sha256": "df342dbf27e21a8dc93d07f603116e7795e25be51a4b9e35ca8ca34c687a54ba",
+        "entry_sha256": "bc57b7b667cf45cd34fb45e15768eda03e1c3da49df2a26c3a231a4164712f05",
+        "file_count": 6,
+        "heading": "Market Mechanism Discovery — v1.0"
+      }
+    ],
+    "origin_records": 7,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "d996d6b163139281c69af175ca495c8c712a1c2a76d6b16edc96c641f5601e44",
+        "tree_sha256": "d9691e83d5d48a3e31969235c4037e269182499f075f2afd6b0afbb85dfa9e31"
+      },
+      {
+        "archive_sha256": "ac4d10b938441d023b8feef4915da4ea3b60c217e151e8023d22f55129e146f0",
+        "tree_sha256": "2f65e8d51217e28fb28963e3209c5656cf748112b94df0e90d556693b94dd42e"
+      },
+      {
+        "archive_sha256": "1c22eb7c04d298408e098504db1640041eecd520c2619bb885bef9a77dc045c8",
+        "tree_sha256": "987b3834571ab9aa000e4ab045c8e30c087703702e657514b4ce243c466e56da"
+      }
+    ],
+    "unresolved_origin_records": [
+      {
+        "archive_sha256": "d6c70bad3bd9f3369e640c2f7fc08caf131fe1bdc73c525bd92d183c23660798",
+        "tree_sha256": "2f65e8d51217e28fb28963e3209c5656cf748112b94df0e90d556693b94dd42e"
+      },
+      {
+        "archive_sha256": "1bcd065f74060a055524b2d81cea73e6c9dd2f9f403d15b6fb84ba2c6d27052b",
+        "tree_sha256": "987b3834571ab9aa000e4ab045c8e30c087703702e657514b4ce243c466e56da"
+      },
+      {
+        "archive_sha256": "fa16f615cbf40d1faa5ec377c0a674b57cdd9f031d015c46edb1d565baea095a",
+        "tree_sha256": "df342dbf27e21a8dc93d07f603116e7795e25be51a4b9e35ca8ca34c687a54ba"
+      },
+      {
+        "archive_sha256": "768959b68cb62179e92c9541a3df8e82477bf2e2b9d0febf1d142e8cb42331b6",
+        "tree_sha256": "987b3834571ab9aa000e4ab045c8e30c087703702e657514b4ce243c466e56da"
+      }
+    ],
+    "backup_entrypoint": "skills/market-mechanism-discovery/SKILL.md",
+    "backup_entry_sha256": "bc57b7b667cf45cd34fb45e15768eda03e1c3da49df2a26c3a231a4164712f05",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": "52e9fea0058d9283a7f88306aaf542370839fba11a06551334b32698d7d4d063",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "7772daf001c36c66a821e4a9a83a490e568699ca2a01238860a951e4f8530a43",
+    "reader_body_matches_mount": false,
+    "historical_maps_inspected": 4,
+    "historical_file_occurrences": 18,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "selected_files": {
+    "SKILL.md": "4b288ee0246bb1ed849326a79841dc44e51fb9731a25efa61267d50b4140633a",
+    "agents/openai.yaml": "38956fb2d1f4ab877e04dcd90f73c73e0df461e5c6f90c4bd19587c88218492a",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/mechanism-construction.md": "afaca8abb5d459d28440e4b3ebd44078cd8f3a234ec2fbfd264a0634bc95f768",
+    "references/mechanism-patterns.md": "2ee1ea972e6a30214ae5da31412db46e607081fde1e6cdca6571a686a93cbf56",
+    "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+    "references/worked-constructions.md": "1f4406f7764330de5fe93379728cd988e7eea1c0f63744b1410d137939542714"
+  },
+  "selected_git_tree": "87e4e5a0f002ad8c512db411b5473c750c66b3e8",
+  "package_sha256": "346b0d271b9eb1e370dcf1328fbf74ec48e54ef0e869d46aca2ef3a725450538",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths": [
+    "references/mechanism-patterns.md",
+    "references/semantic-interoperability.md",
+    "references/worked-constructions.md"
+  ],
+  "unchanged_mount_files": 3,
+  "functional_delta": "Restore three exact historical mechanism, worked construction and interoperability references while preserving seed's mechanism-construction and rule/feedback operations; add optional receipt-bound allocation and available cash prefix/settlement discriminator.",
+  "local_test_methods": 0,
+  "shared_suite_ref": "tests/w05c/test_commitment_composition.py",
+  "validation": "Complete package/CRC/member hashes and selected Git tree; unchanged original applicable helper regressions, shared fictional composition suite and source-bound desk contrast.",
+  "limits": [
+    "16 exact indexed member maps (106 file occurrences), 18 exact owner ZIPs, 27 origin records; nine parent-origin containers remain unverified. Full parent backup and seed containers not rebound. No exhaustive source claim.",
+    "Three actual reader bodies differ from the mount; EPD and Multi-Objective readers match older historical bodies, Market reader matches historical backup. Reconciliation preserves selected newer mounted operations and restores exact missing references. Reader/mount observations are not native installation evidence.",
+    "70 original helper tests and 11 shared synthetic tests plus eight original CLI examples. All original executable code and tests byte-preserved. Market and communication are instruction/resource skills; no separate executable suites. Communication case desk assessment only, not recipient comprehension.",
+    "Synthetic commitment, quote and cash ledgers are declared assumptions, not actual funds, demand, customer behavior, contractual authority or transactions. Finite incentive/subsidy model is conditional. No purchase, spending, contact, publication, native install, protected replay or measured model-benefit claim.",
+    "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
+  ],
+  "rollback": "Revert scoped admission and dependent receipts/status by reviewed branch/PR. Original historical source and installed host untouched."
+}

@@ -1,0 +1,87 @@
+{
+  "objectives": {
+    "net_cash": "max",
+    "reserve_required": "min"
+  },
+  "policies": [
+    {
+      "id": "A",
+      "runs": [
+        {
+          "actions": [
+            "A"
+          ],
+          "flows": [
+            -3,
+            4
+          ],
+          "history": [
+            [
+              "start"
+            ]
+          ],
+          "metrics": {},
+          "scenario": "L"
+        },
+        {
+          "actions": [
+            "A"
+          ],
+          "flows": [
+            -3,
+            12
+          ],
+          "history": [
+            [
+              "start"
+            ]
+          ],
+          "metrics": {},
+          "scenario": "H"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "runs": [
+        {
+          "actions": [
+            "B"
+          ],
+          "flows": [
+            -3,
+            3
+          ],
+          "history": [
+            [
+              "start"
+            ]
+          ],
+          "metrics": {},
+          "scenario": "L"
+        },
+        {
+          "actions": [
+            "B"
+          ],
+          "flows": [
+            -3,
+            11
+          ],
+          "history": [
+            [
+              "start"
+            ]
+          ],
+          "metrics": {},
+          "scenario": "H"
+        }
+      ]
+    }
+  ],
+  "reserve_limit": 3,
+  "scenarios": [
+    "L",
+    "H"
+  ]
+}

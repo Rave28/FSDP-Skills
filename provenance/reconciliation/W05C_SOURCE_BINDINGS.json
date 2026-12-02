@@ -1,0 +1,316 @@
+{
+  "entrepreneurial-product-discovery": {
+    "mount_entry_sha256": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
+    "reader_mount_body_sha256": "0dada55a23c50801f26bc620a2eb542f1ed91b9d9d8a2280565f467b4b3cfc0e",
+    "mount_files": {
+      "SKILL.md": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
+      "agents/openai.yaml": "d3db2c9a20940a934a67092fbe827b8e29c826e7da3a31c80ca290edc6541b85",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/accepted-orders.json": "55d9fde8d0f53134c00f079fea6f2d0934475596dfdb5d72d5ccb729a80eccdc",
+      "examples/synthetic-offers.json": "b589408ecfc99e0dcb9ec6379c6e1f612bf954fc2e796324f15215155be4d6a5",
+      "references/acceptance-projection-contract.md": "12c2ef1cf1aa5dcc6ecfd286fcf23af168ac801dff5f1fca964f87c79cdb37bc",
+      "references/accepted-order-handoff.md": "c144b0aa95fdf6277cc79672d7eefb4a7cb11f3832084563963a4afd65003560",
+      "references/offer-contract.md": "971a67cc75ed57e8458cea36db5fd1072037207d3f62bbe7a1a8d1d63bee8c05",
+      "scripts/acceptance_contract.py": "fb2e4be5382430d80300aa083b0a1e246daed24af378184fa3a5fd8eed0f371d",
+      "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+      "scripts/offers.py": "f5a4b40d4570064ad3f12f69f1a09614ce309ebda2b08545d2fe265748a34967",
+      "scripts/order_admission.py": "bc8743189fb5cef6cdca5cfa3020a29f4a7d5ad15ec140bb19668a3c5ba1f0f8",
+      "tests/test_acceptance_contract.py": "8325140ff5d2cf79b6df0e727eceb43981f51feb7de6ebc9e3eb8b47380319a6",
+      "tests/test_offers.py": "7486a152773e8028f1a761cc945dda8648241adff3525deeda1ce4370eba4f84",
+      "tests/test_order_admission.py": "5763d4f7972ccbd2b40ed9e1bb8999871ef781908174c622daf56186db89f11b"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "3f0aceaf426a957bccfb469643057cebe482c4fd7a4b6df2e8f7721e0177efce",
+        "entry_sha256": "53b9973ee4778197223388d7665e16e34b2964d479f43065dce6422a43cfaaae",
+        "file_count": 8,
+        "heading": "Evidence-Led Entrepreneurial Product Discovery v1.0"
+      },
+      {
+        "tree_sha256": "53b31998fbcd26666139305787b10da85805ee19101104a85c32ad1846960b6a",
+        "entry_sha256": "53b9973ee4778197223388d7665e16e34b2964d479f43065dce6422a43cfaaae",
+        "file_count": 7,
+        "heading": "Evidence-Led Entrepreneurial Product Discovery v1.0"
+      },
+      {
+        "tree_sha256": "1141ffca1c2c5cc482f438686aae412e2917e85ae6aa3e6fb5c4e398e5c6915f",
+        "entry_sha256": "4e0fac2662c8cec4828d0370787d439fd103c7a3ce3665043db8334c4c8b7737",
+        "file_count": 12,
+        "heading": "Evidence-Led Entrepreneurial Product Discovery v1.1 (accepted-order handoff)"
+      },
+      {
+        "tree_sha256": "3be3cb06bdd7dfa4fac72c171d0d9d72bf5efadcc4f4b5be17aa737621047a5c",
+        "entry_sha256": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
+        "file_count": 15,
+        "heading": "Evidence-Led Entrepreneurial Product Discovery v1.2-local (acceptance contract preservation)"
+      }
+    ],
+    "origin_records": 7,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "c019184ac9582c1e876af21d59f19a5525080e34a3aa3f571e0db307ee0dc54e",
+        "tree_sha256": "1141ffca1c2c5cc482f438686aae412e2917e85ae6aa3e6fb5c4e398e5c6915f"
+      },
+      {
+        "archive_sha256": "498c07753ed43e625034a44c893686933d5469066eb59eb0b65ed62706ed51d4",
+        "tree_sha256": "3f0aceaf426a957bccfb469643057cebe482c4fd7a4b6df2e8f7721e0177efce"
+      },
+      {
+        "archive_sha256": "5d17640cf82513761f74b7966e826c664d01905dd357b9c713cde2bba5d48780",
+        "tree_sha256": "3be3cb06bdd7dfa4fac72c171d0d9d72bf5efadcc4f4b5be17aa737621047a5c"
+      },
+      {
+        "archive_sha256": "87309d661e6841a8581d236fca98872d38dc286162888728fb285037b4ad2dbb",
+        "tree_sha256": "3be3cb06bdd7dfa4fac72c171d0d9d72bf5efadcc4f4b5be17aa737621047a5c"
+      },
+      {
+        "archive_sha256": "b52cd83d55fc7cfe6c4ad72f339bb0bf7615299c459a931334835894b239a841",
+        "tree_sha256": "3be3cb06bdd7dfa4fac72c171d0d9d72bf5efadcc4f4b5be17aa737621047a5c"
+      },
+      {
+        "archive_sha256": "66da8b5a250466b9dd11bba33913ad862bd8a9dbc91043d37c84d7e54b97edd0",
+        "tree_sha256": "3be3cb06bdd7dfa4fac72c171d0d9d72bf5efadcc4f4b5be17aa737621047a5c"
+      },
+      {
+        "archive_sha256": "a96fdb83929771f88f997528cd4388f60355f64a8b9b1cfba0466718303106c0",
+        "tree_sha256": "53b31998fbcd26666139305787b10da85805ee19101104a85c32ad1846960b6a"
+      }
+    ],
+    "unresolved_origin_records": []
+  },
+  "market-mechanism-discovery": {
+    "mount_entry_sha256": "52e9fea0058d9283a7f88306aaf542370839fba11a06551334b32698d7d4d063",
+    "reader_mount_body_sha256": "423752d3273b5fd26996163f3f7d8b2c1d29df22a7b8af63bef3358c7f6d63c5",
+    "mount_files": {
+      "SKILL.md": "52e9fea0058d9283a7f88306aaf542370839fba11a06551334b32698d7d4d063",
+      "agents/openai.yaml": "38956fb2d1f4ab877e04dcd90f73c73e0df461e5c6f90c4bd19587c88218492a",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/mechanism-construction.md": "afaca8abb5d459d28440e4b3ebd44078cd8f3a234ec2fbfd264a0634bc95f768"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "2f65e8d51217e28fb28963e3209c5656cf748112b94df0e90d556693b94dd42e",
+        "entry_sha256": "52e9fea0058d9283a7f88306aaf542370839fba11a06551334b32698d7d4d063",
+        "file_count": 3,
+        "heading": "Market Mechanism Discovery"
+      },
+      {
+        "tree_sha256": "d9691e83d5d48a3e31969235c4037e269182499f075f2afd6b0afbb85dfa9e31",
+        "entry_sha256": "52e9fea0058d9283a7f88306aaf542370839fba11a06551334b32698d7d4d063",
+        "file_count": 4,
+        "heading": "Market Mechanism Discovery"
+      },
+      {
+        "tree_sha256": "987b3834571ab9aa000e4ab045c8e30c087703702e657514b4ce243c466e56da",
+        "entry_sha256": "bc57b7b667cf45cd34fb45e15768eda03e1c3da49df2a26c3a231a4164712f05",
+        "file_count": 5,
+        "heading": "Market Mechanism Discovery \u2014 v1.0"
+      },
+      {
+        "tree_sha256": "df342dbf27e21a8dc93d07f603116e7795e25be51a4b9e35ca8ca34c687a54ba",
+        "entry_sha256": "bc57b7b667cf45cd34fb45e15768eda03e1c3da49df2a26c3a231a4164712f05",
+        "file_count": 6,
+        "heading": "Market Mechanism Discovery \u2014 v1.0"
+      }
+    ],
+    "origin_records": 7,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "d996d6b163139281c69af175ca495c8c712a1c2a76d6b16edc96c641f5601e44",
+        "tree_sha256": "d9691e83d5d48a3e31969235c4037e269182499f075f2afd6b0afbb85dfa9e31"
+      },
+      {
+        "archive_sha256": "ac4d10b938441d023b8feef4915da4ea3b60c217e151e8023d22f55129e146f0",
+        "tree_sha256": "2f65e8d51217e28fb28963e3209c5656cf748112b94df0e90d556693b94dd42e"
+      },
+      {
+        "archive_sha256": "1c22eb7c04d298408e098504db1640041eecd520c2619bb885bef9a77dc045c8",
+        "tree_sha256": "987b3834571ab9aa000e4ab045c8e30c087703702e657514b4ce243c466e56da"
+      }
+    ],
+    "unresolved_origin_records": [
+      {
+        "archive_sha256": "d6c70bad3bd9f3369e640c2f7fc08caf131fe1bdc73c525bd92d183c23660798",
+        "tree_sha256": "2f65e8d51217e28fb28963e3209c5656cf748112b94df0e90d556693b94dd42e"
+      },
+      {
+        "archive_sha256": "1bcd065f74060a055524b2d81cea73e6c9dd2f9f403d15b6fb84ba2c6d27052b",
+        "tree_sha256": "987b3834571ab9aa000e4ab045c8e30c087703702e657514b4ce243c466e56da"
+      },
+      {
+        "archive_sha256": "fa16f615cbf40d1faa5ec377c0a674b57cdd9f031d015c46edb1d565baea095a",
+        "tree_sha256": "df342dbf27e21a8dc93d07f603116e7795e25be51a4b9e35ca8ca34c687a54ba"
+      },
+      {
+        "archive_sha256": "768959b68cb62179e92c9541a3df8e82477bf2e2b9d0febf1d142e8cb42331b6",
+        "tree_sha256": "987b3834571ab9aa000e4ab045c8e30c087703702e657514b4ce243c466e56da"
+      }
+    ]
+  },
+  "procurement-and-offer-comparison": {
+    "mount_entry_sha256": "8ef27ad65e4f30017a26abc0ee4117461268cb0c0aa18609bc94b03fb2b44c71",
+    "reader_mount_body_sha256": "56f0718fe5df2cc5479bda1ab5e5de23dea93f3999c3eda639b5f2010ff8ef50",
+    "mount_files": {
+      "SKILL.md": "8ef27ad65e4f30017a26abc0ee4117461268cb0c0aa18609bc94b03fb2b44c71",
+      "agents/openai.yaml": "a0ca9a794ac7491c1e23f7d2ede810a3fe5dc76763028796728d949bd67cfd2f",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/clinic.json": "0fbb8e787c5e09d27c557cf40b605df80d88782c18da797302abe0e5a9225182",
+      "references/quote-bundle-contract.md": "691895aab31d6198394eeabd21fb970677912471fd73557b10a7f51825b776fb",
+      "scripts/offers.py": "942811083c9b0badab91ff7540cfbe8ee088f833f858cf1bbbb2703490f98d01",
+      "tests/test_offers.py": "2184b658b95e9463c8e3d66efd73688ffed047f12944b44f03f73d3f1e237911"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "585539b7dd5710bbf9d0b432afb9e1022525a1a7cc68877005a70761da459519",
+        "entry_sha256": "8ef27ad65e4f30017a26abc0ee4117461268cb0c0aa18609bc94b03fb2b44c71",
+        "file_count": 7,
+        "heading": "Procurement & Offer Comparison v1.0"
+      }
+    ],
+    "origin_records": 1,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "0892156d558bedcfc34b39754c112db51baabec956494fc7bf48394b7ea7dee4",
+        "tree_sha256": "585539b7dd5710bbf9d0b432afb9e1022525a1a7cc68877005a70761da459519"
+      }
+    ],
+    "unresolved_origin_records": []
+  },
+  "multi-objective-decision-lens": {
+    "mount_entry_sha256": "48fb12a2338d54d39443766e030a5e0a55b25df329b48a569d1ff795681cb44b",
+    "reader_mount_body_sha256": "1729ad798356d62676620f7bcb1435ca525cb99927114167bcc847e8ef8f6d4d",
+    "mount_files": {
+      "SKILL.md": "48fb12a2338d54d39443766e030a5e0a55b25df329b48a569d1ff795681cb44b",
+      "agents/openai.yaml": "ceeffd32106bf223fe5228072711b05a4fbacbc532762cacd01c6d01043d31de",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/bilateral_cost_cycle.json": "cd62f37b51585a39d1784a052b391c545c8a0d07f27f24660f93e83a86c1d18a",
+      "examples/bilateral_subsidy.json": "0b10ab23e6eb80bfaaf2e1aaa122c3d04c164e003363a4667241a162caef1a39",
+      "examples/cash_and_anticipation.json": "9db2158b0e7ef92ca7e78a78e25b5a7713d07e98d523bd0fb96ff680df8cd2ea",
+      "examples/paired_dominance.json": "a73a93b944b668fc7491772af4cbf6b73595ae2c99845b9caa5c791c40cb9c82",
+      "examples/paired_sensitivity.json": "dcc2d7937da2212d49e39073c9d2c3ca456286c9676d9afde72e3e3a3c1f338c",
+      "references/bilateral-payment-envelope.md": "bae62703b1c80169ef2f567240b277ebba01d3cb01de12421ff31090861a47d5",
+      "references/objective-matrix.md": "38f9b94e54d38774790e4140b1782f238ef79758a774bb48b9a801bcb5d9844c",
+      "references/paired-scenario-decision.md": "571e7c70a3bb524b2886a43a5339f2d04357b90ecb924ee3b29f1886b373a688",
+      "references/routing-cases.md": "e4a1c78a5767c12feb86365b1eb683f18291d5c2a6261b6bdaacfbb2485062ac",
+      "scripts/bilateral_thresholds.py": "34c1f7b7979e04b40a1c18c5af9b89d800ae429fb165089e6fc216f2d9db008f",
+      "scripts/exact_common.py": "e42ddc74ddd36fe1c16d2c425ee12af5b979c05ad87ed42ada2695dc59870281",
+      "scripts/scenario_decisions.py": "281b6a720f0cbe51e768ddc9819dc3f39e33e13b616448dd6b2e7992dfcc3813",
+      "tests/test_extensions.py": "fa2927d99aeed7cfa0c2733c862ad561d8c67a8adea005d73cd91108d141e267"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "15194afd07ecef53281ce239ee83ffa33325cdddeaeec2365c3a5117a3eddb77",
+        "entry_sha256": "fe3f621688a789bb1b7f0a8604f98ae3d8053c04977e0b7b35b51da70a488bb4",
+        "file_count": 5,
+        "heading": "Multi-Objective Decision Lens"
+      },
+      {
+        "tree_sha256": "7531197a696bf132905d5a10d67b9ae2ef5f625c62fe6ffb65a969c38bb7cdcb",
+        "entry_sha256": "fe3f621688a789bb1b7f0a8604f98ae3d8053c04977e0b7b35b51da70a488bb4",
+        "file_count": 4,
+        "heading": "Multi-Objective Decision Lens"
+      },
+      {
+        "tree_sha256": "8146046d51b3cfd9726b858253c6a45a131ef66c0b06a8361e724042d022fce1",
+        "entry_sha256": "48fb12a2338d54d39443766e030a5e0a55b25df329b48a569d1ff795681cb44b",
+        "file_count": 16,
+        "heading": "Multi-Objective Decision Lens"
+      }
+    ],
+    "origin_records": 6,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "171cff716212bb50d22f75e875d44c821314240e80cfc07447b1a6774b42fc71",
+        "tree_sha256": "8146046d51b3cfd9726b858253c6a45a131ef66c0b06a8361e724042d022fce1"
+      },
+      {
+        "archive_sha256": "9f8fd071f79338199aad0d9f1001aa5ddf36c62976cd7c482db88ec3e6326434",
+        "tree_sha256": "15194afd07ecef53281ce239ee83ffa33325cdddeaeec2365c3a5117a3eddb77"
+      },
+      {
+        "archive_sha256": "7bb6df84fe5691d45c36eca98b2be8bd3e34f4414d7a36e368eacf2d22364315",
+        "tree_sha256": "7531197a696bf132905d5a10d67b9ae2ef5f625c62fe6ffb65a969c38bb7cdcb"
+      }
+    ],
+    "unresolved_origin_records": [
+      {
+        "archive_sha256": "7440d437ca207c0fc49306b6a3a24b9c66b60b58d0e2ab2940ca6a1ac38eab73",
+        "tree_sha256": "15194afd07ecef53281ce239ee83ffa33325cdddeaeec2365c3a5117a3eddb77"
+      },
+      {
+        "archive_sha256": "76f30070c4c4cc8fb557cb8e6aec33e9d6b384ba16815e3cdc8d453b592a0768",
+        "tree_sha256": "7531197a696bf132905d5a10d67b9ae2ef5f625c62fe6ffb65a969c38bb7cdcb"
+      },
+      {
+        "archive_sha256": "768959b68cb62179e92c9541a3df8e82477bf2e2b9d0febf1d142e8cb42331b6",
+        "tree_sha256": "15194afd07ecef53281ce239ee83ffa33325cdddeaeec2365c3a5117a3eddb77"
+      }
+    ]
+  },
+  "strategic-communication-judgment": {
+    "mount_entry_sha256": "52760c9b2081693a484688410e185fe8b7ba04a3ab7db7aeb8a1c741b51dc419",
+    "reader_mount_body_sha256": "f1ecd6aa97d78f334b3c4e9b8df7b888a16b5c3e91c0c96a3a727f9dbd5c3311",
+    "mount_files": {
+      "SKILL.md": "52760c9b2081693a484688410e185fe8b7ba04a3ab7db7aeb8a1c741b51dc419",
+      "agents/openai.yaml": "6fe53111b687ebc0e8b1e9173e0c592df4d5ea0df304b292096ac86acac8c744",
+      "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+      "references/channel-and-disclosure.md": "3e30206d1688a03b528c7f2e6888ec0927bac4d95170870bd46cc3381404e28f",
+      "references/pragmatic-operations.md": "641995cc746a8f7d49dc15f558010a9b251b4f3f9760401d0a460b818fcc4e86"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "28f23d6ece121a03fab00419b6420e5af6aa119ddd27f0786dd04d53a2e48131",
+        "entry_sha256": "91e3a44a0fabbd3c29e0a97e1e4c6a641a7b20d71bbcaf20f8b86ef06d8e9394",
+        "file_count": 3,
+        "heading": "Strategic Communication Judgment \u2014 v1.0 candidate"
+      },
+      {
+        "tree_sha256": "52be76245cbbd4432a35c81c7379e10ca8100349627414d11ffdd0a88c6f86e4",
+        "entry_sha256": "8f57b69c49a9af02a9c802d169094cea251cf95437b993f3ddcb1d285d211724",
+        "file_count": 3,
+        "heading": "Strategic Communication Judgment \u2014 v2.0 development candidate"
+      },
+      {
+        "tree_sha256": "5207bb9174966772c0be392d7f7e7ef4353b4b4692d3f5ac6c708829f90d9b29",
+        "entry_sha256": "2c5aca8f2a63ca1129589883c8818c1444050df978acfe5bc0f2105e0f282800",
+        "file_count": 4,
+        "heading": "Strategic Communication Judgment \u2014 v3.0 research candidate"
+      },
+      {
+        "tree_sha256": "39b5e006742e8089a55a2a6e2d90a7493bd929ab7c98a34a3e89980df5682835",
+        "entry_sha256": "52760c9b2081693a484688410e185fe8b7ba04a3ab7db7aeb8a1c741b51dc419",
+        "file_count": 4,
+        "heading": "Strategic Communication Judgment \u2014 v3.1 local development candidate"
+      }
+    ],
+    "origin_records": 6,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "828289a4e898c6ef5caa95ece8db8fe20fdfd3246217957cd2c931856e5392a3",
+        "tree_sha256": "39b5e006742e8089a55a2a6e2d90a7493bd929ab7c98a34a3e89980df5682835"
+      },
+      {
+        "archive_sha256": "6007fea5cad897be290fcb88c64f545d92ceaff64f94a476f05e76d8fa28bd95",
+        "tree_sha256": "28f23d6ece121a03fab00419b6420e5af6aa119ddd27f0786dd04d53a2e48131"
+      },
+      {
+        "archive_sha256": "91e1916b53f4653b55c059863ab94fa7e0204b9d6617ffd9e0069f4945f6c249",
+        "tree_sha256": "52be76245cbbd4432a35c81c7379e10ca8100349627414d11ffdd0a88c6f86e4"
+      },
+      {
+        "archive_sha256": "087efb3d05d3a44545c8f3c1f08c3605dd25149aa29fbd50de00b8a1d0a50bbe",
+        "tree_sha256": "5207bb9174966772c0be392d7f7e7ef4353b4b4692d3f5ac6c708829f90d9b29"
+      }
+    ],
+    "unresolved_origin_records": [
+      {
+        "archive_sha256": "4b28d9830de6f52a7cad717602b00fa52cff845a6d63d1a65fef360fcb3174aa",
+        "tree_sha256": "52be76245cbbd4432a35c81c7379e10ca8100349627414d11ffdd0a88c6f86e4"
+      },
+      {
+        "archive_sha256": "643ac4181aec84ca90a38a66fa5ec0203c915b091b89762b2581d69a3fe14856",
+        "tree_sha256": "5207bb9174966772c0be392d7f7e7ef4353b4b4692d3f5ac6c708829f90d9b29"
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "objectives": {
+    "net_cash": "max",
+    "reserve_required": "min"
+  },
+  "policies": [
+    {
+      "id": "delayed",
+      "runs": [
+        {
+          "actions": [
+            "offer"
+          ],
+          "flows": [
+            -10,
+            10
+          ],
+          "history": [
+            [
+              "start"
+            ]
+          ],
+          "metrics": {},
+          "scenario": "L"
+        },
+        {
+          "actions": [
+            "offer"
+          ],
+          "flows": [
+            -10,
+            10
+          ],
+          "history": [
+            [
+              "start"
+            ]
+          ],
+          "metrics": {},
+          "scenario": "H"
+        }
+      ]
+    },
+    {
+      "id": "prepaid",
+      "runs": [
+        {
+          "actions": [
+            "offer"
+          ],
+          "flows": [
+            10,
+            -10
+          ],
+          "history": [
+            [
+              "start"
+            ]
+          ],
+          "metrics": {},
+          "scenario": "L"
+        },
+        {
+          "actions": [
+            "offer"
+          ],
+          "flows": [
+            10,
+            -10
+          ],
+          "history": [
+            [
+              "start"
+            ]
+          ],
+          "metrics": {},
+          "scenario": "H"
+        }
+      ]
+    },
+    {
+      "id": "clairvoyant",
+      "runs": [
+        {
+          "actions": [
+            "offer-L"
+          ],
+          "flows": [
+            0,
+            0
+          ],
+          "history": [
+            [
+              "start"
+            ]
+          ],
+          "metrics": {},
+          "scenario": "L"
+        },
+        {
+          "actions": [
+            "offer-H"
+          ],
+          "flows": [
+            0,
+            0
+          ],
+          "history": [
+            [
+              "start"
+            ]
+          ],
+          "metrics": {},
+          "scenario": "H"
+        }
+      ]
+    }
+  ],
+  "reserve_limit": 0,
+  "scenarios": [
+    "L",
+    "H"
+  ]
+}

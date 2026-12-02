@@ -1,0 +1,135 @@
+{
+  "name": "entrepreneurial-product-discovery",
+  "stage": "W05C.1",
+  "version": "1.2-local",
+  "decision": "KEEP_NEWER",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "base_main": "463e0cadf97c247cff53fd0f2c31a83cef6ed0c0",
+  "base_tree": "34f94485ed117d7f1ea46043534a2e4696542435",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "mount_entry_sha256": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
+    "reader_mount_body_sha256": "0dada55a23c50801f26bc620a2eb542f1ed91b9d9d8a2280565f467b4b3cfc0e",
+    "mount_files": {
+      "SKILL.md": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
+      "agents/openai.yaml": "d3db2c9a20940a934a67092fbe827b8e29c826e7da3a31c80ca290edc6541b85",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/accepted-orders.json": "55d9fde8d0f53134c00f079fea6f2d0934475596dfdb5d72d5ccb729a80eccdc",
+      "examples/synthetic-offers.json": "b589408ecfc99e0dcb9ec6379c6e1f612bf954fc2e796324f15215155be4d6a5",
+      "references/acceptance-projection-contract.md": "12c2ef1cf1aa5dcc6ecfd286fcf23af168ac801dff5f1fca964f87c79cdb37bc",
+      "references/accepted-order-handoff.md": "c144b0aa95fdf6277cc79672d7eefb4a7cb11f3832084563963a4afd65003560",
+      "references/offer-contract.md": "971a67cc75ed57e8458cea36db5fd1072037207d3f62bbe7a1a8d1d63bee8c05",
+      "scripts/acceptance_contract.py": "fb2e4be5382430d80300aa083b0a1e246daed24af378184fa3a5fd8eed0f371d",
+      "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+      "scripts/offers.py": "f5a4b40d4570064ad3f12f69f1a09614ce309ebda2b08545d2fe265748a34967",
+      "scripts/order_admission.py": "bc8743189fb5cef6cdca5cfa3020a29f4a7d5ad15ec140bb19668a3c5ba1f0f8",
+      "tests/test_acceptance_contract.py": "8325140ff5d2cf79b6df0e727eceb43981f51feb7de6ebc9e3eb8b47380319a6",
+      "tests/test_offers.py": "7486a152773e8028f1a761cc945dda8648241adff3525deeda1ce4370eba4f84",
+      "tests/test_order_admission.py": "5763d4f7972ccbd2b40ed9e1bb8999871ef781908174c622daf56186db89f11b"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "3f0aceaf426a957bccfb469643057cebe482c4fd7a4b6df2e8f7721e0177efce",
+        "entry_sha256": "53b9973ee4778197223388d7665e16e34b2964d479f43065dce6422a43cfaaae",
+        "file_count": 8,
+        "heading": "Evidence-Led Entrepreneurial Product Discovery v1.0"
+      },
+      {
+        "tree_sha256": "53b31998fbcd26666139305787b10da85805ee19101104a85c32ad1846960b6a",
+        "entry_sha256": "53b9973ee4778197223388d7665e16e34b2964d479f43065dce6422a43cfaaae",
+        "file_count": 7,
+        "heading": "Evidence-Led Entrepreneurial Product Discovery v1.0"
+      },
+      {
+        "tree_sha256": "1141ffca1c2c5cc482f438686aae412e2917e85ae6aa3e6fb5c4e398e5c6915f",
+        "entry_sha256": "4e0fac2662c8cec4828d0370787d439fd103c7a3ce3665043db8334c4c8b7737",
+        "file_count": 12,
+        "heading": "Evidence-Led Entrepreneurial Product Discovery v1.1 (accepted-order handoff)"
+      },
+      {
+        "tree_sha256": "3be3cb06bdd7dfa4fac72c171d0d9d72bf5efadcc4f4b5be17aa737621047a5c",
+        "entry_sha256": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
+        "file_count": 15,
+        "heading": "Evidence-Led Entrepreneurial Product Discovery v1.2-local (acceptance contract preservation)"
+      }
+    ],
+    "origin_records": 7,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "c019184ac9582c1e876af21d59f19a5525080e34a3aa3f571e0db307ee0dc54e",
+        "tree_sha256": "1141ffca1c2c5cc482f438686aae412e2917e85ae6aa3e6fb5c4e398e5c6915f"
+      },
+      {
+        "archive_sha256": "498c07753ed43e625034a44c893686933d5469066eb59eb0b65ed62706ed51d4",
+        "tree_sha256": "3f0aceaf426a957bccfb469643057cebe482c4fd7a4b6df2e8f7721e0177efce"
+      },
+      {
+        "archive_sha256": "5d17640cf82513761f74b7966e826c664d01905dd357b9c713cde2bba5d48780",
+        "tree_sha256": "3be3cb06bdd7dfa4fac72c171d0d9d72bf5efadcc4f4b5be17aa737621047a5c"
+      },
+      {
+        "archive_sha256": "87309d661e6841a8581d236fca98872d38dc286162888728fb285037b4ad2dbb",
+        "tree_sha256": "3be3cb06bdd7dfa4fac72c171d0d9d72bf5efadcc4f4b5be17aa737621047a5c"
+      },
+      {
+        "archive_sha256": "b52cd83d55fc7cfe6c4ad72f339bb0bf7615299c459a931334835894b239a841",
+        "tree_sha256": "3be3cb06bdd7dfa4fac72c171d0d9d72bf5efadcc4f4b5be17aa737621047a5c"
+      },
+      {
+        "archive_sha256": "66da8b5a250466b9dd11bba33913ad862bd8a9dbc91043d37c84d7e54b97edd0",
+        "tree_sha256": "3be3cb06bdd7dfa4fac72c171d0d9d72bf5efadcc4f4b5be17aa737621047a5c"
+      },
+      {
+        "archive_sha256": "a96fdb83929771f88f997528cd4388f60355f64a8b9b1cfba0466718303106c0",
+        "tree_sha256": "53b31998fbcd26666139305787b10da85805ee19101104a85c32ad1846960b6a"
+      }
+    ],
+    "unresolved_origin_records": [],
+    "backup_entrypoint": "skills/entrepreneurial-product-discovery/SKILL.md",
+    "backup_entry_sha256": "53b9973ee4778197223388d7665e16e34b2964d479f43065dce6422a43cfaaae",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "39e15ab551a6b44d207db5e1fb4c18b474a22f9b6a43e0151b6fe25bb7e9694c",
+    "reader_body_matches_mount": false,
+    "historical_maps_inspected": 4,
+    "historical_file_occurrences": 42,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "selected_files": {
+    "SKILL.md": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
+    "agents/openai.yaml": "d3db2c9a20940a934a67092fbe827b8e29c826e7da3a31c80ca290edc6541b85",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/accepted-orders.json": "55d9fde8d0f53134c00f079fea6f2d0934475596dfdb5d72d5ccb729a80eccdc",
+    "examples/synthetic-offers.json": "b589408ecfc99e0dcb9ec6379c6e1f612bf954fc2e796324f15215155be4d6a5",
+    "references/acceptance-projection-contract.md": "12c2ef1cf1aa5dcc6ecfd286fcf23af168ac801dff5f1fca964f87c79cdb37bc",
+    "references/accepted-order-handoff.md": "c144b0aa95fdf6277cc79672d7eefb4a7cb11f3832084563963a4afd65003560",
+    "references/offer-contract.md": "971a67cc75ed57e8458cea36db5fd1072037207d3f62bbe7a1a8d1d63bee8c05",
+    "scripts/acceptance_contract.py": "fb2e4be5382430d80300aa083b0a1e246daed24af378184fa3a5fd8eed0f371d",
+    "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+    "scripts/offers.py": "f5a4b40d4570064ad3f12f69f1a09614ce309ebda2b08545d2fe265748a34967",
+    "scripts/order_admission.py": "bc8743189fb5cef6cdca5cfa3020a29f4a7d5ad15ec140bb19668a3c5ba1f0f8",
+    "tests/test_acceptance_contract.py": "8325140ff5d2cf79b6df0e727eceb43981f51feb7de6ebc9e3eb8b47380319a6",
+    "tests/test_offers.py": "7486a152773e8028f1a761cc945dda8648241adff3525deeda1ce4370eba4f84",
+    "tests/test_order_admission.py": "5763d4f7972ccbd2b40ed9e1bb8999871ef781908174c622daf56186db89f11b"
+  },
+  "selected_git_tree": "85e6f3c6c253f0a8ead72c111291c602c100945b",
+  "package_sha256": "83d47a081ccb9f444c0a2935c7dbc268a06535f50a7c4800b4e23463efe9ec19",
+  "changed_paths_relative_to_mount": [],
+  "added_paths": [],
+  "unchanged_mount_files": 15,
+  "functional_delta": "Preserve exact newer accepted-order admission, source-bound terms and cutoff, validator shared with financial consumer, and closed-window funnel bounds; reader matches older v1.0. No original byte changed.",
+  "local_test_methods": 30,
+  "shared_suite_ref": "tests/w05c/test_commitment_composition.py",
+  "validation": "Complete package/CRC/member hashes and selected Git tree; unchanged original applicable helper regressions, shared fictional composition suite and source-bound desk contrast.",
+  "limits": [
+    "16 exact indexed member maps (106 file occurrences), 18 exact owner ZIPs, 27 origin records; nine parent-origin containers remain unverified. Full parent backup and seed containers not rebound. No exhaustive source claim.",
+    "Three actual reader bodies differ from the mount; EPD and Multi-Objective readers match older historical bodies, Market reader matches historical backup. Reconciliation preserves selected newer mounted operations and restores exact missing references. Reader/mount observations are not native installation evidence.",
+    "70 original helper tests and 11 shared synthetic tests plus eight original CLI examples. All original executable code and tests byte-preserved. Market and communication are instruction/resource skills; no separate executable suites. Communication case desk assessment only, not recipient comprehension.",
+    "Synthetic commitment, quote and cash ledgers are declared assumptions, not actual funds, demand, customer behavior, contractual authority or transactions. Finite incentive/subsidy model is conditional. No purchase, spending, contact, publication, native install, protected replay or measured model-benefit claim.",
+    "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
+  ],
+  "rollback": "Revert scoped admission and dependent receipts/status by reviewed branch/PR. Original historical source and installed host untouched."
+}

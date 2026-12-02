@@ -1,0 +1,109 @@
+{
+  "objectives": {
+    "service": "max",
+    "social_gain": "max"
+  },
+  "policies": [
+    {
+      "id": "low_offer",
+      "runs": [
+        {
+          "actions": [
+            "ask4-pay3"
+          ],
+          "flows": [
+            -4,
+            4
+          ],
+          "history": [
+            [
+              "context-unavailable-at-offer"
+            ]
+          ],
+          "metrics": {
+            "service": 1,
+            "social_gain": 4
+          },
+          "scenario": "L"
+        },
+        {
+          "actions": [
+            "ask4-pay3"
+          ],
+          "flows": [
+            0,
+            0
+          ],
+          "history": [
+            [
+              "context-unavailable-at-offer"
+            ]
+          ],
+          "metrics": {
+            "service": 0,
+            "social_gain": 0
+          },
+          "scenario": "H"
+        }
+      ]
+    },
+    {
+      "id": "high_offer",
+      "runs": [
+        {
+          "actions": [
+            "ask10-pay9"
+          ],
+          "flows": [
+            0,
+            0
+          ],
+          "history": [
+            [
+              "context-unavailable-at-offer"
+            ]
+          ],
+          "metrics": {
+            "service": 0,
+            "social_gain": 0
+          },
+          "scenario": "L"
+        },
+        {
+          "actions": [
+            "ask10-pay9"
+          ],
+          "flows": [
+            -10,
+            10
+          ],
+          "history": [
+            [
+              "context-unavailable-at-offer"
+            ]
+          ],
+          "metrics": {
+            "service": 1,
+            "social_gain": 5
+          },
+          "scenario": "H"
+        }
+      ]
+    }
+  ],
+  "probability_bounds": {
+    "H": [
+      "9/20",
+      "49/100"
+    ],
+    "L": [
+      "51/100",
+      "11/20"
+    ]
+  },
+  "reserve_limit": 10,
+  "scenarios": [
+    "L",
+    "H"
+  ]
+}

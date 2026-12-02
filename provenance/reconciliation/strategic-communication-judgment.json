@@ -1,0 +1,112 @@
+{
+  "name": "strategic-communication-judgment",
+  "stage": "W05C.5",
+  "version": "3.1",
+  "decision": "KEEP_NEWER",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "base_main": "463e0cadf97c247cff53fd0f2c31a83cef6ed0c0",
+  "base_tree": "34f94485ed117d7f1ea46043534a2e4696542435",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "mount_entry_sha256": "52760c9b2081693a484688410e185fe8b7ba04a3ab7db7aeb8a1c741b51dc419",
+    "reader_mount_body_sha256": "f1ecd6aa97d78f334b3c4e9b8df7b888a16b5c3e91c0c96a3a727f9dbd5c3311",
+    "mount_files": {
+      "SKILL.md": "52760c9b2081693a484688410e185fe8b7ba04a3ab7db7aeb8a1c741b51dc419",
+      "agents/openai.yaml": "6fe53111b687ebc0e8b1e9173e0c592df4d5ea0df304b292096ac86acac8c744",
+      "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+      "references/channel-and-disclosure.md": "3e30206d1688a03b528c7f2e6888ec0927bac4d95170870bd46cc3381404e28f",
+      "references/pragmatic-operations.md": "641995cc746a8f7d49dc15f558010a9b251b4f3f9760401d0a460b818fcc4e86"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "28f23d6ece121a03fab00419b6420e5af6aa119ddd27f0786dd04d53a2e48131",
+        "entry_sha256": "91e3a44a0fabbd3c29e0a97e1e4c6a641a7b20d71bbcaf20f8b86ef06d8e9394",
+        "file_count": 3,
+        "heading": "Strategic Communication Judgment — v1.0 candidate"
+      },
+      {
+        "tree_sha256": "52be76245cbbd4432a35c81c7379e10ca8100349627414d11ffdd0a88c6f86e4",
+        "entry_sha256": "8f57b69c49a9af02a9c802d169094cea251cf95437b993f3ddcb1d285d211724",
+        "file_count": 3,
+        "heading": "Strategic Communication Judgment — v2.0 development candidate"
+      },
+      {
+        "tree_sha256": "5207bb9174966772c0be392d7f7e7ef4353b4b4692d3f5ac6c708829f90d9b29",
+        "entry_sha256": "2c5aca8f2a63ca1129589883c8818c1444050df978acfe5bc0f2105e0f282800",
+        "file_count": 4,
+        "heading": "Strategic Communication Judgment — v3.0 research candidate"
+      },
+      {
+        "tree_sha256": "39b5e006742e8089a55a2a6e2d90a7493bd929ab7c98a34a3e89980df5682835",
+        "entry_sha256": "52760c9b2081693a484688410e185fe8b7ba04a3ab7db7aeb8a1c741b51dc419",
+        "file_count": 4,
+        "heading": "Strategic Communication Judgment — v3.1 local development candidate"
+      }
+    ],
+    "origin_records": 6,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "828289a4e898c6ef5caa95ece8db8fe20fdfd3246217957cd2c931856e5392a3",
+        "tree_sha256": "39b5e006742e8089a55a2a6e2d90a7493bd929ab7c98a34a3e89980df5682835"
+      },
+      {
+        "archive_sha256": "6007fea5cad897be290fcb88c64f545d92ceaff64f94a476f05e76d8fa28bd95",
+        "tree_sha256": "28f23d6ece121a03fab00419b6420e5af6aa119ddd27f0786dd04d53a2e48131"
+      },
+      {
+        "archive_sha256": "91e1916b53f4653b55c059863ab94fa7e0204b9d6617ffd9e0069f4945f6c249",
+        "tree_sha256": "52be76245cbbd4432a35c81c7379e10ca8100349627414d11ffdd0a88c6f86e4"
+      },
+      {
+        "archive_sha256": "087efb3d05d3a44545c8f3c1f08c3605dd25149aa29fbd50de00b8a1d0a50bbe",
+        "tree_sha256": "5207bb9174966772c0be392d7f7e7ef4353b4b4692d3f5ac6c708829f90d9b29"
+      }
+    ],
+    "unresolved_origin_records": [
+      {
+        "archive_sha256": "4b28d9830de6f52a7cad717602b00fa52cff845a6d63d1a65fef360fcb3174aa",
+        "tree_sha256": "52be76245cbbd4432a35c81c7379e10ca8100349627414d11ffdd0a88c6f86e4"
+      },
+      {
+        "archive_sha256": "643ac4181aec84ca90a38a66fa5ec0203c915b091b89762b2581d69a3fe14856",
+        "tree_sha256": "5207bb9174966772c0be392d7f7e7ef4353b4b4692d3f5ac6c708829f90d9b29"
+      }
+    ],
+    "backup_entrypoint": "skills/strategic-communication-judgment/SKILL.md",
+    "backup_entry_sha256": "52760c9b2081693a484688410e185fe8b7ba04a3ab7db7aeb8a1c741b51dc419",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": null,
+    "seed_entry_pin_matched": null,
+    "seed_container_verified": false,
+    "reader_body_sha256": "f1ecd6aa97d78f334b3c4e9b8df7b888a16b5c3e91c0c96a3a727f9dbd5c3311",
+    "reader_body_matches_mount": true,
+    "historical_maps_inspected": 4,
+    "historical_file_occurrences": 14,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "selected_files": {
+    "SKILL.md": "52760c9b2081693a484688410e185fe8b7ba04a3ab7db7aeb8a1c741b51dc419",
+    "agents/openai.yaml": "6fe53111b687ebc0e8b1e9173e0c592df4d5ea0df304b292096ac86acac8c744",
+    "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+    "references/channel-and-disclosure.md": "3e30206d1688a03b528c7f2e6888ec0927bac4d95170870bd46cc3381404e28f",
+    "references/pragmatic-operations.md": "641995cc746a8f7d49dc15f558010a9b251b4f3f9760401d0a460b818fcc4e86"
+  },
+  "selected_git_tree": "bac722cf9ee9f75f369bd3320786b9c13bf6ea64",
+  "package_sha256": "2beb5595852005797a77bf9b680a08c96b095cb53c6ce9672f7179d834e8bf19",
+  "changed_paths_relative_to_mount": [],
+  "added_paths": [],
+  "unchanged_mount_files": 5,
+  "functional_delta": "Keep exact current v3.1 body and complete mounted resources; preserve audience decision, material implication, threshold, correction, and disclosure scope; evaluated with explicit fictional internal vs external message desk contrast, not actual recipient behavior.",
+  "local_test_methods": 0,
+  "shared_suite_ref": "tests/w05c/test_commitment_composition.py",
+  "validation": "Complete package/CRC/member hashes and selected Git tree; unchanged original applicable helper regressions, shared fictional composition suite and source-bound desk contrast.",
+  "limits": [
+    "16 exact indexed member maps (106 file occurrences), 18 exact owner ZIPs, 27 origin records; nine parent-origin containers remain unverified. Full parent backup and seed containers not rebound. No exhaustive source claim.",
+    "Three actual reader bodies differ from the mount; EPD and Multi-Objective readers match older historical bodies, Market reader matches historical backup. Reconciliation preserves selected newer mounted operations and restores exact missing references. Reader/mount observations are not native installation evidence.",
+    "70 original helper tests and 11 shared synthetic tests plus eight original CLI examples. All original executable code and tests byte-preserved. Market and communication are instruction/resource skills; no separate executable suites. Communication case desk assessment only, not recipient comprehension.",
+    "Synthetic commitment, quote and cash ledgers are declared assumptions, not actual funds, demand, customer behavior, contractual authority or transactions. Finite incentive/subsidy model is conditional. No purchase, spending, contact, publication, native install, protected replay or measured model-benefit claim.",
+    "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
+  ],
+  "rollback": "Revert scoped admission and dependent receipts/status by reviewed branch/PR. Original historical source and installed host untouched."
+}

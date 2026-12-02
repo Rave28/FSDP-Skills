@@ -1,0 +1,143 @@
+{
+  "batch": "W05C",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "base_main": "463e0cadf97c247cff53fd0f2c31a83cef6ed0c0",
+  "base_tree": "34f94485ed117d7f1ea46043534a2e4696542435",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "owners": [
+    {
+      "name": "entrepreneurial-product-discovery",
+      "stage": "W05C.1",
+      "version": "1.2-local",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "85e6f3c6c253f0a8ead72c111291c602c100945b",
+      "selected_files": 15,
+      "package_sha256": "83d47a081ccb9f444c0a2935c7dbc268a06535f50a7c4800b4e23463efe9ec19",
+      "evidence_ref": "provenance/reconciliation/entrepreneurial-product-discovery.json",
+      "historical_tree_count": 4,
+      "local_test_methods": 30
+    },
+    {
+      "name": "market-mechanism-discovery",
+      "stage": "W05C.2",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "87e4e5a0f002ad8c512db411b5473c750c66b3e8",
+      "selected_files": 7,
+      "package_sha256": "346b0d271b9eb1e370dcf1328fbf74ec48e54ef0e869d46aca2ef3a725450538",
+      "evidence_ref": "provenance/reconciliation/market-mechanism-discovery.json",
+      "historical_tree_count": 4,
+      "local_test_methods": 0
+    },
+    {
+      "name": "procurement-and-offer-comparison",
+      "stage": "W05C.3",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "444c0cb6d8e72e47763508bc0bae517cc47c59fe",
+      "selected_files": 7,
+      "package_sha256": "ebfbb2874372b5ac4c7cad3fde5c180d30941aba43933e23356ee6d8b204ad10",
+      "evidence_ref": "provenance/reconciliation/procurement-and-offer-comparison.json",
+      "historical_tree_count": 1,
+      "local_test_methods": 20
+    },
+    {
+      "name": "multi-objective-decision-lens",
+      "stage": "W05C.4",
+      "version": "1.2-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "8c1c1972e83f45abf75ffdb138ece3ec4e7326d4",
+      "selected_files": 16,
+      "package_sha256": "b8d300068331b4976b88880526b87fcb967c2cfa857cb193e7fe8d2c7e9577d5",
+      "evidence_ref": "provenance/reconciliation/multi-objective-decision-lens.json",
+      "historical_tree_count": 3,
+      "local_test_methods": 20
+    },
+    {
+      "name": "strategic-communication-judgment",
+      "stage": "W05C.5",
+      "version": "3.1",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "bac722cf9ee9f75f369bd3320786b9c13bf6ea64",
+      "selected_files": 5,
+      "package_sha256": "2beb5595852005797a77bf9b680a08c96b095cb53c6ce9672f7179d834e8bf19",
+      "evidence_ref": "provenance/reconciliation/strategic-communication-judgment.json",
+      "historical_tree_count": 4,
+      "local_test_methods": 0
+    }
+  ],
+  "source_evidence": {
+    "maps": 16,
+    "file_occurrences": 106,
+    "origin_records": 27,
+    "exact_packages": 18,
+    "unresolved_origin_records": 9,
+    "source_bindings_ref": "provenance/reconciliation/W05C_SOURCE_BINDINGS.json",
+    "all_five_backup_entry_pins_matched": true,
+    "reader_mount_matches": 2,
+    "reader_mount_divergences": 3,
+    "original_mount_files": 47,
+    "unchanged_original_files": 44,
+    "enhanced_entrypoints": 3,
+    "restored_historical_resources": 3,
+    "selected_files": 50,
+    "populated_seed_rows_verified": 4,
+    "seed_entry_distinct_from_backup_rows": 3
+  },
+  "local_evidence": {
+    "owner_test_methods": 70,
+    "shared_test_methods": 11,
+    "total_distinct_methods": 81,
+    "passed": 81,
+    "original_cli_examples": 8,
+    "cli_evidence": {
+      "entrepreneurial-product-discovery:synthetic-offers.json": {
+        "exit_code": 0,
+        "output_sha256": "ffc47ab998c9e211810b44102a4517651d90d5844961e13e70c159b0f79be7cd"
+      },
+      "entrepreneurial-product-discovery:accepted-orders.json": {
+        "exit_code": 0,
+        "output_sha256": "7b97df143e91ab15af115ed470d7d9093acf4fa3b6d4e836c365ce89f346ff26"
+      },
+      "procurement-and-offer-comparison:clinic.json": {
+        "exit_code": 0,
+        "output_sha256": "2482de7b1622b3fbc90df80e33cda6b4bebd92dda3de7acb4769e5fbca744e78"
+      },
+      "multi-objective-decision-lens:paired_dominance.json": {
+        "exit_code": 0,
+        "output_sha256": "d69907cbd236b42b374b05bc6d48c87e405d725df5a62cfd4a0ccaeef9e64ba8"
+      },
+      "multi-objective-decision-lens:paired_sensitivity.json": {
+        "exit_code": 0,
+        "output_sha256": "ec7e2176ed51a42bff277b38ba55d15d0477787f421584d09c77a2672e6a7111"
+      },
+      "multi-objective-decision-lens:cash_and_anticipation.json": {
+        "exit_code": 0,
+        "output_sha256": "c7465b4cfd786137f3d74c123de8b26c315adc43899868532caa51d2e8584d9f"
+      },
+      "multi-objective-decision-lens:bilateral_cost_cycle.json": {
+        "exit_code": 0,
+        "output_sha256": "dafca811984c0ff6a1d7b71d8bb98689849ec96cb850e3c571b5b521f263c70c"
+      },
+      "multi-objective-decision-lens:bilateral_subsidy.json": {
+        "exit_code": 0,
+        "output_sha256": "98a718e967bf65117e1236863dcb4b8bef6180f0aeb80c94aefe7ebea2c38951"
+      }
+    },
+    "validated_packages": 5,
+    "selected_files": 50,
+    "composition_test_git_blob": "8ad842279e622231e67548a3f2055251c197ff73",
+    "composition_test_sha256": "42d0756bcf2482e1f732512c67b85a623c5e9af30cc368b66a04021962532468",
+    "shared_suite": "tests/w05c",
+    "transfer_sha256": "74406d380a3212be716f31b408114cbdd2c64f0617c5cf807aefe5fb2585f080",
+    "final_transfer_delta": "Market reference invocation wording Restore -> Read, final local repackage/member verification; final selected Git tree and package digests above.",
+    "communication_scope": "Worked internal/external message desk contrast; no audience test."
+  },
+  "limits": [
+    "16 exact indexed member maps (106 file occurrences), 18 exact owner ZIPs, 27 origin records; nine parent-origin containers remain unverified. Full parent backup and seed containers not rebound. No exhaustive source claim.",
+    "Three actual reader bodies differ from the mount; EPD and Multi-Objective readers match older historical bodies, Market reader matches historical backup. Reconciliation preserves selected newer mounted operations and restores exact missing references. Reader/mount observations are not native installation evidence.",
+    "70 original helper tests and 11 shared synthetic tests plus eight original CLI examples. All original executable code and tests byte-preserved. Market and communication are instruction/resource skills; no separate executable suites. Communication case desk assessment only, not recipient comprehension.",
+    "Synthetic commitment, quote and cash ledgers are declared assumptions, not actual funds, demand, customer behavior, contractual authority or transactions. Finite incentive/subsidy model is conditional. No purchase, spending, contact, publication, native install, protected replay or measured model-benefit claim.",
+    "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
+  ]
+}

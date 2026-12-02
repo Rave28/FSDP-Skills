@@ -185,3 +185,9 @@ jobs:
           python3 -B -m unittest discover -s skills/performance-optimization/tests -v
           node --test skills/browser-testing-with-devtools/examples/isolated-response/test_contract.cjs
           python3 -B skills/browser-testing-with-devtools/examples/isolated-response/run_browser.py --protocol-only --output "$RUNNER_TEMP/w04d-protocol"
+      - name: W05C commitment, basket and paired funding regressions
+        run: |
+          python3 -B -m unittest discover -s skills/entrepreneurial-product-discovery/tests -v
+          python3 -B -m unittest discover -s skills/procurement-and-offer-comparison/tests -v
+          python3 -B -m unittest discover -s skills/multi-objective-decision-lens/tests -v
+          python3 -B -m unittest discover -s tests/w05c -v
