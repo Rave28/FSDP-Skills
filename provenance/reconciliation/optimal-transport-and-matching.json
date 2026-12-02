@@ -271,14 +271,73 @@
     "whole_backup_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
   },
   "stage": "W06G1.2",
-  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "validation": {
     "dependencies": "Python standard library only",
     "package_validator": "PASS",
-    "repository_wide": "PENDING_PR_CI",
+    "repository_wide": "PASS_EXACT_PR_AND_MAIN_CI",
     "zip_integrity": "PASS",
     "remote_owner_tree": "MATCH_14_BLOBS",
     "required_ci_step": "W06G1.2 moment-conditioned coupling and preserved transport certificates"
   },
-  "version": "1.1-local"
+  "version": "1.1-local",
+  "local_state_before_remote_admission": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "catalog_preservation_semantics": "All prior records identical in serialized JSON comparison.",
+    "connector_limits": "No branch-protection changes or direct main push; exact expected-head merge. Installation and cognitive benefit not established.",
+    "main_ci": 46986131213,
+    "main_ci_attempt": 1,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_ci_job": 143840222377,
+    "merge": "c53876cd5ec37fb877d20a538a5f4c72099ffad2",
+    "observed_example": {
+      "status": "SHARP_CONDITIONED_RANGE",
+      "range": [
+        "1/2",
+        "3/2"
+      ]
+    },
+    "observed_main_test_methods": [
+      19
+    ],
+    "observed_main_tree": "92a497ce792cfb3f1f61276f107b229a849a6bb2",
+    "observed_pr_test_methods": [
+      19
+    ],
+    "pr": 109,
+    "pr_ci": 46985874682,
+    "pr_ci_attempt": 1,
+    "pr_ci_conclusion": "success",
+    "pr_ci_job": 143839302188,
+    "pr_head": "e4c80cbe5bdfd0b57805247ca722021ea33626d3",
+    "pr_successful_steps": 83,
+    "pr_test_merge": "b6e06ad2bf2031088d2924957b7a12b0077051eb",
+    "prior_catalog_records_preserved": 163,
+    "prior_owner_trees_preserved": 163,
+    "receipt_scope": "Individual owner admission observed; final cumulative receipt-only validation separate. No installation, physical validation or measured model benefit.",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06G1.2 moment-conditioned coupling and preserved transport certificates"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "reviewed_repository_tree": "92a497ce792cfb3f1f61276f107b229a849a6bb2",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "structural_validation": {
+      "admitted": 164,
+      "files": 2337
+    },
+    "successful_steps": 83,
+    "verified_checkout_logs": {
+      "main": "c53876cd5ec37fb877d20a538a5f4c72099ffad2",
+      "pr": "b6e06ad2bf2031088d2924957b7a12b0077051eb"
+    },
+    "workflow_blob": "85ae309a256cb17858de364434f6de6cc6faef7b"
+  }
 }

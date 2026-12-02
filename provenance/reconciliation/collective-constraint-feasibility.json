@@ -362,14 +362,70 @@
     "whole_backup_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
   },
   "stage": "W06G1.1",
-  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "validation": {
     "dependencies": "Python standard library only",
     "package_validator": "PASS",
-    "repository_wide": "PENDING_PR_CI",
+    "repository_wide": "PASS_EXACT_PR_AND_MAIN_CI",
     "zip_integrity": "PASS",
     "remote_owner_tree": "MATCH_18_BLOBS",
     "required_ci_step": "W06G1.1 simultaneous-resource repair and preserved cut certificates"
   },
-  "version": "1.2-local"
+  "version": "1.2-local",
+  "local_state_before_remote_admission": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "catalog_preservation_semantics": "All prior records identical in serialized JSON comparison.",
+    "connector_limits": "No branch-protection changes or direct main push; exact expected-head merge. Installation and cognitive benefit not established.",
+    "main_ci": 46985776012,
+    "main_ci_attempt": 1,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_ci_job": 143838953301,
+    "merge": "f1abec7cc3d2ea9b5f70f28dfda2816419a9431c",
+    "observed_example": {
+      "status": "OPTIMAL_IN_MENU",
+      "objective": 1
+    },
+    "observed_main_test_methods": [
+      10
+    ],
+    "observed_main_tree": "176d1b724e026f7a6aa34476f844150f86efb03f",
+    "observed_pr_test_methods": [
+      10
+    ],
+    "pr": 108,
+    "pr_ci": 46985484565,
+    "pr_ci_attempt": 1,
+    "pr_ci_conclusion": "success",
+    "pr_ci_job": 143837920940,
+    "pr_head": "75636f0bda759fca0fcd406f0c97cb71b10e062f",
+    "pr_successful_steps": 82,
+    "pr_test_merge": "df2af1d0caeb76cd38a3e8d7375051e25c22ed91",
+    "prior_catalog_records_preserved": 162,
+    "prior_owner_trees_preserved": 162,
+    "receipt_scope": "Individual owner admission observed; final cumulative receipt-only validation separate. No installation, physical validation or measured model benefit.",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06G1.1 simultaneous-resource repair and preserved cut certificates"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "reviewed_repository_tree": "176d1b724e026f7a6aa34476f844150f86efb03f",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "structural_validation": {
+      "admitted": 163,
+      "files": 2323
+    },
+    "successful_steps": 82,
+    "verified_checkout_logs": {
+      "main": "f1abec7cc3d2ea9b5f70f28dfda2816419a9431c",
+      "pr": "df2af1d0caeb76cd38a3e8d7375051e25c22ed91"
+    },
+    "workflow_blob": "deca0bba92259c9d2df448f6d72054b2f085b405"
+  }
 }
