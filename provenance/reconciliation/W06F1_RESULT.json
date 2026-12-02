@@ -1,12 +1,12 @@
 {
   "batch": "W06F1",
-  "state": "W06F1_05_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
-  "batch_closed": false,
+  "state": "W06F1_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_CLOSED",
+  "batch_closed": true,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 5,
   "active_members": 5,
   "excluded_members": 0,
-  "active_completed": 4,
+  "active_completed": 5,
   "base_before_admission": "39bd6df0ff3958f3b656c24fdd0390ba0ed6e761",
   "predecessor_receipt": {
     "batch": "W06I",
@@ -58,7 +58,7 @@
       "version": "1.2-local",
       "decision": "ENHANCE_HISTORY_CONDITIONED_MIXED_CONTROL_AND_SATURATION_CERTIFICATES",
       "tree": "32b4acf0451dbb2eeef31feb7a5c9eb32d3ac8e0",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/nonlinear-constitutive-mechanics.json"
     }
   ],
@@ -115,14 +115,15 @@
     "original_batches": 57,
     "active_names": 207,
     "active_batches": 48,
-    "active_batches_closed": 33
+    "active_batches_closed": 34
   },
-  "next": "W06F1_05_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_AND_BATCH_ADMISSION",
+  "next": "W06F2_01_ENGINEERING_TOLERANCE_SYNTHESIS_CUMULATIVE_RECONCILIATION",
   "limits": [
-    "Last owner candidate is a one-owner slice; four prior W06F1 admissions retained. Batch remains open pending exact PR and main CI and cumulative admission receipt.",
-    "Declared ideal constitutive model only; no native installation, actual material or field validation, measured model uplift or protected/excluded work."
+    "All five W06F1 owner admissions recorded; final receipt validation remains a separate repository check. W06F2 is next but not executed in this slice.",
+    "Conditional ideal physical models only: no native installation, actual hardware/material/field validation, scientific novelty certification, measured cognitive uplift or safety certification.",
+    "Whole seed container unverified; exact relevant owner pins and historical source resources reconciled. Preserve unresolved scientific leads and all protected/excluded boundaries."
   ],
-  "prior_partial_state": "W06F1_04_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_OPEN",
+  "prior_partial_state": "W06F1_05_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
   "observed_admissions": [
     {
       "pr": 89,
@@ -304,20 +305,75 @@
         "coupling_squared": "49/625"
       },
       "scope": "One exact material owner; all 155 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No manufactured material validation, native installation or measured cognitive benefit."
+    },
+    {
+      "pr": 97,
+      "pr_head": "b444754cdd602bcb314d162783fea79101eb4f68",
+      "pr_ci": 46920148876,
+      "pr_ci_attempt": 1,
+      "pr_ci_job": 143599023861,
+      "pr_ci_conclusion": "success",
+      "pr_test_merge": "39d2b73b8e5ef172954f335cf68f9b2400029971",
+      "pr_successful_steps": 76,
+      "merge": "099a842099e1fd060a2308f0ac1936ae728fbd70",
+      "reviewed_repository_tree": "3b5f4f0f7cf1dbbcdc59515a8cb046157f7b049e",
+      "observed_main_tree": "3b5f4f0f7cf1dbbcdc59515a8cb046157f7b049e",
+      "main_ci": 46920659275,
+      "main_ci_attempt": 1,
+      "main_ci_job": 143600851924,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "successful_steps": 76,
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06I ecological biological and transport evidence regressions",
+        "W06F1.1 continuum contact and variational certificate regressions",
+        "W06F1.2 electrical multiport and passive power certificate regressions",
+        "W06F1.3 energy and exergy utility-menu certificate regressions",
+        "W06F1.4 material reciprocal hierarchy and boundary certificate regressions",
+        "W06F1.5 nonlinear mixed-control and saturation certificate regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success"
+      ],
+      "observed_pr_test_methods": [
+        38
+      ],
+      "observed_main_test_methods": [
+        38
+      ],
+      "verified_checkout_logs": {
+        "pr": "39d2b73b8e5ef172954f335cf68f9b2400029971",
+        "main": "099a842099e1fd060a2308f0ac1936ae728fbd70"
+      },
+      "observed_mixed_control_example": {
+        "total_work": "43/12",
+        "stored_energy_change": "1/12",
+        "total_dissipation": "7/2"
+      },
+      "scope": "Exact nonlinear owner only; all 156 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No native installation, actual material validation or measured cognitive benefit."
     }
   ],
   "workfront_after_owner_admission": {
-    "active_reconciled": 155,
-    "ordinary_pending": 36,
+    "active_reconciled": 156,
+    "ordinary_pending": 35,
     "in_progress": 0,
     "special": 16,
     "excluded": 48,
     "blocked": 0
   },
   "acceptance": {
-    "source_identity": "Continuum, electrical and energy source bindings retained. Material: ten-file backup and mount match; exact nine-file historical original and three indexed development leads (two distinct objects) verified; 14-file exact candidate. FPMR-004 conditional mathematical result re-derived; A11 original geometries/stiffness incomplete. Whole seed container unverified.",
-    "functional": "Prior three owners' certificates retained. Material: exact reciprocal scalar co-design, two-level common-inventory hierarchy, four macroscopic boundary combinations, minimum coupling and sharp reciprocal uncertainty. 28 tests, 64 direct architecture cases, 256 associated threshold cases, 100 preserved original cases, three byte-identical CLI results, 80 supplementary scaling cases and high-contrast replay.",
-    "remote": "Four owners admitted after exact PR/main CI. Material PR #95 and main CI 46916748968 each 75/75 steps; receipt-only CI separate. Nonlinear owner remains pending."
+    "source_identity": "Five owner-specific source and operation records retained, including all three nonlinear historical trees (35 file occurrences), original ZIPs, both indexed lead objects and A07/T14 cards. Exact cumulative owner-tree and catalog bindings checked. Whole seed container remains unverified; incomplete research leads remain conditional/held.",
+    "functional": "Five complementary physical-model operations: continuum interface contact/variational certificates, coupled multiport passive power, finite temperature-qualified heat utility menus, reciprocal hierarchical microstructure with boundary/uncertainty constraints, nonlinear history-conditioned mixed control and saturation. New nonlinear suite: 38 methods and 320 generated reference cases; preserve original constitutive, relaxation and hysteresis functions. All five domain regression steps passed in common main CI; no field or safety certification.",
+    "remote": "Five exact admission PR/main CI pairs rechecked; final nonlinear PR #97 and admission main CI 46920659275 each 76/76. Current main has the five expected exact owner trees and catalog entries. Workfront-derived W06F1 membership 5/5 reconciled, 34/48 effective batches closed. Receipt-only CI separate."
   },
   "electrical_candidate": {
     "base_main": "e413ad7a67ade990ddf58dc35e7e1ecea1e67e5d",
@@ -1119,6 +1175,170 @@
       ],
       "package_validator": "PASS",
       "zip_integrity_and_member_hashes": "PASS"
+    },
+    "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+    "observed_remote_admission": {
+      "pr": 97,
+      "pr_head": "b444754cdd602bcb314d162783fea79101eb4f68",
+      "pr_ci": 46920148876,
+      "pr_ci_attempt": 1,
+      "pr_ci_job": 143599023861,
+      "pr_ci_conclusion": "success",
+      "pr_test_merge": "39d2b73b8e5ef172954f335cf68f9b2400029971",
+      "pr_successful_steps": 76,
+      "merge": "099a842099e1fd060a2308f0ac1936ae728fbd70",
+      "reviewed_repository_tree": "3b5f4f0f7cf1dbbcdc59515a8cb046157f7b049e",
+      "observed_main_tree": "3b5f4f0f7cf1dbbcdc59515a8cb046157f7b049e",
+      "main_ci": 46920659275,
+      "main_ci_attempt": 1,
+      "main_ci_job": 143600851924,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "successful_steps": 76,
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06I ecological biological and transport evidence regressions",
+        "W06F1.1 continuum contact and variational certificate regressions",
+        "W06F1.2 electrical multiport and passive power certificate regressions",
+        "W06F1.3 energy and exergy utility-menu certificate regressions",
+        "W06F1.4 material reciprocal hierarchy and boundary certificate regressions",
+        "W06F1.5 nonlinear mixed-control and saturation certificate regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success"
+      ],
+      "observed_pr_test_methods": [
+        38
+      ],
+      "observed_main_test_methods": [
+        38
+      ],
+      "verified_checkout_logs": {
+        "pr": "39d2b73b8e5ef172954f335cf68f9b2400029971",
+        "main": "099a842099e1fd060a2308f0ac1936ae728fbd70"
+      },
+      "observed_mixed_control_example": {
+        "total_work": "43/12",
+        "stored_energy_change": "1/12",
+        "total_dissipation": "7/2"
+      },
+      "scope": "Exact nonlinear owner only; all 156 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No native installation, actual material validation or measured cognitive benefit."
     }
+  },
+  "cumulative_batch_verification": {
+    "observed_at_admission_main": "099a842099e1fd060a2308f0ac1936ae728fbd70",
+    "repository_tree": "3b5f4f0f7cf1dbbcdc59515a8cb046157f7b049e",
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "five_owner_trees": [
+      {
+        "name": "continuum-field-variational-mechanics",
+        "tree": "ebad7a3a5ed3936a35d0a01a970ee5aa3367759b",
+        "receipt": "provenance/reconciliation/continuum-field-variational-mechanics.json",
+        "pr": 89,
+        "pr_ci": 46872281907,
+        "main_ci": 46872535941,
+        "exact_tree_catalog_match": true
+      },
+      {
+        "name": "electrical-network-circuit-design",
+        "tree": "b3bf3bf223fe8aee9e816eea8708aebd43884ba7",
+        "receipt": "provenance/reconciliation/electrical-network-circuit-design.json",
+        "pr": 91,
+        "pr_ci": 46905963171,
+        "main_ci": 46906270913,
+        "exact_tree_catalog_match": true
+      },
+      {
+        "name": "energy-and-exergy-system-design",
+        "tree": "ea2cb58d9271be5c9c8cf8ce815280854c1bce88",
+        "receipt": "provenance/reconciliation/energy-and-exergy-system-design.json",
+        "pr": 93,
+        "pr_ci": 46911066085,
+        "main_ci": 46911320648,
+        "exact_tree_catalog_match": true
+      },
+      {
+        "name": "material-microstructure-and-homogenization",
+        "tree": "43cbf0680123072aacce838e69f058887b60ad24",
+        "receipt": "provenance/reconciliation/material-microstructure-and-homogenization.json",
+        "pr": 95,
+        "pr_ci": 46916437784,
+        "main_ci": 46916748968,
+        "exact_tree_catalog_match": true
+      },
+      {
+        "name": "nonlinear-constitutive-mechanics",
+        "tree": "32b4acf0451dbb2eeef31feb7a5c9eb32d3ac8e0",
+        "receipt": "provenance/reconciliation/nonlinear-constitutive-mechanics.json",
+        "pr": 97,
+        "pr_ci": 46920148876,
+        "main_ci": 46920659275,
+        "exact_tree_catalog_match": true
+      }
+    ],
+    "preserved_prior_owner_receipt_blobs": [
+      "903a36c05dfd66cdb9a9d92f24683a91214dccca",
+      "0b577d28d441e72f8073f74037ca571982ece7db",
+      "994e8999845d1649215bb94927bf675eb22549ca",
+      "06828ed9420b513cf7769c29b002e1e73027732b"
+    ],
+    "prior_admission_runs_rechecked": true,
+    "all_five_regression_steps_success": true,
+    "workfront_derived_counts": {
+      "HISTORICAL_ALIAS_REVIEW": 4,
+      "RECONCILED_MERGED": 156,
+      "HOLD_PROTECTED_RESOURCE": 2,
+      "HOLD_EXPERIMENT_VARIANT": 5,
+      "EXCLUDED_OWNER_SCOPE": 48,
+      "HOST_MANAGED_REVIEW_ONLY": 5,
+      "REVIEW_PENDING": 35
+    },
+    "closed_batch_ids": [
+      "W01",
+      "W02A",
+      "W02B",
+      "W02C",
+      "W02D",
+      "W02E",
+      "W02F",
+      "W03A",
+      "W03B",
+      "W03C",
+      "W03D",
+      "W03E",
+      "W04A",
+      "W04B",
+      "W04C",
+      "W04D",
+      "W04E",
+      "W05A",
+      "W05B",
+      "W05C",
+      "W05D1",
+      "W05D2",
+      "W05E",
+      "W06A",
+      "W06B1",
+      "W06B2",
+      "W06C1",
+      "W06C2",
+      "W06D1",
+      "W06D2",
+      "W06E1",
+      "W06E2",
+      "W06F1",
+      "W06I"
+    ],
+    "effective_batches_closed": 34,
+    "scope": "Owner and batch acceptance only; final receipt CI separate."
   }
 }

@@ -3,7 +3,7 @@
   "stage": "W06F1.5",
   "version": "1.2-local",
   "decision": "ENHANCE_HISTORY_CONDITIONED_MIXED_CONTROL_AND_SATURATION_CERTIFICATES",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "6d41ba0c238820ba193d9ff379dfd4dd0e2ef5c6",
   "base_tree": "431243ef447b950bafbd58bb88f05a67f5a61d98",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -334,7 +334,7 @@
     "package_validator": "PASS",
     "zip_integrity_and_member_hashes": "PASS"
   },
-  "validation": "All three historical suites and exact backup suite passed; 38 candidate methods passed, 6 original CLI outputs byte-identical across applicable versions. 120 mixed history roundtrips, 80 zero-elastic-branch reference cases and 120 independent active-set cases. Exact package/tree. Remote admission pending.",
+  "validation": "38 local methods (20 preserved, 18 new); 120 mixed histories, 80 zero-elastic-branch cases, 120 independent active-set inverse cases; 220 preserved generated cases; six byte-identical original CLI outputs across 24 executions. Exact 20-member validated package and owner tree; PR #97 and main CI each 76/76, checkout and 38-test suite bound by logs. Exact energy ledger reproduced. Receipt-only CI separate.",
   "limits": [
     "Declared scalar independent parallel ideal EPP, monotone segment endpoints only; no physical/dynamic stability, coupled multiaxial plasticity, actual material or fatigue validation.",
     "Computational representation bound inherited from exact parser; overflow is not physical infeasibility.",
@@ -354,5 +354,61 @@
     "main_ci": 46917534284,
     "main_ci_conclusion": "success",
     "successful_steps": 75
+  },
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 97,
+    "pr_head": "b444754cdd602bcb314d162783fea79101eb4f68",
+    "pr_ci": 46920148876,
+    "pr_ci_attempt": 1,
+    "pr_ci_job": 143599023861,
+    "pr_ci_conclusion": "success",
+    "pr_test_merge": "39d2b73b8e5ef172954f335cf68f9b2400029971",
+    "pr_successful_steps": 76,
+    "merge": "099a842099e1fd060a2308f0ac1936ae728fbd70",
+    "reviewed_repository_tree": "3b5f4f0f7cf1dbbcdc59515a8cb046157f7b049e",
+    "observed_main_tree": "3b5f4f0f7cf1dbbcdc59515a8cb046157f7b049e",
+    "main_ci": 46920659275,
+    "main_ci_attempt": 1,
+    "main_ci_job": 143600851924,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "successful_steps": 76,
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06I ecological biological and transport evidence regressions",
+      "W06F1.1 continuum contact and variational certificate regressions",
+      "W06F1.2 electrical multiport and passive power certificate regressions",
+      "W06F1.3 energy and exergy utility-menu certificate regressions",
+      "W06F1.4 material reciprocal hierarchy and boundary certificate regressions",
+      "W06F1.5 nonlinear mixed-control and saturation certificate regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      38
+    ],
+    "observed_main_test_methods": [
+      38
+    ],
+    "verified_checkout_logs": {
+      "pr": "39d2b73b8e5ef172954f335cf68f9b2400029971",
+      "main": "099a842099e1fd060a2308f0ac1936ae728fbd70"
+    },
+    "observed_mixed_control_example": {
+      "total_work": "43/12",
+      "stored_energy_change": "1/12",
+      "total_dissipation": "7/2"
+    },
+    "scope": "Exact nonlinear owner only; all 156 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No native installation, actual material validation or measured cognitive benefit."
   }
 }

@@ -1,5 +1,18 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F1 complete; five physical-model owners reconciled
+
+Nonlinear Constitutive Mechanics v1.2-local admitted with exact 20-file tree `32b4acf0451dbb2eeef31feb7a5c9eb32d3ac8e0`. Three original historical trees and all 35 indexed file occurrences verified; original functional resources retained. 38/38 local methods (20 preserved + 18 new), 320 new generated reference cases, 220 preserved generated cases, six byte-identical original CLI outputs across 24 executions. Exact mixed-control inverse distinguishes unique endpoint, saturation ray and infeasible stress; verified work `43/12` = stored energy change `1/12` + dissipation `7/2`. PR #97 CI 46920148876 and admission main CI 46920659275 each 76/76 successful (attempt 1); checkout and domain outputs bound in logs. Admission merge `099a842099e1fd060a2308f0ac1936ae728fbd70`, tree `3b5f4f0f7cf1dbbcdc59515a8cb046157f7b049e`.
+
+All five W06F1 exact owner trees/catalog entries and prior admission CI pairs rechecked. Cumulative main CI passed all five owner regression steps. Recorded W06F1 5/5, effective batch closure 34/48 derived from workfront, 156 reconciled, 35 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows. Original 255 names/57 batches and effective 207/48 scope preserved. Final receipt-only validation separate. No native installation, field/material validation or measured cognitive benefit. Protected/excluded work unchanged; historical seed container remains unverified, unresolved research leads preserved.
+
+## Next exact run card — W06F2.1 engineering tolerance synthesis
+
+`W06F2_01_ENGINEERING_TOLERANCE_SYNTHESIS_CUMULATIVE_RECONCILIATION`
+
+On owner authorization, recover and compare both indexed historical tolerance-owner trees, bind exact current mount/backup/seed-entry pins, preserve affine worst-case tolerances and joint adjustment/clearance semantics, develop a substantive exact tolerance-budget mechanism with constructive endpoint and adverse certificates, validate and admit through scoped PR and main CI. W06F2 remains open until its five owners are separately admitted. Do not start W06F2 in this closure slice.
+
+
 ## Current checkpoint — W06F1.5 nonlinear candidate locally verified; remote admission pending
 
 Exact nonlinear-constitutive-mechanics v1.2-local tree `32b4acf0451dbb2eeef31feb7a5c9eb32d3ac8e0`, 20 files and package SHA-256 `ff3c8a903853739303ff613c841e58c564bd713f0befdc3ef1413c5215b7cf4e`. All three historical owner trees, 35 historical file occurrences and exact original ZIPs verified. v1.1 original and pinned backup identical; mounted icon variant recorded. Both indexed development leads and A07/T14 research cards recovered; no unsupported scientific claim imported. Preserve original monotone series/parallel, relaxed energy and prescribed-strain hysteresis/cycle operations. 38/38 local methods (20 preserved + 18 new), 120 mixed roundtrip histories, 80 zero-elastic-branch cases, 120 independent active-set oracle cases, original 80 hull/60 linear-series/80 hysteresis cases, six byte-identical original CLI outputs across 24 executions; direct certificate replay passed. Exact mixed stress/strain inverse, saturation-ray and capacity obstruction, prefix-only ledger. Candidate catalog and one IN_PROGRESS workfront row; 155 reconciled, 35 ordinary pending, one in progress, 16 special, 48 excluded; 33/48 effective batches closed. W06F1 remains 4/5 pending exact admission CI. No native installation, actual material validation or model-benefit claim.
