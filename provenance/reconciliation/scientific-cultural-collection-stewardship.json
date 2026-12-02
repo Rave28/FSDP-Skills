@@ -3,7 +3,7 @@
   "stage": "W05D2.4",
   "version": "1.1",
   "decision": "KEEP_EXACT_MOUNT",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "105b5328e0cb7dc04f749b141c4146530b0c1517",
   "base_tree": "a5eeebb12c5149eb1026ec8a403e00af0c859e87",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -62,5 +62,31 @@
     "Finite declared examples and desk interpretation only, no actual speaker/author intention, historical truth, actual visitor reception, access grant, rights/authentication or model performance.",
     "Full repository CI must be observed; no native install, protected replay, excluded-owner work or publication."
   ],
-  "rollback": "Scoped PR revert; preserve prior source evidence and independent literary admission."
+  "rollback": "Scoped PR revert; preserve prior source evidence and independent literary admission.",
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 69,
+    "pr_head": "3fa9e28d11645d1441d4ecf9d6a6ba46dc6b9073",
+    "pr_ci": 46791764300,
+    "pr_ci_conclusion": "success",
+    "merge": "1070223814a75f93d073a8519a6939f420d20492",
+    "reviewed_repository_tree": "f92ba396e08f34130c8b359312d141930adb9fb6",
+    "observed_main_tree": "f92ba396e08f34130c8b359312d141930adb9fb6",
+    "main_ci": 46791891578,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W05D2.1 literary disclosure and continuity regressions",
+      "W05D2.2-4 linguistic and collection owner regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success",
+      "success"
+    ],
+    "scope": "Three exact selected owner trees; 122 prior repository owner trees unchanged. Combined 48 local methods independently rerun; no actual reader/visitor outcome, rights, native installation or model-performance claim."
+  }
 }
