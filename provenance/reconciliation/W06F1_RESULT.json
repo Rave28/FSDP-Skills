@@ -1,6 +1,6 @@
 {
   "batch": "W06F1",
-  "state": "W06F1_01_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_OPEN",
+  "state": "W06F1_02_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
   "batch_closed": false,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 5,
@@ -31,7 +31,11 @@
     },
     {
       "name": "electrical-network-circuit-design",
-      "state": "REVIEW_PENDING"
+      "version": "1.1-local",
+      "decision": "ENHANCE_EXACT_MULTIPORT_LOAD_AND_POWER_CERTIFICATES",
+      "tree": "b3bf3bf223fe8aee9e816eea8708aebd43884ba7",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "receipt": "provenance/reconciliation/electrical-network-circuit-design.json"
     },
     {
       "name": "energy-and-exergy-system-design",
@@ -87,8 +91,8 @@
     }
   },
   "workfront_after_current_slice": {
-    "active_reconciled": 151,
-    "ordinary_pending": 39,
+    "active_reconciled": 152,
+    "ordinary_pending": 38,
     "in_progress": 1,
     "special": 16,
     "excluded": 48,
@@ -101,12 +105,12 @@
     "active_batches": 48,
     "active_batches_closed": 33
   },
-  "next": "W06F1_02_ELECTRICAL_NETWORK_CIRCUIT_DESIGN_CUMULATIVE_RECONCILIATION",
+  "next": "W06F1_02_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION",
   "limits": [
-    "One-owner slice; no later W06F1 owner execution, no batch closure claim.",
-    "No actual hardware validation, installation, measured model uplift or protected/excluded work."
+    "Electrical candidate is a one-owner slice; continuum admission retained, three remaining W06F1 owners pending. Batch open; do not record electrical closure before exact PR and main CI.",
+    "Ideal linear circuit model only. No native installation, actual hardware validation, measured model uplift or protected/excluded work."
   ],
-  "prior_partial_state": "W06F1_01_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "prior_partial_state": "W06F1_01_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_OPEN",
   "observed_admissions": [
     {
       "pr": 89,
@@ -151,5 +155,79 @@
     "source_identity": "Ten mounted and backup files, icon-only variation; pinned backup selected, mounted icon identity recorded. One nine-file historical tree and exact original archive verified. 14 selected files, nine unchanged, one revised, four added, none removed; package verified. Whole seed unverified.",
     "functional": "26 local methods including 16 original and ten new, 80 independent direct transfer cases, three original CLI outputs byte-identical. Exact two-cell contact gap 3/20 and bulk/contact terms 9/100 and 3/50; pure natural compatibility and boundary residual checks.",
     "remote": "Exact W06F1.1 admission PR and main CI successful; receipt-only verification separate. Four other W06F1 owners remain pending, so batch remains open."
+  },
+  "electrical_candidate": {
+    "base_main": "e413ad7a67ade990ddf58dc35e7e1ecea1e67e5d",
+    "base_tree": "f9d89db39333f8d0a4443a1712b69156777ce00c",
+    "source_binding": {
+      "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+      "vault_container_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+      "backup_and_vault_verified": true,
+      "mounted_matches_backup": true,
+      "baseline_files": 9,
+      "backup_and_seed_entry_sha256": "c5e1b0a1f617f40af498b5512e0386213de25a1ea25cfad49a3e901c62dd2794",
+      "whole_seed_verified": false,
+      "historical_trees": [
+        {
+          "tree_sha256": "68f91e1b41d06e240eebd1edfb5b39e14f92295e4b0072f1733e8c36ff33443c",
+          "files": 8,
+          "archive_sha256": "76b00c3d6d69ba22091ce9418577ca5cf4b0d38201bf97cca6c7a0aad21dfee6",
+          "locator": "New folder (3).zip!/skill (291).zip",
+          "all_member_hashes_verified": true,
+          "differences": [
+            "agents/openai.yaml",
+            "assets/icon.svg (backup only)"
+          ]
+        }
+      ],
+      "historical_decisions_checked": [
+        "ef14de9755e3b87b63c21dd37075130b94c099a31fcee7d2539fe22650a7d292",
+        "946780b9a20a5bd7a5e53583dbcb284d1d1421bb3e61823e9d1a70b7c3038b9d",
+        "e7cdcbcc340fd31b7c226c9bd3ed7b31e79f25e89a78ab637161bf754e4b930e"
+      ],
+      "selected_remote_tree_matches_local": true
+    },
+    "selected_git_tree": "b3bf3bf223fe8aee9e816eea8708aebd43884ba7",
+    "package_sha256": "a3527459743b5540335a6f88bd519e122e90fd0cd41e97fd1e46398b2e970637",
+    "local_evidence": {
+      "original_test_methods": 13,
+      "new_test_methods": 12,
+      "selected_test_methods": 25,
+      "new_operation_absence_red_methods": 12,
+      "direct_stamped_dc_cases": 48,
+      "direct_stamped_ac_cases": 1,
+      "original_cli_examples_byte_identical": 3,
+      "shared_source_case": {
+        "Z": [
+          [
+            "3",
+            "2"
+          ],
+          [
+            "2",
+            "3"
+          ]
+        ],
+        "isolated_voltage": "6",
+        "actual_voltage": "9/2",
+        "isolated_sum_power": "24",
+        "actual_power": "27/2",
+        "attainable_max_power": "72/5",
+        "witness_loads": [
+          "5",
+          "5"
+        ],
+        "gap": "9/10"
+      },
+      "inadmissible_case": {
+        "open_voltage": [
+          "12",
+          "1"
+        ],
+        "negative_required_load": "-5/21",
+        "scope": "relaxation bound, not feasible optimum"
+      },
+      "current_turn_exact_package_recheck": "All 13 member SHA-256 and Git blob identities matched; exact local tree reconstructed; 25/25 regression tests rerun successfully."
+    }
   }
 }

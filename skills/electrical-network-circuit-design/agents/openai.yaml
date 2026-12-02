@@ -1,0 +1,12 @@
+interface:
+  display_name: Electrical Network & Circuit Design
+  short_description: Solve exact circuit equivalents, loads and electrical power.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
