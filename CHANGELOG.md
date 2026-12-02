@@ -1,5 +1,10 @@
 # Changelog
 
+## W06F1.5 nonlinear owner and W06F1 batch admitted (2026-12-02)
+
+- Exact history-conditioned mixed-control owner tree `32b4acf0451dbb2eeef31feb7a5c9eb32d3ac8e0`; preserve all original constitutive/relaxation/hysteresis operations. 38/38 local methods, 320 new reference cases, 220 original generated cases, six byte-identical original CLI outputs. PR #97 CI 46920148876 and admission main CI 46920659275 each 76/76 successful; merge `099a842099e1fd060a2308f0ac1936ae728fbd70`, reviewed tree `3b5f4f0f7cf1dbbcdc59515a8cb046157f7b049e`.
+- Recheck all five owner trees, catalog entries and admission CI pairs. Close W06F1 5/5, 34/48 effective batches; 156 reconciled, 35 pending, 16 special, 48 excluded. Original inventory/schedule and protected boundaries preserved. Receipt-only CI separate. No installation, actual material/safety validation or measured cognitive benefit.
+
 ## W06F1.5 candidate — history-conditioned nonlinear mixed control (2026-12-02)
 
 - Recover all three exact owner versions; preserve every original functional resource. Add exact stress/strain endpoint inversion, unique/interior versus saturation half-line versus infeasible regimes, explicit state witnesses, prefix-only energy/dissipation ledger, and certificate replay without inverse search. 38 local tests, 320 new generated reference cases including 120 active-set checks, six preserved CLI outputs; 20 exact package members. Candidate Git tree `32b4acf0451dbb2eeef31feb7a5c9eb32d3ac8e0`.
