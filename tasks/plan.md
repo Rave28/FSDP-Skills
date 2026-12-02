@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F1.5 nonlinear candidate locally verified; remote admission pending
+
+Exact nonlinear-constitutive-mechanics v1.2-local tree `32b4acf0451dbb2eeef31feb7a5c9eb32d3ac8e0`, 20 files and package SHA-256 `ff3c8a903853739303ff613c841e58c564bd713f0befdc3ef1413c5215b7cf4e`. All three historical owner trees, 35 historical file occurrences and exact original ZIPs verified. v1.1 original and pinned backup identical; mounted icon variant recorded. Both indexed development leads and A07/T14 research cards recovered; no unsupported scientific claim imported. Preserve original monotone series/parallel, relaxed energy and prescribed-strain hysteresis/cycle operations. 38/38 local methods (20 preserved + 18 new), 120 mixed roundtrip histories, 80 zero-elastic-branch cases, 120 independent active-set oracle cases, original 80 hull/60 linear-series/80 hysteresis cases, six byte-identical original CLI outputs across 24 executions; direct certificate replay passed. Exact mixed stress/strain inverse, saturation-ray and capacity obstruction, prefix-only ledger. Candidate catalog and one IN_PROGRESS workfront row; 155 reconciled, 35 ordinary pending, one in progress, 16 special, 48 excluded; 33/48 effective batches closed. W06F1 remains 4/5 pending exact admission CI. No native installation, actual material validation or model-benefit claim.
+
+## Next exact run card — final W06F1 owner and batch admission
+
+`W06F1_05_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_AND_BATCH_ADMISSION`
+
+Verify exact PR/main CI, all five owner tree identities and prior admissions, then record nonlinear owner and cumulative W06F1 batch closure through a receipt-only PR. Preserve excluded/protected scope and all unrelated records. Do not start W06F2 in this slice.
+
+
 ## Current checkpoint — W06F1.4 material owner reconciled; W06F1 remains open
 
 Material Microstructure & Homogenization v1.1-local admitted with exact 14-file tree `43cbf0680123072aacce838e69f058887b60ad24`; preserve original laminate and periodic cell operations, 28/28 tests, 64 direct common-geometry hierarchy cases, 256 associated threshold cases, 100 preserved original cases, three byte-identical CLI outputs, 80 supplementary inverse unit-scaling checks and high-contrast certificate replay. Recover FPMR-004 and extend to exact boundary-aware minimum-coupling/robust thresholds; A11 remains an incomplete conditional lead. PR #95 CI 46916437784 and admission main CI 46916748968 each successful (75/75 steps, attempt 1); exact checkout, owner tests and coupling witness verified in logs. Admission merge `5f5683b828b44f04e729be77e7fae3a9210373f5`, tree `d9526d35165fb8b34d2a19eed19fd4db51224a45`. Receipt-only CI separate. 155 reconciled, 36 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; 33/48 effective batches closed. W06F1 4/5 complete; nonlinear owner unchanged. No manufactured validation, native installation or measured cognitive benefit. Protected/excluded scope preserved.

@@ -2614,6 +2614,36 @@
       "version": "1.1-local"
     },
     {
+      "name": "nonlinear-constitutive-mechanics",
+      "version": "1.2-local",
+      "source": "provenance/reconciliation/nonlinear-constitutive-mechanics.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Exact history-conditioned mixed strain/stress control for independent parallel scalar elastic-perfectly-plastic elements; unique inverse with positive elastic branch or strictly interior capacity, exact saturation half-lines with distinct state witnesses, infeasible capacity certificate, prefix-only energy/dissipation ledger and direct certificate replay without inverse interpolation. Preserve all original constitutive and hysteresis functions; explicit finite rational representation limit.",
+      "files": {
+        "SKILL.md": "cd2afbeee30c0718f888c16da03f0e66ada375dbcef8e8eaebd01ce33e80a2a1",
+        "references/contract.md": "645928793f67a4d608fe9452e5b9d12f8684798985745c68ea3d5bea54fe24f0",
+        "references/mixed-control-contract.md": "65b803f3c37f8c7ae758d82ca86c1c9ec7c26544fb7d9e1fe89195a4becf2338",
+        "references/hysteresis-contract.md": "3f64ef6702d8291bb3b0e1054fb2413d60753688f4459e0706f171d9bc4728ba",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/parallel.json": "cd3dc1d5917f9743aa32285b354c22b9dc692da98e65663fd14b26349e81ff21",
+        "examples/hysteresis-parallel.json": "526cd7838c83b77ccf261fe256b69fe5c436df5576ec1e6f958afda27e618009",
+        "examples/hysteresis-cycle.json": "ea0e492361cc2fa188b64bd269c4c6b9b4b70c22cc463151ce0d3b5cee43e345",
+        "examples/mixed-control.json": "89459840eab966752fd2632472484dee3c0d77d58473b3a6935f048f915e4bc4",
+        "examples/relaxation.json": "5fcd21b84063c5913acf61e908a140620a8da28b323f6bba45488ff173bc501a",
+        "examples/series.json": "01d377b4434ca68fa9da7e37475ce1609f445245576774f163026d78e8b3114e",
+        "examples/elastic-reversal.json": "87c7347d4f38b69b93c49aebe1674758a912ff2465f20857b7099e1ea2dd046c",
+        "agents/openai.yaml": "85cb17acbf62d5be59f3fb1a07fb822cc5531d693247cfbb2f22000a22c4fde0",
+        "scripts/hysteresis.py": "fd3a08a595aa003374ee0a7ad006c087c885c40c250f368c9e3bc4cd37e77f44",
+        "scripts/constitutive.py": "41394716f5f621d12e0ae18029c94ecf561911c8c7493ec2892faa297b630d18",
+        "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+        "scripts/mixed_control.py": "0029daf12938cc794828c82c35f95034c072953cc8cc0505b19cd104a377ec3b",
+        "tests/test_hysteresis.py": "d3c5785d9ffcb9d4eda05ad5e818eb2f8a6ef2703bb75831921d9c699e88b1d4",
+        "tests/test_mixed_control.py": "4f099c09f44d4a145cd3863bc7eb8847e005bf26d1a7b9b43e68a0c445dc1e3d",
+        "tests/test_constitutive.py": "a4a5f616f8710ebfa1fd4fc2a028e104f9a3191c4f5777db32f69c15d0582e3f"
+      }
+    },
+    {
       "files": {
         "SKILL.md": "f80c4ffbc0730b26ca103588e87bb857284b287cfb65857490a3b243406e4aad",
         "agents/openai.yaml": "3cde1a9f7bb1c24b7de670ea55f65b26db7047ba5cf60edddd71b8cb68c14781",

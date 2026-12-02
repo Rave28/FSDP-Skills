@@ -285,3 +285,7 @@ jobs:
         run: |
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/material-microstructure-and-homogenization/tests -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B skills/material-microstructure-and-homogenization/scripts/hierarchy.py skills/material-microstructure-and-homogenization/examples/reciprocal-hierarchy.json
+      - name: W06F1.5 nonlinear mixed-control and saturation certificate regressions
+        run: |
+          python3 -B -m unittest discover -s skills/nonlinear-constitutive-mechanics/tests -v
+          python3 -B skills/nonlinear-constitutive-mechanics/scripts/mixed_control.py skills/nonlinear-constitutive-mechanics/examples/mixed-control.json
