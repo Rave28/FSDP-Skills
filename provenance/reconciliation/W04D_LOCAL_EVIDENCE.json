@@ -1,0 +1,107 @@
+{
+  "batch": "W04D",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "base_main": "9e79b9d8c54c36dbf12b44293f43c6e8d4b17b73",
+  "base_tree": "da5a8f4dbc522fb7613639b1bb84589e876d236b",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "owners": [
+    {
+      "name": "code-simplification",
+      "stage": "W04D.1",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "99bb58ffbbd494619e9c8ef5430ce9d7f3364fb0",
+      "selected_files": 4,
+      "package_sha256": "95ff5407bcecd1670b655a420cbeecc53f051b3b173e0d78532beae2876d1167",
+      "evidence_ref": "provenance/reconciliation/code-simplification.json",
+      "historical_tree_count": 0,
+      "local_test_methods": 0,
+      "runtime_evidence": null
+    },
+    {
+      "name": "performance-optimization",
+      "stage": "W04D.2",
+      "version": "1.2-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "2d13e0c284900ed55b8f1f959f302a61322f21d1",
+      "selected_files": 13,
+      "package_sha256": "7200883db00f8fbe1a92d016bb70f53a7be50ffcf33950da81e55c43ab39e553",
+      "evidence_ref": "provenance/reconciliation/performance-optimization.json",
+      "historical_tree_count": 0,
+      "local_test_methods": 25,
+      "runtime_evidence": null
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "stage": "W04D.3",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "0fb4538cc25223a1bd0491df86101ddd9b97f8e9",
+      "selected_files": 5,
+      "package_sha256": "14ca8696939851b31968b85323b174b0ae9d2c404dc7b52ac51f3f32f8a71764",
+      "evidence_ref": "provenance/reconciliation/frontend-ui-engineering.json",
+      "historical_tree_count": 0,
+      "local_test_methods": 0,
+      "runtime_evidence": null
+    },
+    {
+      "name": "browser-testing-with-devtools",
+      "stage": "W04D.4",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "3a08a99fe398d99bcd2cdfece007688ff9a84b57",
+      "selected_files": 8,
+      "package_sha256": "8f02dfd0a07f375feacfb909ee8e87b33b1e78fc3a03e20bb1495361bff128ce",
+      "evidence_ref": "provenance/reconciliation/browser-testing-with-devtools.json",
+      "historical_tree_count": 0,
+      "local_test_methods": 0,
+      "runtime_evidence": "BROWSER_NAVIGATION_BLOCKED_ADMINISTRATOR; OPTIONAL_BROWSER_PATH_NOT_VERIFIED; PROTOCOL_ONLY_PASS"
+    }
+  ],
+  "source_evidence": {
+    "all_four_backup_entry_pins_matched": true,
+    "all_four_reader_body_hashes_matched": true,
+    "original_mounted_files": 25,
+    "original_files_preserved": 21,
+    "changed_entrypoints": 4,
+    "added_paths": 5,
+    "historical_maps_indexed": 0,
+    "historical_maps_inspected": 0,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "backup_seed_containers_verified": false
+  },
+  "local_evidence": {
+    "owner_test_methods": 25,
+    "shared_test_methods": 10,
+    "total_distinct_methods": 35,
+    "passed": 35,
+    "finite_transition_contrasts": 1620,
+    "synthetic_http_protocol_cases": 7,
+    "red_fixture_failed_methods": 8,
+    "red_fixture_total_methods": 10,
+    "validated_packages": 4,
+    "selected_files": 30,
+    "benchmark_ref": "provenance/reconciliation/W04D_BENCHMARK_EVIDENCE.json",
+    "benchmark_local_sha256": "cfcca00c265e862cb261ed5487fb9daf3b686db6b74a8149f3c3513879810e53",
+    "log_sha256": {
+      "performance_baseline": "fb16ef35c7d31aae8e1db9af6a131f63f6b4d3b0952065b0fb3bfe7707fd66e0",
+      "contract_red": "38003bd0d7e8c92ee0b3890b164be848214f589561c1dd8a1ddaa42d4faf8a7f",
+      "contract_green": "36f491c861cb304dea567e6d90c5b7d7715e6dd241bf3c39caddadbc8ac638f8",
+      "protocol_evidence": "1ed4d819fd8ea48887b2151305c2ab9c81ad5b32438598f6e3889cb614339361"
+    },
+    "browser_status": "BLOCKED_ADMINISTRATIVE_NAVIGATION",
+    "browser_attempts": 2,
+    "chrome_version": "144.0.7559.96",
+    "playwright_version": "1.57.0",
+    "node_version": "22.16.0",
+    "rendered_state_observed": false,
+    "provider_observed": false
+  },
+  "limits": [
+    "All four exact backup entrypoint pins and actual reader bodies match observed mounts; zero indexed standalone historical maps for these owners in the exact pinned vault. Complete original backup/seed parent containers not rebound; no exhaustive source claim.",
+    "Local 25 unchanged Performance methods, 10 shared Node methods covering 1,620 finite transition contrasts, seven synthetic loopback HTTP protocol cases; eight methods reject a deliberately bad fixture. No live product or user study.",
+    "Chrome DevTools MCP unavailable. Installed Chromium 144.0.7559.96 and Playwright 1.57.0 detected; two isolated browser navigation attempts denied by host (ERR_BLOCKED_BY_ADMINISTRATOR), including local loopback. No policy bypass. Final optional browser branch not executed successfully; no DOM, AX, rendering, browser-network or live-provider validation claimed. Protocol and Node results are not a browser pass.",
+    "Benchmark uses existing unchanged algorithms, two local synthetic graphs, 15 paired alternating warm repetitions per case, exact output equality; no universal speedup/crossover, new algorithm, hardware or model-performance claim.",
+    "Full local repository clone unavailable; actual exact-tree repository-wide CI required. No new installed dependencies, paid actions, native installation, protected replay or deployment."
+  ]
+}

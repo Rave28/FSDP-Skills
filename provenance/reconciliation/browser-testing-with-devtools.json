@@ -1,0 +1,65 @@
+{
+  "name": "browser-testing-with-devtools",
+  "stage": "W04D.4",
+  "version": "1.1-local",
+  "decision": "ENHANCE",
+  "base_main": "9e79b9d8c54c36dbf12b44293f43c6e8d4b17b73",
+  "base_tree": "da5a8f4dbc522fb7613639b1bb84589e876d236b",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "source_binding": {
+    "backup_entrypoint": "skills/chatgpt-compatible-agent-skills/converted-skills/browser-testing-with-devtools/SKILL.md",
+    "backup_entry_sha256": "5f3c86240f3be6c6b0ac33c5975500c13645599f7933ceac4002ff6386b744d8",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": null,
+    "seed_container_verified": false,
+    "reader_body_sha256": "9b4873c453f71c547bdfe2301cacd5ab30ef968efe3894645176fb5daa1d112a",
+    "reader_body_matches_mount": true,
+    "mounted_source_files": {
+      "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "SKILL.md": "5f3c86240f3be6c6b0ac33c5975500c13645599f7933ceac4002ff6386b744d8",
+      "agents/openai.yaml": "dfd65852481a4e5a10670e2f175203dd4a3f7759b02baa12d846a2c34d42609e",
+      "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+    },
+    "historical_maps_indexed": 0,
+    "historical_maps_inspected": 0,
+    "historical_trees": [],
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "disposition": "EXACT_BACKUP_ENTRY_PIN_AND_CURRENT_READER_MATCH; NO_INDEXED_STANDALONE_MAPS"
+  },
+  "selected_files": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "97ee54434d5de9757b7d7fe7590b25872aa44c647b47a3049604611bd6a074b8",
+    "agents/openai.yaml": "dfd65852481a4e5a10670e2f175203dd4a3f7759b02baa12d846a2c34d42609e",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/isolated-response/contract.js": "b7ee414582c488bef33814e923e048ecf8111ca2ffe6f7a5283e8aa06a022462",
+    "examples/isolated-response/fixture.html": "b4fc9757e506ad91ede3b247391cc3f4e35c76990d6753de422fb732372af09a",
+    "examples/isolated-response/run_browser.py": "cfa23432ea928ee1ef6ac2f000ace8376ca6cd4400ae065048f0d0f38ab8162f",
+    "examples/isolated-response/test_contract.cjs": "5c80cfcd5cfcddc9b3de215d977e9825da9a251744d51da2460ab1164079f03f"
+  },
+  "selected_git_tree": "3a08a99fe398d99bcd2cdfece007688ff9a84b57",
+  "package_sha256": "8f02dfd0a07f375feacfb909ee8e87b33b1e78fc3a03e20bb1495361bff128ce",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths": [
+    "examples/isolated-response/contract.js",
+    "examples/isolated-response/fixture.html",
+    "examples/isolated-response/run_browser.py",
+    "examples/isolated-response/test_contract.cjs"
+  ],
+  "functional_delta": "Bind browser observations to actual authorized capability, build/request/response/visible state; preserve isolation and deny-policy boundaries. Add optional synthetic response identity fixture, deterministic state and protocol checks; browser-specific path explicitly not verified.",
+  "local_test_methods": 0,
+  "shared_suite_ref": "skills/browser-testing-with-devtools/examples/isolated-response/test_contract.cjs",
+  "validation": "Instruction enhancement and shared synthetic Node/protocol checks, not a separate owner suite.",
+  "runtime_evidence": "BROWSER_NAVIGATION_BLOCKED_ADMINISTRATOR; OPTIONAL_BROWSER_PATH_NOT_VERIFIED; PROTOCOL_ONLY_PASS",
+  "limits": [
+    "All four exact backup entrypoint pins and actual reader bodies match observed mounts; zero indexed standalone historical maps for these owners in the exact pinned vault. Complete original backup/seed parent containers not rebound; no exhaustive source claim.",
+    "Local 25 unchanged Performance methods, 10 shared Node methods covering 1,620 finite transition contrasts, seven synthetic loopback HTTP protocol cases; eight methods reject a deliberately bad fixture. No live product or user study.",
+    "Chrome DevTools MCP unavailable. Installed Chromium 144.0.7559.96 and Playwright 1.57.0 detected; two isolated browser navigation attempts denied by host (ERR_BLOCKED_BY_ADMINISTRATOR), including local loopback. No policy bypass. Final optional browser branch not executed successfully; no DOM, AX, rendering, browser-network or live-provider validation claimed. Protocol and Node results are not a browser pass.",
+    "Benchmark uses existing unchanged algorithms, two local synthetic graphs, 15 paired alternating warm repetitions per case, exact output equality; no universal speedup/crossover, new algorithm, hardware or model-performance claim.",
+    "Full local repository clone unavailable; actual exact-tree repository-wide CI required. No new installed dependencies, paid actions, native installation, protected replay or deployment."
+  ],
+  "rollback": "Revert scoped owner admission and dependent receipts/status by reviewed branch/PR; preserve historical bytes and native installation."
+}

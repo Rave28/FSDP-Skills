@@ -1,0 +1,13 @@
+interface:
+  display_name: Performance Optimization
+  short_description: Measure and improve real software or numerical bottlenecks without
+    losing correctness.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

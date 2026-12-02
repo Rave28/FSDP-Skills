@@ -1,0 +1,56 @@
+{
+  "name": "code-simplification",
+  "stage": "W04D.1",
+  "version": "1.1-local",
+  "decision": "ENHANCE",
+  "base_main": "9e79b9d8c54c36dbf12b44293f43c6e8d4b17b73",
+  "base_tree": "da5a8f4dbc522fb7613639b1bb84589e876d236b",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "source_binding": {
+    "backup_entrypoint": "skills/chatgpt-compatible-agent-skills/converted-skills/code-simplification/SKILL.md",
+    "backup_entry_sha256": "c93385de2c94982e47336aef0e47a786db20da0db0dd2938444a3e0baf12b915",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": null,
+    "seed_container_verified": false,
+    "reader_body_sha256": "aefd922e9ad3ae3b2fb4e6a7e2b350585b0eee6ebcb1db35dbf856f9d5d07322",
+    "reader_body_matches_mount": true,
+    "mounted_source_files": {
+      "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "SKILL.md": "c93385de2c94982e47336aef0e47a786db20da0db0dd2938444a3e0baf12b915",
+      "agents/openai.yaml": "1a45795b12c973438bdf19c46325980babcc6e019befa97dfe0287a9d2d39bdd",
+      "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+    },
+    "historical_maps_indexed": 0,
+    "historical_maps_inspected": 0,
+    "historical_trees": [],
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "disposition": "EXACT_BACKUP_ENTRY_PIN_AND_CURRENT_READER_MATCH; NO_INDEXED_STANDALONE_MAPS"
+  },
+  "selected_files": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "dd12fb866f7aa03faf71ff0b5c09eddee75cb62210ecb92c591ec233e4752138",
+    "agents/openai.yaml": "1a45795b12c973438bdf19c46325980babcc6e019befa97dfe0287a9d2d39bdd",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+  },
+  "selected_git_tree": "99bb58ffbbd494619e9c8ef5430ce9d7f3364fb0",
+  "package_sha256": "95ff5407bcecd1670b655a420cbeecc53f051b3b173e0d78532beae2876d1167",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths": [],
+  "functional_delta": "Preserve observable transitions, rejection, error precedence and valid continuation under simplification; compare explicit baseline against bounded candidate traces.",
+  "local_test_methods": 0,
+  "shared_suite_ref": "skills/browser-testing-with-devtools/examples/isolated-response/test_contract.cjs",
+  "validation": "Instruction enhancement and shared synthetic Node/protocol checks, not a separate owner suite.",
+  "runtime_evidence": null,
+  "limits": [
+    "All four exact backup entrypoint pins and actual reader bodies match observed mounts; zero indexed standalone historical maps for these owners in the exact pinned vault. Complete original backup/seed parent containers not rebound; no exhaustive source claim.",
+    "Local 25 unchanged Performance methods, 10 shared Node methods covering 1,620 finite transition contrasts, seven synthetic loopback HTTP protocol cases; eight methods reject a deliberately bad fixture. No live product or user study.",
+    "Chrome DevTools MCP unavailable. Installed Chromium 144.0.7559.96 and Playwright 1.57.0 detected; two isolated browser navigation attempts denied by host (ERR_BLOCKED_BY_ADMINISTRATOR), including local loopback. No policy bypass. Final optional browser branch not executed successfully; no DOM, AX, rendering, browser-network or live-provider validation claimed. Protocol and Node results are not a browser pass.",
+    "Benchmark uses existing unchanged algorithms, two local synthetic graphs, 15 paired alternating warm repetitions per case, exact output equality; no universal speedup/crossover, new algorithm, hardware or model-performance claim.",
+    "Full local repository clone unavailable; actual exact-tree repository-wide CI required. No new installed dependencies, paid actions, native installation, protected replay or deployment."
+  ],
+  "rollback": "Revert scoped owner admission and dependent receipts/status by reviewed branch/PR; preserve historical bytes and native installation."
+}

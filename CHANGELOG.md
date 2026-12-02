@@ -346,3 +346,8 @@
 
 - PR #58 merged exact five-owner tree; actual PR CI 46776044345 and main CI 46776174749 successful. Shared 12-method suite and five deliberately weakened local fixture variants; no additional owner suites or model-performance claim.
 - Close five workfront rows only; 107 active reconciled, 84 ordinary pending, 16 special, 48 excluded, 22/48 active batches. Preserve protected W02H and all excluded scope. Next W04D.1, not started.
+
+## Reconciliation W04D (2026-12-02)
+
+- Enhance four owners with transition preservation, matched outcome/workload measurement, scoped asynchronous recovery and evidence-bound browser capability. 21 original files unchanged; five new resources and four enhanced entrypoints.
+- Local 25 existing and ten shared methods passed, 1,620 finite transition comparisons, seven synthetic HTTP cases; exact matched warm benchmark preserves output and both favorable/adverse regimes. Four exact package/tree identities. Browser navigation blocked by host; no DOM/AX/rendering/live-provider or model-benefit claim.

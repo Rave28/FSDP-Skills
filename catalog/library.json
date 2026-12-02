@@ -299,6 +299,24 @@
       "version": "5.3"
     },
     {
+      "name": "browser-testing-with-devtools",
+      "version": "1.1-local",
+      "status": "ADMITTED",
+      "source": "provenance/reconciliation/browser-testing-with-devtools.json",
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "97ee54434d5de9757b7d7fe7590b25872aa44c647b47a3049604611bd6a074b8",
+        "agents/openai.yaml": "dfd65852481a4e5a10670e2f175203dd4a3f7759b02baa12d846a2c34d42609e",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/isolated-response/contract.js": "b7ee414582c488bef33814e923e048ecf8111ca2ffe6f7a5283e8aa06a022462",
+        "examples/isolated-response/fixture.html": "b4fc9757e506ad91ede3b247391cc3f4e35c76990d6753de422fb732372af09a",
+        "examples/isolated-response/run_browser.py": "cfa23432ea928ee1ef6ac2f000ace8376ca6cd4400ae065048f0d0f38ab8162f",
+        "examples/isolated-response/test_contract.cjs": "5c80cfcd5cfcddc9b3de215d977e9825da9a251744d51da2460ab1164079f03f"
+      },
+      "last_change_note": "Bind browser observations to actual authorized capability, build/request/response/visible state; preserve isolation and deny-policy boundaries. Add optional synthetic response identity fixture, deterministic state and protocol checks; browser-specific path explicitly not verified.",
+      "native_installation": "NOT_VERIFIED"
+    },
+    {
       "files": {
         "SKILL.md": "874d2b0af7b6c66db0b719796463887816eb6e72c5d23de6c51575f7d1cf5cd2",
         "agents/openai.yaml": "23269688cebb8372aea5fb411d4995cbba8db7333ca94db631f9b1de6cc11195",
@@ -421,6 +439,20 @@
       "source": "provenance/reconciliation/code-review-and-quality.json",
       "status": "ADMITTED",
       "version": "1.1-local"
+    },
+    {
+      "name": "code-simplification",
+      "version": "1.1-local",
+      "status": "ADMITTED",
+      "source": "provenance/reconciliation/code-simplification.json",
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "dd12fb866f7aa03faf71ff0b5c09eddee75cb62210ecb92c591ec233e4752138",
+        "agents/openai.yaml": "1a45795b12c973438bdf19c46325980babcc6e019befa97dfe0287a9d2d39bdd",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+      },
+      "last_change_note": "Preserve observable transitions, rejection, error precedence and valid continuation under simplification; compare explicit baseline against bounded candidate traces.",
+      "native_installation": "NOT_VERIFIED"
     },
     {
       "files": {
@@ -1067,6 +1099,21 @@
       "source": "provenance/reconciliation/feedback-to-method-memory.json",
       "status": "ADMITTED",
       "version": "1.4"
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "version": "1.1-local",
+      "status": "ADMITTED",
+      "source": "provenance/reconciliation/frontend-ui-engineering.json",
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "0de263015ca50b94b3723897b3667c1baa328a6c774eea768ddaa927e4d52a2b",
+        "agents/openai.yaml": "9540a9624e20906acf663c96a8797659faee22d9ae90c6a08a5704275f572539",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "references/accessibility-checklist.md": "61c759d94d52296231f5f310b92b401f56c44e4430dc3cc95ebac5d7b1d5ffac"
+      },
+      "last_change_note": "Bind asynchronous publication to actual selection, revision, build and generation; preserve known zero and later optimistic writes. Correct misleading nonmodal dialog and whole-cache rollback illustrations.",
+      "native_installation": "NOT_VERIFIED"
     },
     {
       "files": {
@@ -1803,6 +1850,29 @@
       "source": "provenance/reconciliation/organizational-learning-and-change.json",
       "status": "ADMITTED",
       "version": "1.2"
+    },
+    {
+      "name": "performance-optimization",
+      "version": "1.2-local",
+      "status": "ADMITTED",
+      "source": "provenance/reconciliation/performance-optimization.json",
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "17b433ef768596e582d6a7967f4d5fe3bfe44b11c50d7e5bc4ca7ed98dc04308",
+        "agents/openai.yaml": "955fa09e8d6f3beb875dfe383f73d84d2176a5364622908f2c1f3fe7bde1ad7f",
+        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "examples/benchmark_certificate.py": "f2f0d5eec414e329c944126ac5780f7f2720d7f29aa8416deb00d42b147e66fc",
+        "examples/certified_contrast.json": "cb249a16dd0e34c2897ac541b74544a69e3857bad3142bf0efde7417323eeef0",
+        "examples/exact_fallback.json": "e15c9b09c35a853578dbc2668227b3d624f1f087d2a2761e052b9e830b427b12",
+        "examples/unresolved.json": "c430da35f9367fd63026da11375cce81698c970ef8da671108a4832beeba2a7b",
+        "references/performance-checklist.md": "628539583b7f515f84d0b8e4f4210ccdc0449afd31901149a078209f0769e654",
+        "references/scientific-solver-certificates.md": "bf671b2709ed11736630846f44afb1b41bd2163c1274c82724290c104dc83d24",
+        "scripts/goal_certificate.py": "077bdddfffe5429e746fbed1be97d5f3a0f5a572e0c08055fe640b04267ef7c4",
+        "tests/test_fast_certificate.py": "5ee30968e3f83be76b75bd04928edeacc698aec88479f90f15d908d5334d4ea4",
+        "tests/test_goal_certificate.py": "51affea94e0ceacb90be7b58552a45fc78d970b9cd4f347546230e2dfd7bc545"
+      },
+      "last_change_note": "Matched outcome/workload timing with adverse regime, exact certificate preservation and reproducible warm paired benchmark of existing integer/vectorized paths; retain unchanged scientific solver, tests and fallback.",
+      "native_installation": "NOT_VERIFIED"
     },
     {
       "files": {

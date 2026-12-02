@@ -1,0 +1,75 @@
+{
+  "name": "performance-optimization",
+  "stage": "W04D.2",
+  "version": "1.2-local",
+  "decision": "ENHANCE",
+  "base_main": "9e79b9d8c54c36dbf12b44293f43c6e8d4b17b73",
+  "base_tree": "da5a8f4dbc522fb7613639b1bb84589e876d236b",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "source_binding": {
+    "backup_entrypoint": "skills/performance-optimization/SKILL.md",
+    "backup_entry_sha256": "c05385e9ba19c144b9fde77f30f95927c0477c33949c83aaa673ac7414523d1f",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": null,
+    "seed_container_verified": false,
+    "reader_body_sha256": "4691c2493f79bbf4352cb6944d0cf89cbe14af1380cead14503857dc9dbe6c92",
+    "reader_body_matches_mount": true,
+    "mounted_source_files": {
+      "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "SKILL.md": "c05385e9ba19c144b9fde77f30f95927c0477c33949c83aaa673ac7414523d1f",
+      "agents/openai.yaml": "955fa09e8d6f3beb875dfe383f73d84d2176a5364622908f2c1f3fe7bde1ad7f",
+      "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+      "examples/certified_contrast.json": "cb249a16dd0e34c2897ac541b74544a69e3857bad3142bf0efde7417323eeef0",
+      "examples/exact_fallback.json": "e15c9b09c35a853578dbc2668227b3d624f1f087d2a2761e052b9e830b427b12",
+      "examples/unresolved.json": "c430da35f9367fd63026da11375cce81698c970ef8da671108a4832beeba2a7b",
+      "references/performance-checklist.md": "628539583b7f515f84d0b8e4f4210ccdc0449afd31901149a078209f0769e654",
+      "references/scientific-solver-certificates.md": "bf671b2709ed11736630846f44afb1b41bd2163c1274c82724290c104dc83d24",
+      "scripts/goal_certificate.py": "077bdddfffe5429e746fbed1be97d5f3a0f5a572e0c08055fe640b04267ef7c4",
+      "tests/test_fast_certificate.py": "5ee30968e3f83be76b75bd04928edeacc698aec88479f90f15d908d5334d4ea4",
+      "tests/test_goal_certificate.py": "51affea94e0ceacb90be7b58552a45fc78d970b9cd4f347546230e2dfd7bc545"
+    },
+    "historical_maps_indexed": 0,
+    "historical_maps_inspected": 0,
+    "historical_trees": [],
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "disposition": "EXACT_BACKUP_ENTRY_PIN_AND_CURRENT_READER_MATCH; NO_INDEXED_STANDALONE_MAPS"
+  },
+  "selected_files": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "17b433ef768596e582d6a7967f4d5fe3bfe44b11c50d7e5bc4ca7ed98dc04308",
+    "agents/openai.yaml": "955fa09e8d6f3beb875dfe383f73d84d2176a5364622908f2c1f3fe7bde1ad7f",
+    "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+    "examples/benchmark_certificate.py": "f2f0d5eec414e329c944126ac5780f7f2720d7f29aa8416deb00d42b147e66fc",
+    "examples/certified_contrast.json": "cb249a16dd0e34c2897ac541b74544a69e3857bad3142bf0efde7417323eeef0",
+    "examples/exact_fallback.json": "e15c9b09c35a853578dbc2668227b3d624f1f087d2a2761e052b9e830b427b12",
+    "examples/unresolved.json": "c430da35f9367fd63026da11375cce81698c970ef8da671108a4832beeba2a7b",
+    "references/performance-checklist.md": "628539583b7f515f84d0b8e4f4210ccdc0449afd31901149a078209f0769e654",
+    "references/scientific-solver-certificates.md": "bf671b2709ed11736630846f44afb1b41bd2163c1274c82724290c104dc83d24",
+    "scripts/goal_certificate.py": "077bdddfffe5429e746fbed1be97d5f3a0f5a572e0c08055fe640b04267ef7c4",
+    "tests/test_fast_certificate.py": "5ee30968e3f83be76b75bd04928edeacc698aec88479f90f15d908d5334d4ea4",
+    "tests/test_goal_certificate.py": "51affea94e0ceacb90be7b58552a45fc78d970b9cd4f347546230e2dfd7bc545"
+  },
+  "selected_git_tree": "2d13e0c284900ed55b8f1f959f302a61322f21d1",
+  "package_sha256": "7200883db00f8fbe1a92d016bb70f53a7be50ffcf33950da81e55c43ab39e553",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths": [
+    "examples/benchmark_certificate.py"
+  ],
+  "functional_delta": "Matched outcome/workload timing with adverse regime, exact certificate preservation and reproducible warm paired benchmark of existing integer/vectorized paths; retain unchanged scientific solver, tests and fallback.",
+  "local_test_methods": 25,
+  "shared_suite_ref": "skills/browser-testing-with-devtools/examples/isolated-response/test_contract.cjs",
+  "validation": "25 unchanged scientific certificate regression methods and exact matched warm benchmark; original solver byte-preserved.",
+  "runtime_evidence": null,
+  "limits": [
+    "All four exact backup entrypoint pins and actual reader bodies match observed mounts; zero indexed standalone historical maps for these owners in the exact pinned vault. Complete original backup/seed parent containers not rebound; no exhaustive source claim.",
+    "Local 25 unchanged Performance methods, 10 shared Node methods covering 1,620 finite transition contrasts, seven synthetic loopback HTTP protocol cases; eight methods reject a deliberately bad fixture. No live product or user study.",
+    "Chrome DevTools MCP unavailable. Installed Chromium 144.0.7559.96 and Playwright 1.57.0 detected; two isolated browser navigation attempts denied by host (ERR_BLOCKED_BY_ADMINISTRATOR), including local loopback. No policy bypass. Final optional browser branch not executed successfully; no DOM, AX, rendering, browser-network or live-provider validation claimed. Protocol and Node results are not a browser pass.",
+    "Benchmark uses existing unchanged algorithms, two local synthetic graphs, 15 paired alternating warm repetitions per case, exact output equality; no universal speedup/crossover, new algorithm, hardware or model-performance claim.",
+    "Full local repository clone unavailable; actual exact-tree repository-wide CI required. No new installed dependencies, paid actions, native installation, protected replay or deployment."
+  ],
+  "rollback": "Revert scoped owner admission and dependent receipts/status by reviewed branch/PR; preserve historical bytes and native installation."
+}
