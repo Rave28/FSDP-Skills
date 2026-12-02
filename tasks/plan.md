@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F1.3 energy/exergy owner reconciled; W06F1 remains open
+
+Energy & Exergy System Design v1.1-local admitted with exact 14-file tree `ea2cb58d9271be5c9c8cf8ce815280854c1bce88`; preserve all original operations, 22/22 local tests, 100 new independent finite-menu cases, 80 preserved recovery cases, three byte-identical original CLI outputs; 80 supplementary scaling/certificate replays and feasible suboptimal certificate rejection. PR #93 CI 46911066085 and admission main CI 46911320648 each successful (74/74 steps, attempt 1); exact checkout, owner tests and thermodynamic result verified in logs. Admission merge `97906c19fa9c845c10147423843165754797acdc`, tree `43e5c959b962766e09ab74ab8f3a7eda9f2f2eec`. Receipt-only CI separate. 154 reconciled, 37 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; 33/48 effective batches closed. W06F1 3/5 complete; remaining two owners unchanged. No hardware validation, native installation or measured cognitive benefit. Protected/excluded scope preserved.
+
+## Next exact run card — W06F1.4 material microstructure and homogenization
+
+`W06F1_04_MATERIAL_MICROSTRUCTURE_AND_HOMOGENIZATION_CUMULATIVE_RECONCILIATION`
+
+On owner authorization, recover exact source closure for material-microstructure-and-homogenization, preserve cell-model, anisotropy, flux/corrector and effective-response semantics and existing operations; construct and verify a substantive homogenization mechanism or energy-bound certificate with adverse cases. Keep W06F1 open until all five owners admitted. Do not develop remaining W06F1 owners during this receipt-only step.
+
+
 ## Current checkpoint — W06F1.3 energy/exergy candidate locally verified; remote admission pending
 
 Exact energy-and-exergy-system-design v1.1-local tree `ea2cb58d9271be5c9c8cf8ce815280854c1bce88`, 14 files and package SHA-256 `6666978271d8f309c14b71c22bbdd6e10fe2784a24cf325010108cdead8635af`. Pinned backup, mount and source vault matched; historical owner ZIP and all four indexed development lead objects verified. P06 conditional and T01 held; no original application claim admitted. Preserve original thermodynamic solver and examples. 22/22 local regression methods including 12 new, 100 independent finite-menu oracle cases and preserved 80 original recovery cases; three original CLI outputs byte-identical across historical, backup and candidate. Exact finite utility grade/capacity and pair-cap model, lexicographic heat/entropy optimum, independent cut or residual certificate verification. Candidate catalog and one IN_PROGRESS workfront row; 153 reconciled, 37 ordinary pending, one in progress, 16 special, 48 excluded; 33/48 effective batches closed. W06F1 remains 2/5 complete until exact PR and main CI are observed. No hardware validation, installation or model-benefit claim.

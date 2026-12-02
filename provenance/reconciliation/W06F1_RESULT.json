@@ -1,12 +1,12 @@
 {
   "batch": "W06F1",
-  "state": "W06F1_03_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "W06F1_03_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_OPEN",
   "batch_closed": false,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 5,
   "active_members": 5,
   "excluded_members": 0,
-  "active_completed": 2,
+  "active_completed": 3,
   "base_before_admission": "39bd6df0ff3958f3b656c24fdd0390ba0ed6e761",
   "predecessor_receipt": {
     "batch": "W06I",
@@ -42,7 +42,7 @@
       "version": "1.1-local",
       "decision": "ENHANCE_FINITE_TEMPERATURE_QUALIFIED_UTILITY_MENU_CERTIFICATES",
       "tree": "ea2cb58d9271be5c9c8cf8ce815280854c1bce88",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/energy-and-exergy-system-design.json"
     },
     {
@@ -109,12 +109,12 @@
     "active_batches": 48,
     "active_batches_closed": 33
   },
-  "next": "W06F1_03_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION",
+  "next": "W06F1_04_MATERIAL_MICROSTRUCTURE_AND_HOMOGENIZATION_CUMULATIVE_RECONCILIATION",
   "limits": [
-    "Energy/exergy candidate is a one-owner slice; continuum and electrical admissions retained, two remaining W06F1 owners pending. Batch open; do not record energy closure before exact PR and main CI.",
-    "Divisible isothermal direct-transfer models only. No native installation, actual hardware validation, measured model uplift or protected/excluded work."
+    "Three of five W06F1 owners admitted; two siblings remain pending. W06F1 stays open; 33 of 48 effective batches closed.",
+    "Declared ideal physical models only; no native installation, actual hardware or field validation, measured model uplift or protected/excluded work."
   ],
-  "prior_partial_state": "W06F1_02_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_OPEN",
+  "prior_partial_state": "W06F1_03_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
   "observed_admissions": [
     {
       "pr": 89,
@@ -193,20 +193,71 @@
         "upper_bound": "72/5"
       },
       "scope": "One exact electrical owner; all 153 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No hardware validation, native installation or measured cognitive benefit."
+    },
+    {
+      "pr": 93,
+      "pr_head": "05f76b699e523bfdac0049f68f1c499269b1b5be",
+      "pr_ci": 46911066085,
+      "pr_ci_attempt": 1,
+      "pr_ci_job": 143566320379,
+      "pr_ci_conclusion": "success",
+      "pr_test_merge": "3800b3dffa5783cd65e38575e1a39b60f82d6acb",
+      "pr_successful_steps": 74,
+      "merge": "97906c19fa9c845c10147423843165754797acdc",
+      "reviewed_repository_tree": "43e5c959b962766e09ab74ab8f3a7eda9f2f2eec",
+      "observed_main_tree": "43e5c959b962766e09ab74ab8f3a7eda9f2f2eec",
+      "main_ci": 46911320648,
+      "main_ci_attempt": 1,
+      "main_ci_job": 143567227095,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "successful_steps": 74,
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06I ecological biological and transport evidence regressions",
+        "W06F1.1 continuum contact and variational certificate regressions",
+        "W06F1.2 electrical multiport and passive power certificate regressions",
+        "W06F1.3 energy and exergy utility-menu certificate regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success"
+      ],
+      "observed_pr_test_methods": [
+        22
+      ],
+      "observed_main_test_methods": [
+        22
+      ],
+      "verified_checkout_logs": {
+        "pr": "3800b3dffa5783cd65e38575e1a39b60f82d6acb",
+        "main": "97906c19fa9c845c10147423843165754797acdc"
+      },
+      "observed_utility_example": {
+        "status": "OPTIMAL_DIRECT_UTILITY_PLAN",
+        "transfer_entropy_generation": "663/15400",
+        "transfer_exergy_destruction": "1989/154"
+      },
+      "scope": "One exact energy/exergy owner; all 154 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No hardware validation, native installation or measured cognitive benefit."
     }
   ],
   "workfront_after_owner_admission": {
-    "active_reconciled": 153,
-    "ordinary_pending": 38,
+    "active_reconciled": 154,
+    "ordinary_pending": 37,
     "in_progress": 0,
     "special": 16,
     "excluded": 48,
     "blocked": 0
   },
   "acceptance": {
-    "source_identity": "Continuum source binding retained. Electrical: exact pinned backup and source vault, one eight-file historical tree and exact original owner ZIP, nine-file current baseline and 13-file exact candidate. Whole seed container unverified.",
-    "functional": "Continuum contact and variational certificates retained. Electrical 25 test methods, 49 direct stamped comparisons, 3 byte-identical historical CLI outputs, exact coupled-port passivity and power witness; no unadmitted hardware claims.",
-    "remote": "Both owners admitted after exact PR and main CI. Electrical PR #91 and push CI 46906270913 each 73/73 steps; receipt-only CI separate. Three W06F1 owners remain pending."
+    "source_identity": "Continuum and electrical source bindings retained. Energy: ten-file backup and mounted tree match; nine-file exact historical original and all four indexed development-lead objects verified; 14-file exact candidate. P06 conditional, T01 held; whole seed container unverified.",
+    "functional": "Continuum and electrical certificates retained. Energy: finite direct utility menus, min heating then entropy, cut/dual certificate; 22 tests, 100 new independent enumeration cases, 80 preserved original cases, three byte-identical CLI outputs, 80 supplementary scaling/replay checks plus feasible suboptimal false-certificate rejection.",
+    "remote": "All three owners admitted after exact PR/main CI. Energy PR #93 and main CI 46911320648 each 74/74 steps; receipt-only CI separate. Two W06F1 owners remain pending."
   },
   "electrical_candidate": {
     "base_main": "e413ad7a67ade990ddf58dc35e7e1ecea1e67e5d",
@@ -431,7 +482,72 @@
           0,
           1
         ]
-      ]
+      ],
+      "supplementary_local_checks": {
+        "scale_certificate_cases": 80,
+        "feasible": 12,
+        "infeasible": 68,
+        "scope": "Exact simultaneous rational duty and absolute-temperature scaling; verify heat, entropy, exergy and cut scaling plus certificate replay without optimizing. Executed separately against unchanged candidate.",
+        "suboptimal_feasible_certificate": {
+          "external_heating": "30",
+          "alternative_entropy": "113/1400",
+          "optimal_entropy": "663/15400",
+          "excess_transfer_exergy_destruction": "870/77",
+          "rejected_false_optimality": true
+        }
+      }
+    },
+    "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+    "observed_remote_admission": {
+      "pr": 93,
+      "pr_head": "05f76b699e523bfdac0049f68f1c499269b1b5be",
+      "pr_ci": 46911066085,
+      "pr_ci_attempt": 1,
+      "pr_ci_job": 143566320379,
+      "pr_ci_conclusion": "success",
+      "pr_test_merge": "3800b3dffa5783cd65e38575e1a39b60f82d6acb",
+      "pr_successful_steps": 74,
+      "merge": "97906c19fa9c845c10147423843165754797acdc",
+      "reviewed_repository_tree": "43e5c959b962766e09ab74ab8f3a7eda9f2f2eec",
+      "observed_main_tree": "43e5c959b962766e09ab74ab8f3a7eda9f2f2eec",
+      "main_ci": 46911320648,
+      "main_ci_attempt": 1,
+      "main_ci_job": 143567227095,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "successful_steps": 74,
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06I ecological biological and transport evidence regressions",
+        "W06F1.1 continuum contact and variational certificate regressions",
+        "W06F1.2 electrical multiport and passive power certificate regressions",
+        "W06F1.3 energy and exergy utility-menu certificate regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success"
+      ],
+      "observed_pr_test_methods": [
+        22
+      ],
+      "observed_main_test_methods": [
+        22
+      ],
+      "verified_checkout_logs": {
+        "pr": "3800b3dffa5783cd65e38575e1a39b60f82d6acb",
+        "main": "97906c19fa9c845c10147423843165754797acdc"
+      },
+      "observed_utility_example": {
+        "status": "OPTIMAL_DIRECT_UTILITY_PLAN",
+        "transfer_entropy_generation": "663/15400",
+        "transfer_exergy_destruction": "1989/154"
+      },
+      "scope": "One exact energy/exergy owner; all 154 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No hardware validation, native installation or measured cognitive benefit."
     }
   }
 }
