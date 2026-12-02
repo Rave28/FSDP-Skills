@@ -235,3 +235,8 @@ jobs:
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/computational-numerical-discovery/tests -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/optimization-duality-certificates/tests -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s tests/w06b2 -v
+      - name: W06C2 probabilistic calibration and aggregate measurement regressions
+        run: |
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/uncertainty-calibration-abstention/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/human-and-social-measurement/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s tests/w06c2 -v

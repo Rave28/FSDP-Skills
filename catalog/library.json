@@ -308,6 +308,27 @@
     },
     {
       "files": {
+        "SKILL.md": "afccad4c78ee4337ebe283aa439a14011b20fb0081470073d960215653649694",
+        "agents/openai.yaml": "33e1a5d4e3e48501e7de0942c4dd1fef9dcf1078dc83f22c57b510f56cfdcd1a",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/bridge.json": "4584c62671e0f99a7ac1987d17881cff7cfed230f6450ac2897fac01ec495f7d",
+        "examples/contrast.json": "bbdb9cf0b5855a957fe84a950017f0edbc2ce27864e320d2d7ff0b904f76193b",
+        "examples/fiber.json": "3e7869e334607d075b82cffd062bc6e3c06a7d0c371e4fa44119dc8905402cfc",
+        "references/fibers-and-contrasts.md": "fe8dc9fe96144aadcf8fa6c80d3ed1d8bfbce7779e601f4a9291b4bd869c96c7",
+        "references/sources.md": "31ead29510a97063d17860633cbe2071636a279e804a797e22b2755b25f80ff4",
+        "references/tool-contract.md": "e76141f7cedf2cca0738f06a93a55a9cbdec7303a41ce84e8ff7848d734fb623",
+        "references/worked-cases.md": "852eff4effe333fe92d4e05013307fd93d07f45e49cf4b05270c170e9bce9c8e",
+        "scripts/bayes_criticism.py": "d10f930bdd40827fd4bd43207f9e1f6d1a88b141c13619603f03248219a4540b"
+      },
+      "last_change_note": "KEEP_EXACT_MOUNT: complete current backup/mount source closure; no seed or indexed historical package in bounded capture. Preserve exact Bayesian fibers, bridge, nuisance projection and all resources. Eight shared tests include independent exact witnesses and negative input; no original executable suite.",
+      "name": "bayesian-model-construction-and-criticism",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/bayesian-model-construction-and-criticism.json",
+      "status": "ADMITTED",
+      "version": "1.0"
+    },
+    {
+      "files": {
         "SKILL.md": "277ddb415a758852fd8dd360ba52aac98bdf63753465824548affd348c3c52e0",
         "agents/openai.yaml": "b22944c783e7bdfadd578b6f021ab9dc8742f073da97f862a10aab8c52b565c9",
         "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
@@ -1689,6 +1710,26 @@
       "source": "provenance/reconciliation/historical-contextual-interpretation.json",
       "status": "ADMITTED",
       "version": "1.0"
+    },
+    {
+      "files": {
+        "SKILL.md": "263a8ad5030e4f915afb6c9c47e803342e204cc13a8cdcb88b024d71897a1560",
+        "agents/openai.yaml": "40f04f35be7268367ccf305fad00d850251ba23e62b737b16efe87872d270760",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/anchors.json": "626d75446569475494d9fdb50bc068dd12669fdf44ee560280859eb9e093e703",
+        "examples/separate.json": "eb27e9bdfc6a6a04c9413d0a2bb4955b01bef97482776a2d6288a3640cc1fb30",
+        "examples/shared.json": "9ac6399e2a8cbc2edd99921deda4837481679b0a2d298d6d4e18313369dc238d",
+        "references/contract.md": "41d5b788663b737fadfb87a5d4803275c5b13100512989589bd743d6762c85ff",
+        "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+        "scripts/measurement.py": "514403506cd0f63f4d1d4abc87bad42135044db92b197dae5b3712b2f11c46ee",
+        "tests/test_measurement.py": "d75e3be95335ec8065c62fcfb16a96de945766105bf52ae4b8079553998d7d00"
+      },
+      "last_change_note": "REPAIR_MODEL_FIELD_BOUNDARY: preserve aggregate shared/separate calibration and anchor-union arithmetic. Reject undeclared top-level and nested restrictions instead of silently omitting measurement model constraints. Three reproduced regressions fixed; original CLI output retained.",
+      "name": "human-and-social-measurement",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/human-and-social-measurement.json",
+      "status": "ADMITTED",
+      "version": "1.0.1-local"
     },
     {
       "files": {
@@ -3117,6 +3158,30 @@
       "source": "provenance/reconciliation/tool-contract-drift-diff.json",
       "status": "ADMITTED",
       "version": "1.3"
+    },
+    {
+      "files": {
+        "SKILL.md": "67d00eab311deff8f740435431941f8ab3f42a36f44da8e33d052f044f13fb6c",
+        "agents/openai.yaml": "44caf61ee7ae2dce3f4878d28f6622d450e17e0cf75341c6956f3dac3711ae7e",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/sequential_confidence.json": "1d2244a5668cc5f7ea3d001943fbedd3efbe195a1a42f7a8952595f4637bc8f9",
+        "examples/sequential_test.json": "cc0a10c4d1e2b0dfa20ec8f6311bce45d27bed3d9e4d3f211be2fb071001fcd3",
+        "references/calibration-contract.md": "fd1e620e510bd1601634670641ce935d5ce98b577f914a15f0b50c83cfdde505",
+        "references/decision-and-shift.md": "3d11954708a7d51437d5f43466b626caaaf1e05322ca3d4e48050f4385c9f0eb",
+        "references/sequential-inference.md": "0e125efa0644b1faba086fc0e01914753eecf9c954a7101d3b481ef01ba77b2b",
+        "references/sources.md": "78f125617246997ca70b9ca39e07a9fa8aeceb62465cbea911802ad1c0b031a6",
+        "references/tool-contract.md": "ad952657a69f74c7431bc71ed6e1d03cb5331e81e38b30b730636adfdbe81bd3",
+        "references/worked-cases.md": "016d0a9fc8b7e31fb213a79099051a8b4ee332abdeca6181499193823cd31a48",
+        "scripts/calibration.py": "61aa2976aa7ae5e145dbc301bb9a5be7651a6928e3bc44cb60b7d3a7cfca63f2",
+        "scripts/sequential_inference.py": "ab72218bd7f9fd1ae7b8b4d2b47644ee496a5fa2a2a7c974387469e8855cd977",
+        "tests/test_sequential_inference.py": "f185e355542c213a52626d9c84c322acb2af20fc7bbd5037321fb0e381067650"
+      },
+      "last_change_note": "REPAIR_MODEL_FIELD_BOUNDARY: preserve all v1.1 cumulative calibration and anytime-valid operations. Reject undeclared mixture/observation fields and mode-incompatible fields in sequential inference. Two reproduced regressions fixed, original arithmetic and CLI output retained.",
+      "name": "uncertainty-calibration-abstention",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/uncertainty-calibration-abstention.json",
+      "status": "ADMITTED",
+      "version": "1.1.1-local"
     },
     {
       "files": {
