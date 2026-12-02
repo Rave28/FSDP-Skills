@@ -1,5 +1,21 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W05D1 partially reconciled; fourth owner source-blocked
+
+W05D1 rank 26: three of four in-scope owners reconciled via PR #64 at `49128c5d6f4dbed94a74c87ade4dcc3bc51cb29c`, exact reviewed/main tree `228cc8cad509fa5a55696aab4748575906292826`; PR CI 46783563443 and main CI 46783754849 successful. Cinematic Scene Construction 1.3-local RESTORE_CUMULATIVE, Interactive Narrative Game Design 1.2-local KEEP_NEWER, Musical Structure and Composition 1.1-local ENHANCE. Three exact owner packages, 53 selected files, 44 original files unchanged, five restored historical resources, two new resources, 138 local methods and eight original CLI examples. Both CI steps passed 137 methods; mido unavailable there, original optional mido export test passed locally, independent stdlib readback used in CI. Preserve graph, history, declared disclosure, original cue and exact duration/asset binding. No live player, actual perception, installation or model improvement. See `provenance/reconciliation/W05D1_RESULT.json`, owner receipts and `docs/W05D1_BRANCH_AND_CUE_COMPOSITION.md`.
+
+Soundscape and Spatial Listening Design remains BLOCKED. Its exact named backup is located as Library metadata at `/FSDP Cognitive Discovery/INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip` (5554979 bytes listed); two raw-file materialization attempts returned no artifacts and denied an authorized raw-byte path. Neither actual container SHA nor owner entry verified. No substitute package, no fourth owner admission and no W05D1 batch closure. Expected container SHA-256 `42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638`; expected owner SKILL.md SHA-256 `fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d`. A complete exact source attachment or changed authorized access is needed.
+
+119 active reconciled, 71 ordinary pending, one source-blocked, 16 special, 48 excluded; zero in progress. 24/48 active batches closed. Preserve original 255/57 and effective 207/48; protected W02H and all exclusions unchanged. W04D browser-runtime gap remains separate and unresolved.
+
+## Next exact run card — W05D1.4 (blocked pending source)
+
+`W05D1_04_SOUNDSCAPE_AND_SPATIAL_LISTENING_DESIGN_EXACT_SOURCE_RECOVERY`
+
+Recover exact authorized source bytes, verify expected pin and complete resource closure, reconcile and test only the fourth owner, then admit it through scoped branch/PR and actual CI. Do not repeat unchanged failed lookups or reconstruct a presumed historical skill from its title. Independent W05D2 rank 27 remains ready under a separate user request; it is not started here.
+
+## Previous checkpoints and planning records (retained for provenance)
+
 ## Current checkpoint — W05D1 partial; three-owner exact admission pending
 
 W05D1 rank 26: Cinematic Scene Construction 1.3-local RESTORE_CUMULATIVE; Interactive Narrative Game Design 1.2-local KEEP_NEWER; Musical Structure and Composition 1.1-local ENHANCE. Soundscape and Spatial Listening Design is BLOCKED: exact historical source unavailable, not an admitted or installed Skill. Twelve historical maps (11 complete, one partial), 183 file occurrences, 15 origins, 14 exact owner packages. Two backup entry pins and three seed pins matched; exact musical backup entry unavailable, complete seed admitted. Three reader bodies match mounted source. 53 selected files, 44 of 46 original files unchanged, two entrypoints changed, five restored resources and two new resources. 138 local methods passed, eight original CLI examples. Actual nine-view graph equals archived graph, 27 view/locale pairs; original MusicXML/MIDI and synthetic WAV duration checked. Prefix migration preserves unvisited media changes but holds changes to previously presented assets. No browser runtime, actual perception, installation or model benefit. See `provenance/reconciliation/W05D1_LOCAL_EVIDENCE.json`, `W05D1_SOURCE_BINDINGS.json`, `docs/W05D1_BRANCH_AND_CUE_COMPOSITION.md`.

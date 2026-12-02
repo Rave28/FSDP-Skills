@@ -23,5 +23,27 @@
   "selected_git_tree": null,
   "package_sha256": null,
   "admission_scope": "No owner source admitted, no package created, no inferred functionality or substitute version.",
-  "reentry": "Supply original installed backup matching 42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638, or complete exact owner source whose SKILL.md matches fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d; verify closure, compare actual sources, develop only genuine gaps, test and admit. No repeat of identical failed lookups."
+  "reentry": "Attach the original installed backup to the current conversation or supply an authorized exact owner package; verify container or entry pin and complete owner resource closure, reconcile and test before admission. Do not repeat failed metadata/materialization calls absent changed access.",
+  "later_source_locator_observation": {
+    "observed_on": "2026-12-02",
+    "method": "Authorized Library metadata listing; scoped FSDP Cognitive Discovery folder, ZIP entries and date filters",
+    "exact_named_locator": "/FSDP Cognitive Discovery/INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+    "metadata_size_bytes": 5554979,
+    "expected_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "actual_container_sha256": null,
+    "raw_file_attempts": [
+      {
+        "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(3).zip",
+        "artifacts": 0,
+        "result": "This Project file does not have an authorized raw-byte materialization path."
+      },
+      {
+        "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+        "artifacts": 0,
+        "result": "This Project file does not have an authorized raw-byte materialization path."
+      }
+    ],
+    "disposition": "SOURCE_LOCATOR_FOUND_RAW_BYTES_UNAVAILABLE",
+    "limits": "Matching filename and metadata size are not byte identity. No alternative access route attempted to bypass denial. No owner package admitted."
+  }
 }

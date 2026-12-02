@@ -371,3 +371,8 @@
 
 - Restore exact cumulative Cinematic v1.3-local and keep exact Interactive Narrative v1.2-local; enhance original music with timed cue handoff and independent export readback. 138 local methods, eight CLI examples, actual authored editable score and synthetic audio evidence. 12 indexed maps, including one partial; 14 exact owner packages verified. No runtime player or actual listening claim.
 - Soundscape and Spatial Listening Design source unavailable: BLOCKED, no substitute owner or package admitted; preserve exact backup pin and source-recovery condition. Batch remains open.
+
+## W05D1 verified partial closure (2026-12-02)
+
+- PR #64 merged the exact three-owner tree; PR CI 46783563443 and main CI 46783754849 successful. 138 local methods, 137 methods each in the new PR/main CI step with explicit mido-unavailable fallback, eight CLI examples. Preserve 117 prior owner trees.
+- Close three owner rows only; Soundscape remains BLOCKED: exact backup metadata located, raw bytes unavailable via authorized materialization. No replacement package. 119 active reconciled, 71 pending, one blocked, 16 special, 48 excluded, 24/48 batches closed. W05D1 stays open. Next exact source recovery; W05D2 not started.
