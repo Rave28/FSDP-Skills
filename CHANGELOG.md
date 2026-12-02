@@ -1,5 +1,10 @@
 # Changelog
 
+## W06D2.1 candidate — astronomical observation model boundary (2026-12-02)
+
+- Reconcile exact backup and historical owner; preserve all supported exposure-integrated observation and scheduling mechanisms. Repair four silently ignored unsupported-field cases; seven original plus seven new public synthetic test methods pass, original CLI output byte-identical.
+- Validate nine-file selected tree and complete package; owner admission remains pending exact PR/main CI. Remaining W06D2 owners and all protected/excluded work unchanged.
+
 ## W06B1 completed (2026-12-02)
 
 - Admitted five exact mounted owner trees (59 files) after verified source closure and 77 local test methods plus 18 CLI examples; seven new shared exact semantic regression methods.

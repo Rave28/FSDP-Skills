@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06D2.1 candidate verified; remote admission pending
+
+Astronomical Observation Design 1.0.1-local REPAIR_MODEL_FIELD_BOUNDARY. Nine selected files, five unchanged mount files, three repaired paths and one new regression file. Exact backup, seven-file historical map and original owner ZIP/vault verified; seed entry pin matches but whole seed unverified. Four reproduced unsupported-field failures repaired; seven original, four repair and three fresh contrast tests passed (14 total); original CLI output byte-identical. Exact selected Git owner tree `16f2cd4ac7f15a656142215508aa59ac93dc8268` verified against local. Owner row IN_PROGRESS until exact PR/main CI. 136 reconciled, 54 ordinary pending, one in progress, 16 special, 48 excluded; 29/48 active batches closed. W06D2 is not closed; optical and multimodal owners remain REVIEW_PENDING. No protected/excluded work, installation or measured model benefit.
+
+## Next exact run card — complete W06D2.1 admission
+
+`W06D2_01_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION`
+
+Observe exact head/tree, PR CI and main CI and record only verified owner closure. Next owner after W06D2.1 closes is `W06D2_02_OPTICAL_SYSTEM_SYNTHESIS_CUMULATIVE_RECONCILIATION`; requires scope covering that work. Preserve the previous checkpoint below.
+
+
 ## Current checkpoint — W06C2 complete within corrected owner scope
 
 W06C2 rank 30: Bayesian Model Construction and Criticism 1.0 KEEP_EXACT_MOUNT; Uncertainty Calibration Abstention 1.1.1-local and Human and Social Measurement 1.0.1-local REPAIR_MODEL_FIELD_BOUNDARY. All 35 current backup/mount files and three atlas/workfront entrypins verified, 27 unchanged and eight narrowly repaired, no paths removed. Four complete indexed historical maps (41 occurrences), four exact original ZIPs and four origin rows for two historical owners, two matching seed pins; complete seed container unverified. Bayesian exact 11-file current backup/mount source sufficient for admission; no indexed historical owner tree, ZIP, origin or seed entry pin, earlier lineage unverified. Five reproduced unsupported-input failures repaired; 24 original + five repair + eight shared methods passed locally, eight original CLI outputs byte-identical, three validated packages. Exact prior/likelihood contrasts, missingness, conditional TV shift, predictable betting and aggregate calibration/anchor witnesses recorded in `docs/W06C2_PROBABILISTIC_BRIDGES.md`. PR #75 head `750c7e960dbc5726bf4be1ed21f7d98b5d8ea5ec`, PR CI 46801283548 successful, merge `61595bdbc12e93ce98c88826e106361026ae7a47`, exact reviewed/main tree `69455751ec86f309d1f4db2c1a6d8e6aabdd5a1b`, main CI 46801430061 successful including required W06C2 steps. Receipt-only closure verification separate. Local full repository clone unavailable (DNS). Prior 134 repository skill trees and catalog entries unchanged. No empirical calibration, clinical or individual inference, native installation or measured model benefit.
