@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F1.2 electrical candidate locally verified; remote admission pending
+
+Exact electrical-network-circuit-design v1.1-local tree `b3bf3bf223fe8aee9e816eea8708aebd43884ba7`, 13 files and package SHA-256 `a3527459743b5540335a6f88bd519e122e90fd0cd41e97fd1e46398b2e970637`. Pinned backup and source vault matched; historical owner ZIP verified, all original solver and tests retained. 25/25 local regression tests including 12 new methods, 49 direct stamped comparisons, three original CLI outputs byte-identical (prior local receipt); current exact ZIP member/hash/tree recheck and test rerun passed. Candidate catalog and one IN_PROGRESS workfront row; 152 reconciled, 38 ordinary pending, one in progress, 16 special, 48 excluded; 33/48 effective batches closed. W06F1 remains 1/5 complete until exact PR and main CI are observed. No hardware validation, installation or model-benefit claim.
+
+## Next exact run card — electrical owner admission
+
+`W06F1_02_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION`
+
+Verify exact PR and main CI and record admission; preserve all other owners and protected/excluded work. Do not develop the three remaining W06F1 owners in this slice.
+
+
 ## Current checkpoint — W06F1.1 continuum owner reconciled; W06F1 remains open
 
 Continuum v1.1-local admitted after exact source reconciliation (ten mounted/backup files, icon-only variant, one nine-file historical tree and original archive). 14-member package exact; 26 local methods (16 original, ten new), 80 independent direct-transfer cases, three original CLI results byte-identical. Fixed linear contact law and exact complementary gap separate bulk, interface and Robin residuals. Exact PR #89 CI 46872281907 successful; admission merge `a7fa33a3a00ec0f0fb83623e34b98e8f95550cfb`, tree `914424df2b6fd871783f0874de6d256097df0e45`, main CI 46872535941 successful (72 steps). Receipt-only final CI separate. 152 reconciled, 39 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; 33/48 effective batches closed. W06F1 1/5 completed; four siblings unchanged. No installation, actual hardware validation or measured model benefit. Protected/excluded scope preserved.

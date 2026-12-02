@@ -1,5 +1,10 @@
 # Changelog
 
+## W06F1.2 candidate — electrical multiport certificates (2026-12-02)
+
+- Admit exact locally verified owner candidate for CI review: simultaneous passive RLC loads, reciprocity and Gram certificates, nodal lift, exact aggregate power bound and explicit independent passive-load attainability. Preserve all original solver operations; 25 local test methods passed, 49 stamped comparisons, three original CLI results preserved; 13 exact package members. Candidate Git tree `b3bf3bf223fe8aee9e816eea8708aebd43884ba7`.
+- Scope one owner; PR and main CI pending. All existing owners and protected/excluded work preserved. No hardware validation, native installation or measured cognitive benefit.
+
 ## W06F1.1 continuum owner admitted (2026-12-02)
 
 - Exact contact-field and complementary certificate extension; preserve continuous field/wave helpers and pinned source. 26 tests, 80 independent transfer cases, three byte-identical CLI outputs, complete verified package.

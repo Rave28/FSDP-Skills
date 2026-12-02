@@ -1,0 +1,11 @@
+{
+  "nodes": ["g", "s", "c", "a", "b"],
+  "fixed": {"g": 0, "s": 12},
+  "branches": [
+    {"id": "r0", "a": "s", "b": "c", "type": "R", "value": 2},
+    {"id": "r1", "a": "c", "b": "a", "type": "R", "value": 1},
+    {"id": "r2", "a": "c", "b": "b", "type": "R", "value": 1}
+  ],
+  "ports": [["a", "g"], ["b", "g"]],
+  "loads": [3, 3]
+}

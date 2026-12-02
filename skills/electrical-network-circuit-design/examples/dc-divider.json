@@ -1,0 +1,1 @@
+{"nodes":["g","s","p"],"fixed":{"g":0,"s":12},"branches":[{"id":"R1","a":"s","b":"p","type":"R","value":2},{"id":"R2","a":"p","b":"g","type":"R","value":4}],"port":["p","g"],"load":2}

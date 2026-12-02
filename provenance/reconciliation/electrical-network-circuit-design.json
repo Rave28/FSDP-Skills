@@ -1,0 +1,114 @@
+{
+  "name": "electrical-network-circuit-design",
+  "stage": "W06F1.2",
+  "version": "1.1-local",
+  "decision": "ENHANCE_EXACT_MULTIPORT_LOAD_AND_POWER_CERTIFICATES",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "e413ad7a67ade990ddf58dc35e7e1ecea1e67e5d",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "vault_container_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "backup_and_vault_verified": true,
+    "mounted_matches_backup": true,
+    "baseline_files": 9,
+    "backup_and_seed_entry_sha256": "c5e1b0a1f617f40af498b5512e0386213de25a1ea25cfad49a3e901c62dd2794",
+    "whole_seed_verified": false,
+    "historical_trees": [
+      {
+        "tree_sha256": "68f91e1b41d06e240eebd1edfb5b39e14f92295e4b0072f1733e8c36ff33443c",
+        "files": 8,
+        "archive_sha256": "76b00c3d6d69ba22091ce9418577ca5cf4b0d38201bf97cca6c7a0aad21dfee6",
+        "locator": "New folder (3).zip!/skill (291).zip",
+        "all_member_hashes_verified": true,
+        "differences": [
+          "agents/openai.yaml",
+          "assets/icon.svg (backup only)"
+        ]
+      }
+    ],
+    "historical_decisions_checked": [
+      "ef14de9755e3b87b63c21dd37075130b94c099a31fcee7d2539fe22650a7d292",
+      "946780b9a20a5bd7a5e53583dbcb284d1d1421bb3e61823e9d1a70b7c3038b9d",
+      "e7cdcbcc340fd31b7c226c9bd3ed7b31e79f25e89a78ab637161bf754e4b930e"
+    ],
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "d22e192557f1dbed134538e3c711496db84f6c6920ff22c68bf0afe7ca82f719",
+    "agents/openai.yaml": "d62e05343e450e5f851644b2b68bcc4139742a7e97a6c95ad6f3758d979f54a4",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/ac-match.json": "db8ca7732d41152b0f40d22b2fd9b6ff4d12a1804524507b39e41680cba57f0b",
+    "examples/current-source.json": "405765b928ced00330f3b72d2a4d62f947baa8c88382000420b147b77cb1ba01",
+    "examples/dc-divider.json": "84ec80bc0076bc1d1b21e422ea526313dba0013e0acb7235cdfbd7d05601fd60",
+    "examples/shared-source.json": "01f67568a4b7a258461d54f136d7348b26bb95dc0cbe1b48cad5940538dc589b",
+    "references/circuit-contract.md": "8b9aa5592a45464f4f73d0659fe1116df6d532796917b34514e234c2d556d375",
+    "references/multiport-contract.md": "fe9a8151e62e45daad37977701fb46582766d9c01494cebf1a11998c1daf9331",
+    "scripts/circuits.py": "1b244ca0e15d901b70fac92434f8e6fb987487c2552b9c95da0189146e143555",
+    "scripts/multiport.py": "f4d78d085f13c2e65215824c754a457b78cb811ffa145551e66369f97cebe065",
+    "tests/test_circuits.py": "033fb5b0631d292e98a3c56edc349d84586c6fdee4c82cc02f75735eee0bc371",
+    "tests/test_multiport.py": "2016836417299f5acb9b04a277e6f1d1db3bb2c1f63797116147effa2f120f1f"
+  },
+  "selected_git_tree": "b3bf3bf223fe8aee9e816eea8708aebd43884ba7",
+  "package_sha256": "a3527459743b5540335a6f88bd519e122e90fd0cd41e97fd1e46398b2e970637",
+  "package_bytes": 17549,
+  "changed_paths_relative_to_selected_baseline": [
+    "SKILL.md"
+  ],
+  "added_paths_relative_to_selected_baseline": [
+    "examples/shared-source.json",
+    "references/multiport-contract.md",
+    "scripts/multiport.py",
+    "tests/test_multiport.py"
+  ],
+  "unchanged_selected_baseline_files": 8,
+  "removed_paths": [],
+  "functional_delta": "Exact 1..4 simultaneous-port load equations with signed incidence, reciprocal impedance, passive dissipation Gram, nodal lift, positive-definite total real-power relaxation and explicit independent passive load attainability. Preserve one-port solver and outputs.",
+  "local_evidence": {
+    "original_test_methods": 13,
+    "new_test_methods": 12,
+    "selected_test_methods": 25,
+    "new_operation_absence_red_methods": 12,
+    "direct_stamped_dc_cases": 48,
+    "direct_stamped_ac_cases": 1,
+    "original_cli_examples_byte_identical": 3,
+    "shared_source_case": {
+      "Z": [
+        [
+          "3",
+          "2"
+        ],
+        [
+          "2",
+          "3"
+        ]
+      ],
+      "isolated_voltage": "6",
+      "actual_voltage": "9/2",
+      "isolated_sum_power": "24",
+      "actual_power": "27/2",
+      "attainable_max_power": "72/5",
+      "witness_loads": [
+        "5",
+        "5"
+      ],
+      "gap": "9/10"
+    },
+    "inadmissible_case": {
+      "open_voltage": [
+        "12",
+        "1"
+      ],
+      "negative_required_load": "-5/21",
+      "scope": "relaxation bound, not feasible optimum"
+    },
+    "current_turn_exact_package_recheck": "All 13 member SHA-256 and Git blob identities matched; exact local tree reconstructed; 25/25 regression tests rerun successfully."
+  },
+  "limits": [
+    "Local full repository checkout unavailable; remote admission pending exact CI.",
+    "Ideal linear reciprocal passive RLC at DC or fixed RMS frequency, no dependent sources, shorts as loads, transient or hardware validation. Singular dissipation form does not establish unbounded power.",
+    "No native installation, measured model benefit, frozen/protected or excluded work."
+  ],
+  "rollback": "Scoped PR revert; preserve admitted predecessor owners.",
+  "base_tree": "f9d89db39333f8d0a4443a1712b69156777ce00c"
+}

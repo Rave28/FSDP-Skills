@@ -1354,6 +1354,29 @@
       }
     },
     {
+      "name": "electrical-network-circuit-design",
+      "version": "1.1-local",
+      "source": "provenance/reconciliation/electrical-network-circuit-design.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Exact 1..4 simultaneous-port load equations with signed incidence, reciprocal impedance, passive dissipation Gram, nodal lift, positive-definite total real-power relaxation and explicit independent passive load attainability. Preserve one-port solver and outputs.",
+      "files": {
+        "SKILL.md": "d22e192557f1dbed134538e3c711496db84f6c6920ff22c68bf0afe7ca82f719",
+        "agents/openai.yaml": "d62e05343e450e5f851644b2b68bcc4139742a7e97a6c95ad6f3758d979f54a4",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/ac-match.json": "db8ca7732d41152b0f40d22b2fd9b6ff4d12a1804524507b39e41680cba57f0b",
+        "examples/current-source.json": "405765b928ced00330f3b72d2a4d62f947baa8c88382000420b147b77cb1ba01",
+        "examples/dc-divider.json": "84ec80bc0076bc1d1b21e422ea526313dba0013e0acb7235cdfbd7d05601fd60",
+        "examples/shared-source.json": "01f67568a4b7a258461d54f136d7348b26bb95dc0cbe1b48cad5940538dc589b",
+        "references/circuit-contract.md": "8b9aa5592a45464f4f73d0659fe1116df6d532796917b34514e234c2d556d375",
+        "references/multiport-contract.md": "fe9a8151e62e45daad37977701fb46582766d9c01494cebf1a11998c1daf9331",
+        "scripts/circuits.py": "1b244ca0e15d901b70fac92434f8e6fb987487c2552b9c95da0189146e143555",
+        "scripts/multiport.py": "f4d78d085f13c2e65215824c754a457b78cb811ffa145551e66369f97cebe065",
+        "tests/test_circuits.py": "033fb5b0631d292e98a3c56edc349d84586c6fdee4c82cc02f75735eee0bc371",
+        "tests/test_multiport.py": "2016836417299f5acb9b04a277e6f1d1db3bb2c1f63797116147effa2f120f1f"
+      }
+    },
+    {
       "files": {
         "SKILL.md": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
         "agents/openai.yaml": "d3db2c9a20940a934a67092fbe827b8e29c826e7da3a31c80ca290edc6541b85",
