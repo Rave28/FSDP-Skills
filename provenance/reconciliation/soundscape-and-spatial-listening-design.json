@@ -3,7 +3,7 @@
   "stage": "W05D1.4",
   "version": "1.2-local",
   "decision": "RECOVER_EXACT_BACKUP_AND_ENHANCE",
-  "state": "SOURCE_RECOVERED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "state": "RECONCILED_MERGED_EXACT_BACKUP_SOURCE_MAIN_CI_SUCCESS",
   "base_main": "ff8ba6d7899a9ad11a48f525b1af52cfa5f10ff4",
   "base_tree": "936473b6195d18accf9b3d2925236df0b7dc0a03",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -128,5 +128,30 @@
     "The complete backup and exact owner entry now verified from user attachment; no unsupported historical candidate assumed. Cumulative archive has no Soundscape package. Collateral music backup pin now matches; previously admitted owner trees unchanged.",
     "Declared normalized nonnegative mix proxy and exact PCM checks; no actual listening, acoustic propagation, rendering, runtime stop-state, accessibility certification or model improvement. No new dependency installation."
   ],
-  "rollback": "Reviewed scoped branch/PR revert, preserving previous partial checkpoint and actual recovered-source evidence."
+  "rollback": "Reviewed scoped branch/PR revert, preserving previous partial checkpoint and actual recovered-source evidence.",
+  "local_state_before_remote_admission": "SOURCE_RECOVERED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 66,
+    "pr_head": "f0174ac025084d9c726b8bf86ffe117803435b89",
+    "pr_ci": 46785588797,
+    "pr_ci_conclusion": "success",
+    "merge": "a86ce339920f70fc5318a6894e93cfc5d36aa9e9",
+    "reviewed_repository_tree": "19053d36053199572b96c6c5eff1249591cf7027",
+    "observed_main_tree": "19053d36053199572b96c6c5eff1249591cf7027",
+    "main_ci": 46785715960,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_steps": [
+      "W05D1 branch, original score and media cue regressions",
+      "W05D1 Soundscape recovered owner regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success"
+    ],
+    "pr_and_main_w05d1_test_methods_each": 157,
+    "ci_mido_branch": "Original optional mido export test passed locally; CI observed 8 original stdlib and 4 independent stdlib methods instead, no new dependency installation.",
+    "scope": "Exact fourth owner selected tree admitted after matching complete backup attachment and entry pin; 120 previously existing owner trees unchanged. No actual listener or native installation claim."
+  },
+  "admission_scope": "Source recovery, exact package and Git tree, declared receiver envelope and cross-owner asset/fallback checks, actual successful PR/main CI. No native installation, actual listening or model benefit."
 }

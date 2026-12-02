@@ -380,3 +380,8 @@
 ## W05D1.4 exact Soundscape recovery (2026-12-02)
 
 - User-supplied exact backup resolves earlier source block; all eleven original owner files recovered. Retain original solver and eight tests, add optional affine receiver-envelope proof, six owner and six shared regressions. No acoustic/listener/installation claim. Previously admitted three W05D1 owners unchanged. Exact admission pending PR/main CI.
+
+## W05D1 complete verified closure (2026-12-02)
+
+- Exact user-supplied backup resolved Soundscape source block; PR #66 and actual PR/main CI 46785588797/46785715960 succeeded. 158 distinct local methods across two slices, 157 combined per final CI, four exact owner packages. Preserve previous partial evidence and existing 120 owner trees; no native install or listener claim.
+- Close remaining owner and W05D1 only: 120 reconciled, 71 ordinary pending, 16 special, 48 excluded; 25/48 active batches closed. Next W05D2.1, not started.
