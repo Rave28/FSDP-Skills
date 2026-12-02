@@ -3,7 +3,7 @@
   "stage": "W06F1.2",
   "version": "1.1-local",
   "decision": "ENHANCE_EXACT_MULTIPORT_LOAD_AND_POWER_CERTIFICATES",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "e413ad7a67ade990ddf58dc35e7e1ecea1e67e5d",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "source_binding": {
@@ -102,13 +102,64 @@
       "negative_required_load": "-5/21",
       "scope": "relaxation bound, not feasible optimum"
     },
-    "current_turn_exact_package_recheck": "All 13 member SHA-256 and Git blob identities matched; exact local tree reconstructed; 25/25 regression tests rerun successfully."
+    "current_turn_exact_package_recheck": "All 13 member SHA-256 and Git blob identities matched; exact local tree reconstructed; 25/25 regression tests rerun successfully.",
+    "original_cli_outputs_current_turn_recheck": "All three byte-identical to recovered exact historical owner ZIP, with SymPy 1.14.0."
   },
   "limits": [
-    "Local full repository checkout unavailable; remote admission pending exact CI.",
+    "Local full repository checkout unavailable; exact Git trees, connector reads, and full repository CI used. Branch-protection read denied by integration; actual PR merge accepted by GitHub.",
     "Ideal linear reciprocal passive RLC at DC or fixed RMS frequency, no dependent sources, shorts as loads, transient or hardware validation. Singular dissipation form does not establish unbounded power.",
     "No native installation, measured model benefit, frozen/protected or excluded work."
   ],
   "rollback": "Scoped PR revert; preserve admitted predecessor owners.",
-  "base_tree": "f9d89db39333f8d0a4443a1712b69156777ce00c"
+  "base_tree": "f9d89db39333f8d0a4443a1712b69156777ce00c",
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 91,
+    "pr_head": "b832db0219871c884f4ff19d60c4b697d1c6f965",
+    "pr_ci": 46905963171,
+    "pr_ci_attempt": 1,
+    "pr_ci_job": 143548081933,
+    "pr_ci_conclusion": "success",
+    "pr_test_merge": "a46b73eccd103f35cdf4778eaea8eef2690b6d9c",
+    "pr_successful_steps": 73,
+    "merge": "9f0bc765a5381d3a8b627735087bc550eda2c13e",
+    "reviewed_repository_tree": "af72f29a6565040fa2ca74b7c6e5fdad6324e840",
+    "observed_main_tree": "af72f29a6565040fa2ca74b7c6e5fdad6324e840",
+    "main_ci": 46906270913,
+    "main_ci_attempt": 1,
+    "main_ci_job": 143549188757,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "successful_steps": 73,
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06I ecological biological and transport evidence regressions",
+      "W06F1.1 continuum contact and variational certificate regressions",
+      "W06F1.2 electrical multiport and passive power certificate regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      25
+    ],
+    "observed_main_test_methods": [
+      25
+    ],
+    "verified_checkout_logs": {
+      "pr": "a46b73eccd103f35cdf4778eaea8eef2690b6d9c",
+      "main": "9f0bc765a5381d3a8b627735087bc550eda2c13e"
+    },
+    "observed_electrical_example": {
+      "total_average_load_power": "27/2",
+      "upper_bound": "72/5"
+    },
+    "scope": "One exact electrical owner; all 153 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No hardware validation, native installation or measured cognitive benefit."
+  },
+  "validation": "25 local methods rerun on exact package, 3 original CLI results byte-identical to historical owner, 49 stamped comparisons in the preserved suite. Exact 13-member package, local and remote owner tree identity. Exact PR and admission main CI successful (73/73 steps each); actual test logs show 25 tests and shared-source certificate. Receipt-only CI separate."
 }
