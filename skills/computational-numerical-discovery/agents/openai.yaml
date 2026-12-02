@@ -1,0 +1,13 @@
+interface:
+  display_name: Computational Science & Numerical Discovery
+  short_description: Discover numerical structure and test whether it survives the
+    model-to-computation boundary.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,20 @@
+# W06B2 — exact certificates across algorithm, numerical and optimization models
+
+## Source and repair boundary
+
+The four mounted owners contain 58 files and match the pinned installed-backup owner maps. Seven complete historical maps (109 file occurrences), seven exact original owner ZIPs and nine origin records were inspected. No historical path is missing. The whole original seed container is unverified; four entry pins match.
+
+Keep Algorithmic Design and Complexity v1.0 and Certified Numerical Linear Algebra v1.0 byte-for-byte. Computational Numerical Discovery v1.2.1-local and Optimization Duality Certificates v1.0.1-local repair only model-field admission. On the unmodified copies four fresh tests failed: LP solve silently ignored an integrality flag, LP verify ignored extra_constraints, root ignored an inequalities field, and range ignored root-only polynomials. The supported LP is continuous, not integer. The supported polynomial domain is a box, not an arbitrary constrained set. Reject unsupported fields before constructing or verifying a certificate; retain the exact arithmetic and all historical resources. Four repaired owner tests pass; all 21 original CLI example outputs match the original mounted outputs byte-for-byte. No new solver mode.
+
+## Constructive checks
+
+1. Triangle independent set: frontier DP returns 1; continuous edge-inequality relaxation returns 3/2, attained at (1/2,1/2,1/2), and the independently replayed nonnegative dual gives the same bound. The clique inequality sum x <= 1 is valid for binary independent sets and reduces the relaxation optimum to 1. A one-state cap returns STATE_LIMIT, not an infeasibility verdict. This is an exact finite instance and a justified clique cut, not a polynomial-time solution to general independent set.
+2. Near-singular A=((1,1),(1,1001/1000)), b0=(2,2), componentwise radius 1/100, x0=(2,0): individual error bounds are 2001/100 and 20. For target c=(1,1), z=(1,0) gives zero dual residual because A^T z=c. The target equals b1, so the sharp interval is [199/100,201/100]. Independently replay exact LP dual/primal certificates for min and max, using the certified component boxes and the two shared row bands. Each endpoint occurs with x=(b1,0), b2=b1. The target bound is 0.01 about its midpoint despite large component uncertainty. This does not establish a sharp componentwise interval for general systems.
+3. With exact b=(2,2001/1000), the linear polynomial system has root (1,1). The preconditioned interval contraction, linear certificate and polynomial range on the certified singleton agree exactly. No inference about the physical model is made.
+4. On [0,1] two functions f(t)=1 and g(t)=1-4 min(t,1-t) satisfy the declared 4-Lipschitz bound and identical exact endpoint observations 1. The sharp conditional cell range is [-1,3]. g has zeros at 1/4 and 3/4; f has none. The observations cannot establish absence or presence of a zero.
+5. Refinement prefix (1,2),(1/2,5/4),(1/4,17/16) yields assumed-order-two Richardson estimate 1. The conditional interval [1,9/8] follows only if every future increment contracts by at most 1/4. A continuation constant at 10 matches the finite prefix but not that future premise. No finite-prefix convergence claim.
+6. For a positive monomial y with the units of x and dimensionless z, y=x and y=x*z share dimensional admissibility but differ when z changes. A proposed contrast on z resolves the exponent query within the monomial class; changing x alone does not. A planned contrast is not a measurement or evidence of a general law.
+
+## Evidence and limits
+
+48 original owner test methods, four new model-boundary regressions, six shared tests (58 distinct local methods), 21 matched original CLI examples, four validated selected packages. Independent rational replay checks the finite LP certificate arithmetic, not an external proof-assistant kernel or general solver validity. No measured model benefit, complexity benchmark, physical validity, native installation or protected/excluded work. See owner receipts and tests/w06b2/test_certified_bridges.py. 

@@ -1,0 +1,93 @@
+{
+  "batch": "W06B2",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "batch_closed": false,
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "baseline_members": 4,
+  "active_members": 4,
+  "excluded_members": 0,
+  "active_completed": 0,
+  "base_before_admission": "5c9357e9f24896d94e65455e45a9da9367104d56",
+  "owners": [
+    {
+      "name": "algorithmic-design-and-complexity",
+      "version": "1.0",
+      "decision": "KEEP_EXACT_MOUNT",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "tree": "027fa08996c060ceb7f74fcc448317037f9d911a",
+      "receipt": "provenance/reconciliation/algorithmic-design-and-complexity.json"
+    },
+    {
+      "name": "certified-numerical-linear-algebra",
+      "version": "1.0",
+      "decision": "KEEP_EXACT_MOUNT",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "tree": "335d2b80796bfd98fb4ba16c34faeb79ebd40050",
+      "receipt": "provenance/reconciliation/certified-numerical-linear-algebra.json"
+    },
+    {
+      "name": "computational-numerical-discovery",
+      "version": "1.2.1-local",
+      "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "tree": "fc27c9d598c5070e7187557ff96943872b98e58b",
+      "receipt": "provenance/reconciliation/computational-numerical-discovery.json"
+    },
+    {
+      "name": "optimization-duality-certificates",
+      "version": "1.0.1-local",
+      "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "tree": "5d8b2a61c9d702ecdad1812b265ee242382fb9c3",
+      "receipt": "provenance/reconciliation/optimization-duality-certificates.json"
+    }
+  ],
+  "source_evidence": {
+    "selected_files": 58,
+    "unchanged_mount_files": 50,
+    "changed_mount_files": 8,
+    "complete_historical_maps": 7,
+    "historical_file_occurrences": 109,
+    "exact_original_owner_zips": 7,
+    "origin_rows": 9,
+    "backup_container_verified": true,
+    "vault_verified": true,
+    "seed_entry_pins_matched": 4,
+    "seed_container_verified": false,
+    "backup_owner_maps_match_mount": 4,
+    "validated_selected_packages": 4
+  },
+  "local_evidence": {
+    "original_owner_methods": 48,
+    "repair_methods": 4,
+    "shared_methods": 6,
+    "distinct_methods": 58,
+    "repair_baseline_failures": 4,
+    "repair_after_passes": 4,
+    "original_cli_examples": 21,
+    "original_cli_byte_identical": 21,
+    "shared_suite_ref": "tests/w06b2/test_certified_bridges.py",
+    "shared_suite_sha256": "42b897e09a46da4e1f47af5ca6fa1f604487621ac7438542f4f5f507ebf69009",
+    "worked_contrasts_ref": "docs/W06B2_CERTIFIED_BRIDGES.md"
+  },
+  "limits": [
+    "No general solver validity, proof-kernel acceptance, empirical validation, native installation or measured model benefit.",
+    "No W02H, frozen, excluded, or W06C2 development. Whole original seed container unverified."
+  ],
+  "workfront_after_current_slice": {
+    "active_reconciled": 129,
+    "ordinary_pending": 58,
+    "in_progress": 4,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  },
+  "effective_scope": {
+    "original_names": 255,
+    "original_batches": 57,
+    "active_names": 207,
+    "active_batches": 48,
+    "active_batches_closed": 27
+  },
+  "next": "W06B2_REPOSITORY_ADMISSION_AND_CI_CLOSURE"
+}

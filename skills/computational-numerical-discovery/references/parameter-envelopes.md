@@ -1,0 +1,26 @@
+# Sharp scalar parameter envelopes
+
+Use a scalar diagnostic g(x), with the same model, units and parameter definition at each x, and a justified L>=0 such that |g(x)-g(y)|<=L|x-y|. Observations give l_i<=g(x_i)<=u_i. No stochastic independence is needed for these necessary constraints; exact sharpness below refers to the full class of Lipschitz functions satisfying just these intervals. If more restrictions or shared errors are known, retain them; this class is an outer relaxation of such a model. In particular, an extremal function in this class need not be an actual solution of the physical equations.
+
+## Construction and proof
+
+Define two functions on the parameter interval:
+
+    lower(x) = max_i [l_i - L |x-x_i|]
+    upper(x) = min_i [u_i + L |x-x_i|].
+
+Every feasible g lies between them by the Lipschitz condition. The observations are jointly compatible with the declared class iff l_i<=u_j+L|x_i-x_j| for every pair i,j. Necessity follows by applying the measurement constraints and rate bound to the same function. For sufficiency, both envelopes are L-Lipschitz (finite max/min of functions with that constant), and the pair inequalities imply lower(x)<=upper(x) by the triangle inequality. At x_i the lower envelope is at least l_i and at most u_i; similarly the upper envelope satisfies the observation. Both are therefore admissible functions. Pointwise bounds are sharp. The entire convex family between the two extremal functions is not necessarily Lipschitz, but their constant convex combinations are. At each fixed x, each intermediate value is attained by a constant convex combination.
+
+For a cell [a,b] between consecutive sample positions, let L_a,L_b,U_a,U_b be the tightened pointwise bounds obtained from *all* samples. All cones centered left of or at a have one slope inside this cell; all to the right of or at b have the opposite slope. Thus the lower envelope is exactly max(L_a-L(x-a), L_b-L(b-x)); the upper envelope is min(U_a+L(x-a), U_b+L(b-x)). The lower minimum and upper maximum over the cell occur at their clipped line intersections (or endpoints, or are constant for L=0). This yields sharp extremal values and extremizers in rational arithmetic for rational inputs.
+
+If the lower minimum is strictly positive, every compatible g is positive throughout the closed cell. If the upper maximum is strictly negative, every compatible g is negative there. If the interval between these extremal values includes zero, a compatible g and a point with value zero exist: if either envelope crosses zero, it is a witness; otherwise one envelope is negative and the other positive everywhere and a constant convex combination at a chosen point attains zero. This is **existence in the admitted family**, not a proof of a zero for the actual unknown g. If endpoint bounds imply opposite weak signs (including an exactly zero endpoint), continuity guarantees at least one zero for every compatible function. No uniqueness follows. Label the latter as a sufficient endpoint-based guarantee, not an exhaustive classification of every possible proof of a zero.
+
+## Worked case and adaptive computation
+
+With g(0)=g(4)=1 and L=1, the sharp value range over [0,4] is [-1,3]. Constant g=1 and the V-shaped g(x)=1-min(x,4-x) both fit samples. The V-shaped function reaches -1 at x=2. Sampling both endpoints, even exactly, cannot exclude a hidden negative regime. An additional exact sample g(2)=1 changes the two cell minima to 0, so a touching zero is still possible. If exact samples at all integer x from 0 through 4 equal 1, each cell lower minimum is 1/2: strict positivity is established for the whole interval in the declared Lipschitz class. If instead g(2)=-1, opposite endpoint signs establish one zero in each half. No number of zeros within either half is established.
+
+For costly calculations, choose an unresolved cell that matters to the scientific target. Refine near an extremizer if testing a hidden sign, or split a known crossing using a new evaluation and a justified error bound. If bounds overlap zero because of point error rather than cell width, tighter point error or another quantity may matter more than more subdivisions. A bound may remain undecidable at a tangency or on a true zero plateau. Stop with the unresolved cells when the budget or warranted assumptions are exhausted. The helper's midpoint is a simple optional proposal, not globally optimal query selection.
+
+## Limitations
+
+Do not apply a scalar Lipschitz argument to a discontinuous branch selector, an untracked hysteretic path, a parameter-dependent time average without an established regularity bound, or merely the noisy discrete estimates of a continuum quantity. Use actual interval arithmetic with outward rounding, verified derivative bounds, exact algebra, monotonicity or other justified methods to establish admissible point/region bounds. A bounded slope of the implemented approximation is not necessarily a bound for the intended function. In higher dimensions, use a justified norm and covering geometry, or interval subdivision; the one-dimensional exact extremizer formulas do not generalize verbatim. The arithmetic helper has no external simulation engine and no claim to validated measurement errors.

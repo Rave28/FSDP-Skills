@@ -1,0 +1,137 @@
+{
+  "name": "computational-numerical-discovery",
+  "stage": "W06B2.3",
+  "version": "1.2.1-local",
+  "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "5c9357e9f24896d94e65455e45a9da9367104d56",
+  "base_tree": "67f8d4eda738d40dafb7fd0546732f41ea365b96",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/computational-numerical-discovery/SKILL.md",
+    "backup_entry_sha256": "f19c61d85cced66316767e0ff0889126bb432e707428bda4e71d992e800d516c",
+    "backup_complete_owner_map_matches_mount": true,
+    "seed_entry_sha256": "f19c61d85cced66316767e0ff0889126bb432e707428bda4e71d992e800d516c",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "atlas_entry_pin_matched": true,
+    "mounted_git_tree": "75f845cb1167c58fde88de3d39756db24cba25de",
+    "mounted_reader_body_sha256": "62a95539c058795ed39967e088921f056681cd518afa7da882a2cef6e91d79fb",
+    "reader_transfer_reconstructed_selected_tree_matches_local": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 4,
+    "historical_file_occurrences": 84,
+    "historical_maps": [
+      {
+        "tree_sha256": "16f25a824ee137d75012849090776fc028420779fc7535dbbdd33f4684e05430",
+        "file_count": 15,
+        "difference": "v1.0; 15 additional resources, entry revised",
+        "missing": []
+      },
+      {
+        "tree_sha256": "252a03898984953986881cd0dc1e2c95e807f1c5b3141a998365f33e7ffaae16",
+        "file_count": 15,
+        "difference": "v1.0; 15 additional resources, entry and interface metadata/icon revised",
+        "missing": []
+      },
+      {
+        "tree_sha256": "c47a365d854d354b7432eded3e87b1f41287f7f9a015e809fd456e52e92de2e7",
+        "file_count": 24,
+        "difference": "v1.1; six validated-numerics resources added; entry revised",
+        "missing": []
+      },
+      {
+        "tree_sha256": "4cf1d1e45e65f9e112005618f51c6f66be8355950bbb9ddd7bc74b5865da0a47",
+        "file_count": 30,
+        "difference": "v1.2 exact mount",
+        "missing": []
+      }
+    ],
+    "exact_original_archives": [
+      {
+        "archive_sha256": "83db06a74bd0e2f56de667ea2a4f3e3566fd05f431facce646994f14294da76a",
+        "tree_sha256": "4cf1d1e45e65f9e112005618f51c6f66be8355950bbb9ddd7bc74b5865da0a47",
+        "locator": "New folder (3).zip!/skill (331).zip"
+      },
+      {
+        "archive_sha256": "019247c3ab7575b83f73a38b8d715490d3384cef71da072fad261b4f4e9e0694",
+        "tree_sha256": "c47a365d854d354b7432eded3e87b1f41287f7f9a015e809fd456e52e92de2e7",
+        "locator": "New folder (3).zip!/skill (332).zip"
+      },
+      {
+        "archive_sha256": "1ece7154a8b35bf9cfa67ba16b93fe7c547c628bf21c764f8e99659c6e0a4f7e",
+        "tree_sha256": "252a03898984953986881cd0dc1e2c95e807f1c5b3141a998365f33e7ffaae16",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LIBRARY_RECOVERY/004/skill(20261126-133209).zip"
+      },
+      {
+        "archive_sha256": "493326b8d2f061ed32e06b5941b333169851afca7897715240821cd536d05b93",
+        "tree_sha256": "c47a365d854d354b7432eded3e87b1f41287f7f9a015e809fd456e52e92de2e7",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LOCAL/awesome_ai_apps_capability_expansion_015a/packages/computational-numerical-discovery/skill.zip"
+      }
+    ],
+    "origin_rows": 5,
+    "historical_missing": [],
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "e2d9e6bb95c576b919e39ccb6baf2d25c49c8b609300c21fcaae3b6b50e5a495",
+    "agents/openai.yaml": "537d4cab7d009d00712136b00731f086d570405d37d6110db1c433db3a9abd27",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/drag-after-contrast.json": "680def4f88c0de025c64087e8367741467fa1130f56ee7f8200ad218abb5dd23",
+    "examples/drag-contrast-plan.json": "7cc2a4e00941b7ebd593a6af1debdf062017eaabdacdaf158b1c560318a420ca",
+    "examples/drag-monomial-conflict.json": "365bf5d748e801d4873a9004b711cbf8fbc5973b4f25f063519c635a97d6a0b0",
+    "examples/drag-similarity-compatible.json": "90318823327f96cb8966209f859f3239ac467b848cd1ef9515d92a6999ece429",
+    "examples/drag-similarity-conflict.json": "289ede642ca72f5b512eb4faacba4518448000c31ada99cfd5fadc68923960c9",
+    "examples/kinematic-library.json": "22d1dbeda1850773c58f3c1c5efd8e9ced4736c1535b3177372314f75e3e26b5",
+    "examples/oscillator-invariant.json": "abebfa34147836fece818b1d28fe242fd2014f4612dfcdd111dad4e1ba63c513",
+    "examples/parameter-scan.json": "f80e39611d821d490c300fcdbce1ec81b32fcd5c9f258034fdff924ddc922da1",
+    "examples/parameterized-invariant.json": "e89e6f59c162f796e0dd467905171e23e9808fd0b4a566e285820b8f7f1ba82e",
+    "examples/refinement.json": "75f99b49a250e946b201fb47cc489ac427758baf9c82bec3cd5f296396f5730c",
+    "examples/validated_range.json": "69d29486a7d88e154225fc969e11bd5913c12f581c8c27eb013d7c3734b6275c",
+    "examples/validated_root.json": "a12ff85f9d371a4ec1297480e47eeec6eebcdd5b790ba99abf15c145e231264f",
+    "examples/validated_system.json": "0c36b3794b568e1fbe86ad4f96a1e6b7df77c2bc2dd42e723ea4ca609458e31e",
+    "references/dimensional-discovery.md": "e4d353dbcbae5ffbc24729232b74eab04861396c2efe086acbc087b95d997e6a",
+    "references/dimensional-helper-contract.md": "99eb9eb62e1b46b5ee0a92be79837184453302610e510fdaf954cd9c0b76036a",
+    "references/helper-contract.md": "06bac2e037882c4884e9127d1966a634ed6d6daeb82ad6a42d30c8bceac5cb91",
+    "references/numerical-contrasts.md": "5ddb62394cfe294e3cca111329c56389d95a8cc74a13394004415788ea71b786",
+    "references/parameter-envelopes.md": "9a9489365cf352fbb4093dd660f92230d4c77b449267b5a9b732bed8178dfea4",
+    "references/refinement.md": "e10bbd8dd6f4c9113b9d69737305a8032cd7a24a33f41e82dec37214118775ac",
+    "references/relation-discovery.md": "aa2d244aea5bb9e3ec5f40009cd60b9139443496bac7a0fc93376adaeff9c53e",
+    "references/research-basis.md": "75edfb40720879bc397957bbfbf1303e4438595369cc6152f63856deaccd4175",
+    "references/validated-numerics.md": "1ae774128391484b29bc1c059b175d0e938f841a532bb1d92a4041d255e30216",
+    "references/worked-cases.md": "6e24af996c1dba44e2b39ea07217abd6ce52ad75bf839a431e1c619b37bbfaa0",
+    "scripts/dimensional_discovery.py": "337d7752502cc7490c99b9826125179562b2fab4a6090f23ba772bc2705b90a3",
+    "scripts/numerical_discovery.py": "7be7a67fad4969847c0523fa135d888682ef3eed016cef72c14e5890a28a95cd",
+    "scripts/validated_numerics.py": "a6b86fe59dbe6ca1b6e7bddb552b295c96a59608e6d1cd267cec2a29d8d23909",
+    "tests/test_validated_numerics.py": "57bddd3a71b6bfaa85706dc924dca9497481b9a8da926ae8f09dd0a325b929b4"
+  },
+  "selected_git_tree": "fc27c9d598c5070e7187557ff96943872b98e58b",
+  "package_sha256": "65cb3d129af03db62646ef7a011141d78663c79536a81a41eb1be6f9478cac09",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md",
+    "references/validated-numerics.md",
+    "scripts/validated_numerics.py",
+    "tests/test_validated_numerics.py"
+  ],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 26,
+  "functional_delta": "REPAIR_MODEL_FIELD_BOUNDARY: retain v1.2 cumulative numerical, dimensional and validated operations; reject undeclared or mode-incompatible top-level fields in root/range before calculations. Two reproduced negative tests now pass; all original CLI example bytes unchanged.",
+  "original_local_test_methods": 14,
+  "repair_test_methods": 2,
+  "original_cli_examples": 13,
+  "original_cli_output_preservation": "BYTE_IDENTICAL_ALL_EXAMPLES",
+  "shared_suite_ref": "tests/w06b2/test_certified_bridges.py",
+  "shared_suite_sha256": "42b897e09a46da4e1f47af5ca6fa1f604487621ac7438542f4f5f507ebf69009",
+  "shared_methods_total_across_batch": 6,
+  "worked_contrasts_ref": "docs/W06B2_CERTIFIED_BRIDGES.md",
+  "validation": "Exact source and selected package closure, CRC/member hashes, applicable original and repair tests, all original CLI examples byte-identical and six shared methods passed locally. Exact remote owner tree matches local selected tree.",
+  "limits": [
+    "Exact declared finite models only; no general complexity, kernel acceptance, empirical validation or measured model benefit.",
+    "Whole original seed container unverified. Local complete repository clone unavailable: DNS failed; remote PR/main CI required.",
+    "No native installation, protected replay, excluded-owner work or publication."
+  ],
+  "rollback": "Scoped PR revert, retaining prior owner trees and historical source evidence."
+}

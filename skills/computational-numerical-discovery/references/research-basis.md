@@ -1,0 +1,21 @@
+# Research basis and evidence boundary
+
+The sources below informed the operations; no imported external app, library or paper code is executed by this Skill. The formulas and examples are locally derived elementary constructions. Selected original abstracts, publisher descriptions, NASA technical tutorial and pinned code excerpts were inspected in development, not full-text systematic review or scientific priority assessment.
+
+- Hairer, Lubich, Wanner, *Geometric Numerical Integration*, second edition, 2006, https://doi.org/10.1007/3-540-30666-8. Structure preservation and modified equations/backward error analysis motivate treating the numerical update as its own object and studying its invariant. No general backward-error convergence or long-time guarantee is imported without assumptions.
+- Griffiths, Sweby, Yee, *On spurious asymptotic numerical solutions of explicit Runge-Kutta methods*, 1992, https://doi.org/10.1093/imanum/12.3.319. Demonstrates why discrete period doubling and fixed points may not be ODE phenomena. Abstract accessed; worked logistic proof derived independently.
+- NASA Glenn, *Examining Spatial (Grid) Convergence*, https://www.grc.nasa.gov/www/wind/valid/tutorial/spatconv.html. Asymptotic range and Richardson extrapolation. Use only where the same mathematical quantity is compared and expansion is justified; do not read GCI as a universal certified error bar.
+- Piyavskii, *An algorithm for finding the absolute extremum of a function*, 1972, https://doi.org/10.1016/0041-5553(72)90115-2. Lipschitz-based global search; a known admissible regularity bound is essential. The helper computes exact finite-sample envelopes rather than implementing a full global optimizer.
+- *On real-valued functions of Lipschitz type*, https://doi.org/10.1016/j.exmath.2025.125701. Publisher excerpt on McShane-Whitney extensions; motivates extremal cones and sharpness with interval-valued samples. Proof in parameter-envelopes.md is self-contained for this declared class.
+- Brunton, Proctor, Kutz, *Discovering governing equations from data by sparse identification of nonlinear dynamical systems*, 2016, https://doi.org/10.1073/pnas.1517384113. Candidate feature libraries and sparsity; coordinate/basis selection conditions. Our exact nullspace helper is not SINDy and does not claim its noisy-regression capabilities.
+- Schmidt, Lipson, *Distilling free-form natural laws from experimental data*, 2009, https://doi.org/10.1126/science.1165893. Motivates symbolic law generation and distinguishing trivial/correlational candidates. PubMed abstract record inspected. No automated symbolic regression engine is implemented here.
+
+## Pinned Awesome AI Apps source inspiration
+
+Repository https://github.com/Arindam200/awesome-ai-apps/tree/147939c6022029d2ea3caf425f46539df034e372. Selected code excerpts fetched from that revision:
+
+- advance_ai_agents/circuit_sketch_to_simulation/src/lib/sim/agreement.ts, blob ec6b54c52707ba741aba63e2e255566b137d84a1, agreement/describeMismatches: compares generated simulation state with solver on the same settings and reports missing values. Transfer: preserve model, settings and numeric target, not appearance.
+- advance_ai_agents/circuit_sketch_to_simulation/src/lib/sim/equivalence.ts, blob bf02ebdf559ccfb619cfe040a411683a495fa1af, equivalent/setSwitches: tests electrical signatures for all switches open and all closed under tolerance. Transfer: limited sampled regimes are not complete behavioral equivalence; construct additional distinguishing conditions.
+- advance_ai_agents/nebius-autoresearch-autoresearch-mar30/benchmark.py, blob 88caf53248a5823959b6242a883f17e5fe0c32af, compute_reference/_match/verify: checks reference correctness before scoring throughput. Transfer: numerical discovery must preserve the intended result and evaluate a different scientific signature from runtime optimization. Source does not implement the new mathematical operations.
+
+No external application or model provider was invoked. All local tests are public development evidence for the helper and mathematical witnesses, not a causal comparison of ChatGPT with and without the Skill. Numerical/analytical proof is separate from empirical validation and novelty.

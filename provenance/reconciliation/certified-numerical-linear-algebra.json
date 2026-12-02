@@ -1,0 +1,79 @@
+{
+  "name": "certified-numerical-linear-algebra",
+  "stage": "W06B2.2",
+  "version": "1.0",
+  "decision": "KEEP_EXACT_MOUNT",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "5c9357e9f24896d94e65455e45a9da9367104d56",
+  "base_tree": "67f8d4eda738d40dafb7fd0546732f41ea365b96",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/certified-numerical-linear-algebra/SKILL.md",
+    "backup_entry_sha256": "c03453fbd362932e2ddd7060270bb9b37875f36915db145ba89ec3fdcf65d19f",
+    "backup_complete_owner_map_matches_mount": true,
+    "seed_entry_sha256": "c03453fbd362932e2ddd7060270bb9b37875f36915db145ba89ec3fdcf65d19f",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "atlas_entry_pin_matched": true,
+    "mounted_git_tree": "335d2b80796bfd98fb4ba16c34faeb79ebd40050",
+    "mounted_reader_body_sha256": "96338ce1eb827f6a32d44c2981334ce2f73956878ac43b35108f7b0e006c8055",
+    "reader_transfer_reconstructed_selected_tree_matches_local": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 9,
+    "historical_maps": [
+      {
+        "tree_sha256": "1c37f99a5f15d65774cd30d12d1810e8cfb807188ac295ae3e84224a59210917",
+        "file_count": 9,
+        "difference": "v1.0; icon added, interface metadata revised",
+        "missing": []
+      }
+    ],
+    "exact_original_archives": [
+      {
+        "archive_sha256": "90c38ebfee82c0804d953be09b3ee5db9f2c688e21bd854915c2180b89616e5c",
+        "tree_sha256": "1c37f99a5f15d65774cd30d12d1810e8cfb807188ac295ae3e84224a59210917",
+        "locator": "New folder (3).zip!/skill (278).zip"
+      }
+    ],
+    "origin_rows": 2,
+    "historical_missing": [],
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "c03453fbd362932e2ddd7060270bb9b37875f36915db145ba89ec3fdcf65d19f",
+    "agents/openai.yaml": "ab942b3d5964a45a1b00456ae67b1d4ce126172b18620a429a7cf8e24f446c83",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/scaled-box.json": "08bf3512a87a66da85bfd8acdf2261084c2d00f19536ac9704cbc7851194a187",
+    "examples/target-dual.json": "5dabbc2c756b3fe34d9b5a31c3ea936c2cf4c523fdeb97698d8cb9172431c2a6",
+    "examples/uncertified.json": "5c85bd73026e39f6f6421be39b48b845c64d36e2be2334f3ed6555a88532881c",
+    "references/linear-certificate-contract.md": "0a3c6cc31aa893b4140cc443ce6abd8df96ebb463cffc5521a1c3ded520971c6",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/linear_certificate.py": "adde64d6572be1e0a53942053f1207073f091ad940fb0b2f0c6eab262bf09123",
+    "tests/test_linear_certificate.py": "ce1f034c7116866a48565861a7ab43e457563cb32b3a62632a17ba25d6dd4e51"
+  },
+  "selected_git_tree": "335d2b80796bfd98fb4ba16c34faeb79ebd40050",
+  "package_sha256": "1d000d4ba335f8e56801436dfa896c4a461c39a132b8c17b1b991b7a6182588d",
+  "changed_paths_relative_to_mount": [],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 10,
+  "functional_delta": "KEEP_EXACT_MOUNT: exact weighted comparison contraction and target dual certificate retained. Sharp target interval independently confirmed by LP and endpoint witnesses.",
+  "original_local_test_methods": 9,
+  "repair_test_methods": 0,
+  "original_cli_examples": 3,
+  "original_cli_output_preservation": "BYTE_IDENTICAL_ALL_EXAMPLES",
+  "shared_suite_ref": "tests/w06b2/test_certified_bridges.py",
+  "shared_suite_sha256": "42b897e09a46da4e1f47af5ca6fa1f604487621ac7438542f4f5f507ebf69009",
+  "shared_methods_total_across_batch": 6,
+  "worked_contrasts_ref": "docs/W06B2_CERTIFIED_BRIDGES.md",
+  "validation": "Exact source and selected package closure, CRC/member hashes, applicable original and repair tests, all original CLI examples byte-identical and six shared methods passed locally. Exact remote owner tree matches local selected tree.",
+  "limits": [
+    "Exact declared finite models only; no general complexity, kernel acceptance, empirical validation or measured model benefit.",
+    "Whole original seed container unverified. Local complete repository clone unavailable: DNS failed; remote PR/main CI required.",
+    "No native installation, protected replay, excluded-owner work or publication."
+  ],
+  "rollback": "Scoped PR revert, retaining prior owner trees and historical source evidence."
+}
