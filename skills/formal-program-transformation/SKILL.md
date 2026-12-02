@@ -1,0 +1,17 @@
+---
+name: formal-program-transformation
+description: >-
+  Construct and verify semantically equivalent executable transformations when arithmetic width, definedness, evaluation order or bounded grammar changes correctness. Use for translation validation, fixed-width pure expression equivalence, explicit preconditions, undefined-input counterexamples and minimum-operation rewrites in a declared finite grammar. Distinguish exhaustive finite semantics, broader compiler refinement, resource models and observed performance. Not routine code formatting/refactoring, arbitrary untrusted code execution, general program verification without a model, exploit development or a claim of real compiler correctness from a toy language.
+---
+
+# Formal Program Transformation v1.0
+
+Start from the actual executable semantics and intended observable contract. State types, width, signedness, overflow, evaluation order, exceptions/undefined behavior, termination, state effects, aliasing, concurrency, preconditions and resource model when relevant. Do not use a mathematical integer identity as a program rewrite until its actual semantics support it.
+
+- For pure expressions construct the joint behavioral signature over the complete admitted input domain. Include definedness as part of the signature, not merely successful values. A candidate must match on every admitted input for equivalence; give a concrete input witness otherwise. Distinguish equivalence from one-way compiler refinement (which may have different treatment of undefined source behavior). Reject vacuous empty domains. For actual C/LLVM/Python/etc. obtain its specification and build a faithful model; the helper DSL is not any of those languages.
+- To construct an optimized equivalent, search the stated grammar by increasing static operation count. Retain one minimum-cost representative per complete semantic signature only when semantics is pure and compositional on the same admitted domain. Count occurrences in expression trees, not a DAG or real instruction count. A bounded exhaustion establishes only the declared grammar/cost result; cap exhaustion is unknown. If inputs, types, side effects or precondition change, rebuild signatures instead of reusing old equivalence classes.
+- For larger programs use a justified loop invariant, simulation relation, SMT/translation validation or proof assistant with the real model. Check both the semantic transformation and the source-to-model bridge. Benchmark actual execution separately if performance matters; algebraic operation counts are not timings. Never execute arbitrary supplied source as part of the finite DSL verifier.
+
+Read [program contract](references/contract.md). Run `python -B scripts/transform.py examples/simplify.json`, `examples/undefined.json`, or `examples/guarded.json`. The helper enumerates at most 4096 valuations in an unsigned fixed-width DSL, verifies total or partial pure expressions and searches bounded unary/binary grammars. It returns a witness, exact finite equivalence, minimum in grammar, bounded exhaustion or search limit. Run the included unittest suite.
+
+Constraint-Guided Constructive Synthesis owns general missing object/representation search; Algorithmic Design & Complexity owns algorithmic correctness and resource analysis; Formal Proof Meaning Auditor owns claimed theorem-to-intent mismatch; Code Simplification owns routine clarity. Own the executable-semantics preservation operation. Preserve any existing implementation contract and do not authorize production edits.

@@ -1,0 +1,93 @@
+{
+  "name": "algebraic-proof-certificates",
+  "stage": "W06B1.2",
+  "version": "1.1",
+  "decision": "KEEP_NEWER_EXACT_MOUNT",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "b34d81aeaa5a1dd95c290505b57b722b7eb8a969",
+  "base_tree": "05c79fb75ca327df368e94fce1b2717eca27a4f1",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/algebraic-proof-certificates/SKILL.md",
+    "backup_entry_sha256": "d6a1df1cf90a806015dbf1ac1c08897e019d62f81a60db960e272a09a7a74522",
+    "backup_complete_owner_map_matches": false,
+    "backup_differences": {
+      "assets/icon.svg": {
+        "backup": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "mount": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+      }
+    },
+    "seed_entry_sha256": "d6a1df1cf90a806015dbf1ac1c08897e019d62f81a60db960e272a09a7a74522",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "2991f44aa8078246abc098a69cf2c0169d4cfbb0bb2eba975a4a2ee2791b80ad",
+    "reader_body_matches_mount": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 2,
+    "historical_file_occurrences": 26,
+    "historical_maps": [
+      {
+        "tree_sha256": "112a3628e67f1e58377ef927ebb663b6013c0e17ea41f09a6fb86c7bce7de21c",
+        "file_count": 16,
+        "archive_sha256": "265d941d7b651f6c29cb2f10dca1154c13ee98f3716f1195905cc47979978c6f",
+        "difference": "v1.1 exact mount",
+        "missing": []
+      },
+      {
+        "tree_sha256": "81dca8c0cc3a3ca3624356ae466d13349dc3aae417ed2a1303b7baadf607baa9",
+        "file_count": 10,
+        "archive_sha256": "14f5a9d28068e7808e7e4c50c076be5613e15d4506a9c7871f40f42aa0e4403e",
+        "difference": "v1.0; six Bernstein resources added; entry revised",
+        "missing": []
+      }
+    ],
+    "exact_original_package_sha256s": [
+      "265d941d7b651f6c29cb2f10dca1154c13ee98f3716f1195905cc47979978c6f",
+      "14f5a9d28068e7808e7e4c50c076be5613e15d4506a9c7871f40f42aa0e4403e"
+    ],
+    "origin_rows": 2,
+    "atlas_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "historical_missing": [],
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "d6a1df1cf90a806015dbf1ac1c08897e019d62f81a60db960e272a09a7a74522",
+    "agents/openai.yaml": "baafb715e80e0f00a506973a0e6ac84779611edd0802addea5c280dbc2b102c1",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/bernstein-negative.json": "3ee7597c78f95abd05f548e2503e59d27564eeeb6e47c7827b51bd793590805e",
+    "examples/bernstein-square.json": "7f99e1eb4970bbb57e7f3dae210529865f330f1ac2cf347a9d4823f2480918ed",
+    "examples/bernstein-unresolved.json": "6964d8041dfa04766ea2ed07bf35cea4cbf19a5d653290fbef2fff7210c566e6",
+    "examples/conditional.json": "f27359af5043b2410c7daa13af12652436649fe24738264152577d44cb837503",
+    "examples/invalid-identity.json": "b8d032e374c850b0615c35f0c1a06a3fb66585fa35f1da80c6281162b5740f99",
+    "examples/quadratic.json": "e8ba85ce03d0d611a8de039c1533ceb24f1f00c05375a969fef3406d118e554c",
+    "references/bernstein-contract.md": "6ea99e5cfc6505bdb5c683c745b52e1623028dcdbe7ae51ff8ba316ff479fd2b",
+    "references/certificate-contract.md": "c34896ee5d0f68057ce91b6a3216feb8fd33f458239bc4177b50b2ad72f69619",
+    "scripts/bernstein_interval.py": "86cfeede624f8bfa9a87e23fb265e07604fd91e8c739dba55306b96664762325",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/polynomial_certificate.py": "a38add89fcfcc7b1d6fbcd70450ffc2fce0418a8f34af6efdced60bbd3a0b8fa",
+    "tests/test_bernstein.py": "2729ffd9ed0990de720ba7f39a9d2eed935c2474d9c7d9afd345f47a87a17df5",
+    "tests/test_polynomial_certificate.py": "30457a96559309c454777ea2a7b3e8074d4d2aa7af045f5cc4dfcbb4f0a897ba"
+  },
+  "selected_git_tree": "b527a44575045ee6585a52558839ffc57128508f",
+  "package_sha256": "9e16e9d7af059c2f14d93203c457ad061cd70ae6a4c321e19cee3bf02452d586",
+  "changed_paths_relative_to_mount": [],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 16,
+  "functional_delta": "Preserve v1.1 rational certificates and Bernstein subdivision; independent certificate replay, sharp calibration endpoints and unresolved-versus-negative contrast.",
+  "local_test_methods": 23,
+  "original_cli_examples": 6,
+  "shared_suite_ref": "tests/w06b1/test_exact_semantic_bridges.py",
+  "shared_suite_sha256": "c54f7f0c011b2886ced08a780391ccad74245c3fb3c14adb2c931170c49608f9",
+  "shared_methods_total_across_slice": 7,
+  "desk_interpretation_ref": "docs/W06B1_EXACT_SEMANTIC_BRIDGES.md",
+  "validation": "Exact owner source closure, package CRC/member verification, applicable original tests and CLI examples, and seven shared methods passed locally. Formal-proof owner has desk semantic contrasts only, not a proof-kernel suite.",
+  "limits": [
+    "No owner content changed; preserve selected mounted icon bytes.",
+    "Exact rational certificates and finite declared models only; no external proof-kernel acceptance, arbitrary-program proof, empirical validity or measured model benefit.",
+    "Full remote PR and main CI pending; no native install, protected replay, excluded-owner work or publication."
+  ],
+  "rollback": "Scoped PR revert; preserve prior reconciled owners and historical evidence."
+}

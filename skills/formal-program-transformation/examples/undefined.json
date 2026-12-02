@@ -1,0 +1,13 @@
+{
+  "mode": "verify",
+  "width": 3,
+  "variables": [
+    "x"
+  ],
+  "source": [
+    "udiv",
+    "x",
+    "x"
+  ],
+  "candidate": 1
+}

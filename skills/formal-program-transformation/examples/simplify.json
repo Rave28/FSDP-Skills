@@ -1,0 +1,28 @@
+{
+  "mode": "synthesize",
+  "width": 3,
+  "variables": [
+    "x",
+    "y"
+  ],
+  "source": [
+    "add",
+    [
+      "and",
+      "x",
+      "y"
+    ],
+    [
+      "or",
+      "x",
+      "y"
+    ]
+  ],
+  "operators": [
+    "add",
+    "and",
+    "or",
+    "xor"
+  ],
+  "max_cost": 3
+}

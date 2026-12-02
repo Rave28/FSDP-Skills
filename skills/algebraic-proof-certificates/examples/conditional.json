@@ -1,0 +1,1 @@
+{"mode":"verify","dimension":2,"target":[[1,[1,1]],[1,[2,0]],[-1,[1,0]],[1,[0,0]],[1,[1,0]],[-1,[2,0]]],"lower_bound":1,"inequalities":[[[1,[1,0]]],[[1,[0,0]],[-1,[1,0]]]],"equalities":[[[1,[1,0]],[1,[0,1]],[-1,[0,0]]]],"squares":[{"weight":1,"square":[[1,[0,0]]],"factors":[0,1]}],"equality_terms":[{"index":0,"multiplier":[[1,[1,0]]]}],"domain_witness":["1/2","1/2"]}
