@@ -3,7 +3,7 @@
   "stage": "W06B2.3",
   "version": "1.2.1-local",
   "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "5c9357e9f24896d94e65455e45a9da9367104d56",
   "base_tree": "67f8d4eda738d40dafb7fd0546732f41ea365b96",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -130,8 +130,32 @@
   "validation": "Exact source and selected package closure, CRC/member hashes, applicable original and repair tests, all original CLI examples byte-identical and six shared methods passed locally. Exact remote owner tree matches local selected tree.",
   "limits": [
     "Exact declared finite models only; no general complexity, kernel acceptance, empirical validation or measured model benefit.",
-    "Whole original seed container unverified. Local complete repository clone unavailable: DNS failed; remote PR/main CI required.",
+    "Whole original seed container unverified. Local complete repository clone unavailable (DNS); actual PR and main CI observed successful.",
     "No native installation, protected replay, excluded-owner work or publication."
   ],
-  "rollback": "Scoped PR revert, retaining prior owner trees and historical source evidence."
+  "rollback": "Scoped PR revert, retaining prior owner trees and historical source evidence.",
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 73,
+    "pr_head": "99e240df685b9cae9ca8c4452301fd0c194bc2cb",
+    "pr_ci": 46796789736,
+    "pr_ci_conclusion": "success",
+    "merge": "9e8f3ca1f6b642567d7ff7febc04ff7ca39b729a",
+    "reviewed_repository_tree": "4cdf2b06d95f3e4cd2a623628b6e67f74f126ca2",
+    "observed_main_tree": "4cdf2b06d95f3e4cd2a623628b6e67f74f126ca2",
+    "main_ci": 46796917324,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06B2 algorithm numerical and optimization certificate regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "scope": "Four exact local selected trees admitted; 130 prior repository skill trees preserved. Two model-field repairs, four negative baseline failures and four repaired passes; 58 distinct local methods and 21 byte-identical original CLI outputs. No general proof-kernel or model benefit."
+  }
 }

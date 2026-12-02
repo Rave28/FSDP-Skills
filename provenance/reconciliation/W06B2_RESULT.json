@@ -1,19 +1,19 @@
 {
   "batch": "W06B2",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
-  "batch_closed": false,
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "batch_closed": true,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 4,
   "active_members": 4,
   "excluded_members": 0,
-  "active_completed": 0,
+  "active_completed": 4,
   "base_before_admission": "5c9357e9f24896d94e65455e45a9da9367104d56",
   "owners": [
     {
       "name": "algorithmic-design-and-complexity",
       "version": "1.0",
       "decision": "KEEP_EXACT_MOUNT",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "tree": "027fa08996c060ceb7f74fcc448317037f9d911a",
       "receipt": "provenance/reconciliation/algorithmic-design-and-complexity.json"
     },
@@ -21,7 +21,7 @@
       "name": "certified-numerical-linear-algebra",
       "version": "1.0",
       "decision": "KEEP_EXACT_MOUNT",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "tree": "335d2b80796bfd98fb4ba16c34faeb79ebd40050",
       "receipt": "provenance/reconciliation/certified-numerical-linear-algebra.json"
     },
@@ -29,7 +29,7 @@
       "name": "computational-numerical-discovery",
       "version": "1.2.1-local",
       "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "tree": "fc27c9d598c5070e7187557ff96943872b98e58b",
       "receipt": "provenance/reconciliation/computational-numerical-discovery.json"
     },
@@ -37,7 +37,7 @@
       "name": "optimization-duality-certificates",
       "version": "1.0.1-local",
       "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "tree": "5d8b2a61c9d702ecdad1812b265ee242382fb9c3",
       "receipt": "provenance/reconciliation/optimization-duality-certificates.json"
     }
@@ -87,7 +87,46 @@
     "original_batches": 57,
     "active_names": 207,
     "active_batches": 48,
-    "active_batches_closed": 27
+    "active_batches_closed": 28
   },
-  "next": "W06B2_REPOSITORY_ADMISSION_AND_CI_CLOSURE"
+  "next": "W06C2_01_BAYESIAN_MODEL_CONSTRUCTION_AND_CRITICISM_CUMULATIVE_RECONCILIATION",
+  "prior_partial_state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_admissions": [
+    {
+      "pr": 73,
+      "pr_head": "99e240df685b9cae9ca8c4452301fd0c194bc2cb",
+      "pr_ci": 46796789736,
+      "pr_ci_conclusion": "success",
+      "merge": "9e8f3ca1f6b642567d7ff7febc04ff7ca39b729a",
+      "reviewed_repository_tree": "4cdf2b06d95f3e4cd2a623628b6e67f74f126ca2",
+      "observed_main_tree": "4cdf2b06d95f3e4cd2a623628b6e67f74f126ca2",
+      "main_ci": 46796917324,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06B2 algorithm numerical and optimization certificate regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success"
+      ],
+      "scope": "Four exact local selected trees admitted; 130 prior repository skill trees preserved. Two model-field repairs, four negative baseline failures and four repaired passes; 58 distinct local methods and 21 byte-identical original CLI outputs. No general proof-kernel or model benefit."
+    }
+  ],
+  "workfront_after_closure": {
+    "active_reconciled": 133,
+    "ordinary_pending": 58,
+    "in_progress": 0,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  },
+  "acceptance": {
+    "source_identity": "Four exact original mounted/backup maps, seven complete historical maps (109 file occurrences), seven original archives, nine origin rows and four validated packages. 58 selected files, 50 unchanged, eight narrowly repaired, none removed; four seed entry pins match; whole seed container unverified.",
+    "functional": "48 original, four repair and six shared test methods passed locally. All 21 original CLI outputs byte-identical; four adverse CLI cases now INVALID_INPUT. Independently replayed rational primal/dual certificates, triangle cut, sharp near-singular target, exact root/range agreement, hidden-zero and conditional refinement/dimensional ambiguity.",
+    "remote": "Exact admission PR and main CI successful. Receipt-only final PR and main verification separate."
+  }
 }
