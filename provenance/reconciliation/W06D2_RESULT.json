@@ -1,11 +1,11 @@
 {
   "batch": "W06D2",
-  "state": "PARTIAL_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "PARTIAL_RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "batch_closed": false,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 3,
   "active_members": 3,
-  "active_completed": 1,
+  "active_completed": 2,
   "owners": [
     {
       "name": "astronomical-observation-design",
@@ -19,7 +19,7 @@
       "name": "optical-system-synthesis",
       "version": "1.1-local",
       "decision": "ENHANCE_EXACT_APERTURE_RAY_SUPPORT",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "tree": "855483d96ac365b3aefa675c0011c9c97ade9dc1",
       "receipt": "provenance/reconciliation/optical-system-synthesis.json"
     },
@@ -44,9 +44,9 @@
     "active_batches": 48,
     "active_batches_closed": 29
   },
-  "next": "W06D2_02_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION",
+  "next": "W06D2_03_MULTIMODAL_EVIDENCE_RECONSTRUCTION_CUMULATIVE_RECONCILIATION",
   "limits": [
-    "W06D2.1 verified closed; W06D2.2 only current scoped candidate. W06D2.3 remains REVIEW_PENDING. Do not close W06D2 until all three active owners meet acceptance. No native installation or measured model benefit."
+    "W06D2.1 and W06D2.2 admitted and main CI observed; receipt-only verification of W06D2.2 separate. W06D2.3 remains REVIEW_PENDING. Do not close W06D2 until its final active owner meets acceptance. No native installation or measured model benefit."
   ],
   "prior_partial_state": "PARTIAL_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
   "observed_admissions": [
@@ -73,11 +73,37 @@
         "success"
       ],
       "scope": "Exact selected nine-file owner admitted; 137 prior repository Skill trees preserved. PR logs explicitly show 14/14 tests; exact main CI including owner tests successful. No native installation or measured model benefit."
+    },
+    {
+      "pr": 79,
+      "pr_head": "e36eae3d5d86a726881907b15c4e9a07c00442d3",
+      "pr_ci": 46812167467,
+      "pr_ci_conclusion": "success",
+      "pr_test_merge": "b211b9c7b873c54d564cfee9e729dc17516dca96",
+      "merge": "f898bd7a62fea17ae3a8bc8b0d5dcabf82200aca",
+      "reviewed_repository_tree": "1536b80b4a1af7cfa12ac3a9dc1ec56e28111119",
+      "observed_main_tree": "1536b80b4a1af7cfa12ac3a9dc1ec56e28111119",
+      "main_ci": 46812989206,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06D2.1 astronomical exposure and model-boundary regressions",
+        "W06D2.2 optical ray-transfer and aperture support regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success",
+        "success"
+      ],
+      "scope": "Exact selected thirteen-file optical owner admitted; all 138 prior Skill trees preserved. PR logs confirmed 20/20 optical tests and 160 independent rational geometry cases. Main CI successful including optical and astronomical steps. No native installation, actual optical validation or measured model benefit."
     }
   ],
   "workfront_after_owner_admission": {
-    "active_reconciled": 137,
-    "ordinary_pending": 54,
+    "active_reconciled": 138,
+    "ordinary_pending": 53,
     "in_progress": 0,
     "special": 16,
     "excluded": 48,
