@@ -1,0 +1,21 @@
+interface:
+  display_name: Reaction Network Reasoning
+  short_description: Derive conservation relations, compatible reaction fluxes and
+    discriminating measurements from stoichiometric, kinetic or tracer constraints.
+    Use when hidden pathway, cycle, exchange or forward/reverse flux ambiguity changes
+    a chemical, biochemical or abstract reaction-network question; when designing
+    harmless isotope-tracer contrasts or testing whether concentration or labeling
+    trajectories identify the required mechanism. Distinguish exact stoichiometric
+    feasibility, kinetic and thermodynamic realizability, structural identifiability,
+    noise-sensitive estimation and measured evidence. Not routine equation balancing,
+    ordinary simulation alone, unsafe synthesis, pathogen engineering, medical decisions
+    or operational safety certification.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

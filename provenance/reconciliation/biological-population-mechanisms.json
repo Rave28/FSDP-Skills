@@ -1,0 +1,146 @@
+{
+  "name": "biological-population-mechanisms",
+  "stage": "W06I.2",
+  "version": "1.1-local",
+  "decision": "ENHANCE_BOUNDARY_AWARE_MINIMUM_CENSUS_MENU",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "25726accc0f26b85e8efca0dde74492fc0dd2dc1",
+  "base_tree": "c163f689e864869fe766ea0490de332ac2c78b5b",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "batch": "W06E2",
+    "pr": 86,
+    "pr_head": "09ba9351e1aeb566235426cd77d50c3b1c7ccd19",
+    "pr_ci": 46819701318,
+    "pr_ci_conclusion": "success",
+    "merge": "25726accc0f26b85e8efca0dde74492fc0dd2dc1",
+    "tree": "c163f689e864869fe766ea0490de332ac2c78b5b",
+    "main_ci": 46819869646,
+    "main_ci_conclusion": "success",
+    "successful_steps": 70
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "721b0e3774666a00670350e023e4be799a404dc6984dc09e5ebd5eba30179838",
+    "mounted_git_tree": "66f2e49697f53904617b33853fdf74e50085ec5f",
+    "mounted_file_count": 11,
+    "selected_baseline_tree": "66f2e49697f53904617b33853fdf74e50085ec5f",
+    "selected_baseline_file_count": 11,
+    "backup_to_mount_delta": {
+      "missing": [],
+      "added": [],
+      "changed": []
+    },
+    "current_reader_reconstructed_full_selected_baseline_tree_matches": true,
+    "baseline_selection": "EXACT_CURRENT_READER_MOUNT_BACKUP_AGREEMENT",
+    "seed_entry_sha256": "721b0e3774666a00670350e023e4be799a404dc6984dc09e5ebd5eba30179838",
+    "seed_status": "MATCHING_CURRENT_ENTRY_PIN",
+    "seed_container_verified": false,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [
+      {
+        "tree_sha256": "1936ed662222e0ec85e8673caffe0b5bef6772213ee3a9362f9d0713fca2e625",
+        "file_count": 10,
+        "exact_original_archives": [
+          {
+            "sha256": "df964f74368a37b66834b809a87eb1caffef82383362f1fdeff51f8f59677973",
+            "object": "objects/df/df964f74368a37b66834b809a87eb1caffef82383362f1fdeff51f8f59677973.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      }
+    ],
+    "source_binding_local_sha256": "abfd9f5b5d5ebdff84a7b7626a8375cb81cca2cfba68a4831dbc196ed374b350",
+    "selected_manifest_local_sha256": "b4ca6f81a7610615be265841569f5062d5ed1f4c372633dd77d9680c46dcd4db",
+    "exact_local_transfer_blob": "c00a96d05707b26a2f95ed7b630395b97fd5a99e",
+    "repository_collision": "ABSENT_FROM_CURRENT_CATALOG_AND_SKILLS",
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "cf7cf49ddf23b46813301af19b25cb770392e3139e6ed3b8ce625efbd859a480",
+    "agents/openai.yaml": "8422fdd671611c2b67ff6f714a43f8c49734a10049a5cf37602ce231990a5d0d",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/cohort-ambiguity.json": "687e4f9870099c9803063c5dafb8b34e88d917217a8285c2929ff574df5b4a81",
+    "examples/cohort-resolved.json": "3bda09de34b6c82c12c35f7b1802cdf42f573ea4dc81356afe9569125cad4020",
+    "examples/plant-competition.json": "a7025a315dc0eb63c708a9e24053561ca01c4e46f58859a34ddc60aa17363b2d",
+    "examples/seasonal.json": "02e86f7afd41da0a4ac13a475f6053e5cfa7eabd658c91e59140e25dd45ef361",
+    "references/biological-contracts.md": "7d571cccd604477fae65494a7354f9ddc4bcda37848f7cf9b21e55117eab07ca",
+    "references/constrained-menu.md": "b7ef7ec2e4ce9f5666caccee50e7f0138db8ebe395cfb07de60d527b18275a8a",
+    "scripts/constrained_menu.py": "5192325d1569afb5a5aa9c06d7c61c965b8ea3f41a1d882c830032d15288617f",
+    "scripts/demography.py": "a9547b02ba1c760c4a02aa1e3879c3179d434546a1fb09b888815fee39ceeb9f",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "tests/test_constrained_menu.py": "4f5894c78570efa7b2d7367ec59c3dd501181806582c07227d91026dea38932a",
+    "tests/test_demography.py": "97f1c8cec16b70ac1fba4469bb384f41300a679c12cd94530f76f337d1793599"
+  },
+  "selected_git_tree": "185b6fb87805e6cc8f9bdc7816aee0891ddefe32",
+  "package_sha256": "c69f87e6055b2e413e30c586518041c0d3d703c5f8074bb39c812a8ec0b50941",
+  "package_bytes": 18376,
+  "changed_paths_relative_to_selected_baseline": [
+    "SKILL.md"
+  ],
+  "added_paths_relative_to_selected_baseline": [
+    "references/constrained-menu.md",
+    "scripts/constrained_menu.py",
+    "tests/test_constrained_menu.py"
+  ],
+  "unchanged_selected_baseline_files": 10,
+  "removed_paths": [],
+  "functional_delta": "Use exact universally active vital-rate inequalities to construct the affine hull of the compatible polytope. Return minimum sufficient offered cohort readings, exact decoder or feasible rival rates; preserve original census/projection/competition operations. Six new test methods.",
+  "local_evidence": {
+    "original_test_methods": 14,
+    "selected_test_methods": 20,
+    "new_test_methods": 6,
+    "original_cli_examples": 4,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "new_operation_absence_red_tests": 6,
+    "independent_two_flux_interval_cases": 0,
+    "composition": {
+      "path": "tests/w06i/check_w06i_composition.py",
+      "blob": "1c7ba22ea71cda8e502a8cac77b339c405e20195",
+      "sha256": "db9e61e51147051e6c3007d610f89c04b0b41d284b1a889475e598d49139fabd",
+      "local_result_sha256": "78ffecb203844c1fc3b48faeb6c3d5ae42f49e8747be73896e206bb479e20202",
+      "status": "LOCAL_EXACT_SYNTHETIC_PASS",
+      "spatial_receipt_exact_recomputation": true,
+      "replacement": "measure-C",
+      "uncovered_direct_visit": "visit:visit-B",
+      "target_B_actual_guard": "NO_ADMITTED_EVIDENCE",
+      "authority": "NOT_GRANTED",
+      "population_menu_with_zero_fertility": [
+        "mixed-juvenile"
+      ],
+      "without_cap": "NO_SUFFICIENT_OFFERED_MENU",
+      "transport_cutoff_1_rival_targets": [
+        "1/2",
+        "3/2"
+      ],
+      "transport_cutoff_2_menu": [
+        "export0",
+        "export1"
+      ],
+      "transport_decoder": [
+        "-1/2",
+        "1"
+      ],
+      "nominal_target": "1",
+      "zero_net_gross_flux_range": [
+        "0",
+        "6"
+      ],
+      "forward_readout_gross_range": [
+        "4",
+        "4"
+      ],
+      "limits": "Original synthetic garden fixture and three distinct modeled channels; no transfer from extensive stock to point-level measurand, actual field observation, feasible physical preparation, ecological law or action authorization."
+    }
+  },
+  "validation": "Applicable original and selected local tests passed; all original CLI outputs byte-identical. Full package validator, archive CRC and member SHA-256 checks succeeded. Exact selected remote tree matches locally tested tree. PR/main admission CI pending.",
+  "limits": [
+    "Full local clone unavailable (DNS); exact remote PR and main CI pending. Separate owner suites and composition executed locally.",
+    "Conditional benign finite models and declared observation opportunities only. No ecological field evidence, physical preparation, kinetic law, actual intervention authorization, native installation or measured cognitive improvement.",
+    "Whole original seed container unverified. Reaction owner has no indexed historical tree or seed pin; complete current source verified. All protected/excluded work untouched."
+  ],
+  "rollback": "Scoped PR revert; retain all prior owner trees and historical evidence."
+}

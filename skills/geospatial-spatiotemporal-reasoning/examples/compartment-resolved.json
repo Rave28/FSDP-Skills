@@ -1,0 +1,1 @@
+{"mode":"response","retention":[["1/2",0],["1/2","1/2"]],"export":[0,"1/2"],"loss":[0,0],"steps":3,"sources":[{"step":0,"node":0},{"step":0,"node":1}],"nominal":[4,4],"observations":[{"kind":"cumulative_export","step":1},{"kind":"export","step":0}],"target":{"kind":"stock","step":2,"node":0}}

@@ -462,6 +462,30 @@
       "version": "5.3"
     },
     {
+      "name": "biological-population-mechanisms",
+      "version": "1.1-local",
+      "source": "provenance/reconciliation/biological-population-mechanisms.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Use exact universally active vital-rate inequalities to construct the affine hull of the compatible polytope. Return minimum sufficient offered cohort readings, exact decoder or feasible rival rates; preserve original census/projection/competition operations. Six new test methods.",
+      "files": {
+        "SKILL.md": "cf7cf49ddf23b46813301af19b25cb770392e3139e6ed3b8ce625efbd859a480",
+        "agents/openai.yaml": "8422fdd671611c2b67ff6f714a43f8c49734a10049a5cf37602ce231990a5d0d",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/cohort-ambiguity.json": "687e4f9870099c9803063c5dafb8b34e88d917217a8285c2929ff574df5b4a81",
+        "examples/cohort-resolved.json": "3bda09de34b6c82c12c35f7b1802cdf42f573ea4dc81356afe9569125cad4020",
+        "examples/plant-competition.json": "a7025a315dc0eb63c708a9e24053561ca01c4e46f58859a34ddc60aa17363b2d",
+        "examples/seasonal.json": "02e86f7afd41da0a4ac13a475f6053e5cfa7eabd658c91e59140e25dd45ef361",
+        "references/biological-contracts.md": "7d571cccd604477fae65494a7354f9ddc4bcda37848f7cf9b21e55117eab07ca",
+        "references/constrained-menu.md": "b7ef7ec2e4ce9f5666caccee50e7f0138db8ebe395cfb07de60d527b18275a8a",
+        "scripts/constrained_menu.py": "5192325d1569afb5a5aa9c06d7c61c965b8ea3f41a1d882c830032d15288617f",
+        "scripts/demography.py": "a9547b02ba1c760c4a02aa1e3879c3179d434546a1fb09b888815fee39ceeb9f",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "tests/test_constrained_menu.py": "4f5894c78570efa7b2d7367ec59c3dd501181806582c07227d91026dea38932a",
+        "tests/test_demography.py": "97f1c8cec16b70ac1fba4469bb384f41300a679c12cd94530f76f337d1793599"
+      }
+    },
+    {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "97ee54434d5de9757b7d7fe7590b25872aa44c647b47a3049604611bd6a074b8",
@@ -1274,6 +1298,38 @@
       }
     },
     {
+      "name": "ecological-intervention-design",
+      "version": "1.3",
+      "source": "provenance/reconciliation/ecological-intervention-design.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Recover exact complete v1.3 reader/backup/historical tree over older v1.2 mounted source. Restore four monitoring alternatives resources and matching entrypoint without modifying any selected source byte. All 68 original methods and six CLI examples preserved; separate actual spatial receipt recomputation and protected direct visit witness.",
+      "files": {
+        "SKILL.md": "462d5f3bca4d7d89522129eef6270dc8dfd5bb796914e26718bfe853d956aed0",
+        "agents/openai.yaml": "117db6cc50ffe7ba2d55054272861956d2b0758fb8b7e8992e27b50c4d6e00c3",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/monitor-review.json": "f6d1ee24e33dc7291918675c1f6037f521e9fc2a7eb0432803456cbaca5151dd",
+        "examples/monitoring-alternatives.json": "8b612df799b6cf4ebe14e0616a90d980d0e865415edbcb72f334f49e8f8bbfac",
+        "examples/one-season-tradeoff.json": "8b1fc3d848e4b1069a9015ab48e9c3c48f350f2439536959aea410f2e07a6c67",
+        "examples/seasonal-storage.json": "e2dac8e139295af9eebad26477168a862562b956e2ae4413ac65343a03119d4f",
+        "examples/shared-prefix-loss.json": "4cc17cacb6620ab146f50d01dd1a93d0a57f5d7b87442c82dd463453c6f5e35f",
+        "examples/stepping-refuges.json": "51dccba162ba69d589de0f0152c394bd5e309f92f0dfcd9ec1f9e344e251fa31",
+        "references/monitor-review.md": "19ca4f296905adb54030fef3de3c606e6843a4d1ad594d1254de0dd1f2b043a2",
+        "references/monitoring-alternatives.md": "01b12f4c82b731ba2090a9ff8c2897becd5386de1af1b29ca88d1b6cb3a3307a",
+        "references/phased-habitat-contract.md": "ca753ecbafc1cf0ab89986c57212ec2d6b0d6b0dbbd608fe2f929369a6b2ed6a",
+        "references/seasonal-water-contract.md": "0345553d6799c7753db01cacbe7faa8820f12bc6b7b2cfac3ff845f3ff9081e6",
+        "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+        "scripts/monitor_review.py": "dd7f2bdccf6bf15847af20ea0dd5fe06bd8a9f1f2678afaa673d0601f201438a",
+        "scripts/monitoring_alternatives.py": "1d87a49b14f5057e3095eaffc505f322eec75269f0294c506710c64f07e71a63",
+        "scripts/phased_habitat.py": "6235f8966b0991a99f6b208cea7489b5efe2ebdea28981033362607135d73676",
+        "scripts/seasonal_water.py": "03e4226eed4f73b36115e5de695b6ac07d9820ea280db76a8e93f7ad71c54432",
+        "tests/test_monitor_review.py": "8c849687ee70616c066ba8bb15ccf2fb04b7dcd4474e1f77ed268435369560d1",
+        "tests/test_monitoring_alternatives.py": "649a48b7c54d1023e6beac263a8ad06b4a1fd7d75779a1a99b0cdffcc39595ba",
+        "tests/test_phased_habitat.py": "f52cb780b9831d839b360d1c06faa075ab59183861f764003ffca2541f586d88",
+        "tests/test_seasonal_water.py": "d890b7b89026b371d253960b2b5f25724214e13086d7724761e4eff723b2fe30"
+      }
+    },
+    {
       "files": {
         "SKILL.md": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
         "agents/openai.yaml": "d3db2c9a20940a934a67092fbe827b8e29c826e7da3a31c80ca290edc6541b85",
@@ -1796,6 +1852,39 @@
       "source": "provenance/reconciliation/geometric-topological-structure.json",
       "status": "ADMITTED",
       "version": "1.0"
+    },
+    {
+      "name": "geospatial-spatiotemporal-reasoning",
+      "version": "1.3-local",
+      "source": "provenance/reconciliation/geospatial-spatiotemporal-reasoning.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Select minimum sufficient fixed-pulse transport observation rows before declared availability cutoff. Preserve acquisition support, late readings, constructive rival histories and field receipt distinction. Five new test methods.",
+      "files": {
+        "SKILL.md": "23f4ef821d1af080b9d47603d817baf19f5d025f954b61455dc93cf563c65204",
+        "agents/openai.yaml": "189049d0583695877fee14c1573ca211abe9089ae1733cb236565247a74aba0f",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/compartment-ambiguity.json": "c26399549ecf20f6e6264436bf46ee745090115dd94228183d7f42d07986b8aa",
+        "examples/compartment-ledger.json": "4744ad31d63d21c9ab1634579569995a80b4bc62539ea2db37454c4b6749acd4",
+        "examples/compartment-resolved.json": "6d043204178ec1318f004cea1e49031c5fc4dd519c5ba0647ff2f761ed649468",
+        "examples/field-visits.json": "f47eb8ec46ecf57863be29e9fb8ec4400d8357a26a0a17781608c0489bfe9445",
+        "examples/lineage.json": "9342ca75c9e96109c93699e1443a79f46151228d85c2ab16aa98896362166ec8",
+        "examples/peak.json": "b592f1dfeb2957effd7494a273559c89d4935fed0a30d15631caca4450dd03b5",
+        "references/compartment-transport.md": "8c0ad8e0f333f08a381ecf65719e1dbc6d460676c5406e5c931fa5d1950e2730",
+        "references/field-visit-coverage.md": "32f4c7d4d7e4a07824c97ef12016b6b4eef11f51a6ba5a96c41fa5db70d5bb88",
+        "references/helper-contract.md": "3f184feaa484ab947f14611875b52b8f33530893ff69302032e68a63db71a4f1",
+        "references/support-and-transport.md": "e6677c41daa91f2d409292ee7e0db499ccadb2bdc1c38f28d8456e16a1048dcd",
+        "references/timed-response.md": "f44ddd93312dca50ce1c2a11bbaeff33c965088aa1a403baeff403346a3150f9",
+        "references/validation.md": "30573ed9fb780095ba9a30a83ddf0594eb88522cf4107c77891adc75f57bf6db",
+        "scripts/compartment_transport.py": "8287cebd474e832707c2f68f1d1fa110ec29d09722874b191cce2bc12f5b5c7c",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/field_coverage.py": "e70bc66934c31d3d8e0d3b36abaf880e2aa8b8d77b77a9780c57d6f3958654b9",
+        "scripts/spacetime.py": "d6abbab3c0b98b07451a44f3f8ca65d0a17491c9032aaffb4ed71c2ecf1f75f6",
+        "scripts/timed_response.py": "04c43dfd04b7b4a457cbd88f569f089c73650c6c709c92994521856e306a681e",
+        "tests/test_compartment_transport.py": "f86f4e7f33d51d8b0e7a7e2a452fcc75b066f03efb3d46e5672a8a25f1c5f5ed",
+        "tests/test_field_coverage.py": "ea05b85bbe9521215b23a023b802893a05294ed3f8b00656a423235f40f71bbf",
+        "tests/test_timed_response.py": "f9004c9f5a8b5a8fc81d836ca2d7e69a140f3ef6ba11da049d2e6b31d341e21c"
+      }
     },
     {
       "files": {
@@ -2722,6 +2811,51 @@
       "source": "provenance/reconciliation/procurement-and-offer-comparison.json",
       "status": "ADMITTED",
       "version": "1.1-local"
+    },
+    {
+      "name": "reaction-network-reasoning",
+      "version": "1.5-local",
+      "source": "provenance/reconciliation/reaction-network-reasoning.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Add exact finite-capacity flux target range with attained endpoint witnesses and boundary identification, preserve structural, tracer, finite-aperture and circulation operations. Seven new test methods including 96 independent two-flux interval cases.",
+      "files": {
+        "SKILL.md": "5730b12e46d8c4c888018673ff3e3d1f998388fe31e0b8608418134b4f958def",
+        "agents/openai.yaml": "7bae559ea37cac03a302430c8eab61aba0c7f38123f8e55887a694e27362b73b",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/cycle.json": "795832a64d8b7304c4a139ed557cb41e5167c91257ac260eced35a249a6dbf3d",
+        "examples/grouped-grid.json": "7589a9068d9ae745fca5964ea271dc73c61fc546ce1eecbb5742daa49cb2ae03",
+        "examples/grouped-minimum.json": "a6c6551fdffc723f7a9837714d76d0559a309c472ab1e9d45deb03ec7698bf0f",
+        "examples/menu.json": "a2fd44da0dbef72890ee9117acb79a0474af1cc8bf5e6f14707c456da264e0fc",
+        "examples/nonreversible-current.json": "de75cefbbfb5ad1075f390b25b76b47567ad1921087fdc7aa1a23ced1f596816",
+        "examples/nonreversible-cut.json": "c9392eddee9c9a05ea4a7592f71d96082b5489a9b4aafa05ff828e5476299d22",
+        "examples/partial-access-ceiling.json": "9c7158dabd9d374e291d72bdea6cb33d95e75b90e79763dff4a89ea14b81bdf6",
+        "examples/partial-remote.json": "c92b0674447e35a51b3f14e4515b099ad755577c4217530da456a88029099958",
+        "examples/spectral-points.json": "0c7cdef71b4e432e26ba65e1ad81142f2812be65ab93916d2d40ccb59b2f9a07",
+        "examples/spectral-windows.json": "dfaff5794c9cd8cad5ec06888e47ed32772ff5ab10cd0ebcaf65f215a2975716",
+        "examples/stoichiometry.json": "37efef8d2d0957322485578af3ad7e1a157463e34d88588b60475d939aacdcf7",
+        "examples/trajectory.json": "4bf252775db26e1866ecce8eb71e8439d238a86146ec2e01e7e2bee7318569c1",
+        "references/bounded-flux.md": "da144c27b1b607e48b3cb5a0407b681de3312930f8c35f6f43ef148fe12060a9",
+        "references/finite-aperture-exchange.md": "ddd71c4fea45e944b0c994de86a367dcc449621c799f782e60df24999718a09f",
+        "references/grouped-circulation-observability.md": "9bfe3c338c6ecbc8a1958ea40ffe0e2ed381bdb107283b7f3901932f90741e29",
+        "references/helper-contract.md": "036e83271bd1470d7c690e236cd25ad793e11e2c6f0c8f89980717120f0f15dd",
+        "references/nonreversible-flux-certificates.md": "f4985c98d07ba370c3fe5885f0f8f90dbb65618eb948b06cb61dbe17216496bf",
+        "references/partial-readout-circulation.md": "d6fa1542f83f92e08ce87c6db3f3611e0f9d6721327471d5907979d53ed58ea4",
+        "references/snapshot.md": "7b8ca5e4430d3caccd84b40639ab302a2465e5578bbf090fbf2cdb70cec61eeb",
+        "references/sources.md": "81c9a1b86729e69a0ae886847d9c0736e20cc0cedb6322cbb52d5930ea74823c",
+        "references/trajectory.md": "34f7d878a7f8e0943f0ee58ede265ef217996015a930f6dc1c1156510979f30c",
+        "scripts/bounded_flux.py": "aa722fa1f43cee658c02d490dc3b664148feb302e8fb45d04d2192a44af016ce",
+        "scripts/grouped_circulation.py": "568021fe037bf749a9dbe23b87cc4c7040444cc02c9bfaa3a8717e9b76ec016d",
+        "scripts/partial_circulation.py": "6f7aca8192b9dc55acb948e93247fd863eccb785c00f828b2478150ba9afabb2",
+        "scripts/reaction.py": "4a1700ff70b479e3f34b6634179dcb49b05aabb65980f544572a5d9a6bd55952",
+        "scripts/spectral_exchange.py": "e49ab47e1926fceb131990f02ffa2f6b34122cdf0963898fa59de94c78896312",
+        "scripts/test_bounded_flux.py": "5f2adfb64205ec35741207ee0f5b721348395d512a0182a1d6c9d3aa23582cdc",
+        "scripts/test_grouped_circulation.py": "b809aac4a5fe9d0ec55f4cb4d103b8871455f97926835643520ca5235435f4e3",
+        "scripts/test_partial_circulation.py": "41fe48d60ada52b5480a4b58f6929b1d0412ed43c5334ee70ba9bafe5c93848d",
+        "scripts/test_spectral_exchange.py": "9e2684005ca072f0fe2657318da26bb5ecf04b20421f499eb42f26c5ea7af2d6",
+        "scripts/test_uniformized_flux.py": "46abcf5d890995964284edaf6068c23b23bae5e91cce234dea57d4a4feff0972",
+        "scripts/uniformized_flux.py": "bf04fa623983616ee947f53ed09df5e4147ce524e3ed5b3c4ce35191dd17dfb6"
+      }
     },
     {
       "files": {

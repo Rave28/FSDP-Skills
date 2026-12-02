@@ -1,0 +1,185 @@
+{
+  "name": "geospatial-spatiotemporal-reasoning",
+  "stage": "W06I.3",
+  "version": "1.3-local",
+  "decision": "ENHANCE_MINIMUM_TIMELY_TRANSPORT_MEASUREMENT_MENU",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "25726accc0f26b85e8efca0dde74492fc0dd2dc1",
+  "base_tree": "c163f689e864869fe766ea0490de332ac2c78b5b",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "batch": "W06E2",
+    "pr": 86,
+    "pr_head": "09ba9351e1aeb566235426cd77d50c3b1c7ccd19",
+    "pr_ci": 46819701318,
+    "pr_ci_conclusion": "success",
+    "merge": "25726accc0f26b85e8efca0dde74492fc0dd2dc1",
+    "tree": "c163f689e864869fe766ea0490de332ac2c78b5b",
+    "main_ci": 46819869646,
+    "main_ci_conclusion": "success",
+    "successful_steps": 70
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "9d0899507558fd84e523bdd81e87516116c5be207ef59d890f98c9c289712c44",
+    "mounted_git_tree": "c608d0d69a42e9571caaf78caf6bf49c7afb0a29",
+    "mounted_file_count": 20,
+    "selected_baseline_tree": "c608d0d69a42e9571caaf78caf6bf49c7afb0a29",
+    "selected_baseline_file_count": 20,
+    "backup_to_mount_delta": {
+      "missing": [],
+      "added": [],
+      "changed": []
+    },
+    "current_reader_reconstructed_full_selected_baseline_tree_matches": true,
+    "baseline_selection": "EXACT_CURRENT_READER_MOUNT_BACKUP_AGREEMENT",
+    "seed_entry_sha256": "9d0899507558fd84e523bdd81e87516116c5be207ef59d890f98c9c289712c44",
+    "seed_status": "MATCHING_CURRENT_ENTRY_PIN",
+    "seed_container_verified": false,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [
+      {
+        "tree_sha256": "5a54f0ad1fc1b08a8f8825ddda64b1376a9da9702146c1c8bf5acebaa6570221",
+        "file_count": 9,
+        "exact_original_archives": [
+          {
+            "sha256": "49f61437d73e6c6b864bf6ea5ac81228edccc7496bd15d68d54311f9cb42824f",
+            "object": "objects/49/49f61437d73e6c6b864bf6ea5ac81228edccc7496bd15d68d54311f9cb42824f.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      },
+      {
+        "tree_sha256": "893095b08a60fa2d767956d368bf9aa9d06d43fb8ba87eb1bc81594b24dbb8d7",
+        "file_count": 16,
+        "exact_original_archives": [
+          {
+            "sha256": "ca77ff5219b88d194dbe0ecc4449fa65dd49266c87b4e9643ebee35f94043d16",
+            "object": "objects/ca/ca77ff5219b88d194dbe0ecc4449fa65dd49266c87b4e9643ebee35f94043d16.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      },
+      {
+        "tree_sha256": "8b660045d755b4368d8b1e9ec025a3c7c72ae403f2d2665a2d88f39c9b804479",
+        "file_count": 20,
+        "exact_original_archives": [
+          {
+            "sha256": "02dedbe96c406f6bac271bcf07818adcb3bd6b3aa3020db9c25dd62d033f298e",
+            "object": "objects/02/02dedbe96c406f6bac271bcf07818adcb3bd6b3aa3020db9c25dd62d033f298e.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          },
+          {
+            "sha256": "7f4d95a530b9d6d4a8c9eb8d78ac8506465cf3d2acb8f57d52fd299d7d33d265",
+            "object": "objects/7f/7f4d95a530b9d6d4a8c9eb8d78ac8506465cf3d2acb8f57d52fd299d7d33d265.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      }
+    ],
+    "source_binding_local_sha256": "abfd9f5b5d5ebdff84a7b7626a8375cb81cca2cfba68a4831dbc196ed374b350",
+    "selected_manifest_local_sha256": "b4ca6f81a7610615be265841569f5062d5ed1f4c372633dd77d9680c46dcd4db",
+    "exact_local_transfer_blob": "74ebbd1bd9670fbc849de3216214cf258d6a5459",
+    "repository_collision": "ABSENT_FROM_CURRENT_CATALOG_AND_SKILLS",
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "23f4ef821d1af080b9d47603d817baf19f5d025f954b61455dc93cf563c65204",
+    "agents/openai.yaml": "189049d0583695877fee14c1573ca211abe9089ae1733cb236565247a74aba0f",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/compartment-ambiguity.json": "c26399549ecf20f6e6264436bf46ee745090115dd94228183d7f42d07986b8aa",
+    "examples/compartment-ledger.json": "4744ad31d63d21c9ab1634579569995a80b4bc62539ea2db37454c4b6749acd4",
+    "examples/compartment-resolved.json": "6d043204178ec1318f004cea1e49031c5fc4dd519c5ba0647ff2f761ed649468",
+    "examples/field-visits.json": "f47eb8ec46ecf57863be29e9fb8ec4400d8357a26a0a17781608c0489bfe9445",
+    "examples/lineage.json": "9342ca75c9e96109c93699e1443a79f46151228d85c2ab16aa98896362166ec8",
+    "examples/peak.json": "b592f1dfeb2957effd7494a273559c89d4935fed0a30d15631caca4450dd03b5",
+    "references/compartment-transport.md": "8c0ad8e0f333f08a381ecf65719e1dbc6d460676c5406e5c931fa5d1950e2730",
+    "references/field-visit-coverage.md": "32f4c7d4d7e4a07824c97ef12016b6b4eef11f51a6ba5a96c41fa5db70d5bb88",
+    "references/helper-contract.md": "3f184feaa484ab947f14611875b52b8f33530893ff69302032e68a63db71a4f1",
+    "references/support-and-transport.md": "e6677c41daa91f2d409292ee7e0db499ccadb2bdc1c38f28d8456e16a1048dcd",
+    "references/timed-response.md": "f44ddd93312dca50ce1c2a11bbaeff33c965088aa1a403baeff403346a3150f9",
+    "references/validation.md": "30573ed9fb780095ba9a30a83ddf0594eb88522cf4107c77891adc75f57bf6db",
+    "scripts/compartment_transport.py": "8287cebd474e832707c2f68f1d1fa110ec29d09722874b191cce2bc12f5b5c7c",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/field_coverage.py": "e70bc66934c31d3d8e0d3b36abaf880e2aa8b8d77b77a9780c57d6f3958654b9",
+    "scripts/spacetime.py": "d6abbab3c0b98b07451a44f3f8ca65d0a17491c9032aaffb4ed71c2ecf1f75f6",
+    "scripts/timed_response.py": "04c43dfd04b7b4a457cbd88f569f089c73650c6c709c92994521856e306a681e",
+    "tests/test_compartment_transport.py": "f86f4e7f33d51d8b0e7a7e2a452fcc75b066f03efb3d46e5672a8a25f1c5f5ed",
+    "tests/test_field_coverage.py": "ea05b85bbe9521215b23a023b802893a05294ed3f8b00656a423235f40f71bbf",
+    "tests/test_timed_response.py": "f9004c9f5a8b5a8fc81d836ca2d7e69a140f3ef6ba11da049d2e6b31d341e21c"
+  },
+  "selected_git_tree": "f37a9b469766768b4ed0bdb67d44fd9cfa2eb4a7",
+  "package_sha256": "945cb7b9e39e1713d8c906a5f54fd325fcf30113fcc3c327211f1e5d4fe87adc",
+  "package_bytes": 33590,
+  "changed_paths_relative_to_selected_baseline": [
+    "SKILL.md"
+  ],
+  "added_paths_relative_to_selected_baseline": [
+    "references/timed-response.md",
+    "scripts/timed_response.py",
+    "tests/test_timed_response.py"
+  ],
+  "unchanged_selected_baseline_files": 19,
+  "removed_paths": [],
+  "functional_delta": "Select minimum sufficient fixed-pulse transport observation rows before declared availability cutoff. Preserve acquisition support, late readings, constructive rival histories and field receipt distinction. Five new test methods.",
+  "local_evidence": {
+    "original_test_methods": 33,
+    "selected_test_methods": 38,
+    "new_test_methods": 5,
+    "original_cli_examples": 6,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "new_operation_absence_red_tests": 5,
+    "independent_two_flux_interval_cases": 0,
+    "composition": {
+      "path": "tests/w06i/check_w06i_composition.py",
+      "blob": "1c7ba22ea71cda8e502a8cac77b339c405e20195",
+      "sha256": "db9e61e51147051e6c3007d610f89c04b0b41d284b1a889475e598d49139fabd",
+      "local_result_sha256": "78ffecb203844c1fc3b48faeb6c3d5ae42f49e8747be73896e206bb479e20202",
+      "status": "LOCAL_EXACT_SYNTHETIC_PASS",
+      "spatial_receipt_exact_recomputation": true,
+      "replacement": "measure-C",
+      "uncovered_direct_visit": "visit:visit-B",
+      "target_B_actual_guard": "NO_ADMITTED_EVIDENCE",
+      "authority": "NOT_GRANTED",
+      "population_menu_with_zero_fertility": [
+        "mixed-juvenile"
+      ],
+      "without_cap": "NO_SUFFICIENT_OFFERED_MENU",
+      "transport_cutoff_1_rival_targets": [
+        "1/2",
+        "3/2"
+      ],
+      "transport_cutoff_2_menu": [
+        "export0",
+        "export1"
+      ],
+      "transport_decoder": [
+        "-1/2",
+        "1"
+      ],
+      "nominal_target": "1",
+      "zero_net_gross_flux_range": [
+        "0",
+        "6"
+      ],
+      "forward_readout_gross_range": [
+        "4",
+        "4"
+      ],
+      "limits": "Original synthetic garden fixture and three distinct modeled channels; no transfer from extensive stock to point-level measurand, actual field observation, feasible physical preparation, ecological law or action authorization."
+    }
+  },
+  "validation": "Applicable original and selected local tests passed; all original CLI outputs byte-identical. Full package validator, archive CRC and member SHA-256 checks succeeded. Exact selected remote tree matches locally tested tree. PR/main admission CI pending.",
+  "limits": [
+    "Full local clone unavailable (DNS); exact remote PR and main CI pending. Separate owner suites and composition executed locally.",
+    "Conditional benign finite models and declared observation opportunities only. No ecological field evidence, physical preparation, kinetic law, actual intervention authorization, native installation or measured cognitive improvement.",
+    "Whole original seed container unverified. Reaction owner has no indexed historical tree or seed pin; complete current source verified. All protected/excluded work untouched."
+  ],
+  "rollback": "Scoped PR revert; retain all prior owner trees and historical evidence."
+}
