@@ -1,5 +1,11 @@
 # Changelog
 
+## W06F1.1 continuum owner admitted (2026-12-02)
+
+- Exact contact-field and complementary certificate extension; preserve continuous field/wave helpers and pinned source. 26 tests, 80 independent transfer cases, three byte-identical CLI outputs, complete verified package.
+- PR #89 CI 46872281907 successful; merge `a7fa33a3a00ec0f0fb83623e34b98e8f95550cfb`, tree `914424df2b6fd871783f0874de6d256097df0e45`, main CI 46872535941 successful. One owner admitted, 152 reconciled, 39 ordinary pending; W06F1 stays open at 1/5 and 33/48 effective batches closed. Receipt-only CI separate. No installation, physical validation or measured benefit.
+
+
 ## W06F1.1 candidate — continuum contact variational certificates (2026-12-02)
 
 - Reconcile exact continuum source (backup icon variant selected, historical ZIP and pinned entrypoint verified); add fixed linear contact field with broken traces and complementary gap, preserve original continuous and wave solvers. 26 local tests, 80 independent direct transfer cases and three byte-identical CLI outputs; selected package valid and remote tree exact.
