@@ -3,7 +3,7 @@
   "stage": "W06F1.1",
   "version": "1.1-local",
   "decision": "ENHANCE_EXACT_CONTACT_VARIATIONAL_CERTIFICATES",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "39bd6df0ff3958f3b656c24fdd0390ba0ed6e761",
   "base_tree": "5dead943474b24d6eaa1ebf8d765480928cfe7e2",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -118,11 +118,42 @@
       "result_sha256": "7e65f7e0a484636726a29209a096c166e87d55aabddd35bdb392147c7dd4f6f0"
     }
   },
-  "validation": "26 local test methods, three byte-identical original CLI results, 80 independent direct transfer cases, valid package/CRC/member hashes. Selected remote tree exactly matches tested local tree. Exact PR and main CI pending.",
+  "validation": "26 local test methods, three byte-identical original CLI results, 80 independent direct transfer cases, valid package/CRC/member hashes. Exact local/remote selected tree; exact PR and admission main CI successful. Receipt-only CI separate.",
   "limits": [
     "Local full repository access unavailable: DNS resolution of github.com failed; authorized GitHub connector and repository CI used instead.",
     "Linear scalar steady model only, no interfacial storage or nonlinear material, no hardware or field validation, native installation or measured cognitive benefit. Whole seed container unverified.",
     "Only W06F1.1 authorized by named next step; four sibling owners remain pending; all protected and excluded work preserved."
   ],
-  "rollback": "Scoped PR revert; retain earlier admitted owners."
+  "rollback": "Scoped PR revert; retain earlier admitted owners.",
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 89,
+    "pr_head": "9246f49ad209dd9c4008ea09285e01bedbd36194",
+    "pr_ci": 46872281907,
+    "pr_ci_conclusion": "success",
+    "pr_test_merge": "621a1be004b107780fd44098fba1ad129eef80fa",
+    "merge": "a7fa33a3a00ec0f0fb83623e34b98e8f95550cfb",
+    "reviewed_repository_tree": "914424df2b6fd871783f0874de6d256097df0e45",
+    "observed_main_tree": "914424df2b6fd871783f0874de6d256097df0e45",
+    "main_ci": 46872535941,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "successful_steps": 72,
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06I ecological biological and transport evidence regressions",
+      "W06F1.1 continuum contact and variational certificate regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      26
+    ],
+    "scope": "One exact continuum owner admitted; all 152 prior Skill trees and catalog entries preserved. PR logs confirm the 26-test suite and exact 3/20 contact certificate. Admission main CI successful. No actual material, hardware or field validation, native installation or measured cognitive benefit."
+  }
 }

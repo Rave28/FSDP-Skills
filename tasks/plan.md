@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F1.1 continuum owner reconciled; W06F1 remains open
+
+Continuum v1.1-local admitted after exact source reconciliation (ten mounted/backup files, icon-only variant, one nine-file historical tree and original archive). 14-member package exact; 26 local methods (16 original, ten new), 80 independent direct-transfer cases, three original CLI results byte-identical. Fixed linear contact law and exact complementary gap separate bulk, interface and Robin residuals. Exact PR #89 CI 46872281907 successful; admission merge `a7fa33a3a00ec0f0fb83623e34b98e8f95550cfb`, tree `914424df2b6fd871783f0874de6d256097df0e45`, main CI 46872535941 successful (72 steps). Receipt-only final CI separate. 152 reconciled, 39 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; 33/48 effective batches closed. W06F1 1/5 completed; four siblings unchanged. No installation, actual hardware validation or measured model benefit. Protected/excluded scope preserved.
+
+## Next exact run card — W06F1.2 electrical network and circuit design
+
+`W06F1_02_ELECTRICAL_NETWORK_CIRCUIT_DESIGN_CUMULATIVE_RECONCILIATION`
+
+On owner authorization, reconcile exact electrical source and historical tree, preserve the declared network laws and valid original operations, construct and verify a substantive passive circuit or port certificate with adverse cases. Do not close W06F1 until all five owners are admitted. No other owner development in W06F1.1.
+
+
 ## Current checkpoint — W06F1.1 locally verified; remote admission pending
 
 W06I final PR #88 merged at `39bd6df0ff3958f3b656c24fdd0390ba0ed6e761`; final main CI 46870191611 successful. W06F1.1 continuum v1.1-local: exact fixed linear contact field, physical trace recovery and complementary bulk/contact/Robin variational gap. Source identity: ten mounted and backup files, icon-only difference, one nine-file historical tree and exact original ZIP, pinned current entrypoint. 14 selected files (nine unchanged, one revised, four added), validated package, 26 test methods including ten new, 80 independent transfer cases, three byte-identical original CLI outputs; exact remote tree matches. 151 reconciled,39 pending,one in progress,16 special,48 excluded; 33/48 batches remain closed. Four W06F1 siblings remain pending. No hardware validation, native installation or measured model benefit.

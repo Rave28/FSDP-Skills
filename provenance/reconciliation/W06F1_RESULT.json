@@ -1,12 +1,12 @@
 {
   "batch": "W06F1",
-  "state": "W06F1_01_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "W06F1_01_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_OPEN",
   "batch_closed": false,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 5,
   "active_members": 5,
   "excluded_members": 0,
-  "active_completed": 0,
+  "active_completed": 1,
   "base_before_admission": "39bd6df0ff3958f3b656c24fdd0390ba0ed6e761",
   "predecessor_receipt": {
     "batch": "W06I",
@@ -26,7 +26,7 @@
       "version": "1.1-local",
       "decision": "ENHANCE_EXACT_CONTACT_VARIATIONAL_CERTIFICATES",
       "tree": "ebad7a3a5ed3936a35d0a01a970ee5aa3367759b",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/continuum-field-variational-mechanics.json"
     },
     {
@@ -101,9 +101,55 @@
     "active_batches": 48,
     "active_batches_closed": 33
   },
-  "next": "W06F1_01_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION",
+  "next": "W06F1_02_ELECTRICAL_NETWORK_CIRCUIT_DESIGN_CUMULATIVE_RECONCILIATION",
   "limits": [
     "One-owner slice; no later W06F1 owner execution, no batch closure claim.",
     "No actual hardware validation, installation, measured model uplift or protected/excluded work."
-  ]
+  ],
+  "prior_partial_state": "W06F1_01_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_admissions": [
+    {
+      "pr": 89,
+      "pr_head": "9246f49ad209dd9c4008ea09285e01bedbd36194",
+      "pr_ci": 46872281907,
+      "pr_ci_conclusion": "success",
+      "pr_test_merge": "621a1be004b107780fd44098fba1ad129eef80fa",
+      "merge": "a7fa33a3a00ec0f0fb83623e34b98e8f95550cfb",
+      "reviewed_repository_tree": "914424df2b6fd871783f0874de6d256097df0e45",
+      "observed_main_tree": "914424df2b6fd871783f0874de6d256097df0e45",
+      "main_ci": 46872535941,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "successful_steps": 72,
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06I ecological biological and transport evidence regressions",
+        "W06F1.1 continuum contact and variational certificate regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success",
+        "success"
+      ],
+      "observed_pr_test_methods": [
+        26
+      ],
+      "scope": "One exact continuum owner admitted; all 152 prior Skill trees and catalog entries preserved. PR logs confirm the 26-test suite and exact 3/20 contact certificate. Admission main CI successful. No actual material, hardware or field validation, native installation or measured cognitive benefit."
+    }
+  ],
+  "workfront_after_owner_admission": {
+    "active_reconciled": 152,
+    "ordinary_pending": 39,
+    "in_progress": 0,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  },
+  "acceptance": {
+    "source_identity": "Ten mounted and backup files, icon-only variation; pinned backup selected, mounted icon identity recorded. One nine-file historical tree and exact original archive verified. 14 selected files, nine unchanged, one revised, four added, none removed; package verified. Whole seed unverified.",
+    "functional": "26 local methods including 16 original and ten new, 80 independent direct transfer cases, three original CLI outputs byte-identical. Exact two-cell contact gap 3/20 and bulk/contact terms 9/100 and 3/50; pure natural compatibility and boundary residual checks.",
+    "remote": "Exact W06F1.1 admission PR and main CI successful; receipt-only verification separate. Four other W06F1 owners remain pending, so batch remains open."
+  }
 }
