@@ -1,0 +1,89 @@
+{
+  "characters": [
+    "Mina",
+    "Courier"
+  ],
+  "facts": [
+    {
+      "id": "letter_refuses",
+      "available": "seal"
+    },
+    {
+      "id": "letter_delivered",
+      "available": "delivery"
+    }
+  ],
+  "initial_knowledge": {},
+  "initial_reader": [],
+  "events": [
+    {
+      "id": "seal",
+      "require": {},
+      "learn": {}
+    },
+    {
+      "id": "delivery",
+      "require": {},
+      "learn": {
+        "Mina": [
+          "letter_delivered"
+        ],
+        "Courier": [
+          "letter_delivered"
+        ]
+      }
+    },
+    {
+      "id": "opening",
+      "require": {
+        "Mina": [
+          "letter_delivered"
+        ]
+      },
+      "learn": {
+        "Mina": [
+          "letter_refuses"
+        ]
+      }
+    }
+  ],
+  "discourse": [
+    {
+      "id": "opening_scene",
+      "event": "opening",
+      "phase": "after",
+      "viewpoint": "Mina",
+      "viewpoint_requires": [
+        "letter_refuses"
+      ],
+      "reader_requires": [
+        "letter_refuses"
+      ],
+      "reveal": []
+    },
+    {
+      "id": "prologue",
+      "event": "seal",
+      "phase": "after",
+      "viewpoint": null,
+      "viewpoint_requires": [],
+      "reader_requires": [],
+      "reveal": [
+        "letter_refuses"
+      ]
+    },
+    {
+      "id": "earlier_delivery",
+      "event": "delivery",
+      "phase": "after",
+      "viewpoint": "Mina",
+      "viewpoint_requires": [
+        "letter_delivered"
+      ],
+      "reader_requires": [],
+      "reveal": [
+        "letter_delivered"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "literary-narrative-aesthetic-reasoning",
+  "stage": "W05D2.1",
+  "version": "1.0",
+  "decision": "KEEP_EXACT",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "2a56c8783e401b27fa74827f17036ebdf8354ade",
+  "base_tree": "9ceaa507fcbcb1c53d7b2d3b4367ba9a45224c74",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_attachment": "INSTALLED_SKILLS_BACKUP_2026-12-01.zip",
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/literary-narrative-aesthetic-reasoning/SKILL.md",
+    "backup_entry_sha256": "5f22504e1f929ed7f7a69892399695e300382aa54674cbe892babc266df56fbf",
+    "backup_complete_owner_map_matches": true,
+    "seed_entry_sha256": "5f22504e1f929ed7f7a69892399695e300382aa54674cbe892babc266df56fbf",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "3a049d0db7e9cae255ea99537040b40585c566ce43be14c191f2f08803f2fca0",
+    "reader_body_matches_mount": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 10,
+    "exact_original_package_sha256": "69b16fa584e00f8f8df7524aa75d6416454e166d2b06d9926df10ad9dcf21f6a",
+    "historical_locator": "New folder (3).zip!/skill (320).zip!/literary-narrative-aesthetic-reasoning/",
+    "historical_tree_sha256": "6d2081e48d224f3cb76f2b82ec0e505b42fc52348542dce6e22e737beda15c7d",
+    "historical_changed": [
+      "agents/openai.yaml"
+    ],
+    "historical_extra": [
+      "assets/icon.svg"
+    ],
+    "historical_missing": [],
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "5f22504e1f929ed7f7a69892399695e300382aa54674cbe892babc266df56fbf",
+    "agents/openai.yaml": "421dab34e851844c54124e52de691368fd01f3d3acf6697bf74e900a52d640e0",
+    "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+    "examples/knowledge-leak.json": "4b6d2b10154238b0d9baaf10637a8ed44f1f0ad03dcd38afeae90f1093870645",
+    "examples/reader-leak.json": "1edf5b2035dca0b26d6970f68a5f254dc97b3dc612823d8802227d53a6d09c67",
+    "examples/reordered-scene.json": "c406ca3f258ef302483ed4b1ef6062bb939026f9c2a16f498bfd313fbe38e723",
+    "references/continuity-contract.md": "0bb015f8322b2077187a4974c899534f9302ed5afc716d2a0ae5d61114612f69",
+    "references/craft-operations.md": "a871597f175b842de3caa736362762e61f647ac9cde3e862f7d82fdfd628a4d7",
+    "references/worked-cases.md": "5e8a4fbc8b5971a4dc609ad7a18e81d651ff0454b07ccbecd27a96fd37b2b0ce",
+    "scripts/story_continuity.py": "4f9a0d09db6a9b59b83470f3fb29b9783c992d9a578ee7c0822d2b7d75af525e",
+    "tests/test_continuity.py": "107426c42783ad1bbfcfcde7e74dc19550db7096f6f552b5077e7791414a5a2d"
+  },
+  "selected_git_tree": "e0bbff7c9793ebb8bfa668b2a13762b45dffbff1",
+  "package_sha256": "7bdae7a5959405f441ddb16a65049b110853a4f5f4ba9e8c0a0f85d601ef057a",
+  "changed_paths_relative_to_mount": [],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 11,
+  "functional_delta": "Keep exact 11-file v1.0 mounted and original backup closure. All historical functional resources unchanged; only historical interface metadata superseded and icon added in the observed mount. Fresh paired-history and disclosure-order checks require no Skill changes.",
+  "local_test_methods": 13,
+  "shared_test_methods": 4,
+  "shared_suite_ref": "tests/w05d2/test_literary_disclosure.py",
+  "shared_suite_sha256": "e6394ddcf1f989ae512cc155075a6f33c75e717b724c7b31af7ff4d3cf76b6b7",
+  "validation": "17 local methods passed, three CLI examples matched expected statuses, Skill creator validation and ZIP CRC/member hashes passed, exact remote owner blob/tree identities matched, all 121 prior repository owner trees unchanged in constructed admission tree.",
+  "limits": [
+    "Finite manually declared monotone true-fact model only; no prose parsing, false belief, actual reader response, author intention or aesthetic score.",
+    "No Skill enhancement needed; repository admission and additional regression only. No native installation, protected replay, excluded-owner work, publication, or model-benefit claim.",
+    "Local GitHub DNS unavailable; complete repository-wide checks pending actual GitHub CI."
+  ],
+  "rollback": "Scoped PR revert of admission and later receipt; retain historical evidence."
+}
