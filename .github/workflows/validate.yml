@@ -324,3 +324,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/collective-constraint-feasibility/tests -v
           python3 -B skills/collective-constraint-feasibility/scripts/joint_resources.py skills/collective-constraint-feasibility/examples/joint-resources.json
+      - name: W06G1.2 moment-conditioned coupling and preserved transport certificates
+        run: |
+          python3 -B -m unittest discover -s skills/optimal-transport-and-matching/tests -v
+          python3 -B skills/optimal-transport-and-matching/scripts/conditioned_transport.py skills/optimal-transport-and-matching/examples/moment-conditioned.json

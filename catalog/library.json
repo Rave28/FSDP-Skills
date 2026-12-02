@@ -2865,6 +2865,30 @@
     },
     {
       "files": {
+        "SKILL.md": "769b45bc73e31460b3440d65ff8148849002794f8040c595708ffb80f7308fe0",
+        "agents/openai.yaml": "53267707d4d9286737a4629bb64f37a09965aebde2ee7ce553f99d69f846efe3",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/assignment.json": "c0c26fa125fc21a75d054703d074f76722afd23e1d473a76104d680b7769b046",
+        "examples/coupling-range.json": "f1cb29a56add99c546bf1b7fe3d22d59c7d277ecd193ca8782be58ea90c9dbcb",
+        "examples/moment-conditioned.json": "b2d0ee28400a132f234b9bfa6c6ad3a24d81db8fee05dfeb1c42b5e601badb03",
+        "examples/restricted.json": "ffe7092c449a8890fce93c529ba549c17722a7f7ec52a611863a5f76b74f77f4",
+        "references/conditioned-transport-contract.md": "8b11e04d7f955d59fdfe9a4d732da4b2b59106fdd5750d32959809d4b29d45f1",
+        "references/contract.md": "2ade109f8d41d27c2ff422b68c81a559eb1265beb91f1f8b9ded3b6321fc6107",
+        "scripts/conditioned_transport.py": "b72303930ee011570a70010b92e0cd00efdd1f0cc5778ccbc0ac9857fac43e28",
+        "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+        "scripts/transport.py": "e210fcf1fe1f7dbf54839a415e0f13d1305c5951a57d25abcd53db40e2215082",
+        "tests/test_conditioned_transport.py": "f9f608754d3fb308261f26eaf6b34e8b25972198ee5a7618e2ebc119db36869f",
+        "tests/test_transport.py": "a2f1b18d21c2c28501f9efb9d569b0f45ffba85a35ab9d3499a69e8944769f7e"
+      },
+      "last_change_note": "Preserve rational min-cost transport, Hall cuts and primal-dual scalar ranges; add exact sharp target range conditioned on a shared linear moment band, with attaining plans and distinct inconsistent evidence and search limit.",
+      "name": "optimal-transport-and-matching",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/optimal-transport-and-matching.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "6e376e548511fd23fd628efdd653bd9ae8ef21b2bfd736b3497314ee61855933",
         "agents/openai.yaml": "27cced27e03507ebd96d270bb1379cf7fba62961b89b221ba24b07d15d3d1250",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",

@@ -1,0 +1,12 @@
+interface:
+  display_name: Optimal Transport & Matching
+  short_description: Construct exact couplings, transport duals and mass cuts.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
