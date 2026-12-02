@@ -1,12 +1,12 @@
 {
   "batch": "W06I",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
-  "batch_closed": false,
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "batch_closed": true,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 4,
   "active_members": 4,
   "excluded_members": 0,
-  "active_completed": 0,
+  "active_completed": 4,
   "base_before_admission": "25726accc0f26b85e8efca0dde74492fc0dd2dc1",
   "predecessor_receipt": {
     "batch": "W06E2",
@@ -26,7 +26,7 @@
       "version": "1.3",
       "decision": "RECOVER_COMPLETE_CURRENT_READER_BACKUP_TREE",
       "tree": "6a46e630ac65a23d6dd6d482c943057646c7598a",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/ecological-intervention-design.json"
     },
     {
@@ -34,7 +34,7 @@
       "version": "1.1-local",
       "decision": "ENHANCE_BOUNDARY_AWARE_MINIMUM_CENSUS_MENU",
       "tree": "185b6fb87805e6cc8f9bdc7816aee0891ddefe32",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/biological-population-mechanisms.json"
     },
     {
@@ -42,7 +42,7 @@
       "version": "1.3-local",
       "decision": "ENHANCE_MINIMUM_TIMELY_TRANSPORT_MEASUREMENT_MENU",
       "tree": "f37a9b469766768b4ed0bdb67d44fd9cfa2eb4a7",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/geospatial-spatiotemporal-reasoning.json"
     },
     {
@@ -50,7 +50,7 @@
       "version": "1.5-local",
       "decision": "ENHANCE_SHARP_BOUNDED_FLUX_TARGET_RANGE",
       "tree": "6ca4e740cb7931c4d68499dac4483a9d307df8b7",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/reaction-network-reasoning.json"
     }
   ],
@@ -129,11 +129,67 @@
     "original_batches": 57,
     "active_names": 207,
     "active_batches": 48,
-    "active_batches_closed": 32
+    "active_batches_closed": 33
   },
-  "next": "W06I_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_BATCH_ADMISSION",
+  "next": "W06F1_01_CONTINUUM_FIELD_VARIATIONAL_MECHANICS_CUMULATIVE_RECONCILIATION",
   "limits": [
     "Exact synthetic benign models; preserve direct visit obligation and separate proposed observation from actual evidence. No field validation, native installation or model uplift. No W06F1 development or protected/excluded work.",
-    "All original selected baseline tests and CLI examples preserved. Full local repository suite unavailable; exact PR/main CI and receipt required."
-  ]
+    "All original selected baseline tests and CLI examples preserved. Full local repository suite unavailable; exact PR and admission main CI observed successful; final receipt-only CI separate."
+  ],
+  "prior_partial_state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_admissions": [
+    {
+      "pr": 87,
+      "pr_head": "bb9dd4803cec583b24a0d84ad6b0b9ffaf689bb5",
+      "pr_ci": 46869291314,
+      "pr_ci_conclusion": "success",
+      "pr_test_merge": "b40f59065d4959c1d52bdeb4e5efa467ebaf36a3",
+      "merge": "bce479b09e279eb6ad4a9097edde71ad30077cbb",
+      "reviewed_repository_tree": "7189b93fa46e54f68cae9fa6dc44fc9e19e0d271",
+      "observed_main_tree": "7189b93fa46e54f68cae9fa6dc44fc9e19e0d271",
+      "main_ci": 46869507769,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06D2.1 astronomical exposure and model-boundary regressions",
+        "W06D2.2 optical ray-transfer and aperture support regressions",
+        "W06D2.3 multimodal reconstruction and joint reading regressions",
+        "W06E1 dynamical systems and control regressions",
+        "W06E2 reduced coupled and asymptotic model regressions",
+        "W06I ecological biological and transport evidence regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success"
+      ],
+      "observed_pr_test_methods": [
+        68,
+        20,
+        38,
+        69
+      ],
+      "scope": "All four exact selected W06I owner trees admitted; all 148 prior Skill trees and catalog entries preserved. PR logs confirm 195 owner tests and exact synthetic spatial receipt and evidence architecture checks. Main CI successful. No actual field observation, physical preparation, ecological intervention, native installation or measured model benefit."
+    }
+  ],
+  "workfront_after_closure": {
+    "active_reconciled": 151,
+    "ordinary_pending": 40,
+    "in_progress": 0,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  },
+  "acceptance": {
+    "source_identity": "81 mounted files, 85 selected complete current baseline files, eight complete historical maps (110 occurrences), eleven exact original archives. Ecology v1.3 current reader/backup/historical tree exactly recovered over older v1.2 mount, four restored resources and matching entrypoint. Three current seed entry pins; reaction has no indexed historical map or seed pin, exact current reader/mount/backup source verified; whole seed unverified. 94 selected files, 82 unchanged relative to selected baseline, three revised, nine added, none removed; four validated packages.",
+    "functional": "195 local owner methods including 177 original and 18 new, 28 original CLI results byte-identical, 96 independent two-flux analytic interval cases. Fresh spatial receipt recomputation equals preserved fixture; replacement precision offer does not fulfill direct visit. Boundary-aware minimum census menu, timely transport design with nonnegative rivals, sharp finite-capacity flux ranges verified; separate extensive stock from point measurand. Conditional models only.",
+    "remote": "Exact W06I admission PR/main CI observed successful including all four owner test suites and composition. W06E2 final receipt CI verified. Receipt-only final CI separate."
+  }
 }
