@@ -3,7 +3,7 @@
   "stage": "W06F2.2",
   "version": "1.4-local",
   "decision": "ENHANCE_EXACT_MULTI_SCENARIO_INTACT_THERMAL_ORDER",
-  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "01309a8b187a9620e8d93370af6909d6824116a3",
   "base_tree": "ba23b1368dfc2173f935411fff4ef7da03564fff",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -107,7 +107,7 @@
       "scripts/joint_thermal_order.py",
       "tests/test_joint_thermal_order.py"
     ],
-    "historical_full_cli_replay": "TIMEOUT_INCOMPLETE_NO_EQUIVALENCE_CLAIM",
+    "historical_full_cli_replay": "RECOVERED_BOUNDED_REPLAY_ALL_DECLARED_COMPARISONS_MATCH",
     "baseline_tests": "PASS",
     "new_tests": "PASS_AFTER_RED",
     "combined_tests": "PASS",
@@ -130,13 +130,461 @@
         48
       ],
       "incompatible_lower_bound_margin": "-1/25"
+    },
+    "historical_full_cli_replay_initial": "TIMEOUT_INCOMPLETE_NO_EQUIVALENCE_CLAIM",
+    "recovered_cli_replay": {
+      "status": "PASS_RECORDED_COMPARISONS_VERIFIED",
+      "method": "Prior execution recovered by bounding numerical threading. This receipt session reopened exact source records, checked original byte hashes locally and validated comparisons; did not rerun CLI experiments.",
+      "owner_tree": "3ea5287d246db0f3eff07bd7a4ac87123021e99b",
+      "comparison_fields": [
+        "exit_code",
+        "stdout_sha256",
+        "stderr_sha256"
+      ],
+      "historical": {
+        "source_file": "historical-cli-replay.json",
+        "sha256": "58c3dd331fd69c8c7a019fea41b9a8bec944e63b6350e2dfc4d38bab154dd314",
+        "bytes": 9811,
+        "count": 19,
+        "matched": 19,
+        "counts_by_indexed_tree": {
+          "b7f87633b64c98cab9648d90c8aa6221703d747a5d26fe835ebec06d516d1bca": 6,
+          "c6408b0ea650658f6bd03eae27fd373da32e3dc6e3fa5537d701eea4a69a05e1": 4,
+          "c8c8ef3db6028119dfcbd57c154031b53440ab3759471129f2b9e875725053fb": 9
+        },
+        "records": [
+          {
+            "history": "b7f87633b64c98cab9648d90c8aa6221703d747a5d26fe835ebec06d516d1bca",
+            "example": "fault_tolerant_paths",
+            "observed": [
+              0,
+              "526de2aebf11ae1cf3f9ec3e146f6d7d2cd0d7577ea67a1b33fafbc697ad9b12",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "526de2aebf11ae1cf3f9ec3e146f6d7d2cd0d7577ea67a1b33fafbc697ad9b12",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "b7f87633b64c98cab9648d90c8aa6221703d747a5d26fe835ebec06d516d1bca",
+            "example": "reciprocal_obstruction",
+            "observed": [
+              0,
+              "ea628a775fbd17e299d6a9e34e29f50cd3a640514eb19d7dfb48266e2f7b6233",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "ea628a775fbd17e299d6a9e34e29f50cd3a640514eb19d7dfb48266e2f7b6233",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "b7f87633b64c98cab9648d90c8aa6221703d747a5d26fe835ebec06d516d1bca",
+            "example": "robust_laminate",
+            "observed": [
+              0,
+              "06c9610198a39b3d94e31c74abb5434b9dad790e9a95f5e4b60699348de7fbbe",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "06c9610198a39b3d94e31c74abb5434b9dad790e9a95f5e4b60699348de7fbbe",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "b7f87633b64c98cab9648d90c8aa6221703d747a5d26fe835ebec06d516d1bca",
+            "example": "discrete_thermal_network",
+            "observed": [
+              0,
+              "c16164204409279f8077e47e294fcc540ba145bfa2fdf123b00895b919c7d536",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "c16164204409279f8077e47e294fcc540ba145bfa2fdf123b00895b919c7d536",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "b7f87633b64c98cab9648d90c8aa6221703d747a5d26fe835ebec06d516d1bca",
+            "example": "robust_silent_tie",
+            "observed": [
+              0,
+              "047351b2b3df72251576301a0835cb537e8da231e05fe1583c6386178d6ed5ac",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "047351b2b3df72251576301a0835cb537e8da231e05fe1583c6386178d6ed5ac",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "b7f87633b64c98cab9648d90c8aa6221703d747a5d26fe835ebec06d516d1bca",
+            "example": "thermal_order_inventory",
+            "observed": [
+              0,
+              "3f6c8202b4ddd5b9f981bca3cda2c44c04127f76befde71eb0d910c97048a3cc",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "3f6c8202b4ddd5b9f981bca3cda2c44c04127f76befde71eb0d910c97048a3cc",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c6408b0ea650658f6bd03eae27fd373da32e3dc6e3fa5537d701eea4a69a05e1",
+            "example": "fault_tolerant_paths",
+            "observed": [
+              0,
+              "526de2aebf11ae1cf3f9ec3e146f6d7d2cd0d7577ea67a1b33fafbc697ad9b12",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "526de2aebf11ae1cf3f9ec3e146f6d7d2cd0d7577ea67a1b33fafbc697ad9b12",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c6408b0ea650658f6bd03eae27fd373da32e3dc6e3fa5537d701eea4a69a05e1",
+            "example": "reciprocal_obstruction",
+            "observed": [
+              0,
+              "ea628a775fbd17e299d6a9e34e29f50cd3a640514eb19d7dfb48266e2f7b6233",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "ea628a775fbd17e299d6a9e34e29f50cd3a640514eb19d7dfb48266e2f7b6233",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c6408b0ea650658f6bd03eae27fd373da32e3dc6e3fa5537d701eea4a69a05e1",
+            "example": "robust_laminate",
+            "observed": [
+              0,
+              "06c9610198a39b3d94e31c74abb5434b9dad790e9a95f5e4b60699348de7fbbe",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "06c9610198a39b3d94e31c74abb5434b9dad790e9a95f5e4b60699348de7fbbe",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c6408b0ea650658f6bd03eae27fd373da32e3dc6e3fa5537d701eea4a69a05e1",
+            "example": "discrete_thermal_network",
+            "observed": [
+              0,
+              "c16164204409279f8077e47e294fcc540ba145bfa2fdf123b00895b919c7d536",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "c16164204409279f8077e47e294fcc540ba145bfa2fdf123b00895b919c7d536",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c8c8ef3db6028119dfcbd57c154031b53440ab3759471129f2b9e875725053fb",
+            "example": "fault_tolerant_paths",
+            "observed": [
+              0,
+              "526de2aebf11ae1cf3f9ec3e146f6d7d2cd0d7577ea67a1b33fafbc697ad9b12",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "526de2aebf11ae1cf3f9ec3e146f6d7d2cd0d7577ea67a1b33fafbc697ad9b12",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c8c8ef3db6028119dfcbd57c154031b53440ab3759471129f2b9e875725053fb",
+            "example": "reciprocal_obstruction",
+            "observed": [
+              0,
+              "ea628a775fbd17e299d6a9e34e29f50cd3a640514eb19d7dfb48266e2f7b6233",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "ea628a775fbd17e299d6a9e34e29f50cd3a640514eb19d7dfb48266e2f7b6233",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c8c8ef3db6028119dfcbd57c154031b53440ab3759471129f2b9e875725053fb",
+            "example": "robust_laminate",
+            "observed": [
+              0,
+              "06c9610198a39b3d94e31c74abb5434b9dad790e9a95f5e4b60699348de7fbbe",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "06c9610198a39b3d94e31c74abb5434b9dad790e9a95f5e4b60699348de7fbbe",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c8c8ef3db6028119dfcbd57c154031b53440ab3759471129f2b9e875725053fb",
+            "example": "discrete_thermal_network",
+            "observed": [
+              0,
+              "c16164204409279f8077e47e294fcc540ba145bfa2fdf123b00895b919c7d536",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "c16164204409279f8077e47e294fcc540ba145bfa2fdf123b00895b919c7d536",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c8c8ef3db6028119dfcbd57c154031b53440ab3759471129f2b9e875725053fb",
+            "example": "robust_silent_tie",
+            "observed": [
+              0,
+              "047351b2b3df72251576301a0835cb537e8da231e05fe1583c6386178d6ed5ac",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "047351b2b3df72251576301a0835cb537e8da231e05fe1583c6386178d6ed5ac",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c8c8ef3db6028119dfcbd57c154031b53440ab3759471129f2b9e875725053fb",
+            "example": "thermal_order_inventory",
+            "observed": [
+              0,
+              "3f6c8202b4ddd5b9f981bca3cda2c44c04127f76befde71eb0d910c97048a3cc",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "3f6c8202b4ddd5b9f981bca3cda2c44c04127f76befde71eb0d910c97048a3cc",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c8c8ef3db6028119dfcbd57c154031b53440ab3759471129f2b9e875725053fb",
+            "example": "protocol_one_edge",
+            "observed": [
+              0,
+              "dbeb41f40f626e603bf6d7a184203a0b6cdce54e3518af831c0b6a5e183f18eb",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "dbeb41f40f626e603bf6d7a184203a0b6cdce54e3518af831c0b6a5e183f18eb",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c8c8ef3db6028119dfcbd57c154031b53440ab3759471129f2b9e875725053fb",
+            "example": "protocol_spectral_design",
+            "observed": [
+              0,
+              "42341dd0908d69a04fb15f2ba7852ed08b6dae56d824de14cfd4ef339c62639a",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "42341dd0908d69a04fb15f2ba7852ed08b6dae56d824de14cfd4ef339c62639a",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "history": "c8c8ef3db6028119dfcbd57c154031b53440ab3759471129f2b9e875725053fb",
+            "example": "protocol_fixed_total",
+            "observed": [
+              0,
+              "ac61cb7f4f495a1a9c4364329a94d971e127bc2c7112bba423cb04c0188e1ce6",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "ac61cb7f4f495a1a9c4364329a94d971e127bc2c7112bba423cb04c0188e1ce6",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          }
+        ]
+      },
+      "baseline": {
+        "source_file": "bounded-cli-replay.json",
+        "sha256": "b3d97ecb64f6d16c7e4f9006cce9b266cd11df9f8e7a23f8b5d02a0a3e3de8b1",
+        "bytes": 3902,
+        "count": 9,
+        "matched": 9,
+        "records": [
+          {
+            "example": "fault_tolerant_paths",
+            "baseline": [
+              0,
+              "526de2aebf11ae1cf3f9ec3e146f6d7d2cd0d7577ea67a1b33fafbc697ad9b12",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "526de2aebf11ae1cf3f9ec3e146f6d7d2cd0d7577ea67a1b33fafbc697ad9b12",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "example": "reciprocal_obstruction",
+            "baseline": [
+              0,
+              "ea628a775fbd17e299d6a9e34e29f50cd3a640514eb19d7dfb48266e2f7b6233",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "ea628a775fbd17e299d6a9e34e29f50cd3a640514eb19d7dfb48266e2f7b6233",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "example": "robust_laminate",
+            "baseline": [
+              0,
+              "06c9610198a39b3d94e31c74abb5434b9dad790e9a95f5e4b60699348de7fbbe",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "06c9610198a39b3d94e31c74abb5434b9dad790e9a95f5e4b60699348de7fbbe",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "example": "discrete_thermal_network",
+            "baseline": [
+              0,
+              "c16164204409279f8077e47e294fcc540ba145bfa2fdf123b00895b919c7d536",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "c16164204409279f8077e47e294fcc540ba145bfa2fdf123b00895b919c7d536",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "example": "robust_silent_tie",
+            "baseline": [
+              0,
+              "047351b2b3df72251576301a0835cb537e8da231e05fe1583c6386178d6ed5ac",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "047351b2b3df72251576301a0835cb537e8da231e05fe1583c6386178d6ed5ac",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "example": "thermal_order_inventory",
+            "baseline": [
+              0,
+              "3f6c8202b4ddd5b9f981bca3cda2c44c04127f76befde71eb0d910c97048a3cc",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "3f6c8202b4ddd5b9f981bca3cda2c44c04127f76befde71eb0d910c97048a3cc",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "example": "protocol_one_edge",
+            "baseline": [
+              0,
+              "dbeb41f40f626e603bf6d7a184203a0b6cdce54e3518af831c0b6a5e183f18eb",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "dbeb41f40f626e603bf6d7a184203a0b6cdce54e3518af831c0b6a5e183f18eb",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "example": "protocol_spectral_design",
+            "baseline": [
+              0,
+              "42341dd0908d69a04fb15f2ba7852ed08b6dae56d824de14cfd4ef339c62639a",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "42341dd0908d69a04fb15f2ba7852ed08b6dae56d824de14cfd4ef339c62639a",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          },
+          {
+            "example": "protocol_fixed_total",
+            "baseline": [
+              0,
+              "ac61cb7f4f495a1a9c4364329a94d971e127bc2c7112bba423cb04c0188e1ce6",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "candidate": [
+              0,
+              "ac61cb7f4f495a1a9c4364329a94d971e127bc2c7112bba423cb04c0188e1ce6",
+              "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "status": "MATCH"
+          }
+        ]
+      },
+      "unique_candidate_examples": 9,
+      "total_matched_comparisons": 28,
+      "scope": "Only declared replay examples and source versions, no general behavioral equivalence."
     }
   },
   "validation": {
     "package_validator": "PASS",
     "zip_integrity": "PASS",
     "remote_owner_tree": "MATCH_33_BLOBS",
-    "repository_wide": "PENDING_PR_CI",
+    "repository_wide": "PASS_EXACT_PR_AND_MAIN_CI",
     "required_ci_step": "W06F2.2 physical inverse shared thermal order and preserved model regressions",
     "dependency_pins": {
       "numpy": {
@@ -158,7 +606,7 @@
   "limits": [
     "Ideal 1D linear Dirichlet first-moment model, rational finite scenarios, 1-8 labeled intact layers and 1-4 cases.",
     "No full-transient or continuous uncertainty guarantee, field/device validation, fabrication qualification or measured cognitive uplift.",
-    "Complete historical CLI output replay timed out; byte preservation and original regression tests observed instead.",
+    "Initial broad historical CLI replay timed out; recovered bounded replay matched all 19 historical and 9 baseline comparisons (exit code and stdout/stderr hashes); no equivalence claim outside those declared examples.",
     "No native installation or whole-parent archive rehash."
   ],
   "rollback": {
@@ -166,5 +614,69 @@
     "base_tree": "ba23b1368dfc2173f935411fff4ef7da03564fff",
     "owner_was_absent": true,
     "method": "Revert only this admission and dependent receipt after review; preserve prior owners and records."
+  },
+  "local_state_before_remote_admission": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "pr": 101,
+    "pr_head": "b579f88098aa7be6a354bbc573876f777adf412d",
+    "pr_ci": 46947850201,
+    "pr_ci_attempt": 1,
+    "pr_ci_job": 143700932641,
+    "pr_ci_conclusion": "success",
+    "pr_test_merge": "064d213a689cd2ba99733c756530dc14e2c10e45",
+    "pr_live_test_merge_at_merge": "9d7e40e82380addd2e198e88e01875ea1f251870",
+    "pr_test_and_live_merge_trees_equal": true,
+    "pr_successful_steps": 78,
+    "merge": "3e2ec899cc010324283bed282634c7e42956314c",
+    "reviewed_repository_tree": "552126ec4f6697b6288b3f86b8a7459d032b2fbe",
+    "observed_main_tree": "552126ec4f6697b6288b3f86b8a7459d032b2fbe",
+    "main_ci": 46954871336,
+    "main_ci_attempt": 1,
+    "main_ci_job": 143726194407,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "successful_steps": 78,
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06F2.2 physical inverse shared thermal order and preserved model regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      60
+    ],
+    "observed_main_test_methods": [
+      60
+    ],
+    "verified_checkout_logs": {
+      "pr": "064d213a689cd2ba99733c756530dc14e2c10e45",
+      "main": "3e2ec899cc010324283bed282634c7e42956314c"
+    },
+    "observed_example": {
+      "status": "FEASIBLE_COMMON_ORDER",
+      "feasible_orders": 12,
+      "delays": {
+        "warm": "28/75",
+        "cold": "28/75"
+      },
+      "worst_margin": "1/75"
+    },
+    "structural_validation": {
+      "admitted": 159,
+      "files": 2258
+    },
+    "workflow_blob": "1b7bab519160516c81b938ea26ca7c0ddda88c1a",
+    "main_command_groups_matched": 75,
+    "main_step_summary_initially_incomplete_then_all_78_success": true,
+    "prior_owner_trees_preserved": 158,
+    "prior_catalog_records_preserved": 158,
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "trigger_recovery": "User-reported manual reopen, independently confirmed by regenerated merge commit; exact pull_request CI observed. Original trigger delay cause unconfirmed.",
+    "scope": "Exact physical inverse design owner only. Receipt validation separate; no installation, real-device validation or measured method benefit."
   }
 }

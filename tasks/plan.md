@@ -1,5 +1,15 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F2.2 physical inverse design admitted; W06F2 remains open
+
+Physical Inverse Design v1.4-local admitted with exact 33-file tree `3ea5287d246db0f3eff07bd7a4ac87123021e99b`. All three historical versions recovered; 28 original baseline files preserved, SKILL.md extended and four resources added. Common intact thermal order across finite cases and two-sided first-moment targets, exact signed feasibility margin, structural constraints and multiplicities. 60/60 methods (51 preserved + 9 new), 36 generated cases and 2622 independent legal-permutation evaluations. Recovered bounded replay: 19/19 historical and 9/9 baseline comparisons match exit code and stdout/stderr SHA-256; full per-example records and source hashes preserved in the receipt. PR #101 CI 46947850201 and admission main CI 46954871336 each 78/78 successful (attempt 1); actual main checkout `3e2ec899cc010324283bed282634c7e42956314c`, reviewed tree `552126ec4f6697b6288b3f86b8a7459d032b2fbe`. Example: 12 common feasible orders, margin 1/75; 159 Skills, 2258 files structurally validated. All 158 prior owner trees/catalog records preserved. 158 reconciled, 33 ordinary pending, 16 special, 48 excluded; W06F2 2/5 and 34/48 effective batches closed. Receipt-only CI separate. No installation, actual physical validation or measured model benefit.
+
+## Next exact run card — W06F2.3 benign formulation design
+
+`W06F2_03_BENIGN_FORMULATION_DESIGN_CUMULATIVE_RECONCILIATION`
+
+On owner authorization, recover and reconcile the exact indexed benign-formulation-design sources, preserve valid historical operations, develop a substantive bounded benign-mixture capability, test adverse and preservation cases, and admit through scoped PR and main CI. Preserve all previously admitted owners and excluded/protected boundaries. W06F2 closes only when its five active owners are admitted.
+
 ## Current checkpoint — W06F2.2 local candidate verified; admission pending
 
 Physical Inverse Design v1.4-local: exact 33-file owner tree `3ea5287d246db0f3eff07bd7a4ac87123021e99b`. Recovered three historical source trees and original packages; selected identical mount/backup baseline (29 files), preserving 28 files, extending only SKILL.md, adding four joint thermal order resources. Exact common order across finite thermal cases and two-sided first-moment bounds, structural ordering constraints, signed maximum margin and order multiplicity. Local 60/60 tests (51 preserved + 9 new), 36 generated cases and 2622 independently evaluated legal permutations. Full historical CLI replay timed out; no complete output equivalence claim. Exact transfer of all 33 blobs. Prior W06F2.1 receipt main CI 46940151598 completed, 77/77 successful. No installation, physical validation or measured model benefit.
