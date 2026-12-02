@@ -1,3 +1,9 @@
+# W06B1 local verification and candidate admission — 2026-12-02
+
+- Selected five exact mounted owner trees (59 files) with nine historical maps, 11 exact original owner archives and five validated packages; no functional owner edits.
+- Added seven cross-owner exact semantic regressions and worked contrasts; 70 original tests and 18 CLI examples also passed locally.
+- Reused pinned SymPy environment in CI. Five workfront rows IN_PROGRESS; PR/main CI and final closure pending. Protected and excluded scope unchanged.
+
 # Changelog
 
 ## 2026-12-01 — initial development repository

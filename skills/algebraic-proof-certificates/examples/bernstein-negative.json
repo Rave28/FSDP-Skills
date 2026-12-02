@@ -1,0 +1,14 @@
+{
+  "mode": "construct",
+  "coefficients": [
+    "1/4",
+    -1,
+    1
+  ],
+  "interval": [
+    0,
+    1
+  ],
+  "lower_bound": "1/100",
+  "max_depth": 6
+}

@@ -1,0 +1,74 @@
+{
+  "name": "formal-program-transformation",
+  "stage": "W06B1.4",
+  "version": "1.0",
+  "decision": "KEEP_EXACT_MOUNT",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "b34d81aeaa5a1dd95c290505b57b722b7eb8a969",
+  "base_tree": "05c79fb75ca327df368e94fce1b2717eca27a4f1",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/formal-program-transformation/SKILL.md",
+    "backup_entry_sha256": "77d798ff323d3e8bbf1f3270831108d39dba8058b6661f282264aeed1d63b6c0",
+    "backup_complete_owner_map_matches": true,
+    "backup_differences": {},
+    "seed_entry_sha256": "77d798ff323d3e8bbf1f3270831108d39dba8058b6661f282264aeed1d63b6c0",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "b0f526ef8680283bbdda6dfd47698ada9bf4faa33703712d8fb945f3769291ad",
+    "reader_body_matches_mount": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 9,
+    "historical_maps": [
+      {
+        "tree_sha256": "bb38ae0d83f312ccc86064f2efbdb75b4a024262dc210d6b810532286532a263",
+        "file_count": 9,
+        "archive_sha256": "5c7e541e92160c953e827fa2b8d4d8076a340a0000e796bc7ed50846e69a688b",
+        "difference": "icon added; agent metadata revised",
+        "missing": []
+      }
+    ],
+    "exact_original_package_sha256s": [
+      "5c7e541e92160c953e827fa2b8d4d8076a340a0000e796bc7ed50846e69a688b"
+    ],
+    "origin_rows": 1,
+    "atlas_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "historical_missing": [],
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "77d798ff323d3e8bbf1f3270831108d39dba8058b6661f282264aeed1d63b6c0",
+    "agents/openai.yaml": "481024184fd340bbd6bdb889b5a77aa1f499c9ce59967a794a3d494eb96514fa",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/guarded.json": "f961024d60838c8caddd5c8c0a37b4a7f5cb6ccd44941796d81a6d0a3cb4f553",
+    "examples/simplify.json": "1f6d5e85092e9129aee8980773e704cacf2994526d8ad8ec5287fdb942979b5c",
+    "examples/undefined.json": "e4c78503e6b770928f7749aac7f0b215992169868e501e7d76845dd94caf663b",
+    "references/contract.md": "065942fec348d042580a97fc579d873116dc3aba87408ac0e63382525482762a",
+    "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+    "scripts/transform.py": "6bcd3e46eda895890edac7109e7e6cb1933699cacc24171b93d2e935ddb42479",
+    "tests/test_transform.py": "1b1f42c7d98eabc61943af44b5bfd0e828ea8b9b2d816c4a88a3025d3c452953"
+  },
+  "selected_git_tree": "f28be44db5ed87fad9b30df8d32bdf6e3a3dd48e",
+  "package_sha256": "4d31451621dc522538c93e7044dafe4df581f4a06cfa23b2b16672ef365e05c0",
+  "changed_paths_relative_to_mount": [],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 10,
+  "functional_delta": "Preserve exact finite grammar, minimum-cost search, definedness and explicit preconditions; real versus two-bit cancellation contrast.",
+  "local_test_methods": 14,
+  "original_cli_examples": 3,
+  "shared_suite_ref": "tests/w06b1/test_exact_semantic_bridges.py",
+  "shared_suite_sha256": "c54f7f0c011b2886ced08a780391ccad74245c3fb3c14adb2c931170c49608f9",
+  "shared_methods_total_across_slice": 7,
+  "desk_interpretation_ref": "docs/W06B1_EXACT_SEMANTIC_BRIDGES.md",
+  "validation": "Exact owner source closure, package CRC/member verification, applicable original tests and CLI examples, and seven shared methods passed locally. Formal-proof owner has desk semantic contrasts only, not a proof-kernel suite.",
+  "limits": [
+    "No owner content changed; preserve selected mounted icon bytes.",
+    "Exact rational certificates and finite declared models only; no external proof-kernel acceptance, arbitrary-program proof, empirical validity or measured model benefit.",
+    "Full remote PR and main CI pending; no native install, protected replay, excluded-owner work or publication."
+  ],
+  "rollback": "Scoped PR revert; preserve prior reconciled owners and historical evidence."
+}

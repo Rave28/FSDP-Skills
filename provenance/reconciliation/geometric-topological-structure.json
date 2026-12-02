@@ -1,0 +1,74 @@
+{
+  "name": "geometric-topological-structure",
+  "stage": "W06B1.5",
+  "version": "1.0",
+  "decision": "KEEP_EXACT_MOUNT",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "b34d81aeaa5a1dd95c290505b57b722b7eb8a969",
+  "base_tree": "05c79fb75ca327df368e94fce1b2717eca27a4f1",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/geometric-topological-structure/SKILL.md",
+    "backup_entry_sha256": "97b9f2f33c3983975d8cb40ac9ffdc525a1869abf9d92e9600561ce6d4b013be",
+    "backup_complete_owner_map_matches": true,
+    "backup_differences": {},
+    "seed_entry_sha256": "97b9f2f33c3983975d8cb40ac9ffdc525a1869abf9d92e9600561ce6d4b013be",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "8e4f0d5608818ccdb7d23c94f7fd2355924c5ddb1989f5667d6528858ac255fc",
+    "reader_body_matches_mount": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 9,
+    "historical_maps": [
+      {
+        "tree_sha256": "4972b6d9c9caa8259e7f56dd6ebdb6ca063d74a9f02e87f2f01150ca55eafdc2",
+        "file_count": 9,
+        "archive_sha256": "f130295f5a4ad8ee03c3c384e9d333fab03095331ed7efc8d5935d75524fdcee",
+        "difference": "icon added; agent metadata revised",
+        "missing": []
+      }
+    ],
+    "exact_original_package_sha256s": [
+      "f130295f5a4ad8ee03c3c384e9d333fab03095331ed7efc8d5935d75524fdcee"
+    ],
+    "origin_rows": 1,
+    "atlas_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "historical_missing": [],
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "97b9f2f33c3983975d8cb40ac9ffdc525a1869abf9d92e9600561ce6d4b013be",
+    "agents/openai.yaml": "5df24ceb2eb84b5cf97c6aea8c580ed89cc9092a9e987857744d59572ccdf2e9",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/affine.json": "144aa2cce75276a4cc33d694dfa3c825f2180e7fa65bacc0515bb5d2bcec8394",
+    "examples/filled-cycle.json": "c3a432834a2bff5115107e6c4702811550ef2017c9114d2f4cdf43a40a5404bf",
+    "examples/tetrahedron-surface.json": "3dc6928fc9b4f092b429c55b0ff4922958514b963e2d7d0d17cd60e3d3e92b85",
+    "references/topology-contract.md": "a7165e8ce50bb30b00fac06a6c4252112954b7c8cf2fc97a18bdad0927a2db26",
+    "scripts/common.py": "bdd5f214a8aaaac8a8a5caf15f8d259771eefcc24b0f4595918293adbacbf536",
+    "scripts/topology.py": "e6cb36a4f12c062a0bc8f38368e352cb5823629b7977049eabd23be2e9686151",
+    "tests/test_topology.py": "28f5012ed52dc12d4fcafa0baa844b729e23319a810fd5a689e0df35e4348014"
+  },
+  "selected_git_tree": "7e22dd418996f0412847616a2b2a53fa4815117a",
+  "package_sha256": "0271b1c5c9ab9a270c63ead10b32ca8f0b8ee610d456bd23cfaa1ea73354fd66",
+  "changed_paths_relative_to_mount": [],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 10,
+  "functional_delta": "Preserve exact affine and homology/inclusion witnesses; equal Betti vectors with killed old class.",
+  "local_test_methods": 14,
+  "original_cli_examples": 3,
+  "shared_suite_ref": "tests/w06b1/test_exact_semantic_bridges.py",
+  "shared_suite_sha256": "c54f7f0c011b2886ced08a780391ccad74245c3fb3c14adb2c931170c49608f9",
+  "shared_methods_total_across_slice": 7,
+  "desk_interpretation_ref": "docs/W06B1_EXACT_SEMANTIC_BRIDGES.md",
+  "validation": "Exact owner source closure, package CRC/member verification, applicable original tests and CLI examples, and seven shared methods passed locally. Formal-proof owner has desk semantic contrasts only, not a proof-kernel suite.",
+  "limits": [
+    "No owner content changed; preserve selected mounted icon bytes.",
+    "Exact rational certificates and finite declared models only; no external proof-kernel acceptance, arbitrary-program proof, empirical validity or measured model benefit.",
+    "Full remote PR and main CI pending; no native install, protected replay, excluded-owner work or publication."
+  ],
+  "rollback": "Scoped PR revert; preserve prior reconciled owners and historical evidence."
+}

@@ -1,0 +1,12 @@
+interface:
+  display_name: Geometric & Topological Structure
+  short_description: Construct topology witnesses and exact geometric maps
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

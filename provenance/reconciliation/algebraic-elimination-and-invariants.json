@@ -1,0 +1,102 @@
+{
+  "name": "algebraic-elimination-and-invariants",
+  "stage": "W06B1.1",
+  "version": "1.1",
+  "decision": "KEEP_NEWER_EXACT_MOUNT",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "b34d81aeaa5a1dd95c290505b57b722b7eb8a969",
+  "base_tree": "05c79fb75ca327df368e94fce1b2717eca27a4f1",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/algebraic-elimination-and-invariants/SKILL.md",
+    "backup_entry_sha256": "c79bd4402c06942bf40996418e272d190211c3398bee510b2a294500453a2ebb",
+    "backup_complete_owner_map_matches": false,
+    "backup_differences": {
+      "assets/icon.svg": {
+        "backup": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "mount": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+      }
+    },
+    "seed_entry_sha256": "c79bd4402c06942bf40996418e272d190211c3398bee510b2a294500453a2ebb",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "5c4891b3256406c3b0846b99a52d10baf1533025bbfa61a215fe1e2721552925",
+    "reader_body_matches_mount": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 3,
+    "historical_file_occurrences": 38,
+    "historical_maps": [
+      {
+        "tree_sha256": "a632af5aea14379a9e38c4ddec9ca86a383c8a3f69eb2529435bc7ed5e83b86d",
+        "file_count": 11,
+        "archive_sha256": "f15bec74275c63373bef4e239a7693dfe7d04d78504e33fddc4241545c57ebf5",
+        "difference": "v1.0; six calibration resources added; entry and icon revised",
+        "missing": []
+      },
+      {
+        "tree_sha256": "77f487755c63eef50717dc49bb1878b4f94a45ab1ce2aadb86b7de5e9dc74e18",
+        "file_count": 17,
+        "archive_sha256": "c5ded8e54769cc789f66572822d3a9f7830acebec055a33ed2d19b40bb017158",
+        "difference": "v1.1; icon difference only",
+        "missing": []
+      },
+      {
+        "tree_sha256": "ee5a0a1259dcf2c1b5ec8f466b8121a8b29756bd5309a59b146bd29bf883a39c",
+        "file_count": 10,
+        "archive_sha256": "ea906470739143b8b10373fed6dc076f7678be37bcf1de1f8233b8d99dacf086",
+        "difference": "v1.0; calibration resources and icon added; entry and agent metadata revised",
+        "missing": []
+      }
+    ],
+    "exact_original_package_sha256s": [
+      "f15bec74275c63373bef4e239a7693dfe7d04d78504e33fddc4241545c57ebf5",
+      "c5ded8e54769cc789f66572822d3a9f7830acebec055a33ed2d19b40bb017158",
+      "ea906470739143b8b10373fed6dc076f7678be37bcf1de1f8233b8d99dacf086"
+    ],
+    "origin_rows": 3,
+    "atlas_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "historical_missing": [],
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "c79bd4402c06942bf40996418e272d190211c3398bee510b2a294500453a2ebb",
+    "agents/openai.yaml": "3a728f04d6de79e8d7c1a7b62d973b4f6dc632410089bfc3a043d7bf43a7ceea",
+    "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+    "examples/calibration-shared.json": "7daa3b109331e2dfd0a11b6647f8ca818284e3700e3375f30837c90e4f4e0f1a",
+    "examples/calibration-sign.json": "bc1fbabe561a8beec8af8a0e5aa4c87c471b2fce1dcf1f4858d4f61d3f75833b",
+    "examples/cusp.json": "f0c8765c7abb6a1ea732fe34e5ad2ef09bb4f1d7161f0261b3a2376173772b8e",
+    "examples/invariant.json": "57bd5956aaf6b2a1e919f87672ff0c730ed5413f4625c6855a11900e3561ce58",
+    "examples/sign-rival.json": "e6a04f277c3bab3f86102538fff68724e63f5cff2894cbe4f65e93c36192e215",
+    "examples/target-square.json": "1d1f14df2228c84427f0bf9776c580aad3b3cf3d45542b8bb4a25dd1743fed5b",
+    "references/calibration-region.md": "22f68ddfb16df74811e988e54bbf30a05e838863fc35a2a845f75c238a551588",
+    "references/contract.md": "0ad9fbac9b14ec0d2f810e72737b34b973a50451d3d6f9223998e410094ac712",
+    "scripts/calibration_region.py": "770a4c42e3cb0c52a36157e4e9c15cfaae573ec8834a68bd8d482f8997f5bd80",
+    "scripts/elimination.py": "25cd86fa75c2d55f40eaa69bd6fa291eb05836cc2108e6617291cc6d08e164fa",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/w15_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "tests/test_calibration_region.py": "6485d6e1900f6575096bff3d3906bdec946c86dbc7b6580d208bc06060a9251a",
+    "tests/test_elimination.py": "c3ef282ce11cfce9bff007c7ae4b28ea0a194111557fae0095de2209e145013a"
+  },
+  "selected_git_tree": "b2fc078f90a4d82fdbc3d712ead982b7f7ccb53e",
+  "package_sha256": "b4850be14ac58f6fed39889836dc96ddb871bdc534a0c385993aedd83a9e7f96",
+  "changed_paths_relative_to_mount": [],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 17,
+  "functional_delta": "Preserve v1.1 elimination, rational identities, invariants, paired histories and calibration regions; shared exact checker replay and sign rival.",
+  "local_test_methods": 19,
+  "original_cli_examples": 6,
+  "shared_suite_ref": "tests/w06b1/test_exact_semantic_bridges.py",
+  "shared_suite_sha256": "c54f7f0c011b2886ced08a780391ccad74245c3fb3c14adb2c931170c49608f9",
+  "shared_methods_total_across_slice": 7,
+  "desk_interpretation_ref": "docs/W06B1_EXACT_SEMANTIC_BRIDGES.md",
+  "validation": "Exact owner source closure, package CRC/member verification, applicable original tests and CLI examples, and seven shared methods passed locally. Formal-proof owner has desk semantic contrasts only, not a proof-kernel suite.",
+  "limits": [
+    "No owner content changed; preserve selected mounted icon bytes.",
+    "Exact rational certificates and finite declared models only; no external proof-kernel acceptance, arbitrary-program proof, empirical validity or measured model benefit.",
+    "Full remote PR and main CI pending; no native install, protected replay, excluded-owner work or publication."
+  ],
+  "rollback": "Scoped PR revert; preserve prior reconciled owners and historical evidence."
+}
