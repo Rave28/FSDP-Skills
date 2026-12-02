@@ -1,0 +1,109 @@
+{
+  "batch": "W06F1",
+  "state": "W06F1_01_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "batch_closed": false,
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "baseline_members": 5,
+  "active_members": 5,
+  "excluded_members": 0,
+  "active_completed": 0,
+  "base_before_admission": "39bd6df0ff3958f3b656c24fdd0390ba0ed6e761",
+  "predecessor_receipt": {
+    "batch": "W06I",
+    "pr": 88,
+    "pr_head": "8dd66f63ce3a4e4671f62f10d6d3fc5c9c549aeb",
+    "pr_ci": 46869991687,
+    "pr_ci_conclusion": "success",
+    "merge": "39bd6df0ff3958f3b656c24fdd0390ba0ed6e761",
+    "tree": "5dead943474b24d6eaa1ebf8d765480928cfe7e2",
+    "main_ci": 46870191611,
+    "main_ci_conclusion": "success",
+    "successful_steps": 71
+  },
+  "owners": [
+    {
+      "name": "continuum-field-variational-mechanics",
+      "version": "1.1-local",
+      "decision": "ENHANCE_EXACT_CONTACT_VARIATIONAL_CERTIFICATES",
+      "tree": "ebad7a3a5ed3936a35d0a01a970ee5aa3367759b",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "receipt": "provenance/reconciliation/continuum-field-variational-mechanics.json"
+    },
+    {
+      "name": "electrical-network-circuit-design",
+      "state": "REVIEW_PENDING"
+    },
+    {
+      "name": "energy-and-exergy-system-design",
+      "state": "REVIEW_PENDING"
+    },
+    {
+      "name": "material-microstructure-and-homogenization",
+      "state": "REVIEW_PENDING"
+    },
+    {
+      "name": "nonlinear-constitutive-mechanics",
+      "state": "REVIEW_PENDING"
+    }
+  ],
+  "source_evidence": {
+    "mounted_files": 10,
+    "selected_baseline_files": 10,
+    "historical_maps": 1,
+    "historical_file_occurrences": 9,
+    "exact_original_owner_archives": 1,
+    "matching_current_seed_entry_pins": 1,
+    "complete_seed_container_verified": false,
+    "backup_mount_icon_variant": true,
+    "selected_files": 14,
+    "unchanged_selected_baseline_files": 9,
+    "revised_selected_baseline_files": 1,
+    "added_files": 4,
+    "removed_paths": 0,
+    "validated_packages": 1
+  },
+  "local_evidence": {
+    "original_test_methods": 16,
+    "selected_test_methods": 26,
+    "new_test_methods": 10,
+    "new_operation_absence_red_tests": 10,
+    "original_cli_examples": 3,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "independent_dirichlet_transfer_cases": 80,
+    "contact_certificate": {
+      "scope": "Declared fixed linear scalar 1-D contact law; zero source in the two-cell example.",
+      "flux": "1/5",
+      "omitted_contact_flux": "1/2",
+      "jump": "3/5",
+      "exact_functional": "1/10",
+      "primal_upper": "1/4",
+      "dual_lower": "1/10",
+      "gap": "3/20",
+      "bulk_gap": "9/100",
+      "contact_gap": "3/50",
+      "boundary_gap": "0",
+      "energy_error_squared_bound": "3/10",
+      "result_sha256": "7e65f7e0a484636726a29209a096c166e87d55aabddd35bdb392147c7dd4f6f0"
+    }
+  },
+  "workfront_after_current_slice": {
+    "active_reconciled": 151,
+    "ordinary_pending": 39,
+    "in_progress": 1,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  },
+  "effective_scope": {
+    "original_names": 255,
+    "original_batches": 57,
+    "active_names": 207,
+    "active_batches": 48,
+    "active_batches_closed": 33
+  },
+  "next": "W06F1_01_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION",
+  "limits": [
+    "One-owner slice; no later W06F1 owner execution, no batch closure claim.",
+    "No actual hardware validation, installation, measured model uplift or protected/excluded work."
+  ]
+}

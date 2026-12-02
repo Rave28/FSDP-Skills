@@ -1,0 +1,1 @@
+{"lengths":[1,1],"conductivity":[1,1],"source":[0,0],"contact_resistance":[3],"left":{"kind":"dirichlet","value":1},"right":{"kind":"dirichlet","value":0},"trial_traces":[[1,"1/2"],["1/2",0]]}

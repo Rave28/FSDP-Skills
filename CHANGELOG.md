@@ -1,5 +1,10 @@
 # Changelog
 
+## W06F1.1 candidate — continuum contact variational certificates (2026-12-02)
+
+- Reconcile exact continuum source (backup icon variant selected, historical ZIP and pinned entrypoint verified); add fixed linear contact field with broken traces and complementary gap, preserve original continuous and wave solvers. 26 local tests, 80 independent direct transfer cases and three byte-identical CLI outputs; selected package valid and remote tree exact.
+- One owner only, PR/main admission pending; no hardware validation, installation, measured benefit or protected/excluded changes.
+
 ## W06I completed (2026-12-02)
 
 - Recover complete ecological v1.3; admit boundary-aware census design, timely fixed transport observation design and sharp bounded flux ranges. 195 local methods, 28 byte-identical CLI outputs, 96 independent interval cases and exact synthetic spatial receipt/evidence contrasts. Four validated exact packages; all prior owners preserved.

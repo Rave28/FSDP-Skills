@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F1.1 locally verified; remote admission pending
+
+W06I final PR #88 merged at `39bd6df0ff3958f3b656c24fdd0390ba0ed6e761`; final main CI 46870191611 successful. W06F1.1 continuum v1.1-local: exact fixed linear contact field, physical trace recovery and complementary bulk/contact/Robin variational gap. Source identity: ten mounted and backup files, icon-only difference, one nine-file historical tree and exact original ZIP, pinned current entrypoint. 14 selected files (nine unchanged, one revised, four added), validated package, 26 test methods including ten new, 80 independent transfer cases, three byte-identical original CLI outputs; exact remote tree matches. 151 reconciled,39 pending,one in progress,16 special,48 excluded; 33/48 batches remain closed. Four W06F1 siblings remain pending. No hardware validation, native installation or measured model benefit.
+
+## Next exact run card — continuum owner admission
+
+`W06F1_01_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION`
+
+Observe exact PR and main CI, then record owner admission. Do not close W06F1 or develop remaining owners in this slice.
+
+
 ## Current checkpoint — W06I complete within corrected owner scope
 
 W06I rank34: complete ecological v1.3 reader/backup/historical tree recovered over older v1.2 mount; new boundary-aware minimum census menu, timely transport observation design and sharp finite-capacity flux target interval. 81 mounted files, 85 selected current baseline files, eight historical maps (110 occurrences), eleven original ZIPs; three matching seed entry pins and one absent; reaction current complete source verified without indexed history. Whole seed unverified. 94 selected files, 82 unchanged from selected baseline, three revised, nine added, none removed. Four validated exact packages; 195 local test methods, 28 original CLI outputs byte-identical, 96 independent two-flux cases. Exact synthetic composition recomputes spatial receipt and distinguishes prospective precision from direct visit, boundary-conditioned population identifiability, late readouts, net and gross flux. PR #87 CI 46869291314 successful; admission merge `bce479b09e279eb6ad4a9097edde71ad30077cbb`, exact tree `7189b93fa46e54f68cae9fa6dc44fc9e19e0d271`, main CI 46869507769 successful. 151 reconciled, 40 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; 33/48 effective batches closed. Receipt-only final CI separate. No actual field validation, native installation or measured model benefit. Protected and excluded work preserved.

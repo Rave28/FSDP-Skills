@@ -1,0 +1,1 @@
+{"mode":"field","lengths":[1,2],"conductivity":[2,1],"source":[3,-1],"left":{"kind":"dirichlet","value":0},"right":{"kind":"natural","h":2,"g":1}}
