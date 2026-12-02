@@ -1,17 +1,17 @@
 {
   "batch": "W06D2",
-  "state": "PARTIAL_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "PARTIAL_RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "batch_closed": false,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 3,
   "active_members": 3,
-  "active_completed": 0,
+  "active_completed": 1,
   "owners": [
     {
       "name": "astronomical-observation-design",
       "version": "1.0.1-local",
       "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "tree": "16f2cd4ac7f15a656142215508aa59ac93dc8268",
       "receipt": "provenance/reconciliation/astronomical-observation-design.json"
     },
@@ -40,8 +40,43 @@
     "active_batches": 48,
     "active_batches_closed": 29
   },
-  "next": "W06D2_01_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION",
+  "next": "W06D2_02_OPTICAL_SYSTEM_SYNTHESIS_CUMULATIVE_RECONCILIATION",
   "limits": [
     "Only owner 01 authorized; do not close W06D2 until both remaining owners meet the batch acceptance condition. No native installation or measured model benefit."
-  ]
+  ],
+  "prior_partial_state": "PARTIAL_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_admissions": [
+    {
+      "pr": 77,
+      "pr_head": "4c4611ec3b48dae915cf019c786b23f63287bf9b",
+      "pr_ci": 46810958042,
+      "pr_ci_conclusion": "success",
+      "pr_test_merge": "7eeb0e56fbbbbc4db24980971af4e039816c9bb8",
+      "merge": "e6efafc963e9d58abe2582536b2b34745934edb1",
+      "reviewed_repository_tree": "634b3cf86ed8eccf7695e1d18c9de626cc62ad84",
+      "observed_main_tree": "634b3cf86ed8eccf7695e1d18c9de626cc62ad84",
+      "main_ci": 46811108888,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06D2.1 astronomical exposure and model-boundary regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success"
+      ],
+      "scope": "Exact selected nine-file owner admitted; 137 prior repository Skill trees preserved. PR logs explicitly show 14/14 tests; exact main CI including owner tests successful. No native installation or measured model benefit."
+    }
+  ],
+  "workfront_after_owner_admission": {
+    "active_reconciled": 137,
+    "ordinary_pending": 54,
+    "in_progress": 0,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  }
 }
