@@ -1,0 +1,12 @@
+interface:
+  display_name: Soundscape & Spatial Listening Design
+  short_description: Design cue timing, space and listening alternatives
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

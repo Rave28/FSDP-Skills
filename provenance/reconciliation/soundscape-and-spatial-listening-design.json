@@ -1,49 +1,132 @@
 {
   "name": "soundscape-and-spatial-listening-design",
   "stage": "W05D1.4",
-  "state": "BLOCKED_SOURCE_UNAVAILABLE",
-  "decision": "HOLD",
-  "base_main": "deb771cf84c1f989791fbad6080a656e6e697153",
-  "base_tree": "bb2f00d3da485418f0e9a36c53df82617e161d44",
+  "version": "1.2-local",
+  "decision": "RECOVER_EXACT_BACKUP_AND_ENHANCE",
+  "state": "SOURCE_RECOVERED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "base_main": "ff8ba6d7899a9ad11a48f525b1af52cfa5f10ff4",
+  "base_tree": "936473b6195d18accf9b3d2925236df0b7dc0a03",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
-  "source_binding": {
-    "disposition": "BLOCKED_SOURCE_UNAVAILABLE",
-    "backup_entry_sha256": "fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d",
-    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
-    "backup_container_name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
-    "reader_status": "RESOURCE_NOT_FOUND_AND_ABSENT_FROM_ACTUAL_SKILLS_LIST",
-    "mount_status": "ABSENT",
-    "indexed_historical_maps": 0,
-    "vault_entry_pin_present": false,
-    "targeted_file_search": "NO_EXACT_SOURCE_RETURNED",
-    "targeted_drive_search": "NO_RESULTS",
-    "source_limit": "No exact source found in inspected accessible surfaces; not proof of account-wide absence. No substitute package created."
+  "prior_block": {
+    "name": "soundscape-and-spatial-listening-design",
+    "stage": "W05D1.4",
+    "state": "BLOCKED_SOURCE_UNAVAILABLE",
+    "decision": "HOLD",
+    "base_main": "deb771cf84c1f989791fbad6080a656e6e697153",
+    "base_tree": "bb2f00d3da485418f0e9a36c53df82617e161d44",
+    "scope_revision": "RM1_OWNER_SCOPE_20261201",
+    "source_binding": {
+      "disposition": "BLOCKED_SOURCE_UNAVAILABLE",
+      "backup_entry_sha256": "fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d",
+      "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+      "backup_container_name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+      "reader_status": "RESOURCE_NOT_FOUND_AND_ABSENT_FROM_ACTUAL_SKILLS_LIST",
+      "mount_status": "ABSENT",
+      "indexed_historical_maps": 0,
+      "vault_entry_pin_present": false,
+      "targeted_file_search": "NO_EXACT_SOURCE_RETURNED",
+      "targeted_drive_search": "NO_RESULTS",
+      "source_limit": "No exact source found in inspected accessible surfaces; not proof of account-wide absence. No substitute package created."
+    },
+    "selected_files": null,
+    "selected_git_tree": null,
+    "package_sha256": null,
+    "admission_scope": "No owner source admitted, no package created, no inferred functionality or substitute version.",
+    "reentry": "Attach the original installed backup to the current conversation or supply an authorized exact owner package; verify container or entry pin and complete owner resource closure, reconcile and test before admission. Do not repeat failed metadata/materialization calls absent changed access.",
+    "later_source_locator_observation": {
+      "observed_on": "2026-12-02",
+      "method": "Authorized Library metadata listing; scoped FSDP Cognitive Discovery folder, ZIP entries and date filters",
+      "exact_named_locator": "/FSDP Cognitive Discovery/INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+      "metadata_size_bytes": 5554979,
+      "expected_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+      "actual_container_sha256": null,
+      "raw_file_attempts": [
+        {
+          "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(3).zip",
+          "artifacts": 0,
+          "result": "This Project file does not have an authorized raw-byte materialization path."
+        },
+        {
+          "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+          "artifacts": 0,
+          "result": "This Project file does not have an authorized raw-byte materialization path."
+        }
+      ],
+      "disposition": "SOURCE_LOCATOR_FOUND_RAW_BYTES_UNAVAILABLE",
+      "limits": "Matching filename and metadata size are not byte identity. No alternative access route attempted to bypass denial. No owner package admitted."
+    }
   },
-  "selected_files": null,
-  "selected_git_tree": null,
-  "package_sha256": null,
-  "admission_scope": "No owner source admitted, no package created, no inferred functionality or substitute version.",
-  "reentry": "Attach the original installed backup to the current conversation or supply an authorized exact owner package; verify container or entry pin and complete owner resource closure, reconcile and test before admission. Do not repeat failed metadata/materialization calls absent changed access.",
-  "later_source_locator_observation": {
-    "observed_on": "2026-12-02",
-    "method": "Authorized Library metadata listing; scoped FSDP Cognitive Discovery folder, ZIP entries and date filters",
-    "exact_named_locator": "/FSDP Cognitive Discovery/INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
-    "metadata_size_bytes": 5554979,
-    "expected_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
-    "actual_container_sha256": null,
-    "raw_file_attempts": [
-      {
-        "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(3).zip",
-        "artifacts": 0,
-        "result": "This Project file does not have an authorized raw-byte materialization path."
-      },
-      {
-        "name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
-        "artifacts": 0,
-        "result": "This Project file does not have an authorized raw-byte materialization path."
-      }
-    ],
-    "disposition": "SOURCE_LOCATOR_FOUND_RAW_BYTES_UNAVAILABLE",
-    "limits": "Matching filename and metadata size are not byte identity. No alternative access route attempted to bypass denial. No owner package admitted."
-  }
+  "source_binding": {
+    "backup_attachment": "INSTALLED_SKILLS_BACKUP_2026-12-01(4).zip",
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_entry_sha256": "fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d",
+    "backup_entrypoint": "skills/soundscape-and-spatial-listening-design/SKILL.md",
+    "complete_owner_files": {
+      "SKILL.md": "fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d",
+      "agents/openai.yaml": "e9630b73b811d28035a47619ac4d0b9b284e412b16109aeb4c611c8273c12137",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/panning-alone.json": "0a398acff43f6511ae68e359269a550f7f03dd59bafeb2a9256759005a7eebfd",
+      "examples/ribbon-listening.json": "dd5175c7a4f3960ef64b63fa18329b727387a9a0f2f9954268851cd2f16d9014",
+      "references/interactive-cue-continuity.md": "95fd9e584e804e1975e0819b48be97948200710eff22ea70a13eff1c8bec7342",
+      "references/listening-contract.md": "ebe1835445da6d1dd4cecbada5716e040096607ddf764352dfc916ffece7cfb9",
+      "scripts/export_soundscape.py": "1828befc2fa91d712c568f65d196adbac845115d9554a21818978b6c19ca43d1",
+      "scripts/soundscape.py": "7978956cc5394c7e0fadb78d66cd56b3e46a1bffec1bdce3a15087413d264202",
+      "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+      "tests/test_soundscape.py": "581c581a6e9a7e0c881a286d519e4830025d360e5b505480cfffcf2c0314770c"
+    },
+    "backup_container_verified": true,
+    "backup_entry_pin_matched": true,
+    "historical_maps_indexed": 0,
+    "prior_reader_and_mount": "Unavailable in prior verified checkpoint; attached source not native installation",
+    "cumulative_attachment": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130(4).zip",
+    "cumulative_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_soundscape_package": "ABSENT_FROM_PACKAGE_INDEX",
+    "collateral": {
+      "cinematic_selected_package_map_match": true,
+      "interactive_selected_package_map_match": true,
+      "musical_backup_entry_sha256": "6331260aee937323d0ccca08a21a7940072e89a717319a1f0141f5624dddffcd",
+      "musical_backup_entry_pin_matched": true,
+      "prior_owner_trees_reopened": false
+    }
+  },
+  "selected_files": {
+    "SKILL.md": "ac5b4436db47f62927b8b406e1d843f4e68598ccc0741d54beff86a369edc228",
+    "agents/openai.yaml": "e9630b73b811d28035a47619ac4d0b9b284e412b16109aeb4c611c8273c12137",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/panning-alone.json": "0a398acff43f6511ae68e359269a550f7f03dd59bafeb2a9256759005a7eebfd",
+    "examples/ribbon-listening.json": "dd5175c7a4f3960ef64b63fa18329b727387a9a0f2f9954268851cd2f16d9014",
+    "references/interactive-cue-continuity.md": "95fd9e584e804e1975e0819b48be97948200710eff22ea70a13eff1c8bec7342",
+    "references/listening-contract.md": "ebe1835445da6d1dd4cecbada5716e040096607ddf764352dfc916ffece7cfb9",
+    "references/receiver-envelope.md": "e262fa817129d52751a512c00f3f26f5730b41448beea18bf6198c3210900d21",
+    "scripts/export_soundscape.py": "1828befc2fa91d712c568f65d196adbac845115d9554a21818978b6c19ca43d1",
+    "scripts/soundscape.py": "7978956cc5394c7e0fadb78d66cd56b3e46a1bffec1bdce3a15087413d264202",
+    "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+    "tests/test_receiver_envelope.py": "44289650a1c375863e8b4c6ca24acf29f06562819fa1e4d1dc8fb00a91f56856",
+    "tests/test_soundscape.py": "581c581a6e9a7e0c881a286d519e4830025d360e5b505480cfffcf2c0314770c"
+  },
+  "selected_git_tree": "b271255b7a55fd0fdfc18e0dd0484d3613fb5fbf",
+  "package_sha256": "cbfbdb878df5c4e28d77dd6fdebac3e35c95423e7225096331242e36764c4bdc",
+  "changed_paths_relative_to_backup": [
+    "SKILL.md"
+  ],
+  "added_paths": [
+    "references/receiver-envelope.md",
+    "tests/test_receiver_envelope.py"
+  ],
+  "unchanged_backup_files": 10,
+  "consumed_owner_trees": {
+    "cinematic-scene-construction": "3855aafa8fb7d38d9b7684fc78c54f0986a1d386",
+    "interactive-narrative-game-design": "b38d7343499f6adce8dff8b06bdef6de512cca48"
+  },
+  "functional_delta": "Recover exact backup closure; retain original solver, examples and tests. Add exact affine endpoint reduction over declared normalized receiver mixes, one-common-assignment contrast and actual WAV/branch/fallback checks. No physical acoustics or listener claim.",
+  "local_test_methods": 14,
+  "shared_test_methods": 6,
+  "validation": "20 distinct slice methods passed; combined old and new shared 16 methods passed; original CLI contrasts and actual stereo PCM readback; exact archive CRC/member verification. Source transfer exact 16 blobs.",
+  "local_evidence_ref": "provenance/reconciliation/W05D1_SOUNDSCAPE_LOCAL_EVIDENCE.json",
+  "limits": [
+    "Prior reader/mount absence remains historical; no native installation.",
+    "The complete backup and exact owner entry now verified from user attachment; no unsupported historical candidate assumed. Cumulative archive has no Soundscape package. Collateral music backup pin now matches; previously admitted owner trees unchanged.",
+    "Declared normalized nonnegative mix proxy and exact PCM checks; no actual listening, acoustic propagation, rendering, runtime stop-state, accessibility certification or model improvement. No new dependency installation."
+  ],
+  "rollback": "Reviewed scoped branch/PR revert, preserving previous partial checkpoint and actual recovered-source evidence."
 }

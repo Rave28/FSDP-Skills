@@ -1,0 +1,99 @@
+{
+  "ticks": 12,
+  "tick_ms": 250,
+  "peak_limit": "7/10",
+  "minimum_ratio": 2,
+  "listeners": [
+    {
+      "id": "mono",
+      "mix": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "id": "left",
+      "mix": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "right",
+      "mix": [
+        0,
+        1
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "focus",
+      "duration": 4,
+      "frequency_hz": 660,
+      "amplitude": "1/5",
+      "protected": true,
+      "preferred_start": 0,
+      "options": [
+        {
+          "start": 0,
+          "gains": [
+            1,
+            1
+          ]
+        }
+      ],
+      "caption": "Focus cue: compare the two ribbon patterns."
+    },
+    {
+      "id": "texture",
+      "duration": 4,
+      "frequency_hz": 330,
+      "amplitude": "3/10",
+      "protected": false,
+      "preferred_start": 0,
+      "options": [
+        {
+          "start": 0,
+          "gains": [
+            1,
+            1
+          ]
+        },
+        {
+          "start": 0,
+          "gains": [
+            1,
+            0
+          ]
+        },
+        {
+          "start": 4,
+          "gains": [
+            1,
+            0
+          ]
+        }
+      ],
+      "caption": "Background texture: follow a ribbon with your eyes or fingertips."
+    },
+    {
+      "id": "return",
+      "duration": 2,
+      "frequency_hz": 440,
+      "amplitude": "1/10",
+      "protected": false,
+      "preferred_start": 9,
+      "options": [
+        {
+          "start": 9,
+          "gains": [
+            "1/2",
+            1
+          ]
+        }
+      ],
+      "caption": "Return cue: review the result in text."
+    }
+  ]
+}

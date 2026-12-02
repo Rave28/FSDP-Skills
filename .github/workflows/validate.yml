@@ -211,3 +211,5 @@ jobs:
             python3 -B -m unittest discover -s skills/musical-structure-and-composition/tests -p test_export_clock.py -v
           fi
           python3 -B -m unittest discover -s tests/w05d1 -v
+      - name: W05D1 Soundscape recovered owner regressions
+        run: python3 -B -m unittest discover -s skills/soundscape-and-spatial-listening-design/tests -v
