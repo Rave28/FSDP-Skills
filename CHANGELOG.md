@@ -422,3 +422,8 @@
 - Preserve exact Bayesian Model Construction and Criticism 1.0 from verified complete backup/mount; no indexed historical owner package or seed pin in bounded capture. Repair only unsupported sequential/aggregate model-field acceptance in Uncertainty Calibration Abstention 1.1.1-local and Human and Social Measurement 1.0.1-local; all 35 paths retained, 27 files unchanged.
 - Five before/after negative cases, 24 original tests and eight shared exact tests, eight byte-identical original CLI examples; validated three packages. Four historical maps, four exact originals and two seed pins verified for the other two owners.
 - Three rows IN_PROGRESS pending observed PR and main CI. No native installation, individual inference, empirical calibration or measured model-benefit claim; protected and excluded scope unchanged.
+
+## W06C2 closure (2026-12-02)
+
+- Exact PR #75 and main CI 46801430061 observed successful; close three owner receipts and workfront rows. One exact KEEP owner and two model-field repairs; 37 distinct local tests and eight byte-identical CLI outputs. Bayesian exact current source verified; missing seed and earlier historical lineage retained as explicit limitation.
+- 136 active reconciled, 55 pending, 16 special, 48 excluded; 29/48 active batches closed. No protected/excluded or W06D2 changes. Receipt-only closure verification separate.
