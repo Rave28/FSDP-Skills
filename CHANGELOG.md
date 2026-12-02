@@ -1,5 +1,10 @@
 # Changelog
 
+## W06I candidate — ecological and biological systems (2026-12-02)
+
+- Recover complete ecological v1.3 source over older mount. Add constrained census menu, timely fixed transport observation design and exact bounded flux target range; 195 selected tests, 28 byte-identical original CLI outputs and 96 independent flux interval cases. Synthetic spatial receipt recomputation and distinct evidence-boundary contrasts verified.
+- Four validated packages, exact selected remote trees. W06E2 final receipt verified. PR/main CI pending; no protected/excluded work, physical validation, installation or measured model benefit.
+
 ## W06E2 completed (2026-12-02)
 
 - Admit four exact owner trees: minimal linear target closure, sharp exact-fit target ranges, exact fixed network-map export and recovered empirical-law rate plus fast-exchange bound. 72 local tests, 18 original CLI outputs byte-identical, four validated packages and exact synthetic composition passed.

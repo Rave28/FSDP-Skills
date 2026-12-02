@@ -1,0 +1,1 @@
+{"mode":"peak","slot_seconds":900,"horizon":[1,2,3,4,5,6,7,8],"packets":[{"id":"A","volume":9000,"slots":[2,3,4]},{"id":"B","volume":8000,"slots":[3,4]},{"id":"C","volume":7000,"slots":[3,4,5]},{"id":"E","volume":8000,"slots":[7,8]}]}

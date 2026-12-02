@@ -1,0 +1,1 @@
+{"mode":"census","fertility_max":2,"observations":[{"initial":[10,10],"channel":"juvenile","value":13},{"initial":[10,10],"channel":"adult","value":9},{"initial":[20,0],"channel":"juvenile","value":4},{"initial":[20,0],"channel":"adult","value":2}],"target":[0,0,20,0]}

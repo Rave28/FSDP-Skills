@@ -1,5 +1,18 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06I four-owner candidate locally verified; remote admission pending
+
+W06E2 final receipt PR #86 merged at `25726accc0f26b85e8efca0dde74492fc0dd2dc1`, exact tree `c163f689e864869fe766ea0490de332ac2c78b5b`, main CI 46819869646 successful. W06I rank34: ecological v1.3 exact reader/backup/historical recovery over older mounted v1.2; biological population v1.1-local boundary-aware minimum census menu; geospatial v1.3-local minimum timely transport observation menu; reaction v1.5-local sharp bounded flux range. 81 mounted files, 85 selected baseline files, eight historical maps (110 occurrences), eleven exact original ZIPs, three matching seed entry pins, one absent. 94 selected files, 82 unchanged selected baseline files, three revised, nine added, none removed. Four exact package/source tree matches, 195 selected local tests (177 original, 18 new), 28 original CLI outputs byte-identical, 96 independent interval cases. Synthetic composition freshly recomputes exact spatial receipt, replacement offer leaves protected direct visit unresolved, constrained census discriminates, late local measurement cannot satisfy earlier cutoff, zero net does not determine turnover. Separate point support from extensive stock. No field validation, native installation or measured cognitive benefit.
+
+147 reconciled, 40 ordinary pending, four in progress, 16 special, 48 excluded; 32/48 effective batches closed. W06I remains open pending exact PR/main CI and receipt-only final verification.
+
+## Next exact run card — W06I admission
+
+`W06I_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_BATCH_ADMISSION`
+
+Verify exact reviewed head/tree, PR and main CI; record W06I closure preserving all earlier owners and untouched rows. Stop before W06F1 unless separately authorized.
+
+
 ## Current checkpoint — W06E2 complete within corrected owner scope
 
 W06E2 rank33: four independently reconciled exact owner trees, historical empirical-law rate restored and bounded fast-exchange comparison added. 72 local owner tests (51 original, 21 new), 18 original CLI results byte-identical, four validated packages, exact synthetic cross-owner composition. PR #85 CI 46819329017 successful; admission merge `9840b8b80b1ab78bdbe1aac4490c02c14adc79ce`, exact tree `f645c6f5c274a4a8cea32a3e19f55d87e7610e3a`, main CI 46819502668 successful. 147 reconciled, 44 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; 32/48 effective batches closed. Receipt-only final CI separate. No field validation, installation or measured model benefit. Whole seed unverified; protected and excluded work preserved.

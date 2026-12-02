@@ -1,0 +1,186 @@
+{
+  "cutoff": "2026-11-29T12:00:00Z",
+  "plan": {
+    "plan_id": "fictional-garden",
+    "revision": "s2",
+    "stations": [
+      {
+        "bounds_mm": [
+          100,
+          100,
+          300,
+          300
+        ],
+        "crs": "LOCAL_MM:fictional-garden",
+        "id": "A",
+        "quantity": "standing-water-depth",
+        "revision": "a1",
+        "support_kind": "POINT_ZONE"
+      },
+      {
+        "bounds_mm": [
+          700,
+          400,
+          900,
+          600
+        ],
+        "crs": "LOCAL_MM:fictional-garden",
+        "id": "B",
+        "quantity": "standing-water-depth",
+        "revision": "b2",
+        "support_kind": "POINT_ZONE"
+      }
+    ],
+    "visits": [
+      {
+        "end": "2026-11-29T11:00:00Z",
+        "id": "visit-A",
+        "start": "2026-11-29T09:30:00Z",
+        "station_id": "A"
+      },
+      {
+        "end": "2026-11-29T11:00:00Z",
+        "id": "visit-B",
+        "start": "2026-11-29T09:30:00Z",
+        "station_id": "B"
+      }
+    ]
+  },
+  "records": [
+    {
+      "available_at": "2026-11-29T10:40:00Z",
+      "binding": {
+        "configuration_signature": "6e442b0eea66c24f64fc5467475d89af10ef216c74c9df2ac0691a19452398b2",
+        "datum_id": "DEMO-DATUM-A",
+        "instrument_serial": "PAPER-DEMO-A"
+      },
+      "calibration_id": "cal-A1",
+      "configuration_id": "cfg-A",
+      "crs": "LOCAL_MM:fictional-garden",
+      "event_id": "event-A1",
+      "evidence_kind": "SYNTHETIC",
+      "location_error_mm": [
+        5,
+        5
+      ],
+      "observation_id": "A1",
+      "observed_at": "2026-11-29T10:00:00Z",
+      "point_mm": [
+        200,
+        200
+      ],
+      "quantity": "standing-water-depth",
+      "reading": 10,
+      "result_at": "2026-11-29T10:00:00Z",
+      "setup_check": {
+        "available_at": "2026-11-29T09:01:00Z",
+        "binding": {
+          "configuration_signature": "6e442b0eea66c24f64fc5467475d89af10ef216c74c9df2ac0691a19452398b2",
+          "datum_id": "DEMO-DATUM-A",
+          "instrument_serial": "PAPER-DEMO-A"
+        },
+        "checked_at": "2026-11-29T09:00:00Z",
+        "evidence_kind": "SYNTHETIC",
+        "source": "fictional setup check/A1",
+        "status": "PASS"
+      },
+      "source": "fictional field form/A1",
+      "station_id": "A",
+      "support_kind": "POINT_ZONE",
+      "support_revision": "a1",
+      "support_sha256": "c8b1b2cea966141a7dfbd8b32d687da0cf4a101a8b9c62bfd31fe5deb3987dc0",
+      "unit": "mm",
+      "visit_id": "visit-A"
+    },
+    {
+      "available_at": "2026-11-29T10:40:00Z",
+      "binding": {
+        "configuration_signature": "6e442b0eea66c24f64fc5467475d89af10ef216c74c9df2ac0691a19452398b2",
+        "datum_id": "DEMO-DATUM-B",
+        "instrument_serial": "PAPER-DEMO-B"
+      },
+      "calibration_id": "cal-B1",
+      "configuration_id": "cfg-B",
+      "crs": "LOCAL_MM:fictional-garden",
+      "event_id": "event-B1",
+      "evidence_kind": "SYNTHETIC",
+      "location_error_mm": [
+        5,
+        5
+      ],
+      "observation_id": "B1",
+      "observed_at": "2026-11-29T10:00:00Z",
+      "point_mm": [
+        800,
+        200
+      ],
+      "quantity": "standing-water-depth",
+      "reading": 15,
+      "result_at": "2026-11-29T10:00:00Z",
+      "setup_check": {
+        "available_at": "2026-11-29T09:01:00Z",
+        "binding": {
+          "configuration_signature": "6e442b0eea66c24f64fc5467475d89af10ef216c74c9df2ac0691a19452398b2",
+          "datum_id": "DEMO-DATUM-B",
+          "instrument_serial": "PAPER-DEMO-B"
+        },
+        "checked_at": "2026-11-29T09:00:00Z",
+        "evidence_kind": "SYNTHETIC",
+        "source": "fictional setup check/B1",
+        "status": "PASS"
+      },
+      "source": "fictional field form/B1",
+      "station_id": "B",
+      "support_kind": "POINT_ZONE",
+      "support_revision": "b1",
+      "support_sha256": "27d6f68d1d6da6c16790130595bd39cd7ab5396a18469e464ebe12cd0eaf9fee",
+      "unit": "mm",
+      "visit_id": "visit-B"
+    },
+    {
+      "available_at": "2026-11-29T10:40:00Z",
+      "binding": {
+        "configuration_signature": "ec73858841f8ba62651b94e6e2fb54cee31577a5bee602f0f7496c5ba4b13edf",
+        "datum_id": "DEMO-DATUM-B",
+        "instrument_serial": "PAPER-DEMO-B"
+      },
+      "calibration_id": "cal-B2",
+      "configuration_id": "cfg-B",
+      "crs": "LOCAL_MM:fictional-garden",
+      "event_id": "event-B2",
+      "evidence_kind": "SYNTHETIC",
+      "location_error_mm": [
+        5,
+        5
+      ],
+      "observation_id": "B2",
+      "observed_at": "2026-11-29T10:30:00Z",
+      "point_mm": [
+        800,
+        500
+      ],
+      "quantity": "standing-water-depth",
+      "reading": 20,
+      "result_at": "2026-11-29T10:30:00Z",
+      "setup_check": {
+        "available_at": "2026-11-29T09:01:00Z",
+        "binding": {
+          "configuration_signature": "ec73858841f8ba62651b94e6e2fb54cee31577a5bee602f0f7496c5ba4b13edf",
+          "datum_id": "DEMO-DATUM-B",
+          "instrument_serial": "PAPER-DEMO-B"
+        },
+        "checked_at": "2026-11-29T09:00:00Z",
+        "evidence_kind": "SYNTHETIC",
+        "source": "fictional setup check/B2",
+        "status": "PASS"
+      },
+      "source": "fictional field form/B2",
+      "station_id": "B",
+      "support_kind": "POINT_ZONE",
+      "support_revision": "b2",
+      "support_sha256": "b287c152258b79a91fdfe6316eb81e3a3acded36ac072e4f5e8736d4d9e1b8c0",
+      "unit": "mm",
+      "visit_id": "visit-B"
+    }
+  ]
+}

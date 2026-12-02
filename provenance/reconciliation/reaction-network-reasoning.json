@@ -1,0 +1,154 @@
+{
+  "name": "reaction-network-reasoning",
+  "stage": "W06I.4",
+  "version": "1.5-local",
+  "decision": "ENHANCE_SHARP_BOUNDED_FLUX_TARGET_RANGE",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "25726accc0f26b85e8efca0dde74492fc0dd2dc1",
+  "base_tree": "c163f689e864869fe766ea0490de332ac2c78b5b",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "batch": "W06E2",
+    "pr": 86,
+    "pr_head": "09ba9351e1aeb566235426cd77d50c3b1c7ccd19",
+    "pr_ci": 46819701318,
+    "pr_ci_conclusion": "success",
+    "merge": "25726accc0f26b85e8efca0dde74492fc0dd2dc1",
+    "tree": "c163f689e864869fe766ea0490de332ac2c78b5b",
+    "main_ci": 46819869646,
+    "main_ci_conclusion": "success",
+    "successful_steps": 70
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "3c2d28179c92650b8001966158c049bf27e4195679270eabd9ca07ee01d25812",
+    "mounted_git_tree": "8bdfc2f57a974ec2af9016a112b6fa38be5857dd",
+    "mounted_file_count": 32,
+    "selected_baseline_tree": "8bdfc2f57a974ec2af9016a112b6fa38be5857dd",
+    "selected_baseline_file_count": 32,
+    "backup_to_mount_delta": {
+      "missing": [],
+      "added": [],
+      "changed": []
+    },
+    "current_reader_reconstructed_full_selected_baseline_tree_matches": true,
+    "baseline_selection": "EXACT_CURRENT_READER_MOUNT_BACKUP_AGREEMENT",
+    "seed_entry_sha256": null,
+    "seed_status": "NO_RECORDED_ENTRY_PIN",
+    "seed_container_verified": false,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [],
+    "source_binding_local_sha256": "abfd9f5b5d5ebdff84a7b7626a8375cb81cca2cfba68a4831dbc196ed374b350",
+    "selected_manifest_local_sha256": "b4ca6f81a7610615be265841569f5062d5ed1f4c372633dd77d9680c46dcd4db",
+    "exact_local_transfer_blob": "a24eb7b0f8b58230bc91326693cdd828dd252156",
+    "repository_collision": "ABSENT_FROM_CURRENT_CATALOG_AND_SKILLS",
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "5730b12e46d8c4c888018673ff3e3d1f998388fe31e0b8608418134b4f958def",
+    "agents/openai.yaml": "7bae559ea37cac03a302430c8eab61aba0c7f38123f8e55887a694e27362b73b",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/cycle.json": "795832a64d8b7304c4a139ed557cb41e5167c91257ac260eced35a249a6dbf3d",
+    "examples/grouped-grid.json": "7589a9068d9ae745fca5964ea271dc73c61fc546ce1eecbb5742daa49cb2ae03",
+    "examples/grouped-minimum.json": "a6c6551fdffc723f7a9837714d76d0559a309c472ab1e9d45deb03ec7698bf0f",
+    "examples/menu.json": "a2fd44da0dbef72890ee9117acb79a0474af1cc8bf5e6f14707c456da264e0fc",
+    "examples/nonreversible-current.json": "de75cefbbfb5ad1075f390b25b76b47567ad1921087fdc7aa1a23ced1f596816",
+    "examples/nonreversible-cut.json": "c9392eddee9c9a05ea4a7592f71d96082b5489a9b4aafa05ff828e5476299d22",
+    "examples/partial-access-ceiling.json": "9c7158dabd9d374e291d72bdea6cb33d95e75b90e79763dff4a89ea14b81bdf6",
+    "examples/partial-remote.json": "c92b0674447e35a51b3f14e4515b099ad755577c4217530da456a88029099958",
+    "examples/spectral-points.json": "0c7cdef71b4e432e26ba65e1ad81142f2812be65ab93916d2d40ccb59b2f9a07",
+    "examples/spectral-windows.json": "dfaff5794c9cd8cad5ec06888e47ed32772ff5ab10cd0ebcaf65f215a2975716",
+    "examples/stoichiometry.json": "37efef8d2d0957322485578af3ad7e1a157463e34d88588b60475d939aacdcf7",
+    "examples/trajectory.json": "4bf252775db26e1866ecce8eb71e8439d238a86146ec2e01e7e2bee7318569c1",
+    "references/bounded-flux.md": "da144c27b1b607e48b3cb5a0407b681de3312930f8c35f6f43ef148fe12060a9",
+    "references/finite-aperture-exchange.md": "ddd71c4fea45e944b0c994de86a367dcc449621c799f782e60df24999718a09f",
+    "references/grouped-circulation-observability.md": "9bfe3c338c6ecbc8a1958ea40ffe0e2ed381bdb107283b7f3901932f90741e29",
+    "references/helper-contract.md": "036e83271bd1470d7c690e236cd25ad793e11e2c6f0c8f89980717120f0f15dd",
+    "references/nonreversible-flux-certificates.md": "f4985c98d07ba370c3fe5885f0f8f90dbb65618eb948b06cb61dbe17216496bf",
+    "references/partial-readout-circulation.md": "d6fa1542f83f92e08ce87c6db3f3611e0f9d6721327471d5907979d53ed58ea4",
+    "references/snapshot.md": "7b8ca5e4430d3caccd84b40639ab302a2465e5578bbf090fbf2cdb70cec61eeb",
+    "references/sources.md": "81c9a1b86729e69a0ae886847d9c0736e20cc0cedb6322cbb52d5930ea74823c",
+    "references/trajectory.md": "34f7d878a7f8e0943f0ee58ede265ef217996015a930f6dc1c1156510979f30c",
+    "scripts/bounded_flux.py": "aa722fa1f43cee658c02d490dc3b664148feb302e8fb45d04d2192a44af016ce",
+    "scripts/grouped_circulation.py": "568021fe037bf749a9dbe23b87cc4c7040444cc02c9bfaa3a8717e9b76ec016d",
+    "scripts/partial_circulation.py": "6f7aca8192b9dc55acb948e93247fd863eccb785c00f828b2478150ba9afabb2",
+    "scripts/reaction.py": "4a1700ff70b479e3f34b6634179dcb49b05aabb65980f544572a5d9a6bd55952",
+    "scripts/spectral_exchange.py": "e49ab47e1926fceb131990f02ffa2f6b34122cdf0963898fa59de94c78896312",
+    "scripts/test_bounded_flux.py": "5f2adfb64205ec35741207ee0f5b721348395d512a0182a1d6c9d3aa23582cdc",
+    "scripts/test_grouped_circulation.py": "b809aac4a5fe9d0ec55f4cb4d103b8871455f97926835643520ca5235435f4e3",
+    "scripts/test_partial_circulation.py": "41fe48d60ada52b5480a4b58f6929b1d0412ed43c5334ee70ba9bafe5c93848d",
+    "scripts/test_spectral_exchange.py": "9e2684005ca072f0fe2657318da26bb5ecf04b20421f499eb42f26c5ea7af2d6",
+    "scripts/test_uniformized_flux.py": "46abcf5d890995964284edaf6068c23b23bae5e91cce234dea57d4a4feff0972",
+    "scripts/uniformized_flux.py": "bf04fa623983616ee947f53ed09df5e4147ce524e3ed5b3c4ce35191dd17dfb6"
+  },
+  "selected_git_tree": "6ca4e740cb7931c4d68499dac4483a9d307df8b7",
+  "package_sha256": "7f9046ea4087d07215d917492a3f3bc72e93f7cd4ff02cf92bbf2f28b4de1736",
+  "package_bytes": 61984,
+  "changed_paths_relative_to_selected_baseline": [
+    "SKILL.md"
+  ],
+  "added_paths_relative_to_selected_baseline": [
+    "references/bounded-flux.md",
+    "scripts/bounded_flux.py",
+    "scripts/test_bounded_flux.py"
+  ],
+  "unchanged_selected_baseline_files": 31,
+  "removed_paths": [],
+  "functional_delta": "Add exact finite-capacity flux target range with attained endpoint witnesses and boundary identification, preserve structural, tracer, finite-aperture and circulation operations. Seven new test methods including 96 independent two-flux interval cases.",
+  "local_evidence": {
+    "original_test_methods": 62,
+    "selected_test_methods": 69,
+    "new_test_methods": 7,
+    "original_cli_examples": 12,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "new_operation_absence_red_tests": 7,
+    "independent_two_flux_interval_cases": 96,
+    "composition": {
+      "path": "tests/w06i/check_w06i_composition.py",
+      "blob": "1c7ba22ea71cda8e502a8cac77b339c405e20195",
+      "sha256": "db9e61e51147051e6c3007d610f89c04b0b41d284b1a889475e598d49139fabd",
+      "local_result_sha256": "78ffecb203844c1fc3b48faeb6c3d5ae42f49e8747be73896e206bb479e20202",
+      "status": "LOCAL_EXACT_SYNTHETIC_PASS",
+      "spatial_receipt_exact_recomputation": true,
+      "replacement": "measure-C",
+      "uncovered_direct_visit": "visit:visit-B",
+      "target_B_actual_guard": "NO_ADMITTED_EVIDENCE",
+      "authority": "NOT_GRANTED",
+      "population_menu_with_zero_fertility": [
+        "mixed-juvenile"
+      ],
+      "without_cap": "NO_SUFFICIENT_OFFERED_MENU",
+      "transport_cutoff_1_rival_targets": [
+        "1/2",
+        "3/2"
+      ],
+      "transport_cutoff_2_menu": [
+        "export0",
+        "export1"
+      ],
+      "transport_decoder": [
+        "-1/2",
+        "1"
+      ],
+      "nominal_target": "1",
+      "zero_net_gross_flux_range": [
+        "0",
+        "6"
+      ],
+      "forward_readout_gross_range": [
+        "4",
+        "4"
+      ],
+      "limits": "Original synthetic garden fixture and three distinct modeled channels; no transfer from extensive stock to point-level measurand, actual field observation, feasible physical preparation, ecological law or action authorization."
+    }
+  },
+  "validation": "Applicable original and selected local tests passed; all original CLI outputs byte-identical. Full package validator, archive CRC and member SHA-256 checks succeeded. Exact selected remote tree matches locally tested tree. PR/main admission CI pending.",
+  "limits": [
+    "Full local clone unavailable (DNS); exact remote PR and main CI pending. Separate owner suites and composition executed locally.",
+    "Conditional benign finite models and declared observation opportunities only. No ecological field evidence, physical preparation, kinetic law, actual intervention authorization, native installation or measured cognitive improvement.",
+    "Whole original seed container unverified. Reaction owner has no indexed historical tree or seed pin; complete current source verified. All protected/excluded work untouched."
+  ],
+  "rollback": "Scoped PR revert; retain all prior owner trees and historical evidence."
+}

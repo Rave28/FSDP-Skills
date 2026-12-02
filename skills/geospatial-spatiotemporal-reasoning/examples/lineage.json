@@ -1,0 +1,1 @@
+{"mode":"lineage","fit_cutoff":0,"train":[{"id":"upstream","roots":["storm-1"],"available_at":-6},{"id":"other","roots":["storm-2"],"available_at":-20}],"test":[{"id":"downstream","roots":["storm-1"],"available_at":11}]}

@@ -1,0 +1,142 @@
+{
+  "coverage_receipt": {
+    "cutoff": "2026-11-29T12:00:00+00:00",
+    "plan_sha256": "2177079fcc706a3f54d7fe85d5817d3444a7f8a30374a7078618fd8bf7e739ee",
+    "record_set_sha256": "ebab141ae9a6aa42387b1d9090a567cebd5e863ae6dd0704f60c3ea0b2828364",
+    "rejected": [
+      {
+        "event_id": "event-B1",
+        "observation_id": "B1",
+        "reason": "stale/mismatched station support",
+        "record_sha256": "289e2bcde4a2bc18dca78b4966a1efa8b49f31c5e60b9d89b0fbe75ebaf2197a",
+        "visit_id": "visit-B"
+      }
+    ],
+    "scope": "Supplied local point-zone coverage only; not area coverage, actual geolocation, sample representativeness or hydrologic connectivity.",
+    "visits": [
+      {
+        "matches": [
+          {
+            "event_id": "event-A1",
+            "observation_id": "A1",
+            "record_sha256": "b78d3e3be66d40cf15a4a34e7aa7c9c35b376d1cf81494683befff4309153367"
+          }
+        ],
+        "quantity": "standing-water-depth",
+        "station_id": "A",
+        "status": "COVERED",
+        "support_sha256": "c8b1b2cea966141a7dfbd8b32d687da0cf4a101a8b9c62bfd31fe5deb3987dc0",
+        "visit_id": "visit-A"
+      },
+      {
+        "matches": [
+          {
+            "event_id": "event-B2",
+            "observation_id": "B2",
+            "record_sha256": "02b9dbcb857f1c06183107db05f4af93c9cd8f818d55003c58fc38b032816517"
+          }
+        ],
+        "quantity": "standing-water-depth",
+        "station_id": "B",
+        "status": "COVERED",
+        "support_sha256": "b287c152258b79a91fdfe6316eb81e3a3acded36ac072e4f5e8736d4d9e1b8c0",
+        "visit_id": "visit-B"
+      }
+    ]
+  },
+  "measurement_receipt": {
+    "calibration_set_sha256": "9c2e1690a65e2918994ac0241e89a018f89f3a04d0f961267fbff7f7e51a2999",
+    "cutoff": "2026-11-29T12:00:00+00:00",
+    "policy_sha256": "7579e1a7b3fcfc0158d52ea3ff96f351a6d9df5e26d5c31c23faf36695a854e3",
+    "record_set_sha256": "ebab141ae9a6aa42387b1d9090a567cebd5e863ae6dd0704f60c3ea0b2828364",
+    "records": [
+      {
+        "calibration_id": "cal-A1",
+        "calibration_sha256": "3ecfe52b109e40c7f908eda0e6fe4eb6eaa2b6fce8beb7774a3e80127a895b8e",
+        "configuration_id": "cfg-A",
+        "corrected_value": "10",
+        "event_id": "event-A1",
+        "evidence_kind": "SYNTHETIC",
+        "hard_radius": "2",
+        "interval": [
+          "8",
+          "12"
+        ],
+        "observation_id": "A1",
+        "observed_at": "2026-11-29T10:00:00+00:00",
+        "quantity": "standing-water-depth",
+        "record_sha256": "b78d3e3be66d40cf15a4a34e7aa7c9c35b376d1cf81494683befff4309153367",
+        "status": "ADMITTED_CONDITIONAL",
+        "unit": "mm"
+      },
+      {
+        "calibration_id": "cal-B1",
+        "configuration_id": "cfg-B",
+        "event_id": "event-B1",
+        "evidence_kind": "SYNTHETIC",
+        "observation_id": "B1",
+        "quantity": "standing-water-depth",
+        "reason": "setup inspection not established for current configuration",
+        "record_sha256": "289e2bcde4a2bc18dca78b4966a1efa8b49f31c5e60b9d89b0fbe75ebaf2197a",
+        "status": "HELD",
+        "unit": "mm"
+      },
+      {
+        "calibration_id": "cal-B2",
+        "calibration_sha256": "4b228d16f771c8a08c1263857315439dd018e5f19b8c72320b2476b3ab9c4f6d",
+        "configuration_id": "cfg-B",
+        "corrected_value": "20",
+        "event_id": "event-B2",
+        "evidence_kind": "SYNTHETIC",
+        "hard_radius": "2",
+        "interval": [
+          "18",
+          "22"
+        ],
+        "observation_id": "B2",
+        "observed_at": "2026-11-29T10:30:00+00:00",
+        "quantity": "standing-water-depth",
+        "record_sha256": "02b9dbcb857f1c06183107db05f4af93c9cd8f818d55003c58fc38b032816517",
+        "status": "ADMITTED_CONDITIONAL",
+        "unit": "mm"
+      }
+    ],
+    "scope": "Conditional hard intervals for supplied records only; no authentication, correlation cancellation, field accuracy or safety claim."
+  },
+  "review": {
+    "calibration_set_sha256": "9c2e1690a65e2918994ac0241e89a018f89f3a04d0f961267fbff7f7e51a2999",
+    "cutoff": "2026-11-29T12:00:00Z",
+    "evidence_kind": "SYNTHETIC",
+    "guards": [
+      {
+        "configuration_id": "cfg-A",
+        "id": "depth-A",
+        "quantity": "standing-water-depth",
+        "relation": "<=",
+        "station_id": "A",
+        "threshold": 20,
+        "unit": "mm",
+        "visit_id": "visit-A"
+      },
+      {
+        "configuration_id": "cfg-B",
+        "id": "depth-B",
+        "quantity": "standing-water-depth",
+        "relation": "<=",
+        "station_id": "B",
+        "threshold": 20,
+        "unit": "mm",
+        "visit_id": "visit-B"
+      }
+    ],
+    "measurement_policy_sha256": "7579e1a7b3fcfc0158d52ea3ff96f351a6d9df5e26d5c31c23faf36695a854e3",
+    "record_set_sha256": "ebab141ae9a6aa42387b1d9090a567cebd5e863ae6dd0704f60c3ea0b2828364",
+    "required_visits": [
+      "visit-A",
+      "visit-B"
+    ],
+    "review_id": "fictional-garden",
+    "revision": "uncertain_threshold",
+    "visit_plan_sha256": "2177079fcc706a3f54d7fe85d5817d3444a7f8a30374a7078618fd8bf7e739ee"
+  }
+}

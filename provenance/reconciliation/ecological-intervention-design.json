@@ -1,0 +1,220 @@
+{
+  "name": "ecological-intervention-design",
+  "stage": "W06I.1",
+  "version": "1.3",
+  "decision": "RECOVER_COMPLETE_CURRENT_READER_BACKUP_TREE",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "25726accc0f26b85e8efca0dde74492fc0dd2dc1",
+  "base_tree": "c163f689e864869fe766ea0490de332ac2c78b5b",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "batch": "W06E2",
+    "pr": 86,
+    "pr_head": "09ba9351e1aeb566235426cd77d50c3b1c7ccd19",
+    "pr_ci": 46819701318,
+    "pr_ci_conclusion": "success",
+    "merge": "25726accc0f26b85e8efca0dde74492fc0dd2dc1",
+    "tree": "c163f689e864869fe766ea0490de332ac2c78b5b",
+    "main_ci": 46819869646,
+    "main_ci_conclusion": "success",
+    "successful_steps": 70
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "462d5f3bca4d7d89522129eef6270dc8dfd5bb796914e26718bfe853d956aed0",
+    "mounted_git_tree": "0da2f4b0aedec75f741f6267040cecece40f58a4",
+    "mounted_file_count": 18,
+    "selected_baseline_tree": "6a46e630ac65a23d6dd6d482c943057646c7598a",
+    "selected_baseline_file_count": 22,
+    "backup_to_mount_delta": {
+      "missing": [
+        "examples/monitoring-alternatives.json",
+        "references/monitoring-alternatives.md",
+        "scripts/monitoring_alternatives.py",
+        "tests/test_monitoring_alternatives.py"
+      ],
+      "added": [],
+      "changed": [
+        "SKILL.md"
+      ]
+    },
+    "current_reader_reconstructed_full_selected_baseline_tree_matches": true,
+    "baseline_selection": "EXACT_READER_BACKUP_HISTORICAL_V1_3_OVER_OLDER_MOUNT_V1_2",
+    "seed_entry_sha256": "462d5f3bca4d7d89522129eef6270dc8dfd5bb796914e26718bfe853d956aed0",
+    "seed_status": "MATCHING_CURRENT_ENTRY_PIN",
+    "seed_container_verified": false,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [
+      {
+        "tree_sha256": "1059e7785e0c803e4654711bf3101d33a440073c3e152a2fbe8a2bb9625ad1de",
+        "file_count": 7,
+        "exact_original_archives": [
+          {
+            "sha256": "b4da973965c8a63096b6757be5447c08e40e7b8433facb0c912da4b1054b62ab",
+            "object": "objects/b4/b4da973965c8a63096b6757be5447c08e40e7b8433facb0c912da4b1054b62ab.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      },
+      {
+        "tree_sha256": "a319661673e5ac3a7b6e2859795ee2860c8e0f14d131a2398aeafbfcaa1cc620",
+        "file_count": 8,
+        "exact_original_archives": [
+          {
+            "sha256": "ad93c8d8d95443997d75498de3e2268a3dd30d725a21c5b75fc70eb87841cff4",
+            "object": "objects/ad/ad93c8d8d95443997d75498de3e2268a3dd30d725a21c5b75fc70eb87841cff4.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      },
+      {
+        "tree_sha256": "a12408ee87e9215537b7aff8b54c8d41f46ab00c3dd6b837bcfcf675610ba5ba",
+        "file_count": 18,
+        "exact_original_archives": [
+          {
+            "sha256": "a3901c9d3fb7123d80b3b2c9aa15d8b7d95e2d2ca1122628f37b1fab18196207",
+            "object": "objects/a3/a3901c9d3fb7123d80b3b2c9aa15d8b7d95e2d2ca1122628f37b1fab18196207.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          },
+          {
+            "sha256": "3f1eb8236a80b27c47423f4ee0ce97e144c3e4ac03ad73aba1b947bcfbd7d672",
+            "object": "objects/3f/3f1eb8236a80b27c47423f4ee0ce97e144c3e4ac03ad73aba1b947bcfbd7d672.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      },
+      {
+        "tree_sha256": "73d154492704117a9aa8f60094da1640a39d6785c87980c26408f74b7825b857",
+        "file_count": 22,
+        "exact_original_archives": [
+          {
+            "sha256": "7528c10ff4df46dfe5c2bc881c63ffa993e8a4a32628c729a48f8f4dee331385",
+            "object": "objects/75/7528c10ff4df46dfe5c2bc881c63ffa993e8a4a32628c729a48f8f4dee331385.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          },
+          {
+            "sha256": "bed1b9138c6669402ddf222f482f378f72f5092edfaa16002d0612794572ce8d",
+            "object": "objects/be/bed1b9138c6669402ddf222f482f378f72f5092edfaa16002d0612794572ce8d.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      }
+    ],
+    "source_binding_local_sha256": "abfd9f5b5d5ebdff84a7b7626a8375cb81cca2cfba68a4831dbc196ed374b350",
+    "selected_manifest_local_sha256": "b4ca6f81a7610615be265841569f5062d5ed1f4c372633dd77d9680c46dcd4db",
+    "exact_local_transfer_blob": "b08bb3875f8878a368518508a797ef0dca325fa4",
+    "repository_collision": "ABSENT_FROM_CURRENT_CATALOG_AND_SKILLS",
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "462d5f3bca4d7d89522129eef6270dc8dfd5bb796914e26718bfe853d956aed0",
+    "agents/openai.yaml": "117db6cc50ffe7ba2d55054272861956d2b0758fb8b7e8992e27b50c4d6e00c3",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/monitor-review.json": "f6d1ee24e33dc7291918675c1f6037f521e9fc2a7eb0432803456cbaca5151dd",
+    "examples/monitoring-alternatives.json": "8b612df799b6cf4ebe14e0616a90d980d0e865415edbcb72f334f49e8f8bbfac",
+    "examples/one-season-tradeoff.json": "8b1fc3d848e4b1069a9015ab48e9c3c48f350f2439536959aea410f2e07a6c67",
+    "examples/seasonal-storage.json": "e2dac8e139295af9eebad26477168a862562b956e2ae4413ac65343a03119d4f",
+    "examples/shared-prefix-loss.json": "4cc17cacb6620ab146f50d01dd1a93d0a57f5d7b87442c82dd463453c6f5e35f",
+    "examples/stepping-refuges.json": "51dccba162ba69d589de0f0152c394bd5e309f92f0dfcd9ec1f9e344e251fa31",
+    "references/monitor-review.md": "19ca4f296905adb54030fef3de3c606e6843a4d1ad594d1254de0dd1f2b043a2",
+    "references/monitoring-alternatives.md": "01b12f4c82b731ba2090a9ff8c2897becd5386de1af1b29ca88d1b6cb3a3307a",
+    "references/phased-habitat-contract.md": "ca753ecbafc1cf0ab89986c57212ec2d6b0d6b0dbbd608fe2f929369a6b2ed6a",
+    "references/seasonal-water-contract.md": "0345553d6799c7753db01cacbe7faa8820f12bc6b7b2cfac3ff845f3ff9081e6",
+    "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+    "scripts/monitor_review.py": "dd7f2bdccf6bf15847af20ea0dd5fe06bd8a9f1f2678afaa673d0601f201438a",
+    "scripts/monitoring_alternatives.py": "1d87a49b14f5057e3095eaffc505f322eec75269f0294c506710c64f07e71a63",
+    "scripts/phased_habitat.py": "6235f8966b0991a99f6b208cea7489b5efe2ebdea28981033362607135d73676",
+    "scripts/seasonal_water.py": "03e4226eed4f73b36115e5de695b6ac07d9820ea280db76a8e93f7ad71c54432",
+    "tests/test_monitor_review.py": "8c849687ee70616c066ba8bb15ccf2fb04b7dcd4474e1f77ed268435369560d1",
+    "tests/test_monitoring_alternatives.py": "649a48b7c54d1023e6beac263a8ad06b4a1fd7d75779a1a99b0cdffcc39595ba",
+    "tests/test_phased_habitat.py": "f52cb780b9831d839b360d1c06faa075ab59183861f764003ffca2541f586d88",
+    "tests/test_seasonal_water.py": "d890b7b89026b371d253960b2b5f25724214e13086d7724761e4eff723b2fe30"
+  },
+  "selected_git_tree": "6a46e630ac65a23d6dd6d482c943057646c7598a",
+  "package_sha256": "50793407e309caf78e4722f4ab570aa7e1aa1097380c96a8074e6a4980de8a36",
+  "package_bytes": 42701,
+  "changed_paths_relative_to_selected_baseline": [],
+  "added_paths_relative_to_selected_baseline": [],
+  "unchanged_selected_baseline_files": 22,
+  "removed_paths": [],
+  "functional_delta": "Recover exact complete v1.3 reader/backup/historical tree over older v1.2 mounted source. Restore four monitoring alternatives resources and matching entrypoint without modifying any selected source byte. All 68 original methods and six CLI examples preserved; separate actual spatial receipt recomputation and protected direct visit witness.",
+  "local_evidence": {
+    "original_test_methods": 68,
+    "selected_test_methods": 68,
+    "new_test_methods": 0,
+    "original_cli_examples": 6,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "new_operation_absence_red_tests": 0,
+    "independent_two_flux_interval_cases": 0,
+    "composition": {
+      "path": "tests/w06i/check_w06i_composition.py",
+      "blob": "1c7ba22ea71cda8e502a8cac77b339c405e20195",
+      "sha256": "db9e61e51147051e6c3007d610f89c04b0b41d284b1a889475e598d49139fabd",
+      "local_result_sha256": "78ffecb203844c1fc3b48faeb6c3d5ae42f49e8747be73896e206bb479e20202",
+      "status": "LOCAL_EXACT_SYNTHETIC_PASS",
+      "spatial_receipt_exact_recomputation": true,
+      "replacement": "measure-C",
+      "uncovered_direct_visit": "visit:visit-B",
+      "target_B_actual_guard": "NO_ADMITTED_EVIDENCE",
+      "authority": "NOT_GRANTED",
+      "population_menu_with_zero_fertility": [
+        "mixed-juvenile"
+      ],
+      "without_cap": "NO_SUFFICIENT_OFFERED_MENU",
+      "transport_cutoff_1_rival_targets": [
+        "1/2",
+        "3/2"
+      ],
+      "transport_cutoff_2_menu": [
+        "export0",
+        "export1"
+      ],
+      "transport_decoder": [
+        "-1/2",
+        "1"
+      ],
+      "nominal_target": "1",
+      "zero_net_gross_flux_range": [
+        "0",
+        "6"
+      ],
+      "forward_readout_gross_range": [
+        "4",
+        "4"
+      ],
+      "limits": "Original synthetic garden fixture and three distinct modeled channels; no transfer from extensive stock to point-level measurand, actual field observation, feasible physical preparation, ecological law or action authorization."
+    }
+  },
+  "validation": "Applicable original and selected local tests passed; all original CLI outputs byte-identical. Full package validator, archive CRC and member SHA-256 checks succeeded. Exact selected remote tree matches locally tested tree. PR/main admission CI pending.",
+  "limits": [
+    "Full local clone unavailable (DNS); exact remote PR and main CI pending. Separate owner suites and composition executed locally.",
+    "Conditional benign finite models and declared observation opportunities only. No ecological field evidence, physical preparation, kinetic law, actual intervention authorization, native installation or measured cognitive improvement.",
+    "Whole original seed container unverified. Reaction owner has no indexed historical tree or seed pin; complete current source verified. All protected/excluded work untouched."
+  ],
+  "rollback": "Scoped PR revert; retain all prior owner trees and historical evidence.",
+  "recovered_resources": {
+    "paths": [
+      "examples/monitoring-alternatives.json",
+      "references/monitoring-alternatives.md",
+      "scripts/monitoring_alternatives.py",
+      "tests/test_monitoring_alternatives.py"
+    ],
+    "entrypoint": "SKILL.md",
+    "older_mount_tree": "0da2f4b0aedec75f741f6267040cecece40f58a4",
+    "complete_current_tree": "6a46e630ac65a23d6dd6d482c943057646c7598a",
+    "matching_historical_tree": "73d154492704117a9aa8f60094da1640a39d6785c87980c26408f74b7825b857",
+    "source_archive_sha256": [
+      "7528c10ff4df46dfe5c2bc881c63ffa993e8a4a32628c729a48f8f4dee331385",
+      "bed1b9138c6669402ddf222f482f378f72f5092edfaa16002d0612794572ce8d"
+    ],
+    "decision": "Restore complete exact current source; no in-place mount mutation."
+  }
+}

@@ -1,0 +1,12 @@
+interface:
+  display_name: Biological Population Mechanisms
+  short_description: Discriminate benign life-cycle and population mechanisms
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

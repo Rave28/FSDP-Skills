@@ -1,0 +1,678 @@
+{
+  "calibrations": [
+    {
+      "available_at": "2026-11-29T08:15:00Z",
+      "binding": {
+        "configuration_signature": "6e442b0eea66c24f64fc5467475d89af10ef216c74c9df2ac0691a19452398b2",
+        "datum_id": "DEMO-DATUM-A",
+        "instrument_serial": "PAPER-DEMO-A"
+      },
+      "established_at": "2026-11-29T08:00:00Z",
+      "evidence_kind": "SYNTHETIC",
+      "hard_errors": {
+        "mounting": "1/2",
+        "reading": 1,
+        "reference": "1/2"
+      },
+      "id": "cal-A1",
+      "offset": 0,
+      "quantity": "standing-water-depth",
+      "raw_range": [
+        0,
+        100
+      ],
+      "scale": 1,
+      "source": "fictional calibration/cal-A1",
+      "status": "ADMITTED",
+      "unit": "mm",
+      "valid_from": "2026-11-29T09:00:00Z",
+      "valid_until": "2026-11-29T11:30:00Z"
+    },
+    {
+      "available_at": "2026-11-29T08:15:00Z",
+      "binding": {
+        "configuration_signature": "6e442b0eea66c24f64fc5467475d89af10ef216c74c9df2ac0691a19452398b2",
+        "datum_id": "DEMO-DATUM-B",
+        "instrument_serial": "PAPER-DEMO-B"
+      },
+      "established_at": "2026-11-29T08:00:00Z",
+      "evidence_kind": "SYNTHETIC",
+      "hard_errors": {
+        "mounting": "1/2",
+        "reading": 1,
+        "reference": "1/2"
+      },
+      "id": "cal-B1",
+      "offset": 0,
+      "quantity": "standing-water-depth",
+      "raw_range": [
+        0,
+        100
+      ],
+      "scale": 1,
+      "source": "fictional calibration/cal-B1",
+      "status": "ADMITTED",
+      "unit": "mm",
+      "valid_from": "2026-11-29T09:00:00Z",
+      "valid_until": "2026-11-29T11:30:00Z"
+    },
+    {
+      "available_at": "2026-11-29T08:15:00Z",
+      "binding": {
+        "configuration_signature": "ec73858841f8ba62651b94e6e2fb54cee31577a5bee602f0f7496c5ba4b13edf",
+        "datum_id": "DEMO-DATUM-B",
+        "instrument_serial": "PAPER-DEMO-B"
+      },
+      "established_at": "2026-11-29T08:00:00Z",
+      "evidence_kind": "SYNTHETIC",
+      "hard_errors": {
+        "mounting": "1/2",
+        "reading": 1,
+        "reference": "1/2"
+      },
+      "id": "cal-B2",
+      "offset": 0,
+      "quantity": "standing-water-depth",
+      "raw_range": [
+        0,
+        110
+      ],
+      "scale": 1,
+      "source": "fictional calibration/cal-B2",
+      "status": "ADMITTED",
+      "unit": "mm",
+      "valid_from": "2026-11-29T09:00:00Z",
+      "valid_until": "2026-11-29T11:30:00Z"
+    },
+    {
+      "available_at": "2026-11-29T08:15:00Z",
+      "binding": {
+        "configuration_signature": "ec73858841f8ba62651b94e6e2fb54cee31577a5bee602f0f7496c5ba4b13edf",
+        "datum_id": "DEMO-DATUM-C",
+        "instrument_serial": "PAPER-DEMO-C"
+      },
+      "established_at": "2026-11-29T08:00:00Z",
+      "evidence_kind": "SYNTHETIC",
+      "hard_errors": {
+        "mounting": "1/2",
+        "reading": 1,
+        "reference": "1/2"
+      },
+      "id": "cal-C",
+      "offset": 0,
+      "quantity": "standing-water-depth",
+      "raw_range": [
+        0,
+        110
+      ],
+      "scale": 1,
+      "source": "synthetic replacement calibration C",
+      "status": "ADMITTED",
+      "unit": "mm",
+      "valid_from": "2026-11-29T09:00:00Z",
+      "valid_until": "2026-11-29T11:30:00Z"
+    },
+    {
+      "available_at": "2026-11-29T08:15:00Z",
+      "binding": {
+        "configuration_signature": "ec73858841f8ba62651b94e6e2fb54cee31577a5bee602f0f7496c5ba4b13edf",
+        "datum_id": "DEMO-DATUM-D",
+        "instrument_serial": "PAPER-DEMO-D"
+      },
+      "established_at": "2026-11-29T08:00:00Z",
+      "evidence_kind": "SYNTHETIC",
+      "hard_errors": {
+        "mounting": "1/2",
+        "reading": 1,
+        "reference": "1/2"
+      },
+      "id": "cal-D",
+      "offset": 0,
+      "quantity": "standing-water-depth",
+      "raw_range": [
+        0,
+        110
+      ],
+      "scale": 1,
+      "source": "synthetic replacement calibration D",
+      "status": "ADMITTED",
+      "unit": "mm",
+      "valid_from": "2026-11-29T09:00:00Z",
+      "valid_until": "2026-11-29T11:30:00Z"
+    }
+  ],
+  "coverage_receipt": {
+    "cutoff": "2026-11-29T10:40:00+00:00",
+    "plan_sha256": "14d8065a832a3fc60d44bdc1f9821d9d6b444ad6779880db513d399865cec22b",
+    "record_set_sha256": "c333cd0e615d85093cbbafc32df58360b3abcc56d104331e13578d27e0670cd7",
+    "rejected": [
+      {
+        "event_id": "event-B1",
+        "observation_id": "B1",
+        "reason": "stale/mismatched station support",
+        "record_sha256": "289e2bcde4a2bc18dca78b4966a1efa8b49f31c5e60b9d89b0fbe75ebaf2197a",
+        "visit_id": "visit-B"
+      }
+    ],
+    "scope": "Supplied local point-zone coverage only; not area coverage, actual geolocation, sample representativeness or hydrologic connectivity.",
+    "visits": [
+      {
+        "matches": [
+          {
+            "event_id": "event-A1",
+            "observation_id": "A1",
+            "record_sha256": "b78d3e3be66d40cf15a4a34e7aa7c9c35b376d1cf81494683befff4309153367"
+          }
+        ],
+        "quantity": "standing-water-depth",
+        "station_id": "A",
+        "status": "COVERED",
+        "support_sha256": "c8b1b2cea966141a7dfbd8b32d687da0cf4a101a8b9c62bfd31fe5deb3987dc0",
+        "visit_id": "visit-A"
+      },
+      {
+        "matches": [],
+        "quantity": "standing-water-depth",
+        "station_id": "B",
+        "status": "OPEN_UNFILLED",
+        "support_sha256": "b287c152258b79a91fdfe6316eb81e3a3acded36ac072e4f5e8736d4d9e1b8c0",
+        "visit_id": "visit-B"
+      },
+      {
+        "matches": [],
+        "quantity": "standing-water-depth",
+        "station_id": "C",
+        "status": "OPEN_UNFILLED",
+        "support_sha256": "0a357902b2d017c8415bb2bcbaef1aaee7bce1375e17aca56b7ab31d39277227",
+        "visit_id": "visit-C"
+      },
+      {
+        "matches": [],
+        "quantity": "standing-water-depth",
+        "station_id": "D",
+        "status": "OPEN_UNFILLED",
+        "support_sha256": "437a233132251107397cc35cc7d8715231f3e9d3ee6846f1af5dd42a9725e505",
+        "visit_id": "visit-D"
+      }
+    ]
+  },
+  "cutoff": "2026-11-29T10:40:00Z",
+  "measurement_receipt": {
+    "calibration_set_sha256": "4f68ba6428f674990df46494cfcc367bc631ad8c81bce63b88bcb6d6bcaa625b",
+    "cutoff": "2026-11-29T10:40:00+00:00",
+    "policy_sha256": "15618ab40044223dda081e7bf6abe122a4a5ca990bbf106080e339e16c3cf4e9",
+    "record_set_sha256": "c333cd0e615d85093cbbafc32df58360b3abcc56d104331e13578d27e0670cd7",
+    "records": [
+      {
+        "calibration_id": "cal-A1",
+        "calibration_sha256": "3ecfe52b109e40c7f908eda0e6fe4eb6eaa2b6fce8beb7774a3e80127a895b8e",
+        "configuration_id": "cfg-A",
+        "corrected_value": "10",
+        "event_id": "event-A1",
+        "evidence_kind": "SYNTHETIC",
+        "hard_radius": "2",
+        "interval": [
+          "8",
+          "12"
+        ],
+        "observation_id": "A1",
+        "observed_at": "2026-11-29T10:00:00+00:00",
+        "quantity": "standing-water-depth",
+        "record_sha256": "b78d3e3be66d40cf15a4a34e7aa7c9c35b376d1cf81494683befff4309153367",
+        "status": "ADMITTED_CONDITIONAL",
+        "unit": "mm"
+      },
+      {
+        "calibration_id": "cal-B1",
+        "configuration_id": "cfg-B",
+        "event_id": "event-B1",
+        "evidence_kind": "SYNTHETIC",
+        "observation_id": "B1",
+        "quantity": "standing-water-depth",
+        "reason": "setup inspection not established for current configuration",
+        "record_sha256": "289e2bcde4a2bc18dca78b4966a1efa8b49f31c5e60b9d89b0fbe75ebaf2197a",
+        "status": "HELD",
+        "unit": "mm"
+      }
+    ],
+    "scope": "Conditional hard intervals for supplied records only; no authentication, correlation cancellation, field accuracy or safety claim."
+  },
+  "plan": {
+    "plan_id": "fictional-garden",
+    "revision": "s2-monitor-alternatives-r1",
+    "stations": [
+      {
+        "bounds_mm": [
+          100,
+          100,
+          300,
+          300
+        ],
+        "crs": "LOCAL_MM:fictional-garden",
+        "id": "A",
+        "quantity": "standing-water-depth",
+        "revision": "a1",
+        "support_kind": "POINT_ZONE"
+      },
+      {
+        "bounds_mm": [
+          700,
+          400,
+          900,
+          600
+        ],
+        "crs": "LOCAL_MM:fictional-garden",
+        "id": "B",
+        "quantity": "standing-water-depth",
+        "revision": "b2",
+        "support_kind": "POINT_ZONE"
+      },
+      {
+        "bounds_mm": [
+          920,
+          470,
+          980,
+          530
+        ],
+        "crs": "LOCAL_MM:fictional-garden",
+        "id": "C",
+        "quantity": "standing-water-depth",
+        "revision": "1",
+        "support_kind": "POINT_ZONE"
+      },
+      {
+        "bounds_mm": [
+          760,
+          605,
+          840,
+          665
+        ],
+        "crs": "LOCAL_MM:fictional-garden",
+        "id": "D",
+        "quantity": "standing-water-depth",
+        "revision": "1",
+        "support_kind": "POINT_ZONE"
+      }
+    ],
+    "visits": [
+      {
+        "end": "2026-11-29T11:00:00Z",
+        "id": "visit-A",
+        "start": "2026-11-29T09:30:00Z",
+        "station_id": "A"
+      },
+      {
+        "end": "2026-11-29T11:00:00Z",
+        "id": "visit-B",
+        "start": "2026-11-29T09:30:00Z",
+        "station_id": "B"
+      },
+      {
+        "end": "2026-11-29T11:00:00Z",
+        "id": "visit-C",
+        "start": "2026-11-29T10:40:00Z",
+        "station_id": "C"
+      },
+      {
+        "end": "2026-11-29T11:00:00Z",
+        "id": "visit-D",
+        "start": "2026-11-29T10:40:00Z",
+        "station_id": "D"
+      }
+    ]
+  },
+  "policy": {
+    "configurations": [
+      {
+        "binding": {
+          "configuration_signature": "6e442b0eea66c24f64fc5467475d89af10ef216c74c9df2ac0691a19452398b2",
+          "datum_id": "DEMO-DATUM-A",
+          "instrument_serial": "PAPER-DEMO-A"
+        },
+        "id": "cfg-A",
+        "max_setup_age_seconds": 7200,
+        "quantity": "standing-water-depth",
+        "required_error_terms": [
+          "reference",
+          "reading",
+          "mounting"
+        ],
+        "unit": "mm"
+      },
+      {
+        "binding": {
+          "configuration_signature": "ec73858841f8ba62651b94e6e2fb54cee31577a5bee602f0f7496c5ba4b13edf",
+          "datum_id": "DEMO-DATUM-B",
+          "instrument_serial": "PAPER-DEMO-B"
+        },
+        "id": "cfg-B",
+        "max_setup_age_seconds": 7200,
+        "quantity": "standing-water-depth",
+        "required_error_terms": [
+          "reference",
+          "reading",
+          "mounting"
+        ],
+        "unit": "mm"
+      },
+      {
+        "binding": {
+          "configuration_signature": "ec73858841f8ba62651b94e6e2fb54cee31577a5bee602f0f7496c5ba4b13edf",
+          "datum_id": "DEMO-DATUM-C",
+          "instrument_serial": "PAPER-DEMO-C"
+        },
+        "id": "cfg-C",
+        "max_setup_age_seconds": 7200,
+        "quantity": "standing-water-depth",
+        "required_error_terms": [
+          "reference",
+          "reading",
+          "mounting"
+        ],
+        "unit": "mm"
+      },
+      {
+        "binding": {
+          "configuration_signature": "ec73858841f8ba62651b94e6e2fb54cee31577a5bee602f0f7496c5ba4b13edf",
+          "datum_id": "DEMO-DATUM-D",
+          "instrument_serial": "PAPER-DEMO-D"
+        },
+        "id": "cfg-D",
+        "max_setup_age_seconds": 7200,
+        "quantity": "standing-water-depth",
+        "required_error_terms": [
+          "reference",
+          "reading",
+          "mounting"
+        ],
+        "unit": "mm"
+      }
+    ],
+    "policy_id": "garden-depth",
+    "revision": "p2-monitor-alternatives-r1"
+  },
+  "records": [
+    {
+      "available_at": "2026-11-29T10:40:00Z",
+      "binding": {
+        "configuration_signature": "6e442b0eea66c24f64fc5467475d89af10ef216c74c9df2ac0691a19452398b2",
+        "datum_id": "DEMO-DATUM-A",
+        "instrument_serial": "PAPER-DEMO-A"
+      },
+      "calibration_id": "cal-A1",
+      "configuration_id": "cfg-A",
+      "crs": "LOCAL_MM:fictional-garden",
+      "event_id": "event-A1",
+      "evidence_kind": "SYNTHETIC",
+      "location_error_mm": [
+        5,
+        5
+      ],
+      "observation_id": "A1",
+      "observed_at": "2026-11-29T10:00:00Z",
+      "point_mm": [
+        200,
+        200
+      ],
+      "quantity": "standing-water-depth",
+      "reading": 10,
+      "result_at": "2026-11-29T10:00:00Z",
+      "setup_check": {
+        "available_at": "2026-11-29T09:01:00Z",
+        "binding": {
+          "configuration_signature": "6e442b0eea66c24f64fc5467475d89af10ef216c74c9df2ac0691a19452398b2",
+          "datum_id": "DEMO-DATUM-A",
+          "instrument_serial": "PAPER-DEMO-A"
+        },
+        "checked_at": "2026-11-29T09:00:00Z",
+        "evidence_kind": "SYNTHETIC",
+        "source": "fictional setup check/A1",
+        "status": "PASS"
+      },
+      "source": "fictional field form/A1",
+      "station_id": "A",
+      "support_kind": "POINT_ZONE",
+      "support_revision": "a1",
+      "support_sha256": "c8b1b2cea966141a7dfbd8b32d687da0cf4a101a8b9c62bfd31fe5deb3987dc0",
+      "unit": "mm",
+      "visit_id": "visit-A"
+    },
+    {
+      "available_at": "2026-11-29T10:40:00Z",
+      "binding": {
+        "configuration_signature": "6e442b0eea66c24f64fc5467475d89af10ef216c74c9df2ac0691a19452398b2",
+        "datum_id": "DEMO-DATUM-B",
+        "instrument_serial": "PAPER-DEMO-B"
+      },
+      "calibration_id": "cal-B1",
+      "configuration_id": "cfg-B",
+      "crs": "LOCAL_MM:fictional-garden",
+      "event_id": "event-B1",
+      "evidence_kind": "SYNTHETIC",
+      "location_error_mm": [
+        5,
+        5
+      ],
+      "observation_id": "B1",
+      "observed_at": "2026-11-29T10:00:00Z",
+      "point_mm": [
+        800,
+        200
+      ],
+      "quantity": "standing-water-depth",
+      "reading": 15,
+      "result_at": "2026-11-29T10:00:00Z",
+      "setup_check": {
+        "available_at": "2026-11-29T09:01:00Z",
+        "binding": {
+          "configuration_signature": "6e442b0eea66c24f64fc5467475d89af10ef216c74c9df2ac0691a19452398b2",
+          "datum_id": "DEMO-DATUM-B",
+          "instrument_serial": "PAPER-DEMO-B"
+        },
+        "checked_at": "2026-11-29T09:00:00Z",
+        "evidence_kind": "SYNTHETIC",
+        "source": "fictional setup check/B1",
+        "status": "PASS"
+      },
+      "source": "fictional field form/B1",
+      "station_id": "B",
+      "support_kind": "POINT_ZONE",
+      "support_revision": "b1",
+      "support_sha256": "27d6f68d1d6da6c16790130595bd39cd7ab5396a18469e464ebe12cd0eaf9fee",
+      "unit": "mm",
+      "visit_id": "visit-B"
+    }
+  ],
+  "spec": {
+    "bridges": [
+      {
+        "available_at": "2026-11-29T10:30:00Z",
+        "configuration_sha256": "3ad3d45ccb182d1519b51d69c0feb3fbf94692a2189a27e5cee08358af110be2",
+        "datum_radius": 0,
+        "evidence_kind": "SYNTHETIC",
+        "id": "A-from-A",
+        "source": "authored scenario assumption: uniform local spatial L1 and temporal hard bound over approved same-regime source/target pair, common reference with zero residual datum difference; not measured",
+        "source_datum_id": "DEMO-DATUM-A",
+        "spatial_rate": "1/200",
+        "station_id": "A",
+        "station_sha256": "c8b1b2cea966141a7dfbd8b32d687da0cf4a101a8b9c62bfd31fe5deb3987dc0",
+        "status": "ADMITTED",
+        "target_id": "A",
+        "target_sha256": "c9869f8ffa9c10d0a999cd0f245f12e9a562406d787b2a5ec066f7f66e0b6553",
+        "temporal_rate": "1/1800",
+        "valid_from": "2026-11-29T09:00:00Z",
+        "valid_until": "2026-11-29T11:30:00Z"
+      },
+      {
+        "available_at": "2026-11-29T10:30:00Z",
+        "configuration_sha256": "263cc7143acc97ce581d0986095a8fae6cdc059270d80c499da1de0b0af78d42",
+        "datum_radius": 0,
+        "evidence_kind": "SYNTHETIC",
+        "id": "B-from-B",
+        "source": "authored scenario assumption: uniform local spatial L1 and temporal hard bound over approved same-regime source/target pair, common reference with zero residual datum difference; not measured",
+        "source_datum_id": "DEMO-DATUM-B",
+        "spatial_rate": "1/200",
+        "station_id": "B",
+        "station_sha256": "b287c152258b79a91fdfe6316eb81e3a3acded36ac072e4f5e8736d4d9e1b8c0",
+        "status": "ADMITTED",
+        "target_id": "B",
+        "target_sha256": "a63bb22785b4f870eefeb662eddf328710342065fb0c21e4e4e4116a5d6ecb62",
+        "temporal_rate": "1/1800",
+        "valid_from": "2026-11-29T09:00:00Z",
+        "valid_until": "2026-11-29T11:30:00Z"
+      },
+      {
+        "available_at": "2026-11-29T10:30:00Z",
+        "configuration_sha256": "e656f7b1e7ac7c71683e25a5c4a661195582a6025ad702c9464bc8cd5c70f6cf",
+        "datum_radius": 0,
+        "evidence_kind": "SYNTHETIC",
+        "id": "B-from-C",
+        "source": "authored scenario assumption: uniform local spatial L1 and temporal hard bound over approved same-regime source/target pair, common reference with zero residual datum difference; not measured",
+        "source_datum_id": "DEMO-DATUM-C",
+        "spatial_rate": "1/200",
+        "station_id": "C",
+        "station_sha256": "0a357902b2d017c8415bb2bcbaef1aaee7bce1375e17aca56b7ab31d39277227",
+        "status": "ADMITTED",
+        "target_id": "B",
+        "target_sha256": "a63bb22785b4f870eefeb662eddf328710342065fb0c21e4e4e4116a5d6ecb62",
+        "temporal_rate": "1/1800",
+        "valid_from": "2026-11-29T09:00:00Z",
+        "valid_until": "2026-11-29T11:30:00Z"
+      }
+    ],
+    "deadline": "2026-11-29T11:20:00Z",
+    "evidence_kind": "SYNTHETIC",
+    "id": "garden-target-recovery",
+    "options": [
+      {
+        "availability": "UNAVAILABLE",
+        "available_at": "2026-11-29T11:00:00Z",
+        "calibration_id": "cal-A1",
+        "configuration_id": "cfg-A",
+        "end": "2026-11-29T10:50:00Z",
+        "id": "measure-A",
+        "location_error_mm": [
+          5,
+          5
+        ],
+        "observed_at": "2026-11-29T10:45:00Z",
+        "offer_known_at": "2026-11-29T10:30:00Z",
+        "point_mm": [
+          200,
+          200
+        ],
+        "source": "synthetic reserved single-crew block including travel/setup/collection; no real route evidence",
+        "start": "2026-11-29T10:40:00Z",
+        "visit_id": "visit-A"
+      },
+      {
+        "availability": "UNAVAILABLE",
+        "available_at": "2026-11-29T11:00:00Z",
+        "calibration_id": "cal-B2",
+        "configuration_id": "cfg-B",
+        "end": "2026-11-29T10:50:00Z",
+        "id": "measure-B",
+        "location_error_mm": [
+          5,
+          5
+        ],
+        "observed_at": "2026-11-29T10:45:00Z",
+        "offer_known_at": "2026-11-29T10:30:00Z",
+        "point_mm": [
+          800,
+          500
+        ],
+        "source": "synthetic reserved single-crew block including travel/setup/collection; no real route evidence",
+        "start": "2026-11-29T10:40:00Z",
+        "visit_id": "visit-B"
+      },
+      {
+        "availability": "OFFERED",
+        "available_at": "2026-11-29T11:00:00Z",
+        "calibration_id": "cal-C",
+        "configuration_id": "cfg-C",
+        "end": "2026-11-29T10:50:00Z",
+        "id": "measure-C",
+        "location_error_mm": [
+          5,
+          5
+        ],
+        "observed_at": "2026-11-29T10:45:00Z",
+        "offer_known_at": "2026-11-29T10:30:00Z",
+        "point_mm": [
+          940,
+          500
+        ],
+        "source": "synthetic reserved single-crew block including travel/setup/collection; no real route evidence",
+        "start": "2026-11-29T10:40:00Z",
+        "visit_id": "visit-C"
+      },
+      {
+        "availability": "OFFERED",
+        "available_at": "2026-11-29T11:00:00Z",
+        "calibration_id": "cal-D",
+        "configuration_id": "cfg-D",
+        "end": "2026-11-29T10:50:00Z",
+        "id": "measure-D",
+        "location_error_mm": [
+          5,
+          5
+        ],
+        "observed_at": "2026-11-29T10:45:00Z",
+        "offer_known_at": "2026-11-29T10:30:00Z",
+        "point_mm": [
+          800,
+          620
+        ],
+        "source": "synthetic reserved single-crew block including travel/setup/collection; no real route evidence",
+        "start": "2026-11-29T10:40:00Z",
+        "visit_id": "visit-D"
+      }
+    ],
+    "required_direct_visits": [
+      {
+        "configuration_id": "cfg-A",
+        "unit": "mm",
+        "visit_id": "visit-A"
+      },
+      {
+        "configuration_id": "cfg-B",
+        "unit": "mm",
+        "visit_id": "visit-B"
+      }
+    ],
+    "revision": "r1",
+    "targets": [
+      {
+        "at": "2026-11-29T10:00:00Z",
+        "crs": "LOCAL_MM:fictional-garden",
+        "datum_id": "reference-A",
+        "id": "A",
+        "max_radius": 5,
+        "point_mm": [
+          200,
+          200
+        ],
+        "quantity": "standing-water-depth",
+        "relation": "<=",
+        "threshold": 20,
+        "unit": "mm"
+      },
+      {
+        "at": "2026-11-29T10:00:00Z",
+        "crs": "LOCAL_MM:fictional-garden",
+        "datum_id": "reference-B",
+        "id": "B",
+        "max_radius": 5,
+        "point_mm": [
+          800,
+          500
+        ],
+        "quantity": "standing-water-depth",
+        "relation": "<=",
+        "threshold": 20,
+        "unit": "mm"
+      }
+    ]
+  }
+}

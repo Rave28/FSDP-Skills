@@ -1,0 +1,53 @@
+{
+  "mode": "seasonal_design",
+  "offered_pond_capacities": [
+    2
+  ],
+  "soil_capacity": 2,
+  "initial_pond": 0,
+  "initial_soil": 0,
+  "scenarios": [
+    {
+      "id": "pond_loss",
+      "periods": [
+        {
+          "pond_inflow": 4,
+          "soil_rain": 0,
+          "pond_loss": 0,
+          "soil_loss": 0,
+          "environment_release": 1,
+          "plant_use": 1
+        },
+        {
+          "pond_inflow": 1,
+          "soil_rain": 0,
+          "pond_loss": 2,
+          "soil_loss": 0,
+          "environment_release": 1,
+          "plant_use": 2
+        }
+      ]
+    },
+    {
+      "id": "soil_loss",
+      "periods": [
+        {
+          "pond_inflow": 4,
+          "soil_rain": 0,
+          "pond_loss": 0,
+          "soil_loss": 0,
+          "environment_release": 1,
+          "plant_use": 1
+        },
+        {
+          "pond_inflow": 1,
+          "soil_rain": 0,
+          "pond_loss": 0,
+          "soil_loss": 2,
+          "environment_release": 1,
+          "plant_use": 2
+        }
+      ]
+    }
+  ]
+}
