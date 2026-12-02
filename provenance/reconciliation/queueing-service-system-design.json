@@ -437,15 +437,76 @@
     "whole_backup_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
   },
   "stage": "W06G2.1",
-  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "validation": {
     "dependencies": "Python standard library only",
     "local_owner_suite": "PASS",
     "package_validator": "PASS",
-    "repository_wide": "PENDING_PR_CI",
+    "repository_wide": "PASS_EXACT_PR_AND_MAIN_CI",
     "zip_integrity": "PASS",
     "remote_owner_tree": "MATCH_20_BLOBS",
     "required_ci_step": "W06G2.1 finite offered-demand service and preserved queue regressions"
   },
-  "version": "1.2-local"
+  "version": "1.2-local",
+  "local_state_before_remote_admission": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "catalog_preservation_semantics": "All prior record values identical in serialized JSON comparison.",
+    "connector_limits": "No direct main push or protection change; exact expected-head merge. Native installation and cognitive benefit not established.",
+    "main_ci": 46991013590,
+    "main_ci_attempt": 1,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_ci_job": 143857688282,
+    "merge": "5be418c43b5fbe0df2ba6063a34a341d07e7befb",
+    "observed_example": {
+      "status": "FEASIBLE_DESIGNS_IN_MENU",
+      "feasible": [
+        "buffered"
+      ],
+      "small_completed": "2",
+      "buffered_completed": "3",
+      "buffered_wait": "3/2"
+    },
+    "observed_main_test_methods": [
+      35
+    ],
+    "observed_main_tree": "af9ccb7da7a3d7c36437cd16e504741e3bfd5c69",
+    "observed_pr_test_methods": [
+      35
+    ],
+    "pr": 113,
+    "pr_ci": 46990706038,
+    "pr_ci_attempt": 1,
+    "pr_ci_conclusion": "success",
+    "pr_ci_job": 143856589769,
+    "pr_head": "34c05e0e3433a546979cdb8262ee75d163d5d8c1",
+    "pr_successful_steps": 86,
+    "pr_test_merge": "920a4e3bc7acc5985ede0083fd12d18138d6d283",
+    "prior_catalog_records_preserved": 166,
+    "prior_owner_trees_preserved": 166,
+    "receipt_scope": "Individual admission observed; final receipt-only PR and main validation separate. No installation, field validation or measured model benefit.",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06G2.1 finite offered-demand service and preserved queue regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "reviewed_repository_tree": "af9ccb7da7a3d7c36437cd16e504741e3bfd5c69",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "structural_validation": {
+      "admitted": 167,
+      "files": 2386
+    },
+    "successful_steps": 86,
+    "verified_checkout_logs": {
+      "main": "5be418c43b5fbe0df2ba6063a34a341d07e7befb",
+      "pr": "920a4e3bc7acc5985ede0083fd12d18138d6d283"
+    },
+    "workflow_blob": "0936fca7cd901ab3f4a2625d3282f5e1305ab90f"
+  }
 }

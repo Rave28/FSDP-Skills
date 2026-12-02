@@ -752,15 +752,86 @@
     "whole_backup_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
   },
   "stage": "W06G2.3",
-  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "validation": {
     "dependencies": "Python standard library only",
     "local_owner_suite": "PASS",
     "package_validator": "PASS",
-    "repository_wide": "PENDING_PR_CI",
+    "repository_wide": "PASS_EXACT_PR_AND_MAIN_CI",
     "zip_integrity": "PASS",
     "remote_owner_tree": "MATCH_27_BLOBS",
     "required_ci_step": "W06G2.3 settlement-order liquidity and preserved financial regressions"
   },
-  "version": "1.4-local"
+  "version": "1.4-local",
+  "local_state_before_remote_admission": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "catalog_preservation_semantics": "All prior record values identical in serialized JSON comparison.",
+    "connector_limits": "No direct main push or protection change; exact expected-head merge. Native installation and cognitive benefit not established.",
+    "main_ci": 46991881790,
+    "main_ci_attempt": 1,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_ci_job": 143860780802,
+    "merge": "e4f43299fcf14232973de71195931f8b342b195b",
+    "observed_example": {
+      "status": "EXACT_ORDER_EXTREMA",
+      "additional_opening_cash_extrema": [
+        "0",
+        "40"
+      ],
+      "profit": "40",
+      "closing_free_cash_before_topup": "60",
+      "min_order": [
+        "sale",
+        "collection",
+        "payment"
+      ],
+      "max_order": [
+        "sale",
+        "payment",
+        "collection"
+      ]
+    },
+    "observed_main_test_methods": [
+      79
+    ],
+    "observed_main_tree": "6755a2f23a2f90b258f889b4019554b50045ca5e",
+    "observed_pr_test_methods": [
+      79
+    ],
+    "pr": 115,
+    "pr_ci": 46991571395,
+    "pr_ci_attempt": 1,
+    "pr_ci_conclusion": "success",
+    "pr_ci_job": 143859673172,
+    "pr_head": "ce89ac810a562b206db037f9d3402a88da8dc887",
+    "pr_successful_steps": 88,
+    "pr_test_merge": "3422af4072ead4f0b0e124679d8f210dea85e213",
+    "prior_catalog_records_preserved": 168,
+    "prior_owner_trees_preserved": 168,
+    "receipt_scope": "Individual admission observed; final receipt-only PR and main validation separate. No installation, field validation or measured model benefit.",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06G2.3 settlement-order liquidity and preserved financial regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "reviewed_repository_tree": "6755a2f23a2f90b258f889b4019554b50045ca5e",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "structural_validation": {
+      "admitted": 169,
+      "files": 2428
+    },
+    "successful_steps": 88,
+    "verified_checkout_logs": {
+      "main": "e4f43299fcf14232973de71195931f8b342b195b",
+      "pr": "3422af4072ead4f0b0e124679d8f210dea85e213"
+    },
+    "workflow_blob": "655f8d7e73d9db0898468eaa70f233442f5c6dc5"
+  }
 }
