@@ -269,3 +269,7 @@ jobs:
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/geospatial-spatiotemporal-reasoning/tests -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/reaction-network-reasoning/scripts -p 'test_*.py' -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B tests/w06i/check_w06i_composition.py
+      - name: W06F1.1 continuum contact and variational certificate regressions
+        run: |
+          python3 -B -m unittest discover -s skills/continuum-field-variational-mechanics/tests -v
+          python3 -B skills/continuum-field-variational-mechanics/scripts/contact_field.py skills/continuum-field-variational-mechanics/examples/contact.json

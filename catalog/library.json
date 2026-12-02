@@ -912,6 +912,30 @@
       "version": "2.4"
     },
     {
+      "name": "continuum-field-variational-mechanics",
+      "version": "1.1-local",
+      "source": "provenance/reconciliation/continuum-field-variational-mechanics.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Exact linear contact-law extension for scalar 1-D steady fields: broken traces, conserved flux, resistance-coordinate elimination with physical coordinates restored, exact complementary functional lower bound and bulk/contact/Robin gap. Preserve continuous field and wave helpers. 26 tests including 10 new, 80 independent transfer cases and three byte-identical original CLI outputs.",
+      "files": {
+        "SKILL.md": "d55996ed743395a9610f815931c3c1fef950a03b027456c33f19f2f918062c2c",
+        "agents/openai.yaml": "bde5c8b15bb36626dd4a3cec882e0917270849108224c1601301fd753de69076",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/contact.json": "13cdd43804426715dabce5b666dd3e9bf705e3c4d8e699592eb51d1b903dd8ba",
+        "examples/field.json": "03f589df4cd11ed50ed206a5f65fbfbfb379614e70af53f5de3263ab5ba61e45",
+        "examples/neumann.json": "3dbb1020870795d99c4e4af7dbadbea733e7b649388f30259346bef07795b867",
+        "examples/quarter-wave.json": "86f870d7148a8a5553f3b369f935bc425c51943f4a546613f8be8286a5fee233",
+        "references/contact-variational.md": "761ece720510742cf8e47ee8d9b4450c151ec79e2802b6f1007e2a3579f16de4",
+        "references/field-wave-contracts.md": "15ced011604d9d33c2ab40948d0a20e21ad63b0caccb3e4bebd5f620fc19f271",
+        "references/worked-cases.md": "1783c59b7769f58831789494acb2cbd67298ca65800b7335dba23de2c4e19cb4",
+        "scripts/contact_field.py": "bef2698b03d36c725b3cd385cdf3216ced40f38b0826806085db37ec3e75e7e7",
+        "scripts/fields.py": "c23d9c8830463d96a7d75e0f5baf304bdbe21182920a17eefba4b35ea2c52d9e",
+        "tests/test_contact_field.py": "92287305190a67e4ad224e49518d130101db02704bebe53cd3526bcf3da2308e",
+        "tests/test_fields.py": "69cb8cca14b65378917df174d676ddf344a89676a26adcf55ee88479ced27f1c"
+      }
+    },
+    {
       "files": {
         "SKILL.md": "69d2ed709d73493630c01debf5c83c410c5d4fb955bae5e12d951df5792fc22e",
         "agents/openai.yaml": "8d8f589379390aef1ee7611421d04620cad0b626ab2110078db4c4272f4f59b1",

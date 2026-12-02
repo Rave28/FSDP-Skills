@@ -1,0 +1,128 @@
+{
+  "name": "continuum-field-variational-mechanics",
+  "stage": "W06F1.1",
+  "version": "1.1-local",
+  "decision": "ENHANCE_EXACT_CONTACT_VARIATIONAL_CERTIFICATES",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "39bd6df0ff3958f3b656c24fdd0390ba0ed6e761",
+  "base_tree": "5dead943474b24d6eaa1ebf8d765480928cfe7e2",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "batch": "W06I",
+    "pr": 88,
+    "pr_head": "8dd66f63ce3a4e4671f62f10d6d3fc5c9c549aeb",
+    "pr_ci": 46869991687,
+    "pr_ci_conclusion": "success",
+    "merge": "39bd6df0ff3958f3b656c24fdd0390ba0ed6e761",
+    "tree": "5dead943474b24d6eaa1ebf8d765480928cfe7e2",
+    "main_ci": 46870191611,
+    "main_ci_conclusion": "success",
+    "successful_steps": 71
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "997a2d3fb40df1fae566462d9db8d746046d76c20f29ccf473af2e01e70df962",
+    "seed_entry_sha256": "997a2d3fb40df1fae566462d9db8d746046d76c20f29ccf473af2e01e70df962",
+    "seed_status": "MATCHING_CURRENT_ENTRY_PIN",
+    "seed_container_verified": false,
+    "mounted_git_tree": "a4cbb10731b74d7371a5560e0c1e5c12df006787",
+    "mounted_file_count": 10,
+    "selected_baseline_tree": "9250f451c2758208da63ead7d53f97208293a1ab",
+    "selected_baseline_file_count": 10,
+    "backup_to_mount_delta": {
+      "missing": [],
+      "added": [],
+      "changed": [
+        "assets/icon.svg"
+      ]
+    },
+    "icon_variants": {
+      "mount": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "selected_backup": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+    },
+    "baseline_selection": "EXACT_PINNED_BACKUP_WITH_MOUNTED_ICON_VARIANT_RECORDED",
+    "current_reader_reconstructed_full_selected_baseline_tree_matches": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [
+      {
+        "tree_sha256": "ef8f07f656eba6df34fe851d46a0c134a9ddafaa4d2b0e5ef97b05ec93fb5893",
+        "file_count": 9,
+        "exact_original_archives": [
+          {
+            "sha256": "3d61782c3aa7ad5846a819304fb06acc897e3c11b520cd086d88f7fb97c026cb",
+            "object": "objects/3d/3d61782c3aa7ad5846a819304fb06acc897e3c11b520cd086d88f7fb97c026cb.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      }
+    ],
+    "source_binding_local_sha256": "e0c7f5412d516023af42380df32bfae31bdfd968fe50bfbd8aeff0fac4867716",
+    "selected_manifest_local_sha256": "20671dab800bca4f11e9fc39634f3f1a6c6bffdb580e744a8f47add7564ffd62",
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "d55996ed743395a9610f815931c3c1fef950a03b027456c33f19f2f918062c2c",
+    "agents/openai.yaml": "bde5c8b15bb36626dd4a3cec882e0917270849108224c1601301fd753de69076",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/contact.json": "13cdd43804426715dabce5b666dd3e9bf705e3c4d8e699592eb51d1b903dd8ba",
+    "examples/field.json": "03f589df4cd11ed50ed206a5f65fbfbfb379614e70af53f5de3263ab5ba61e45",
+    "examples/neumann.json": "3dbb1020870795d99c4e4af7dbadbea733e7b649388f30259346bef07795b867",
+    "examples/quarter-wave.json": "86f870d7148a8a5553f3b369f935bc425c51943f4a546613f8be8286a5fee233",
+    "references/contact-variational.md": "761ece720510742cf8e47ee8d9b4450c151ec79e2802b6f1007e2a3579f16de4",
+    "references/field-wave-contracts.md": "15ced011604d9d33c2ab40948d0a20e21ad63b0caccb3e4bebd5f620fc19f271",
+    "references/worked-cases.md": "1783c59b7769f58831789494acb2cbd67298ca65800b7335dba23de2c4e19cb4",
+    "scripts/contact_field.py": "bef2698b03d36c725b3cd385cdf3216ced40f38b0826806085db37ec3e75e7e7",
+    "scripts/fields.py": "c23d9c8830463d96a7d75e0f5baf304bdbe21182920a17eefba4b35ea2c52d9e",
+    "tests/test_contact_field.py": "92287305190a67e4ad224e49518d130101db02704bebe53cd3526bcf3da2308e",
+    "tests/test_fields.py": "69cb8cca14b65378917df174d676ddf344a89676a26adcf55ee88479ced27f1c"
+  },
+  "selected_git_tree": "ebad7a3a5ed3936a35d0a01a970ee5aa3367759b",
+  "package_sha256": "fd78424158d63587805154de65925948d27396cd805556f6b1530587aea7ed0d",
+  "package_bytes": 21477,
+  "changed_paths_relative_to_selected_baseline": [
+    "SKILL.md"
+  ],
+  "added_paths_relative_to_selected_baseline": [
+    "examples/contact.json",
+    "references/contact-variational.md",
+    "scripts/contact_field.py",
+    "tests/test_contact_field.py"
+  ],
+  "unchanged_selected_baseline_files": 9,
+  "removed_paths": [],
+  "functional_delta": "Exact linear contact-law extension for scalar 1-D steady fields: broken traces, conserved flux, resistance-coordinate elimination with physical coordinates restored, exact complementary functional lower bound and bulk/contact/Robin gap. Preserve continuous field and wave helpers. 26 tests including 10 new, 80 independent transfer cases and three byte-identical original CLI outputs.",
+  "local_evidence": {
+    "original_test_methods": 16,
+    "selected_test_methods": 26,
+    "new_test_methods": 10,
+    "new_operation_absence_red_tests": 10,
+    "original_cli_examples": 3,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "independent_dirichlet_transfer_cases": 80,
+    "contact_certificate": {
+      "scope": "Declared fixed linear scalar 1-D contact law; zero source in the two-cell example.",
+      "flux": "1/5",
+      "omitted_contact_flux": "1/2",
+      "jump": "3/5",
+      "exact_functional": "1/10",
+      "primal_upper": "1/4",
+      "dual_lower": "1/10",
+      "gap": "3/20",
+      "bulk_gap": "9/100",
+      "contact_gap": "3/50",
+      "boundary_gap": "0",
+      "energy_error_squared_bound": "3/10",
+      "result_sha256": "7e65f7e0a484636726a29209a096c166e87d55aabddd35bdb392147c7dd4f6f0"
+    }
+  },
+  "validation": "26 local test methods, three byte-identical original CLI results, 80 independent direct transfer cases, valid package/CRC/member hashes. Selected remote tree exactly matches tested local tree. Exact PR and main CI pending.",
+  "limits": [
+    "Local full repository access unavailable: DNS resolution of github.com failed; authorized GitHub connector and repository CI used instead.",
+    "Linear scalar steady model only, no interfacial storage or nonlinear material, no hardware or field validation, native installation or measured cognitive benefit. Whole seed container unverified.",
+    "Only W06F1.1 authorized by named next step; four sibling owners remain pending; all protected and excluded work preserved."
+  ],
+  "rollback": "Scoped PR revert; retain earlier admitted owners."
+}
