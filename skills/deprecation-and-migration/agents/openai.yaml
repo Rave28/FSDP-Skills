@@ -1,0 +1,14 @@
+interface:
+  display_name: Deprecation And Migration
+  short_description: Manages deprecation and migration. Use when removing old systems,
+    APIs, or features. Use when migrating users from one implementation to another.
+    Use when deciding whether to ma...
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

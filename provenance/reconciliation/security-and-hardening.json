@@ -1,0 +1,88 @@
+{
+  "name": "security-and-hardening",
+  "stage": "W04C.1",
+  "version": "1.2-local",
+  "decision": "ENHANCE",
+  "base_main": "f8e766a13cc104d389bb9fe8ba8a40110b1d4a83",
+  "base_tree": "4cd65480d13296c813550bcde3413f526a106768",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "source_binding": {
+    "backup_entrypoint": "skills/security-and-hardening/SKILL.md",
+    "backup_entry_sha256": "ee276482ee0f5a110868694e7df7ac5939126551f49c2186ef0ff1d29e01bb3b",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": "2c8391627e6eed2b2ce3f4f175424916c840f93cf9634ebe20f3e125457dbe41",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "1aeae0685570223ba5e354405e157b062ffdd9690e478f7f7a4c9a51921f1146",
+    "reader_body_matches_selected_base": true,
+    "reader_body_matches_mount": false,
+    "mount_entry_sha256": "2c8391627e6eed2b2ce3f4f175424916c840f93cf9634ebe20f3e125457dbe41",
+    "historical_maps_indexed": 3,
+    "historical_maps_inspected": 3,
+    "historical_file_occurrences": 16,
+    "original_owner_packages_verified": 4,
+    "unresolved_parent_origin_records": [
+      "aff8ab28aa39e237df7275b6a9d4c27441efcbf1d0b3649a38082f784d3024de",
+      "aff8ab28aa39e237df7275b6a9d4c27441efcbf1d0b3649a38082f784d3024de",
+      "fa16f615cbf40d1faa5ec377c0a674b57cdd9f031d015c46edb1d565baea095a",
+      "768959b68cb62179e92c9541a3df8e82477bf2e2b9d0febf1d142e8cb42331b6",
+      "f47463acba89ee2fd3734dbeb1d6f18640123438321fd8bf85f62486ee00ec8f",
+      "f47463acba89ee2fd3734dbeb1d6f18640123438321fd8bf85f62486ee00ec8f"
+    ],
+    "historical_trees": [
+      {
+        "tree_sha256": "ca483c380e4e474ae481daa5984c3b5bb6b6d5a4fecf6e6b015f157b0e17877e",
+        "entry_sha256": "fe385e121f05d6fc5bd741e9835283361621775bae63e8161dd879101c4b223c",
+        "file_count": 5,
+        "package_sha256": [
+          "843ad1ff96685dfe373c189133d204bb6c4db9c0bcbf638f4e80c6eccb0563cf"
+        ]
+      },
+      {
+        "tree_sha256": "fba07d7b21e125ff964b61c5c40d41025ca90f9ab46e576ab72bce2338ddab76",
+        "entry_sha256": "2c8391627e6eed2b2ce3f4f175424916c840f93cf9634ebe20f3e125457dbe41",
+        "file_count": 5,
+        "package_sha256": [
+          "3ddf709b564bcc72a3943b6920a545123e13618d20c705bc0cbc18525bbf66ca",
+          "bff4a1b2db9b253b5ebc8a50cffeefbdbe5aa2f2341dacaf4f108c736cf78757"
+        ]
+      },
+      {
+        "tree_sha256": "2dbf5edf827ce0a44011aa66bb355ab01dedc154728652df88a85f627844b5b2",
+        "entry_sha256": "ee276482ee0f5a110868694e7df7ac5939126551f49c2186ef0ff1d29e01bb3b",
+        "file_count": 6,
+        "package_sha256": [
+          "878431b6a5038294671d51b5b0c0bbe00d2b2c4dc0e6f5d6bf714d42e23f5bb0"
+        ]
+      }
+    ],
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "disposition": "EXACT_BACKUP_READER_AND_SEED_MOUNT_DISTINCT; RESTORE_BACKUP_REFERENCE_AND_SAFE_SEMANTICS; RETAIN_SEED_TRUSTED_CONTRACT_BINDING"
+  },
+  "selected_files": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "9c4774053fce91b99a9d48480551807b40d29a109fa53f413e0266a131627988",
+    "agents/openai.yaml": "0a0918e890d63cb11bcb80c309701e585c3544a2cb16c1c34ccc880f5309d1df",
+    "assets/icon.svg": "7fbf187a9d38a8a699f93d3f220438d8097ef6000994e414444636828b0880a0",
+    "references/authority-action-enforcement-w4g.md": "66ed934c12c02adf3db719fa11673aa6e59ba2491b55f1e72dbd32fe76ee8ff7",
+    "references/security-checklist.md": "245d90c26eabc65d4a6858a20085f152954e45f9742904193ef849b745a42757"
+  },
+  "selected_git_tree": "087e7e82a81838ab5d64fc284363d6d790676b31",
+  "package_sha256": "9d4be33265c84c4ba1dac4f84ee56b3a74f6dc66961f46d90ad795db8d8a5dd4",
+  "changed_paths_relative_to_selected_base": [
+    "SKILL.md"
+  ],
+  "functional_delta": "Restore authority-action enforcement and safer historical backup; retain seed's reviewed executable binding, strengthen effect-bound denial and uncertain outcome reconciliation.",
+  "local_test_methods": 0,
+  "shared_suite_ref": "tests/w04c/test_lifecycle_composition.py",
+  "validation": "Package validator and exact 27-file closure checked; one shared 12-method synthetic composition suite passed. No separate owner executable suite.",
+  "limits": [
+    "Full original backup and seed parent containers not rebound. Security has three verified indexed member maps and four exact owner ZIPs; six other parent-origin records remain unresolved.",
+    "Four converted owners have exact nested backup entrypoint pins and no indexed standalone trees. Current reader bodies and selected source closure match the reconstructed candidates; no native activation claim.",
+    "12 tests are one shared finite synthetic witness; no owner production executions, security certification, live deployment, actual service telemetry, independent agent run or measured model benefit.",
+    "Local full repository checkout unavailable (DNS); repository-wide check and regression suite require actual exact-tree CI. No new runtime dependencies."
+  ],
+  "rollback": "Revert scoped owner admission and dependent receipt/status through reviewed branch/PR. Preserve historical bytes; never overwrite native installation."
+}

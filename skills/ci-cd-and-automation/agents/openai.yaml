@@ -1,0 +1,14 @@
+interface:
+  display_name: CI CD And Automation
+  short_description: Automates CI/CD pipeline setup. Use when setting up or modifying
+    build and deployment pipelines. Use when you need to automate quality gates, configure
+    test runners in CI, or es...
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

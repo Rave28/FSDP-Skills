@@ -395,6 +395,20 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "a4c241bc506d4c455b250916ecc841fe1e4bd730760640f53ced612589cf4af3",
+        "agents/openai.yaml": "7f638846afdf5418903daf00e2bf8d5c1e93da94299eca896195f25416508b58",
+        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d"
+      },
+      "last_change_note": "Bind actual CI evidence to candidate, workflow, attempt and required job; isolate untrusted PR verification from deployment; remove unsafe executable preview and rollback illustrations.",
+      "name": "ci-cd-and-automation",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/ci-cd-and-automation.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "87a8357f0494e1fa1763cf0c9d3c0afc34410495d361f324187978877e8da07f",
         "agents/openai.yaml": "a00f1118ec25807ad62f2457c5d8e7b6f2314ee23c318ae8fb76e4d750c3b30e",
         "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
@@ -825,6 +839,20 @@
       "name": "debugging-and-error-recovery",
       "native_installation": "NOT_VERIFIED",
       "source": "provenance/reconciliation/debugging-and-error-recovery.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "3910fa335267152bf447b5b29bdd574672ba71d89845065941f87fff8116ef6f",
+        "agents/openai.yaml": "3e52a541eb98291712560d61e728b68e858c1f38262b53f72f04c7945d955571",
+        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26"
+      },
+      "last_change_note": "Verify mixed-version writes, null versus omission, preservation of newer fields and later writes; retirement requires inventory and observed coverage, not absent logs.",
+      "name": "deprecation-and-migration",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/deprecation-and-migration.json",
       "status": "ADMITTED",
       "version": "1.1-local"
     },
@@ -1722,6 +1750,21 @@
     },
     {
       "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "2bf5727a0d19c898b425dbcf79fbaa9366096c8e3d63d84eff299607655145fd",
+        "agents/openai.yaml": "f92843f6223101e23162ef4b02c06fea36d1b3e7c46e3c4371069f6766bcfe22",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/observability-checklist.md": "d7fd5be88399951f9ca552edf7c4916f615ca17c466c3dae37a9d65c213331c6"
+      },
+      "last_change_note": "Bind telemetry to actual artifact/environment/attempt/cohort, separate no observation from zero failures, validate untrusted correlation labels and preserve matched coverage.",
+      "name": "observability-and-instrumentation",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/observability-and-instrumentation.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "771a9a92d267e5730315f030aa3c8dd3ca259cfaea0cf72f58a1e0a2239bbbaa",
         "agents/openai.yaml": "d555ab4bc44a32afad72fe30922a86a616d103499aa2f7796b776dbf75984c5b",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -2076,6 +2119,22 @@
     },
     {
       "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "9c4774053fce91b99a9d48480551807b40d29a109fa53f413e0266a131627988",
+        "agents/openai.yaml": "0a0918e890d63cb11bcb80c309701e585c3544a2cb16c1c34ccc880f5309d1df",
+        "assets/icon.svg": "7fbf187a9d38a8a699f93d3f220438d8097ef6000994e414444636828b0880a0",
+        "references/authority-action-enforcement-w4g.md": "66ed934c12c02adf3db719fa11673aa6e59ba2491b55f1e72dbd32fe76ee8ff7",
+        "references/security-checklist.md": "245d90c26eabc65d4a6858a20085f152954e45f9742904193ef849b745a42757"
+      },
+      "last_change_note": "Restore authority-action enforcement and safer historical backup; retain seed's reviewed executable binding, strengthen effect-bound denial and uncertain outcome reconciliation.",
+      "name": "security-and-hardening",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/security-and-hardening.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
+    },
+    {
+      "files": {
         "SKILL.md": "58a1b8ce41c259f08800a90220b8e3796239ca4b7a2388e35628136ceb021815",
         "agents/openai.yaml": "ab56ec37872f4c2a0046b55ae22d37cfdffc5acbde2effe21bde99269a891e1d",
         "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
@@ -2119,6 +2178,24 @@
       "source": "provenance/reconciliation/shared-assumption-challenger.json",
       "status": "ADMITTED",
       "version": "1.1"
+    },
+    {
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "7bdc21c1d28d7222215fbef07228e1038c3fdffbb7e4a8429ff56d9afb45b67c",
+        "agents/openai.yaml": "4891b7d61f3c10ee977b8ac95ddc8774b0ad25d6cfb794645ef0a1b5385454c3",
+        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "references/accessibility-checklist.md": "61c759d94d52296231f5f310b92b401f56c44e4430dc3cc95ebac5d7b1d5ffac",
+        "references/definition-of-done.md": "58b645e9c4f47b4b6d52aac99c596df78162accfe0b8d4d065a4fddc85852be9",
+        "references/performance-checklist.md": "628539583b7f515f84d0b8e4f4210ccdc0449afd31901149a078209f0769e654",
+        "references/security-checklist.md": "7e608d7d88ba63e6e39266a9683622cbca5b6f2df17629173619ca9186e5939d"
+      },
+      "last_change_note": "Bind release and rollback to current artifact/data/policy, measured coverage and safe recovery; remove misleading direct-push and generic migration rollback instructions; retain actual review requirements.",
+      "name": "shipping-and-launch",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/shipping-and-launch.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {

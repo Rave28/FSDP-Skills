@@ -1,5 +1,11 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W04C locally verified; exact repository admission pending
+
+W04C rank 23: all five selected owners ENHANCE: Security and Hardening 1.2-local, CI/CD and Automation, Observability and Instrumentation, Shipping and Launch, Deprecation and Migration 1.1-local. Five exact backup entry pins, three complete Security historical maps, 16 historical file occurrences, four exact owner containers; six parent-origin records and complete parent backup/seed containers unresolved. 27 selected files, five complete validated packages, 12 shared synthetic methods passed. See `provenance/reconciliation/W04C_LOCAL_EVIDENCE.json` and `docs/W04C_LIFECYCLE_COMPOSITION.md`. Exact selected owner trees and test blob matched. No native installation, real production change, external effect or model uplift.
+
+102 active reconciled, 84 ordinary pending, five in progress, 16 special, 48 excluded; 21/48 active batches complete. Do not advance counts until actual PR and main CI. Next: `W04C_REPOSITORY_ADMISSION_AND_CI_CLOSURE`. Preserve W02H and excluded owners.
+
 ## Current checkpoint — W04E complete within corrected owner scope
 
 W04E rank 22: four in-scope owners reconciled via PR #56 at `86be508ba7a892c742340cd56f5183eae6526e14`, reviewed/main tree `b2e2e2d9f2cd8c1461ade2bedaaae6ada8d09eb6`; PR CI 46773576020 and main CI 46773751520 successful. Data Quality and Integration 1.2-local ENHANCE, Human Factors and Usability Engineering 1.2 KEEP_NEWER, Recurring Workflow Design 1.2-local KEEP_NEWER, Documentation and ADRs 1.1 KEEP_NEWER. Nine exact indexed member maps, 103 historical file occurrences and 16/20 exact original owner-container records checked; exact Data Quality backup entry and four Documentation parent-origin records unresolved. 52 selected files, four exact packages, 130 distinct local deterministic methods (125 owner plus five composition) and ten original CLI examples. Retain exact grain/revision/evidence semantics, selective stale-action guard, uncertain effect reconciliation, current local attempt publication and scoped decision records. No native installation, actual service effect, protected replay or measured model benefit. See `provenance/reconciliation/W04E_RESULT.json`, owner receipts, and `docs/W04E_REVISION_COMPOSITION.md`.
