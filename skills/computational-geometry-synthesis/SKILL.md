@@ -1,0 +1,21 @@
+---
+name: computational-geometry-synthesis
+description: >-
+  Construct exact geometric intersections and motion certificates when coordinates, convex shape, orientation, contact, or continuous translation change a result. Use for rational planar convex geometry, intersection dimension and area, separating axes, configuration-space obstacles swept collision intervals and exact safe launch-delay sets for two piecewise-linear moving convex bodies. Distinguish collision-free endpoints from collision-free motion, convex models from actual shapes, contact from positive-area overlap, and geometric feasibility from manufacturing or physical safety. Not routine drawings, mesh rendering, geospatial lookup, abstract homology alone, arbitrary CAD or robot safety certification.
+---
+
+# Computational Geometry Synthesis v1.1-local
+
+Construct the actual geometric relation or a witness to its impossibility. Define coordinates, units, coordinate precision, reference frame, admitted body shapes, boundary/contact convention, degrees of freedom and intended motion. Never treat a convex hull as the original nonconvex object unless the user admitted that hull or an explicit conservative outer model.
+
+- Use exact orientation, line intersection and half-space predicates for rational coordinates. Distinguish disjoint sets, point contact, segment contact, and positive-area overlap. Handle coincident edges, containment, collinearity and degeneracy explicitly; do not use rounded sign tests as proof. For disjoint convex bodies construct a separating axis and check the gap on the original vertex sets.
+- For translation-only rigid motion, construct the configuration obstacle O+(-B). A moving reference point is forbidden exactly when it lies in that set. Intersect the entire parameterized path with its half-spaces; checking only endpoints or sampled poses is insufficient. Produce the first contact and an attaining configuration, or a separating interval/half-space obstruction. If contact is allowed rather than prohibited, adjust the strictness deliberately.
+- If motion includes rotation, nonconvex shape, deformable geometry, joint limits or time-dependent obstacles, derive the actual higher-dimensional configuration space or conservative approximations with correct guarantee direction. A discrete waypoint path is not automatically a continuous swept-volume certificate. Use independent body-coordinate and transform checks where they matter.
+
+Read [geometry contract](references/contract.md). Run `python -B scripts/geometry.py examples/sweep.json` for the continuous translation certificate or `examples/intersection.json` for exact convex intersection. The helper uses rational polygon hulls with 3..40 supplied points per body, no rotation and straight-line translation; it computes closed contact sets. Use `examples/separated.json` for a separating axis. Run `python -B -m unittest discover -s tests` for local checks.
+
+Geometric & Topological Structure owns invariants/homology; Functional Spatial Layout Synthesis owns joint offered placement and circulation design; Engineering Tolerance Synthesis owns shared manufacturing errors; use this Skill when exact continuous geometry is the missing operation. Return the constructed geometry, verified witness, contact convention, scope and physical qualification limits.
+
+## Coordinate two moving bodies by launch delay
+
+When both bodies move and a start delay is selectable, preserve their actual shared time, path knots, waiting positions, terminal occupancy and contact convention. Do not intersect independent swept envelopes as though the bodies occupied them simultaneously. For closed contact and fixed orientations, project each exact phase-pair collision polytope in (delay,time) onto delay; union the closed forbidden intervals and retain the true open/closed safe endpoints. If the first safe delay is an unattained infimum, supply a feasible interior witness rather than an invented minimum. Read [launch-delay contract](references/launch-delay-contract.md) and run `python -B scripts/launch_delay.py examples/crossing-launch.json`. The new helper admits only two rational convex bodies, 1..6 path legs each and a bounded nonnegative delay interval. It does not certify uncertain timing, rotation, dynamic control or real-world safety.

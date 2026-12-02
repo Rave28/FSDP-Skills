@@ -312,3 +312,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/benign-formulation-design/tests -v
           python3 -B skills/benign-formulation-design/scripts/coupled_formulation.py skills/benign-formulation-design/examples/coupled-paint-proxies.json
+      - name: W06F2.4 exact launch delay and preserved geometry regressions
+        run: |
+          python3 -B -m unittest discover -s skills/computational-geometry-synthesis/tests -v
+          python3 -B skills/computational-geometry-synthesis/scripts/launch_delay.py skills/computational-geometry-synthesis/examples/crossing-launch.json

@@ -17,12 +17,6 @@
       "version": "unversioned"
     },
     {
-      "name": "active-behavior-model-learning",
-      "version": "1.1-local",
-      "source": "provenance/reconciliation/active-behavior-model-learning.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Optional exact minimum-worst-case no-reset diagnostic policy over paired original/current states, common admitted actions and observed outputs. Keep reset-based learning and conformance unchanged. Four baseline characterization and six new methods including 48 independent recursive strategy cases. Distinguish homing from recovering initial identity; no real experiment or authority.",
       "files": {
         "SKILL.md": "ff63fb5d1504a0fb82a7fcb00b5452c491e874226939b1af9c720471f07aaea3",
         "agents/openai.yaml": "30e2d2e87950c099a100bf4cd1a8b4c1b8f51f093ebaf0b7b85ab208c1157f14",
@@ -38,7 +32,13 @@
         "scripts/adaptive_diagnosis.py": "cd3a31e6e2b8b59fae670522a328c14a282da7124f1ab7ba80ba03c2130203ba",
         "scripts/behavior.py": "f3d6fd484b7f6e3f4dc80cb85a15fb398102f38ee4be72756604c79e8c60ba4e",
         "tests/test_adaptive_diagnosis.py": "c04affcb7cf89db135c2a18e1d06cda529bc14be6a8ddebad2361255ae6162a4"
-      }
+      },
+      "last_change_note": "Optional exact minimum-worst-case no-reset diagnostic policy over paired original/current states, common admitted actions and observed outputs. Keep reset-based learning and conformance unchanged. Four baseline characterization and six new methods including 48 independent recursive strategy cases. Distinguish homing from recovering initial identity; no real experiment or authority.",
+      "name": "active-behavior-model-learning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/active-behavior-model-learning.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {
@@ -331,12 +331,6 @@
       "version": "1.0.1-local"
     },
     {
-      "name": "asymptotic-perturbation-analysis",
-      "version": "1.3-local",
-      "source": "provenance/reconciliation/asymptotic-perturbation-analysis.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Restore missing constrained empirical-law rate operation from exact cumulative v1.2 history matching seed entry. Keep grouped tilt; add uniform sampled fast-exchange bound and fixed-ratio obstruction. Four new methods including exact restored digest, six finite parking counts and rational inequality support.",
       "files": {
         "SKILL.md": "dc602d74a7864730e79eb7b1f56a54b2b68c286ca50d1e322d753d01e94cd7eb",
         "agents/openai.yaml": "547aee2704a75e450570bb421bc8ee0fc4a503c6e5e8b42eddc9d61684d649f3",
@@ -354,7 +348,13 @@
         "tests/test_fast_exchange_reference.py": "037542602fda0aaad52173190d1d45e9d052b81851fe4fef8058cea2ff271490",
         "tests/test_perturbation.py": "1a8d288e70a7d28fd58679a63d6e38e5c212e3ecce97437609e3b858b66ed405",
         "tests/test_tilted_tail.py": "0235416b47fa9a623f40c7011aaa789a39c5da1f293e7cdda9cd8811736c69b9"
-      }
+      },
+      "last_change_note": "Restore missing constrained empirical-law rate operation from exact cumulative v1.2 history matching seed entry. Keep grouped tilt; add uniform sampled fast-exchange bound and fixed-ratio obstruction. Four new methods including exact restored digest, six finite parking counts and rational inequality support.",
+      "name": "asymptotic-perturbation-analysis",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/asymptotic-perturbation-analysis.json",
+      "status": "ADMITTED",
+      "version": "1.3-local"
     },
     {
       "files": {
@@ -485,12 +485,6 @@
       "version": "1.1-local"
     },
     {
-      "name": "biological-population-mechanisms",
-      "version": "1.1-local",
-      "source": "provenance/reconciliation/biological-population-mechanisms.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Use exact universally active vital-rate inequalities to construct the affine hull of the compatible polytope. Return minimum sufficient offered cohort readings, exact decoder or feasible rival rates; preserve original census/projection/competition operations. Six new test methods.",
       "files": {
         "SKILL.md": "cf7cf49ddf23b46813301af19b25cb770392e3139e6ed3b8ce625efbd859a480",
         "agents/openai.yaml": "8422fdd671611c2b67ff6f714a43f8c49734a10049a5cf37602ce231990a5d0d",
@@ -506,7 +500,13 @@
         "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
         "tests/test_constrained_menu.py": "4f5894c78570efa7b2d7367ec59c3dd501181806582c07227d91026dea38932a",
         "tests/test_demography.py": "97f1c8cec16b70ac1fba4469bb384f41300a679c12cd94530f76f337d1793599"
-      }
+      },
+      "last_change_note": "Use exact universally active vital-rate inequalities to construct the affine hull of the compatible polytope. Return minimum sufficient offered cohort readings, exact decoder or feasible rival rates; preserve original census/projection/competition operations. Six new test methods.",
+      "name": "biological-population-mechanisms",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/biological-population-mechanisms.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {
@@ -771,6 +771,30 @@
     },
     {
       "files": {
+        "SKILL.md": "56901c7ef2e3e3fa8a1d4804a4e464d0d738020828816770480e0fb1c67ebe55",
+        "agents/openai.yaml": "ef580d1705e02581b45a7a0a3ebfde46d9150717f77955a915d7dd35e9fee1ac",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/crossing-launch.json": "e5dd1de18e22ae0df8bf388b1695866429cb0852fb4edce6427dac6ba97ebfe5",
+        "examples/intersection.json": "b2aaf2233c8ad6ecbcebd872bcd846c911fcd8e17a9738a712135d093f863f18",
+        "examples/separated.json": "e08ade9d1f0b07a7878aea5fe9e5c8b2923ba3d2d53cee0cccb700a8e1e12f21",
+        "examples/sweep.json": "bac1443807f3e3b3ed9687612b50078404d45a3a45ce98231a3d47d62eabf953",
+        "references/contract.md": "b3d3481675ca652d24c42f4bdd5df14906938ff03751e4e8de2a2976ebb90e9a",
+        "references/launch-delay-contract.md": "671fe9bee262bf53273330ba3e729af59564608cd4fb96185a7ae27e54656b8b",
+        "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+        "scripts/geometry.py": "546967ffba59a92eaa6abf2d0cd474b65656da9a411109130b06303d5c5a4999",
+        "scripts/launch_delay.py": "d355313a4007798307fc6b1778460abdc71e8a352b151209b8a569a601f4669c",
+        "tests/test_geometry.py": "0667f2d71cd62176ec5afc0c14103a050bc7505cbf4932f619cae6a752fd6f78",
+        "tests/test_launch_delay.py": "b6ffed9e12245f5e43d271ee6c9ae99a3af3bc0f604d6f914dcfb8d3f6548900"
+      },
+      "last_change_note": "Preserve exact rational hull intersection, separation, and static-obstacle translation; add exact two-body piecewise-linear launch-delay projection with occupied endpoints, closed-contact forbidden intervals, safe endpoint flags and attaining witnesses.",
+      "name": "computational-geometry-synthesis",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/computational-geometry-synthesis.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "e2d9e6bb95c576b919e39ccb6baf2d25c49c8b609300c21fcaae3b6b50e5a495",
         "agents/openai.yaml": "537d4cab7d009d00712136b00731f086d570405d37d6110db1c433db3a9abd27",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -935,12 +959,6 @@
       "version": "2.4"
     },
     {
-      "name": "continuum-field-variational-mechanics",
-      "version": "1.1-local",
-      "source": "provenance/reconciliation/continuum-field-variational-mechanics.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Exact linear contact-law extension for scalar 1-D steady fields: broken traces, conserved flux, resistance-coordinate elimination with physical coordinates restored, exact complementary functional lower bound and bulk/contact/Robin gap. Preserve continuous field and wave helpers. 26 tests including 10 new, 80 independent transfer cases and three byte-identical original CLI outputs.",
       "files": {
         "SKILL.md": "d55996ed743395a9610f815931c3c1fef950a03b027456c33f19f2f918062c2c",
         "agents/openai.yaml": "bde5c8b15bb36626dd4a3cec882e0917270849108224c1601301fd753de69076",
@@ -956,7 +974,13 @@
         "scripts/fields.py": "c23d9c8830463d96a7d75e0f5baf304bdbe21182920a17eefba4b35ea2c52d9e",
         "tests/test_contact_field.py": "92287305190a67e4ad224e49518d130101db02704bebe53cd3526bcf3da2308e",
         "tests/test_fields.py": "69cb8cca14b65378917df174d676ddf344a89676a26adcf55ee88479ced27f1c"
-      }
+      },
+      "last_change_note": "Exact linear contact-law extension for scalar 1-D steady fields: broken traces, conserved flux, resistance-coordinate elimination with physical coordinates restored, exact complementary functional lower bound and bulk/contact/Robin gap. Preserve continuous field and wave helpers. 26 tests including 10 new, 80 independent transfer cases and three byte-identical original CLI outputs.",
+      "name": "continuum-field-variational-mechanics",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/continuum-field-variational-mechanics.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {
@@ -1234,12 +1258,6 @@
       "version": "1.3"
     },
     {
-      "name": "discrete-event-supervisory-synthesis",
-      "version": "1.2",
-      "source": "provenance/reconciliation/discrete-event-supervisory-synthesis.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Keep complete current v1.2 exactly: retains full-observation nonblocking and termination, observation audit, scalar hybrid reach-avoid and partial-order concurrency repair. Two complete historical trees and three ZIPs verified; icon-only delta from backup and v1.2 historical tree. All 29 original methods and eight CLI outputs preserved; cross-owner changed-action and uncontrollable-retry witnesses.",
       "files": {
         "SKILL.md": "653c025f779252efeaedb50dc5a50c71724fa711374254f68475f71ee64593f5",
         "agents/openai.yaml": "f1d8532601707dad3b372160b8871112da5e8efd2fbfb36561f47153021ecdc9",
@@ -1262,7 +1280,13 @@
         "tests/test_hybrid_supervisor.py": "3ce20a0e3b8b2d6f27fc7a4e03776e95d73e566129404d2c111a83c0c66a77b9",
         "tests/test_partial_order.py": "f6e645c0d9871c7052fe746a5dee67ec3a1898564bc86bc7851799489c701f92",
         "tests/test_supervisor.py": "a0d5b409d87255366d9046b85c9e0c8bc9a88f2b2ac05713b56b355789ead616"
-      }
+      },
+      "last_change_note": "Keep complete current v1.2 exactly: retains full-observation nonblocking and termination, observation audit, scalar hybrid reach-avoid and partial-order concurrency repair. Two complete historical trees and three ZIPs verified; icon-only delta from backup and v1.2 historical tree. All 29 original methods and eight CLI outputs preserved; cross-owner changed-action and uncontrollable-retry witnesses.",
+      "name": "discrete-event-supervisory-synthesis",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/discrete-event-supervisory-synthesis.json",
+      "status": "ADMITTED",
+      "version": "1.2"
     },
     {
       "files": {
@@ -1325,12 +1349,6 @@
       "version": "3.1"
     },
     {
-      "name": "dynamical-stability-and-reachability",
-      "version": "1.0.1-local",
-      "source": "provenance/reconciliation/dynamical-stability-and-reachability.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Reject unsupported mode-specific fields that would otherwise silently change shared-disturbance, dwell-time, homogeneous stability, or fixed-word/search semantics. Four actual failures reproduced and repaired; 14 original methods preserved and 18 total pass. Original three CLI outputs identical.",
       "files": {
         "SKILL.md": "f8e1cef65934f3e1893d8eff7808fdfec975ff3aa7fb54a14d6482cc97c03c92",
         "agents/openai.yaml": "f7548320aacb8594ccc6a39a762d5a235e51dda11991b96266ea8458281ecc7e",
@@ -1342,15 +1360,15 @@
         "scripts/stability.py": "6be62d11e5878377e19de1973abe95a2ed6433398eadc2155bba33988edc6d31",
         "tests/test_model_boundary.py": "d5313c19a7e62c3a0a12b6b2d1a98face5f21fd74e4c0398bbb4ffa07bb8a3b9",
         "tests/test_stability.py": "e102cc71fc1c9d46073c1f1d9482ced94f87daf5b644473ab055192b66a2b728"
-      }
+      },
+      "last_change_note": "Reject unsupported mode-specific fields that would otherwise silently change shared-disturbance, dwell-time, homogeneous stability, or fixed-word/search semantics. Four actual failures reproduced and repaired; 14 original methods preserved and 18 total pass. Original three CLI outputs identical.",
+      "name": "dynamical-stability-and-reachability",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/dynamical-stability-and-reachability.json",
+      "status": "ADMITTED",
+      "version": "1.0.1-local"
     },
     {
-      "name": "ecological-intervention-design",
-      "version": "1.3",
-      "source": "provenance/reconciliation/ecological-intervention-design.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Recover exact complete v1.3 reader/backup/historical tree over older v1.2 mounted source. Restore four monitoring alternatives resources and matching entrypoint without modifying any selected source byte. All 68 original methods and six CLI examples preserved; separate actual spatial receipt recomputation and protected direct visit witness.",
       "files": {
         "SKILL.md": "462d5f3bca4d7d89522129eef6270dc8dfd5bb796914e26718bfe853d956aed0",
         "agents/openai.yaml": "117db6cc50ffe7ba2d55054272861956d2b0758fb8b7e8992e27b50c4d6e00c3",
@@ -1374,15 +1392,15 @@
         "tests/test_monitoring_alternatives.py": "649a48b7c54d1023e6beac263a8ad06b4a1fd7d75779a1a99b0cdffcc39595ba",
         "tests/test_phased_habitat.py": "f52cb780b9831d839b360d1c06faa075ab59183861f764003ffca2541f586d88",
         "tests/test_seasonal_water.py": "d890b7b89026b371d253960b2b5f25724214e13086d7724761e4eff723b2fe30"
-      }
+      },
+      "last_change_note": "Recover exact complete v1.3 reader/backup/historical tree over older v1.2 mounted source. Restore four monitoring alternatives resources and matching entrypoint without modifying any selected source byte. All 68 original methods and six CLI examples preserved; separate actual spatial receipt recomputation and protected direct visit witness.",
+      "name": "ecological-intervention-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/ecological-intervention-design.json",
+      "status": "ADMITTED",
+      "version": "1.3"
     },
     {
-      "name": "electrical-network-circuit-design",
-      "version": "1.1-local",
-      "source": "provenance/reconciliation/electrical-network-circuit-design.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Exact 1..4 simultaneous-port load equations with signed incidence, reciprocal impedance, passive dissipation Gram, nodal lift, positive-definite total real-power relaxation and explicit independent passive load attainability. Preserve one-port solver and outputs.",
       "files": {
         "SKILL.md": "d22e192557f1dbed134538e3c711496db84f6c6920ff22c68bf0afe7ca82f719",
         "agents/openai.yaml": "d62e05343e450e5f851644b2b68bcc4139742a7e97a6c95ad6f3758d979f54a4",
@@ -1397,31 +1415,37 @@
         "scripts/multiport.py": "f4d78d085f13c2e65215824c754a457b78cb811ffa145551e66369f97cebe065",
         "tests/test_circuits.py": "033fb5b0631d292e98a3c56edc349d84586c6fdee4c82cc02f75735eee0bc371",
         "tests/test_multiport.py": "2016836417299f5acb9b04a277e6f1d1db3bb2c1f63797116147effa2f120f1f"
-      }
+      },
+      "last_change_note": "Exact 1..4 simultaneous-port load equations with signed incidence, reciprocal impedance, passive dissipation Gram, nodal lift, positive-definite total real-power relaxation and explicit independent passive load attainability. Preserve one-port solver and outputs.",
+      "name": "electrical-network-circuit-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/electrical-network-circuit-design.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
-      "name": "energy-and-exergy-system-design",
-      "version": "1.1-local",
-      "source": "provenance/reconciliation/energy-and-exergy-system-design.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Finite temperature-qualified heater/cooler menu with mandatory process duties, optional capped internal pairs, lexicographic minimum external heating then transfer entropy, exact balanced-transport reduction, independent cut or residual-potential certificate verification and physical exergy ledger. Preserve all original cycle, reversible, and unrestricted recovery operations.",
       "files": {
         "SKILL.md": "0e2ecb9b78a4c55296f35953ae8d2fa6ac3a88f6ac75854d486ee7d8ed5a6035",
-        "references/contract.md": "2c5fc02b06fb221616807303e577008c8bde6eb47572a9db8545e8e3dc5c13c9",
-        "references/utility-menu.md": "ac3c49d7b275005f55232ad2b005aac38f32a3a30d020174fc89c5a2d20a4c32",
+        "agents/openai.yaml": "984c9ddb5a06c70825aa3d78e224bdd8bdb41cb3205145391fa3cd4eb4192eeb",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/cycle.json": "60120163b0aab76b1d7ae8e9202356b45168916121fe8f6bdee3ebc14a6a3cbc",
         "examples/recovery.json": "4c5ff854c363c34e44f04c32637b6447857be3cad17f5e75c347d69ca64c1772",
         "examples/reversible.json": "f3003041d3302d1f8b7d5ec70e172c8278404c0609ac1e14660268bb7d06f915",
-        "examples/cycle.json": "60120163b0aab76b1d7ae8e9202356b45168916121fe8f6bdee3ebc14a6a3cbc",
         "examples/utility-menu.json": "c9b1624e211739991b9ca12903c2aa7afdb8a4da77999a3e806d0262795b49ee",
-        "agents/openai.yaml": "984c9ddb5a06c70825aa3d78e224bdd8bdb41cb3205145391fa3cd4eb4192eeb",
-        "scripts/utility.py": "999c0f51191aa97b3d5ee55499f2640b035ebe508e854a73a643b8176efdf5f3",
+        "references/contract.md": "2c5fc02b06fb221616807303e577008c8bde6eb47572a9db8545e8e3dc5c13c9",
+        "references/utility-menu.md": "ac3c49d7b275005f55232ad2b005aac38f32a3a30d020174fc89c5a2d20a4c32",
         "scripts/energy.py": "7b4e83477981f0a71824688519be0edc749a2b9d2037491f93eedf729052da79",
         "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+        "scripts/utility.py": "999c0f51191aa97b3d5ee55499f2640b035ebe508e854a73a643b8176efdf5f3",
         "tests/test_energy.py": "763fc528de682fe8f4fe83598f50560954c997e52c16d994c47c38df299f280f",
         "tests/test_utility.py": "b94d42c7e3c2a2d9d176c8a4b87b11d64af6ab16d106aae6dc95fef0593f9452"
-      }
+      },
+      "last_change_note": "Finite temperature-qualified heater/cooler menu with mandatory process duties, optional capped internal pairs, lexicographic minimum external heating then transfer entropy, exact balanced-transport reduction, independent cut or residual-potential certificate verification and physical exergy ledger. Preserve all original cycle, reversible, and unrestricted recovery operations.",
+      "name": "energy-and-exergy-system-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/energy-and-exergy-system-design.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {
@@ -1580,12 +1604,6 @@
       "version": "1.0"
     },
     {
-      "name": "feedback-control-synthesis",
-      "version": "1.0.1-local",
-      "source": "provenance/reconciliation/feedback-control-synthesis.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Reject unsupported root and tube fields that previously silently discarded actuator delay, direct feedthrough, coupled noise and asymmetric bounds. Four actual failures reproduced and repaired; retain exact pole/observer/equilibrium and shared-noise tube computations. 12 original methods preserved, 16 total pass and three CLI outputs identical.",
       "files": {
         "SKILL.md": "a23e4c1d897ba101562bfc6fb849d130ab0d3573a351dc49b64c2392ac40d9d0",
         "agents/openai.yaml": "8804e72895e7e3072e34e35120ba57c396af2022cf6bd102d922e9432bdf2e4d",
@@ -1597,7 +1615,13 @@
         "scripts/control.py": "4df1f40d2c8751a19e6523da9e641578d769c66590228136f1a25b1d8957c2ed",
         "tests/test_control.py": "5b68d1cf2d109a1b2996798edf7d34ad0870b8ce2350e910d6e5ecd729e3ba71",
         "tests/test_model_boundary.py": "c1c18fa2afc512f1fc22d4ba36c78de2b2f65d2e92c229d9dad58a7ef6bea16f"
-      }
+      },
+      "last_change_note": "Reject unsupported root and tube fields that previously silently discarded actuator delay, direct feedthrough, coupled noise and asymmetric bounds. Four actual failures reproduced and repaired; retain exact pole/observer/equilibrium and shared-noise tube computations. 12 original methods preserved, 16 total pass and three CLI outputs identical.",
+      "name": "feedback-control-synthesis",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/feedback-control-synthesis.json",
+      "status": "ADMITTED",
+      "version": "1.0.1-local"
     },
     {
       "files": {
@@ -1972,12 +1996,6 @@
       "version": "1.0"
     },
     {
-      "name": "geospatial-spatiotemporal-reasoning",
-      "version": "1.3-local",
-      "source": "provenance/reconciliation/geospatial-spatiotemporal-reasoning.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Select minimum sufficient fixed-pulse transport observation rows before declared availability cutoff. Preserve acquisition support, late readings, constructive rival histories and field receipt distinction. Five new test methods.",
       "files": {
         "SKILL.md": "23f4ef821d1af080b9d47603d817baf19f5d025f954b61455dc93cf563c65204",
         "agents/openai.yaml": "189049d0583695877fee14c1573ca211abe9089ae1733cb236565247a74aba0f",
@@ -2002,7 +2020,13 @@
         "tests/test_compartment_transport.py": "f86f4e7f33d51d8b0e7a7e2a452fcc75b066f03efb3d46e5672a8a25f1c5f5ed",
         "tests/test_field_coverage.py": "ea05b85bbe9521215b23a023b802893a05294ed3f8b00656a423235f40f71bbf",
         "tests/test_timed_response.py": "f9004c9f5a8b5a8fc81d836ca2d7e69a140f3ef6ba11da049d2e6b31d341e21c"
-      }
+      },
+      "last_change_note": "Select minimum sufficient fixed-pulse transport observation rows before declared availability cutoff. Preserve acquisition support, late readings, constructive rival histories and field receipt distinction. Five new test methods.",
+      "name": "geospatial-spatiotemporal-reasoning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/geospatial-spatiotemporal-reasoning.json",
+      "status": "ADMITTED",
+      "version": "1.3-local"
     },
     {
       "files": {
@@ -2356,12 +2380,6 @@
       "version": "1.1-local"
     },
     {
-      "name": "material-microstructure-and-homogenization",
-      "version": "1.1-local",
-      "source": "provenance/reconciliation/material-microstructure-and-homogenization.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Recover FPMR-004 joint reciprocal scalar-property hierarchy and extend to exact arbitrary phase-value/fraction target pairs, minimum-coupling thresholds across all four transverse macroscopic boundary combinations, sharp multiplicative reciprocal-error correction, algebraic laminate construction and direct certificate replay. Preserve original laminate/cell solvers and examples.",
       "files": {
         "SKILL.md": "8d8d555e46b562a850149110dc1045ac2a1f61be46f96eafbf3d706ac8e660d5",
         "agents/openai.yaml": "fdd9a85892f9fbbd74677c7004ebbd9edf6cf36dfa91d512b6469f97f401d678",
@@ -2377,7 +2395,13 @@
         "scripts/homogenize.py": "702bd3d5f917e4b9c03ee1f4e4566872f84ea83811684003902e38dd323883a7",
         "tests/test_hierarchy.py": "473efca2c63a7cd7e22d30dc39c2e4c8fd129dc827056f1a6ecd9c119b6ea6d6",
         "tests/test_homogenize.py": "73ee982e5464ab694ae4e2c8561b0983c2a139a6a99e1de45dc036c7278ebe9e"
-      }
+      },
+      "last_change_note": "Recover FPMR-004 joint reciprocal scalar-property hierarchy and extend to exact arbitrary phase-value/fraction target pairs, minimum-coupling thresholds across all four transverse macroscopic boundary combinations, sharp multiplicative reciprocal-error correction, algebraic laminate construction and direct certificate replay. Preserve original laminate/cell solvers and examples.",
+      "name": "material-microstructure-and-homogenization",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/material-microstructure-and-homogenization.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {
@@ -2459,12 +2483,6 @@
       "version": "1.11-local"
     },
     {
-      "name": "model-composition-and-co-simulation",
-      "version": "1.2-local",
-      "source": "provenance/reconciliation/model-composition-and-co-simulation.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Export exact fixed explicit, implicit and ordered edge-split stock maps; distinguish conservation and positivity and reject state-dependent parallel limiter as linear. Preserve industrial shared port and coupling operations. Six new methods including 16 independent rational pair map cases.",
       "files": {
         "SKILL.md": "408c19f8d7a74de4130214cb0dca495bc7e77c83d13db68e6ffc3e91e93f59b1",
         "agents/openai.yaml": "d242ee1e6d925c3d978ab0d866fc87e198b26d8b5e07dda747b45b6d2753e85a",
@@ -2486,7 +2504,13 @@
         "scripts/network_map.py": "1b4bb87ad1e11ac74292bf7ea1198ac7115f32afdeb3097e1aa1356315276233",
         "tests/test_industrial_ports.py": "8258e1f1c19e1c06d09d6ab8f65e88a057cd44a654742d436660d66f3948a6a8",
         "tests/test_network_map.py": "caf3dbb57a4c96d93d28cf82345dadd7f4d88e7495b61ba24301429d98386c7d"
-      }
+      },
+      "last_change_note": "Export exact fixed explicit, implicit and ordered edge-split stock maps; distinguish conservation and positivity and reject state-dependent parallel limiter as linear. Preserve industrial shared port and coupling operations. Six new methods including 16 independent rational pair map cases.",
+      "name": "model-composition-and-co-simulation",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/model-composition-and-co-simulation.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
     },
     {
       "files": {
@@ -2608,12 +2632,6 @@
       "version": "1.1-local"
     },
     {
-      "name": "multiscale-model-reduction",
-      "version": "1.2-local",
-      "source": "provenance/reconciliation/multiscale-model-reduction.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Construct minimum exact target-containing common invariant row space for externally selected homogeneous linear modes, exact reduced matrices and kernel obstruction. Preserve reciprocal memory, partition and controlled orbit quotient. Five new methods including 40 independent word-span cases.",
       "files": {
         "SKILL.md": "e99a20d0487db594da39d830a7d97e0089867a629e03a504930effedd4513908",
         "agents/openai.yaml": "28879fb699bba9293002384f07b033a5fa8cf4f2a60e3cbac238132290c77b5e",
@@ -2636,7 +2654,13 @@
         "scripts/partition.py": "24eb0671f75cc160b5f81f5472d8225ab903c952c28418a8ebb0a3e315363db7",
         "tests/test_linear_closure.py": "7dcca5a1ee5feeaa6f1b571781c294e684e1ff5d34013a9e868f5ed87a177611",
         "tests/test_orbit_quotient.py": "34a90c7604350a3300693f63c9ea7d50d8cc095201171e3b16af637b8a26c860"
-      }
+      },
+      "last_change_note": "Construct minimum exact target-containing common invariant row space for externally selected homogeneous linear modes, exact reduced matrices and kernel obstruction. Preserve reciprocal memory, partition and controlled orbit quotient. Five new methods including 40 independent word-span cases.",
+      "name": "multiscale-model-reduction",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/multiscale-model-reduction.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
     },
     {
       "files": {
@@ -2661,34 +2685,34 @@
       "version": "1.1-local"
     },
     {
-      "name": "nonlinear-constitutive-mechanics",
-      "version": "1.2-local",
-      "source": "provenance/reconciliation/nonlinear-constitutive-mechanics.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Exact history-conditioned mixed strain/stress control for independent parallel scalar elastic-perfectly-plastic elements; unique inverse with positive elastic branch or strictly interior capacity, exact saturation half-lines with distinct state witnesses, infeasible capacity certificate, prefix-only energy/dissipation ledger and direct certificate replay without inverse interpolation. Preserve all original constitutive and hysteresis functions; explicit finite rational representation limit.",
       "files": {
         "SKILL.md": "cd2afbeee30c0718f888c16da03f0e66ada375dbcef8e8eaebd01ce33e80a2a1",
-        "references/contract.md": "645928793f67a4d608fe9452e5b9d12f8684798985745c68ea3d5bea54fe24f0",
-        "references/mixed-control-contract.md": "65b803f3c37f8c7ae758d82ca86c1c9ec7c26544fb7d9e1fe89195a4becf2338",
-        "references/hysteresis-contract.md": "3f64ef6702d8291bb3b0e1054fb2413d60753688f4459e0706f171d9bc4728ba",
+        "agents/openai.yaml": "85cb17acbf62d5be59f3fb1a07fb822cc5531d693247cfbb2f22000a22c4fde0",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
-        "examples/parallel.json": "cd3dc1d5917f9743aa32285b354c22b9dc692da98e65663fd14b26349e81ff21",
-        "examples/hysteresis-parallel.json": "526cd7838c83b77ccf261fe256b69fe5c436df5576ec1e6f958afda27e618009",
+        "examples/elastic-reversal.json": "87c7347d4f38b69b93c49aebe1674758a912ff2465f20857b7099e1ea2dd046c",
         "examples/hysteresis-cycle.json": "ea0e492361cc2fa188b64bd269c4c6b9b4b70c22cc463151ce0d3b5cee43e345",
+        "examples/hysteresis-parallel.json": "526cd7838c83b77ccf261fe256b69fe5c436df5576ec1e6f958afda27e618009",
         "examples/mixed-control.json": "89459840eab966752fd2632472484dee3c0d77d58473b3a6935f048f915e4bc4",
+        "examples/parallel.json": "cd3dc1d5917f9743aa32285b354c22b9dc692da98e65663fd14b26349e81ff21",
         "examples/relaxation.json": "5fcd21b84063c5913acf61e908a140620a8da28b323f6bba45488ff173bc501a",
         "examples/series.json": "01d377b4434ca68fa9da7e37475ce1609f445245576774f163026d78e8b3114e",
-        "examples/elastic-reversal.json": "87c7347d4f38b69b93c49aebe1674758a912ff2465f20857b7099e1ea2dd046c",
-        "agents/openai.yaml": "85cb17acbf62d5be59f3fb1a07fb822cc5531d693247cfbb2f22000a22c4fde0",
-        "scripts/hysteresis.py": "fd3a08a595aa003374ee0a7ad006c087c885c40c250f368c9e3bc4cd37e77f44",
+        "references/contract.md": "645928793f67a4d608fe9452e5b9d12f8684798985745c68ea3d5bea54fe24f0",
+        "references/hysteresis-contract.md": "3f64ef6702d8291bb3b0e1054fb2413d60753688f4459e0706f171d9bc4728ba",
+        "references/mixed-control-contract.md": "65b803f3c37f8c7ae758d82ca86c1c9ec7c26544fb7d9e1fe89195a4becf2338",
         "scripts/constitutive.py": "41394716f5f621d12e0ae18029c94ecf561911c8c7493ec2892faa297b630d18",
         "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+        "scripts/hysteresis.py": "fd3a08a595aa003374ee0a7ad006c087c885c40c250f368c9e3bc4cd37e77f44",
         "scripts/mixed_control.py": "0029daf12938cc794828c82c35f95034c072953cc8cc0505b19cd104a377ec3b",
+        "tests/test_constitutive.py": "a4a5f616f8710ebfa1fd4fc2a028e104f9a3191c4f5777db32f69c15d0582e3f",
         "tests/test_hysteresis.py": "d3c5785d9ffcb9d4eda05ad5e818eb2f8a6ef2703bb75831921d9c699e88b1d4",
-        "tests/test_mixed_control.py": "4f099c09f44d4a145cd3863bc7eb8847e005bf26d1a7b9b43e68a0c445dc1e3d",
-        "tests/test_constitutive.py": "a4a5f616f8710ebfa1fd4fc2a028e104f9a3191c4f5777db32f69c15d0582e3f"
-      }
+        "tests/test_mixed_control.py": "4f099c09f44d4a145cd3863bc7eb8847e005bf26d1a7b9b43e68a0c445dc1e3d"
+      },
+      "last_change_note": "Exact history-conditioned mixed strain/stress control for independent parallel scalar elastic-perfectly-plastic elements; unique inverse with positive elastic branch or strictly interior capacity, exact saturation half-lines with distinct state witnesses, infeasible capacity certificate, prefix-only energy/dissipation ledger and direct certificate replay without inverse interpolation. Preserve all original constitutive and hysteresis functions; explicit finite rational representation limit.",
+      "name": "nonlinear-constitutive-mechanics",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/nonlinear-constitutive-mechanics.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
     },
     {
       "files": {
@@ -3028,12 +3052,6 @@
       "version": "1.1-local"
     },
     {
-      "name": "reaction-network-reasoning",
-      "version": "1.5-local",
-      "source": "provenance/reconciliation/reaction-network-reasoning.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Add exact finite-capacity flux target range with attained endpoint witnesses and boundary identification, preserve structural, tracer, finite-aperture and circulation operations. Seven new test methods including 96 independent two-flux interval cases.",
       "files": {
         "SKILL.md": "5730b12e46d8c4c888018673ff3e3d1f998388fe31e0b8608418134b4f958def",
         "agents/openai.yaml": "7bae559ea37cac03a302430c8eab61aba0c7f38123f8e55887a694e27362b73b",
@@ -3070,7 +3088,13 @@
         "scripts/test_spectral_exchange.py": "9e2684005ca072f0fe2657318da26bb5ecf04b20421f499eb42f26c5ea7af2d6",
         "scripts/test_uniformized_flux.py": "46abcf5d890995964284edaf6068c23b23bae5e91cce234dea57d4a4feff0972",
         "scripts/uniformized_flux.py": "bf04fa623983616ee947f53ed09df5e4147ce524e3ed5b3c4ce35191dd17dfb6"
-      }
+      },
+      "last_change_note": "Add exact finite-capacity flux target range with attained endpoint witnesses and boundary identification, preserve structural, tracer, finite-aperture and circulation operations. Seven new test methods including 96 independent two-flux interval cases.",
+      "name": "reaction-network-reasoning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/reaction-network-reasoning.json",
+      "status": "ADMITTED",
+      "version": "1.5-local"
     },
     {
       "files": {
@@ -3657,12 +3681,6 @@
       "version": "3.1"
     },
     {
-      "name": "structure-preserving-scientific-learning",
-      "version": "1.1-local",
-      "source": "provenance/reconciliation/structure-preserving-scientific-learning.json",
-      "status": "ADMITTED",
-      "native_installation": "NOT_VERIFIED",
-      "last_change_note": "Sharp linear functional range over exactly compatible stochastic maps, attaining vertices, rank-deficient boundary uniqueness and inconsistency. Preserve original noisy fit, verify and compare. Six new methods including 96 independent two-state analytic interval cases.",
       "files": {
         "SKILL.md": "7b6badef53cb5111621beeb459705323218c1cbc3223e21022c12b42977ae1b3",
         "agents/openai.yaml": "0c5bac2f41b311e5a7acd12d1dae0b1894ef473dbf6cd2a5c0558cf25af58df8",
@@ -3677,7 +3695,13 @@
         "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
         "tests/test_conservative_fit.py": "3b6435196196f273c17d0b63625007bbbc352a276bdc85d0484c0b1039972676",
         "tests/test_exact_fit_range.py": "d35d112baaed2001d7e7b9186e9ab9ed78d3d7128f372164158675409c748cad"
-      }
+      },
+      "last_change_note": "Sharp linear functional range over exactly compatible stochastic maps, attaining vertices, rank-deficient boundary uniqueness and inconsistency. Preserve original noisy fit, verify and compare. Six new methods including 96 independent two-state analytic interval cases.",
+      "name": "structure-preserving-scientific-learning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/structure-preserving-scientific-learning.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {
