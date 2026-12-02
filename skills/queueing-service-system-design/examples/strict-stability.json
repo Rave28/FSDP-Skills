@@ -1,0 +1,1 @@
+{"mode":"rollout","service":[8,20,5],"routing":[[0,0,"1/4"],[0,0,1],[0,0,"1/2"]],"external":[4,0,0],"external_full":[0,4,0]}

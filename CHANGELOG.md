@@ -1,5 +1,10 @@
 # Changelog
 
+## W06G2.1 candidate — finite offered-demand service (2026-12-02)
+
+- Queueing Service System Design v1.2-local; exact 20-file owner tree `da20cc6101b5dc726cdeddf8979e254db496c9df`. Preserve 15 unchanged files, extend entrypoint and add four resources. Finite common offered-demand menu, pre-service cap, FCFS deadline completions, rejection and terminal backlog, exact accrued waiting area and per-world service floors. 35/35 tests (27 preserved, eight new), 100 independent per-job replay comparisons, 22 matching historical CLI comparisons. Example: zero wait at cap 1 hides loss (expected completions 2); cap 3 completes 3 with accrued wait 3/2 and is the only feasible offered design. No native installation, empirical service guarantee or measured model benefit.
+- Individual source reconciliation complete locally; accept only after exact PR/main CI. Preserve all prior owners and protected/excluded scope. W06G2 remains open until three individual admissions and receipt-only closure.
+
 ## W06G1 — cumulative admission receipts and closure candidate (2026-12-02)
 
 All four W06G1 owners have exact individual PR/main CI receipts (attempt 1), matching reviewed/tested/merged repository trees and exact owner blobs. 66/66 local methods, 264 generated new reference cases, 44 historical CLI comparisons. Four additive owner trees; all 162 pre-stage skill trees and catalog records unchanged. Scope register, schedule, protected and excluded boundaries preserved. 165 reconciled, 26 ordinary pending, 16 special, 48 excluded; W06G1 4/4 and 36/48 effective batches closed on this receipt candidate. Repository structure: 166 catalog entries and 2366 files. No native installation, empirical validation or measured cognitive benefit.

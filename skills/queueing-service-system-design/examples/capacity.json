@@ -1,0 +1,17 @@
+{
+  "mode": "design",
+  "arrival_rate": 4,
+  "service_rate": 3,
+  "capacity": 5,
+  "candidates": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "limits": {
+    "max_block": "1/20",
+    "max_wait": "1/10"
+  }
+}

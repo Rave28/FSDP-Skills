@@ -1,0 +1,25 @@
+# Exact service-system contract
+
+All arithmetic on rates, durations, probabilities and means uses Python Fraction. Inputs are integers (not booleans) or rational/decimal strings; floats are rejected. JSON keys must be unique. The input file limit is 2 MB. Very large exact integer representations may exceed host resource/serialization limits; do not treat an unresolved computation as infeasibility. No external packages or services.
+
+## Stationary M/M/c and M/M/c/K
+
+`mode: stationary`, `arrival_rate: lambda >=0`, `service_rate: mu>0` per server, `servers: c` integer 1..64, optional `capacity: K` integer c..512 or null. The queue has identical FCFS servers, independent Poisson arrival and exponential service, no abandonment/retry, finite capacity including service; arrivals when full are lost. No finite capacity means unlimited waiting room. State n = jobs in the system. Birth rate lambda except at K, death rate min(n,c)*mu. For lambda=0 the empty state is the stationary limit; customer-conditional statistics are null, not fabricated observed zeros.
+
+Unnormalized stationary mass w_0=1, w_n=w_(n-1)*lambda/(min(n,c)*mu). For finite K normalize by sum w_0..w_K, even if offered load exceeds service capacity. For infinite K, r=lambda/(c*mu)<1 is necessary and sufficient (except lambda=0 trivial). Normalize by sum of w_0..w_(c-1) plus w_c/(1-r); tail mass n>=c is p_c/(1-r). The recursion verifies each adjacent detailed-balance equation; sum state masses gives 1. Stationary occupancy is a marginal law, not the joint distribution of service histories. `NO_STATIONARY_DISTRIBUTION` at r>=1, not a statement about every nonstationary trace.
+
+For finite capacity, PASTA gives blocking probability p_K for positive offered rate, throughput lambda_eff=lambda*(1-p_K), L=sum n*p_n, Lq=sum max(n-c,0)*p_n. For an admitted arrival the waiting probability is sum p_c..p_(K-1) divided by 1-p_K. Infinite capacity has no blocking; Wq tail = P(n>=c)*exp[-(c*mu-lambda)t], t>=0 (Erlang C); Lq=P(n>=c)*r/(1-r). Little's law Wq=Lq/lambda_eff, W=L/lambda_eff applies to the admitted customer population. Check completion rate mu*(L-Lq)=lambda_eff exactly. Offered arrivals and admitted customers must not share the wrong denominator. Finite K returns no percentile law. For finite n>=c an accepted customer must await n-c+1 completions at rate c*mu under FCFS; a valid finite-tail construction would mix the corresponding Erlang survival laws using arrival-state probabilities conditional on admission.
+
+`mode:design`: same rates, optional capacity, `candidates` distinct positive counts satisfying bounds above, `limits` nonempty subset of `max_block`, `max_wait` (admitted mean queue delay), `min_admitted_rate`, `max_wait_probability`. Positive arrival required. Enumerate every supplied count; output `MINIMUM_OFFERED_FOUND` or `NO_OFFERED_DESIGN`, with failure reasons. This is not a certificate over unoffered counts or uncertain parameters. Do not use a customer mean delay constraint as a percentile requirement.
+
+## M/G/1 variability
+
+`mode:mg1`, `arrival_rate`, `service_distribution` list of 1..100 positive `{duration,probability}` pairs summing exactly to one. Independent Poisson arrivals, iid positive service durations, one FCFS nonpreemptive server, unbounded capacity. rho=lambda E[S]. At rho<1, residual service averaged over arriving customers is lambda E[S^2]/2 by renewal-reward and PASTA; mean work from waiting customers is Lq E[S]=lambda Wq E[S]. Thus Wq=lambda E[S^2]/2 + rho Wq, giving Pollaczek-Khinchine mean Wq=lambda E[S^2]/(2(1-rho)). W=Wq+E[S]. No occupancy distribution or wait percentile is claimed here. `service-variability.json` has E[S]=1, E[S^2]=5/4, lambda=1/2: Wq=5/8 versus Wq=1/2 for deterministic unit service at the same load.
+
+## Deterministic replay
+
+`mode:replay`, `servers`, `jobs` 1..5000 `{id,arrival,service}` records with unique IDs, nonnegative arrival and positive duration. Initially idle, unbounded waiting, all served. Process by arrival then input order; assign earliest free server (index breaks equal availability), start at max(arrival,available), finish=start+service. This is a work-conserving FCFS realization with a fixed tie convention, not a stochastic prediction. Compare burst and smooth arrivals at the same workload without claiming equal stochastic laws. No deadline or abandonment, network routing, shift calendar, preemption or finite-capacity replay. For censoring or service interruption construct the actual event semantics with Process Mining.
+
+## Examples and validation
+
+`capacity.json`: lambda=4, mu=3, total capacity=5, max blocking 1/20, mean admitted wait <=1/10. Among 1..5 servers, 3 is the minimum feasible. `unbounded.json` gives M/M/2 at lambda=5, mu=3, exact wait mean and survival coefficient 25/33, decay rate 1. `burst.json` has six unit jobs arriving in two groups of three; mean wait=1 versus zero in one-per-time-unit trace. Tests compare closed finite factorial weights, exact flow balance and a separate earliest-available list implementation. These are standard queueing identities and conditional models, not claims of scientific novelty or empirical fit.

@@ -1,0 +1,49 @@
+{
+  "horizon": 3,
+  "deadline_slots": 2,
+  "worlds": [
+    {
+      "id": "burst",
+      "probability": "1/2",
+      "arrivals": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "smooth",
+      "probability": "1/2",
+      "arrivals": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "designs": [
+    {
+      "id": "small",
+      "capacity": [
+        1,
+        1,
+        1
+      ],
+      "occupancy_cap": 1
+    },
+    {
+      "id": "buffered",
+      "capacity": [
+        1,
+        1,
+        1
+      ],
+      "occupancy_cap": 3
+    }
+  ],
+  "requirements": {
+    "min_on_time_fraction": "2/3",
+    "min_completed_fraction": 1,
+    "max_expected_wait_area": 2
+  }
+}

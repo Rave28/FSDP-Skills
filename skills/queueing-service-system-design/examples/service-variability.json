@@ -1,0 +1,14 @@
+{
+  "mode": "mg1",
+  "arrival_rate": "1/2",
+  "service_distribution": [
+    {
+      "duration": "1/2",
+      "probability": "1/2"
+    },
+    {
+      "duration": "3/2",
+      "probability": "1/2"
+    }
+  ]
+}

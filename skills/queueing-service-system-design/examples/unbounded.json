@@ -1,0 +1,6 @@
+{
+  "mode": "stationary",
+  "arrival_rate": 5,
+  "service_rate": 3,
+  "servers": 2
+}
