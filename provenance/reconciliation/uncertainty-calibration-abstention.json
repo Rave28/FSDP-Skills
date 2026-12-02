@@ -1,0 +1,113 @@
+{
+  "name": "uncertainty-calibration-abstention",
+  "stage": "W06C2.2",
+  "version": "1.1.1-local",
+  "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "bbb09776531017a180cf300c1ef995c5a8f1afe9",
+  "base_tree": "6729bff13dfc80a2b0b6428804517c9fdc328ba1",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/uncertainty-calibration-abstention/SKILL.md",
+    "backup_entry_sha256": "00e7fe62aa06b891207cd103a52cfa744fa82e5ba6544b94166e9a4db8999b46",
+    "backup_complete_owner_map_matches_mount": true,
+    "seed_entry_sha256": "00e7fe62aa06b891207cd103a52cfa744fa82e5ba6544b94166e9a4db8999b46",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "atlas_entry_pin_matched": true,
+    "atlas_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "mounted_git_tree": "7372380902c8b5e7e677cfb0cc39fa3f99451b63",
+    "mounted_reader_body_sha256": "fd7155701a1708e758a8bfcb267bba12d5c291dd4566de1ddfe9e889e2027ea7",
+    "reader_transfer_reconstructed_selected_tree_matches_local": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 3,
+    "historical_file_occurrences": 32,
+    "historical_maps": [
+      {
+        "tree_sha256": "50d4bf95bd5f67f0aefab57bfed4ae3406b3211f9c1bd2b06c432b17aa6d41a0",
+        "file_count": 9,
+        "difference": "v1.0; five sequential resources added; entry revised",
+        "missing": []
+      },
+      {
+        "tree_sha256": "b06f7fb12d51a1bed50764ed9b4a6b3afcb664aa0c9dff34b92bba635793d95f",
+        "file_count": 9,
+        "difference": "v1.0; five sequential resources added; entry, agent metadata and icon revised",
+        "missing": []
+      },
+      {
+        "tree_sha256": "fbf3b13979a2eae291146986255a909bf1fa0b804a131205064695257ab33c5d",
+        "file_count": 14,
+        "difference": "v1.1 exact mount",
+        "missing": []
+      }
+    ],
+    "exact_original_archives": [
+      {
+        "archive_sha256": "a4ed7aacc0bcd614fb91599ad4e4c6835dc5120d9101e8b5c58810ee5268ea5d",
+        "tree_sha256": "fbf3b13979a2eae291146986255a909bf1fa0b804a131205064695257ab33c5d",
+        "locator": "New folder (3).zip!/skill (329).zip"
+      },
+      {
+        "archive_sha256": "0316f6f3a3471074830e80a250731f2998fdd76f6853ab38216f151de7e37e13",
+        "tree_sha256": "50d4bf95bd5f67f0aefab57bfed4ae3406b3211f9c1bd2b06c432b17aa6d41a0",
+        "locator": "New folder (3).zip!/skill (330).zip"
+      },
+      {
+        "archive_sha256": "50b3d1f1fe026d99d9d64d98cdbfb166c20faa577a23be013410afea04145913",
+        "tree_sha256": "b06f7fb12d51a1bed50764ed9b4a6b3afcb664aa0c9dff34b92bba635793d95f",
+        "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LIBRARY_RECOVERY/007/skill(20261126-145718).zip"
+      }
+    ],
+    "origin_rows": 3,
+    "historical_missing": [],
+    "historical_coverage": "ALL_INDEXED_OWNER_MAPS_INSPECTED",
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "67d00eab311deff8f740435431941f8ab3f42a36f44da8e33d052f044f13fb6c",
+    "agents/openai.yaml": "44caf61ee7ae2dce3f4878d28f6622d450e17e0cf75341c6956f3dac3711ae7e",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/sequential_confidence.json": "1d2244a5668cc5f7ea3d001943fbedd3efbe195a1a42f7a8952595f4637bc8f9",
+    "examples/sequential_test.json": "cc0a10c4d1e2b0dfa20ec8f6311bce45d27bed3d9e4d3f211be2fb071001fcd3",
+    "references/calibration-contract.md": "fd1e620e510bd1601634670641ce935d5ce98b577f914a15f0b50c83cfdde505",
+    "references/decision-and-shift.md": "3d11954708a7d51437d5f43466b626caaaf1e05322ca3d4e48050f4385c9f0eb",
+    "references/sequential-inference.md": "0e125efa0644b1faba086fc0e01914753eecf9c954a7101d3b481ef01ba77b2b",
+    "references/sources.md": "78f125617246997ca70b9ca39e07a9fa8aeceb62465cbea911802ad1c0b031a6",
+    "references/tool-contract.md": "ad952657a69f74c7431bc71ed6e1d03cb5331e81e38b30b730636adfdbe81bd3",
+    "references/worked-cases.md": "016d0a9fc8b7e31fb213a79099051a8b4ee332abdeca6181499193823cd31a48",
+    "scripts/calibration.py": "61aa2976aa7ae5e145dbc301bb9a5be7651a6928e3bc44cb60b7d3a7cfca63f2",
+    "scripts/sequential_inference.py": "ab72218bd7f9fd1ae7b8b4d2b47644ee496a5fa2a2a7c974387469e8855cd977",
+    "tests/test_sequential_inference.py": "f185e355542c213a52626d9c84c322acb2af20fc7bbd5037321fb0e381067650"
+  },
+  "selected_git_tree": "bb551488e67bda2c4fd8dd758cca956417fd5141",
+  "package_sha256": "f52e233b079e431c7329636f04cf8b00ae3957fefd56ba9194b6f9ee31f43b43",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md",
+    "references/sequential-inference.md",
+    "scripts/sequential_inference.py",
+    "tests/test_sequential_inference.py"
+  ],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 10,
+  "functional_delta": "REPAIR_MODEL_FIELD_BOUNDARY: preserve all v1.1 cumulative calibration and anytime-valid operations. Reject undeclared mixture/observation fields and mode-incompatible fields in sequential inference. Two reproduced regressions fixed, original arithmetic and CLI output retained.",
+  "original_local_test_methods": 13,
+  "repair_test_methods": 2,
+  "original_cli_examples": 2,
+  "original_cli_output_preservation": "BYTE_IDENTICAL_ALL_EXAMPLES",
+  "shared_suite_ref": "tests/w06c2/test_probabilistic_bridges.py",
+  "shared_suite_sha256": "5e730bc9fac937ab034c1087068b8a7c60ade1812e21bffba9c84d276717c0c0",
+  "shared_methods_total_across_batch": 8,
+  "worked_contrasts_ref": "docs/W06C2_PROBABILISTIC_BRIDGES.md",
+  "validation": "Complete owner source and selected package closure; exact remote owner tree matches locally tested tree. Original applicable tests and five repair tests passed. Eight shared exact tests and eight original CLI outputs byte-identical across batch. Bayesian owner has no original test suite; its modes and negative cases checked by shared tests.",
+  "limits": [
+    "Whole original seed container unverified; matching entry pin verified.",
+    "Declared finite/aggregate models only; no population calibration, actual prior evidence, clinical or individual diagnosis, causality, native installation or measured model benefit.",
+    "Complete local repository clone unavailable (DNS); remote PR and main CI required.",
+    "No protected replay, excluded-owner work or publication."
+  ],
+  "rollback": "Scoped PR revert preserving earlier admitted owner trees and source evidence."
+}

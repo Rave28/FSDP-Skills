@@ -1,0 +1,87 @@
+{
+  "name": "human-and-social-measurement",
+  "stage": "W06C2.3",
+  "version": "1.0.1-local",
+  "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "bbb09776531017a180cf300c1ef995c5a8f1afe9",
+  "base_tree": "6729bff13dfc80a2b0b6428804517c9fdc328ba1",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/human-and-social-measurement/SKILL.md",
+    "backup_entry_sha256": "f06509b4cbf170e86632f00148c46069b7839c82566c4cc8844b14418afb5dab",
+    "backup_complete_owner_map_matches_mount": true,
+    "seed_entry_sha256": "f06509b4cbf170e86632f00148c46069b7839c82566c4cc8844b14418afb5dab",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "atlas_entry_pin_matched": true,
+    "atlas_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "mounted_git_tree": "890a6fc4deb78aa8f0198f56697405ed3c3e659e",
+    "mounted_reader_body_sha256": "405a31f19ac46f85410b0ce9efdc58848723df3a0702da91a6fe05038b4968fa",
+    "reader_transfer_reconstructed_selected_tree_matches_local": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 9,
+    "historical_maps": [
+      {
+        "tree_sha256": "da3e4c60f552b3b9c29a784b2069538222fc8e59e14179608e84026ea0832347",
+        "file_count": 9,
+        "difference": "v1.0; icon added and agent metadata revised",
+        "missing": []
+      }
+    ],
+    "exact_original_archives": [
+      {
+        "archive_sha256": "d7596604434c6e68a94bbd5ad369d00b224db3655c85e5bfc6040e124c524420",
+        "tree_sha256": "da3e4c60f552b3b9c29a784b2069538222fc8e59e14179608e84026ea0832347",
+        "locator": "New folder (3).zip!/skill (265).zip"
+      }
+    ],
+    "origin_rows": 1,
+    "historical_missing": [],
+    "historical_coverage": "ALL_INDEXED_OWNER_MAPS_INSPECTED",
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "263a8ad5030e4f915afb6c9c47e803342e204cc13a8cdcb88b024d71897a1560",
+    "agents/openai.yaml": "40f04f35be7268367ccf305fad00d850251ba23e62b737b16efe87872d270760",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/anchors.json": "626d75446569475494d9fdb50bc068dd12669fdf44ee560280859eb9e093e703",
+    "examples/separate.json": "eb27e9bdfc6a6a04c9413d0a2bb4955b01bef97482776a2d6288a3640cc1fb30",
+    "examples/shared.json": "9ac6399e2a8cbc2edd99921deda4837481679b0a2d298d6d4e18313369dc238d",
+    "references/contract.md": "41d5b788663b737fadfb87a5d4803275c5b13100512989589bd743d6762c85ff",
+    "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+    "scripts/measurement.py": "514403506cd0f63f4d1d4abc87bad42135044db92b197dae5b3712b2f11c46ee",
+    "tests/test_measurement.py": "d75e3be95335ec8065c62fcfb16a96de945766105bf52ae4b8079553998d7d00"
+  },
+  "selected_git_tree": "7de82cbaece999966ea9117cd7e71b275cae9002",
+  "package_sha256": "3c179d7608e12315f49bb0e0c92e9134427319033043134ac4c9f89e6ab48cbf",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md",
+    "references/contract.md",
+    "scripts/measurement.py",
+    "tests/test_measurement.py"
+  ],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 6,
+  "functional_delta": "REPAIR_MODEL_FIELD_BOUNDARY: preserve aggregate shared/separate calibration and anchor-union arithmetic. Reject undeclared top-level and nested restrictions instead of silently omitting measurement model constraints. Three reproduced regressions fixed; original CLI output retained.",
+  "original_local_test_methods": 11,
+  "repair_test_methods": 3,
+  "original_cli_examples": 3,
+  "original_cli_output_preservation": "BYTE_IDENTICAL_ALL_EXAMPLES",
+  "shared_suite_ref": "tests/w06c2/test_probabilistic_bridges.py",
+  "shared_suite_sha256": "5e730bc9fac937ab034c1087068b8a7c60ade1812e21bffba9c84d276717c0c0",
+  "shared_methods_total_across_batch": 8,
+  "worked_contrasts_ref": "docs/W06C2_PROBABILISTIC_BRIDGES.md",
+  "validation": "Complete owner source and selected package closure; exact remote owner tree matches locally tested tree. Original applicable tests and five repair tests passed. Eight shared exact tests and eight original CLI outputs byte-identical across batch. Bayesian owner has no original test suite; its modes and negative cases checked by shared tests.",
+  "limits": [
+    "Whole original seed container unverified; matching entry pin verified.",
+    "Declared finite/aggregate models only; no population calibration, actual prior evidence, clinical or individual diagnosis, causality, native installation or measured model benefit.",
+    "Complete local repository clone unavailable (DNS); remote PR and main CI required.",
+    "No protected replay, excluded-owner work or publication."
+  ],
+  "rollback": "Scoped PR revert preserving earlier admitted owner trees and source evidence."
+}

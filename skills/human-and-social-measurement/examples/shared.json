@@ -1,0 +1,15 @@
+{
+  "mode": "shared_calibration",
+  "observed": [
+    "1/2",
+    "3/5"
+  ],
+  "sensitivity": [
+    "4/5",
+    1
+  ],
+  "false_positive": [
+    0,
+    "1/5"
+  ]
+}

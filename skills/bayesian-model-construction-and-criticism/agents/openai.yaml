@@ -1,0 +1,12 @@
+interface:
+  display_name: Bayesian Model Construction & Criticism
+  short_description: Build Bayesian models and distinguish inference from model adequacy.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
