@@ -1,5 +1,10 @@
 # Changelog
 
+## W06G1.3 candidate — observation-conditioned network design (2026-12-02)
+
+- Network Resilience and Design v1.1-local; exact 14-file owner tree `e351939750083cce8d9856a89a1cdd86291982f6`. Preserve exact max-flow/min-cut certificates and common pre-failure augmentation with full observation. Add exact shared flow per observed outage label by intersecting capacities, class cut witnesses and a full-information comparator under identical menus. 15/15 local methods (10 preserved, five new), 60 generated cut comparisons, nine matching historical CLI comparisons. Example: two indistinguishable outages permit zero common flow without the offered direct link, although full information permits two units. One upgrade restores the target. No real network operation, attack analysis, safety guarantee, native installation or measured cognitive benefit.
+- Independent candidate on observed transport merge; do not merge until preceding transport push CI and this PR CI succeed. Record distinct owner receipts after their exact PR/main evidence. Preserve prior owners and protected/excluded scope.
+
 ## W06G1.2 candidate — moment-conditioned transport (2026-12-02)
 
 - Optimal Transport and Matching v1.1-local; exact 14-file owner tree `514effde56bdc806f3a26f6bd6327571165d1aa9`. Preserve rational min-cost flow, Hall mass cuts, primal-dual transport ranges and all historical scientific resources. Add exact sharp target interval under one shared hard moment band, attaining plans, distinction between inconsistent marginals/band and incomplete support enumeration. 19/19 local methods (11 preserved, eight new), 84 generated independent comparison cases, nine matching historical CLI comparisons. Example: target diagonal mass [1/2,3/2] with x11 in [1/4,3/4]. No causal linkage, field validation, native installation or measured cognitive benefit.

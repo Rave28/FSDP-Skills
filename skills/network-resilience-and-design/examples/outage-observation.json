@@ -1,0 +1,56 @@
+{
+  "nodes": 4,
+  "source": 0,
+  "sink": 3,
+  "edges": [
+    {
+      "id": "sa",
+      "u": 0,
+      "v": 1,
+      "capacity": 2
+    },
+    {
+      "id": "at",
+      "u": 1,
+      "v": 3,
+      "capacity": 2
+    },
+    {
+      "id": "sb",
+      "u": 0,
+      "v": 2,
+      "capacity": 2
+    },
+    {
+      "id": "bt",
+      "u": 2,
+      "v": 3,
+      "capacity": 2
+    },
+    {
+      "id": "direct",
+      "u": 0,
+      "v": 3,
+      "capacity": 0
+    }
+  ],
+  "scenarios": {
+    "loss_A": [
+      "sa"
+    ],
+    "loss_B": [
+      "bt"
+    ]
+  },
+  "upgrades": {
+    "direct_path": {
+      "direct": 2
+    }
+  },
+  "max_upgrades": 1,
+  "target": 2,
+  "observation": {
+    "loss_A": "alarm",
+    "loss_B": "alarm"
+  }
+}

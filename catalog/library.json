@@ -2744,6 +2744,30 @@
     },
     {
       "files": {
+        "SKILL.md": "0eec70d785e5fc1d93eab7d2e3cb2de9a365f3a1886e251a1c9479ebd4610a07",
+        "agents/openai.yaml": "90ef0b858fe66e236972fbae4d23cd35ba3d8065ce4bf6c65a1e057e1d52fcb9",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/insufficient-budget.json": "f527706ae13feb3d80ae11f9598e0fd671cd7f0668e4611df0b6b6f97276ec4e",
+        "examples/outage-observation.json": "111733fb7935b72d7231bede06518a5b22675ac1b606912d2d57cd7a41e95de4",
+        "examples/shared-bottleneck.json": "de6ae4e231e952de130b347e2570e4aed4ad8c509268b5483ee4564e0964740a",
+        "examples/two-paths.json": "433f0c2666b1b19e05e56e58dec4cda45f45b0bba9bad4a8b4da1d9f98d66777",
+        "references/contract.md": "adb048d57e77e231c153218e312852b9b1a5bca75b86a30b738128c12b013b5f",
+        "references/outage-observation-contract.md": "3d6b9205d37ef0af072787ecbfe9f4ba8763a43a5bb187897a3a557880ec79f8",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/network.py": "3ee1da651e5971fbda9f55b7c5bad1c3b0038a25d0c81425706b389a58d93bfe",
+        "scripts/observation_network.py": "68140afb9240de50871bbc665728b6eb918f3b3ea94c231cef777da187495505",
+        "tests/test_network.py": "21a4ccdca3eae1b713953ba64864683c1c2729b82a77c4c984b8755a861924e2",
+        "tests/test_observation_network.py": "032aa7864918a386848a4038407a9f534dd69f5a97503150a1d920f5ba097226"
+      },
+      "last_change_note": "Preserve exact common-upgrade max-flow design with full outage observation; add exact common edge-flow policy per observation class via capacity intersection, and compare full information over the same offered menu.",
+      "name": "network-resilience-and-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/network-resilience-and-design.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "cd2afbeee30c0718f888c16da03f0e66ada375dbcef8e8eaebd01ce33e80a2a1",
         "agents/openai.yaml": "85cb17acbf62d5be59f3fb1a07fb822cc5531d693247cfbb2f22000a22c4fde0",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
