@@ -1,5 +1,17 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06G1.4 local candidate verified; admission pending
+
+Inventory Production System Design v1.1-local; exact 15-file owner tree `118bfe0b744f26a12bbc8f2e2f2d6d5d6a0e6226`. Preserve independent-period exact inventory DP, lead-time, stock and supply-demand accounting and all historical scientific resources. Add finite correlated scenario paths, explicit predecision signals, observed past demand/offered supply, nonanticipative decisions and exact forward replay. 22/22 local methods (14 preserved, eight new), 60 generated independent policy enumerations, 12 matching historical CLI comparisons. Example: expected optimum 5/2 versus 3 under independent paths with equal per-period marginals. No empirical demand-law validation, actual ordering, native installation or measured cognitive benefit.
+
+161 reconciled, 26 ordinary pending, four IN_PROGRESS on candidate branch; 16 special, 48 excluded; W06G1 0/4 recorded, 35/48 effective batches closed. First three owners merged, push/receipt verification separate.
+
+## Next exact run card — W06G1.4 remote admission and final closure
+
+`W06G1_04_COMPLETE_REMOTE_ADMISSION_AND_VERIFY`
+
+Independent candidate on observed network merge; do not merge until preceding network push CI and this PR CI succeed. Record all four distinct owner admission receipts in one separate receipt-only closure after exact PR/main evidence. Preserve prior owners and protected/excluded scope.
+
 ## Current checkpoint — W06G1.3 local candidate verified; admission pending
 
 Network Resilience and Design v1.1-local; exact 14-file owner tree `e351939750083cce8d9856a89a1cdd86291982f6`. Preserve exact max-flow/min-cut certificates and common pre-failure augmentation with full observation. Add exact shared flow per observed outage label by intersecting capacities, class cut witnesses and a full-information comparator under identical menus. 15/15 local methods (10 preserved, five new), 60 generated cut comparisons, nine matching historical CLI comparisons. Example: two indistinguishable outages permit zero common flow without the offered direct link, although full information permits two units. One upgrade restores the target. No real network operation, attack analysis, safety guarantee, native installation or measured cognitive benefit.
