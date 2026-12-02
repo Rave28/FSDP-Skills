@@ -1,5 +1,15 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F2.1 tolerance candidate locally verified; admission pending
+
+Engineering Tolerance Synthesis v1.1-local, exact 14-file tree `41a63f8c3cc85302e02bea047da5d81217e424b0`. Preserves nine baseline files; extends SKILL.md and adds four resources. 19/19 owner tests (8 preserved + 11 new) rerun; exact 120 generated recourse oracle cases and 80 original generated cases, 15 original CLI executions byte-identical in preceding local reconciliation. Exact observed/hidden error recourse with joint pair-gap witnesses and finite tier optimum. One IN_PROGRESS row, 156 reconciled, 34 ordinary pending, 16 special, 48 excluded; 34/48 effective batches closed. No native installation, physical validation or model-benefit claim.
+
+## Next exact run card — verify W06F2.1 PR and main CI then record admission
+
+`W06F2_01_COMPLETE_REMOTE_ADMISSION_AND_VERIFY`
+
+Verify exact PR head, tested merge tree, admission main CI, and record the owner receipt. Preserve previous trees and all protected/excluded scope. Do not start other owners in this slice.
+
 ## Current checkpoint — W06F1 complete; five physical-model owners reconciled
 
 Nonlinear Constitutive Mechanics v1.2-local admitted with exact 20-file tree `32b4acf0451dbb2eeef31feb7a5c9eb32d3ac8e0`. Three original historical trees and all 35 indexed file occurrences verified; original functional resources retained. 38/38 local methods (20 preserved + 18 new), 320 new generated reference cases, 220 preserved generated cases, six byte-identical original CLI outputs across 24 executions. Exact mixed-control inverse distinguishes unique endpoint, saturation ray and infeasible stress; verified work `43/12` = stored energy change `1/12` + dissipation `7/2`. PR #97 CI 46920148876 and admission main CI 46920659275 each 76/76 successful (attempt 1); checkout and domain outputs bound in logs. Admission merge `099a842099e1fd060a2308f0ac1936ae728fbd70`, tree `3b5f4f0f7cf1dbbcdc59515a8cb046157f7b049e`.

@@ -1,0 +1,29 @@
+{
+  "design_interval": [
+    0,
+    0
+  ],
+  "nominal": [
+    0
+  ],
+  "adjustment": [
+    0
+  ],
+  "sensitivity": [
+    [
+      1
+    ]
+  ],
+  "limits": [
+    [
+      0,
+      0
+    ]
+  ],
+  "tiers": [
+    [
+      1,
+      2
+    ]
+  ]
+}
