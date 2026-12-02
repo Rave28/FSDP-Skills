@@ -1,0 +1,49 @@
+{
+  "as_of": 5,
+  "currency": "CU",
+  "events": [
+    {
+      "available": 2,
+      "evidence_kind": "synthetic_fixture",
+      "id": "EA",
+      "kind": "accepted",
+      "observed": 1,
+      "order_id": "A",
+      "source": "fictional-customer-record:A",
+      "terms_sha256": "33d68ce43f4933a70d89c0ed44cc7c4ba93e754b2a98ddda8563b4aab9d14675"
+    },
+    {
+      "available": 2,
+      "evidence_kind": "synthetic_fixture",
+      "id": "EB",
+      "kind": "accepted",
+      "observed": 1,
+      "order_id": "B",
+      "source": "fictional-customer-record:B",
+      "terms_sha256": "1e8d6ed7cd70a0f6a44c5208da990f528cf1466da69195e76ddabf0de8edbd67"
+    }
+  ],
+  "mode": "synthetic",
+  "orders": [
+    {
+      "advance": 2,
+      "due": 1,
+      "earliest": 1,
+      "id": "A",
+      "offer_id": "assisted-setup",
+      "opportunity_id": "O1",
+      "price": 10,
+      "revision": "r1"
+    },
+    {
+      "advance": 0,
+      "due": 2,
+      "earliest": 1,
+      "id": "B",
+      "offer_id": "assisted-setup",
+      "opportunity_id": "O2",
+      "price": 5,
+      "revision": "r1"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "name": "multi-objective-decision-lens",
+  "stage": "W05C.4",
+  "version": "1.2-local",
+  "decision": "ENHANCE",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "base_main": "463e0cadf97c247cff53fd0f2c31a83cef6ed0c0",
+  "base_tree": "34f94485ed117d7f1ea46043534a2e4696542435",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "mount_entry_sha256": "48fb12a2338d54d39443766e030a5e0a55b25df329b48a569d1ff795681cb44b",
+    "reader_mount_body_sha256": "1729ad798356d62676620f7bcb1435ca525cb99927114167bcc847e8ef8f6d4d",
+    "mount_files": {
+      "SKILL.md": "48fb12a2338d54d39443766e030a5e0a55b25df329b48a569d1ff795681cb44b",
+      "agents/openai.yaml": "ceeffd32106bf223fe5228072711b05a4fbacbc532762cacd01c6d01043d31de",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/bilateral_cost_cycle.json": "cd62f37b51585a39d1784a052b391c545c8a0d07f27f24660f93e83a86c1d18a",
+      "examples/bilateral_subsidy.json": "0b10ab23e6eb80bfaaf2e1aaa122c3d04c164e003363a4667241a162caef1a39",
+      "examples/cash_and_anticipation.json": "9db2158b0e7ef92ca7e78a78e25b5a7713d07e98d523bd0fb96ff680df8cd2ea",
+      "examples/paired_dominance.json": "a73a93b944b668fc7491772af4cbf6b73595ae2c99845b9caa5c791c40cb9c82",
+      "examples/paired_sensitivity.json": "dcc2d7937da2212d49e39073c9d2c3ca456286c9676d9afde72e3e3a3c1f338c",
+      "references/bilateral-payment-envelope.md": "bae62703b1c80169ef2f567240b277ebba01d3cb01de12421ff31090861a47d5",
+      "references/objective-matrix.md": "38f9b94e54d38774790e4140b1782f238ef79758a774bb48b9a801bcb5d9844c",
+      "references/paired-scenario-decision.md": "571e7c70a3bb524b2886a43a5339f2d04357b90ecb924ee3b29f1886b373a688",
+      "references/routing-cases.md": "e4a1c78a5767c12feb86365b1eb683f18291d5c2a6261b6bdaacfbb2485062ac",
+      "scripts/bilateral_thresholds.py": "34c1f7b7979e04b40a1c18c5af9b89d800ae429fb165089e6fc216f2d9db008f",
+      "scripts/exact_common.py": "e42ddc74ddd36fe1c16d2c425ee12af5b979c05ad87ed42ada2695dc59870281",
+      "scripts/scenario_decisions.py": "281b6a720f0cbe51e768ddc9819dc3f39e33e13b616448dd6b2e7992dfcc3813",
+      "tests/test_extensions.py": "fa2927d99aeed7cfa0c2733c862ad561d8c67a8adea005d73cd91108d141e267"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "15194afd07ecef53281ce239ee83ffa33325cdddeaeec2365c3a5117a3eddb77",
+        "entry_sha256": "fe3f621688a789bb1b7f0a8604f98ae3d8053c04977e0b7b35b51da70a488bb4",
+        "file_count": 5,
+        "heading": "Multi-Objective Decision Lens"
+      },
+      {
+        "tree_sha256": "7531197a696bf132905d5a10d67b9ae2ef5f625c62fe6ffb65a969c38bb7cdcb",
+        "entry_sha256": "fe3f621688a789bb1b7f0a8604f98ae3d8053c04977e0b7b35b51da70a488bb4",
+        "file_count": 4,
+        "heading": "Multi-Objective Decision Lens"
+      },
+      {
+        "tree_sha256": "8146046d51b3cfd9726b858253c6a45a131ef66c0b06a8361e724042d022fce1",
+        "entry_sha256": "48fb12a2338d54d39443766e030a5e0a55b25df329b48a569d1ff795681cb44b",
+        "file_count": 16,
+        "heading": "Multi-Objective Decision Lens"
+      }
+    ],
+    "origin_records": 6,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "171cff716212bb50d22f75e875d44c821314240e80cfc07447b1a6774b42fc71",
+        "tree_sha256": "8146046d51b3cfd9726b858253c6a45a131ef66c0b06a8361e724042d022fce1"
+      },
+      {
+        "archive_sha256": "9f8fd071f79338199aad0d9f1001aa5ddf36c62976cd7c482db88ec3e6326434",
+        "tree_sha256": "15194afd07ecef53281ce239ee83ffa33325cdddeaeec2365c3a5117a3eddb77"
+      },
+      {
+        "archive_sha256": "7bb6df84fe5691d45c36eca98b2be8bd3e34f4414d7a36e368eacf2d22364315",
+        "tree_sha256": "7531197a696bf132905d5a10d67b9ae2ef5f625c62fe6ffb65a969c38bb7cdcb"
+      }
+    ],
+    "unresolved_origin_records": [
+      {
+        "archive_sha256": "7440d437ca207c0fc49306b6a3a24b9c66b60b58d0e2ab2940ca6a1ac38eab73",
+        "tree_sha256": "15194afd07ecef53281ce239ee83ffa33325cdddeaeec2365c3a5117a3eddb77"
+      },
+      {
+        "archive_sha256": "76f30070c4c4cc8fb557cb8e6aec33e9d6b384ba16815e3cdc8d453b592a0768",
+        "tree_sha256": "7531197a696bf132905d5a10d67b9ae2ef5f625c62fe6ffb65a969c38bb7cdcb"
+      },
+      {
+        "archive_sha256": "768959b68cb62179e92c9541a3df8e82477bf2e2b9d0febf1d142e8cb42331b6",
+        "tree_sha256": "15194afd07ecef53281ce239ee83ffa33325cdddeaeec2365c3a5117a3eddb77"
+      }
+    ],
+    "backup_entrypoint": "skills/multi-objective-decision-lens/SKILL.md",
+    "backup_entry_sha256": "fe3f621688a789bb1b7f0a8604f98ae3d8053c04977e0b7b35b51da70a488bb4",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": "48fb12a2338d54d39443766e030a5e0a55b25df329b48a569d1ff795681cb44b",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "5da54056355d72d13f98bf0b773efa1329349ccf5e6472b402ea5eb65df2fbe5",
+    "reader_body_matches_mount": false,
+    "historical_maps_inspected": 3,
+    "historical_file_occurrences": 25,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "selected_files": {
+    "SKILL.md": "64f0890ed1f68d3c2af6e6a15f5d3a9481d464da2df855e470c5bfc1c5ddc8c3",
+    "agents/openai.yaml": "ceeffd32106bf223fe5228072711b05a4fbacbc532762cacd01c6d01043d31de",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/bilateral_cost_cycle.json": "cd62f37b51585a39d1784a052b391c545c8a0d07f27f24660f93e83a86c1d18a",
+    "examples/bilateral_subsidy.json": "0b10ab23e6eb80bfaaf2e1aaa122c3d04c164e003363a4667241a162caef1a39",
+    "examples/cash_and_anticipation.json": "9db2158b0e7ef92ca7e78a78e25b5a7713d07e98d523bd0fb96ff680df8cd2ea",
+    "examples/paired_dominance.json": "a73a93b944b668fc7491772af4cbf6b73595ae2c99845b9caa5c791c40cb9c82",
+    "examples/paired_sensitivity.json": "dcc2d7937da2212d49e39073c9d2c3ca456286c9676d9afde72e3e3a3c1f338c",
+    "references/bilateral-payment-envelope.md": "bae62703b1c80169ef2f567240b277ebba01d3cb01de12421ff31090861a47d5",
+    "references/objective-matrix.md": "38f9b94e54d38774790e4140b1782f238ef79758a774bb48b9a801bcb5d9844c",
+    "references/paired-scenario-decision.md": "571e7c70a3bb524b2886a43a5339f2d04357b90ecb924ee3b29f1886b373a688",
+    "references/routing-cases.md": "e4a1c78a5767c12feb86365b1eb683f18291d5c2a6261b6bdaacfbb2485062ac",
+    "scripts/bilateral_thresholds.py": "34c1f7b7979e04b40a1c18c5af9b89d800ae429fb165089e6fc216f2d9db008f",
+    "scripts/exact_common.py": "e42ddc74ddd36fe1c16d2c425ee12af5b979c05ad87ed42ada2695dc59870281",
+    "scripts/scenario_decisions.py": "281b6a720f0cbe51e768ddc9819dc3f39e33e13b616448dd6b2e7992dfcc3813",
+    "tests/test_extensions.py": "fa2927d99aeed7cfa0c2733c862ad561d8c67a8adea005d73cd91108d141e267"
+  },
+  "selected_git_tree": "8c1c1972e83f45abf75ffdb138ece3ec4e7326d4",
+  "package_sha256": "b8d300068331b4976b88880526b87fcb967c2cfa857cb193e7fe8d2c7e9577d5",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths": [],
+  "unchanged_mount_files": 15,
+  "functional_delta": "Clarify full versus subset dominance under missing decision-relevant dimensions; preserve newer mounted paired cash scenarios and exact bilateral-payment tools and bind imports to the same protected service population, terms, quote and cash events.",
+  "local_test_methods": 20,
+  "shared_suite_ref": "tests/w05c/test_commitment_composition.py",
+  "validation": "Complete package/CRC/member hashes and selected Git tree; unchanged original applicable helper regressions, shared fictional composition suite and source-bound desk contrast.",
+  "limits": [
+    "16 exact indexed member maps (106 file occurrences), 18 exact owner ZIPs, 27 origin records; nine parent-origin containers remain unverified. Full parent backup and seed containers not rebound. No exhaustive source claim.",
+    "Three actual reader bodies differ from the mount; EPD and Multi-Objective readers match older historical bodies, Market reader matches historical backup. Reconciliation preserves selected newer mounted operations and restores exact missing references. Reader/mount observations are not native installation evidence.",
+    "70 original helper tests and 11 shared synthetic tests plus eight original CLI examples. All original executable code and tests byte-preserved. Market and communication are instruction/resource skills; no separate executable suites. Communication case desk assessment only, not recipient comprehension.",
+    "Synthetic commitment, quote and cash ledgers are declared assumptions, not actual funds, demand, customer behavior, contractual authority or transactions. Finite incentive/subsidy model is conditional. No purchase, spending, contact, publication, native install, protected replay or measured model-benefit claim.",
+    "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
+  ],
+  "rollback": "Revert scoped admission and dependent receipts/status by reviewed branch/PR. Original historical source and installed host untouched."
+}

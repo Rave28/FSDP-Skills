@@ -1,0 +1,12 @@
+interface:
+  display_name: Procurement & Offer Comparison
+  short_description: Compare complete offers and construct feasible acquisition bundles
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,15 @@
+interface:
+  display_name: Market Mechanism Discovery
+  short_description: Design exchange, incentive and allocation mechanisms.
+  default_prompt: Construct a feasible market or exchange rule for this coordination
+    failure, preserving participant information, incentives, settlement and resource
+    constraints.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
