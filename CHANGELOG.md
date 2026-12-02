@@ -411,3 +411,8 @@
 - Select exact Algorithmic Design and Complexity 1.0 and Certified Numerical Linear Algebra 1.0. Repair only unsupported model-field acceptance in Computational Numerical Discovery 1.2.1-local and Optimization Duality Certificates 1.0.1-local; preserve all prior paths and exact arithmetic.
 - Four before/after negative cases, 48 original tests, six shared tests, 21 byte-identical original example outputs; validated four complete packages. Seven historical maps and seven exact originals verified. Reuse existing pinned SymPy CI environment.
 - Four workfront rows IN_PROGRESS pending exact PR/main CI. No native installation, general proof-kernel or model-benefit claim. All protected/excluded scope retained.
+
+## W06B2 closure (2026-12-02)
+
+- Exact PR #73 and main CI 46796917324 observed successful; close four owner receipts and workfront rows. Two exact KEEP owners and two repaired model-field boundaries; 58 distinct local tests and 21 byte-identical original examples.
+- 133 active reconciled, 58 pending, 16 special, 48 excluded; 28/48 active batches closed. No changes to protected/excluded owners or W06C2. Receipt-only closure CI verified separately.
