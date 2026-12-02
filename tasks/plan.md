@@ -1,5 +1,15 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F2.1 engineering tolerance owner admitted; W06F2 remains open
+
+Engineering Tolerance Synthesis v1.1-local admitted with exact 14-file tree `41a63f8c3cc85302e02bea047da5d81217e424b0`; fixed nominal affine solver preserved, exact observation-conditioned scalar recourse added. 19/19 owner methods, 120 new nested-corner reference cases, 80 original generated cases, 15 preserved CLI executions. PR #99 CI 46936814561 and admission main CI 46937550018 each 77/77 successful (attempt 1), actual main checkout `074549014d729761c6179e92c103e09edd00ec95`, reviewed tree `61e871d670f2065c6012b73117b047598a18a9d3`; exact example objective 2, gap 0. Structural validation: 158 Skills, 2225 files. 157 prior owner trees/catalog records preserved. 157 reconciled, 34 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; W06F2 1/5 and 34/48 effective batches closed. Receipt-only CI separate. No native installation, actual physical validation or measured model benefit. Protected/excluded scope unchanged.
+
+## Next exact run card — W06F2.2 physical inverse design
+
+`W06F2_02_PHYSICAL_INVERSE_DESIGN_CUMULATIVE_RECONCILIATION`
+
+On owner authorization, recover and compare the exact indexed physical-inverse-design owner sources; preserve valid inverse architecture, feasibility, witness, bound and optimization operations. Develop and verify a substantive physical inverse-design mechanism with adverse cases and admit through a scoped PR and main CI. Keep W06F2 open until all five active owners are admitted. Do not develop other owners in the receipt-only slice.
+
 ## Current checkpoint — W06F2.1 tolerance candidate locally verified; admission pending
 
 Engineering Tolerance Synthesis v1.1-local, exact 14-file tree `41a63f8c3cc85302e02bea047da5d81217e424b0`. Preserves nine baseline files; extends SKILL.md and adds four resources. 19/19 owner tests (8 preserved + 11 new) rerun; exact 120 generated recourse oracle cases and 80 original generated cases, 15 original CLI executions byte-identical in preceding local reconciliation. Exact observed/hidden error recourse with joint pair-gap witnesses and finite tier optimum. One IN_PROGRESS row, 156 reconciled, 34 ordinary pending, 16 special, 48 excluded; 34/48 effective batches closed. No native installation, physical validation or model-benefit claim.

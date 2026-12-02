@@ -1,5 +1,9 @@
 # Changelog
 
+## W06F2.1 engineering tolerance owner admitted (2026-12-02)
+
+- Engineering Tolerance Synthesis v1.1-local admitted with exact 14-file tree `41a63f8c3cc85302e02bea047da5d81217e424b0`; fixed nominal affine solver preserved, exact observation-conditioned scalar recourse added. 19/19 owner methods, 120 new nested-corner reference cases, 80 original generated cases, 15 preserved CLI executions. PR #99 CI 46936814561 and admission main CI 46937550018 each 77/77 successful (attempt 1), actual main checkout `074549014d729761c6179e92c103e09edd00ec95`, reviewed tree `61e871d670f2065c6012b73117b047598a18a9d3`; exact example objective 2, gap 0. Structural validation: 158 Skills, 2225 files. 157 prior owner trees/catalog records preserved. 157 reconciled, 34 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; W06F2 1/5 and 34/48 effective batches closed. Receipt-only CI separate. No native installation, actual physical validation or measured model benefit. Protected/excluded scope unchanged.
+
 ## W06F2.1 candidate — exact observation-conditioned tolerance recourse (2026-12-02)
 
 - Preserve fixed nominal affine solver, exact shared datum and finite tier allocation. Add partial exact primitive observation, common scalar adjustment, hidden-radius reduction, pair-gap certificate and midpoint policy. Example budget improves from 1 to 2; incompatible two-row gap 2. 19/19 tests; 120 new nested-corner reference cases, 80 original generated cases; 15 original CLI executions byte-identical. Exact owner tree `41a63f8c3cc85302e02bea047da5d81217e424b0`.
