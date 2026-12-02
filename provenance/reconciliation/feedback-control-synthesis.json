@@ -1,0 +1,117 @@
+{
+  "name": "feedback-control-synthesis",
+  "stage": "W06E1.3",
+  "version": "1.0.1-local",
+  "decision": "REPAIR_ROOT_AND_TUBE_MODEL_BOUNDARY",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "354ee25396fd5f36c030ad8022505386b26e0306",
+  "base_tree": "1ae1bbfe2d8943b26f77ad41f4d75a7f28dedd4a",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "batch": "W06D2",
+    "pr": 82,
+    "pr_head": "3749166a6757afe4c9d12f45885bf68c8190710f",
+    "pr_ci": 46814618649,
+    "pr_ci_conclusion": "success",
+    "merge": "354ee25396fd5f36c030ad8022505386b26e0306",
+    "tree": "1ae1bbfe2d8943b26f77ad41f4d75a7f28dedd4a",
+    "main_ci": 46814907056,
+    "main_ci_conclusion": "success",
+    "successful_steps": 68
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "626aa4b37b4d89716c6e8002c4db28b599fa112b015696d520ae60361bd56974",
+    "backup_difference_paths": [],
+    "backup_icon_sha256": null,
+    "mounted_git_tree": "8b8c39e761e22bc817259b5d43e2ef4f1d3312b2",
+    "current_reader_reconstructed_full_mount_tree_matches": true,
+    "seed_entry_sha256": "626aa4b37b4d89716c6e8002c4db28b599fa112b015696d520ae60361bd56974",
+    "seed_status": "MATCHING_WORKFRONT_ENTRY_PIN",
+    "seed_container_verified": false,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [
+      {
+        "tree_sha256": "13e219d3b35a6e0293f8a5338c24f68c2d662ef4aa3472865150a870c6be548b",
+        "file_count": 8,
+        "changed_vs_mount": [
+          "agents/openai.yaml"
+        ],
+        "added_in_mount": [
+          "assets/icon.svg"
+        ],
+        "archives": [
+          {
+            "sha256": "82bd4a0314ad1dffcb906626eb1de809de851f8de55bc4819d5832e016a05819",
+            "object": "objects/82/82bd4a0314ad1dffcb906626eb1de809de851f8de55bc4819d5832e016a05819.zip",
+            "locator": "New folder (3).zip!/skill (290).zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      }
+    ],
+    "repository_collision": "ABSENT_FROM_CURRENT_CATALOG_AND_SKILLS",
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "a23e4c1d897ba101562bfc6fb849d130ab0d3573a351dc49b64c2392ac40d9d0",
+    "agents/openai.yaml": "8804e72895e7e3072e34e35120ba57c396af2022cf6bd102d922e9432bdf2e4d",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/saturation-unresolved.json": "243375b005d5111dfcd665ddbc2f31d8bf0a742413b905fe4174a8d08285ab1c",
+    "examples/servo.json": "8ae64d35e0c907454526f0b92aace32caf15ba27e68ae984ec9ea2489a4b6277",
+    "examples/tube.json": "20c566819328acfb47be8c7a413a685e13d1da002de2aac1a07c4295edb4c26f",
+    "references/control-contract.md": "28ac8f468514ce9ea22ed2ad2bcc1859efb7c712ed0df5168fb4f305d3b160fa",
+    "scripts/control.py": "4df1f40d2c8751a19e6523da9e641578d769c66590228136f1a25b1d8957c2ed",
+    "tests/test_control.py": "5b68d1cf2d109a1b2996798edf7d34ad0870b8ce2350e910d6e5ecd729e3ba71",
+    "tests/test_model_boundary.py": "c1c18fa2afc512f1fc22d4ba36c78de2b2f65d2e92c229d9dad58a7ef6bea16f"
+  },
+  "selected_git_tree": "0c4224e97cfdb314d40f449b54eb5dbb79354cfa",
+  "package_sha256": "d428c37bcb667d10cd2078b787ed29a71869e78533c2c474d96a5fd3af7947a4",
+  "package_bytes": 11052,
+  "changed_paths_relative_to_mount": [
+    "SKILL.md",
+    "references/control-contract.md",
+    "scripts/control.py"
+  ],
+  "added_paths_relative_to_mount": [
+    "tests/test_model_boundary.py"
+  ],
+  "unchanged_mount_files": 6,
+  "removed_paths": [],
+  "functional_delta": "Reject unsupported root and tube fields that previously silently discarded actuator delay, direct feedthrough, coupled noise and asymmetric bounds. Four actual failures reproduced and repaired; retain exact pole/observer/equilibrium and shared-noise tube computations. 12 original methods preserved, 16 total pass and three CLI outputs identical.",
+  "local_evidence": {
+    "original_test_methods": 12,
+    "selected_test_methods": 16,
+    "original_cli_examples": 3,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "reproduced_boundary_failures": 4,
+    "repaired_passes": 4,
+    "new_baseline_characterization_methods": 0,
+    "new_adaptive_methods": 0,
+    "independent_adaptive_oracle_cases": 0,
+    "composition": {
+      "path": "tests/w06e1/check_w06e1_composition.py",
+      "blob": "75ebd0788d9bc6263dbaa84746f367ddf214315b",
+      "sha256": "9e60ef9de663eacc2e10049d7ec2540ffe335ae18d41cf0747c020440631c2c1",
+      "local_result_sha256": "513251ad1eb65b50ad1afb072a87e3bc9bcea2fad82f8b51523b151cedf50dca",
+      "status": "LOCAL_EXACT_SYNTHETIC_PASS",
+      "correct_closed_loop": "1/2",
+      "wrong_closed_loop": "3/2",
+      "hidden_mode_memoryless_policy": "OBSERVATION_COLLISION",
+      "perfect_nonactuating_probe_depth": 1,
+      "without_probe": "NO_FINITE_ADAPTIVE_POLICY",
+      "uncontrollable_retry": "NO_SURE_TERMINATING_POLICY",
+      "limits": "Finite synthetic mode/plant relation; perfect mode probe and exact state for gain-law interpretation are explicit assumptions, not hardware evidence."
+    }
+  },
+  "validation": "Applicable original and selected local tests, all original CLI outputs byte-identical, quick_validate/package_skill passed; complete ZIP member hash and CRC verified. Selected GitHub tree matches exact locally tested tree. Remote admission CI pending.",
+  "limits": [
+    "Complete local repository-wide suite not run; exact PR and main CI pending. Only declared finite deterministic or small exact linear models, not field or hardware safety.",
+    "No actual black-box trace, physical reset, actuation, native installation or measured cognitive improvement. All protected and excluded work untouched.",
+    "Whole original seed container unverified; entry pins are not whole-container evidence."
+  ],
+  "rollback": "Scoped branch/PR revert; retain all prior admitted owner trees and historical source variants."
+}

@@ -1,5 +1,18 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06E1 four-owner candidate locally verified; remote admission pending
+
+W06D2 receipt PR #82 merged at `354ee25396fd5f36c030ad8022505386b26e0306`, exact tree `1ae1bbfe2d8943b26f77ad41f4d75a7f28dedd4a`, main CI 46814907056 successful (68 steps). W06E1 rank32: Active Behavior Model Learning 1.1-local adds exact no-reset adaptive diagnosis; Dynamical Stability & Reachability and Feedback Control Synthesis 1.0.1-local repair eight reproduced silent model-field boundary failures; Discrete-Event Supervisory Synthesis 1.2 KEEP exact current functional tree. Four exact baseline/selected tree transfers, 50 current files, five historical maps (63 occurrences), six original ZIPs, three matching entry pins and one absent. 55 selected files, 43 unchanged, seven revised, five added, none removed. 73 local methods (55 original, four characterization, six adaptive, eight repair), 17 original CLI outputs byte-identical, 48 independent adaptive cases. One cross-owner synthetic signed-actuation witness: correct multiplier 1/2, wrong multiplier 3/2; full-observation policy collision, one-step perfect synthetic probe resolves mode, uncontrollable retry still prevents sure termination. Local owner/package and composition verification complete. No physical or native installation validation or measured model benefit.
+
+139 reconciled, 48 ordinary pending, four in progress, 16 special, 48 excluded; 30/48 effective batches closed. W06E1 remains open pending exact PR/main CI and receipt-only final verification.
+
+## Next exact run card — W06E1 admission
+
+`W06E1_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_BATCH_ADMISSION`
+
+Verify exact reviewed head and tree, required PR and main CI, preserve all prior Skill trees and untouched rows. Only then record W06E1 closure. Stop before W06E2 unless separately authorized.
+
+
 ## Current checkpoint — W06D2 complete within corrected owner scope
 
 W06D2 rank 31: Astronomical Observation Design 1.0.1-local REPAIR_MODEL_FIELD_BOUNDARY; Optical System Synthesis 1.1-local ENHANCE_EXACT_APERTURE_RAY_SUPPORT; Multimodal Evidence Reconstruction 1.1-local ENHANCE_EXACT_JOINT_READING_DISCRIMINATION. All three exact selected owner trees admitted: 34 current files, three complete historical maps (32 occurrences), three original ZIPs, two matching seed entry pins, one absent; complete seed container unverified. 42 selected files, 29 unchanged, five revised, eight added, none removed; three validated packages. 52 local test methods, ten original CLI outputs byte-identical, 160 optical and 225 multimodal independent oracle cases; separate local three-owner synthetic composition verified, short exposure four of four cross-option pairs disjoint, long exposure two overlap. PR #81 head `46699a4b430d86105c3eb76e1f8d78b4c7120cc0`, PR CI 46814150210 successful, merged `24a72016bcc81e6244607442df2acee74bb9f836`, exact reviewed/main tree `6f41644312ee4274358c42e47e2b77a7e106bffe`, main push CI 46814287609 successful including all W06D2 steps. Prior astronomical and optical receipt final CI observed successful. Final W06D2 receipt-only verification separate. All 139 prior Skill trees preserved. No actual media, hardware, native installation or measured model benefit.

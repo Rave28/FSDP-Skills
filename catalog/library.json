@@ -17,6 +17,30 @@
       "version": "unversioned"
     },
     {
+      "name": "active-behavior-model-learning",
+      "version": "1.1-local",
+      "source": "provenance/reconciliation/active-behavior-model-learning.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Optional exact minimum-worst-case no-reset diagnostic policy over paired original/current states, common admitted actions and observed outputs. Keep reset-based learning and conformance unchanged. Four baseline characterization and six new methods including 48 independent recursive strategy cases. Distinguish homing from recovering initial identity; no real experiment or authority.",
+      "files": {
+        "SKILL.md": "ff63fb5d1504a0fb82a7fcb00b5452c491e874226939b1af9c720471f07aaea3",
+        "agents/openai.yaml": "30e2d2e87950c099a100bf4cd1a8b4c1b8f51f093ebaf0b7b85ab208c1157f14",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/hidden_memory_demo.json": "a2ac7e009422fcbfd7a84727e4276cf2b395a265986539172c979b27f4de2f5f",
+        "examples/history_contrast.json": "3677dc285b8b513d76d401d8144a06de6cdfad084f0ad03cc53793c9219f77a9",
+        "examples/trace_plan.json": "a1629f87c0b7abf583f58a53193a2982c45b0883a60fb0612c4d14001dd9cfa8",
+        "references/adaptive-diagnosis.md": "de75cf2220b5af6690cb6a2e3724ae70bd95c64411be49aabf2d0d8f8d5d8675",
+        "references/finite-learning.md": "ce86684adfae1fdb0a413db3cce00a0a2d9761dd153d8ab5d7db179344e5ca4c",
+        "references/model-contract.md": "851eac148da34d893d5f36087eee150e2c6934396865e966a85c71fba9ee62a7",
+        "references/scientific-transfer.md": "6186388da8ce72252aaadc573f9e7cecc0b3b81aee57871396dbd140c7dc6019",
+        "references/sources.md": "187b64ead7b55edcd16e5b0f27c758392a47849cb5abd250148a44e5ae278f89",
+        "scripts/adaptive_diagnosis.py": "cd3a31e6e2b8b59fae670522a328c14a282da7124f1ab7ba80ba03c2130203ba",
+        "scripts/behavior.py": "f3d6fd484b7f6e3f4dc80cb85a15fb398102f38ee4be72756604c79e8c60ba4e",
+        "tests/test_adaptive_diagnosis.py": "c04affcb7cf89db135c2a18e1d06cda529bc14be6a8ddebad2361255ae6162a4"
+      }
+    },
+    {
       "files": {
         "SKILL.md": "e5806b1c7c6f8bee4c6a6923af40e500048406e05be8f61583dc18fd8354880d",
         "agents/openai.yaml": "ab25bb9a35a38a18e002979cf0a9da184849e4281e7e17e542eb8c58e00b6008",
@@ -1113,6 +1137,37 @@
       "version": "1.3"
     },
     {
+      "name": "discrete-event-supervisory-synthesis",
+      "version": "1.2",
+      "source": "provenance/reconciliation/discrete-event-supervisory-synthesis.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Keep complete current v1.2 exactly: retains full-observation nonblocking and termination, observation audit, scalar hybrid reach-avoid and partial-order concurrency repair. Two complete historical trees and three ZIPs verified; icon-only delta from backup and v1.2 historical tree. All 29 original methods and eight CLI outputs preserved; cross-owner changed-action and uncontrollable-retry witnesses.",
+      "files": {
+        "SKILL.md": "653c025f779252efeaedb50dc5a50c71724fa711374254f68475f71ee64593f5",
+        "agents/openai.yaml": "f1d8532601707dad3b372160b8871112da5e8efd2fbfb36561f47153021ecdc9",
+        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "examples/hybrid-adversary.json": "ffc075f24180576d1f7682e11bfb17802dee12ac7da02d4c1f7f068b91f1bf5c",
+        "examples/hybrid-flow-jump.json": "a3c082feb1482cd131071c700d805788ed15bc7e804e0ed2f816430741e24472",
+        "examples/nonblocking.json": "7f105fbaa7990d596169afe488fb0b9f9251c26bf6b53152ee577e286b54872f",
+        "examples/observation-collision.json": "f2a471ba9698df14c84117f2f7a28f276b9547924387964e7daaa31ec294de33",
+        "examples/ordering-impossible.json": "5b77eb3351c2711c36747cb1f7f3f8d4a61464e4e1031113b358768cb947cb30",
+        "examples/ordering-protected.json": "67d6f9460eb99313c6a8d0e2eba3c709eae730620ac1e8a021f5a226e98b703f",
+        "examples/ordering-repair.json": "ec46b21bac330cb4cafba5937e1e5e41d088dea3e524fa617da482d032ca0349",
+        "examples/termination.json": "a865e6062aba47853dabe835ea76ddf70dca133c36632627e851ca0e3b234e41",
+        "references/hybrid-interval-contract.md": "9415abb3daa63fceca0c3af2aeb3ea56f9f8152754dd60b7e52895e03cf94a3f",
+        "references/partial-order-contract.md": "e68ca47b112e42777b0198e4667964a260c56703b9ee5a041be0b71a33e04e8d",
+        "references/supervisory-contract.md": "b12de6ab80b81e4816c51f5a06f6c42cb35dc1add654027c0347dcd7780ce1b6",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/hybrid_supervisor.py": "1aa0478e0e8d0b2c41b6f55baae32d7ed8840c40f57722f56541efbd59b3b693",
+        "scripts/partial_order.py": "1c97e208fc0eb3d4965ab45a47c8283496635626df9aeb38876f923e89562215",
+        "scripts/supervisor.py": "0f466cf19845cd141fe7626d909a4451e14fa5725a6e75bc2c2d029087c19cf3",
+        "tests/test_hybrid_supervisor.py": "3ce20a0e3b8b2d6f27fc7a4e03776e95d73e566129404d2c111a83c0c66a77b9",
+        "tests/test_partial_order.py": "f6e645c0d9871c7052fe746a5dee67ec3a1898564bc86bc7851799489c701f92",
+        "tests/test_supervisor.py": "a0d5b409d87255366d9046b85c9e0c8bc9a88f2b2ac05713b56b355789ead616"
+      }
+    },
+    {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "0c101818c0ec8c2a488f53890e6dd447b0c0ba2d4fc4382a4d6667350074e36c",
@@ -1171,6 +1226,26 @@
       "source": "provenance/reconciliation/dry-lab-breakthrough-and-cfo-auditor.json",
       "status": "ADMITTED",
       "version": "3.1"
+    },
+    {
+      "name": "dynamical-stability-and-reachability",
+      "version": "1.0.1-local",
+      "source": "provenance/reconciliation/dynamical-stability-and-reachability.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Reject unsupported mode-specific fields that would otherwise silently change shared-disturbance, dwell-time, homogeneous stability, or fixed-word/search semantics. Four actual failures reproduced and repaired; 14 original methods preserved and 18 total pass. Original three CLI outputs identical.",
+      "files": {
+        "SKILL.md": "f8e1cef65934f3e1893d8eff7808fdfec975ff3aa7fb54a14d6482cc97c03c92",
+        "agents/openai.yaml": "f7548320aacb8594ccc6a39a762d5a235e51dda11991b96266ea8458281ecc7e",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/common.json": "7073a1b8ff915ab1f0b4455212a29dbc865d27e3b961d04b4fa5fa0551e9f656",
+        "examples/reach.json": "4c3c76a0012db42305e4896857b2c904a7cac70080bede84c95d0ebd28f2ad84",
+        "examples/switching.json": "004c5f3e43b4a8ff43e2e51cccc5258f854ba4522b03fa000b6dbbe2cd46c5a3",
+        "references/certificates.md": "ed9913e00c1d0911ecf72e9c649e1588e48cec8ec9d546f6b2ec87a573e2d026",
+        "scripts/stability.py": "6be62d11e5878377e19de1973abe95a2ed6433398eadc2155bba33988edc6d31",
+        "tests/test_model_boundary.py": "d5313c19a7e62c3a0a12b6b2d1a98face5f21fd74e4c0398bbb4ffa07bb8a3b9",
+        "tests/test_stability.py": "e102cc71fc1c9d46073c1f1d9482ced94f87daf5b644473ab055192b66a2b728"
+      }
     },
     {
       "files": {
@@ -1303,6 +1378,26 @@
       "source": "provenance/reconciliation/extremal-combinatorial-reasoning.json",
       "status": "ADMITTED",
       "version": "1.0"
+    },
+    {
+      "name": "feedback-control-synthesis",
+      "version": "1.0.1-local",
+      "source": "provenance/reconciliation/feedback-control-synthesis.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Reject unsupported root and tube fields that previously silently discarded actuator delay, direct feedthrough, coupled noise and asymmetric bounds. Four actual failures reproduced and repaired; retain exact pole/observer/equilibrium and shared-noise tube computations. 12 original methods preserved, 16 total pass and three CLI outputs identical.",
+      "files": {
+        "SKILL.md": "a23e4c1d897ba101562bfc6fb849d130ab0d3573a351dc49b64c2392ac40d9d0",
+        "agents/openai.yaml": "8804e72895e7e3072e34e35120ba57c396af2022cf6bd102d922e9432bdf2e4d",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/saturation-unresolved.json": "243375b005d5111dfcd665ddbc2f31d8bf0a742413b905fe4174a8d08285ab1c",
+        "examples/servo.json": "8ae64d35e0c907454526f0b92aace32caf15ba27e68ae984ec9ea2489a4b6277",
+        "examples/tube.json": "20c566819328acfb47be8c7a413a685e13d1da002de2aac1a07c4295edb4c26f",
+        "references/control-contract.md": "28ac8f468514ce9ea22ed2ad2bcc1859efb7c712ed0df5168fb4f305d3b160fa",
+        "scripts/control.py": "4df1f40d2c8751a19e6523da9e641578d769c66590228136f1a25b1d8957c2ed",
+        "tests/test_control.py": "5b68d1cf2d109a1b2996798edf7d34ad0870b8ce2350e910d6e5ecd729e3ba71",
+        "tests/test_model_boundary.py": "c1c18fa2afc512f1fc22d4ba36c78de2b2f65d2e92c229d9dad58a7ef6bea16f"
+      }
     },
     {
       "files": {

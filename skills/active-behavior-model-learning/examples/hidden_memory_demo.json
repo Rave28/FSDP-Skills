@@ -1,0 +1,42 @@
+{
+  "mode": "demo",
+  "target": {
+    "alphabet": [
+      "advance",
+      "sample"
+    ],
+    "initial": 0,
+    "transitions": [
+      [
+        [
+          1,
+          "ok"
+        ],
+        [
+          0,
+          "low"
+        ]
+      ],
+      [
+        [
+          2,
+          "ok"
+        ],
+        [
+          1,
+          "low"
+        ]
+      ],
+      [
+        [
+          2,
+          "ok"
+        ],
+        [
+          2,
+          "high"
+        ]
+      ]
+    ]
+  }
+}

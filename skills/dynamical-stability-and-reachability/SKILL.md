@@ -1,0 +1,21 @@
+---
+name: dynamical-stability-and-reachability
+description: Construct stability, invariance, switching and reachable-set certificates for dynamical systems. Use when equilibrium stability, noncommuting modes, hybrid resets, periodic dynamics, Lyapunov or barrier functions, bifurcations, finite-time safe reachable sets, or an instability witness changes a research or engineering result. Distinguish local asymptotic stability, boundedness, finite-time safety, transient growth, arbitrary switching and a fixed schedule. Not routine forward simulation, control-policy optimization without a stability question, general model reduction, or unsupported physical safety certification.
+---
+
+# Dynamical Stability & Reachability v1.0.1-local
+
+Construct a certificate, attainable trajectory, or an explicit obstruction for the actual dynamics. Bind state, time convention (map versus flow), equilibrium or invariant set, allowed inputs and mode words, reset guards, initial set, uncertainty dependencies, norm and target horizon. Do not replace the system by independent modes or an averaged map without a justified relation. A stable equilibrium can exhibit large transients; a small numerical residual is not a stability proof.
+
+## Choose the property and build a witness
+
+- For a fixed equilibrium, check the exact linearization and its domain. Strict hyperbolicity can justify local nonlinear conclusions under the appropriate differentiability assumptions; a zero or unit-modulus eigenvalue requires a separate nonlinear argument. For a discrete periodic schedule use the ordered product; for a flow use the actual fundamental matrix (including resets where appropriate). Individual stable modes need not have a stable product.
+- For arbitrary switching, seek a common positive-definite Lyapunov function; a quadratic certificate suffices but need not exist. For fixed or constrained words exploit the transition graph, multiple storage functions with justified dwell-time/reset inequalities, or a verified product bound. Never infer arbitrary-switching stability from one stable schedule. For nonlinear and hybrid systems derive invariant-region, boundary-vector-field or barrier inequalities under the actual disturbances and guards; verify flow and jump obligations separately.
+- For finite-time reachability preserve a single shared trajectory. Use exact affine propagation or support functions for independent additive disturbance sets, and a lifted common-variable representation for correlated disturbances. A box hull can give a safe outer bound but destroy feasibility. An unsafe outer bound is not a reachable failure; construct a witness or refine. For unbounded horizons prove invariance or a contraction/tail bound instead of extrapolating a finite simulation.
+- For a parameter transition distinguish an algebraic root, a local change of stability, actual branching and its physical admissibility. Check transversality, nondegeneracy and nonlinear terms where required. For numerical continuation and rigorous root enclosures use Computational Numerical Discovery; for uncertain intervention synthesis use Robust Intervention Designer when that is the distinct task.
+
+## Exact small linear helper
+
+Use `python -B scripts/stability.py examples/switching.json` for rational discrete-time maps. Read [certificate contract](references/certificates.md). Modes `periodic` (exact 1D/2D Schur classification and bounded word search), `common` (candidate or constructed common quadratic contraction, dimension at most 5), and `reach` (exact directional support with attaining disturbance sequence for one word and independent boxes). A failed certificate search is not a proof of instability. The helper rejects unsupported mode-specific fields, including shared-disturbance assumptions and mixed fixed-word/search requests. The helper does not solve nonlinear, hybrid, continuous-time or field problems. For those use the mathematical obligations above and an appropriate verified model.
+
+Return the property, actual assumptions, certificate or counterexample, verified scope, and the most informative next design or experiment. Avoid a universal audit or stability claim when the direct proof already suffices.

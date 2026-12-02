@@ -1,0 +1,83 @@
+{
+  "modes": {
+    "warm": {
+      "breakpoints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "safe": [
+        0,
+        5
+      ]
+    },
+    "done": {
+      "breakpoints": [
+        0,
+        1,
+        2
+      ],
+      "safe": [
+        0,
+        2
+      ],
+      "goal": [
+        0,
+        2
+      ]
+    }
+  },
+  "actions": [
+    {
+      "name": "advance",
+      "mode": "warm",
+      "guard": [
+        0,
+        3
+      ],
+      "outcomes": [
+        {
+          "kind": "flow",
+          "to": "warm",
+          "a": 1,
+          "b": "3/2",
+          "disturbance": [
+            0,
+            "1/4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "release",
+      "mode": "warm",
+      "guard": [
+        2,
+        5
+      ],
+      "outcomes": [
+        {
+          "kind": "jump",
+          "to": "done",
+          "a": 0,
+          "b": "1/2",
+          "disturbance": [
+            0,
+            "1/4"
+          ]
+        }
+      ]
+    }
+  ],
+  "initial": {
+    "mode": "warm",
+    "interval": [
+      "1/10",
+      "9/10"
+    ]
+  },
+  "horizon": 4
+}

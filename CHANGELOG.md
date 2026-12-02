@@ -1,5 +1,10 @@
 # Changelog
 
+## W06E1 candidate — dynamical systems and control (2026-12-02)
+
+- Reconcile four exact source owners. Add no-reset adaptive diagnosis, repair four stability and four feedback unsupported-model-field failures, keep full supervisory v1.2 tree. 73 local methods, 17 byte-identical original CLI outputs, 48 independent finite adaptive cases. Signed-actuation composition distinguishes observation, closed-loop stability and adversarial completion. Exact selected package trees verified.
+- W06D2 final receipt/main CI observed successful. W06E1 admission pending exact PR/main CI; protected and excluded work retained. No native installation, physical validation or model-benefit claim.
+
 ## W06D2 completed (2026-12-02)
 
 - Admit three independently reconciled exact owner trees: one astronomy boundary repair and two distinct optical/multimodal enhancements. 42 selected files, 52 local tests, ten byte-identical original CLI outputs, 160 optical and 225 multimodal independent finite checks; three-owner local synthetic composition verified without equating geometric support and flux.

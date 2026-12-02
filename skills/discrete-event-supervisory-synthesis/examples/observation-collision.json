@@ -1,0 +1,86 @@
+{
+  "mode": "nonblocking",
+  "states": [
+    "idle",
+    "work",
+    "done",
+    "risky",
+    "bad",
+    "dead"
+  ],
+  "initial": "idle",
+  "marked": [
+    "done"
+  ],
+  "forbidden": [
+    "bad"
+  ],
+  "events": [
+    "start",
+    "retry",
+    "finish",
+    "skip",
+    "fault",
+    "trap",
+    "fast"
+  ],
+  "uncontrollable": [
+    "retry",
+    "fault"
+  ],
+  "transitions": [
+    [
+      "idle",
+      "start",
+      "work"
+    ],
+    [
+      "idle",
+      "skip",
+      "risky"
+    ],
+    [
+      "idle",
+      "trap",
+      "dead"
+    ],
+    [
+      "work",
+      "retry",
+      "work"
+    ],
+    [
+      "work",
+      "finish",
+      "done"
+    ],
+    [
+      "risky",
+      "fault",
+      "bad"
+    ],
+    [
+      "risky",
+      "finish",
+      "done"
+    ],
+    [
+      "idle",
+      "fast",
+      "done"
+    ],
+    [
+      "work",
+      "fast",
+      "bad"
+    ]
+  ],
+  "observations": {
+    "idle": "same",
+    "work": "same",
+    "done": "done",
+    "risky": "risky",
+    "bad": "bad",
+    "dead": "dead"
+  }
+}

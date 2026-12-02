@@ -1,0 +1,12 @@
+interface:
+  display_name: Feedback Control Synthesis
+  short_description: Construct controllers, observers and command-limit certificates.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

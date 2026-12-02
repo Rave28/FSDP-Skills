@@ -1,0 +1,66 @@
+{
+  "mode": "termination",
+  "states": [
+    "idle",
+    "work",
+    "done",
+    "risky",
+    "bad",
+    "dead"
+  ],
+  "initial": "idle",
+  "marked": [
+    "done"
+  ],
+  "forbidden": [
+    "bad"
+  ],
+  "events": [
+    "start",
+    "retry",
+    "finish",
+    "skip",
+    "fault",
+    "trap"
+  ],
+  "uncontrollable": [
+    "fault"
+  ],
+  "transitions": [
+    [
+      "idle",
+      "start",
+      "work"
+    ],
+    [
+      "idle",
+      "skip",
+      "risky"
+    ],
+    [
+      "idle",
+      "trap",
+      "dead"
+    ],
+    [
+      "work",
+      "retry",
+      "work"
+    ],
+    [
+      "work",
+      "finish",
+      "done"
+    ],
+    [
+      "risky",
+      "fault",
+      "bad"
+    ],
+    [
+      "risky",
+      "finish",
+      "done"
+    ]
+  ]
+}
