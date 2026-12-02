@@ -201,15 +201,83 @@
     "whole_backup_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
   },
   "stage": "W06G2.2",
-  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "validation": {
     "dependencies": "Python standard library only",
     "local_owner_suite": "PASS",
     "package_validator": "PASS",
-    "repository_wide": "PENDING_PR_CI",
+    "repository_wide": "PASS_EXACT_PR_AND_MAIN_CI",
     "zip_integrity": "PASS",
     "remote_owner_tree": "MATCH_15_BLOBS",
     "required_ci_step": "W06G2.2 ambiguous FCFS reconstruction and preserved process regressions"
   },
-  "version": "1.1-local"
+  "version": "1.1-local",
+  "local_state_before_remote_admission": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "catalog_preservation_semantics": "All prior record values identical in serialized JSON comparison.",
+    "connector_limits": "No direct main push or protection change; exact expected-head merge. Native installation and cognitive benefit not established.",
+    "main_ci": 46991452210,
+    "main_ci_attempt": 1,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_ci_job": 143859240341,
+    "merge": "49185550ee8dc0700d80aa3676dd6574914ccb5d",
+    "observed_example": {
+      "status": "EXACT_FINITE_WORLD_RANGE",
+      "target_gain_extrema": [
+        -5,
+        0
+      ],
+      "compatible_worlds": 4,
+      "completion_count_gain_extrema": [
+        -1,
+        0
+      ],
+      "total_wait_gain_extrema": [
+        -5,
+        -1
+      ]
+    },
+    "observed_main_test_methods": [
+      8
+    ],
+    "observed_main_tree": "410868dd9e84e204a54a9db3a0a968086e36300a",
+    "observed_pr_test_methods": [
+      8
+    ],
+    "pr": 114,
+    "pr_ci": 46991131505,
+    "pr_ci_attempt": 1,
+    "pr_ci_conclusion": "success",
+    "pr_ci_job": 143858108600,
+    "pr_head": "60a0775b201e4fb711d9eb4259131c7cb4148dc3",
+    "pr_successful_steps": 87,
+    "pr_test_merge": "3105a891017255cdfaa40898a9309541ae210279",
+    "prior_catalog_records_preserved": 167,
+    "prior_owner_trees_preserved": 167,
+    "receipt_scope": "Individual admission observed; final receipt-only PR and main validation separate. No installation, field validation or measured model benefit.",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06G2.2 ambiguous FCFS reconstruction and preserved process regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "reviewed_repository_tree": "410868dd9e84e204a54a9db3a0a968086e36300a",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "structural_validation": {
+      "admitted": 168,
+      "files": 2401
+    },
+    "successful_steps": 87,
+    "verified_checkout_logs": {
+      "main": "49185550ee8dc0700d80aa3676dd6574914ccb5d",
+      "pr": "3105a891017255cdfaa40898a9309541ae210279"
+    },
+    "workflow_blob": "a865a3ac2e132161c319d3e9d03f9bb290ad29f4"
+  }
 }

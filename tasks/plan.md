@@ -1,5 +1,21 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06G2 owner admissions verified; cumulative receipt closure candidate
+
+All three W06G2 owners individually reconciled with exact PR and push CI, attempt 1, matching tested and merged trees. 122/122 local methods (98 preserved + 24 new), 240 generated reference cases, 67 exact historical CLI matches; 62 exact owner blobs. All 166 pre-stage owner trees and catalog records preserved. Scope register, schedule and protected/excluded boundaries unchanged. Process owner has no indexed historical package/seed; exact mounted and backup bytes verified. 168 reconciled, 23 ordinary pending, 16 special, 48 excluded; W06G2 3/3 and 37/48 effective batches closed on this receipt candidate. Repository structure 169 entries, 2428 files. No native installation, real operational/financial validation or measured cognitive benefit.
+
+- `queueing-service-system-design` — owner tree `da20cc6101b5dc726cdeddf8979e254db496c9df`; PR #113 CI 46990706038; merge `5be418c43b5fbe0df2ba6063a34a341d07e7befb`; push CI 46991013590; 86/86 steps on both runs; 35/35 owner methods.
+- `process-mining-and-operational-discovery` — owner tree `17ef2173693a6cc4d83ab3f4e09643ffb77d83eb`; PR #114 CI 46991131505; merge `49185550ee8dc0700d80aa3676dd6574914ccb5d`; push CI 46991452210; 87/87 steps on both runs; 8/8 owner methods.
+- `financial-statement-reasoning` — owner tree `7790b8f5cc3f15caaaa1e86a2b8261280b7d2f40`; PR #115 CI 46991571395; merge `e4f43299fcf14232973de71195931f8b342b195b`; push CI 46991881790; 88/88 steps on both runs; 79/79 owner methods.
+
+This receipt-only candidate records observed individual admissions. Its own exact PR/main CI must succeed before claiming W06G2 final closure. W06H remains untouched.
+
+## Next exact run card — W06H.1 after receipt closure verification
+
+`W06H_01_CLASSICAL_INFORMATION_AND_CODING_DESIGN_CUMULATIVE_RECONCILIATION`
+
+After observed receipt PR/main CI success and on the next authorized slice, recover exact indexed classical-information-and-coding-design sources; preserve channel/coding/decoding witnesses and existing validation; develop a substantive bounded complementary information/coding operation and admit through exact scoped PR/main CI. Remaining W06H order: quantum-information-channel-design, distributed-inference-and-consensus, spectral-graph-and-operator-design, information-privacy-and-disclosure. Preserve all prior owners and protected/excluded boundaries. Do not start W06H in this receipt slice.
+
 ## Current checkpoint — W06G2.3 locally verified, admission pending
 
 Financial Statement Reasoning v1.4-local; exact 27-file owner tree `7790b8f5cc3f15caaaa1e86a2b8261280b7d2f40`. Preserve richer mounted 23-file source: 22 byte-identical files, extended entrypoint and four new resources. Retain double-entry, delivery/cash, strict acceptance and revision-sensitive settlement allocation. Add exact prefix-ideal dynamic programming for minimum and maximum required free opening cash across complete admissible balanced posting orders, enforcing nonnegative restricted pools, with attaining journal witnesses. 79/79 tests (71 preserved, eight new), 80 independent permutation-oracle cases and 39 matching historical CLI comparisons. Example: fixed profit 40 and closing free cash 60; exact additional opening cash extrema 0 and 40; free topup cannot fix an unfunded restricted release. No native installation, actual banking or accounting compliance, or measured cognitive benefit.
