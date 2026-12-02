@@ -1,0 +1,146 @@
+{
+  "scope": "Synthetic paired time and position measurements; two rival event associations have identical marginal predictions. No actual media inspected.",
+  "variables": {
+    "T0": "time_s",
+    "t": "time_s",
+    "X0": "position_m",
+    "x": "position_m"
+  },
+  "origins": {
+    "time_s": "T0",
+    "position_m": "X0"
+  },
+  "constraints": [],
+  "choice_groups": [
+    {
+      "id": "match",
+      "basis": "declared two-way association",
+      "options": [
+        {
+          "id": "A",
+          "constraints": []
+        },
+        {
+          "id": "B",
+          "constraints": []
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "basis": "declared possible reference-clock times",
+      "options": [
+        {
+          "id": "t0",
+          "constraints": [
+            {
+              "id": "time0",
+              "from": "T0",
+              "to": "t",
+              "lower": 0,
+              "upper": 0,
+              "basis": "synthetic declared premise"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "constraints": [
+            {
+              "id": "time2",
+              "from": "T0",
+              "to": "t",
+              "lower": 2,
+              "upper": 2,
+              "basis": "synthetic declared premise"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "position",
+      "basis": "declared possible calibrated positions",
+      "options": [
+        {
+          "id": "x0",
+          "constraints": [
+            {
+              "id": "position0",
+              "from": "X0",
+              "to": "x",
+              "lower": 0,
+              "upper": 0,
+              "basis": "synthetic declared premise"
+            }
+          ]
+        },
+        {
+          "id": "x2",
+          "constraints": [
+            {
+              "id": "position2",
+              "from": "X0",
+              "to": "x",
+              "lower": 2,
+              "upper": 2,
+              "basis": "synthetic declared premise"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "forbidden": [
+    {
+      "id": "exclude-A-0-2",
+      "choices": {
+        "match": "A",
+        "time": "t0",
+        "position": "x2"
+      },
+      "basis": "declared joint association relation"
+    },
+    {
+      "id": "exclude-A-2-0",
+      "choices": {
+        "match": "A",
+        "time": "t2",
+        "position": "x0"
+      },
+      "basis": "declared joint association relation"
+    },
+    {
+      "id": "exclude-B-0-0",
+      "choices": {
+        "match": "B",
+        "time": "t0",
+        "position": "x0"
+      },
+      "basis": "declared joint association relation"
+    },
+    {
+      "id": "exclude-B-2-2",
+      "choices": {
+        "match": "B",
+        "time": "t2",
+        "position": "x2"
+      },
+      "basis": "declared joint association relation"
+    }
+  ],
+  "queries": [
+    {
+      "id": "t",
+      "from": "T0",
+      "to": "t",
+      "observation_error": "1/2"
+    },
+    {
+      "id": "x",
+      "from": "X0",
+      "to": "x",
+      "observation_error": "1/2"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "batch": "W06D2",
-  "state": "PARTIAL_RECONCILED_MERGED_MAIN_CI_SUCCESS",
+  "state": "PARTIAL_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
   "batch_closed": false,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 3,
@@ -25,13 +25,17 @@
     },
     {
       "name": "multimodal-evidence-reconstruction",
-      "state": "REVIEW_PENDING"
+      "version": "1.1-local",
+      "decision": "ENHANCE_EXACT_JOINT_READING_DISCRIMINATION",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "tree": "e83245120a05ee8170b06130c952114c8fa58fd0",
+      "receipt": "provenance/reconciliation/multimodal-evidence-reconstruction.json"
     }
   ],
   "base_before_admission": "9bafda30e487fcea0c65d2bf6254629dd89ed9d7",
   "workfront_after_current_slice": {
-    "active_reconciled": 137,
-    "ordinary_pending": 53,
+    "active_reconciled": 138,
+    "ordinary_pending": 52,
     "in_progress": 1,
     "special": 16,
     "excluded": 48,
@@ -44,9 +48,9 @@
     "active_batches": 48,
     "active_batches_closed": 29
   },
-  "next": "W06D2_03_MULTIMODAL_EVIDENCE_RECONSTRUCTION_CUMULATIVE_RECONCILIATION",
+  "next": "W06D2_03_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_BATCH_ADMISSION",
   "limits": [
-    "W06D2.1 and W06D2.2 admitted and main CI observed; receipt-only verification of W06D2.2 separate. W06D2.3 remains REVIEW_PENDING. Do not close W06D2 until its final active owner meets acceptance. No native installation or measured model benefit."
+    "W06D2.1 and W06D2.2 fully verified closed; final multimodal candidate pending exact PR/main CI and admission receipt. Do not close W06D2 until final active owner meets acceptance. No native installation or measured model benefit."
   ],
   "prior_partial_state": "PARTIAL_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
   "observed_admissions": [
@@ -122,5 +126,19 @@
     "main_ci_event": "push",
     "successful_steps": 66,
     "scope": "Astronomical receipt only; exact reviewed tree, successful main CI, live workfront RECONCILED_MERGED."
+  },
+  "optical_receipt_closure": {
+    "pr": 80,
+    "pr_head": "fe61f2a674f11c4f5b3123432082087b463f45f8",
+    "pr_ci": 46813196221,
+    "pr_ci_conclusion": "success",
+    "merge": "8fe9e76002f088ac590943aa8dbcace2fae0138c",
+    "reviewed_tree": "156e7d0b90d11d6beda29e54f62195694ba0fde9",
+    "observed_main_tree": "156e7d0b90d11d6beda29e54f62195694ba0fde9",
+    "main_ci": 46813344497,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "successful_steps": 67,
+    "scope": "Optical receipt only; exact reviewed tree, successful main CI, live workfront RECONCILED_MERGED."
   }
 }

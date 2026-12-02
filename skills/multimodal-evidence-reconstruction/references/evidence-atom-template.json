@@ -1,0 +1,17 @@
+{
+  "note": "Template only. Fill material fields using actual evidence. Unknown is not zero. This is not the solver input.",
+  "evidence_id": "E1",
+  "source": {
+    "stable_id": null,
+    "version_or_sha256": null,
+    "modality": null,
+    "locator": {"track": null, "pts_or_time_interval": null, "sample_index_interval": null, "page": null, "region_and_coordinate_system": null},
+    "access_level": "NOT_INSPECTED",
+    "primitive_lineage_ids": [],
+    "transforms_and_calibration": []
+  },
+  "observation": {"literal_or_measured_content": null, "units": null, "local_clock_or_frame": null, "acquisition_support": null, "available_at": null, "uncertainty_model_and_basis": null, "coverage_and_detection_basis": null},
+  "interpretation_alternatives": [],
+  "candidate_relations": [],
+  "missing_or_unresolved": []
+}

@@ -246,3 +246,5 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/optical-system-synthesis/tests -v
           python3 -B tests/w06d2/check_optical_ray_support.py
+      - name: W06D2.3 multimodal reconstruction and joint reading regressions
+        run: python3 -B -m unittest discover -s skills/multimodal-evidence-reconstruction/tests -v

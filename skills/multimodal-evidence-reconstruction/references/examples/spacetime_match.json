@@ -1,0 +1,168 @@
+{
+  "scope": "Synthetic switch-motion and delayed acoustic response, seconds. Exactly one of two visible motions explains the detected response under the declared assumptions. No recording was analyzed. Additional co-location evidence under a fixed one-dimensional translation model; no general camera calibration.",
+  "variables": {
+    "Z": "time_s",
+    "C": "time_s",
+    "P": "time_s",
+    "Q": "time_s",
+    "R": "time_s",
+    "X0": "position_m",
+    "T": "position_m",
+    "XP": "position_m",
+    "XQ": "position_m",
+    "XR": "position_m"
+  },
+  "origins": {
+    "time_s": "Z",
+    "position_m": "X0"
+  },
+  "constraints": [
+    {
+      "id": "clock-range",
+      "from": "Z",
+      "to": "C",
+      "lower": 0,
+      "upper": 8,
+      "basis": "assumed bounded constant camera correction"
+    },
+    {
+      "id": "frame-P",
+      "from": "C",
+      "to": "P",
+      "lower": 10,
+      "upper": 10,
+      "basis": "synthetic local timestamp 10, zero local error"
+    },
+    {
+      "id": "frame-Q",
+      "from": "C",
+      "to": "Q",
+      "lower": 14,
+      "upper": 14,
+      "basis": "synthetic local timestamp 14, zero local error"
+    },
+    {
+      "id": "audio-R",
+      "from": "Z",
+      "to": "R",
+      "lower": 18,
+      "upper": 18,
+      "basis": "synthetic reference-clock detection at 18"
+    },
+    {
+      "id": "translation",
+      "from": "X0",
+      "to": "T",
+      "lower": 5,
+      "upper": 5,
+      "basis": "synthetic independently calibrated translation"
+    },
+    {
+      "id": "local-P",
+      "from": "T",
+      "to": "XP",
+      "lower": 2,
+      "upper": 2,
+      "basis": "synthetic P coordinate"
+    },
+    {
+      "id": "local-Q",
+      "from": "T",
+      "to": "XQ",
+      "lower": 5,
+      "upper": 5,
+      "basis": "synthetic Q coordinate"
+    },
+    {
+      "id": "contact-location",
+      "from": "X0",
+      "to": "XR",
+      "lower": 10,
+      "upper": 10,
+      "basis": "synthetic independently localized response"
+    }
+  ],
+  "choice_groups": [
+    {
+      "id": "match",
+      "basis": "Assume exactly one of P or Q generates the detected response with delay 1 to 2 s. Excludes other/unmatched only for this toy model.",
+      "options": [
+        {
+          "id": "P",
+          "constraints": [
+            {
+              "id": "delay-P",
+              "from": "P",
+              "to": "R",
+              "lower": 1,
+              "upper": 2,
+              "basis": "assumed propagation and response delay if matched to P"
+            },
+            {
+              "id": "colocation-P",
+              "from": "XP",
+              "to": "XR",
+              "lower": 0,
+              "upper": 0,
+              "basis": "assumed same physical position if P match"
+            }
+          ]
+        },
+        {
+          "id": "Q",
+          "constraints": [
+            {
+              "id": "delay-Q",
+              "from": "Q",
+              "to": "R",
+              "lower": 1,
+              "upper": 2,
+              "basis": "assumed propagation and response delay if matched to Q"
+            },
+            {
+              "id": "colocation-Q",
+              "from": "XQ",
+              "to": "XR",
+              "lower": 0,
+              "upper": 0,
+              "basis": "assumed same physical position if Q match"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "forbidden": [],
+  "queries": [
+    {
+      "id": "offset",
+      "from": "Z",
+      "to": "C",
+      "observation_error": 1
+    },
+    {
+      "id": "gap",
+      "from": "P",
+      "to": "Q",
+      "observation_error": 0
+    },
+    {
+      "id": "P",
+      "from": "Z",
+      "to": "P",
+      "observation_error": 0
+    },
+    {
+      "id": "Q",
+      "from": "Z",
+      "to": "Q",
+      "observation_error": 0
+    },
+    {
+      "id": "spatial_gap",
+      "from": "XP",
+      "to": "XQ",
+      "observation_error": 0
+    }
+  ]
+}

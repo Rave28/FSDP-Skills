@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06D2.3 candidate verified; remote admission pending
+
+W06D2.2 receipt PR #80 merged `8fe9e76002f088ac590943aa8dbcace2fae0138c`, final main CI 46813344497 successful, exact tree `156e7d0b90d11d6beda29e54f62195694ba0fde9`. Multimodal Evidence Reconstruction 1.1-local ENHANCE_EXACT_JOINT_READING_DISCRIMINATION: 16-file exact current reader/mount/backup and 16-file historical map; verified original ZIP/vault. Historical UI metadata and icon differences preserved in source; no seed entry pin. Twenty selected files, 15 unchanged, one revised, four added; no removed paths. Six original CLI outputs byte-identical; no original executable suite. Six new baseline characterization and twelve joint tests passed, including 225 exact independent grid cases; four cross-option pairs separated in the equal-marginal synthetic example. Exact selected tree `e83245120a05ee8170b06130c952114c8fa58fd0` matches local. 138 reconciled, 52 pending, one in progress, 16 special, 48 excluded; 29/48 effective batches closed. W06D2 remains open pending exact admission and receipt verification. No actual media or hardware validation, native installation or measured model benefit.
+
+## Next exact run card — complete W06D2.3 admission and record W06D2 closure
+
+`W06D2_03_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_BATCH_ADMISSION`
+
+Verify exact PR/main CI; close only the multimodal row and W06D2 when all three active owners have observed admission. Preserve other owner scopes and stop at W06D2 unless separately authorized. Preserve previous checkpoints below.
+
+
 ## Current checkpoint — W06D2.2 admitted; W06D2 remains open
 
 Optical System Synthesis 1.1-local ENHANCE_EXACT_APERTURE_RAY_SUPPORT: exact selected owner tree `855483d96ac365b3aefa675c0011c9c97ade9dc1`; 13 original plus seven new tests and 160 independent exact synthetic geometry checks, three original CLI outputs byte-identical. PR #79 head `e36eae3d5d86a726881907b15c4e9a07c00442d3`, PR CI 46812167467 successful, merged `f898bd7a62fea17ae3a8bc8b0d5dcabf82200aca`, exact reviewed/main tree `1536b80b4a1af7cfa12ac3a9dc1ec56e28111119`, main push CI 46812989206 successful including optical/astronomical regressions. All 138 prior Skill trees preserved. Receipt-only verification separate. No hardware or native Skill validation or measured model benefit.

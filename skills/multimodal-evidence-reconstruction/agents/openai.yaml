@@ -1,0 +1,12 @@
+interface:
+  display_name: Multimodal Evidence Reconstruction
+  short_description: Reconstruct events from asynchronous and ambiguous evidence.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
