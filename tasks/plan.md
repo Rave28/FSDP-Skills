@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06E2 complete within corrected owner scope
+
+W06E2 rank33: four independently reconciled exact owner trees, historical empirical-law rate restored and bounded fast-exchange comparison added. 72 local owner tests (51 original, 21 new), 18 original CLI results byte-identical, four validated packages, exact synthetic cross-owner composition. PR #85 CI 46819329017 successful; admission merge `9840b8b80b1ab78bdbe1aac4490c02c14adc79ce`, exact tree `f645c6f5c274a4a8cea32a3e19f55d87e7610e3a`, main CI 46819502668 successful. 147 reconciled, 44 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; 32/48 effective batches closed. Receipt-only final CI separate. No field validation, installation or measured model benefit. Whole seed unverified; protected and excluded work preserved.
+
+## Next exact run card — W06I ecological intervention design
+
+`W06I_01_ECOLOGICAL_INTERVENTION_DESIGN_CUMULATIVE_RECONCILIATION`
+
+On owner authorization, reconcile the current and historical ecological intervention-design sources first; recover monitoring alternatives, then consider the remaining W06I biological population, geospatial spatiotemporal and reaction-network owners under the same per-owner checks. Preserve conditional models, actual evidence boundaries and all protected/excluded rows. No W06I execution in this batch.
+
+
 ## Current checkpoint — W06E2 four-owner candidate locally verified; remote admission pending
 
 W06E1 final receipt PR #84 merged at `05671c00acf043021fee654f3ef487b5189fb405`, exact tree `5aba32f4b3da4fc1947db3c07149210610b6fd7a`, main CI 46816463284 successful. W06E2 rank33: multiscale 1.2-local minimum common linear target closure; structure-preserving learning 1.1-local sharp exact-fit target range; composition 1.2-local exact fixed network map export; asymptotic 1.3-local recovered historical empirical-law rate plus uniform sampled fast-exchange bound. 58 current files, 11 historical maps (135 occurrences), 15 original ZIPs, four seed entry pins (one historical match), exact backup agreement; whole seed unverified. 70 selected files, 54 unchanged, four revised, 12 added or recovered, none removed. 72 local methods including 51 original, 18 original CLI outputs byte-identical, four validated packages. Synthetic composition: internal closure dimension two, cross-edge changes to three; same calibration, prospective aggregate 1 versus 2/3, sharp range [0,1]; rank-deficient boundary uniqueness; fixed h/epsilon=1 discrepancy strictly greater than 1/8 of initial difference and analytic uniform bound min(1,h/epsilon). Exact local/remote selected tree identity. No physical validation, native installation or measured cognitive benefit.
