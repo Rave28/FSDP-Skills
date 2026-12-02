@@ -376,3 +376,7 @@
 
 - PR #64 merged the exact three-owner tree; PR CI 46783563443 and main CI 46783754849 successful. 138 local methods, 137 methods each in the new PR/main CI step with explicit mido-unavailable fallback, eight CLI examples. Preserve 117 prior owner trees.
 - Close three owner rows only; Soundscape remains BLOCKED: exact backup metadata located, raw bytes unavailable via authorized materialization. No replacement package. 119 active reconciled, 71 pending, one blocked, 16 special, 48 excluded, 24/48 batches closed. W05D1 stays open. Next exact source recovery; W05D2 not started.
+
+## W05D1.4 exact Soundscape recovery (2026-12-02)
+
+- User-supplied exact backup resolves earlier source block; all eleven original owner files recovered. Retain original solver and eight tests, add optional affine receiver-envelope proof, six owner and six shared regressions. No acoustic/listener/installation claim. Previously admitted three W05D1 owners unchanged. Exact admission pending PR/main CI.

@@ -1,0 +1,275 @@
+{
+  "source": {
+    "backup_attachment": "INSTALLED_SKILLS_BACKUP_2026-12-01(4).zip",
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_entry_sha256": "fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d",
+    "backup_entrypoint": "skills/soundscape-and-spatial-listening-design/SKILL.md",
+    "complete_owner_files": {
+      "SKILL.md": "fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d",
+      "agents/openai.yaml": "e9630b73b811d28035a47619ac4d0b9b284e412b16109aeb4c611c8273c12137",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/panning-alone.json": "0a398acff43f6511ae68e359269a550f7f03dd59bafeb2a9256759005a7eebfd",
+      "examples/ribbon-listening.json": "dd5175c7a4f3960ef64b63fa18329b727387a9a0f2f9954268851cd2f16d9014",
+      "references/interactive-cue-continuity.md": "95fd9e584e804e1975e0819b48be97948200710eff22ea70a13eff1c8bec7342",
+      "references/listening-contract.md": "ebe1835445da6d1dd4cecbada5716e040096607ddf764352dfc916ffece7cfb9",
+      "scripts/export_soundscape.py": "1828befc2fa91d712c568f65d196adbac845115d9554a21818978b6c19ca43d1",
+      "scripts/soundscape.py": "7978956cc5394c7e0fadb78d66cd56b3e46a1bffec1bdce3a15087413d264202",
+      "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+      "tests/test_soundscape.py": "581c581a6e9a7e0c881a286d519e4830025d360e5b505480cfffcf2c0314770c"
+    },
+    "backup_container_verified": true,
+    "backup_entry_pin_matched": true,
+    "historical_maps_indexed": 0,
+    "prior_reader_and_mount": "Unavailable in prior verified checkpoint; attached source not native installation",
+    "cumulative_attachment": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130(4).zip",
+    "cumulative_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "cumulative_soundscape_package": "ABSENT_FROM_PACKAGE_INDEX",
+    "collateral": {
+      "cinematic_selected_package_map_match": true,
+      "interactive_selected_package_map_match": true,
+      "musical_backup_entry_sha256": "6331260aee937323d0ccca08a21a7940072e89a717319a1f0141f5624dddffcd",
+      "musical_backup_entry_pin_matched": true,
+      "prior_owner_trees_reopened": false
+    }
+  },
+  "selected": {
+    "name": "soundscape-and-spatial-listening-design",
+    "version": "1.2-local",
+    "files": {
+      "SKILL.md": "ac5b4436db47f62927b8b406e1d843f4e68598ccc0741d54beff86a369edc228",
+      "agents/openai.yaml": "e9630b73b811d28035a47619ac4d0b9b284e412b16109aeb4c611c8273c12137",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/panning-alone.json": "0a398acff43f6511ae68e359269a550f7f03dd59bafeb2a9256759005a7eebfd",
+      "examples/ribbon-listening.json": "dd5175c7a4f3960ef64b63fa18329b727387a9a0f2f9954268851cd2f16d9014",
+      "references/interactive-cue-continuity.md": "95fd9e584e804e1975e0819b48be97948200710eff22ea70a13eff1c8bec7342",
+      "references/listening-contract.md": "ebe1835445da6d1dd4cecbada5716e040096607ddf764352dfc916ffece7cfb9",
+      "references/receiver-envelope.md": "e262fa817129d52751a512c00f3f26f5730b41448beea18bf6198c3210900d21",
+      "scripts/export_soundscape.py": "1828befc2fa91d712c568f65d196adbac845115d9554a21818978b6c19ca43d1",
+      "scripts/soundscape.py": "7978956cc5394c7e0fadb78d66cd56b3e46a1bffec1bdce3a15087413d264202",
+      "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+      "tests/test_receiver_envelope.py": "44289650a1c375863e8b4c6ca24acf29f06562819fa1e4d1dc8fb00a91f56856",
+      "tests/test_soundscape.py": "581c581a6e9a7e0c881a286d519e4830025d360e5b505480cfffcf2c0314770c"
+    },
+    "original_files": {
+      "SKILL.md": "fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d",
+      "agents/openai.yaml": "e9630b73b811d28035a47619ac4d0b9b284e412b16109aeb4c611c8273c12137",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/panning-alone.json": "0a398acff43f6511ae68e359269a550f7f03dd59bafeb2a9256759005a7eebfd",
+      "examples/ribbon-listening.json": "dd5175c7a4f3960ef64b63fa18329b727387a9a0f2f9954268851cd2f16d9014",
+      "references/interactive-cue-continuity.md": "95fd9e584e804e1975e0819b48be97948200710eff22ea70a13eff1c8bec7342",
+      "references/listening-contract.md": "ebe1835445da6d1dd4cecbada5716e040096607ddf764352dfc916ffece7cfb9",
+      "scripts/export_soundscape.py": "1828befc2fa91d712c568f65d196adbac845115d9554a21818978b6c19ca43d1",
+      "scripts/soundscape.py": "7978956cc5394c7e0fadb78d66cd56b3e46a1bffec1bdce3a15087413d264202",
+      "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+      "tests/test_soundscape.py": "581c581a6e9a7e0c881a286d519e4830025d360e5b505480cfffcf2c0314770c"
+    },
+    "git_tree": "b271255b7a55fd0fdfc18e0dd0484d3613fb5fbf",
+    "package_sha256": "cbfbdb878df5c4e28d77dd6fdebac3e35c95423e7225096331242e36764c4bdc",
+    "package_bytes": 16733,
+    "unchanged": 10,
+    "changed": [
+      "SKILL.md"
+    ],
+    "added": [
+      "references/receiver-envelope.md",
+      "tests/test_receiver_envelope.py"
+    ],
+    "file_count": 13
+  },
+  "consumed_owner_trees": {
+    "cinematic-scene-construction": "3855aafa8fb7d38d9b7684fc78c54f0986a1d386",
+    "interactive-narrative-game-design": "b38d7343499f6adce8dff8b06bdef6de512cca48"
+  },
+  "tests": {
+    "original_owner": 8,
+    "new_owner": 6,
+    "new_shared": 6,
+    "total": 20,
+    "passed": 20
+  },
+  "cli": {
+    "ribbon": "FEASIBLE_OFFERED_SCENE",
+    "panning_only": "NO_FEASIBLE_OFFERED_SCENE",
+    "ribbon_export": "PASS",
+    "ring_export": "PASS"
+  },
+  "ring_result": {
+    "status": "FEASIBLE_OFFERED_SCENE",
+    "tested": 3,
+    "feasible_count": 1,
+    "first_offered": {
+      "assignment": {
+        "ring1": [
+          0,
+          "1",
+          "1"
+        ],
+        "ring2": [
+          2,
+          "1",
+          "1"
+        ],
+        "ring3": [
+          4,
+          "1",
+          "1"
+        ],
+        "texture": [
+          0,
+          "1",
+          "1"
+        ]
+      },
+      "audit": {
+        "feasible": false,
+        "peak_bounds": [
+          "1/2",
+          "1/2"
+        ],
+        "worst_finite_nominal_ratio": "2/3",
+        "violation_count": 4,
+        "first_violation": {
+          "tick": 0,
+          "type": "CUE_PROXY",
+          "cue": "ring1",
+          "receiver": "left",
+          "signal": "1/5",
+          "interference": "3/10"
+        }
+      }
+    },
+    "selected": {
+      "total_tick_shift": 6,
+      "assignment": {
+        "ring1": [
+          0,
+          "1",
+          "1"
+        ],
+        "ring2": [
+          2,
+          "1",
+          "1"
+        ],
+        "ring3": [
+          4,
+          "1",
+          "1"
+        ],
+        "texture": [
+          6,
+          "1",
+          "0"
+        ]
+      },
+      "audit": {
+        "feasible": true,
+        "peak_bounds": [
+          "3/10",
+          "1/5"
+        ],
+        "worst_finite_nominal_ratio": null,
+        "violation_count": 0,
+        "first_violation": null
+      },
+      "cue_sheet": [
+        {
+          "id": "ring1",
+          "start_ms": 0,
+          "end_ms": 250,
+          "caption": "Ring 1"
+        },
+        {
+          "id": "ring2",
+          "start_ms": 500,
+          "end_ms": 750,
+          "caption": "Ring 2"
+        },
+        {
+          "id": "ring3",
+          "start_ms": 1000,
+          "end_ms": 1250,
+          "caption": "Ring 3"
+        },
+        {
+          "id": "texture",
+          "start_ms": 1500,
+          "end_ms": 2250,
+          "caption": "Low texture after the three rings"
+        }
+      ]
+    },
+    "scope": "Nominal receiver mixing and rectangular amplitude upper-bound model. Ratio is not intelligibility, masking, SPL or safe listening evidence."
+  },
+  "asset_evidence": {
+    "first-offered.wav": {
+      "sha256": "0f74242650e18395f6d07c93af7d005907ea7fb18a2c36f72abc79ad27ed2460",
+      "bytes": 192044,
+      "frames": 48000,
+      "rate": 16000,
+      "channels": 2,
+      "duration_ms": 3000,
+      "maximum_absolute_pcm": 14231
+    },
+    "owner-tests.log": {
+      "sha256": "58a0ef20ccc2b5577456ed0b0983ed7b9874cf012377121a3eb6b38f858c9774",
+      "bytes": 1669
+    },
+    "package.log": {
+      "sha256": "57dace3c8de72c35e8d0afb6d9c559c66a897b721cbbb6ec9693534261f2d6db",
+      "bytes": 1452
+    },
+    "panning.json": {
+      "sha256": "70e29872e8bad8178f80c2409744bee7c42db50325224f7ac3b7e045e885577a",
+      "bytes": 869
+    },
+    "ribbon-export/first-offered.wav": {
+      "sha256": "2a7507dbefad38b53bb153d16196d92edca964b416404de62e47b2fb7e885812",
+      "bytes": 192044,
+      "frames": 48000,
+      "rate": 16000,
+      "channels": 2,
+      "duration_ms": 3000,
+      "maximum_absolute_pcm": 14231
+    },
+    "ribbon-export/selected.wav": {
+      "sha256": "d5774827cb98723ba7ed1c1127756a862e9aedc6827ff7880aa06bb7e8b9d012",
+      "bytes": 192044,
+      "frames": 48000,
+      "rate": 16000,
+      "channels": 2,
+      "duration_ms": 3000,
+      "maximum_absolute_pcm": 9830
+    },
+    "ribbon-export/soundscape-ledger.json": {
+      "sha256": "fb867f9f1194411753cfd4461e85b02ce51d9f88a1b2ddc916be09260e0ad30c",
+      "bytes": 2431
+    },
+    "ribbon.json": {
+      "sha256": "7eeafdfe1986a5a77f56ce85738f268d27f7744c20fa7ec8226c8862d78f67d7",
+      "bytes": 1825
+    },
+    "ring-result.json": {
+      "sha256": "358e5dd9fe2fb79f1622d9fb89335f10fccba89f664579b1f22d28438386313c",
+      "bytes": 1955
+    },
+    "ring-scene.json": {
+      "sha256": "7fe601b53ae99c1a6de1234a1a6bd96c98797f276dcb8bba8eb92af5b0d10f58",
+      "bytes": 1791
+    },
+    "selected.wav": {
+      "sha256": "441bd9d108c3c95aa4dadce5b5f2bb6f4421b831ac7f6557a9f1e9b3369fe674",
+      "bytes": 192044,
+      "frames": 48000,
+      "rate": 16000,
+      "channels": 2,
+      "duration_ms": 3000,
+      "maximum_absolute_pcm": 9830
+    },
+    "shared-tests.log": {
+      "sha256": "d0d2f72dee8cfd2745458fb036d5ec7abf7cdcd8990b192d54efca7f029270e4",
+      "bytes": 956
+    }
+  },
+  "limits": "Declared finite exact normalized mix and actual PCM file checks, not actual listener or runtime player validation. No installation or model-benefit claim."
+}

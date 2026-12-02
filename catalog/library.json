@@ -2554,6 +2554,29 @@
     },
     {
       "files": {
+        "SKILL.md": "ac5b4436db47f62927b8b406e1d843f4e68598ccc0741d54beff86a369edc228",
+        "agents/openai.yaml": "e9630b73b811d28035a47619ac4d0b9b284e412b16109aeb4c611c8273c12137",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/panning-alone.json": "0a398acff43f6511ae68e359269a550f7f03dd59bafeb2a9256759005a7eebfd",
+        "examples/ribbon-listening.json": "dd5175c7a4f3960ef64b63fa18329b727387a9a0f2f9954268851cd2f16d9014",
+        "references/interactive-cue-continuity.md": "95fd9e584e804e1975e0819b48be97948200710eff22ea70a13eff1c8bec7342",
+        "references/listening-contract.md": "ebe1835445da6d1dd4cecbada5716e040096607ddf764352dfc916ffece7cfb9",
+        "references/receiver-envelope.md": "e262fa817129d52751a512c00f3f26f5730b41448beea18bf6198c3210900d21",
+        "scripts/export_soundscape.py": "1828befc2fa91d712c568f65d196adbac845115d9554a21818978b6c19ca43d1",
+        "scripts/soundscape.py": "7978956cc5394c7e0fadb78d66cd56b3e46a1bffec1bdce3a15087413d264202",
+        "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+        "tests/test_receiver_envelope.py": "44289650a1c375863e8b4c6ca24acf29f06562819fa1e4d1dc8fb00a91f56856",
+        "tests/test_soundscape.py": "581c581a6e9a7e0c881a286d519e4830025d360e5b505480cfffcf2c0314770c"
+      },
+      "last_change_note": "Recover exact backup closure; retain original solver, examples and tests. Add exact affine endpoint reduction over declared normalized receiver mixes, one-common-assignment contrast and actual WAV/branch/fallback checks. No physical acoustics or listener claim.",
+      "name": "soundscape-and-spatial-listening-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/soundscape-and-spatial-listening-design.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
+    },
+    {
+      "files": {
         "SKILL.md": "1e8cbbcfa2aa26e33c38fe829f382db2eb1bcd4118b4ec599682cda31e2fecfa",
         "agents/openai.yaml": "c7c85ec0f9bced3d0f421baab3244a0964b91db516fa5eb4fa3d9061a8bf7a1a",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
