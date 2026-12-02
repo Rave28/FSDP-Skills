@@ -3,7 +3,7 @@
   "stage": "W05D1.2",
   "version": "1.2-local",
   "decision": "KEEP_NEWER",
-  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
   "base_main": "deb771cf84c1f989791fbad6080a656e6e697153",
   "base_tree": "bb2f00d3da485418f0e9a36c53df82617e161d44",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -140,5 +140,24 @@
     "Nine reachable views, 27 view/locale pairs, actual emitted original MusicXML/MIDI and synthetic PCM bytes. Declared disclosure and fixed-order timing model only. Data-only checkpoint envelope is not a live player. No actual browser rendering, perceived agency, soundscape/acoustic perception, audience comprehension, rights certification, installation, protected replay or model uplift.",
     "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
   ],
-  "rollback": "Revert scoped owner admission and dependent receipts/status through reviewed branch/PR; historical bytes and native mounts remain unchanged."
+  "rollback": "Revert scoped owner admission and dependent receipts/status through reviewed branch/PR; historical bytes and native mounts remain unchanged.",
+  "local_state_before_remote_admission": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 64,
+    "pr_head": "8cd4cda316204d15d1e2a971066941b46a03866a",
+    "pr_ci": 46783563443,
+    "pr_ci_conclusion": "success",
+    "merge": "49128c5d6f4dbed94a74c87ade4dcc3bc51cb29c",
+    "reviewed_repository_tree": "228cc8cad509fa5a55696aab4748575906292826",
+    "observed_main_tree": "228cc8cad509fa5a55696aab4748575906292826",
+    "main_ci": 46783754849,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_new_step": "W05D1 branch, original score and media cue regressions",
+    "required_new_step_conclusion": "success",
+    "pr_and_main_step_test_methods_each": 137,
+    "ci_mido_branch": "mido unavailable; eight original stdlib music methods and four independent stdlib export methods passed, rather than the optional original mido export test; full nine original music methods including mido passed locally",
+    "scope": "Three exact selected owner trees admitted; 117 previous owner trees preserved. Fourth remains source-blocked. No native installation, actual listening, runtime player or model uplift."
+  },
+  "admission_scope": "Source reconciliation, exact local owner package and Git tree, observed deterministic tests and successful PR/main CI; no native installation or measured model benefit."
 }
