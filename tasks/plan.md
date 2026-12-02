@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06D2.2 admitted; W06D2 remains open
+
+Optical System Synthesis 1.1-local ENHANCE_EXACT_APERTURE_RAY_SUPPORT: exact selected owner tree `855483d96ac365b3aefa675c0011c9c97ade9dc1`; 13 original plus seven new tests and 160 independent exact synthetic geometry checks, three original CLI outputs byte-identical. PR #79 head `e36eae3d5d86a726881907b15c4e9a07c00442d3`, PR CI 46812167467 successful, merged `f898bd7a62fea17ae3a8bc8b0d5dcabf82200aca`, exact reviewed/main tree `1536b80b4a1af7cfa12ac3a9dc1ec56e28111119`, main push CI 46812989206 successful including optical/astronomical regressions. All 138 prior Skill trees preserved. Receipt-only verification separate. No hardware or native Skill validation or measured model benefit.
+
+138 active reconciled, 53 ordinary pending, 16 special, 48 excluded; no in-progress or blocked rows. W06D2 active owners completed 2/3; 29/48 effective batches closed. Multimodal owner remains REVIEW_PENDING. Protected, excluded work and prior holds retained.
+
+## Next exact run card — W06D2.3 (not started)
+
+`W06D2_03_MULTIMODAL_EVIDENCE_RECONSTRUCTION_CUMULATIVE_RECONCILIATION`
+
+Rebind exact current source, historical resources and live base. Preserve evidence admission, shared calibration, rival correspondences and model-versus-observation semantics; develop and verify an independent discriminating witness or meaningful compatible enhancement. No fabricated actual media inspection. Preserve all prior owners and protected/excluded work.
+
+## Previous checkpoints (retained for provenance)
+
 ## Current checkpoint — W06D2.2 candidate verified; remote admission pending
 
 W06D2.1 receipt PR #78 merged `04e41dbf02fd65c14c4adb3cbdfdac6a3d6a00e1`, final main CI 46811593714 successful, exact tree `79a4b1e96858ab5b0d81fc9ab1a38276b8660ccb`. Optical System Synthesis 1.1-local ENHANCE_EXACT_APERTURE_RAY_SUPPORT: ten-file current reader/mount, nine-file history, exact original archive/vault and backup (only icon differs; retain both source variants). 13 selected files, nine original bytes unchanged, SKILL.md revised and three files added; no removed paths. 13 original + seven new test methods passed, all three original CLI outputs byte-identical; independent exact scalar-propagation/half-plane vertex oracle matches 160 chains. Same ABCD matrix, distinct aperture-admitted output-height support and exact corner witnesses; geometric area is not flux. Exact selected tree `855483d96ac365b3aefa675c0011c9c97ade9dc1` matches local. 137 reconciled, 53 ordinary pending, one in progress, 16 special, 48 excluded; 29/48 effective batches closed. W06D2.3 remains REVIEW_PENDING. No native installation or measured model benefit.

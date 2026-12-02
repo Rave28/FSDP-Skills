@@ -3,7 +3,7 @@
   "stage": "W06D2.2",
   "version": "1.1-local",
   "decision": "ENHANCE_EXACT_APERTURE_RAY_SUPPORT",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "04e41dbf02fd65c14c4adb3cbdfdac6a3d6a00e1",
   "base_tree": "79a4b1e96858ab5b0d81fc9ab1a38276b8660ccb",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -148,10 +148,37 @@
   },
   "validation": "Original 13 tests passed on baseline; all 20 tests passed on selected tree; three old CLI results byte-identical; independent checker passed 160 cases both authoring and repo layout. quick_validate/package_skill and complete ZIP map/CRC verified. Exact current reader reconstructed baseline and selected remote tree match local Git trees.",
   "limits": [
-    "Complete local repository-wide check not executed; remote PR/main CI pending. Local owner and independent oracle checks executed.",
+    "Complete local repository-wide check not executed; exact remote PR/main CI observed successful. Local owner and independent oracle checks executed. Receipt-only verification separate.",
     "Only centered ideal first-order meridional model with exact rational inputs and declared apertures. A passed angle screen does not bound paraxial approximation error.",
     "Geometric phase-space area fraction is not optical throughput, intensity, PSF, flux, statistical significance or actual telescope response. No inferred correlated source distribution or hidden aperture.",
     "No excluded/protected development, native installation or measured model benefit."
   ],
-  "rollback": "Scoped PR revert preserving earlier admitted owners and source capsule."
+  "rollback": "Scoped PR revert preserving earlier admitted owners and source capsule.",
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 79,
+    "pr_head": "e36eae3d5d86a726881907b15c4e9a07c00442d3",
+    "pr_ci": 46812167467,
+    "pr_ci_conclusion": "success",
+    "pr_test_merge": "b211b9c7b873c54d564cfee9e729dc17516dca96",
+    "merge": "f898bd7a62fea17ae3a8bc8b0d5dcabf82200aca",
+    "reviewed_repository_tree": "1536b80b4a1af7cfa12ac3a9dc1ec56e28111119",
+    "observed_main_tree": "1536b80b4a1af7cfa12ac3a9dc1ec56e28111119",
+    "main_ci": 46812989206,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06D2.1 astronomical exposure and model-boundary regressions",
+      "W06D2.2 optical ray-transfer and aperture support regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success",
+      "success"
+    ],
+    "scope": "Exact selected thirteen-file optical owner admitted; all 138 prior Skill trees preserved. PR logs confirmed 20/20 optical tests and 160 independent rational geometry cases. Main CI successful including optical and astronomical steps. No native installation, actual optical validation or measured model benefit."
+  }
 }
