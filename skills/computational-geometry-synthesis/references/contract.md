@@ -1,0 +1,9 @@
+# Exact convex geometry contract
+
+Input JSON mode `intersection`: `a`, `b` are lists of 3..40 rational planar points; each body is **defined as their closed convex hull**, not the polygon in supplied order. `translation`: `body`, `obstacle` use the same convention, `start`, `end` are 2D anchor translations relative to the body's stated coordinates. All points are integers or rational strings. Degenerate input hulls are rejected. Translation parameter t ranges over [0,1] and x(t)=start+t(end-start).
+
+Compute counterclockwise hull by monotone chain. Intersection vertices consist of contained input vertices and crossing edge intersections; coincident edge overlap endpoints are covered by vertex containment. Hull those points to obtain the complete closed convex intersection. Dimension -1 means empty, 0 point, 1 segment, 2 positive area. Shoelace area is exact; a separating projection is checked when empty.
+
+For body B and obstacle O, (B+x) intersects O iff x belongs to O+(-B). A convex hull of all pairwise vertex differences is the complete configuration obstacle. Each oriented half-space gives an affine inequality in t; intersect the inequalities with [0,1]. A nonempty interval reports first-contact intersection and actual first anchor; a missing interval gives a separating constant inequality or incompatible time bounds. Contacts at t=0 or 1 count. This is a certificate for fixed orientation, exact shapes and straight-line translations, not for dynamic motion or finite tolerance bodies. Complexity is bounded by hull construction over at most 1600 difference points, then rational edge/half-space operations.
+
+Reference: S. M. LaValle, *Planning Algorithms*, chapter 4 (https://msl.cs.uiuc.edu/~lavalle/planning/). Background only; the included implementation and checks were authored locally, not imported. The method is classical, not a novelty claim.

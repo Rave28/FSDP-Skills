@@ -1,0 +1,12 @@
+interface:
+  display_name: Computational Geometry Synthesis
+  short_description: Certify continuous geometry, contact and translation paths.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

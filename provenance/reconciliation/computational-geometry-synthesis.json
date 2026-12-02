@@ -1,0 +1,255 @@
+{
+  "base_main": "9b05f2e376eff1a5864300363c10872c44db237a",
+  "base_tree": "e26778e5a1fb810fadbb40cc76e15eedd65d6b78",
+  "decision": "ENHANCE_EXACT_LAUNCH_DELAY_PROJECTION",
+  "functional_delta": "Preserve exact rational hull intersection, separation, and static-obstacle translation; add exact two-body piecewise-linear launch-delay projection with occupied endpoints, closed-contact forbidden intervals, safe endpoint flags and attaining witnesses.",
+  "limits": [
+    "Exact declared model only; no actual physical, safety, accessibility or manufacturing validation.",
+    "No native installation, measured model benefit, or global novelty claim.",
+    "No full local repository checkout; direct git transport DNS unavailable. Remote repository-wide tests must be observed separately."
+  ],
+  "local_evidence": {
+    "added": [
+      "examples/crossing-launch.json",
+      "references/launch-delay-contract.md",
+      "scripts/launch_delay.py",
+      "tests/test_launch_delay.py"
+    ],
+    "all": 23,
+    "baseline": 12,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example": {
+      "forbidden": [
+        [
+          "0",
+          "2"
+        ]
+      ],
+      "phase_projections": [
+        {
+          "endpoint_witnesses": [
+            {
+              "delay": "0",
+              "time": "2"
+            },
+            {
+              "delay": "2",
+              "time": "4"
+            }
+          ],
+          "interval": [
+            "0",
+            "2"
+          ],
+          "phases": [
+            0,
+            1
+          ]
+        }
+      ],
+      "safe": [
+        {
+          "closed": [
+            false,
+            true
+          ],
+          "interval": [
+            "2",
+            "6"
+          ],
+          "witness": "4"
+        }
+      ],
+      "scope": "Closed contact forbidden; fixed convex hulls, piecewise-linear translations, occupied waiting endpoints.",
+      "status": "SAFE_DELAY_SET",
+      "time_window": [
+        "0",
+        "12"
+      ]
+    },
+    "generated_cases": {
+      "new_fixed_delay_cases": 64,
+      "old_rectangle_cases": 120,
+      "old_translation_cases": 80
+    },
+    "green": "PASS",
+    "new": 11,
+    "preserved_cli_replay": {
+      "comparisons": 9,
+      "records": [
+        {
+          "example": "intersection.json",
+          "result": [
+            0,
+            "068663e171926ee393a8c8649b1caefa592bd5258ebadd1f126941e2835ea822",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "mount"
+        },
+        {
+          "example": "separated.json",
+          "result": [
+            0,
+            "9f822f20cfbbfc17b4f89f056f8321e738c7571d535eedd0ac5886ad16ef4d4c",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "mount"
+        },
+        {
+          "example": "sweep.json",
+          "result": [
+            0,
+            "06e8341f773bc445f9eb75a3eeab46f18da5953e3bc30a88299a8d7afe8e96e7",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "mount"
+        },
+        {
+          "example": "intersection.json",
+          "result": [
+            0,
+            "068663e171926ee393a8c8649b1caefa592bd5258ebadd1f126941e2835ea822",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "backup"
+        },
+        {
+          "example": "separated.json",
+          "result": [
+            0,
+            "9f822f20cfbbfc17b4f89f056f8321e738c7571d535eedd0ac5886ad16ef4d4c",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "backup"
+        },
+        {
+          "example": "sweep.json",
+          "result": [
+            0,
+            "06e8341f773bc445f9eb75a3eeab46f18da5953e3bc30a88299a8d7afe8e96e7",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "backup"
+        },
+        {
+          "example": "intersection.json",
+          "result": [
+            0,
+            "068663e171926ee393a8c8649b1caefa592bd5258ebadd1f126941e2835ea822",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "e41a88fd92118257367b08f707f0fa91b80afd6c8d4c2998918b1c9b81aa3024"
+        },
+        {
+          "example": "separated.json",
+          "result": [
+            0,
+            "9f822f20cfbbfc17b4f89f056f8321e738c7571d535eedd0ac5886ad16ef4d4c",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "e41a88fd92118257367b08f707f0fa91b80afd6c8d4c2998918b1c9b81aa3024"
+        },
+        {
+          "example": "sweep.json",
+          "result": [
+            0,
+            "06e8341f773bc445f9eb75a3eeab46f18da5953e3bc30a88299a8d7afe8e96e7",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "e41a88fd92118257367b08f707f0fa91b80afd6c8d4c2998918b1c9b81aa3024"
+        }
+      ]
+    },
+    "preserved_files": 9,
+    "red": "MODULE_NOT_FOUND_BEFORE_IMPLEMENTATION",
+    "tests_log_sha256": "a3d0286d77841cac51a93ea595f8cbec8ede389caf623cef1d14b8a716dc8c37"
+  },
+  "name": "computational-geometry-synthesis",
+  "operation_dispositions": {
+    "launch_delay_projection": "ADDED_DISTINCT_OPTIONAL_OPERATION",
+    "original_continuous_translation": "PRESERVED_BYTE_IDENTICAL",
+    "original_intersection_dimension_area_separation": "PRESERVED_BYTE_IDENTICAL"
+  },
+  "package_bytes": 14894,
+  "package_sha256": "0927e65848157ce85f45a55dd174a314a90f7bf51902f5d36f1bcaa27a47a641",
+  "rollback": {
+    "base_main": "9b05f2e376eff1a5864300363c10872c44db237a",
+    "base_tree": "e26778e5a1fb810fadbb40cc76e15eedd65d6b78",
+    "method": "Revert only scoped admission and dependent receipt after review; preserve prior owners and records.",
+    "owner_was_absent": true
+  },
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "56901c7ef2e3e3fa8a1d4804a4e464d0d738020828816770480e0fb1c67ebe55",
+    "agents/openai.yaml": "ef580d1705e02581b45a7a0a3ebfde46d9150717f77955a915d7dd35e9fee1ac",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/crossing-launch.json": "e5dd1de18e22ae0df8bf388b1695866429cb0852fb4edce6427dac6ba97ebfe5",
+    "examples/intersection.json": "b2aaf2233c8ad6ecbcebd872bcd846c911fcd8e17a9738a712135d093f863f18",
+    "examples/separated.json": "e08ade9d1f0b07a7878aea5fe9e5c8b2923ba3d2d53cee0cccb700a8e1e12f21",
+    "examples/sweep.json": "bac1443807f3e3b3ed9687612b50078404d45a3a45ce98231a3d47d62eabf953",
+    "references/contract.md": "b3d3481675ca652d24c42f4bdd5df14906938ff03751e4e8de2a2976ebb90e9a",
+    "references/launch-delay-contract.md": "671fe9bee262bf53273330ba3e729af59564608cd4fb96185a7ae27e54656b8b",
+    "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+    "scripts/geometry.py": "546967ffba59a92eaa6abf2d0cd474b65656da9a411109130b06303d5c5a4999",
+    "scripts/launch_delay.py": "d355313a4007798307fc6b1778460abdc71e8a352b151209b8a569a601f4669c",
+    "tests/test_geometry.py": "0667f2d71cd62176ec5afc0c14103a050bc7505cbf4932f619cae6a752fd6f78",
+    "tests/test_launch_delay.py": "b6ffed9e12245f5e43d271ee6c9ae99a3af3bc0f604d6f914dcfb8d3f6548900"
+  },
+  "selected_git_blobs": {
+    "SKILL.md": "eb77e88004a4d4b7f3c9b5ba5904e8d903f667f8",
+    "agents/openai.yaml": "4fbec2a3d8524f4d6dbd1265c986869c6b401d35",
+    "assets/icon.svg": "c782ded19ff8d6a930f75d1c6433f509da0df66a",
+    "examples/crossing-launch.json": "129c48197a57e9b189083cd9cf8890d050eecfd2",
+    "examples/intersection.json": "0b4e3d9f55775db1c9f902d3aa3427fa92996dd7",
+    "examples/separated.json": "a296a5e76cf68c59a00e6bdd033cf5901f271c8c",
+    "examples/sweep.json": "fc78a7e5d2d6cf91c7e7977420f00c79e306a45a",
+    "references/contract.md": "b589a6a0f756448aa08e811614be00f0c670e477",
+    "references/launch-delay-contract.md": "5bdeca01ca9277ea1f76829b66e30a1342d3a1a9",
+    "scripts/exact.py": "66da4b660b70920d020c0cbdceedd4c3b879e958",
+    "scripts/geometry.py": "cf935a197da4f8afa8bb6d3b29a3fd8cf5cfdad6",
+    "scripts/launch_delay.py": "3907ffbf2b92225d2ccbd2b09e9bdc6d776a4748",
+    "tests/test_geometry.py": "bb5ffa99b482259dc70fb46ba74dfc5012535594",
+    "tests/test_launch_delay.py": "0f9227e5501c67ba97f5cca302d11592bf8c6b92"
+  },
+  "selected_git_tree": "ca6617c5f1b4c1fc28fe47539f1b1384b34b3f02",
+  "source_binding": {
+    "backup_entry_pin": "72927fb32838d1f71453fee094b781d3a215b7b4dd2891528288973e9733ed40",
+    "handoff": "FSDP-RM1-W06F2.03-20261202-RETURN-V1",
+    "handoff_sha256": "907293820b7a8398cf24552a4ff26b10b524ffc0f5e4461f6e55cd209ae46271",
+    "historical_package_crc_and_member_identity": "VERIFIED",
+    "historical_tree_ids": [
+      "e41a88fd92118257367b08f707f0fa91b80afd6c8d4c2998918b1c9b81aa3024"
+    ],
+    "mount_backup_delta": {
+      "added": [],
+      "changed": [],
+      "removed": []
+    },
+    "mount_entry_pin": "72927fb32838d1f71453fee094b781d3a215b7b4dd2891528288973e9733ed40",
+    "mount_git_tree": "90d70da3bd3eaab61e1275ab8a4bf9a106d8b82f",
+    "original_packages_verified": [
+      "099ff83a8783204d33f75a803ecae6cb682e12748086c9d91e3780f04b42552d"
+    ],
+    "owner_source_binding_sha256": "5154cce5497595cae4ab3d2b62ab268adf343b869a00b2518170f176f2aa0d63",
+    "seed_entry_pin": "72927fb32838d1f71453fee094b781d3a215b7b4dd2891528288973e9733ed40",
+    "seed_status": "MATCHING_ENTRY_BYTES",
+    "selected_baseline": "backup",
+    "selected_baseline_git_tree": "90d70da3bd3eaab61e1275ab8a4bf9a106d8b82f",
+    "ui_disposition": "Preserve backup UI; mount/historical variants retained in incoming handoff.",
+    "whole_parent_archive_rehash": "NOT_PERFORMED"
+  },
+  "stage": "W06F2.4",
+  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "validation": {
+    "dependencies": "Python standard library only",
+    "local_owner_suite": "PASS",
+    "package_validator": "PASS",
+    "remote_owner_tree": "MATCH_14_BLOBS",
+    "repository_wide": "PENDING_PR_CI",
+    "required_ci_step": "W06F2.4 exact launch delay and preserved geometry regressions",
+    "zip_integrity": "PASS"
+  },
+  "version": "1.1-local"
+}
