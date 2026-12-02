@@ -1,0 +1,153 @@
+{
+  "name": "model-composition-and-co-simulation",
+  "stage": "W06E2.3",
+  "version": "1.2-local",
+  "decision": "ENHANCE_EXACT_DISCRETE_NETWORK_MAP_EXPORT",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "05671c00acf043021fee654f3ef487b5189fb405",
+  "base_tree": "5aba32f4b3da4fc1947db3c07149210610b6fd7a",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "batch": "W06E1",
+    "pr": 84,
+    "pr_head": "d6c91aac74e7b5c628713ff13c2bd5d549df543c",
+    "pr_ci": 46816316819,
+    "pr_ci_conclusion": "success",
+    "merge": "05671c00acf043021fee654f3ef487b5189fb405",
+    "tree": "5aba32f4b3da4fc1947db3c07149210610b6fd7a",
+    "main_ci": 46816463284,
+    "main_ci_conclusion": "success",
+    "successful_steps": 69
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "ac94845859dd9b0b500d5a53a902ca634c0fa2af685b7f3c34116591f3e0069c",
+    "backup_complete_owner_map_matches_mount": true,
+    "mounted_git_tree": "4395e04608976ccc38c5db6ccc0faec1a8c5c358",
+    "current_reader_reconstructed_full_mount_tree_matches": true,
+    "seed_entry_sha256": "ac94845859dd9b0b500d5a53a902ca634c0fa2af685b7f3c34116591f3e0069c",
+    "seed_status": "MATCHING_CURRENT_ENTRY_PIN",
+    "seed_container_verified": false,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [
+      {
+        "tree_sha256": "30c44935e2fc086636b42efdd7319ec080234c1b4664978c9603990f00a4fba7",
+        "file_count": 17,
+        "exact_original_archives": [
+          {
+            "sha256": "f3bd77ce4e824bac421700870e4368631968698ad4dcd22a4d0e7c725cb7cbf3",
+            "object": "objects/f3/f3bd77ce4e824bac421700870e4368631968698ad4dcd22a4d0e7c725cb7cbf3.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      },
+      {
+        "tree_sha256": "3476117256f422cadc90829fe0b03e7ca4d03dc6c845272bba4402b28556af9c",
+        "file_count": 13,
+        "exact_original_archives": [
+          {
+            "sha256": "af211be0001b181b557987f80d87b228ee55dc3d86f403ccfc84b48c640f5fa9",
+            "object": "objects/af/af211be0001b181b557987f80d87b228ee55dc3d86f403ccfc84b48c640f5fa9.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      },
+      {
+        "tree_sha256": "d74112735841663b34ca741d2adaa1586ea5e376e6216026d9f3bcb6cb71345f",
+        "file_count": 13,
+        "exact_original_archives": [
+          {
+            "sha256": "d0fe34b4d92ba159ec4ccf0acc6ece6bde822082c1258367ff76efdef843d4d0",
+            "object": "objects/d0/d0fe34b4d92ba159ec4ccf0acc6ece6bde822082c1258367ff76efdef843d4d0.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      }
+    ],
+    "source_binding_local_sha256": "b44ffb849d525ce8381c60fc45b635b359107fff1943203c62e9101bb1ae0306",
+    "selected_manifest_local_sha256": "4c65ac432443b90fda899c8568212308b988752449bbce1128625d8f63db4803",
+    "exact_local_transfer_blob": "c1359f2932e0c8eb9f5e485cec43590141af887c",
+    "repository_collision": "ABSENT_FROM_CURRENT_CATALOG_AND_SKILLS",
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "408c19f8d7a74de4130214cb0dca495bc7e77c83d13db68e6ffc3e91e93f59b1",
+    "agents/openai.yaml": "d242ee1e6d925c3d978ab0d866fc87e198b26d8b5e07dda747b45b6d2753e85a",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/chain.json": "28d2abd4dfe65cfd489a39224a20ec6a94981ac92b9e859fbccca32b0182cecd",
+    "examples/coupled-production.json": "a54428901660a807185e74c14b16657e3eb30f554de8e39ce912c066702dca76",
+    "examples/feedback.json": "bc76051bc9dfc1cab0c927b74b6b3781f4e175e08fc90974aeafd4f74a404dd9",
+    "examples/reconcile.json": "4b4d28619550eb277f875e0e76df736f155bcc3f36b758e12db6d7d3ce13078a",
+    "examples/star.json": "62dae9dd492255ee1de75ad076c981909af4d3ccfd47aacc91136418d78896d7",
+    "references/exchange-laws.md": "cd815b0d70fee274124698e724641a232ee46140351c620f5576fb0fda302690",
+    "references/feedback-and-artifacts.md": "4e896b69fbdc838af68d7a874d86623eee05adf75b43508e28dcac50aab44305",
+    "references/industrial-ports-contract.md": "1681a1a33f08db1ab75d1990563606a7c933abfa01907552060368fe7ebd555d",
+    "references/interface-contract.md": "78bcc4294e6ce36c1a9106c5dc19b8b258eeebe3c3df24072ddaf2d71b7fc267",
+    "references/network-map.md": "dcbe833e132e81a98fda1a7708dd682416eae9ed3397ce22ecf8ad9093564e2c",
+    "references/sources.md": "5f5360efac78bc81b9fc20c55a082f0036c974e0e52c5809bbda313e85eae4be",
+    "references/tool-contract.md": "452e4b574e8d33f6265b23f12e2a58cb40d188019a600dbd7f32e93899c32171",
+    "scripts/compose.py": "e81148ac02474fc1ead63d9139407361b3733bed6c26771b1ffc4ce9f39a59e0",
+    "scripts/industrial_ports.py": "0045fd3f7a0902315e8169d0cdaf2f45291ac2257b7a99974d331b65b41a2f0d",
+    "scripts/network_map.py": "1b4bb87ad1e11ac74292bf7ea1198ac7115f32afdeb3097e1aa1356315276233",
+    "tests/test_industrial_ports.py": "8258e1f1c19e1c06d09d6ab8f65e88a057cd44a654742d436660d66f3948a6a8",
+    "tests/test_network_map.py": "caf3dbb57a4c96d93d28cf82345dadd7f4d88e7495b61ba24301429d98386c7d"
+  },
+  "selected_git_tree": "1136a15d6c550041ce7e6f866e6628927796e0b9",
+  "package_sha256": "425b3318ec57b4837ecdd51ad771175ee0cf848248c77e0ecc8355a6a7b337b6",
+  "package_bytes": 32865,
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths_relative_to_mount": [
+    "references/network-map.md",
+    "scripts/network_map.py",
+    "tests/test_network_map.py"
+  ],
+  "unchanged_mount_files": 16,
+  "removed_paths": [],
+  "functional_delta": "Export exact fixed explicit, implicit and ordered edge-split stock maps; distinguish conservation and positivity and reject state-dependent parallel limiter as linear. Preserve industrial shared port and coupling operations. Six new methods including 16 independent rational pair map cases.",
+  "local_evidence": {
+    "original_test_methods": 10,
+    "selected_test_methods": 16,
+    "new_test_methods": 6,
+    "original_cli_examples": 5,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "additional_operation_red_tests": 6,
+    "additional_operation_absence_not_existing_defect": true,
+    "composition": {
+      "path": "tests/w06e2/check_w06e2_composition.py",
+      "blob": "2b5d7723f784b0325a8ac9f89049926079d5f3e2",
+      "sha256": "9b12e7afc657be84ff63b7d25045d737a73770fa6f0fa9a1e588af103f846376",
+      "local_result_sha256": "636be2fcbbb7d59e9441b39d26d3127a89806b5aa3441e38e74d5efd4d5beec7",
+      "status": "LOCAL_EXACT_SYNTHETIC_PASS",
+      "original_closure_dimension": 2,
+      "changed_closure_dimension": 3,
+      "shared_calibration": true,
+      "prospective_aggregate": [
+        "1",
+        "2/3"
+      ],
+      "sharp_aggregate_range": [
+        0,
+        1
+      ],
+      "rank_deficient_boundary_unique": true,
+      "fast_exchange_ratio": 1,
+      "strict_first_step_difference_error_lower": "1/8",
+      "uniform_sampled_error_bound": "min(1,h/epsilon)*abs(initial difference)",
+      "limits": "Exact finite linear stock maps, noiseless calibration, external fixed modes and two unit-capacity stocks with constant conductance. Analytic error bound separate from finite checks; not physical validation."
+    }
+  },
+  "validation": "Applicable original and selected local tests passed; all original CLI results byte-identical. Package validator, complete ZIP member digest and CRC checks succeeded. Exact selected remote tree matches locally tested tree. PR/main admission CI pending.",
+  "limits": [
+    "Full local repository clone unavailable (DNS); exact remote PR and main CI pending. Separate owner tests and composition executed locally.",
+    "Declared exact finite linear and noiseless calibration models; asymptotic rate and fast exchange have their explicit analytic scopes. No actual physical law or field validation, native installation or measured cognitive improvement.",
+    "Whole original seed container unverified; entrypoint pins matched through current or historical source. No protected or excluded work."
+  ],
+  "rollback": "Scoped PR revert; retain independently admitted prior Skill trees and exact source evidence."
+}

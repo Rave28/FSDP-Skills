@@ -1,0 +1,126 @@
+{
+  "batch": "W06E2",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "batch_closed": false,
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "baseline_members": 4,
+  "active_members": 4,
+  "excluded_members": 0,
+  "active_completed": 0,
+  "base_before_admission": "05671c00acf043021fee654f3ef487b5189fb405",
+  "predecessor_receipt": {
+    "batch": "W06E1",
+    "pr": 84,
+    "pr_head": "d6c91aac74e7b5c628713ff13c2bd5d549df543c",
+    "pr_ci": 46816316819,
+    "pr_ci_conclusion": "success",
+    "merge": "05671c00acf043021fee654f3ef487b5189fb405",
+    "tree": "5aba32f4b3da4fc1947db3c07149210610b6fd7a",
+    "main_ci": 46816463284,
+    "main_ci_conclusion": "success",
+    "successful_steps": 69
+  },
+  "owners": [
+    {
+      "name": "multiscale-model-reduction",
+      "version": "1.2-local",
+      "decision": "ENHANCE_MINIMAL_COMMON_LINEAR_TARGET_CLOSURE",
+      "tree": "6d009f10dc22cebeafee55bf5c819a88f126af15",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "receipt": "provenance/reconciliation/multiscale-model-reduction.json"
+    },
+    {
+      "name": "structure-preserving-scientific-learning",
+      "version": "1.1-local",
+      "decision": "ENHANCE_SHARP_EXACT_FIT_TARGET_RANGE",
+      "tree": "3e6ee056f840b6f59daf36cdd8817989a56b7278",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "receipt": "provenance/reconciliation/structure-preserving-scientific-learning.json"
+    },
+    {
+      "name": "model-composition-and-co-simulation",
+      "version": "1.2-local",
+      "decision": "ENHANCE_EXACT_DISCRETE_NETWORK_MAP_EXPORT",
+      "tree": "1136a15d6c550041ce7e6f866e6628927796e0b9",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "receipt": "provenance/reconciliation/model-composition-and-co-simulation.json"
+    },
+    {
+      "name": "asymptotic-perturbation-analysis",
+      "version": "1.3-local",
+      "decision": "RESTORE_EMPIRICAL_LAW_RATE_AND_ENHANCE_FAST_EXCHANGE_LIMIT",
+      "tree": "1594c14e6c25ba458290678fb4b258fba463f2d9",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "receipt": "provenance/reconciliation/asymptotic-perturbation-analysis.json"
+    }
+  ],
+  "source_evidence": {
+    "current_mount_files": 58,
+    "historical_maps": 11,
+    "historical_file_occurrences": 135,
+    "exact_original_owner_archives": 15,
+    "matching_current_seed_entry_pins": 3,
+    "matching_recovered_historical_seed_entry_pins": 1,
+    "complete_seed_container_verified": false,
+    "backup_difference_paths": [],
+    "selected_files": 70,
+    "unchanged_mount_files": 54,
+    "revised_mount_files": 4,
+    "added_or_recovered_files": 12,
+    "removed_paths": 0,
+    "validated_packages": 4
+  },
+  "local_evidence": {
+    "original_test_methods": 51,
+    "new_test_methods": 21,
+    "distinct_local_test_methods": 72,
+    "original_cli_outputs_byte_identical": 18,
+    "independent_word_span_cases": 40,
+    "independent_two_state_interval_cases": 96,
+    "independent_two_stock_coupling_cases": 16,
+    "restored_uniform_order_count_cases": 6,
+    "composition": {
+      "path": "tests/w06e2/check_w06e2_composition.py",
+      "blob": "2b5d7723f784b0325a8ac9f89049926079d5f3e2",
+      "sha256": "9b12e7afc657be84ff63b7d25045d737a73770fa6f0fa9a1e588af103f846376",
+      "local_result_sha256": "636be2fcbbb7d59e9441b39d26d3127a89806b5aa3441e38e74d5efd4d5beec7",
+      "status": "LOCAL_EXACT_SYNTHETIC_PASS",
+      "original_closure_dimension": 2,
+      "changed_closure_dimension": 3,
+      "shared_calibration": true,
+      "prospective_aggregate": [
+        "1",
+        "2/3"
+      ],
+      "sharp_aggregate_range": [
+        0,
+        1
+      ],
+      "rank_deficient_boundary_unique": true,
+      "fast_exchange_ratio": 1,
+      "strict_first_step_difference_error_lower": "1/8",
+      "uniform_sampled_error_bound": "min(1,h/epsilon)*abs(initial difference)",
+      "limits": "Exact finite linear stock maps, noiseless calibration, external fixed modes and two unit-capacity stocks with constant conductance. Analytic error bound separate from finite checks; not physical validation."
+    }
+  },
+  "workfront_after_current_slice": {
+    "active_reconciled": 143,
+    "ordinary_pending": 44,
+    "in_progress": 4,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  },
+  "effective_scope": {
+    "original_names": 255,
+    "original_batches": 57,
+    "active_names": 207,
+    "active_batches": 48,
+    "active_batches_closed": 31
+  },
+  "next": "W06E2_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_BATCH_ADMISSION",
+  "limits": [
+    "Distinct owner operations, shared synthetic exact coupling case; no field validation, native installation or measured uplift. No W06I development or protected/excluded work.",
+    "All original test methods and example outputs preserved. Full local repository suite unavailable; exact PR/main CI and receipt required."
+  ]
+}

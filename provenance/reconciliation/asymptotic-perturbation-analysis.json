@@ -1,0 +1,204 @@
+{
+  "name": "asymptotic-perturbation-analysis",
+  "stage": "W06E2.4",
+  "version": "1.3-local",
+  "decision": "RESTORE_EMPIRICAL_LAW_RATE_AND_ENHANCE_FAST_EXCHANGE_LIMIT",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "05671c00acf043021fee654f3ef487b5189fb405",
+  "base_tree": "5aba32f4b3da4fc1947db3c07149210610b6fd7a",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "batch": "W06E1",
+    "pr": 84,
+    "pr_head": "d6c91aac74e7b5c628713ff13c2bd5d549df543c",
+    "pr_ci": 46816316819,
+    "pr_ci_conclusion": "success",
+    "merge": "05671c00acf043021fee654f3ef487b5189fb405",
+    "tree": "5aba32f4b3da4fc1947db3c07149210610b6fd7a",
+    "main_ci": 46816463284,
+    "main_ci_conclusion": "success",
+    "successful_steps": 69
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "e1a635709bff17122688c701f3e41cdad6b1282a1d351af36d5caee97b38421d",
+    "backup_complete_owner_map_matches_mount": true,
+    "mounted_git_tree": "94a7bb88c084b9c8b4667788f3c1f8843b158706",
+    "current_reader_reconstructed_full_mount_tree_matches": true,
+    "seed_entry_sha256": "5b5cdc46d8d2df9c822fd5659583cfca087ad3f4fc294ecd910f1303120cb684",
+    "seed_status": "MATCHING_RECOVERED_HISTORICAL_ENTRY_PIN",
+    "seed_container_verified": false,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [
+      {
+        "tree_sha256": "8e1632bf8f2e63eb6a8bb3b5a410f58c1a5ccff9fd0090fea914f91542106300",
+        "file_count": 10,
+        "exact_original_archives": [
+          {
+            "sha256": "d4404e2fc9f1afa384e80d5d40c83116a84e4626cacd465085df3525c49b5a1d",
+            "object": "objects/d4/d4404e2fc9f1afa384e80d5d40c83116a84e4626cacd465085df3525c49b5a1d.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      },
+      {
+        "tree_sha256": "a787b4ffc721959629f5d15182d59192b23e92295cd126ea423844372791b9a1",
+        "file_count": 14,
+        "exact_original_archives": [
+          {
+            "sha256": "92b28671ceea9afa86c13980ae70dc73323bc21f570b9be166a22b4d9f322f2e",
+            "object": "objects/92/92b28671ceea9afa86c13980ae70dc73323bc21f570b9be166a22b4d9f322f2e.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      },
+      {
+        "tree_sha256": "b7c5e3c34385712fd7d5d892912b7e246766d9e0798369791e8c84cb1fa0841b",
+        "file_count": 9,
+        "exact_original_archives": [
+          {
+            "sha256": "9be33abd4d6e97d16ca94cfb22bf012977ccd9b40f0374febd6241547e56737c",
+            "object": "objects/9b/9be33abd4d6e97d16ca94cfb22bf012977ccd9b40f0374febd6241547e56737c.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          },
+          {
+            "sha256": "b4c13d46de37903ee5e9f4e604e8fd3a5c42a01a788fc934874d3590290603f3",
+            "object": "objects/b4/b4c13d46de37903ee5e9f4e604e8fd3a5c42a01a788fc934874d3590290603f3.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      },
+      {
+        "tree_sha256": "ba6b775d0e56cd0034f0f03a393b9f1c369c1b0e2d90a42bde7fc16601de152c",
+        "file_count": 13,
+        "exact_original_archives": [
+          {
+            "sha256": "e39e6e4a45bd25cce1141dfcec3b5cd1391dd863ff6233cbe8c69277275879fb",
+            "object": "objects/e3/e39e6e4a45bd25cce1141dfcec3b5cd1391dd863ff6233cbe8c69277275879fb.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          },
+          {
+            "sha256": "1941501dc86d9de67126fd3a3f28de6171018e0ddd212106c67e0e8b0fc55b70",
+            "object": "objects/19/1941501dc86d9de67126fd3a3f28de6171018e0ddd212106c67e0e8b0fc55b70.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          },
+          {
+            "sha256": "b6e1dac542a683fb7412b5f0bf0c3fa4f99251dd5740bd847d25efe8da2d1c10",
+            "object": "objects/b6/b6e1dac542a683fb7412b5f0bf0c3fa4f99251dd5740bd847d25efe8da2d1c10.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          },
+          {
+            "sha256": "3158aaad12a6a18e58228a437257525fe08db45489ebe58993fe4be0baa2c7c5",
+            "object": "objects/31/3158aaad12a6a18e58228a437257525fe08db45489ebe58993fe4be0baa2c7c5.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      },
+      {
+        "tree_sha256": "c63c51a5a8a9a6a6efec1caefd5cb7ec138e47ffacfc3ca5cd6df8519beebbf0",
+        "file_count": 8,
+        "exact_original_archives": [
+          {
+            "sha256": "9734f8e5cb54a8b27f33fa15c375f4337fe2033b22399bed8664a53c659a74a3",
+            "object": "objects/97/9734f8e5cb54a8b27f33fa15c375f4337fe2033b22399bed8664a53c659a74a3.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      }
+    ],
+    "source_binding_local_sha256": "b44ffb849d525ce8381c60fc45b635b359107fff1943203c62e9101bb1ae0306",
+    "selected_manifest_local_sha256": "4c65ac432443b90fda899c8568212308b988752449bbce1128625d8f63db4803",
+    "exact_local_transfer_blob": "889013a6292f9ad2584fb75a10c0ca807e57f810",
+    "repository_collision": "ABSENT_FROM_CURRENT_CATALOG_AND_SKILLS",
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "dc602d74a7864730e79eb7b1f56a54b2b68c286ca50d1e322d753d01e94cd7eb",
+    "agents/openai.yaml": "547aee2704a75e450570bb421bc8ee0fc4a503c6e5e8b42eddc9d61684d649f3",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/balance.json": "3882bd7d461c86dcf754ea0b136837f6c698dad6bfcfda4e9a6fb77c7ae28a2a",
+    "examples/boundary.json": "7fbae86fb0a33f896a8fd95521c75b52e0ecb0b3758ed1318f78d266a38c9a34",
+    "examples/branch.json": "595a047e4f934ee1de16aa6dafe6e3e9b7c8b76a8e4a23a86d572bce58b60719",
+    "examples/tilted-tail.json": "708bbf64baf43c5dea91e5f9e0505f9c4c52449540edb67f46b1405b458dac19",
+    "references/constrained-empirical-law-rate.md": "adb45b2c20bdd2453a2439c6e9c787a2923a8795fbdcdc0c9ff42c0a3c8008f8",
+    "references/fast-exchange-limit.md": "c72c075b976441ebce8a27f899f72ec38070e9627c7727e36dd1bd0a09f357ad",
+    "references/grouped-large-deviations.md": "a733a8743f1559a7ec2f640f3863f6f94fefc20ef5f377aa0751f21815e3125e",
+    "references/perturbation-contracts.md": "2a158181a9d5d4e6a703f8aec32e87fc143cd3b3f88da7bab7a126d021fb48b8",
+    "scripts/perturbation.py": "9776f2f3755bacb3c57ca7752dbcbdc4678883e06461e0087b4d99fb416969e9",
+    "scripts/tilted_tail.py": "088239cc69938c1189aa897e86b1f894224fd19128b59f81991aa777fe80ebcd",
+    "tests/test_fast_exchange_reference.py": "037542602fda0aaad52173190d1d45e9d052b81851fe4fef8058cea2ff271490",
+    "tests/test_perturbation.py": "1a8d288e70a7d28fd58679a63d6e38e5c212e3ecce97437609e3b858b66ed405",
+    "tests/test_tilted_tail.py": "0235416b47fa9a623f40c7011aaa789a39c5da1f293e7cdda9cd8811736c69b9"
+  },
+  "selected_git_tree": "1594c14e6c25ba458290678fb4b258fba463f2d9",
+  "package_sha256": "d2c3dd86b39e7efde3a499935e60cf78b745805f85f20c4b5f5679b54616ee91",
+  "package_bytes": 24106,
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths_relative_to_mount": [
+    "references/constrained-empirical-law-rate.md",
+    "references/fast-exchange-limit.md",
+    "tests/test_fast_exchange_reference.py"
+  ],
+  "unchanged_mount_files": 12,
+  "removed_paths": [],
+  "functional_delta": "Restore missing constrained empirical-law rate operation from exact cumulative v1.2 history matching seed entry. Keep grouped tilt; add uniform sampled fast-exchange bound and fixed-ratio obstruction. Four new methods including exact restored digest, six finite parking counts and rational inequality support.",
+  "local_evidence": {
+    "original_test_methods": 18,
+    "selected_test_methods": 22,
+    "new_test_methods": 4,
+    "original_cli_examples": 4,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "additional_operation_red_tests": null,
+    "additional_operation_absence_not_existing_defect": false,
+    "composition": {
+      "path": "tests/w06e2/check_w06e2_composition.py",
+      "blob": "2b5d7723f784b0325a8ac9f89049926079d5f3e2",
+      "sha256": "9b12e7afc657be84ff63b7d25045d737a73770fa6f0fa9a1e588af103f846376",
+      "local_result_sha256": "636be2fcbbb7d59e9441b39d26d3127a89806b5aa3441e38e74d5efd4d5beec7",
+      "status": "LOCAL_EXACT_SYNTHETIC_PASS",
+      "original_closure_dimension": 2,
+      "changed_closure_dimension": 3,
+      "shared_calibration": true,
+      "prospective_aggregate": [
+        "1",
+        "2/3"
+      ],
+      "sharp_aggregate_range": [
+        0,
+        1
+      ],
+      "rank_deficient_boundary_unique": true,
+      "fast_exchange_ratio": 1,
+      "strict_first_step_difference_error_lower": "1/8",
+      "uniform_sampled_error_bound": "min(1,h/epsilon)*abs(initial difference)",
+      "limits": "Exact finite linear stock maps, noiseless calibration, external fixed modes and two unit-capacity stocks with constant conductance. Analytic error bound separate from finite checks; not physical validation."
+    }
+  },
+  "validation": "Applicable original and selected local tests passed; all original CLI results byte-identical. Package validator, complete ZIP member digest and CRC checks succeeded. Exact selected remote tree matches locally tested tree. PR/main admission CI pending.",
+  "limits": [
+    "Full local repository clone unavailable (DNS); exact remote PR and main CI pending. Separate owner tests and composition executed locally.",
+    "Declared exact finite linear and noiseless calibration models; asymptotic rate and fast exchange have their explicit analytic scopes. No actual physical law or field validation, native installation or measured cognitive improvement.",
+    "Whole original seed container unverified; entrypoint pins matched through current or historical source. No protected or excluded work."
+  ],
+  "rollback": "Scoped PR revert; retain independently admitted prior Skill trees and exact source evidence.",
+  "recovered_resource": {
+    "path": "references/constrained-empirical-law-rate.md",
+    "sha256": "adb45b2c20bdd2453a2439c6e9c787a2923a8795fbdcdc0c9ff42c0a3c8008f8",
+    "historical_tree": "a787b4ffc721959629f5d15182d59192b23e92295cd126ea423844372791b9a1",
+    "source_archive": "92b28671ceea9afa86c13980ae70dc73323bc21f570b9be166a22b4d9f322f2e",
+    "selection": "Restore exact original reference and historical entrypoint operation; new bounded fast-exchange reference added. No frozen experiment execution."
+  }
+}

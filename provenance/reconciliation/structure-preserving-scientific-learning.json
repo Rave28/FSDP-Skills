@@ -1,0 +1,122 @@
+{
+  "name": "structure-preserving-scientific-learning",
+  "stage": "W06E2.2",
+  "version": "1.1-local",
+  "decision": "ENHANCE_SHARP_EXACT_FIT_TARGET_RANGE",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "05671c00acf043021fee654f3ef487b5189fb405",
+  "base_tree": "5aba32f4b3da4fc1947db3c07149210610b6fd7a",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "batch": "W06E1",
+    "pr": 84,
+    "pr_head": "d6c91aac74e7b5c628713ff13c2bd5d549df543c",
+    "pr_ci": 46816316819,
+    "pr_ci_conclusion": "success",
+    "merge": "05671c00acf043021fee654f3ef487b5189fb405",
+    "tree": "5aba32f4b3da4fc1947db3c07149210610b6fd7a",
+    "main_ci": 46816463284,
+    "main_ci_conclusion": "success",
+    "successful_steps": 69
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "6d608bebdf910a13388991f6c8d4d2999f65c441d72f0717cea06188b453c9f2",
+    "backup_complete_owner_map_matches_mount": true,
+    "mounted_git_tree": "ad4bc262243edd1d545bffe47e2f92f9ddf610df",
+    "current_reader_reconstructed_full_mount_tree_matches": true,
+    "seed_entry_sha256": "6d608bebdf910a13388991f6c8d4d2999f65c441d72f0717cea06188b453c9f2",
+    "seed_status": "MATCHING_CURRENT_ENTRY_PIN",
+    "seed_container_verified": false,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [
+      {
+        "tree_sha256": "a4908d3e35ef09cd7c15eed7dd2e4d74a9f425457efd9134c96b3c040301314f",
+        "file_count": 9,
+        "exact_original_archives": [
+          {
+            "sha256": "7f3f81e6b85057bd7f2f24346b529bd5fc53f72adea5051fc8fa2e576c19df4e",
+            "object": "objects/7f/7f3f81e6b85057bd7f2f24346b529bd5fc53f72adea5051fc8fa2e576c19df4e.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      }
+    ],
+    "source_binding_local_sha256": "b44ffb849d525ce8381c60fc45b635b359107fff1943203c62e9101bb1ae0306",
+    "selected_manifest_local_sha256": "4c65ac432443b90fda899c8568212308b988752449bbce1128625d8f63db4803",
+    "exact_local_transfer_blob": "7a62a0168a63d8971f2248ca24010c0474bb9d53",
+    "repository_collision": "ABSENT_FROM_CURRENT_CATALOG_AND_SKILLS",
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "7b6badef53cb5111621beeb459705323218c1cbc3223e21022c12b42977ae1b3",
+    "agents/openai.yaml": "0c5bac2f41b311e5a7acd12d1dae0b1894ef473dbf6cd2a5c0558cf25af58df8",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/noisy-fit.json": "7f0b302830ac0d34acc6f2b96aff96f99053b1c288c1d1d153172be6fb687da3",
+    "examples/rank-deficient.json": "861219320dabb2238ad8a057eef365a63257e817e882ade223307fc38878e746",
+    "examples/rollout.json": "253c0b0f6dbfc5e1acf080733c42abca4b9ed9f36391e4bdbaf2bdaabf1358d5",
+    "references/exact-fit-range.md": "3682bcc25ad39838350289633d988dd56bd218b79726f40ae8d0adff7a90004e",
+    "references/learning-contract.md": "cc9a54cc289b0e77bc43985a3cc86bed27bbc82acc2b2f3a84fcb561b9ec403d",
+    "scripts/conservative_fit.py": "d30818f64479dea7a481241d58eeed60fa4a5c6f0dccab723256d58df736d352",
+    "scripts/exact_fit_range.py": "9b541d137f1d8ae7db1d6f559792b944f766b4bdbcf82dbbb7c0f5167873c880",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "tests/test_conservative_fit.py": "3b6435196196f273c17d0b63625007bbbc352a276bdc85d0484c0b1039972676",
+    "tests/test_exact_fit_range.py": "d35d112baaed2001d7e7b9186e9ab9ed78d3d7128f372164158675409c748cad"
+  },
+  "selected_git_tree": "3e6ee056f840b6f59daf36cdd8817989a56b7278",
+  "package_sha256": "975ef0c70406492e7dc735d55d01ce4691503bf9caf2e952579e37919ac3b87e",
+  "package_bytes": 14937,
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths_relative_to_mount": [
+    "references/exact-fit-range.md",
+    "scripts/exact_fit_range.py",
+    "tests/test_exact_fit_range.py"
+  ],
+  "unchanged_mount_files": 9,
+  "removed_paths": [],
+  "functional_delta": "Sharp linear functional range over exactly compatible stochastic maps, attaining vertices, rank-deficient boundary uniqueness and inconsistency. Preserve original noisy fit, verify and compare. Six new methods including 96 independent two-state analytic interval cases.",
+  "local_evidence": {
+    "original_test_methods": 13,
+    "selected_test_methods": 19,
+    "new_test_methods": 6,
+    "original_cli_examples": 3,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "additional_operation_red_tests": 6,
+    "additional_operation_absence_not_existing_defect": true,
+    "composition": {
+      "path": "tests/w06e2/check_w06e2_composition.py",
+      "blob": "2b5d7723f784b0325a8ac9f89049926079d5f3e2",
+      "sha256": "9b12e7afc657be84ff63b7d25045d737a73770fa6f0fa9a1e588af103f846376",
+      "local_result_sha256": "636be2fcbbb7d59e9441b39d26d3127a89806b5aa3441e38e74d5efd4d5beec7",
+      "status": "LOCAL_EXACT_SYNTHETIC_PASS",
+      "original_closure_dimension": 2,
+      "changed_closure_dimension": 3,
+      "shared_calibration": true,
+      "prospective_aggregate": [
+        "1",
+        "2/3"
+      ],
+      "sharp_aggregate_range": [
+        0,
+        1
+      ],
+      "rank_deficient_boundary_unique": true,
+      "fast_exchange_ratio": 1,
+      "strict_first_step_difference_error_lower": "1/8",
+      "uniform_sampled_error_bound": "min(1,h/epsilon)*abs(initial difference)",
+      "limits": "Exact finite linear stock maps, noiseless calibration, external fixed modes and two unit-capacity stocks with constant conductance. Analytic error bound separate from finite checks; not physical validation."
+    }
+  },
+  "validation": "Applicable original and selected local tests passed; all original CLI results byte-identical. Package validator, complete ZIP member digest and CRC checks succeeded. Exact selected remote tree matches locally tested tree. PR/main admission CI pending.",
+  "limits": [
+    "Full local repository clone unavailable (DNS); exact remote PR and main CI pending. Separate owner tests and composition executed locally.",
+    "Declared exact finite linear and noiseless calibration models; asymptotic rate and fast exchange have their explicit analytic scopes. No actual physical law or field validation, native installation or measured cognitive improvement.",
+    "Whole original seed container unverified; entrypoint pins matched through current or historical source. No protected or excluded work."
+  ],
+  "rollback": "Scoped PR revert; retain independently admitted prior Skill trees and exact source evidence."
+}

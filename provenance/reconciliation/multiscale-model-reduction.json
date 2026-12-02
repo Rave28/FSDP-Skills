@@ -1,0 +1,142 @@
+{
+  "name": "multiscale-model-reduction",
+  "stage": "W06E2.1",
+  "version": "1.2-local",
+  "decision": "ENHANCE_MINIMAL_COMMON_LINEAR_TARGET_CLOSURE",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "05671c00acf043021fee654f3ef487b5189fb405",
+  "base_tree": "5aba32f4b3da4fc1947db3c07149210610b6fd7a",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "batch": "W06E1",
+    "pr": 84,
+    "pr_head": "d6c91aac74e7b5c628713ff13c2bd5d549df543c",
+    "pr_ci": 46816316819,
+    "pr_ci_conclusion": "success",
+    "merge": "05671c00acf043021fee654f3ef487b5189fb405",
+    "tree": "5aba32f4b3da4fc1947db3c07149210610b6fd7a",
+    "main_ci": 46816463284,
+    "main_ci_conclusion": "success",
+    "successful_steps": 69
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "fc1cc89f2752fee21e7030fa85061fa70a320bf5abc8df351b125c82a7999c0f",
+    "backup_complete_owner_map_matches_mount": true,
+    "mounted_git_tree": "2fcd56b42baa732c39ae9ccac805f0db73fb5a01",
+    "current_reader_reconstructed_full_mount_tree_matches": true,
+    "seed_entry_sha256": "fc1cc89f2752fee21e7030fa85061fa70a320bf5abc8df351b125c82a7999c0f",
+    "seed_status": "MATCHING_CURRENT_ENTRY_PIN",
+    "seed_container_verified": false,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [
+      {
+        "tree_sha256": "74e77bf992ad0b8d0a1d2dc5a47448a667ba2ce90f83e7f488f94a6edad2686d",
+        "file_count": 18,
+        "exact_original_archives": [
+          {
+            "sha256": "49fc3b2d0eff04898efce1843ca6e1dc66fbb807142966e2f2fddbcb0333c57d",
+            "object": "objects/49/49fc3b2d0eff04898efce1843ca6e1dc66fbb807142966e2f2fddbcb0333c57d.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      },
+      {
+        "tree_sha256": "e8d85cc3a7167fa3f280626d552fdc1afbe33f97bba3f620cdf049d5e184954d",
+        "file_count": 11,
+        "exact_original_archives": [
+          {
+            "sha256": "42390ce4c8550862178cdf91dfb7bc77442ae34e5cb4c0994ffa608ce8d80785",
+            "object": "objects/42/42390ce4c8550862178cdf91dfb7bc77442ae34e5cb4c0994ffa608ce8d80785.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      }
+    ],
+    "source_binding_local_sha256": "b44ffb849d525ce8381c60fc45b635b359107fff1943203c62e9101bb1ae0306",
+    "selected_manifest_local_sha256": "4c65ac432443b90fda899c8568212308b988752449bbce1128625d8f63db4803",
+    "exact_local_transfer_blob": "b89e030a5f307c969bfc3d9eefd8ee94c0265afb",
+    "repository_collision": "ABSENT_FROM_CURRENT_CATALOG_AND_SKILLS",
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "e99a20d0487db594da39d830a7d97e0089867a629e03a504930effedd4513908",
+    "agents/openai.yaml": "28879fb699bba9293002384f07b033a5fa8cf4f2a60e3cbac238132290c77b5e",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/conservative.json": "9d38cd809dd5efa8d76bf01d31cd983d43bc11c027c73d2dfbfdd303e9aa0ed6",
+    "examples/lumpable-not-equivariant.json": "9d9090050f385b4fcd078dc067691beb6b0a0086fea5d94ed0e0c55f7eb3ca6e",
+    "examples/orbit-obstruction.json": "af9c13aadd213d0e741e22696b17b10dfcb999218c1e6fae56bd6e40665832ae",
+    "examples/orbit-quotient.json": "7c3e2e1dfb3f23c45ce45a4c74ee64cb3c5899e3016a8e751a41e713ee2b49f7",
+    "examples/partition.json": "93b5fa88b74714fcc961ef3a4a6aaa01675706f5075f5504bf14d4fa8b50593a",
+    "examples/two_port.json": "dd37575bfdca962641753a708322ed7b831c768e9fbc8d9b26d99a8f1d005fba",
+    "references/linear-closure.md": "a36805be8a9d0174f819da83feb7a429462b564ed503b19328bd16f65000d10f",
+    "references/orbit-quotient-contract.md": "ba12fcf8038e8596b6c1991c416e88697f482df2f75a7f2f01f0adafa524404c",
+    "references/reciprocal-memory.md": "88d56f87e009cc61fb69af93914a66a52b0e20154012569c88202b8c91f20c74",
+    "references/sources.md": "7034491b224f23522c479137f9b481dd3cefa681b7d0d521bc281d97a3623df6",
+    "references/tool-contract.md": "39375a6e885fbe1e7d2ca58e42195b9d9c43ab826bd7971812c4603a5f749c9d",
+    "scripts/certify.py": "56314435cfb55ee5c0dd4bc0b3f68cd981881365d578c5a8817184063d609f9f",
+    "scripts/linear_closure.py": "4c70f2399d9475654e45f7b9dd133020b8ccf4908570379eda88be70c31b5840",
+    "scripts/orbit_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/orbit_quotient.py": "9fff5b77c9415ee7fa1f08e019d53984c3b932f479ffa1fc8e2009d527d6cceb",
+    "scripts/partition.py": "24eb0671f75cc160b5f81f5472d8225ab903c952c28418a8ebb0a3e315363db7",
+    "tests/test_linear_closure.py": "7dcca5a1ee5feeaa6f1b571781c294e684e1ff5d34013a9e868f5ed87a177611",
+    "tests/test_orbit_quotient.py": "34a90c7604350a3300693f63c9ea7d50d8cc095201171e3b16af637b8a26c860"
+  },
+  "selected_git_tree": "6d009f10dc22cebeafee55bf5c819a88f126af15",
+  "package_sha256": "2a8c8db6dcab13695cacceb072b684227dbb41cd75aa655f7b9433d8a067e624",
+  "package_bytes": 25432,
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths_relative_to_mount": [
+    "references/linear-closure.md",
+    "scripts/linear_closure.py",
+    "tests/test_linear_closure.py"
+  ],
+  "unchanged_mount_files": 17,
+  "removed_paths": [],
+  "functional_delta": "Construct minimum exact target-containing common invariant row space for externally selected homogeneous linear modes, exact reduced matrices and kernel obstruction. Preserve reciprocal memory, partition and controlled orbit quotient. Five new methods including 40 independent word-span cases.",
+  "local_evidence": {
+    "original_test_methods": 10,
+    "selected_test_methods": 15,
+    "new_test_methods": 5,
+    "original_cli_examples": 6,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "additional_operation_red_tests": 5,
+    "additional_operation_absence_not_existing_defect": true,
+    "composition": {
+      "path": "tests/w06e2/check_w06e2_composition.py",
+      "blob": "2b5d7723f784b0325a8ac9f89049926079d5f3e2",
+      "sha256": "9b12e7afc657be84ff63b7d25045d737a73770fa6f0fa9a1e588af103f846376",
+      "local_result_sha256": "636be2fcbbb7d59e9441b39d26d3127a89806b5aa3441e38e74d5efd4d5beec7",
+      "status": "LOCAL_EXACT_SYNTHETIC_PASS",
+      "original_closure_dimension": 2,
+      "changed_closure_dimension": 3,
+      "shared_calibration": true,
+      "prospective_aggregate": [
+        "1",
+        "2/3"
+      ],
+      "sharp_aggregate_range": [
+        0,
+        1
+      ],
+      "rank_deficient_boundary_unique": true,
+      "fast_exchange_ratio": 1,
+      "strict_first_step_difference_error_lower": "1/8",
+      "uniform_sampled_error_bound": "min(1,h/epsilon)*abs(initial difference)",
+      "limits": "Exact finite linear stock maps, noiseless calibration, external fixed modes and two unit-capacity stocks with constant conductance. Analytic error bound separate from finite checks; not physical validation."
+    }
+  },
+  "validation": "Applicable original and selected local tests passed; all original CLI results byte-identical. Package validator, complete ZIP member digest and CRC checks succeeded. Exact selected remote tree matches locally tested tree. PR/main admission CI pending.",
+  "limits": [
+    "Full local repository clone unavailable (DNS); exact remote PR and main CI pending. Separate owner tests and composition executed locally.",
+    "Declared exact finite linear and noiseless calibration models; asymptotic rate and fast exchange have their explicit analytic scopes. No actual physical law or field validation, native installation or measured cognitive improvement.",
+    "Whole original seed container unverified; entrypoint pins matched through current or historical source. No protected or excluded work."
+  ],
+  "rollback": "Scoped PR revert; retain independently admitted prior Skill trees and exact source evidence."
+}
