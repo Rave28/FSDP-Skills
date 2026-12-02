@@ -1,0 +1,105 @@
+{
+  "acceptance": {
+    "as_of": 5,
+    "authority": "NOT_GRANTED",
+    "currency": "CU",
+    "input_sha256": "7e9f38e90331bc6dc9c2ea3bed25664acf44d3a916040839274754f45b9d5b6c",
+    "orders": [
+      {
+        "event_ids": [
+          "EA"
+        ],
+        "status": "ADMITTED_DECLARED_ACCEPTANCE",
+        "terms": {
+          "advance": 2,
+          "due": 2,
+          "earliest": 1,
+          "id": "A",
+          "offer_id": "assisted-setup",
+          "opportunity_id": "O1",
+          "price": 10,
+          "revision": "r2"
+        },
+        "terms_sha256": "986a9a531d7623d2390268a0503cf0c310b98bdfbd961b3e652ce297deeeb5bf"
+      },
+      {
+        "event_ids": [
+          "EB"
+        ],
+        "status": "ADMITTED_DECLARED_ACCEPTANCE",
+        "terms": {
+          "advance": 0,
+          "due": 2,
+          "earliest": 1,
+          "id": "B",
+          "offer_id": "assisted-setup",
+          "opportunity_id": "O2",
+          "price": 5,
+          "revision": "r1"
+        },
+        "terms_sha256": "1e8d6ed7cd70a0f6a44c5208da990f528cf1466da69195e76ddabf0de8edbd67"
+      }
+    ],
+    "scope": "synthetic",
+    "status": "DECLARED_ACCEPTANCE_READY"
+  },
+  "acceptance_sha256": "fad4a5620ff99746747aa6c830a0be94198533fcadaef8369dd4e38e757410de",
+  "costs": {
+    "A": 6,
+    "B": 2
+  },
+  "horizon": 2,
+  "opening_free_cash": 6,
+  "worlds": [
+    {
+      "advances": {
+        "A": {
+          "at": null,
+          "locked": false
+        },
+        "B": {
+          "at": null,
+          "locked": false
+        }
+      },
+      "available": [
+        [
+          "A"
+        ],
+        [
+          "B"
+        ]
+      ],
+      "id": "first-A",
+      "lags": {
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "advances": {
+        "A": {
+          "at": null,
+          "locked": false
+        },
+        "B": {
+          "at": null,
+          "locked": false
+        }
+      },
+      "available": [
+        [
+          "B"
+        ],
+        [
+          "A"
+        ]
+      ],
+      "id": "first-B",
+      "lags": {
+        "A": 0,
+        "B": 0
+      }
+    }
+  ]
+}

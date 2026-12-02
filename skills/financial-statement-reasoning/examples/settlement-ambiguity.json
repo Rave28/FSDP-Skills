@@ -1,0 +1,154 @@
+{
+  "acceptance": {
+    "as_of": 5,
+    "authority": "NOT_GRANTED",
+    "currency": "CU",
+    "input_sha256": "3f71249601df447b1bea886268c27faa7ee03d5a3935ac6308940369683281d2",
+    "orders": [
+      {
+        "event_ids": [
+          "EA"
+        ],
+        "status": "ADMITTED_DECLARED_ACCEPTANCE",
+        "terms": {
+          "advance": 2,
+          "due": 1,
+          "earliest": 1,
+          "id": "A",
+          "offer_id": "assisted-setup",
+          "opportunity_id": "O1",
+          "price": 10,
+          "revision": "r1"
+        },
+        "terms_sha256": "33d68ce43f4933a70d89c0ed44cc7c4ba93e754b2a98ddda8563b4aab9d14675"
+      },
+      {
+        "event_ids": [
+          "EB"
+        ],
+        "status": "ADMITTED_DECLARED_ACCEPTANCE",
+        "terms": {
+          "advance": 0,
+          "due": 2,
+          "earliest": 1,
+          "id": "B",
+          "offer_id": "assisted-setup",
+          "opportunity_id": "O2",
+          "price": 5,
+          "revision": "r1"
+        },
+        "terms_sha256": "1e8d6ed7cd70a0f6a44c5208da990f528cf1466da69195e76ddabf0de8edbd67"
+      }
+    ],
+    "scope": "synthetic",
+    "status": "DECLARED_ACCEPTANCE_READY"
+  },
+  "acceptance_sha256": "5c886ffce8c4cd085577d7e0c8258b6368523da84f9f9dae8c994ac96484334a",
+  "as_of": 9,
+  "claims": [
+    {
+      "due_at": 8,
+      "evidence_id": "synthetic-independent-opening-claim-A",
+      "opening_amount": 10,
+      "order_id": "A",
+      "terms_sha256": "33d68ce43f4933a70d89c0ed44cc7c4ba93e754b2a98ddda8563b4aab9d14675"
+    },
+    {
+      "due_at": 8,
+      "evidence_id": "synthetic-independent-opening-claim-B",
+      "opening_amount": 5,
+      "order_id": "B",
+      "terms_sha256": "1e8d6ed7cd70a0f6a44c5208da990f528cf1466da69195e76ddabf0de8edbd67"
+    }
+  ],
+  "closing_at": 8,
+  "coverage": "COMPLETE_DECLARED",
+  "currency": "CU",
+  "entity": "fictional-delivered-order-book",
+  "opening_at": 5,
+  "payment_snapshot": {
+    "active_rows": [
+      {
+        "event_at": 6,
+        "record_id": "p1",
+        "values": {
+          "amount": "5",
+          "currency": "CU",
+          "eligibility": "{\"A\": \"33d68ce43f4933a70d89c0ed44cc7c4ba93e754b2a98ddda8563b4aab9d14675\", \"B\": \"1e8d6ed7cd70a0f6a44c5208da990f528cf1466da69195e76ddabf0de8edbd67\"}",
+          "unapplied": "false"
+        }
+      },
+      {
+        "event_at": 7,
+        "record_id": "p2",
+        "values": {
+          "amount": "5",
+          "currency": "CU",
+          "eligibility": "{\"A\": \"33d68ce43f4933a70d89c0ed44cc7c4ba93e754b2a98ddda8563b4aab9d14675\"}",
+          "unapplied": "false"
+        }
+      }
+    ],
+    "admitted_count": 4,
+    "admitted_sha256": "a3ec1397b1f2a0e90fb914d79c9bb1807389340828548ccd8fff05290164eb4c",
+    "limits": "Declared single stream and full revisions only; no authentication, completeness, truth, domain aggregation or action authority.",
+    "query": {
+      "as_of": 9,
+      "expected_ids": [
+        "p1",
+        "p2"
+      ],
+      "fields": [
+        "amount",
+        "currency",
+        "eligibility",
+        "unapplied"
+      ],
+      "stream_id": "w038c-synthetic-receipt-stream",
+      "time_basis": "integer ticks from fictional origin",
+      "window": [
+        6,
+        9
+      ]
+    },
+    "records": {
+      "p1": {
+        "event_at": 6,
+        "evidence_sha256": "340415744b276561b97f7a65438572097b5530541d81c7522cfd07a25f815173",
+        "issues": [],
+        "observation_ids": [
+          "e1",
+          "e3"
+        ],
+        "revision": 2,
+        "state": "ACTIVE",
+        "values": {
+          "amount": "5",
+          "currency": "CU",
+          "eligibility": "{\"A\": \"33d68ce43f4933a70d89c0ed44cc7c4ba93e754b2a98ddda8563b4aab9d14675\", \"B\": \"1e8d6ed7cd70a0f6a44c5208da990f528cf1466da69195e76ddabf0de8edbd67\"}",
+          "unapplied": "false"
+        }
+      },
+      "p2": {
+        "event_at": 7,
+        "evidence_sha256": "8a0323683207a966f71f1ec92ec639705e38ba31b4b4f9d1cd99bb36eb6aa239",
+        "issues": [],
+        "observation_ids": [
+          "e2",
+          "e4"
+        ],
+        "revision": 2,
+        "state": "ACTIVE",
+        "values": {
+          "amount": "5",
+          "currency": "CU",
+          "eligibility": "{\"A\": \"33d68ce43f4933a70d89c0ed44cc7c4ba93e754b2a98ddda8563b4aab9d14675\"}",
+          "unapplied": "false"
+        }
+      }
+    },
+    "status": "AS_OF_PROJECTION"
+  },
+  "stream_id": "w038c-synthetic-receipt-stream",
+  "time_basis": "integer ticks from fictional origin"
+}

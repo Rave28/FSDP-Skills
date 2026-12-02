@@ -347,3 +347,7 @@ jobs:
           python3 -B skills/process-mining-and-operational-discovery/scripts/operational.py skills/process-mining-and-operational-discovery/examples/object_projection.json
           python3 -B skills/process-mining-and-operational-discovery/scripts/operational.py skills/process-mining-and-operational-discovery/examples/near_critical.json
           python3 -B skills/process-mining-and-operational-discovery/scripts/order_replay.py skills/process-mining-and-operational-discovery/examples/ambiguous-fcfs.json
+      - name: W06G2.3 settlement-order liquidity and preserved financial regressions
+        run: |
+          python3 -B -m unittest discover -s skills/financial-statement-reasoning/tests -v
+          python3 -B skills/financial-statement-reasoning/scripts/liquidity_order.py skills/financial-statement-reasoning/examples/settlement-order.json
