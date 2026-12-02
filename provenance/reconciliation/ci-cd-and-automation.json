@@ -6,7 +6,7 @@
   "base_main": "f8e766a13cc104d389bb9fe8ba8a40110b1d4a83",
   "base_tree": "4cd65480d13296c813550bcde3413f526a106768",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
-  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
   "source_binding": {
     "backup_entrypoint": "skills/chatgpt-compatible-agent-skills/converted-skills/ci-cd-and-automation/SKILL.md",
     "backup_entry_sha256": "c246a74304bf465f0b8a3a43c182745d33cd5ad5d238056b565bace300a5dc7c",
@@ -49,5 +49,23 @@
     "12 tests are one shared finite synthetic witness; no owner production executions, security certification, live deployment, actual service telemetry, independent agent run or measured model benefit.",
     "Local full repository checkout unavailable (DNS); repository-wide check and regression suite require actual exact-tree CI. No new runtime dependencies."
   ],
-  "rollback": "Revert scoped owner admission and dependent receipt/status through reviewed branch/PR. Preserve historical bytes; never overwrite native installation."
+  "rollback": "Revert scoped owner admission and dependent receipt/status through reviewed branch/PR. Preserve historical bytes; never overwrite native installation.",
+  "local_state_before_remote_admission": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 58,
+    "pr_head": "39935cf22ae1cf36d3ffdc99a747105a79838c99",
+    "pr_ci": 46776044345,
+    "pr_ci_conclusion": "success",
+    "merge": "036fbaeb17191eceb4435f42d8fc1c0c09f800a5",
+    "reviewed_repository_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+    "observed_main_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+    "main_ci": 46776174749,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_new_step": "W04C exact-candidate lifecycle and mixed-version regressions",
+    "required_new_step_conclusion": "success",
+    "scope": "Five exact selected owner trees, 103 previous admitted owner trees unchanged; shared synthetic contract suite and observed repository CI. No native installation, production effect or measured model improvement."
+  },
+  "admission_scope": "Local package and exact Git tree identity, one shared fictional test suite, source provenance limits and actual CI. Not native installation or production validation.",
+  "next": "Reopen only upon material new source, functional defect, or unsupported claim."
 }
