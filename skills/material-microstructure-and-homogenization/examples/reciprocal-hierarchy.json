@@ -1,0 +1,11 @@
+{
+  "mode": "thresholds",
+  "phase_values": ["1/4", "7/2"],
+  "fraction": "6/13",
+  "primary": "25/24",
+  "secondary": "25/24",
+  "primary_boundary": "gradient",
+  "secondary_boundary": "gradient",
+  "coupling_max": "7/25",
+  "reciprocal_error": "0"
+}

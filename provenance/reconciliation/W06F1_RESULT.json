@@ -1,6 +1,6 @@
 {
   "batch": "W06F1",
-  "state": "W06F1_03_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_OPEN",
+  "state": "W06F1_04_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
   "batch_closed": false,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 5,
@@ -47,7 +47,11 @@
     },
     {
       "name": "material-microstructure-and-homogenization",
-      "state": "REVIEW_PENDING"
+      "version": "1.1-local",
+      "decision": "RECOVER_AND_EXTEND_RECIPROCAL_HIERARCHY_BOUNDARY_AWARE_INVERSE_DESIGN",
+      "tree": "43cbf0680123072aacce838e69f058887b60ad24",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "receipt": "provenance/reconciliation/material-microstructure-and-homogenization.json"
     },
     {
       "name": "nonlinear-constitutive-mechanics",
@@ -95,8 +99,8 @@
     }
   },
   "workfront_after_current_slice": {
-    "active_reconciled": 153,
-    "ordinary_pending": 37,
+    "active_reconciled": 154,
+    "ordinary_pending": 36,
     "in_progress": 1,
     "special": 16,
     "excluded": 48,
@@ -109,12 +113,12 @@
     "active_batches": 48,
     "active_batches_closed": 33
   },
-  "next": "W06F1_04_MATERIAL_MICROSTRUCTURE_AND_HOMOGENIZATION_CUMULATIVE_RECONCILIATION",
+  "next": "W06F1_04_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION",
   "limits": [
-    "Three of five W06F1 owners admitted; two siblings remain pending. W06F1 stays open; 33 of 48 effective batches closed.",
-    "Declared ideal physical models only; no native installation, actual hardware or field validation, measured model uplift or protected/excluded work."
+    "Material candidate is a one-owner slice; continuum, electrical and energy admissions retained, nonlinear W06F1 owner pending. Batch open; do not record material closure before exact PR and main CI.",
+    "Ideal reciprocal scalar 2D periodic and scale-separated models only. No native installation, actual material validation, measured model uplift or protected/excluded work."
   ],
-  "prior_partial_state": "W06F1_03_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "prior_partial_state": "W06F1_03_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_OPEN",
   "observed_admissions": [
     {
       "pr": 89,
@@ -548,6 +552,159 @@
         "transfer_exergy_destruction": "1989/154"
       },
       "scope": "One exact energy/exergy owner; all 154 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No hardware validation, native installation or measured cognitive benefit."
+    }
+  },
+  "material_candidate": {
+    "base_main": "d642ad1859d1d0078f74d7fa3b8c27f0617c5461",
+    "base_tree": "f02e4baa4abea7302fa91ac2870eb1cf5e4b05a4",
+    "source_binding": {
+      "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+      "backup_container_verified": true,
+      "backup_entry_sha256": "107393d83031b789486085ff9b1811509bb4189c19059b4ba5e124aa7b813f9d",
+      "seed_entry_sha256": "107393d83031b789486085ff9b1811509bb4189c19059b4ba5e124aa7b813f9d",
+      "seed_status": "MATCHING_CURRENT_ENTRY_PIN",
+      "seed_container_verified": false,
+      "mounted_file_count": 10,
+      "backup_to_mount_delta": {
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "selected_baseline_tree": "f3f458cd8a3d56ca8c7efa8b5ec3ae856a9b0f1f",
+      "selected_baseline_file_count": 10,
+      "baseline_selection": "EXACT_PINNED_BACKUP_AND_MOUNT",
+      "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+      "vault_verified": true,
+      "historical_maps": [
+        {
+          "tree_sha256": "a101d3b13e2e49867e132c1b262a273f690361f9fddb89774183fd0052716fc8",
+          "file_count": 9,
+          "exact_original_archives": [
+            {
+              "sha256": "aa5c6deeab53a03b223d807118228612fbf63988105e9b3c903bdbe3a6627ad4",
+              "object": "objects/aa/aa5c6deeab53a03b223d807118228612fbf63988105e9b3c903bdbe3a6627ad4.zip",
+              "member_map_verified": true,
+              "vault_member_verified": true
+            }
+          ]
+        }
+      ],
+      "historical_to_backup_delta": {
+        "added": [
+          "assets/icon.svg"
+        ],
+        "removed": [],
+        "changed": [
+          "agents/openai.yaml"
+        ]
+      },
+      "development_leads_reviewed": 3,
+      "distinct_development_lead_objects": 2,
+      "source_lead_dispositions": {
+        "FPMR004": {
+          "source_sha256": "b580efb56f487f5684dd954415f5edaf3d70fdbdddd216d73b5548e1ba327270",
+          "locator": "ChatGPT_Research-Context-Recovery_20261130-2205.md",
+          "lines": [
+            1634,
+            1993
+          ],
+          "decision": "RECOVER_PROOF_AND_CONSTRUCT_EXECUTABLE_GENERAL_BOUNDARY_THRESHOLD_EXTENSION",
+          "historical_tests_not_replayed": true
+        },
+        "A11": {
+          "card_sha256": "4d192b10ff42e0dd3764cd36a401c05324889b3f2a06cf1070c04d0c4d42277e",
+          "decision": "CONDITIONAL_LEAD_ORIGINAL_GEOMETRY_AND_STIFFNESS_INCOMPLETE",
+          "card_verified": true
+        },
+        "prior_recovery_report": "Actual owner bytes resolve material-comparison requirement."
+      },
+      "selected_remote_tree_matches_local": true
+    },
+    "selected_git_tree": "43cbf0680123072aacce838e69f058887b60ad24",
+    "package_sha256": "6d4085e1f1dfdd94ee9c7236c0af10e124f385ba480484703f2d3525a9636132",
+    "local_evidence": {
+      "baseline_tests": 13,
+      "new_tests": 15,
+      "total_tests": 28,
+      "direct_hierarchy_cases": 64,
+      "boundary_threshold_cases": 256,
+      "preserved_ring_cases": 60,
+      "preserved_laminate_cases": 40,
+      "original_cli_sha256": {
+        "anisotropic-laminate.json": "a52d8999ac3caa9364869af24b997ca8acddad4d8386002dfd43230fa0f32fe9",
+        "parallel-cell.json": "86f2cac0e25e3cbec7acfb3e2daf4c245dad8ee28d48f4969f1c924e9a0e3e33",
+        "periodic-cell.json": "897badbf59f693ea8020f0f33ac7ce6cc02568b1c6a425a93ea41ef65ff3e503"
+      },
+      "original_cli_outputs_byte_identical": 3,
+      "new_example": {
+        "blocked_response": [
+          "24/25",
+          "24/25"
+        ],
+        "boundary_modes": [
+          "gradient",
+          "gradient"
+        ],
+        "bounds": {
+          "arithmetic": "2",
+          "harmonic": "1/2",
+          "product": "1"
+        },
+        "coupling_squared": "49/625",
+        "gradient_response": [
+          "25/24",
+          "25/24"
+        ],
+        "guaranteed_response": [
+          "25/24",
+          "25/24"
+        ],
+        "hierarchy": {
+          "axis": "HIGH_EIGENPROJECTOR",
+          "eigenvalue_gap_squared": "49/144",
+          "first_level_fraction": "6/13",
+          "kind": "TWO_LEVEL_ORTHOGONAL_LAMINATE",
+          "outer_fraction": {
+            "constant": "23/36",
+            "radicand": "49/144",
+            "sqrt_coefficient": "1/3"
+          },
+          "phase_values": [
+            "1/4",
+            "7/2"
+          ],
+          "trace": "25/12"
+        },
+        "minimum_coupling_squared": "49/625",
+        "nominal_boundary_response": [
+          "25/24",
+          "25/24"
+        ],
+        "primary_tensor": {
+          "diagonal": [
+            "25/24",
+            "25/24"
+          ],
+          "offdiag_sign": "NONNEGATIVE",
+          "offdiag_squared": "49/576"
+        },
+        "reciprocal_error": "0",
+        "reciprocal_tensor": {
+          "diagonal": [
+            "25/24",
+            "25/24"
+          ],
+          "offdiag_sign": "NONNEGATIVE",
+          "offdiag_squared": "49/576"
+        },
+        "scope": "RECIPROCAL_SCALAR_2D_IDEAL_HOMOGENIZATION",
+        "status": "EXACT_HIERARCHY_WITNESS"
+      },
+      "certificate_cli_replay": "VERIFIED_CERTIFICATE",
+      "tdd_red": "Missing new hierarchy module (pre-implementation)",
+      "tdd_green": "28 tests passed",
+      "independent_checks": "Original laminate helper evaluated both reciprocal laws on common geometry and uniform worst-case scaling; separate SymPy symbolic radical/projector and mixture checks. New certificate checker does not call solve.",
+      "package_validation": "Skill Creator validator passed; exact 14 ZIP members matched; custom tree SHA-1 independently matched actual git write-tree."
     }
   }
 }

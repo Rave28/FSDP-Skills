@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F1.4 material candidate locally verified; remote admission pending
+
+Exact material-microstructure-and-homogenization v1.1-local tree `43cbf0680123072aacce838e69f058887b60ad24`, 14 files, package SHA-256 `6d4085e1f1dfdd94ee9c7236c0af10e124f385ba480484703f2d3525a9636132`. Pinned backup, mount and source vault matched; exact historical nine-file owner ZIP and three indexed development lead occurrences (two objects) verified. FPMR-004 mathematical derivation recovered and extended to four boundary combinations, minimum coupling, reciprocal-error threshold and exact algebraic hierarchy witness; A11 retained as incomplete conditional lead. Preserve original laminate and cell solvers and examples. 28/28 local methods, 64 direct original-operator hierarchies and 256 associated threshold cases; 100 preserved generated cases and three byte-identical original CLI outputs across historical, backup and candidate. Exact certificate replay, negative tests and irrational eigenframe check. Candidate catalog and one IN_PROGRESS workfront row; 154 reconciled, 36 ordinary pending, one in progress, 16 special, 48 excluded; 33/48 effective batches closed. W06F1 remains 3/5 complete until exact PR and main CI are observed. No hardware/material validation, installation or model-benefit claim.
+
+## Next exact run card — material owner admission
+
+`W06F1_04_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION`
+
+Verify exact PR and main CI and record admission; preserve all other owners and protected/excluded work. Do not develop the remaining nonlinear owner in this slice.
+
+
 ## Current checkpoint — W06F1.3 energy/exergy owner reconciled; W06F1 remains open
 
 Energy & Exergy System Design v1.1-local admitted with exact 14-file tree `ea2cb58d9271be5c9c8cf8ce815280854c1bce88`; preserve all original operations, 22/22 local tests, 100 new independent finite-menu cases, 80 preserved recovery cases, three byte-identical original CLI outputs; 80 supplementary scaling/certificate replays and feasible suboptimal certificate rejection. PR #93 CI 46911066085 and admission main CI 46911320648 each successful (74/74 steps, attempt 1); exact checkout, owner tests and thermodynamic result verified in logs. Admission merge `97906c19fa9c845c10147423843165754797acdc`, tree `43e5c959b962766e09ab74ab8f3a7eda9f2f2eec`. Receipt-only CI separate. 154 reconciled, 37 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; 33/48 effective batches closed. W06F1 3/5 complete; remaining two owners unchanged. No hardware validation, native installation or measured cognitive benefit. Protected/excluded scope preserved.

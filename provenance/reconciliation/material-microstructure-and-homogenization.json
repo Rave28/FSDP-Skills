@@ -1,0 +1,202 @@
+{
+  "name": "material-microstructure-and-homogenization",
+  "stage": "W06F1.4",
+  "version": "1.1-local",
+  "decision": "RECOVER_AND_EXTEND_RECIPROCAL_HIERARCHY_BOUNDARY_AWARE_INVERSE_DESIGN",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "d642ad1859d1d0078f74d7fa3b8c27f0617c5461",
+  "base_tree": "f02e4baa4abea7302fa91ac2870eb1cf5e4b05a4",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "107393d83031b789486085ff9b1811509bb4189c19059b4ba5e124aa7b813f9d",
+    "seed_entry_sha256": "107393d83031b789486085ff9b1811509bb4189c19059b4ba5e124aa7b813f9d",
+    "seed_status": "MATCHING_CURRENT_ENTRY_PIN",
+    "seed_container_verified": false,
+    "mounted_file_count": 10,
+    "backup_to_mount_delta": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "selected_baseline_tree": "f3f458cd8a3d56ca8c7efa8b5ec3ae856a9b0f1f",
+    "selected_baseline_file_count": 10,
+    "baseline_selection": "EXACT_PINNED_BACKUP_AND_MOUNT",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [
+      {
+        "tree_sha256": "a101d3b13e2e49867e132c1b262a273f690361f9fddb89774183fd0052716fc8",
+        "file_count": 9,
+        "exact_original_archives": [
+          {
+            "sha256": "aa5c6deeab53a03b223d807118228612fbf63988105e9b3c903bdbe3a6627ad4",
+            "object": "objects/aa/aa5c6deeab53a03b223d807118228612fbf63988105e9b3c903bdbe3a6627ad4.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      }
+    ],
+    "historical_to_backup_delta": {
+      "added": [
+        "assets/icon.svg"
+      ],
+      "removed": [],
+      "changed": [
+        "agents/openai.yaml"
+      ]
+    },
+    "development_leads_reviewed": 3,
+    "distinct_development_lead_objects": 2,
+    "source_lead_dispositions": {
+      "FPMR004": {
+        "source_sha256": "b580efb56f487f5684dd954415f5edaf3d70fdbdddd216d73b5548e1ba327270",
+        "locator": "ChatGPT_Research-Context-Recovery_20261130-2205.md",
+        "lines": [
+          1634,
+          1993
+        ],
+        "decision": "RECOVER_PROOF_AND_CONSTRUCT_EXECUTABLE_GENERAL_BOUNDARY_THRESHOLD_EXTENSION",
+        "historical_tests_not_replayed": true
+      },
+      "A11": {
+        "card_sha256": "4d192b10ff42e0dd3764cd36a401c05324889b3f2a06cf1070c04d0c4d42277e",
+        "decision": "CONDITIONAL_LEAD_ORIGINAL_GEOMETRY_AND_STIFFNESS_INCOMPLETE",
+        "card_verified": true
+      },
+      "prior_recovery_report": "Actual owner bytes resolve material-comparison requirement."
+    },
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "8d8d555e46b562a850149110dc1045ac2a1f61be46f96eafbf3d706ac8e660d5",
+    "agents/openai.yaml": "fdd9a85892f9fbbd74677c7004ebbd9edf6cf36dfa91d512b6469f97f401d678",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/anisotropic-laminate.json": "05f46966c3e4a3dc8b253052704abd8de917fbeefaceebd22558545ce20558f2",
+    "examples/parallel-cell.json": "43d2177d788cc8e635c0b336c1f375f4598b828853b90393c4cf011d0c831cc5",
+    "examples/periodic-cell.json": "b403ee69067feede5d2f7efaddfaaf0ab1f8535f27437798a771e77066e3a555",
+    "examples/reciprocal-hierarchy.json": "9e8765b194045a426f5bab5385391c9b5a0e4de3ab296191e51ab8c35f125e79",
+    "references/hierarchical-reciprocal-design.md": "e0306ae546df060609649fe9b601e4ce8c3a1a4a68efc234b635822115048e44",
+    "references/homogenization-contract.md": "a638ee2b059acdd077da20b567edd57003bec8212d3ca8a868bcb1ce1158813a",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/hierarchy.py": "bbccf9d446863095daf0a5dc069d77a45ff1e3f9880faf6e771933e003f24f8d",
+    "scripts/homogenize.py": "702bd3d5f917e4b9c03ee1f4e4566872f84ea83811684003902e38dd323883a7",
+    "tests/test_hierarchy.py": "473efca2c63a7cd7e22d30dc39c2e4c8fd129dc827056f1a6ecd9c119b6ea6d6",
+    "tests/test_homogenize.py": "73ee982e5464ab694ae4e2c8561b0983c2a139a6a99e1de45dc036c7278ebe9e"
+  },
+  "selected_git_tree": "43cbf0680123072aacce838e69f058887b60ad24",
+  "package_sha256": "6d4085e1f1dfdd94ee9c7236c0af10e124f385ba480484703f2d3525a9636132",
+  "package_bytes": 24316,
+  "changed_paths_relative_to_selected_baseline": [
+    "SKILL.md"
+  ],
+  "added_paths_relative_to_selected_baseline": [
+    "examples/reciprocal-hierarchy.json",
+    "references/hierarchical-reciprocal-design.md",
+    "scripts/hierarchy.py",
+    "tests/test_hierarchy.py"
+  ],
+  "removed_paths_relative_to_selected_baseline": [],
+  "functional_delta": "Recover FPMR-004 joint reciprocal scalar-property hierarchy and extend to exact arbitrary phase-value/fraction target pairs, minimum-coupling thresholds across all four transverse macroscopic boundary combinations, sharp multiplicative reciprocal-error correction, algebraic laminate construction and direct certificate replay. Preserve original laminate/cell solvers and examples.",
+  "local_evidence": {
+    "baseline_tests": 13,
+    "new_tests": 15,
+    "total_tests": 28,
+    "direct_hierarchy_cases": 64,
+    "boundary_threshold_cases": 256,
+    "preserved_ring_cases": 60,
+    "preserved_laminate_cases": 40,
+    "original_cli_sha256": {
+      "anisotropic-laminate.json": "a52d8999ac3caa9364869af24b997ca8acddad4d8386002dfd43230fa0f32fe9",
+      "parallel-cell.json": "86f2cac0e25e3cbec7acfb3e2daf4c245dad8ee28d48f4969f1c924e9a0e3e33",
+      "periodic-cell.json": "897badbf59f693ea8020f0f33ac7ce6cc02568b1c6a425a93ea41ef65ff3e503"
+    },
+    "original_cli_outputs_byte_identical": 3,
+    "new_example": {
+      "blocked_response": [
+        "24/25",
+        "24/25"
+      ],
+      "boundary_modes": [
+        "gradient",
+        "gradient"
+      ],
+      "bounds": {
+        "arithmetic": "2",
+        "harmonic": "1/2",
+        "product": "1"
+      },
+      "coupling_squared": "49/625",
+      "gradient_response": [
+        "25/24",
+        "25/24"
+      ],
+      "guaranteed_response": [
+        "25/24",
+        "25/24"
+      ],
+      "hierarchy": {
+        "axis": "HIGH_EIGENPROJECTOR",
+        "eigenvalue_gap_squared": "49/144",
+        "first_level_fraction": "6/13",
+        "kind": "TWO_LEVEL_ORTHOGONAL_LAMINATE",
+        "outer_fraction": {
+          "constant": "23/36",
+          "radicand": "49/144",
+          "sqrt_coefficient": "1/3"
+        },
+        "phase_values": [
+          "1/4",
+          "7/2"
+        ],
+        "trace": "25/12"
+      },
+      "minimum_coupling_squared": "49/625",
+      "nominal_boundary_response": [
+        "25/24",
+        "25/24"
+      ],
+      "primary_tensor": {
+        "diagonal": [
+          "25/24",
+          "25/24"
+        ],
+        "offdiag_sign": "NONNEGATIVE",
+        "offdiag_squared": "49/576"
+      },
+      "reciprocal_error": "0",
+      "reciprocal_tensor": {
+        "diagonal": [
+          "25/24",
+          "25/24"
+        ],
+        "offdiag_sign": "NONNEGATIVE",
+        "offdiag_squared": "49/576"
+      },
+      "scope": "RECIPROCAL_SCALAR_2D_IDEAL_HOMOGENIZATION",
+      "status": "EXACT_HIERARCHY_WITNESS"
+    },
+    "certificate_cli_replay": "VERIFIED_CERTIFICATE",
+    "tdd_red": "Missing new hierarchy module (pre-implementation)",
+    "tdd_green": "28 tests passed",
+    "independent_checks": "Original laminate helper evaluated both reciprocal laws on common geometry and uniform worst-case scaling; separate SymPy symbolic radical/projector and mixture checks. New certificate checker does not call solve.",
+    "package_validation": "Skill Creator validator passed; exact 14 ZIP members matched; custom tree SHA-1 independently matched actual git write-tree."
+  },
+  "limits": [
+    "Reciprocal positive scalar laws in ideal 2D periodic scale-separated homogenization with compatible units, fixed inventory and perfect contact. Not general elasticity, actual manufactured properties or finite specimen performance.",
+    "Uncertainty band assumed, not measured. Coupling cap applies only to nominal reciprocal pair and primary tensor.",
+    "FPMR-004 historical test counts not rerun; A11 original geometry and matrices remain incomplete.",
+    "No native installation, measured model uplift, scientific novelty certification, protected or excluded owner changes.",
+    "Full repository local regression suite unavailable; exact GitHub admission CI pending."
+  ],
+  "predecessor_receipt": {
+    "pr": 94,
+    "merge": "d642ad1859d1d0078f74d7fa3b8c27f0617c5461",
+    "tree": "f02e4baa4abea7302fa91ac2870eb1cf5e4b05a4",
+    "main_ci": 46912126677,
+    "main_ci_conclusion": "success",
+    "successful_steps": 74
+  }
+}

@@ -1,0 +1,12 @@
+interface:
+  display_name: Material Microstructure And Homogenization
+  short_description: Compute exact effective tensors, correctors and cell bounds.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
