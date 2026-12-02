@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "entry",
+      "cues": {
+        "text": "Entrance",
+        "tactile": "entry"
+      }
+    },
+    {
+      "id": "J1",
+      "cues": {
+        "text": "Window junction",
+        "tactile": "junction"
+      }
+    },
+    {
+      "id": "J2",
+      "cues": {
+        "text": "Ribbon junction",
+        "tactile": "junction"
+      }
+    },
+    {
+      "id": "gallery",
+      "cues": {
+        "text": "Pattern studio",
+        "tactile": "gallery"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "entry",
+      "to": "J1",
+      "action": "stairs",
+      "requires": [
+        "steps"
+      ]
+    },
+    {
+      "from": "entry",
+      "to": "J2",
+      "action": "level-corridor",
+      "requires": []
+    },
+    {
+      "from": "J1",
+      "to": "gallery",
+      "action": "left",
+      "requires": []
+    },
+    {
+      "from": "J2",
+      "to": "gallery",
+      "action": "right",
+      "requires": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "text-route",
+      "modalities": [
+        "text"
+      ],
+      "capabilities": [
+        "steps"
+      ],
+      "starts": [
+        "entry",
+        "J1",
+        "J2",
+        "gallery"
+      ],
+      "goal": "gallery",
+      "horizon": 3
+    },
+    {
+      "id": "tactile-level-route",
+      "modalities": [
+        "tactile"
+      ],
+      "capabilities": [],
+      "starts": [
+        "entry",
+        "J1",
+        "J2",
+        "gallery"
+      ],
+      "goal": "gallery",
+      "horizon": 3
+    }
+  ],
+  "signs": [
+    {
+      "id": "visual-extra",
+      "node": "J2",
+      "signals": {
+        "text": "Studio ahead"
+      }
+    },
+    {
+      "id": "tactile-triangle",
+      "node": "J2",
+      "signals": {
+        "tactile": "triangle"
+      }
+    },
+    {
+      "id": "entrance-repeat",
+      "node": "entry",
+      "signals": {
+        "tactile": "entry reminder"
+      }
+    }
+  ]
+}

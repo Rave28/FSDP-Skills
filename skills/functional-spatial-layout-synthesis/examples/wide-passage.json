@@ -1,0 +1,43 @@
+{
+  "size": [
+    5,
+    5
+  ],
+  "footprint": 2,
+  "obstacles": [
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "fixed_ports": {
+    "left": [
+      0,
+      0
+    ],
+    "right": [
+      3,
+      0
+    ]
+  },
+  "objects": [],
+  "routes": [
+    [
+      "left",
+      "right",
+      1
+    ]
+  ]
+}

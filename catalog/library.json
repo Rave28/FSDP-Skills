@@ -1954,6 +1954,36 @@
     },
     {
       "files": {
+        "SKILL.md": "b9753112814eb6aa1cfbca943820f1fb84d6311be1895fa1c7883be75085b18f",
+        "agents/openai.yaml": "5eee1766885cf3a9f8893cfd1e9060b92b4bdd58dad5814874ae50e3d25e6087",
+        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "examples/ambiguous-junctions.json": "e24fabf59066e44150a52bf75ea4192866a6e537f2ddb706837d11ab3a8a61f5",
+        "examples/passing-bay.json": "fd1f33e6850beb8a6d6d266f96de0cbe420c62f4b9dcba7c9cf06918236720a1",
+        "examples/recoverable-gallery-route.json": "5c5993af0c7f2f07f49d9ed42639e4c943b6ee95dd0b06174a99fc6813b8af06",
+        "examples/wide-clear.json": "76fd96ccc6dad5f691c2069a2cd152eb2b9d559965a89d50a76964801654691c",
+        "examples/wide-passage.json": "b8dccf4daca733314dc532ec88243daa2022c9b6403f611ba7f0e39aa4b37a6b",
+        "examples/workstations.json": "25ecb0cba3a3f94e865609ce57bbc3ac35a0286d3b459ef36b808b05b832da34",
+        "references/joint-circulation-contract.md": "2d7471ee36dd7933ce57d5d33596b46e3867016f305bc3060ff7a5ef3a1f8cb5",
+        "references/layout-contract.md": "7d9d72306c1b0819ea934d9c7cb51674df257b24a0de63f1781724fc5011b279",
+        "references/wayfinding-contract.md": "1a9e39a4e5419b9daa492cf1fcc59ee06a402f828782c53edfd643a17dc29811",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/joint_circulation.py": "e38397082632f608463bf55fa2524fd850823201fe84b129b996a2de17ccef80",
+        "scripts/layout.py": "1e7d95a1897e6384c9ab7c9485be1b1061a87861d66890894c022e03c85bcf23",
+        "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+        "scripts/wayfinding.py": "909a9d49b780c0965096461058f7eadcaf055657fdb2a2bfd77fe85b76214f94",
+        "tests/test_joint_circulation.py": "2eaaddd5aca2f678c7a24cebff2b2ddabea52bfed0b2d9e6db1d98db1c6bb971",
+        "tests/test_layout.py": "2549c36c3308c52e6140d1118d3dc8272e18730e427817bab821cdd141fa9d08",
+        "tests/test_wayfinding.py": "a21edb02fad0e0bec7aaec9df5356d44be74b9ce213e23480021884cf8fafdfe"
+      },
+      "last_change_note": "Preserve offered rectangle placement and square-footprint reachability plus observation-dependent recoverable wayfinding from the newer backup; add exact two-actor joint circulation and minimum synchronized makespan with continuous relative-axis overlap, separate horizon/search limits and exhaustive obstruction.",
+      "name": "functional-spatial-layout-synthesis",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/functional-spatial-layout-synthesis.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
+    },
+    {
+      "files": {
         "SKILL.md": "013ddc9a635e0c5daeba92ef603f3d25701fe05eb5c664544b45c19b36c933e3",
         "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
         "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",

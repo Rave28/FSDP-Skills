@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F2.5 local candidate verified; admission pending
+
+Functional Spatial Layout Synthesis v1.2-local; exact 20-file owner tree `1c36935b0de7d85a0bb691e7adb2827f516f6331`. Preserve the richer 16-file backup, including recoverable wayfinding and minimum signs (15 unchanged files, SKILL.md extended, four resources added). Exact two-actor joint circulation, synchronized minimum makespan, continuous relative-axis overlap, exhaustive obstruction and separate search/horizon limits. Prior local receipt: 27/27 methods (16 preserved + 11 new), 50 independent layer-oracle cases, exhaustive small-grid motion comparisons, eleven matching historical CLI comparisons. Example passing bay minimum makespan 4; separate individual reachability does not imply joint feasibility. All 20 Git blobs verified. No native installation, actual accessibility/safety validation, or measured model benefit.
+
+Independent candidate staging after observed geometry merge; do not merge this PR until geometry admission main CI is verified. Record both distinct owner admission receipts in a final receipt-only PR after their exact PR/main CI evidence is complete; no status promotion from staging.
+
+159 reconciled, 30 ordinary pending and two IN_PROGRESS on candidate branch, 16 special, 48 excluded; W06F2 3/5 recorded, 34/48 effective batches closed. Geometry owner is merged but its separate admission receipt remains pending.
+
+## Next exact run card — W06F2.5 remote admission and final closure
+
+`W06F2_05_COMPLETE_REMOTE_ADMISSION_AND_VERIFY`
+
+Verify geometry main CI, layout PR and main CI, exact owner trees and all prior owner/catalog/scope preservation, then record both owner admission receipts and cumulative W06F2 closure in a separate receipt-only PR. Do not start W06G1 in this closure slice.
+
 ## Current checkpoint — W06F2.4 local candidate verified; admission pending
 
 Computational Geometry Synthesis v1.1-local; exact 14-file owner tree `ca6617c5f1b4c1fc28fe47539f1b1384b34b3f02`. Preserve nine baseline files, extend SKILL.md and add four resources. Exact two-body piecewise-linear launch-delay projection, occupied endpoints, closed-contact forbidden intervals, safe endpoint flags and attaining witnesses. Prior local receipt: 23/23 methods (12 preserved + 11 new), 64 generated fixed-delay cases, nine matching historical CLI comparisons. Example forbidden [0,2], safe (2,6]. All 14 Git blobs verified. No native installation, actual physical safety, or measured model benefit.

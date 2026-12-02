@@ -1,0 +1,320 @@
+{
+  "base_main": "4e0ec5a162fd08cb1450cabe6e762250a0f157f0",
+  "base_tree": "07ae9dfe3f53c08ad2f71f8af0fd74f18a52a593",
+  "decision": "ENHANCE_EXACT_JOINT_CIRCULATION",
+  "functional_delta": "Preserve offered rectangle placement and square-footprint reachability plus observation-dependent recoverable wayfinding from the newer backup; add exact two-actor joint circulation and minimum synchronized makespan with continuous relative-axis overlap, separate horizon/search limits and exhaustive obstruction.",
+  "limits": [
+    "Exact declared model only; no actual physical, safety, accessibility or manufacturing validation.",
+    "No native installation, measured model benefit, or global novelty claim.",
+    "No full local repository checkout; direct git transport DNS unavailable. Remote repository-wide tests must be observed separately."
+  ],
+  "local_evidence": {
+    "added": [
+      "examples/passing-bay.json",
+      "references/joint-circulation-contract.md",
+      "scripts/joint_circulation.py",
+      "tests/test_joint_circulation.py"
+    ],
+    "all": 27,
+    "baseline": 16,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example": {
+      "actors": [
+        "a",
+        "b"
+      ],
+      "individual_distances": {
+        "a": 2,
+        "b": 2
+      },
+      "layer_sizes": [
+        1,
+        7,
+        10,
+        11,
+        1
+      ],
+      "makespan": 4,
+      "schedule": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "scope": "Two axis-aligned translating square footprints; synchronous unit moves or wait; contact allowed, positive-area overlap forbidden.",
+      "status": "MINIMUM_MAKESPAN",
+      "visited": 30
+    },
+    "generated_cases": {
+      "new_independent_layer_oracle_cases": 50,
+      "new_motion_exhaustive": "all ordered pairs of 3x3 anchors and legal one-cell moves, four size pairs",
+      "old_layout_cases": 60,
+      "old_wayfinding_cases": 60
+    },
+    "green": "PASS",
+    "new": 11,
+    "preserved_cli_replay": {
+      "comparisons": 11,
+      "records": [
+        {
+          "example": "wide-clear.json",
+          "result": [
+            0,
+            "732bf4cdafe80ffccf8d00ba13f579576ed5e160ab3a1ab73799db0603ecf68a",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "mount"
+        },
+        {
+          "example": "wide-passage.json",
+          "result": [
+            0,
+            "2226ae4bd0790abc2de89a5eee69346e44691f6781dcb7f9ff0a5b0c5782fb50",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "mount"
+        },
+        {
+          "example": "workstations.json",
+          "result": [
+            0,
+            "c57f0ddd0b2df5f9566277ff10cfdefc31f8668d3743aed176f3e2fd0dc4ce24",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "mount"
+        },
+        {
+          "example": "ambiguous-junctions.json",
+          "result": [
+            0,
+            "de3aa01a1a954363ddad0dc6b1f8494cc0bcf6b3013c5f979038e1f29acd70ad",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "backup"
+        },
+        {
+          "example": "recoverable-gallery-route.json",
+          "result": [
+            0,
+            "a705d5e09edc5f4823978f175f39a4f5132df4d840daba4fa3e500b177b748e1",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "backup"
+        },
+        {
+          "example": "wide-clear.json",
+          "result": [
+            0,
+            "732bf4cdafe80ffccf8d00ba13f579576ed5e160ab3a1ab73799db0603ecf68a",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "backup"
+        },
+        {
+          "example": "wide-passage.json",
+          "result": [
+            0,
+            "2226ae4bd0790abc2de89a5eee69346e44691f6781dcb7f9ff0a5b0c5782fb50",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "backup"
+        },
+        {
+          "example": "workstations.json",
+          "result": [
+            0,
+            "c57f0ddd0b2df5f9566277ff10cfdefc31f8668d3743aed176f3e2fd0dc4ce24",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "backup"
+        },
+        {
+          "example": "wide-clear.json",
+          "result": [
+            0,
+            "732bf4cdafe80ffccf8d00ba13f579576ed5e160ab3a1ab73799db0603ecf68a",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "1ee1cb2c2fc18cbb1fae77d6fdf841853178f5430e584f23b137344df4b434d8"
+        },
+        {
+          "example": "wide-passage.json",
+          "result": [
+            0,
+            "2226ae4bd0790abc2de89a5eee69346e44691f6781dcb7f9ff0a5b0c5782fb50",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "1ee1cb2c2fc18cbb1fae77d6fdf841853178f5430e584f23b137344df4b434d8"
+        },
+        {
+          "example": "workstations.json",
+          "result": [
+            0,
+            "c57f0ddd0b2df5f9566277ff10cfdefc31f8668d3743aed176f3e2fd0dc4ce24",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "1ee1cb2c2fc18cbb1fae77d6fdf841853178f5430e584f23b137344df4b434d8"
+        }
+      ]
+    },
+    "preserved_files": 15,
+    "red": "MODULE_NOT_FOUND_BEFORE_IMPLEMENTATION",
+    "tests_log_sha256": "788eda6c713e981b3265b0a89f00a51a0513ca74f0d7e04a0b1e1cfbeeea1d4d"
+  },
+  "name": "functional-spatial-layout-synthesis",
+  "operation_dispositions": {
+    "joint_circulation": "ADDED_DISTINCT_OPTIONAL_OPERATION",
+    "original_offered_placement_and_footprint_paths": "PRESERVED_BYTE_IDENTICAL",
+    "recoverable_wayfinding_and_minimum_signs": "PRESERVED_FROM_MORE_COMPLETE_BACKUP"
+  },
+  "package_bytes": 25415,
+  "package_sha256": "97344b8009641cd13d277c566d55ce1ce8a7741f48eeb337f68816702f126f21",
+  "rollback": {
+    "base_main": "4e0ec5a162fd08cb1450cabe6e762250a0f157f0",
+    "base_tree": "07ae9dfe3f53c08ad2f71f8af0fd74f18a52a593",
+    "method": "Revert only scoped admission and dependent receipt after review; preserve prior owners and records.",
+    "owner_was_absent": true
+  },
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "b9753112814eb6aa1cfbca943820f1fb84d6311be1895fa1c7883be75085b18f",
+    "agents/openai.yaml": "5eee1766885cf3a9f8893cfd1e9060b92b4bdd58dad5814874ae50e3d25e6087",
+    "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+    "examples/ambiguous-junctions.json": "e24fabf59066e44150a52bf75ea4192866a6e537f2ddb706837d11ab3a8a61f5",
+    "examples/passing-bay.json": "fd1f33e6850beb8a6d6d266f96de0cbe420c62f4b9dcba7c9cf06918236720a1",
+    "examples/recoverable-gallery-route.json": "5c5993af0c7f2f07f49d9ed42639e4c943b6ee95dd0b06174a99fc6813b8af06",
+    "examples/wide-clear.json": "76fd96ccc6dad5f691c2069a2cd152eb2b9d559965a89d50a76964801654691c",
+    "examples/wide-passage.json": "b8dccf4daca733314dc532ec88243daa2022c9b6403f611ba7f0e39aa4b37a6b",
+    "examples/workstations.json": "25ecb0cba3a3f94e865609ce57bbc3ac35a0286d3b459ef36b808b05b832da34",
+    "references/joint-circulation-contract.md": "2d7471ee36dd7933ce57d5d33596b46e3867016f305bc3060ff7a5ef3a1f8cb5",
+    "references/layout-contract.md": "7d9d72306c1b0819ea934d9c7cb51674df257b24a0de63f1781724fc5011b279",
+    "references/wayfinding-contract.md": "1a9e39a4e5419b9daa492cf1fcc59ee06a402f828782c53edfd643a17dc29811",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/joint_circulation.py": "e38397082632f608463bf55fa2524fd850823201fe84b129b996a2de17ccef80",
+    "scripts/layout.py": "1e7d95a1897e6384c9ab7c9485be1b1061a87861d66890894c022e03c85bcf23",
+    "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+    "scripts/wayfinding.py": "909a9d49b780c0965096461058f7eadcaf055657fdb2a2bfd77fe85b76214f94",
+    "tests/test_joint_circulation.py": "2eaaddd5aca2f678c7a24cebff2b2ddabea52bfed0b2d9e6db1d98db1c6bb971",
+    "tests/test_layout.py": "2549c36c3308c52e6140d1118d3dc8272e18730e427817bab821cdd141fa9d08",
+    "tests/test_wayfinding.py": "a21edb02fad0e0bec7aaec9df5356d44be74b9ce213e23480021884cf8fafdfe"
+  },
+  "selected_git_blobs": {
+    "SKILL.md": "140cf0b7bed0b2b6f4566b509592d6ec881d5482",
+    "agents/openai.yaml": "d2996ccd7129e2828479bf25c35d33cc13ee9379",
+    "assets/icon.svg": "f387e96b74b4a2a407760075db8859a99fdf91f1",
+    "examples/ambiguous-junctions.json": "378565fe3883256255e31355803ee1e538336e44",
+    "examples/passing-bay.json": "4b75febebc7a8417e7ab1f437d6f57d7fe716334",
+    "examples/recoverable-gallery-route.json": "ccf68ae0e5e4504eadbda8a6f6c15d911bb083fd",
+    "examples/wide-clear.json": "ecd16d1335c3316c7d3cd45b8ec58ab636ccac2e",
+    "examples/wide-passage.json": "3f167e7d38b1fb9be97d879142f3bcf9530ad4be",
+    "examples/workstations.json": "847c505a551c9601100f5cd66132d98d958150a2",
+    "references/joint-circulation-contract.md": "6eaae6a3acd0d3e1a32f3900cd62af00d4adeadf",
+    "references/layout-contract.md": "3b892e5c5d27be62e37208e2009acfe4d34aa05e",
+    "references/wayfinding-contract.md": "4333114a5f09a3720d265c5df90188280c34c0e4",
+    "scripts/exact_io.py": "91f4e5b325bb69b689179050799452555789634f",
+    "scripts/joint_circulation.py": "c690d1626e8ca55772bc047962830d2091b45ed4",
+    "scripts/layout.py": "640bcdc43d6ea0fb4633b95a9c7fcfc9b7a64a3f",
+    "scripts/wave019_io.py": "5d4ecf25436d9cf94fc8969d48882251435b8ec5",
+    "scripts/wayfinding.py": "d552745583033168d0d5de5f6a67927fe580f40e",
+    "tests/test_joint_circulation.py": "10966dcea7326921604517b7a0d40387dc462bed",
+    "tests/test_layout.py": "abe9faa67c27c57aebab19fcbe42b049688beaaa",
+    "tests/test_wayfinding.py": "c0b793bbdf7ca7f7f2223515b63039116554a4f2"
+  },
+  "selected_git_tree": "1c36935b0de7d85a0bb691e7adb2827f516f6331",
+  "source_binding": {
+    "backup_entry_pin": "5b05df10667cefefaaa06d63e52d9b0822bfb35c7c9f86fd9541cc4983b6d9d9",
+    "handoff": "FSDP-RM1-W06F2.03-20261202-RETURN-V1",
+    "handoff_sha256": "907293820b7a8398cf24552a4ff26b10b524ffc0f5e4461f6e55cd209ae46271",
+    "historical_package_crc_and_member_identity": "VERIFIED",
+    "historical_tree_ids": [
+      "1ee1cb2c2fc18cbb1fae77d6fdf841853178f5430e584f23b137344df4b434d8"
+    ],
+    "mount_backup_delta": {
+      "added": [],
+      "changed": [
+        "SKILL.md",
+        "assets/icon.svg"
+      ],
+      "removed": [
+        "examples/ambiguous-junctions.json",
+        "examples/recoverable-gallery-route.json",
+        "references/wayfinding-contract.md",
+        "scripts/wave019_io.py",
+        "scripts/wayfinding.py",
+        "tests/test_wayfinding.py"
+      ]
+    },
+    "mount_entry_pin": "2588edb80237bc0fa6d757145249d3137857d49623743a8eb187e91f02a031ce",
+    "mount_git_tree": "21604bfc36c29f22d5ca6a2ed7e86ffc5357fce0",
+    "original_packages_verified": [
+      "2c7bcc159d12e0caa0a8035b8ff46f37ab9b9f3318bb56e2cbb993b18f89ddef"
+    ],
+    "owner_source_binding_sha256": "d5c0b07ef0ad10c4f6b19e88aecdb0bcdce90ab76d4ed067f4f3cd8ab996e745",
+    "seed_entry_pin": "2588edb80237bc0fa6d757145249d3137857d49623743a8eb187e91f02a031ce",
+    "seed_status": "MATCHING_ENTRY_BYTES",
+    "selected_baseline": "backup",
+    "selected_baseline_git_tree": "ab96d5af0405542fb774ec9f6aa484d0201a93f6",
+    "ui_disposition": "Preserve backup UI; mount/historical variants retained in incoming handoff.",
+    "whole_parent_archive_rehash": "NOT_PERFORMED"
+  },
+  "stage": "W06F2.5",
+  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "validation": {
+    "dependencies": "Python standard library only",
+    "local_owner_suite": "PASS",
+    "package_validator": "PASS",
+    "remote_owner_tree": "MATCH_20_BLOBS",
+    "repository_wide": "PENDING_PR_CI",
+    "required_ci_step": "W06F2.5 exact joint circulation and preserved spatial layout regressions",
+    "zip_integrity": "PASS"
+  },
+  "version": "1.2-local"
+}
