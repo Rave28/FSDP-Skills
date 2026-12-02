@@ -389,3 +389,8 @@
 ## Reconciliation W05D2.1 (2026-12-02)
 
 - Select exact Literary, Narrative & Aesthetic Reasoning v1.0: all 11 backup/mounted files retained, all historical functional resources accounted for; no instruction or helper change. Add four fresh regression contrasts for reader/character knowledge separation and disclosure order. Original 13 tests, four fresh tests and three CLI examples passed locally; package validated. Repository admission awaits exact-tree PR and main CI. No native installation or measured reader/model benefit.
+
+## Reconciliation W05D2.2-4 (2026-12-02)
+
+- Observe W05D2.1 admission via PR #68 and successful PR/main CI. Select exact mounted Linguistic Structure and Meaning 1.0, Historical Contextual Interpretation 1.0 and Scientific Cultural Collection Stewardship 1.1. No owner resource changes. Record two backup icon differences and retain current icons. Preserve complete historical functional closure.
+- Add four shared finite contrast tests and fictional desk interpretation. Original 27 owner tests, four shared tests and five CLI examples passed locally. No automatic historical assessment, actual audience response, authenticity, rights or model-benefit claim. Await exact-tree PR/main CI before closing the batch.

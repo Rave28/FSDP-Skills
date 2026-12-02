@@ -1,0 +1,153 @@
+{
+  "mode": "exhibit_preview",
+  "context": "synthetic",
+  "records": [
+    {
+      "id": "gauge",
+      "kind": "object",
+      "title": "Rain gauge No. 4",
+      "parents": [],
+      "preview_scopes": [
+        "preview_metadata",
+        "preview_media"
+      ],
+      "locator": "Fictional collection record gauge"
+    },
+    {
+      "id": "notebook",
+      "kind": "document",
+      "title": "Workshop notebook",
+      "parents": [],
+      "preview_scopes": [
+        "preview_metadata",
+        "preview_media"
+      ],
+      "locator": "Fictional collection record notebook"
+    },
+    {
+      "id": "inventory",
+      "kind": "document",
+      "title": "Inventory card",
+      "parents": [],
+      "preview_scopes": [
+        "preview_metadata",
+        "preview_media"
+      ],
+      "locator": "Fictional collection record inventory"
+    },
+    {
+      "id": "photo",
+      "kind": "digitization",
+      "title": "Photograph of gauge",
+      "parents": [
+        "gauge"
+      ],
+      "preview_scopes": [
+        "preview_metadata",
+        "preview_media"
+      ],
+      "locator": "Fictional collection record photo"
+    },
+    {
+      "id": "private_note",
+      "kind": "document",
+      "title": "Restricted note",
+      "parents": [],
+      "preview_scopes": [],
+      "locator": "Fictional collection record private_note"
+    },
+    {
+      "id": "reconstruction",
+      "kind": "reconstruction",
+      "title": "Illustrative reconstruction",
+      "parents": [
+        "gauge",
+        "private_note"
+      ],
+      "preview_scopes": [
+        "preview_metadata",
+        "preview_media"
+      ],
+      "locator": "Fictional collection record reconstruction"
+    },
+    {
+      "id": "model",
+      "kind": "model_output",
+      "title": "Seasonal water model",
+      "parents": [],
+      "preview_scopes": [
+        "preview_metadata",
+        "preview_media"
+      ],
+      "locator": "Fictional collection record model"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "a1",
+      "subject": "gauge",
+      "source": "notebook",
+      "field": "manufacture_year",
+      "value": "1962",
+      "kind": "reported"
+    },
+    {
+      "id": "a2",
+      "subject": "gauge",
+      "source": "inventory",
+      "field": "manufacture_year",
+      "value": "1964",
+      "kind": "reported"
+    },
+    {
+      "id": "a3",
+      "subject": "gauge",
+      "source": "notebook",
+      "field": "purpose",
+      "value": "Demonstrating rainfall measurement",
+      "kind": "reported"
+    },
+    {
+      "id": "a4",
+      "subject": "gauge",
+      "source": "private_note",
+      "field": "maker",
+      "value": "PRIVATE_PLACEHOLDER_DO_NOT_DISPLAY",
+      "kind": "reported"
+    },
+    {
+      "id": "a5",
+      "subject": "model",
+      "source": "model",
+      "field": "status",
+      "value": "Hypothetical simulation",
+      "kind": "observed"
+    }
+  ],
+  "exhibit": [
+    {
+      "record": "gauge",
+      "fields": [
+        "manufacture_year",
+        "purpose",
+        "maker",
+        "location_history"
+      ],
+      "media": "photo"
+    },
+    {
+      "record": "gauge",
+      "fields": [
+        "manufacture_year"
+      ],
+      "media": "reconstruction"
+    },
+    {
+      "record": "model",
+      "fields": [
+        "status"
+      ],
+      "media": "model"
+    }
+  ]
+}

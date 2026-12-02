@@ -1,5 +1,13 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W05D2.1 admitted; W05D2.2-4 locally verified, repository closure pending
+
+Literary Narrative Aesthetic Reasoning v1.0 KEEP_EXACT merged via PR #68, PR CI 46789922617 and main CI 46791111887 successful on exact reviewed tree. Remaining three selected owners: Linguistic Structure and Meaning v1.0, Historical Contextual Interpretation v1.0, Scientific Cultural Collection Stewardship v1.1; KEEP_EXACT_MOUNT. 26 files, all original mounted resources unchanged, 24 complete historical file occurrences, three exact original owner ZIPs and three validated selected ZIPs. Parent backup and vault verified; two backup icons differ from current mount, selected current icons retained. Complete seed container unverified. 27 original local methods plus four shared fresh methods passed, five original CLI examples; historical interpretation is a fictional desk contrast without automated scoring. Together with W05D2.1, 48 distinct local methods and eight CLI examples. See `docs/W05D2_MEANING_AND_PROVENANCE.md` and owner receipts. All 122 previously admitted repository trees and catalog entries unchanged. No source fabrication, actual reception, rights claim, native installation or model-benefit claim.
+
+121 active reconciled, 67 ordinary pending, three in progress, 16 special, 48 excluded; 25/48 active batches closed. Preserve original 255/57 and effective 207/48, W02H protection, W04D browser limitation, and six excluded project families. Next `W05D2_02_04_REPOSITORY_ADMISSION_AND_CI_CLOSURE`; close W05D2 only after exact PR and main CI. W06B1 rank 28 is outside this execution request.
+
+## Previous checkpoints and planning records (retained for provenance; superseded where stated)
+
 ## Current checkpoint — W05D2.1 locally verified; exact repository admission pending
 
 Literary Narrative Aesthetic Reasoning v1.0 KEEP_EXACT: all 11 mounted files match the exact original backup; one complete historical map (10 occurrences), exact owner ZIP and reader body verified. No changed owner resources. Selected owner tree `e0bbff7c9793ebb8bfa668b2a13762b45dffbff1`; 13 original and four fresh methods passed locally, three CLI contrasts matched, validated complete package. Fresh finite paired histories have identical reader disclosure but distinct character knowledge; a literal viewpoint commitment discriminates, while a discourse reorder changes only reader prerequisites. No actual reader-response, intention, interpretation correctness or model-improvement claim. 121 prior repository owner trees and catalog entries unchanged. See `provenance/reconciliation/literary-narrative-aesthetic-reasoning.json`. The other three W05D2 owners are unstarted.

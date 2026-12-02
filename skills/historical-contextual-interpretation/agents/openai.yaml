@@ -1,0 +1,12 @@
+interface:
+  display_name: Historical & Contextual Interpretation
+  short_description: Interpret concepts, texts and practices in historical context
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

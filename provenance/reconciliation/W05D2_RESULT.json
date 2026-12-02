@@ -1,0 +1,86 @@
+{
+  "batch": "W05D2",
+  "state": "PARTIAL_ADMITTED_REMAINING_LOCAL_VERIFIED",
+  "batch_closed": false,
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "baseline_members": 4,
+  "active_members": 4,
+  "excluded_members": 0,
+  "active_completed": 1,
+  "base_before_admission": "2a56c8783e401b27fa74827f17036ebdf8354ade",
+  "owners": [
+    {
+      "name": "literary-narrative-aesthetic-reasoning",
+      "version": "1.0",
+      "decision": "KEEP_EXACT",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+      "tree": "e0bbff7c9793ebb8bfa668b2a13762b45dffbff1",
+      "receipt": "provenance/reconciliation/literary-narrative-aesthetic-reasoning.json"
+    },
+    {
+      "name": "linguistic-structure-and-meaning",
+      "version": "1.0",
+      "decision": "KEEP_EXACT_MOUNT",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "tree": "b2581be393e792acfe94639df07fe7abaa1bcd8c",
+      "receipt": "provenance/reconciliation/linguistic-structure-and-meaning.json"
+    },
+    {
+      "name": "historical-contextual-interpretation",
+      "version": "1.0",
+      "decision": "KEEP_EXACT_MOUNT",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "tree": "70b5872de6192f49031cc432c8543059cc75dc68",
+      "receipt": "provenance/reconciliation/historical-contextual-interpretation.json"
+    },
+    {
+      "name": "scientific-cultural-collection-stewardship",
+      "version": "1.1",
+      "decision": "KEEP_EXACT_MOUNT",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "tree": "42e54315a7c604386241fd81b4fd74ec7805390d",
+      "receipt": "provenance/reconciliation/scientific-cultural-collection-stewardship.json"
+    }
+  ],
+  "source_evidence": {
+    "complete_historical_maps": 4,
+    "historical_file_occurrences": 34,
+    "exact_original_owner_zips": 4,
+    "selected_files": 37,
+    "original_mount_files_unchanged": 37,
+    "backup_icon_differences": 2,
+    "backup_container_verified": true,
+    "vault_verified": true,
+    "seed_entry_pins_matched": 4,
+    "seed_container_verified": false
+  },
+  "local_evidence": {
+    "distinct_methods": 48,
+    "original_owner_methods": 40,
+    "shared_methods": 8,
+    "original_cli_examples": 8,
+    "validated_selected_packages": 4,
+    "historical_interpretation": "Desk contrast, not executable score",
+    "composition_ref": "docs/W05D2_MEANING_AND_PROVENANCE.md"
+  },
+  "limits": [
+    "No functional owner changes, actual historical truth or speaker intent, audience reception, actual legal display rights/authenticity, publication, native installation or model benefit. Complete original seed container unverified.",
+    "W04D browser-runtime gap retained. No protected or excluded work."
+  ],
+  "workfront_after_current_slice": {
+    "active_reconciled": 121,
+    "ordinary_pending": 67,
+    "in_progress": 3,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  },
+  "effective_scope": {
+    "original_names": 255,
+    "original_batches": 57,
+    "active_names": 207,
+    "active_batches": 48,
+    "active_batches_closed": 25
+  },
+  "next": "W05D2_02_04_REPOSITORY_ADMISSION_AND_CI_CLOSURE"
+}
