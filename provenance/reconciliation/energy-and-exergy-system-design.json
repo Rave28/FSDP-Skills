@@ -3,7 +3,7 @@
   "stage": "W06F1.3",
   "version": "1.1-local",
   "decision": "ENHANCE_FINITE_TEMPERATURE_QUALIFIED_UTILITY_MENU_CERTIFICATES",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "3aa25995b322fc1d57a7a1f051ce1714d7b87de7",
   "base_tree": "bee7d26eeffd2674e56860c55f397bc532b85c79",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -133,13 +133,27 @@
         0,
         1
       ]
-    ]
+    ],
+    "supplementary_local_checks": {
+      "scale_certificate_cases": 80,
+      "feasible": 12,
+      "infeasible": 68,
+      "scope": "Exact simultaneous rational duty and absolute-temperature scaling; verify heat, entropy, exergy and cut scaling plus certificate replay without optimizing. Executed separately against unchanged candidate.",
+      "suboptimal_feasible_certificate": {
+        "external_heating": "30",
+        "alternative_entropy": "113/1400",
+        "optimal_entropy": "663/15400",
+        "excess_transfer_exergy_destruction": "870/77",
+        "rejected_false_optimality": true
+      }
+    }
   },
-  "validation": "22 local methods, 100 new independent small finite-menu enumeration cases, preserved 80 original recovery cases, three original CLI results byte-identical, exact source and 14-file valid package. PR and main CI pending.",
+  "validation": "22 local methods, 100 new independent enumeration cases and 80 preserved original recovery cases; 3 original CLI outputs byte-identical across original, backup and candidate; 80 supplementary rational scaling/replay checks and a feasible suboptimal false-certificate rejection. Exact 14-member validated package; exact PR and main CI successful (74/74 steps each), logs bind 22 owner tests and exact thermodynamic result. Receipt-only CI separate.",
   "limits": [
     "Declared divisible isothermal direct-transfer menus, no heat pumps, utility production losses, finite-rate hardware or time coupling. No scientific novelty or measured model benefit claimed.",
     "Full seed container unavailable; entrypoint pin matched. Historical lead P06 conditional and T01 held; no broader account-history completeness claim.",
-    "Only W06F1.3; no installation or protected/excluded owner development."
+    "Only W06F1.3; no installation or protected/excluded owner development.",
+    "Full repository local regression suite not run; actual GitHub CI and tree verification used. Supplementary 80 checks and adverse certificate test are local observations, not part of the packaged 22-method suite."
   ],
   "rollback": "Scoped PR revert; retain exact backup and prior admitted owners.",
   "predecessor_receipt": {
@@ -149,5 +163,57 @@
     "main_ci": 46906986859,
     "main_ci_conclusion": "success",
     "successful_steps": 73
+  },
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 93,
+    "pr_head": "05f76b699e523bfdac0049f68f1c499269b1b5be",
+    "pr_ci": 46911066085,
+    "pr_ci_attempt": 1,
+    "pr_ci_job": 143566320379,
+    "pr_ci_conclusion": "success",
+    "pr_test_merge": "3800b3dffa5783cd65e38575e1a39b60f82d6acb",
+    "pr_successful_steps": 74,
+    "merge": "97906c19fa9c845c10147423843165754797acdc",
+    "reviewed_repository_tree": "43e5c959b962766e09ab74ab8f3a7eda9f2f2eec",
+    "observed_main_tree": "43e5c959b962766e09ab74ab8f3a7eda9f2f2eec",
+    "main_ci": 46911320648,
+    "main_ci_attempt": 1,
+    "main_ci_job": 143567227095,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "successful_steps": 74,
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06I ecological biological and transport evidence regressions",
+      "W06F1.1 continuum contact and variational certificate regressions",
+      "W06F1.2 electrical multiport and passive power certificate regressions",
+      "W06F1.3 energy and exergy utility-menu certificate regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      22
+    ],
+    "observed_main_test_methods": [
+      22
+    ],
+    "verified_checkout_logs": {
+      "pr": "3800b3dffa5783cd65e38575e1a39b60f82d6acb",
+      "main": "97906c19fa9c845c10147423843165754797acdc"
+    },
+    "observed_utility_example": {
+      "status": "OPTIMAL_DIRECT_UTILITY_PLAN",
+      "transfer_entropy_generation": "663/15400",
+      "transfer_exergy_destruction": "1989/154"
+    },
+    "scope": "One exact energy/exergy owner; all 154 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No hardware validation, native installation or measured cognitive benefit."
   }
 }

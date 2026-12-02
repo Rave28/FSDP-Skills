@@ -1,5 +1,10 @@
 # Changelog
 
+## W06F1.3 energy/exergy owner admitted (2026-12-02)
+
+- Exact finite utility-menu owner tree `ea2cb58d9271be5c9c8cf8ce815280854c1bce88`; 22/22 local methods, 100 new independent enumeration cases, three original CLI results byte-identical, 80 supplementary scale/certificate checks and a feasible suboptimal false-certificate rejection. Preserve prior heat/work and recovery operations. PR #93 CI 46911066085 and main CI 46911320648 each successful (74/74); merge `97906c19fa9c845c10147423843165754797acdc`, reviewed tree `43e5c959b962766e09ab74ab8f3a7eda9f2f2eec`.
+- Record 154 reconciled, 37 pending, 16 special, 48 excluded; W06F1 3/5 and 33/48 effective batches closed. Receipt-only CI separate. No hardware validation, installation or measured cognitive benefit.
+
 ## W06F1.3 candidate — finite temperature-qualified utility menus (2026-12-02)
 
 - Admit exact locally verified energy/exergy candidate for CI review: finite heater/cooler capacity and temperature constraints, capped internal pairs, mandatory duty closure, lexicographic minimum heating then transfer entropy, independently checked cut or residual-potential certificate. Preserve all original operations; 22 local tests, 100 new direct enumeration cases, 80 preserved recovery cases, three byte-identical original CLI outputs; 14 exact package members. Candidate Git tree `ea2cb58d9271be5c9c8cf8ce815280854c1bce88`.
