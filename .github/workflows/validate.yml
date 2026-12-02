@@ -242,3 +242,7 @@ jobs:
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s tests/w06c2 -v
       - name: W06D2.1 astronomical exposure and model-boundary regressions
         run: python3 -B -m unittest discover -s skills/astronomical-observation-design/tests -v
+      - name: W06D2.2 optical ray-transfer and aperture support regressions
+        run: |
+          python3 -B -m unittest discover -s skills/optical-system-synthesis/tests -v
+          python3 -B tests/w06d2/check_optical_ray_support.py

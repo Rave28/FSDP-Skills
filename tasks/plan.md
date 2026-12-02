@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06D2.2 candidate verified; remote admission pending
+
+W06D2.1 receipt PR #78 merged `04e41dbf02fd65c14c4adb3cbdfdac6a3d6a00e1`, final main CI 46811593714 successful, exact tree `79a4b1e96858ab5b0d81fc9ab1a38276b8660ccb`. Optical System Synthesis 1.1-local ENHANCE_EXACT_APERTURE_RAY_SUPPORT: ten-file current reader/mount, nine-file history, exact original archive/vault and backup (only icon differs; retain both source variants). 13 selected files, nine original bytes unchanged, SKILL.md revised and three files added; no removed paths. 13 original + seven new test methods passed, all three original CLI outputs byte-identical; independent exact scalar-propagation/half-plane vertex oracle matches 160 chains. Same ABCD matrix, distinct aperture-admitted output-height support and exact corner witnesses; geometric area is not flux. Exact selected tree `855483d96ac365b3aefa675c0011c9c97ade9dc1` matches local. 137 reconciled, 53 ordinary pending, one in progress, 16 special, 48 excluded; 29/48 effective batches closed. W06D2.3 remains REVIEW_PENDING. No native installation or measured model benefit.
+
+## Next exact run card — complete W06D2.2 admission
+
+`W06D2_02_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION`
+
+Observe exact PR/main CI; record only verified owner closure. W06D2.3 remains a separate scoped development task. Preserve previous checkpoints below.
+
+
 ## Current checkpoint — W06D2.1 admitted; W06D2 remains open
 
 Astronomical Observation Design 1.0.1-local REPAIR_MODEL_FIELD_BOUNDARY: exact nine-file owner tree `16f2cd4ac7f15a656142215508aa59ac93dc8268`, prior local 14/14 tests and byte-identical CLI output. PR #77 head `4c4611ec3b48dae915cf019c786b23f63287bf9b`, PR CI 46810958042 successful (14 tests observed in job logs), merged `e6efafc963e9d58abe2582536b2b34745934edb1`, exact reviewed/main tree `634b3cf86ed8eccf7695e1d18c9de626cc62ad84`, main push CI 46811108888 successful including required astronomical regressions. Preserve 137 previous owner trees and all earlier evidence. Receipt-only closure verification separate. No native installation or measured model improvement.
