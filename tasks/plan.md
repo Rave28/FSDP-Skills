@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W04D complete within corrected owner scope
+
+W04D rank 24: four in-scope owners reconciled via PR #60 at `aa1705478c9682324a6b7d44edf01966e1c7fde1`, reviewed/main tree `c39bcc4bc9acc70fa33820f6c8982a21d01b8d36`; PR CI 46778112360 and main CI 46778237234 successful, including the preserved scientific and observable state contracts. Code Simplification 1.1-local, Performance Optimization 1.2-local, Frontend UI Engineering and Browser Testing with DevTools 1.1-local, all ENHANCE. Four exact backup entrypoint pins and actual reader body hashes matched; 25 original mounted files, 21 unchanged, four enhanced entrypoints and five added resources; 30 selected files, four exact validated packages. No indexed standalone historical trees for these owners in the pinned vault; full parent backup/seed containers unverified. 25 original and ten shared methods passed, 1,620 finite transition contrasts, seven synthetic HTTP cases; eight methods reject the deliberately bad fixture. Two measured local warm workloads preserve exact results (n=2 direct faster ~4.51x, n=2048 vectorized faster ~3.60x by median ratios). Browser navigation administratively blocked; no DOM/AX/rendering/live-provider evidence; optional browser-specific runner path remains unverified and must not be treated as passed. No installation, deployment, paid operation, protected replay or model-benefit claim. 108 prior owner trees unchanged. See `provenance/reconciliation/W04D_RESULT.json`, `W04D_BENCHMARK_EVIDENCE.json`, owner receipts and `docs/W04D_OBSERVABLE_OUTCOMES.md`.
+
+111 active reconciled, 80 ordinary pending, 16 special, 48 excluded; no blocked/in-progress workfront rows (browser runtime capability check remains separately unresolved). 23/48 active batches complete. Preserve original 255/57 and effective 207/48; W02H remains protected.
+
+## Next exact run card — W05C.1 (not started)
+
+`W05C_01_ENTREPRENEURIAL_PRODUCT_DISCOVERY_CUMULATIVE_RECONCILIATION`
+
+Follow W05C rank 25 in scheduled member order: entrepreneurial-product-discovery, market-mechanism-discovery, procurement-and-offer-comparison, multi-objective-decision-lens, strategic-communication-judgment. Rebind actual current main and exact reader/mount/historical sources; separate actual from hypothetical commitment, feasible offers and shared cash/delivery constraints, strategic incentives, complementary objectives and grounded audience-aware choice. Preserve scientific value separate from commercial assessment; use safe synthetic or admitted source-bound cases; no automatic purchase, spending, outreach, publication, installation or protected replay. Do not start until requested.
+
+## Previous checkpoints and planning record (retained for provenance; superseded where stated)
+
 ## Current checkpoint — W04D locally verified; exact repository admission pending
 
 W04D rank 24: all four ENHANCE: Code Simplification 1.1-local, Performance Optimization 1.2-local, Frontend UI Engineering and Browser Testing with DevTools 1.1-local. Four exact backup entrypoint pins and reader body hashes matched; 25 original files, 21 preserved unchanged, four entrypoints enhanced and five new resources; 30 selected files, four exact validated packages. No standalone indexed maps for these owners; parent backup/seed containers unverified. 25 original Performance and ten shared Node methods passed; 1,620 finite transitions and seven synthetic HTTP protocol cases; eight methods reject the deliberately bad fixture. Two measured local warm workloads preserve exact results (n=2 direct faster ~4.51x, n=2048 vectorized faster ~3.60x). Browser navigation denied by host, no DOM/AX/rendering/provider validation; optional browser runner branch remains unverified. See `provenance/reconciliation/W04D_LOCAL_EVIDENCE.json`, `W04D_BENCHMARK_EVIDENCE.json`, and `docs/W04D_OBSERVABLE_OUTCOMES.md`.
