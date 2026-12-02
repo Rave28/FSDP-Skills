@@ -1,0 +1,221 @@
+{
+  "name": "benign-formulation-design",
+  "stage": "W06F2.3",
+  "version": "1.1-local",
+  "decision": "ENHANCE_OBSERVATION_CONDITIONED_JOINT_FORMULATION",
+  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "base_main": "c67f1b98b6dbcf9fe0e7f9940e8cb71f42edda1b",
+  "base_tree": "1cef520fea4981580904aa53146e9558665ad0b4",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "handoff": "FSDP-RM1-W06F1-20261202",
+    "handoff_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "handoff_bytes_rehashed_current_session": true,
+    "owner_source_binding_sha256": "7c30e9c9efd1d485bd52b1efc1c21d724b6d371fc67e6444ce83a2fd3c447c1d",
+    "materialized_files": 28,
+    "mount_backup_identical": false,
+    "mount_backup_delta": [
+      "assets/icon.svg"
+    ],
+    "selected_baseline": "backup",
+    "selected_baseline_tree": "666fe164b1961731332c7f1e3ad4117275a84b28",
+    "mount_tree": "8c8f0dad6fbce1ce893791c57051ecdc98b694d8",
+    "selected_baseline_file_count": 9,
+    "mount_backup_seed_entry_sha256": "e25a3f38e7c0aa7b51fdec4a7ebe10644225301f739471493c62e6d1e589ab80",
+    "seed_status": "MATCHING_ENTRY_BYTES_NOT_WHOLE_SEED_CONTAINER_VERIFIED",
+    "historical_trees": [
+      {
+        "version": "1.0",
+        "file_count": 8,
+        "indexed_tree_sha256": "94785bf521645d1587982da82f281752f8dcf89c86d0fc8d776a549fb04774d4",
+        "git_tree": "ef714f7242eaf4d405175e66573a844f58a03ea4",
+        "original_zip_sha256": "0190812b58fadc02f667b9e44f2fdfd04ba59104aa21ed489dd2a4969889578b"
+      }
+    ],
+    "original_zip_members_and_crc": "VERIFIED_EXACT_HISTORICAL_TREE",
+    "historical_backup_delta": [
+      "agents/openai.yaml",
+      "assets/icon.svg added"
+    ],
+    "ui_disposition": "Preserve backup metadata and icon; retain mount icon and original UI in source capsule; all original scientific resources identical.",
+    "whole_original_parent_archive_rehash": "NOT_PERFORMED",
+    "research_lead_T03": "HOLD_ORIGINAL_FOR_CLAIM; source routing only, not evidence of actual industrial performance."
+  },
+  "selected_files": {
+    "SKILL.md": "b6dbcc45a1c245a0d63684cb5c02a965936cd2f78fb514aec894268a78274f6d",
+    "agents/openai.yaml": "ca13eadeaa1bdfb0e7c6a169fb6a7b8949509a4e7779e215097a64ecde475c2d",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/coupled-paint-proxies.json": "12755719f83df0b7f62ec7def4ced3a31939cbf2c8536e18eaed57cd29376623",
+    "examples/midpoint-contrast.json": "00976757d33349b4528499ba4558aa908425272f18c6e9fffd671f75d1de9f91",
+    "examples/paint-proxies.json": "36dfd1f220271cd9504adcdbb430b83d99b7169f206db51e5876b79d82678bcd",
+    "references/coupled-formulation-contract.md": "cb7a31a970abf734987cf056c2343808c21924b438b7e14015d5416718437d16",
+    "references/mixture-contract.md": "d57ee66ff39f6ea23b8873387f01a56cb9267a2116fbb224ffcfb3e567a151d9",
+    "scripts/coupled_formulation.py": "ece4bdd20792b90f97d8921ba8f9d6ee05ae6224790a71d864592243fbf6fb01",
+    "scripts/formulation.py": "6ed1c5e0e97fd2d7043e5dbcd26f5d4a8e2576363b9b7373e0849b1e13042649",
+    "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+    "tests/test_coupled_formulation.py": "855b99463d54aaee1dd99c027f1e332daa8c54197485c54970cce4cf9f659293",
+    "tests/test_formulation.py": "ba444770614a13799af0d1d82504d33a9c7e223949a3f897f4d88070cef614a7"
+  },
+  "package_sha256": "b29eb7b03684ae2c5712716473a129b911f9e8e69d0afd50baf2e3051d1934a2",
+  "package_bytes": 21539,
+  "selected_git_tree": "d2c95fff29169db8a5a87934126847ea1cf1a466",
+  "functional_delta": "Preserve coefficient-box quadratic mixture design and offset-canceling midpoint contrast; add exact common formulation under shared bounded affine uncertainty conditioned on hard linear observation bands. Rational vertex enumeration, finite-grid normalized signed margins, attained scalar response endpoints and incompatible-evidence separation. No actual material safety or performance, continuous-simplex infeasibility, or measured Skill benefit.",
+  "operation_dispositions": {
+    "independent_coefficient_box_design": "PRESERVED_BYTE_IDENTICAL",
+    "midpoint_contrast": "PRESERVED_BYTE_IDENTICAL",
+    "original_input_util": "PRESERVED_BYTE_IDENTICAL",
+    "observation_conditioned_joint_formulation": "ADDED_DISTINCT_OPTIONAL_OPERATION"
+  },
+  "local_evidence": {
+    "all": 19,
+    "baseline": 7,
+    "green": "PASS",
+    "new": 12,
+    "new_generated_cases": 60,
+    "prior_generated_cases": 45,
+    "red": "MODULE_NOT_FOUND_BEFORE_IMPLEMENTATION",
+    "preserved_files": 8,
+    "changed": [
+      "SKILL.md"
+    ],
+    "added": [
+      "examples/coupled-paint-proxies.json",
+      "references/coupled-formulation-contract.md",
+      "scripts/coupled_formulation.py",
+      "tests/test_coupled_formulation.py"
+    ],
+    "preserved_cli_replay": {
+      "bytes": 2727,
+      "comparisons": 6,
+      "records": [
+        {
+          "candidate": [
+            0,
+            "88d46955443e3d8a9249dfd2e034e8dbcb86fb08810d9ac3770bfae7f7c8f89a",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "example": "paint-proxies",
+          "observed": [
+            0,
+            "88d46955443e3d8a9249dfd2e034e8dbcb86fb08810d9ac3770bfae7f7c8f89a",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "backup",
+          "status": "MATCH"
+        },
+        {
+          "candidate": [
+            0,
+            "88d46955443e3d8a9249dfd2e034e8dbcb86fb08810d9ac3770bfae7f7c8f89a",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "example": "paint-proxies",
+          "observed": [
+            0,
+            "88d46955443e3d8a9249dfd2e034e8dbcb86fb08810d9ac3770bfae7f7c8f89a",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "mount",
+          "status": "MATCH"
+        },
+        {
+          "candidate": [
+            0,
+            "88d46955443e3d8a9249dfd2e034e8dbcb86fb08810d9ac3770bfae7f7c8f89a",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "example": "paint-proxies",
+          "observed": [
+            0,
+            "88d46955443e3d8a9249dfd2e034e8dbcb86fb08810d9ac3770bfae7f7c8f89a",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "original_v1.0",
+          "status": "MATCH"
+        },
+        {
+          "candidate": [
+            0,
+            "bfdb33443e4b65869f6d766f14b197bfa94f706e6de76afc0f1ce6eb38c531a3",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "example": "midpoint-contrast",
+          "observed": [
+            0,
+            "bfdb33443e4b65869f6d766f14b197bfa94f706e6de76afc0f1ce6eb38c531a3",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "backup",
+          "status": "MATCH"
+        },
+        {
+          "candidate": [
+            0,
+            "bfdb33443e4b65869f6d766f14b197bfa94f706e6de76afc0f1ce6eb38c531a3",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "example": "midpoint-contrast",
+          "observed": [
+            0,
+            "bfdb33443e4b65869f6d766f14b197bfa94f706e6de76afc0f1ce6eb38c531a3",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "mount",
+          "status": "MATCH"
+        },
+        {
+          "candidate": [
+            0,
+            "bfdb33443e4b65869f6d766f14b197bfa94f706e6de76afc0f1ce6eb38c531a3",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "example": "midpoint-contrast",
+          "observed": [
+            0,
+            "bfdb33443e4b65869f6d766f14b197bfa94f706e6de76afc0f1ce6eb38c531a3",
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          ],
+          "source": "original_v1.0",
+          "status": "MATCH"
+        }
+      ],
+      "sha256": "32fa797b7df30a5c7ada44794e65f112a2e19ce60945f3ef6e88b9226498a542"
+    },
+    "example": {
+      "coverage": [
+        "55/8",
+        "57/8"
+      ],
+      "feasible_count": 1,
+      "flexibility": [
+        "35/8",
+        "37/8"
+      ],
+      "lattice_points": 5,
+      "margin": "1/8",
+      "uncertainty_vertices": 6,
+      "unconditioned_margin": "-3/4"
+    },
+    "verification": "Baseline tests passed; new test module failed before implementation; all 19 tests passed after implementation and work-limit correction. Independent exact polygon-clipping oracle over 60 generated cases, boundary witnesses independently checked. Package validated, ZIP CRC and every member byte verified."
+  },
+  "validation": {
+    "package_validator": "PASS",
+    "zip_integrity": "PASS",
+    "remote_owner_tree": "MATCH_13_BLOBS",
+    "repository_wide": "PENDING_PR_CI",
+    "required_ci_step": "W06F2.3 benign formulation coupled uncertainty and preserved regressions",
+    "dependencies": "Python standard library only"
+  },
+  "limits": [
+    "Admitted quadratic mixture model, 1-3 bounded rational shared primitives, 0-8 linear observation bands, 2-5 components, finite grid and explicit positive property scales.",
+    "Separate contradictory hard evidence, empty admissible grid and computational SEARCH_LIMIT from robust finite-grid infeasibility.",
+    "No material compatibility, recipe, real-world safety, empirical property, continuous-simplex impossibility, statistical coverage, native installation or measured cognitive benefit.",
+    "No whole original parent archive rehash; T03 source remains on hold."
+  ],
+  "rollback": {
+    "base_main": "c67f1b98b6dbcf9fe0e7f9940e8cb71f42edda1b",
+    "base_tree": "1cef520fea4981580904aa53146e9558665ad0b4",
+    "owner_was_absent": true,
+    "method": "Revert only this admission and dependent receipt after review; preserve prior owners and records."
+  }
+}
