@@ -1,12 +1,12 @@
 {
   "batch": "W06F1",
-  "state": "W06F1_02_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "W06F1_02_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_OPEN",
   "batch_closed": false,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 5,
   "active_members": 5,
   "excluded_members": 0,
-  "active_completed": 1,
+  "active_completed": 2,
   "base_before_admission": "39bd6df0ff3958f3b656c24fdd0390ba0ed6e761",
   "predecessor_receipt": {
     "batch": "W06I",
@@ -34,7 +34,7 @@
       "version": "1.1-local",
       "decision": "ENHANCE_EXACT_MULTIPORT_LOAD_AND_POWER_CERTIFICATES",
       "tree": "b3bf3bf223fe8aee9e816eea8708aebd43884ba7",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/electrical-network-circuit-design.json"
     },
     {
@@ -105,12 +105,12 @@
     "active_batches": 48,
     "active_batches_closed": 33
   },
-  "next": "W06F1_02_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION",
+  "next": "W06F1_03_ENERGY_AND_EXERGY_SYSTEM_DESIGN_CUMULATIVE_RECONCILIATION",
   "limits": [
-    "Electrical candidate is a one-owner slice; continuum admission retained, three remaining W06F1 owners pending. Batch open; do not record electrical closure before exact PR and main CI.",
-    "Ideal linear circuit model only. No native installation, actual hardware validation, measured model uplift or protected/excluded work."
+    "Two of five W06F1 owners admitted; three siblings remain pending. W06F1 stays open; 33 of 48 effective batches closed.",
+    "Ideal linear models only. No native installation, actual hardware validation, measured model uplift or protected/excluded work."
   ],
-  "prior_partial_state": "W06F1_01_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_OPEN",
+  "prior_partial_state": "W06F1_02_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
   "observed_admissions": [
     {
       "pr": 89,
@@ -141,20 +141,68 @@
         26
       ],
       "scope": "One exact continuum owner admitted; all 152 prior Skill trees and catalog entries preserved. PR logs confirm the 26-test suite and exact 3/20 contact certificate. Admission main CI successful. No actual material, hardware or field validation, native installation or measured cognitive benefit."
+    },
+    {
+      "pr": 91,
+      "pr_head": "b832db0219871c884f4ff19d60c4b697d1c6f965",
+      "pr_ci": 46905963171,
+      "pr_ci_attempt": 1,
+      "pr_ci_job": 143548081933,
+      "pr_ci_conclusion": "success",
+      "pr_test_merge": "a46b73eccd103f35cdf4778eaea8eef2690b6d9c",
+      "pr_successful_steps": 73,
+      "merge": "9f0bc765a5381d3a8b627735087bc550eda2c13e",
+      "reviewed_repository_tree": "af72f29a6565040fa2ca74b7c6e5fdad6324e840",
+      "observed_main_tree": "af72f29a6565040fa2ca74b7c6e5fdad6324e840",
+      "main_ci": 46906270913,
+      "main_ci_attempt": 1,
+      "main_ci_job": 143549188757,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "successful_steps": 73,
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06I ecological biological and transport evidence regressions",
+        "W06F1.1 continuum contact and variational certificate regressions",
+        "W06F1.2 electrical multiport and passive power certificate regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success",
+        "success",
+        "success"
+      ],
+      "observed_pr_test_methods": [
+        25
+      ],
+      "observed_main_test_methods": [
+        25
+      ],
+      "verified_checkout_logs": {
+        "pr": "a46b73eccd103f35cdf4778eaea8eef2690b6d9c",
+        "main": "9f0bc765a5381d3a8b627735087bc550eda2c13e"
+      },
+      "observed_electrical_example": {
+        "total_average_load_power": "27/2",
+        "upper_bound": "72/5"
+      },
+      "scope": "One exact electrical owner; all 153 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No hardware validation, native installation or measured cognitive benefit."
     }
   ],
   "workfront_after_owner_admission": {
-    "active_reconciled": 152,
-    "ordinary_pending": 39,
+    "active_reconciled": 153,
+    "ordinary_pending": 38,
     "in_progress": 0,
     "special": 16,
     "excluded": 48,
     "blocked": 0
   },
   "acceptance": {
-    "source_identity": "Ten mounted and backup files, icon-only variation; pinned backup selected, mounted icon identity recorded. One nine-file historical tree and exact original archive verified. 14 selected files, nine unchanged, one revised, four added, none removed; package verified. Whole seed unverified.",
-    "functional": "26 local methods including 16 original and ten new, 80 independent direct transfer cases, three original CLI outputs byte-identical. Exact two-cell contact gap 3/20 and bulk/contact terms 9/100 and 3/50; pure natural compatibility and boundary residual checks.",
-    "remote": "Exact W06F1.1 admission PR and main CI successful; receipt-only verification separate. Four other W06F1 owners remain pending, so batch remains open."
+    "source_identity": "Continuum source binding retained. Electrical: exact pinned backup and source vault, one eight-file historical tree and exact original owner ZIP, nine-file current baseline and 13-file exact candidate. Whole seed container unverified.",
+    "functional": "Continuum contact and variational certificates retained. Electrical 25 test methods, 49 direct stamped comparisons, 3 byte-identical historical CLI outputs, exact coupled-port passivity and power witness; no unadmitted hardware claims.",
+    "remote": "Both owners admitted after exact PR and main CI. Electrical PR #91 and push CI 46906270913 each 73/73 steps; receipt-only CI separate. Three W06F1 owners remain pending."
   },
   "electrical_candidate": {
     "base_main": "e413ad7a67ade990ddf58dc35e7e1ecea1e67e5d",
@@ -228,6 +276,55 @@
         "scope": "relaxation bound, not feasible optimum"
       },
       "current_turn_exact_package_recheck": "All 13 member SHA-256 and Git blob identities matched; exact local tree reconstructed; 25/25 regression tests rerun successfully."
+    },
+    "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+    "observed_remote_admission": {
+      "pr": 91,
+      "pr_head": "b832db0219871c884f4ff19d60c4b697d1c6f965",
+      "pr_ci": 46905963171,
+      "pr_ci_attempt": 1,
+      "pr_ci_job": 143548081933,
+      "pr_ci_conclusion": "success",
+      "pr_test_merge": "a46b73eccd103f35cdf4778eaea8eef2690b6d9c",
+      "pr_successful_steps": 73,
+      "merge": "9f0bc765a5381d3a8b627735087bc550eda2c13e",
+      "reviewed_repository_tree": "af72f29a6565040fa2ca74b7c6e5fdad6324e840",
+      "observed_main_tree": "af72f29a6565040fa2ca74b7c6e5fdad6324e840",
+      "main_ci": 46906270913,
+      "main_ci_attempt": 1,
+      "main_ci_job": 143549188757,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "successful_steps": 73,
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06I ecological biological and transport evidence regressions",
+        "W06F1.1 continuum contact and variational certificate regressions",
+        "W06F1.2 electrical multiport and passive power certificate regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success",
+        "success",
+        "success"
+      ],
+      "observed_pr_test_methods": [
+        25
+      ],
+      "observed_main_test_methods": [
+        25
+      ],
+      "verified_checkout_logs": {
+        "pr": "a46b73eccd103f35cdf4778eaea8eef2690b6d9c",
+        "main": "9f0bc765a5381d3a8b627735087bc550eda2c13e"
+      },
+      "observed_electrical_example": {
+        "total_average_load_power": "27/2",
+        "upper_bound": "72/5"
+      },
+      "scope": "One exact electrical owner; all 153 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No hardware validation, native installation or measured cognitive benefit."
     }
   }
 }

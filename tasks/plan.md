@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F1.2 electrical owner reconciled; W06F1 remains open
+
+Electrical Network & Circuit Design v1.1-local admitted with exact 13-file tree `b3bf3bf223fe8aee9e816eea8708aebd43884ba7`; all original solver behavior retained, 25/25 local tests rerun, 49 direct stamped comparisons and three original CLI outputs byte-identical to recovered historical ZIP. PR #91 CI 46905963171 and admission main CI 46906270913 each successful (73/73 steps, attempt 1); exact checkout and electrical tests verified in logs. Admission merge `9f0bc765a5381d3a8b627735087bc550eda2c13e`, tree `af72f29a6565040fa2ca74b7c6e5fdad6324e840`. Receipt-only CI separate. 153 reconciled, 38 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; 33/48 effective batches closed. W06F1 2/5 complete; remaining three owners unchanged. No actual hardware validation, native installation or measured cognitive benefit. Protected/excluded scope preserved.
+
+## Next exact run card — W06F1.3 energy and exergy system design
+
+`W06F1_03_ENERGY_AND_EXERGY_SYSTEM_DESIGN_CUMULATIVE_RECONCILIATION`
+
+On owner authorization, recover exact source closure for energy-and-exergy-system-design, preserve first- and second-law, thermal-grade and exergy semantics and existing operations; construct and verify a substantive energy/exergy mechanism or matching certificate with adverse cases. Keep W06F1 open until all five owners admitted. Do not develop remaining W06F1 owners during this receipt-only step.
+
+
 ## Current checkpoint — W06F1.2 electrical candidate locally verified; remote admission pending
 
 Exact electrical-network-circuit-design v1.1-local tree `b3bf3bf223fe8aee9e816eea8708aebd43884ba7`, 13 files and package SHA-256 `a3527459743b5540335a6f88bd519e122e90fd0cd41e97fd1e46398b2e970637`. Pinned backup and source vault matched; historical owner ZIP verified, all original solver and tests retained. 25/25 local regression tests including 12 new methods, 49 direct stamped comparisons, three original CLI outputs byte-identical (prior local receipt); current exact ZIP member/hash/tree recheck and test rerun passed. Candidate catalog and one IN_PROGRESS workfront row; 152 reconciled, 38 ordinary pending, one in progress, 16 special, 48 excluded; 33/48 effective batches closed. W06F1 remains 1/5 complete until exact PR and main CI are observed. No hardware validation, installation or model-benefit claim.

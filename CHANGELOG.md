@@ -1,5 +1,10 @@
 # Changelog
 
+## W06F1.2 electrical owner admitted (2026-12-02)
+
+- Exact coupled-port owner tree `b3bf3bf223fe8aee9e816eea8708aebd43884ba7`; 25/25 local regression methods, 49 stamped comparisons and three original CLI outputs byte-identical. Preserve previous one-port operations. PR #91 CI 46905963171 and main CI 46906270913 each successful (73/73); merge `9f0bc765a5381d3a8b627735087bc550eda2c13e`, reviewed tree `af72f29a6565040fa2ca74b7c6e5fdad6324e840`.
+- Record 153 reconciled, 38 pending, 16 special, 48 excluded; W06F1 2/5 and 33/48 effective batches closed. Receipt-only CI separate. No hardware validation, installation or measured cognitive benefit.
+
 ## W06F1.2 candidate — electrical multiport certificates (2026-12-02)
 
 - Admit exact locally verified owner candidate for CI review: simultaneous passive RLC loads, reciprocity and Gram certificates, nodal lift, exact aggregate power bound and explicit independent passive-load attainability. Preserve all original solver operations; 25 local test methods passed, 49 stamped comparisons, three original CLI results preserved; 13 exact package members. Candidate Git tree `b3bf3bf223fe8aee9e816eea8708aebd43884ba7`.
