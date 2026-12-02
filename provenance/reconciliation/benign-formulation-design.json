@@ -3,7 +3,7 @@
   "stage": "W06F2.3",
   "version": "1.1-local",
   "decision": "ENHANCE_OBSERVATION_CONDITIONED_JOINT_FORMULATION",
-  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "c67f1b98b6dbcf9fe0e7f9940e8cb71f42edda1b",
   "base_tree": "1cef520fea4981580904aa53146e9558665ad0b4",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -179,7 +179,8 @@
           "status": "MATCH"
         }
       ],
-      "sha256": "32fa797b7df30a5c7ada44794e65f112a2e19ce60945f3ef6e88b9226498a542"
+      "sha256": "32fa797b7df30a5c7ada44794e65f112a2e19ce60945f3ef6e88b9226498a542",
+      "receipt_readback": "SIX_SOURCE_RECORDS_MATCH; no additional replay claimed"
     },
     "example": {
       "coverage": [
@@ -202,7 +203,7 @@
     "package_validator": "PASS",
     "zip_integrity": "PASS",
     "remote_owner_tree": "MATCH_13_BLOBS",
-    "repository_wide": "PENDING_PR_CI",
+    "repository_wide": "PASS_EXACT_PR_AND_MAIN_CI",
     "required_ci_step": "W06F2.3 benign formulation coupled uncertainty and preserved regressions",
     "dependencies": "Python standard library only"
   },
@@ -217,5 +218,70 @@
     "base_tree": "1cef520fea4981580904aa53146e9558665ad0b4",
     "owner_was_absent": true,
     "method": "Revert only this admission and dependent receipt after review; preserve prior owners and records."
+  },
+  "local_state_before_remote_admission": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "pr": 103,
+    "pr_head": "cf0f4a50eae24b0259062d1b5f2b7af98bea6878",
+    "pr_ci": 46969354200,
+    "pr_ci_attempt": 1,
+    "pr_ci_job": 143779312213,
+    "pr_ci_conclusion": "success",
+    "pr_test_merge": "0e9b8bac7f619236d65544752dd617b3a456bb85",
+    "pr_successful_steps": 79,
+    "merge": "393bf7207859f6dcc0adb152affad08d3f270eaa",
+    "reviewed_repository_tree": "340a4a7de28e5f301a72fc6e99151c91f7fb88f5",
+    "observed_main_tree": "340a4a7de28e5f301a72fc6e99151c91f7fb88f5",
+    "main_ci": 46969727310,
+    "main_ci_attempt": 1,
+    "main_ci_job": 143780641733,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "successful_steps": 79,
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06F2.3 benign formulation coupled uncertainty and preserved regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      19
+    ],
+    "observed_main_test_methods": [
+      19
+    ],
+    "verified_checkout_logs": {
+      "pr": "0e9b8bac7f619236d65544752dd617b3a456bb85",
+      "main": "393bf7207859f6dcc0adb152affad08d3f270eaa"
+    },
+    "observed_example": {
+      "status": "ROBUST_FEASIBLE",
+      "robust_feasible_count": 1,
+      "lattice_points": 5,
+      "best_margin": "1/8",
+      "coverage": [
+        "55/8",
+        "57/8"
+      ],
+      "flexibility": [
+        "35/8",
+        "37/8"
+      ]
+    },
+    "structural_validation": {
+      "admitted": 160,
+      "files": 2271
+    },
+    "workflow_blob": "24fde08682815f76702a407d4c88056f9aba2e80",
+    "prior_owner_trees_preserved": 159,
+    "prior_catalog_records_preserved": 159,
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "trigger_recovery": "Initial listing empty; exact PR run appeared without reopening or retriggering.",
+    "scope": "Exact benign formulation owner only. Receipt validation separate. No installation, real-material validation or measured model benefit."
   }
 }
