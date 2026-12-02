@@ -240,3 +240,5 @@ jobs:
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/uncertainty-calibration-abstention/tests -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/human-and-social-measurement/tests -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s tests/w06c2 -v
+      - name: W06D2.1 astronomical exposure and model-boundary regressions
+        run: python3 -B -m unittest discover -s skills/astronomical-observation-design/tests -v

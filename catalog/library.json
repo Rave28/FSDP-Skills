@@ -289,6 +289,25 @@
     },
     {
       "files": {
+        "SKILL.md": "0a111ddbc28251b7b17c35c4bc0d01dc1b533f071f1ec14a35dc24ae6a8c1c04",
+        "agents/openai.yaml": "fede6bc20609dcc401de9b3e90c0b571eda92d675425fec9daf4922845b10133",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/period-alias.json": "ca12db0308c8a1aa3c238cbe456b36209101421814d21174c9244f2f15e551dd",
+        "references/observation-contract.md": "b85a167cc8e6b82fb989b2c91e01b74f52d20b74ce407a85ab42bc246db27241",
+        "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+        "scripts/observation.py": "bab4975d60aa55d7ee8321283fd2835a1903999f597be1f63eb3a656543e680c",
+        "tests/test_observation.py": "3a8942b8aab5d522f08f64d0f45c22d48c40b7c0af9be5c5634fa807d44a169a",
+        "tests/test_observation_boundary.py": "bb74a3301c32557af5451c202cf60509e965c72037cb571ecd56ccb988655cdf"
+      },
+      "last_change_note": "REPAIR_MODEL_FIELD_BOUNDARY: reject unsupported root, hypothesis, zero-point and window fields; preserve exposure-averaged periodic templates, shared additive offsets, independent hard errors, exact alias/separation witnesses, resource and budget semantics. Seven original + four reproduced repair + three fresh exact contrast test methods pass; original CLI output byte-identical.",
+      "name": "astronomical-observation-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/astronomical-observation-design.json",
+      "status": "ADMITTED",
+      "version": "1.0.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "6ad447b2344b9f902e209cccc4a6b5597a259c2fd75501fd1cd17782e450b728",
         "agents/openai.yaml": "8c4318c8d311e4806ece928448ab8f03ec5c78bae0ad57186507af40c44881a9",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",

@@ -1,0 +1,99 @@
+{
+  "name": "astronomical-observation-design",
+  "stage": "W06D2.1",
+  "version": "1.0.1-local",
+  "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "9bafda30e487fcea0c65d2bf6254629dd89ed9d7",
+  "base_tree": "36cbe4f01a376c07f6c84f07ff374d33795bd062",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/astronomical-observation-design/SKILL.md",
+    "backup_entry_sha256": "bafa53352819b6726a70eeb210483bd9c3fa08a7f6c8266a58c0245812bbc7f5",
+    "backup_complete_owner_map_matches_mount": true,
+    "mounted_git_tree": "199768c16f214bf97030f6d3b174eea2fae4ecd3",
+    "mounted_reader_body_sha256": "beb6580b36d33bc0d3a8836663e6000498f3f19c9e403139dcf99fb20ecc7279",
+    "seed_entry_sha256": "bafa53352819b6726a70eeb210483bd9c3fa08a7f6c8266a58c0245812bbc7f5",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "atlas_entry_pin_matched": true,
+    "atlas_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 7,
+    "historical_maps": [
+      {
+        "tree_sha256": "95d0fea4f1b021f146cb7dbe8b2ae8cfd956082c0c7f4ca98d6defd54b900cdc",
+        "file_count": 7,
+        "locator": "New folder (3).zip!/skill (203).zip!/astronomical-observation-design/",
+        "changed_vs_mount": [
+          "agents/openai.yaml"
+        ],
+        "added_in_mount": [
+          "assets/icon.svg"
+        ]
+      }
+    ],
+    "exact_original_archives": [
+      {
+        "sha256": "ebc3b6667548176fbf5848bcbef07d827d7551b9691496b659529f626104b347",
+        "object": "objects/eb/ebc3b6667548176fbf5848bcbef07d827d7551b9691496b659529f626104b347.zip",
+        "member_map_verified": true,
+        "vault_member_verified": true
+      }
+    ],
+    "origin_rows": 1,
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE",
+    "reader_transfer_reconstructed_selected_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "0a111ddbc28251b7b17c35c4bc0d01dc1b533f071f1ec14a35dc24ae6a8c1c04",
+    "agents/openai.yaml": "fede6bc20609dcc401de9b3e90c0b571eda92d675425fec9daf4922845b10133",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/period-alias.json": "ca12db0308c8a1aa3c238cbe456b36209101421814d21174c9244f2f15e551dd",
+    "references/observation-contract.md": "b85a167cc8e6b82fb989b2c91e01b74f52d20b74ce407a85ab42bc246db27241",
+    "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+    "scripts/observation.py": "bab4975d60aa55d7ee8321283fd2835a1903999f597be1f63eb3a656543e680c",
+    "tests/test_observation.py": "3a8942b8aab5d522f08f64d0f45c22d48c40b7c0af9be5c5634fa807d44a169a",
+    "tests/test_observation_boundary.py": "bb74a3301c32557af5451c202cf60509e965c72037cb571ecd56ccb988655cdf"
+  },
+  "selected_git_tree": "16f2cd4ac7f15a656142215508aa59ac93dc8268",
+  "package_sha256": "e0cfd1897cd5923c433340e88fe945b822a985209d0165de32072cc8c8a0c509",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md",
+    "references/observation-contract.md",
+    "scripts/observation.py"
+  ],
+  "added_paths_relative_to_mount": [
+    "tests/test_observation_boundary.py"
+  ],
+  "unchanged_mount_files": 5,
+  "removed_paths": [],
+  "functional_delta": "REPAIR_MODEL_FIELD_BOUNDARY: reject unsupported root, hypothesis, zero-point and window fields; preserve exposure-averaged periodic templates, shared additive offsets, independent hard errors, exact alias/separation witnesses, resource and budget semantics. Seven original + four reproduced repair + three fresh exact contrast test methods pass; original CLI output byte-identical.",
+  "local_evidence": {
+    "original_test_methods": 7,
+    "repair_test_methods": 4,
+    "fresh_contrast_methods": 3,
+    "distinct_test_methods": 14,
+    "reproduced_baseline_failures": 4,
+    "repaired_passes": 4,
+    "original_cli_examples": 1,
+    "original_cli_output_preservation": "BYTE_IDENTICAL",
+    "fresh_contrasts": [
+      "Fractional negative-start exposure/phase: long integration aliases 2 vs 2; short bright exposure gives 4 vs 2.",
+      "Unknown shared offset: error 1/2 touches and permits a common record; error 3/8 separates by margin 1/2.",
+      "Ineligible second window; same-resource overhead 3 blocks early/late; overhead 2 permits endpoint adjacency under exposure-only budget."
+    ]
+  },
+  "validation": "Local original and new unittest suite 14/14; original CLI byte-identical; quick_validate and package_skill succeeded; complete nine-member ZIP map and CRC verified; exact remote owner tree matches local Git tree.",
+  "limits": [
+    "Complete local clone unavailable (DNS). Repository-wide CI and remote admission pending.",
+    "Declared finite periodic piecewise-constant flux model, uniform exposure, independent bounded errors and unknown shared additive offset only. Unknown fields fail closed. No actual telescope evidence or statistical significance.",
+    "Search cap remains finite; no unmodeled mechanism exclusion or physical calibration claim.",
+    "No other W06D2 owner development, protected replay, excluded-owner work, native installation or measured model benefit."
+  ],
+  "rollback": "Scoped PR revert preserving every prior admitted owner tree and historical evidence."
+}

@@ -1,0 +1,47 @@
+{
+  "batch": "W06D2",
+  "state": "PARTIAL_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "batch_closed": false,
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "baseline_members": 3,
+  "active_members": 3,
+  "active_completed": 0,
+  "owners": [
+    {
+      "name": "astronomical-observation-design",
+      "version": "1.0.1-local",
+      "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "tree": "16f2cd4ac7f15a656142215508aa59ac93dc8268",
+      "receipt": "provenance/reconciliation/astronomical-observation-design.json"
+    },
+    {
+      "name": "optical-system-synthesis",
+      "state": "REVIEW_PENDING"
+    },
+    {
+      "name": "multimodal-evidence-reconstruction",
+      "state": "REVIEW_PENDING"
+    }
+  ],
+  "base_before_admission": "9bafda30e487fcea0c65d2bf6254629dd89ed9d7",
+  "workfront_after_current_slice": {
+    "active_reconciled": 136,
+    "ordinary_pending": 54,
+    "in_progress": 1,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  },
+  "effective_scope": {
+    "original_names": 255,
+    "original_batches": 57,
+    "active_names": 207,
+    "active_batches": 48,
+    "active_batches_closed": 29
+  },
+  "next": "W06D2_01_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION",
+  "limits": [
+    "Only owner 01 authorized; do not close W06D2 until both remaining owners meet the batch acceptance condition. No native installation or measured model benefit."
+  ]
+}
