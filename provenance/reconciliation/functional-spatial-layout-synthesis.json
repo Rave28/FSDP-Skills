@@ -209,7 +209,75 @@
     "red": "MODULE_NOT_FOUND_BEFORE_IMPLEMENTATION",
     "tests_log_sha256": "788eda6c713e981b3265b0a89f00a51a0513ca74f0d7e04a0b1e1cfbeeea1d4d"
   },
+  "local_state_before_remote_admission": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
   "name": "functional-spatial-layout-synthesis",
+  "observed_remote_admission": {
+    "catalog_preservation_semantics": "All prior records identical in serialized JSON comparison.",
+    "connector_limits": "Branch-protection admin read denied by integration; no policy change. Existing checkout action emitted Node 20 deprecation warning.",
+    "main_ci": 46982684562,
+    "main_ci_attempt": 1,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_ci_job": 143827839644,
+    "merge": "9513daed1357ebaeb06912227a3578ba6575a924",
+    "observed_example": {
+      "individual_distances": {
+        "a": 2,
+        "b": 2
+      },
+      "layer_sizes": [
+        1,
+        7,
+        10,
+        11,
+        1
+      ],
+      "makespan": 4,
+      "status": "MINIMUM_MAKESPAN",
+      "visited": 30
+    },
+    "observed_main_test_methods": [
+      27
+    ],
+    "observed_main_tree": "cc14e6c6c9b341689381dd21aa513f910b63d40b",
+    "observed_pr_test_methods": [
+      27
+    ],
+    "pr": 106,
+    "pr_ci": 46982342616,
+    "pr_ci_attempt": 1,
+    "pr_ci_conclusion": "success",
+    "pr_ci_job": 143826592663,
+    "pr_head": "3eca1429f03a95bae5f301fd73ca3ac23f11da4d",
+    "pr_successful_steps": 81,
+    "pr_test_merge": "a3e5c07f1a69214fcb0304ca7f84d8cdb394b6f7",
+    "prior_catalog_records_preserved": 161,
+    "prior_owner_trees_preserved": 161,
+    "receipt_scope": "Individual owner admission observed; final cumulative receipt-only validation separate. No installation, physical validation, or measured model benefit.",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06F2.5 exact joint circulation and preserved spatial layout regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "reviewed_repository_tree": "cc14e6c6c9b341689381dd21aa513f910b63d40b",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "structural_validation": {
+      "admitted": 162,
+      "files": 2305
+    },
+    "successful_steps": 81,
+    "verified_checkout_logs": {
+      "main": "9513daed1357ebaeb06912227a3578ba6575a924",
+      "pr": "a3e5c07f1a69214fcb0304ca7f84d8cdb394b6f7"
+    },
+    "workflow_blob": "ff414e897c330aae3d16b222ca93a6b86db0855d"
+  },
   "operation_dispositions": {
     "joint_circulation": "ADDED_DISTINCT_OPTIONAL_OPERATION",
     "original_offered_placement_and_footprint_paths": "PRESERVED_BYTE_IDENTICAL",
@@ -306,13 +374,13 @@
     "whole_parent_archive_rehash": "NOT_PERFORMED"
   },
   "stage": "W06F2.5",
-  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "validation": {
     "dependencies": "Python standard library only",
     "local_owner_suite": "PASS",
     "package_validator": "PASS",
     "remote_owner_tree": "MATCH_20_BLOBS",
-    "repository_wide": "PENDING_PR_CI",
+    "repository_wide": "PASS_EXACT_PR_AND_MAIN_CI",
     "required_ci_step": "W06F2.5 exact joint circulation and preserved spatial layout regressions",
     "zip_integrity": "PASS"
   },

@@ -166,7 +166,81 @@
     "red": "MODULE_NOT_FOUND_BEFORE_IMPLEMENTATION",
     "tests_log_sha256": "a3d0286d77841cac51a93ea595f8cbec8ede389caf623cef1d14b8a716dc8c37"
   },
+  "local_state_before_remote_admission": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
   "name": "computational-geometry-synthesis",
+  "observed_remote_admission": {
+    "catalog_preservation_semantics": "All prior record values equal; 17 records had JSON key-order-only differences.",
+    "connector_limits": "Branch-protection admin read denied by integration; no policy change. Existing checkout action emitted Node 20 deprecation warning.",
+    "main_ci": 46981951324,
+    "main_ci_attempt": 1,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_ci_job": 143825180878,
+    "merge": "4e0ec5a162fd08cb1450cabe6e762250a0f157f0",
+    "observed_example": {
+      "forbidden": [
+        [
+          "0",
+          "2"
+        ]
+      ],
+      "safe": [
+        {
+          "closed": [
+            false,
+            true
+          ],
+          "interval": [
+            "2",
+            "6"
+          ],
+          "witness": "4"
+        }
+      ],
+      "status": "SAFE_DELAY_SET"
+    },
+    "observed_main_test_methods": [
+      23
+    ],
+    "observed_main_tree": "07ae9dfe3f53c08ad2f71f8af0fd74f18a52a593",
+    "observed_pr_test_methods": [
+      23
+    ],
+    "pr": 105,
+    "pr_ci": 46981581859,
+    "pr_ci_attempt": 1,
+    "pr_ci_conclusion": "success",
+    "pr_ci_job": 143823823999,
+    "pr_head": "3365de31c81fbb023ae88ae443a9e6aecfd4fec5",
+    "pr_successful_steps": 80,
+    "pr_test_merge": "90aa9d459c19cf87ac4bcc589565927f5fa63f6f",
+    "prior_catalog_records_preserved": 160,
+    "prior_owner_trees_preserved": 160,
+    "receipt_scope": "Individual owner admission observed; final cumulative receipt-only validation separate. No installation, physical validation, or measured model benefit.",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06F2.4 exact launch delay and preserved geometry regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "reviewed_repository_tree": "07ae9dfe3f53c08ad2f71f8af0fd74f18a52a593",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "structural_validation": {
+      "admitted": 161,
+      "files": 2285
+    },
+    "successful_steps": 80,
+    "verified_checkout_logs": {
+      "main": "4e0ec5a162fd08cb1450cabe6e762250a0f157f0",
+      "pr": "90aa9d459c19cf87ac4bcc589565927f5fa63f6f"
+    },
+    "workflow_blob": "724a0b2f55b89a151efd2744f0fb5bbde04447f0"
+  },
   "operation_dispositions": {
     "launch_delay_projection": "ADDED_DISTINCT_OPTIONAL_OPERATION",
     "original_continuous_translation": "PRESERVED_BYTE_IDENTICAL",
@@ -241,13 +315,13 @@
     "whole_parent_archive_rehash": "NOT_PERFORMED"
   },
   "stage": "W06F2.4",
-  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "validation": {
     "dependencies": "Python standard library only",
     "local_owner_suite": "PASS",
     "package_validator": "PASS",
     "remote_owner_tree": "MATCH_14_BLOBS",
-    "repository_wide": "PENDING_PR_CI",
+    "repository_wide": "PASS_EXACT_PR_AND_MAIN_CI",
     "required_ci_step": "W06F2.4 exact launch delay and preserved geometry regressions",
     "zip_integrity": "PASS"
   },
