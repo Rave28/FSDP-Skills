@@ -1,78 +1,53 @@
 {
   "batch": "W06B1",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
-  "batch_closed": false,
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "batch_closed": true,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
-  "baseline_members": [
-    "algebraic-elimination-and-invariants",
-    "algebraic-proof-certificates",
-    "formal-proof-meaning-auditor",
-    "formal-program-transformation",
-    "geometric-topological-structure"
-  ],
-  "active_members": [
-    "algebraic-elimination-and-invariants",
-    "algebraic-proof-certificates",
-    "formal-proof-meaning-auditor",
-    "formal-program-transformation",
-    "geometric-topological-structure"
-  ],
-  "excluded_members": [],
-  "active_completed": 0,
-  "base_before_admission": {
-    "main": "b34d81aeaa5a1dd95c290505b57b722b7eb8a969",
-    "tree": "05c79fb75ca327df368e94fce1b2717eca27a4f1"
-  },
+  "baseline_members": 5,
+  "active_members": 5,
+  "excluded_members": 0,
+  "active_completed": 5,
+  "base_before_admission": "b34d81aeaa5a1dd95c290505b57b722b7eb8a969",
   "owners": [
     {
       "name": "algebraic-elimination-and-invariants",
-      "receipt": "provenance/reconciliation/algebraic-elimination-and-invariants.json",
       "version": "1.1",
       "decision": "KEEP_NEWER_EXACT_MOUNT",
-      "selected_git_tree": "b2fc078f90a4d82fdbc3d712ead982b7f7ccb53e",
-      "selected_files": 17,
-      "local_test_methods": 19,
-      "original_cli_examples": 6
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+      "tree": "b2fc078f90a4d82fdbc3d712ead982b7f7ccb53e",
+      "receipt": "provenance/reconciliation/algebraic-elimination-and-invariants.json"
     },
     {
       "name": "algebraic-proof-certificates",
-      "receipt": "provenance/reconciliation/algebraic-proof-certificates.json",
       "version": "1.1",
       "decision": "KEEP_NEWER_EXACT_MOUNT",
-      "selected_git_tree": "b527a44575045ee6585a52558839ffc57128508f",
-      "selected_files": 16,
-      "local_test_methods": 23,
-      "original_cli_examples": 6
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+      "tree": "b527a44575045ee6585a52558839ffc57128508f",
+      "receipt": "provenance/reconciliation/algebraic-proof-certificates.json"
     },
     {
       "name": "formal-proof-meaning-auditor",
-      "receipt": "provenance/reconciliation/formal-proof-meaning-auditor.json",
       "version": "unversioned",
       "decision": "KEEP_EXACT_MOUNT",
-      "selected_git_tree": "ed47c9b7bbe3c4d5c5d3ee14a429ae5a620b62ae",
-      "selected_files": 6,
-      "local_test_methods": 0,
-      "original_cli_examples": 0
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+      "tree": "ed47c9b7bbe3c4d5c5d3ee14a429ae5a620b62ae",
+      "receipt": "provenance/reconciliation/formal-proof-meaning-auditor.json"
     },
     {
       "name": "formal-program-transformation",
-      "receipt": "provenance/reconciliation/formal-program-transformation.json",
       "version": "1.0",
       "decision": "KEEP_EXACT_MOUNT",
-      "selected_git_tree": "f28be44db5ed87fad9b30df8d32bdf6e3a3dd48e",
-      "selected_files": 10,
-      "local_test_methods": 14,
-      "original_cli_examples": 3
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+      "tree": "f28be44db5ed87fad9b30df8d32bdf6e3a3dd48e",
+      "receipt": "provenance/reconciliation/formal-program-transformation.json"
     },
     {
       "name": "geometric-topological-structure",
-      "receipt": "provenance/reconciliation/geometric-topological-structure.json",
       "version": "1.0",
       "decision": "KEEP_EXACT_MOUNT",
-      "selected_git_tree": "7e22dd418996f0412847616a2b2a53fa4815117a",
-      "selected_files": 10,
-      "local_test_methods": 14,
-      "original_cli_examples": 3
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
+      "tree": "7e22dd418996f0412847616a2b2a53fa4815117a",
+      "receipt": "provenance/reconciliation/geometric-topological-structure.json"
     }
   ],
   "source_evidence": {
@@ -109,9 +84,50 @@
     "excluded": 48
   },
   "effective_scope": {
+    "original_names": 255,
+    "original_batches": 57,
     "active_names": 207,
     "active_batches": 48,
-    "closed_batches": 26
+    "active_batches_closed": 27
   },
-  "next": "Observe exact PR CI, merge, observe main CI; then record W06B1 closure before starting W06B2."
+  "next": "W06B2_01_ALGORITHMIC_DESIGN_AND_COMPLEXITY_CUMULATIVE_RECONCILIATION",
+  "prior_partial_state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_admissions": [
+    {
+      "pr": 71,
+      "pr_head": "90272467cf04642b7f3682c06bb061e1877c5e79",
+      "pr_ci": 46793755740,
+      "pr_ci_conclusion": "success",
+      "merge": "9e4d314dd8341131a607cc788349c3c9f53f2ede",
+      "reviewed_repository_tree": "a92bba6692f43e2019deb0e6b0ccf33c5adf7580",
+      "observed_main_tree": "a92bba6692f43e2019deb0e6b0ccf33c5adf7580",
+      "main_ci": 46793872799,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06B1 exact algebraic and formal semantic owner regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success"
+      ],
+      "scope": "Five exact selected owner trees; 125 prior repository owner trees unchanged. 77 local test methods, 18 original CLI examples, exact algebraic and finite-model contrasts; no proof-kernel acceptance, native installation or model-performance claim."
+    }
+  ],
+  "workfront_after_closure": {
+    "active_reconciled": 129,
+    "ordinary_pending": 62,
+    "in_progress": 0,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  },
+  "acceptance": {
+    "source_identity": "Five exact mounted owner trees, 59 files, nine complete historical maps (93 occurrences), 11 exact original archives, 14 origin rows, five validated packages; verified backup and vault, five matching seed entry pins, two preserved icon-only backup differences. Whole seed container not verified.",
+    "functional": "70 original and seven shared tests passed locally; 18 original CLI examples. Exact rational identity replay, sharp calibration bounds, real versus complex feasibility, fixed-width cancellation, homology class preservation and bounded Bernstein versus SOS contrast. Desk theorem-intent review only, no proof-kernel acceptance.",
+    "remote": "Observed successful admission PR and main CI at exact tree; final receipt-only closure PR verification separate."
+  }
 }

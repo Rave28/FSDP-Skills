@@ -3,7 +3,7 @@
   "stage": "W06B1.3",
   "version": "unversioned",
   "decision": "KEEP_EXACT_MOUNT",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "b34d81aeaa5a1dd95c290505b57b722b7eb8a969",
   "base_tree": "05c79fb75ca327df368e94fce1b2717eca27a4f1",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -74,7 +74,31 @@
   "limits": [
     "No owner content changed; preserve selected mounted icon bytes.",
     "Exact rational certificates and finite declared models only; no external proof-kernel acceptance, arbitrary-program proof, empirical validity or measured model benefit.",
-    "Full remote PR and main CI pending; no native install, protected replay, excluded-owner work or publication."
+    "PR and main CI observed successful for exact admitted tree; receipt-only closure verification separate. No native install, protected replay, excluded-owner work or publication."
   ],
-  "rollback": "Scoped PR revert; preserve prior reconciled owners and historical evidence."
+  "rollback": "Scoped PR revert; preserve prior reconciled owners and historical evidence.",
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 71,
+    "pr_head": "90272467cf04642b7f3682c06bb061e1877c5e79",
+    "pr_ci": 46793755740,
+    "pr_ci_conclusion": "success",
+    "merge": "9e4d314dd8341131a607cc788349c3c9f53f2ede",
+    "reviewed_repository_tree": "a92bba6692f43e2019deb0e6b0ccf33c5adf7580",
+    "observed_main_tree": "a92bba6692f43e2019deb0e6b0ccf33c5adf7580",
+    "main_ci": 46793872799,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06B1 exact algebraic and formal semantic owner regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "scope": "Five exact selected owner trees; 125 prior repository owner trees unchanged. 77 local test methods, 18 original CLI examples, exact algebraic and finite-model contrasts; no proof-kernel acceptance, native installation or model-performance claim."
+  }
 }

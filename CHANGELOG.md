@@ -1,10 +1,10 @@
-# W06B1 local verification and candidate admission — 2026-12-02
-
-- Selected five exact mounted owner trees (59 files) with nine historical maps, 11 exact original owner archives and five validated packages; no functional owner edits.
-- Added seven cross-owner exact semantic regressions and worked contrasts; 70 original tests and 18 CLI examples also passed locally.
-- Reused pinned SymPy environment in CI. Five workfront rows IN_PROGRESS; PR/main CI and final closure pending. Protected and excluded scope unchanged.
-
 # Changelog
+
+## W06B1 completed (2026-12-02)
+
+- Admitted five exact mounted owner trees (59 files) after verified source closure and 77 local test methods plus 18 CLI examples; seven new shared exact semantic regression methods.
+- PR #71 CI 46793755740 and merge `9e4d314dd8341131a607cc788349c3c9f53f2ede` main CI 46793872799 successful on reviewed tree `a92bba6692f43e2019deb0e6b0ccf33c5adf7580`.
+- Reconciled five rows; 129 active reconciled, 62 pending, 16 special, 48 excluded; 27/48 batches closed. Receipt-only closure verification separate. No protected or excluded work, native installation, proof-kernel or model-benefit claim.
 
 ## 2026-12-01 — initial development repository
 

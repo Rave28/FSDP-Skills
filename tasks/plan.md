@@ -1,8 +1,16 @@
 # RM1 implementation plan and next run card
 
-## Current checkpoint — W06B1 selected owners locally verified; remote admission pending
+## Current checkpoint — W06B1 complete within corrected owner scope
 
-Five W06B1 owners selected in schedule order. All 59 mounted files unchanged; nine complete historical maps (93 occurrences), 11 exact original owner archives, 14 origin rows and five validated selected packages. Exact backup and source vault verified; two icon-only differences, five seed entry pins match, original whole seed unverified. 70 original plus seven cross-owner tests passed locally; 18 original CLI examples. Exact rational identities, shared calibration sharp bounds, real-domain infeasibility, finite arithmetic semantics, and H1 class preservation contrasts are recorded in `docs/W06B1_EXACT_SEMANTIC_BRIDGES.md`. No proof-kernel acceptance, native installation, protected replay, excluded owner work or model-benefit claim. Five rows IN_PROGRESS pending actual PR and main CI. 124 active reconciled, 62 ordinary pending, five in progress, 16 special, 48 excluded; 26/48 active batches closed. Next: exact PR CI and main CI, then receipt-only W06B1 closure. W06B2 not started.
+W06B1 rank 28: Algebraic Elimination and Invariants v1.1 and Algebraic Proof Certificates v1.1 KEEP_NEWER_EXACT_MOUNT; Formal Proof Meaning Auditor (unversioned mounted entry), Formal Program Transformation v1.0 and Geometric Topological Structure v1.0 KEEP_EXACT_MOUNT. Five owners, all 59 selected files unchanged, nine complete historical maps (93 occurrences), 11 exact original owner archives, 14 origin rows, five validated packages. Backup and source vault verified, two icon-only backup differences preserved, five seed entry pins match; complete original seed container unverified. 70 original plus seven cross-owner tests and 18 original CLI examples. Exact algebraic identities, sharp calibration bounds, real-domain nonemptiness, theorem-to-intent desk contrasts, finite arithmetic definedness and H1 class preservation recorded in `docs/W06B1_EXACT_SEMANTIC_BRIDGES.md`. Admission PR #71 head `90272467cf04642b7f3682c06bb061e1877c5e79`, PR CI 46793755740 successful, merge `9e4d314dd8341131a607cc788349c3c9f53f2ede`, exact reviewed/main tree `a92bba6692f43e2019deb0e6b0ccf33c5adf7580`, main CI 46793872799 successful including all required W06B1 steps. Receipt-only closure verified separately. No external proof-kernel acceptance, native installation, measured model benefit or empirical claim. Prior 125 repository skill trees unchanged.
+
+Active scope: 129 reconciled, 62 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; 27/48 active batches closed. Original scope 255 names / 57 batches retained. W02H protected, frozen studies untouched, W04D browser-runtime gap unresolved and six excluded families unchanged.
+
+## Next exact run card (unexecuted)
+
+`W06B2_01_ALGORITHMIC_DESIGN_AND_COMPLEXITY_CUMULATIVE_RECONCILIATION`
+
+Rank 29 / W06B2. Algorithmic Design and Complexity, Certified Numerical Linear Algebra, Computational Numerical Discovery and Optimization Duality Certificates. Start from actual main and exact owner sources; preserve all protected and excluded boundaries. Do not infer new proof, performance or installation from source reconciliation.
 
 ## Prior checkpoint (retained for provenance)
 
