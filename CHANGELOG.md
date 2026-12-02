@@ -1,5 +1,10 @@
 # Changelog
 
+## W06D2.3 candidate — exact joint multimodal reading discrimination (2026-12-02)
+
+- Preserve all original scalar reconstruction operations and six original CLI outputs. Add paired complete-history common-reading feasibility with exact negative cycles or common vectors, common reference anchors, explicit pair caps and no fabricated observation. Identical scalar marginals can have disjoint joint readings.
+- Six new original-example characterization tests plus twelve joint tests passed (18 methods, including 225 independently enumerated integer-grid cases). Verified 20-file package and exact selected tree; admission pending PR/main CI. W06D2.2 final receipt CI passed; protected/excluded work unchanged.
+
 ## W06D2.2 admitted (2026-12-02)
 
 - PR #79 CI 46812167467 successful; merge `f898bd7a62fea17ae3a8bc8b0d5dcabf82200aca` and exact main tree `1536b80b4a1af7cfa12ac3a9dc1ec56e28111119`; main CI 46812989206 successful. 20 optical tests and 160 independent geometry cases confirmed in PR logs. Record only optical workfront row reconciled, W06D2 open at 2/3; 138 active reconciled, 53 pending, 16 special, 48 excluded. All prior owner trees preserved. No native installation or measured model benefit.

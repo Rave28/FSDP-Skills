@@ -1,0 +1,56 @@
+{
+  "scope": "Synthetic disagreement under a shared constant clock offset. Alternative changing-clock or mismatched-anchor hypotheses not admitted here.",
+  "variables": {
+    "Z": "time_s",
+    "C": "time_s",
+    "A": "time_s",
+    "B": "time_s"
+  },
+  "origins": {
+    "time_s": "Z"
+  },
+  "constraints": [
+    {
+      "id": "A-camera",
+      "from": "C",
+      "to": "A",
+      "lower": 10,
+      "upper": 10,
+      "basis": "synthetic local A time"
+    },
+    {
+      "id": "A-ref",
+      "from": "Z",
+      "to": "A",
+      "lower": 10,
+      "upper": 11,
+      "basis": "synthetic reference A time"
+    },
+    {
+      "id": "B-camera",
+      "from": "C",
+      "to": "B",
+      "lower": 14,
+      "upper": 14,
+      "basis": "synthetic local B time"
+    },
+    {
+      "id": "B-ref",
+      "from": "Z",
+      "to": "B",
+      "lower": 16,
+      "upper": 17,
+      "basis": "synthetic reference B time"
+    }
+  ],
+  "choice_groups": [],
+  "forbidden": [],
+  "queries": [
+    {
+      "id": "offset",
+      "from": "Z",
+      "to": "C",
+      "observation_error": 0
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "scope": "Synthetic switch-motion and delayed acoustic response, seconds. Exactly one of two visible motions explains the detected response under the declared assumptions. No recording was analyzed. Independent reference flash calibration added.",
+  "variables": {
+    "Z": "time_s",
+    "C": "time_s",
+    "P": "time_s",
+    "Q": "time_s",
+    "R": "time_s",
+    "F": "time_s"
+  },
+  "origins": {
+    "time_s": "Z"
+  },
+  "constraints": [
+    {
+      "id": "clock-range",
+      "from": "Z",
+      "to": "C",
+      "lower": 0,
+      "upper": 8,
+      "basis": "assumed bounded constant camera correction"
+    },
+    {
+      "id": "frame-P",
+      "from": "C",
+      "to": "P",
+      "lower": 10,
+      "upper": 10,
+      "basis": "synthetic local timestamp 10, zero local error"
+    },
+    {
+      "id": "frame-Q",
+      "from": "C",
+      "to": "Q",
+      "lower": 14,
+      "upper": 14,
+      "basis": "synthetic local timestamp 14, zero local error"
+    },
+    {
+      "id": "audio-R",
+      "from": "Z",
+      "to": "R",
+      "lower": 18,
+      "upper": 18,
+      "basis": "synthetic reference-clock detection at 18"
+    },
+    {
+      "id": "flash-camera",
+      "from": "C",
+      "to": "F",
+      "lower": 8,
+      "upper": 8,
+      "basis": "synthetic local flash time 8"
+    },
+    {
+      "id": "flash-reference",
+      "from": "Z",
+      "to": "F",
+      "lower": 10,
+      "upper": 11,
+      "basis": "independent synthetic reference interval [10,11]"
+    }
+  ],
+  "choice_groups": [
+    {
+      "id": "match",
+      "basis": "Assume exactly one of P or Q generates the detected response with delay 1 to 2 s. Excludes other/unmatched only for this toy model.",
+      "options": [
+        {
+          "id": "P",
+          "constraints": [
+            {
+              "id": "delay-P",
+              "from": "P",
+              "to": "R",
+              "lower": 1,
+              "upper": 2,
+              "basis": "assumed propagation and response delay if matched to P"
+            }
+          ]
+        },
+        {
+          "id": "Q",
+          "constraints": [
+            {
+              "id": "delay-Q",
+              "from": "Q",
+              "to": "R",
+              "lower": 1,
+              "upper": 2,
+              "basis": "assumed propagation and response delay if matched to Q"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "forbidden": [],
+  "queries": [
+    {
+      "id": "offset",
+      "from": "Z",
+      "to": "C",
+      "observation_error": 1
+    },
+    {
+      "id": "gap",
+      "from": "P",
+      "to": "Q",
+      "observation_error": 0
+    },
+    {
+      "id": "P",
+      "from": "Z",
+      "to": "P",
+      "observation_error": 0
+    },
+    {
+      "id": "Q",
+      "from": "Z",
+      "to": "Q",
+      "observation_error": 0
+    }
+  ]
+}

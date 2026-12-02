@@ -2197,6 +2197,36 @@
     },
     {
       "files": {
+        "SKILL.md": "294b9d30082b54a5123ffcb17e87525da6e2c87174943a8a97fedd2a3351e9aa",
+        "agents/openai.yaml": "454bfc39fbf397fde2d5ed02a46d6410eecf52ac235e336a62ab8b5e9fff5f02",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/evidence-admission.md": "05f21230e326a1dda150f2482895da5b04dd259811f0cce1dd57996dfb71ef32",
+        "references/evidence-atom-template.json": "e08c1729773d4d6b96fb9e9164830c4c9f99ba950eff0e41fce0f0777558285a",
+        "references/examples/camera_audio.json": "7a6849ee3a261c778d6f66da55825cfe0c587193cd15332b8e2820b0afe5e60d",
+        "references/examples/camera_audio_calibrated.json": "ef1c0be4f7bcd1ef121b580ae5b9fad64d5db3d3c24e1098fd621bdc219d35a8",
+        "references/examples/clock_conflict.json": "4ee17dab24e395725cfbde16597a9e8c63bdfab5acccd177e5e103f3928702a2",
+        "references/examples/complementary_modalities.json": "e9eb524dd45c9baf7a5fba9a04933ea2a00a00fe0e17a153df3ce304493dacd0",
+        "references/examples/joint_readings.json": "245070805765e2a0cca37bee1dfdb0e23545977c6fc43ccbf3090840c27c2717",
+        "references/examples/one_to_one.json": "b0c5ba04d9f225afa6e061a6faebc828d213282255066bf93c30a96280cb2cbc",
+        "references/examples/spacetime_match.json": "7d93317b7ee1de22f5ac7fd4a7aebfaa8b23ac08528fdabb5ef51617bc478654",
+        "references/joint-discrimination.md": "e6a5dc0b1c7001fbc2b1a818427c284df23354eabacd994ecf883ed9b23b6743",
+        "references/joint-reconstruction.md": "767dfff54aadb0781200eee054cb1802b1b7bff98a9dd91d3861976a584ae0f9",
+        "references/research-sources.md": "ee6711e347f4dc474d75be55bccda5215e1e46cfae773b42c8a36a9f24d1fe1b",
+        "references/solver-contract.md": "06edaa4ef84aa81f4072e8d7f91b338abc7972927ed3a599caaf523629e63026",
+        "references/worked-cases.md": "75335c7b564682b9e4275fcecc978e4e97173c7016efc1306adfafa56ed2789d",
+        "scripts/joint_discrimination.py": "aec2c639c1929c9eee7a87a3a529716bcfc3d6f95e0ea767affa927474d83401",
+        "scripts/reconstruct.py": "dfa4c3f241b6f6ca66ae78fa079cc7c07a5840e1d4f5184dca4f13b1d6b37b8a",
+        "tests/test_joint_discrimination.py": "9b87960c57f444b6232ce79e683d5bcd216bf57d630ae064b1cb5ebc1510a001"
+      },
+      "last_change_note": "ENHANCE_EXACT_JOINT_READING_DISCRIMINATION: preserve the original exact scalar reconstruction implementation and all six CLI outputs; add optional joint common-anchor reading discrimination over every cross-option complete feasible history pair, with negative-cycle or lifted common-vector witnesses. Six new baseline characterization tests and twelve joint tests pass, including 225 independent integer-lattice cases. Equal scalar time/position marginals may have disjoint joint reading sets.",
+      "name": "multimodal-evidence-reconstruction",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/multimodal-evidence-reconstruction.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "a903889254eb636728de9a338a0d1c8f41a915c8e9bec94e4cd87d9514509acf",
         "agents/openai.yaml": "e34534b05887fb81728027b4eae025468cde0cb31cf2dcd63d4c3fbd7f63d967",
         "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",

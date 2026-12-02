@@ -1,0 +1,123 @@
+{
+  "scope": "Synthetic one-to-one assignment of two observations u,v to two distinct event identities A,B; exhaustive for this toy model.",
+  "variables": {
+    "Z": "time_s",
+    "A": "time_s",
+    "B": "time_s",
+    "u": "time_s",
+    "v": "time_s"
+  },
+  "origins": {
+    "time_s": "Z"
+  },
+  "constraints": [
+    {
+      "id": "A-time",
+      "from": "Z",
+      "to": "A",
+      "lower": 10,
+      "upper": 10,
+      "basis": "reference event A"
+    },
+    {
+      "id": "B-time",
+      "from": "Z",
+      "to": "B",
+      "lower": 14,
+      "upper": 14,
+      "basis": "reference event B"
+    }
+  ],
+  "choice_groups": [
+    {
+      "id": "u_match",
+      "basis": "synthetic exhaustive candidate events",
+      "options": [
+        {
+          "id": "A",
+          "constraints": [
+            {
+              "id": "u-A",
+              "from": "A",
+              "to": "u",
+              "lower": 0,
+              "upper": 0,
+              "basis": "synthetic exact event identity match"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "constraints": [
+            {
+              "id": "u-B",
+              "from": "B",
+              "to": "u",
+              "lower": 0,
+              "upper": 0,
+              "basis": "synthetic exact event identity match"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v_match",
+      "basis": "synthetic exhaustive candidate events",
+      "options": [
+        {
+          "id": "A",
+          "constraints": [
+            {
+              "id": "v-A",
+              "from": "A",
+              "to": "v",
+              "lower": 0,
+              "upper": 0,
+              "basis": "synthetic exact event identity match"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "constraints": [
+            {
+              "id": "v-B",
+              "from": "B",
+              "to": "v",
+              "lower": 0,
+              "upper": 0,
+              "basis": "synthetic exact event identity match"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "forbidden": [
+    {
+      "id": "no-double-A",
+      "choices": {
+        "u_match": "A",
+        "v_match": "A"
+      },
+      "basis": "declared one-to-one event assignment"
+    },
+    {
+      "id": "no-double-B",
+      "choices": {
+        "u_match": "B",
+        "v_match": "B"
+      },
+      "basis": "declared one-to-one event assignment"
+    }
+  ],
+  "queries": [
+    {
+      "id": "gap",
+      "from": "u",
+      "to": "v",
+      "observation_error": 0
+    }
+  ]
+}
