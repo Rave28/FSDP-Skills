@@ -3,7 +3,7 @@
   "stage": "W06F2.1",
   "version": "1.1-local",
   "decision": "ENHANCE_EXACT_OBSERVATION_CONDITIONED_TOLERANCE_RECOURSE",
-  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "b7c13247c012b0f4c16216205c56028cc01aafa9",
   "base_tree": "8bc588b2584529d191a1ee6cfd9a469a3bb68c81",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -116,7 +116,7 @@
     "package_validator": "PASS_PRECEDING_LOCAL_RECONCILIATION",
     "zip_integrity": "PASS_CURRENT_SESSION",
     "remote_owner_tree": "MATCH",
-    "repository_wide": "PENDING_PR_CI",
+    "repository_wide": "PASS_EXACT_PR_AND_MAIN_CI",
     "required_ci_step": "W06F2.1 engineering tolerance observation-conditioned recourse regressions"
   },
   "limits": [
@@ -130,5 +130,63 @@
     "base_tree": "8bc588b2584529d191a1ee6cfd9a469a3bb68c81",
     "owner_was_absent": true,
     "method": "Revert only this admission and dependent receipt after review; preserve prior owners and records."
+  },
+  "local_state_before_remote_admission": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "pr": 99,
+    "pr_head": "c176630dd87a04a81f38367cd2ccd8ad0e6225ec",
+    "pr_ci": 46936814561,
+    "pr_ci_attempt": 1,
+    "pr_ci_job": 143660517544,
+    "pr_ci_conclusion": "success",
+    "pr_test_merge": "457ecd08348c7f9c3089481cfc27a552f6ef4bae",
+    "pr_successful_steps": 77,
+    "pr_evidence_scope": "Previously verified PR admission observation; not rerun in receipt session.",
+    "pr_live_test_merge_at_merge": "0eef704de4aed4b08cd59d991b5488c338250426",
+    "pr_test_and_live_merge_trees_equal": true,
+    "merge": "074549014d729761c6179e92c103e09edd00ec95",
+    "reviewed_repository_tree": "61e871d670f2065c6012b73117b047598a18a9d3",
+    "observed_main_tree": "61e871d670f2065c6012b73117b047598a18a9d3",
+    "main_ci": 46937550018,
+    "main_ci_attempt": 1,
+    "main_ci_job": 143663017386,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "successful_steps": 77,
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06F2.1 engineering tolerance observation-conditioned recourse regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      19
+    ],
+    "observed_main_test_methods": [
+      19
+    ],
+    "verified_checkout_logs": {
+      "pr": "457ecd08348c7f9c3089481cfc27a552f6ef4bae",
+      "main": "074549014d729761c6179e92c103e09edd00ec95"
+    },
+    "observed_main_example": {
+      "status": "OPTIMAL_OFFERED_TIERS",
+      "objective": "2",
+      "limiting_gap": "0"
+    },
+    "structural_validation": {
+      "admitted": 158,
+      "files": 2225
+    },
+    "prior_owner_trees_preserved": 157,
+    "prior_catalog_records_preserved": 157,
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "trigger_recovery": "Initial PR and connector reopen produced no observed run; owner reported browser close/reopen, followed by exact successful pull_request run. Cause of original missing run not established.",
+    "scope": "Exact tolerance owner only. PR and admission main CI passed; all prior owner trees/catalog records preserved. Receipt-only validation separate. No native installation, physical conformance or measured cognitive benefit."
   }
 }
