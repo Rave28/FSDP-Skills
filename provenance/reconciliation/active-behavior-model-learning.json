@@ -3,7 +3,7 @@
   "stage": "W06E1.1",
   "version": "1.1-local",
   "decision": "ENHANCE_EXACT_NO_RESET_ADAPTIVE_DIAGNOSIS",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "354ee25396fd5f36c030ad8022505386b26e0306",
   "base_tree": "1ae1bbfe2d8943b26f77ad41f4d75a7f28dedd4a",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -112,9 +112,46 @@
   },
   "validation": "Applicable original and selected local tests, all original CLI outputs byte-identical, quick_validate/package_skill passed; complete ZIP member hash and CRC verified. Selected GitHub tree matches exact locally tested tree. Remote admission CI pending.",
   "limits": [
-    "Complete local repository-wide suite not run; exact PR and main CI pending. Only declared finite deterministic or small exact linear models, not field or hardware safety.",
+    "Complete local repository-wide suite not run; exact remote PR and main CI observed successful. Owner and composition tests locally executed; receipt-only verification separate.",
     "No actual black-box trace, physical reset, actuation, native installation or measured cognitive improvement. All protected and excluded work untouched.",
     "Whole original seed container unverified; entry pins are not whole-container evidence."
   ],
-  "rollback": "Scoped branch/PR revert; retain all prior admitted owner trees and historical source variants."
+  "rollback": "Scoped branch/PR revert; retain all prior admitted owner trees and historical source variants.",
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 83,
+    "pr_head": "5f227751e3af24d26fc1e1bd46f91b25ed521b7d",
+    "pr_ci": 46815988631,
+    "pr_ci_conclusion": "success",
+    "pr_test_merge": "fbed2903cbb93573e6c3b5ed697a097958bb712b",
+    "merge": "0ca3ba8165145af7858f23db52b2b4da569d4cac",
+    "reviewed_repository_tree": "26cb1080adafa9d5149bf9fc9c9e537716dc6e9f",
+    "observed_main_tree": "26cb1080adafa9d5149bf9fc9c9e537716dc6e9f",
+    "main_ci": 46816118412,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06D2.1 astronomical exposure and model-boundary regressions",
+      "W06D2.2 optical ray-transfer and aperture support regressions",
+      "W06D2.3 multimodal reconstruction and joint reading regressions",
+      "W06E1 dynamical systems and control regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      10,
+      18,
+      16,
+      29
+    ],
+    "scope": "All four exact selected W06E1 owner trees admitted; all 140 prior Skill trees preserved; PR logs confirm all 73 owner tests including independent strategy oracle, and exact signed-actuation composition. Main CI successful. No native installation or physical/model-benefit claim."
+  }
 }

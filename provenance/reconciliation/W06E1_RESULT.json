@@ -1,12 +1,12 @@
 {
   "batch": "W06E1",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
-  "batch_closed": false,
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "batch_closed": true,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 4,
   "active_members": 4,
   "excluded_members": 0,
-  "active_completed": 0,
+  "active_completed": 4,
   "base_before_admission": "354ee25396fd5f36c030ad8022505386b26e0306",
   "predecessor_receipt": {
     "batch": "W06D2",
@@ -26,7 +26,7 @@
       "version": "1.1-local",
       "decision": "ENHANCE_EXACT_NO_RESET_ADAPTIVE_DIAGNOSIS",
       "tree": "78e45dc3ddfd62a832d3fd43c435a051ebfafbe8",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/active-behavior-model-learning.json"
     },
     {
@@ -34,7 +34,7 @@
       "version": "1.0.1-local",
       "decision": "REPAIR_MODE_SPECIFIC_MODEL_BOUNDARY",
       "tree": "b2d331f0ae82f6829f2a06757846e540ef2a7c6f",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/dynamical-stability-and-reachability.json"
     },
     {
@@ -42,7 +42,7 @@
       "version": "1.0.1-local",
       "decision": "REPAIR_ROOT_AND_TUBE_MODEL_BOUNDARY",
       "tree": "0c4224e97cfdb314d40f449b54eb5dbb79354cfa",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/feedback-control-synthesis.json"
     },
     {
@@ -50,7 +50,7 @@
       "version": "1.2",
       "decision": "KEEP_CURRENT_FUNCTIONAL_TREE",
       "tree": "e06294ecdc0c0ac86b9041e9201d48f0f1ba5635",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/discrete-event-supervisory-synthesis.json"
     }
   ],
@@ -106,11 +106,63 @@
     "original_batches": 57,
     "active_names": 207,
     "active_batches": 48,
-    "active_batches_closed": 30
+    "active_batches_closed": 31
   },
-  "next": "W06E1_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_BATCH_ADMISSION",
+  "next": "W06E2_01_MULTISCALE_MODEL_REDUCTION_CUMULATIVE_RECONCILIATION",
   "limits": [
-    "Four owners form one coherent signed-actuation synthetic composition; distinct owner functions retained. No field claim, native installation or measured uplift.",
-    "No W06E2 development or protected/excluded work. Exact receipt CI required before closing."
-  ]
+    "No actual black-box trace, sensor/actuator, hardware, native installation or measured model benefit. Declared finite/small exact model scope only.",
+    "No W06E2 development, frozen/protected/excluded changes. Whole seed unverified; W02H and W04D gap unchanged."
+  ],
+  "prior_partial_state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_admissions": [
+    {
+      "pr": 83,
+      "pr_head": "5f227751e3af24d26fc1e1bd46f91b25ed521b7d",
+      "pr_ci": 46815988631,
+      "pr_ci_conclusion": "success",
+      "pr_test_merge": "fbed2903cbb93573e6c3b5ed697a097958bb712b",
+      "merge": "0ca3ba8165145af7858f23db52b2b4da569d4cac",
+      "reviewed_repository_tree": "26cb1080adafa9d5149bf9fc9c9e537716dc6e9f",
+      "observed_main_tree": "26cb1080adafa9d5149bf9fc9c9e537716dc6e9f",
+      "main_ci": 46816118412,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06D2.1 astronomical exposure and model-boundary regressions",
+        "W06D2.2 optical ray-transfer and aperture support regressions",
+        "W06D2.3 multimodal reconstruction and joint reading regressions",
+        "W06E1 dynamical systems and control regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success"
+      ],
+      "observed_pr_test_methods": [
+        10,
+        18,
+        16,
+        29
+      ],
+      "scope": "All four exact selected W06E1 owner trees admitted; all 140 prior Skill trees preserved; PR logs confirm all 73 owner tests including independent strategy oracle, and exact signed-actuation composition. Main CI successful. No native installation or physical/model-benefit claim."
+    }
+  ],
+  "workfront_after_closure": {
+    "active_reconciled": 143,
+    "ordinary_pending": 48,
+    "in_progress": 0,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  },
+  "acceptance": {
+    "source_identity": "Four complete current reader/mount trees and backup entry maps; five historical maps (63 file occurrences), six original historical ZIPs and three matching workfront seed entry pins; active behavior seed pin absent, whole seed unverified. 55 selected files, 43 unchanged, seven revised, five added, none removed; four validated packages.",
+    "functional": "73 local owner tests, 17 original CLI outputs byte-identical, eight reproduced model-field defects repaired, six new adaptive diagnosis methods with 48 independent recursive strategy cases and four baseline characterization tests. Exact cross-owner changed-action witness, mode observation collision, one-step mode probe and independent uncontrollable-retry termination obstruction.",
+    "remote": "Exact W06E1 admission PR/main CI observed successful including all four owner tests and composition. W06D2 final receipt CI verified. Receipt-only final CI separate."
+  }
 }

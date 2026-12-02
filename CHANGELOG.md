@@ -1,5 +1,10 @@
 # Changelog
 
+## W06E1 completed (2026-12-02)
+
+- Admit four independently reconciled exact owner trees: no-reset adaptive diagnosis, two model-boundary repairs (eight reproduced failures), complete supervisory v1.2 retained. 73 local tests, 17 byte-identical CLI results and 48 independent adaptive cases. Shared signed-actuation composition passes with observation, stability, policy and termination distinctions.
+- PR #83 CI 46815988631 successful; merge `0ca3ba8165145af7858f23db52b2b4da569d4cac`, exact main tree `26cb1080adafa9d5149bf9fc9c9e537716dc6e9f`, main CI 46816118412 successful. Record 143 reconciled, 48 pending, 16 special, 48 excluded; W06E1 4/4 and 31/48 effective batches closed. Receipt-only final CI separate. No physical validation, installation or model-benefit claim.
+
 ## W06E1 candidate — dynamical systems and control (2026-12-02)
 
 - Reconcile four exact source owners. Add no-reset adaptive diagnosis, repair four stability and four feedback unsupported-model-field failures, keep full supervisory v1.2 tree. 73 local methods, 17 byte-identical original CLI outputs, 48 independent finite adaptive cases. Signed-actuation composition distinguishes observation, closed-loop stability and adversarial completion. Exact selected package trees verified.

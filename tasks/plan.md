@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06E1 complete within corrected owner scope
+
+W06E1 rank32: Active Behavior Model Learning 1.1-local ENHANCE_EXACT_NO_RESET_ADAPTIVE_DIAGNOSIS; Dynamical Stability and Reachability 1.0.1-local REPAIR_MODE_SPECIFIC_MODEL_BOUNDARY; Feedback Control Synthesis 1.0.1-local REPAIR_ROOT_AND_TUBE_MODEL_BOUNDARY; Discrete-Event Supervisory Synthesis 1.2 KEEP_CURRENT_FUNCTIONAL_TREE. Four exact selected trees admitted, 50 current files and five complete historical maps (63 occurrences), six exact historical ZIPs and three matching seed entry pins; active behavior seed absent, whole seed unverified. 55 selected files, 43 unchanged, seven revised, five added, none removed; four validated packages. 73 local methods, 17 original CLI outputs byte-identical, eight reproduced boundary failures repaired, 48 independent adaptive strategy cases. Exact signed-actuation composition: correct multiplier 1/2, wrong 3/2; mode observation collision; one-step perfect synthetic probe; uncontrollable retry prevents sure completion. PR #83 CI 46815988631 successful, merged `0ca3ba8165145af7858f23db52b2b4da569d4cac`, exact reviewed/main tree `26cb1080adafa9d5149bf9fc9c9e537716dc6e9f`, main push CI 46816118412 successful including four owner suites and shared check. Final receipt-only verification separate. All 140 prior Skill trees preserved. No hardware/native installation or measured cognitive benefit.
+
+143 active reconciled, 48 ordinary pending, 16 special, 48 excluded; no in-progress or blocked rows. W06E1 4/4, 31/48 effective batches closed. W06D2 final receipt verified. Protected studies, W02H and W04D gap unchanged.
+
+## Next exact run card — W06E2.1 (not started)
+
+`W06E2_01_MULTISCALE_MODEL_REDUCTION_CUMULATIVE_RECONCILIATION`
+
+Begin on fresh scoped request. Recover the two indexed multiscale source trees and current backup/reader, compare exact closure, hidden memory and controlled lumpability operations; construct a target-preserving reduction or a concrete obstruction and exercise the changed-input case. Preserve prior owner trees and all protected/excluded boundaries. W06E2 development was not performed in W06E1 closure.
+
+## Previous checkpoints (retained for provenance)
+
 ## Current checkpoint — W06E1 four-owner candidate locally verified; remote admission pending
 
 W06D2 receipt PR #82 merged at `354ee25396fd5f36c030ad8022505386b26e0306`, exact tree `1ae1bbfe2d8943b26f77ad41f4d75a7f28dedd4a`, main CI 46814907056 successful (68 steps). W06E1 rank32: Active Behavior Model Learning 1.1-local adds exact no-reset adaptive diagnosis; Dynamical Stability & Reachability and Feedback Control Synthesis 1.0.1-local repair eight reproduced silent model-field boundary failures; Discrete-Event Supervisory Synthesis 1.2 KEEP exact current functional tree. Four exact baseline/selected tree transfers, 50 current files, five historical maps (63 occurrences), six original ZIPs, three matching entry pins and one absent. 55 selected files, 43 unchanged, seven revised, five added, none removed. 73 local methods (55 original, four characterization, six adaptive, eight repair), 17 original CLI outputs byte-identical, 48 independent adaptive cases. One cross-owner synthetic signed-actuation witness: correct multiplier 1/2, wrong multiplier 3/2; full-observation policy collision, one-step perfect synthetic probe resolves mode, uncontrollable retry still prevents sure termination. Local owner/package and composition verification complete. No physical or native installation validation or measured model benefit.
