@@ -1377,6 +1377,30 @@
       }
     },
     {
+      "name": "energy-and-exergy-system-design",
+      "version": "1.1-local",
+      "source": "provenance/reconciliation/energy-and-exergy-system-design.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Finite temperature-qualified heater/cooler menu with mandatory process duties, optional capped internal pairs, lexicographic minimum external heating then transfer entropy, exact balanced-transport reduction, independent cut or residual-potential certificate verification and physical exergy ledger. Preserve all original cycle, reversible, and unrestricted recovery operations.",
+      "files": {
+        "SKILL.md": "0e2ecb9b78a4c55296f35953ae8d2fa6ac3a88f6ac75854d486ee7d8ed5a6035",
+        "references/contract.md": "2c5fc02b06fb221616807303e577008c8bde6eb47572a9db8545e8e3dc5c13c9",
+        "references/utility-menu.md": "ac3c49d7b275005f55232ad2b005aac38f32a3a30d020174fc89c5a2d20a4c32",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/recovery.json": "4c5ff854c363c34e44f04c32637b6447857be3cad17f5e75c347d69ca64c1772",
+        "examples/reversible.json": "f3003041d3302d1f8b7d5ec70e172c8278404c0609ac1e14660268bb7d06f915",
+        "examples/cycle.json": "60120163b0aab76b1d7ae8e9202356b45168916121fe8f6bdee3ebc14a6a3cbc",
+        "examples/utility-menu.json": "c9b1624e211739991b9ca12903c2aa7afdb8a4da77999a3e806d0262795b49ee",
+        "agents/openai.yaml": "984c9ddb5a06c70825aa3d78e224bdd8bdb41cb3205145391fa3cd4eb4192eeb",
+        "scripts/utility.py": "999c0f51191aa97b3d5ee55499f2640b035ebe508e854a73a643b8176efdf5f3",
+        "scripts/energy.py": "7b4e83477981f0a71824688519be0edc749a2b9d2037491f93eedf729052da79",
+        "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+        "tests/test_energy.py": "763fc528de682fe8f4fe83598f50560954c997e52c16d994c47c38df299f280f",
+        "tests/test_utility.py": "b94d42c7e3c2a2d9d176c8a4b87b11d64af6ab16d106aae6dc95fef0593f9452"
+      }
+    },
+    {
       "files": {
         "SKILL.md": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
         "agents/openai.yaml": "d3db2c9a20940a934a67092fbe827b8e29c826e7da3a31c80ca290edc6541b85",

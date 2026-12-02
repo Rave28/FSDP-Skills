@@ -1,5 +1,10 @@
 # Changelog
 
+## W06F1.3 candidate — finite temperature-qualified utility menus (2026-12-02)
+
+- Admit exact locally verified energy/exergy candidate for CI review: finite heater/cooler capacity and temperature constraints, capped internal pairs, mandatory duty closure, lexicographic minimum heating then transfer entropy, independently checked cut or residual-potential certificate. Preserve all original operations; 22 local tests, 100 new direct enumeration cases, 80 preserved recovery cases, three byte-identical original CLI outputs; 14 exact package members. Candidate Git tree `ea2cb58d9271be5c9c8cf8ce815280854c1bce88`.
+- One owner only; PR and main CI pending. Preserve existing and protected/excluded owners. No hardware validation, native installation or measured cognitive benefit.
+
 ## W06F1.2 electrical owner admitted (2026-12-02)
 
 - Exact coupled-port owner tree `b3bf3bf223fe8aee9e816eea8708aebd43884ba7`; 25/25 local regression methods, 49 stamped comparisons and three original CLI outputs byte-identical. Preserve previous one-port operations. PR #91 CI 46905963171 and main CI 46906270913 each successful (73/73); merge `9f0bc765a5381d3a8b627735087bc550eda2c13e`, reviewed tree `af72f29a6565040fa2ca74b7c6e5fdad6324e840`.
