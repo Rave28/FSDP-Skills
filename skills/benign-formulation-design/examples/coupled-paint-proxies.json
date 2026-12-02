@@ -1,0 +1,12 @@
+{
+  "mode": "coupled_design",
+  "scope": "benign_nonreactive_model",
+  "components": ["craft_base_A", "craft_base_B"],
+  "denominator": 4,
+  "primitives": [{"id": "u", "bounds": [-1, 1]}, {"id": "v", "bounds": [-1, 1]}],
+  "observations": [{"id": "hypothetical_reference_contrast", "offset": 0, "weights": [1, 1], "interval": ["-1/4", "1/4"]}],
+  "properties": [
+    {"id": "coverage_proxy", "pure": [[4, 1, 0], [8, 0, 1]], "pair": [[4, 0, 0]], "lower": "27/4", "scale": 1},
+    {"id": "flexibility_proxy", "pure": [[8, -1, 0], [2, 0, -1]], "pair": [[-2, 0, 0]], "lower": "17/4", "scale": 1}
+  ]
+}

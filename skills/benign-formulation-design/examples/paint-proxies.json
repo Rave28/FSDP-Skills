@@ -1,0 +1,1 @@
+{"mode":"design","scope":"benign_nonreactive_model","components":["craft_base_A","craft_base_B"],"denominator":4,"properties":[{"id":"coverage_proxy","pure":[[4,4],[8,8]],"pair":[[4,8]],"goal":"max","threshold":7},{"id":"flexibility_proxy","pure":[[8,8],[2,2]],"pair":[[-2,0]],"goal":"max","threshold":"9/2"}]}

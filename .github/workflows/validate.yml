@@ -308,3 +308,7 @@ jobs:
           "$RUNNER_TEMP/w06f2-physical-venv/bin/python" -B -c 'import numpy, scipy; assert numpy.__version__ == "2.3.5" and scipy.__version__ == "1.17.0"'
           "$RUNNER_TEMP/w06f2-physical-venv/bin/python" -B -m unittest discover -s skills/physical-inverse-design/tests -v
           python3 -B skills/physical-inverse-design/scripts/joint_thermal_order.py skills/physical-inverse-design/examples/joint_thermal_order.json
+      - name: W06F2.3 benign formulation coupled uncertainty and preserved regressions
+        run: |
+          python3 -B -m unittest discover -s skills/benign-formulation-design/tests -v
+          python3 -B skills/benign-formulation-design/scripts/coupled_formulation.py skills/benign-formulation-design/examples/coupled-paint-proxies.json

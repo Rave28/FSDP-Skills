@@ -462,6 +462,29 @@
       "version": "5.3"
     },
     {
+      "files": {
+        "SKILL.md": "b6dbcc45a1c245a0d63684cb5c02a965936cd2f78fb514aec894268a78274f6d",
+        "agents/openai.yaml": "ca13eadeaa1bdfb0e7c6a169fb6a7b8949509a4e7779e215097a64ecde475c2d",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/coupled-paint-proxies.json": "12755719f83df0b7f62ec7def4ced3a31939cbf2c8536e18eaed57cd29376623",
+        "examples/midpoint-contrast.json": "00976757d33349b4528499ba4558aa908425272f18c6e9fffd671f75d1de9f91",
+        "examples/paint-proxies.json": "36dfd1f220271cd9504adcdbb430b83d99b7169f206db51e5876b79d82678bcd",
+        "references/coupled-formulation-contract.md": "cb7a31a970abf734987cf056c2343808c21924b438b7e14015d5416718437d16",
+        "references/mixture-contract.md": "d57ee66ff39f6ea23b8873387f01a56cb9267a2116fbb224ffcfb3e567a151d9",
+        "scripts/coupled_formulation.py": "ece4bdd20792b90f97d8921ba8f9d6ee05ae6224790a71d864592243fbf6fb01",
+        "scripts/formulation.py": "6ed1c5e0e97fd2d7043e5dbcd26f5d4a8e2576363b9b7373e0849b1e13042649",
+        "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+        "tests/test_coupled_formulation.py": "855b99463d54aaee1dd99c027f1e332daa8c54197485c54970cce4cf9f659293",
+        "tests/test_formulation.py": "ba444770614a13799af0d1d82504d33a9c7e223949a3f897f4d88070cef614a7"
+      },
+      "last_change_note": "Preserve coefficient-box quadratic mixture design and offset-canceling midpoint contrast; add exact common formulation under shared bounded affine uncertainty conditioned on hard linear observation bands. Rational vertex enumeration, finite-grid normalized signed margins, attained scalar response endpoints and incompatible-evidence separation. No actual material safety or performance, continuous-simplex infeasibility, or measured Skill benefit.",
+      "name": "benign-formulation-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/benign-formulation-design.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
       "name": "biological-population-mechanisms",
       "version": "1.1-local",
       "source": "provenance/reconciliation/biological-population-mechanisms.json",
