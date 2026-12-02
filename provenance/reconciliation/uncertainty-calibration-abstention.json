@@ -3,7 +3,7 @@
   "stage": "W06C2.2",
   "version": "1.1.1-local",
   "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "bbb09776531017a180cf300c1ef995c5a8f1afe9",
   "base_tree": "6729bff13dfc80a2b0b6428804517c9fdc328ba1",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -106,8 +106,32 @@
   "limits": [
     "Whole original seed container unverified; matching entry pin verified.",
     "Declared finite/aggregate models only; no population calibration, actual prior evidence, clinical or individual diagnosis, causality, native installation or measured model benefit.",
-    "Complete local repository clone unavailable (DNS); remote PR and main CI required.",
+    "Complete local repository clone unavailable (DNS); actual PR and main CI observed successful.",
     "No protected replay, excluded-owner work or publication."
   ],
-  "rollback": "Scoped PR revert preserving earlier admitted owner trees and source evidence."
+  "rollback": "Scoped PR revert preserving earlier admitted owner trees and source evidence.",
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 75,
+    "pr_head": "750c7e960dbc5726bf4be1ed21f7d98b5d8ea5ec",
+    "pr_ci": 46801283548,
+    "pr_ci_conclusion": "success",
+    "merge": "61595bdbc12e93ce98c88826e106361026ae7a47",
+    "reviewed_repository_tree": "69455751ec86f309d1f4db2c1a6d8e6aabdd5a1b",
+    "observed_main_tree": "69455751ec86f309d1f4db2c1a6d8e6aabdd5a1b",
+    "main_ci": 46801430061,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06C2 probabilistic calibration and aggregate measurement regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "scope": "Three exact locally selected trees admitted; 134 prior repository skill trees preserved. Five reproduced model-field failures repaired, 37 distinct local tests, eight byte-identical CLI outputs. Bayesian complete exact current backup/mount admitted; missing historical seed and indexed packages remain unverified. No empirical calibration, individual inference, native installation or model benefit."
+  }
 }

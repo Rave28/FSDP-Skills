@@ -1,19 +1,19 @@
 {
   "batch": "W06C2",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
-  "batch_closed": false,
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "batch_closed": true,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 3,
   "active_members": 3,
   "excluded_members": 0,
-  "active_completed": 0,
+  "active_completed": 3,
   "base_before_admission": "bbb09776531017a180cf300c1ef995c5a8f1afe9",
   "owners": [
     {
       "name": "bayesian-model-construction-and-criticism",
       "version": "1.0",
       "decision": "KEEP_EXACT_MOUNT",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "tree": "4e5300ee948e6c23babd45d1e5b2bc581df92a82",
       "receipt": "provenance/reconciliation/bayesian-model-construction-and-criticism.json"
     },
@@ -21,7 +21,7 @@
       "name": "uncertainty-calibration-abstention",
       "version": "1.1.1-local",
       "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "tree": "bb551488e67bda2c4fd8dd758cca956417fd5141",
       "receipt": "provenance/reconciliation/uncertainty-calibration-abstention.json"
     },
@@ -29,7 +29,7 @@
       "name": "human-and-social-measurement",
       "version": "1.0.1-local",
       "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "tree": "7de82cbaece999966ea9117cd7e71b275cae9002",
       "receipt": "provenance/reconciliation/human-and-social-measurement.json"
     }
@@ -80,7 +80,46 @@
     "original_batches": 57,
     "active_names": 207,
     "active_batches": 48,
-    "active_batches_closed": 28
+    "active_batches_closed": 29
   },
-  "next": "W06C2_REPOSITORY_ADMISSION_AND_CI_CLOSURE"
+  "next": "W06D2_01_ASTRONOMICAL_OBSERVATION_DESIGN_CUMULATIVE_RECONCILIATION",
+  "prior_partial_state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_admissions": [
+    {
+      "pr": 75,
+      "pr_head": "750c7e960dbc5726bf4be1ed21f7d98b5d8ea5ec",
+      "pr_ci": 46801283548,
+      "pr_ci_conclusion": "success",
+      "merge": "61595bdbc12e93ce98c88826e106361026ae7a47",
+      "reviewed_repository_tree": "69455751ec86f309d1f4db2c1a6d8e6aabdd5a1b",
+      "observed_main_tree": "69455751ec86f309d1f4db2c1a6d8e6aabdd5a1b",
+      "main_ci": 46801430061,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06C2 probabilistic calibration and aggregate measurement regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success"
+      ],
+      "scope": "Three exact locally selected trees admitted; 134 prior repository skill trees preserved. Five reproduced model-field failures repaired, 37 distinct local tests, eight byte-identical CLI outputs. Bayesian complete exact current backup/mount admitted; missing historical seed and indexed packages remain unverified. No empirical calibration, individual inference, native installation or model benefit."
+    }
+  ],
+  "workfront_after_closure": {
+    "active_reconciled": 136,
+    "ordinary_pending": 55,
+    "in_progress": 0,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  },
+  "acceptance": {
+    "source_identity": "Three exact current backup/mount and atlas/workfront entrypins; four complete indexed historical maps (41 occurrences), four exact original ZIPs and four origin rows; two matching seed entry pins. Bayesian 11-file complete exact backup admitted; earlier history and seed pin unavailable in bounded capture. Whole seed container unverified. 35 selected files, 27 unchanged, eight repaired, none removed; three validated packages.",
+    "functional": "24 original, five repair and eight shared methods passed locally; eight original CLI outputs byte-identical; five unsupported model-field cases now INVALID_INPUT. Exact prior sensitivity, nuisance contrasts, missing-outcome fixed roster, conformal and TV transport, predictable sequential bets, shared/separate measurement witnesses and disconnected anchors.",
+    "remote": "Exact admission PR and main CI successful; receipt-only final PR/main verification separate."
+  }
 }
