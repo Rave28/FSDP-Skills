@@ -385,3 +385,7 @@
 
 - Exact user-supplied backup resolved Soundscape source block; PR #66 and actual PR/main CI 46785588797/46785715960 succeeded. 158 distinct local methods across two slices, 157 combined per final CI, four exact owner packages. Preserve previous partial evidence and existing 120 owner trees; no native install or listener claim.
 - Close remaining owner and W05D1 only: 120 reconciled, 71 ordinary pending, 16 special, 48 excluded; 25/48 active batches closed. Next W05D2.1, not started.
+
+## Reconciliation W05D2.1 (2026-12-02)
+
+- Select exact Literary, Narrative & Aesthetic Reasoning v1.0: all 11 backup/mounted files retained, all historical functional resources accounted for; no instruction or helper change. Add four fresh regression contrasts for reader/character knowledge separation and disclosure order. Original 13 tests, four fresh tests and three CLI examples passed locally; package validated. Repository admission awaits exact-tree PR and main CI. No native installation or measured reader/model benefit.
