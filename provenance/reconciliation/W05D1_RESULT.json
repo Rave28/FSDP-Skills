@@ -1,13 +1,13 @@
 {
   "batch": "W05D1",
-  "state": "PARTIAL_RECONCILED_THREE_MERGED_MAIN_CI_SUCCESS_ONE_SOURCE_BLOCKED",
-  "batch_closed": false,
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "batch_closed": true,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "scope_record": "provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json",
   "baseline_members": 4,
   "active_members": 4,
   "excluded_members": [],
-  "active_completed": 3,
+  "active_completed": 4,
   "base_before_admission": "deb771cf84c1f989791fbad6080a656e6e697153",
   "observed_admission": {
     "pr": 64,
@@ -113,16 +113,45 @@
         "ci_mido_branch": "mido unavailable; eight original stdlib music methods and four independent stdlib export methods passed, rather than the optional original mido export test; full nine original music methods including mido passed locally",
         "scope": "Three exact selected owner trees admitted; 117 previous owner trees preserved. Fourth remains source-blocked. No native installation, actual listening, runtime player or model uplift."
       }
-    }
-  ],
-  "blocked_owners": [
+    },
     {
       "name": "soundscape-and-spatial-listening-design",
+      "stage": "W05D1.4",
+      "version": "1.2-local",
+      "decision": "RECOVER_EXACT_BACKUP_AND_ENHANCE",
+      "selected_git_tree": "b271255b7a55fd0fdfc18e0dd0484d3613fb5fbf",
+      "selected_files": 13,
+      "package_sha256": "cbfbdb878df5c4e28d77dd6fdebac3e35c95423e7225096331242e36764c4bdc",
       "evidence_ref": "provenance/reconciliation/soundscape-and-spatial-listening-design.json",
-      "reason": "SOURCE_LOCATOR_FOUND_RAW_BYTES_UNAVAILABLE",
-      "reentry": "Attach the original installed backup to the current conversation or supply an authorized exact owner package; verify container or entry pin and complete owner resource closure, reconcile and test before admission. Do not repeat failed metadata/materialization calls absent changed access."
+      "historical_tree_count": 0,
+      "local_test_methods": 14,
+      "shared_test_methods": 6,
+      "admission": {
+        "pr": 66,
+        "pr_head": "f0174ac025084d9c726b8bf86ffe117803435b89",
+        "pr_ci": 46785588797,
+        "pr_ci_conclusion": "success",
+        "merge": "a86ce339920f70fc5318a6894e93cfc5d36aa9e9",
+        "reviewed_repository_tree": "19053d36053199572b96c6c5eff1249591cf7027",
+        "observed_main_tree": "19053d36053199572b96c6c5eff1249591cf7027",
+        "main_ci": 46785715960,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "required_steps": [
+          "W05D1 branch, original score and media cue regressions",
+          "W05D1 Soundscape recovered owner regressions"
+        ],
+        "required_steps_conclusions": [
+          "success",
+          "success"
+        ],
+        "pr_and_main_w05d1_test_methods_each": 157,
+        "ci_mido_branch": "Original optional mido export test passed locally; CI observed 8 original stdlib and 4 independent stdlib methods instead, no new dependency installation.",
+        "scope": "Exact fourth owner selected tree admitted after matching complete backup attachment and entry pin; 120 previously existing owner trees unchanged. No actual listener or native installation claim."
+      }
     }
   ],
+  "blocked_owners": [],
   "source_evidence": {
     "maps": 12,
     "complete_maps": 11,
@@ -132,16 +161,52 @@
     "exact_packages": 14,
     "unresolved_origin_records": 1,
     "source_bindings_ref": "provenance/reconciliation/W05D1_SOURCE_BINDINGS.json",
-    "backup_entry_pins_matched": 2,
-    "backup_entries_unavailable": 2,
+    "backup_entry_pins_matched": 4,
+    "backup_entries_unavailable": 0,
     "seed_entry_pins_matched": 3,
     "reader_mount_matches": 3,
     "original_mount_files": 46,
-    "unchanged_original_files": 44,
-    "changed_entrypoints": 2,
+    "unchanged_original_files": 54,
+    "changed_entrypoints": 3,
     "restored_historical_resources": 5,
-    "new_resources": 2,
-    "selected_files": 53
+    "new_resources": 4,
+    "selected_files": 66,
+    "original_recovered_backup_files": 11,
+    "original_source_files_total": 57,
+    "exact_backup_recovery": {
+      "backup_attachment": "INSTALLED_SKILLS_BACKUP_2026-12-01(4).zip",
+      "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+      "backup_entry_sha256": "fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d",
+      "backup_entrypoint": "skills/soundscape-and-spatial-listening-design/SKILL.md",
+      "complete_owner_files": {
+        "SKILL.md": "fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d",
+        "agents/openai.yaml": "e9630b73b811d28035a47619ac4d0b9b284e412b16109aeb4c611c8273c12137",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/panning-alone.json": "0a398acff43f6511ae68e359269a550f7f03dd59bafeb2a9256759005a7eebfd",
+        "examples/ribbon-listening.json": "dd5175c7a4f3960ef64b63fa18329b727387a9a0f2f9954268851cd2f16d9014",
+        "references/interactive-cue-continuity.md": "95fd9e584e804e1975e0819b48be97948200710eff22ea70a13eff1c8bec7342",
+        "references/listening-contract.md": "ebe1835445da6d1dd4cecbada5716e040096607ddf764352dfc916ffece7cfb9",
+        "scripts/export_soundscape.py": "1828befc2fa91d712c568f65d196adbac845115d9554a21818978b6c19ca43d1",
+        "scripts/soundscape.py": "7978956cc5394c7e0fadb78d66cd56b3e46a1bffec1bdce3a15087413d264202",
+        "scripts/wave019_io.py": "94b922d5d25fc9e3ec9ffa21ec79fa74652b63dc0fce8121f3dea01b7300792e",
+        "tests/test_soundscape.py": "581c581a6e9a7e0c881a286d519e4830025d360e5b505480cfffcf2c0314770c"
+      },
+      "backup_container_verified": true,
+      "backup_entry_pin_matched": true,
+      "historical_maps_indexed": 0,
+      "prior_reader_and_mount": "Unavailable in prior verified checkpoint; attached source not native installation",
+      "cumulative_attachment": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130(4).zip",
+      "cumulative_sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+      "cumulative_soundscape_package": "ABSENT_FROM_PACKAGE_INDEX",
+      "collateral": {
+        "cinematic_selected_package_map_match": true,
+        "interactive_selected_package_map_match": true,
+        "musical_backup_entry_sha256": "6331260aee937323d0ccca08a21a7940072e89a717319a1f0141f5624dddffcd",
+        "musical_backup_entry_pin_matched": true,
+        "prior_owner_trees_reopened": false
+      }
+    },
+    "source_pin_update": "The original backup is now byte-verified. All four owner entry pins matched across the prior checks and current recovery; the prior three receipts remain historical and are not re-opened."
   },
   "local_evidence": {
     "test_counts": {
@@ -337,39 +402,96 @@
       "cinematic-scene-construction.baseline.log": "50f791e48a44beadc1efe5e0c9bd9c2c1331897eda900afe95f758a821dbc8b3"
     },
     "limits": "Local source, exact generated bytes and synthetic declared media/branch checks; no runtime player, actual synchronization, perception, real spatial listening, native install or model improvement.",
-    "validated_packages": 3,
-    "selected_files": 53,
+    "validated_packages": 4,
+    "selected_files": 66,
     "transfer_sha256": "82cb3f1b9cb2c35a42b63c815a9a5f7a0efe89ba89fd71d9834879e8391f56d8",
-    "exact_transferred_files": 57
+    "exact_transferred_files": 57,
+    "soundscape_recovery_ref": "provenance/reconciliation/W05D1_SOUNDSCAPE_LOCAL_EVIDENCE.json",
+    "soundscape_slice_tests": {
+      "original_owner": 8,
+      "new_owner": 6,
+      "new_shared": 6,
+      "total": 20,
+      "passed": 20
+    },
+    "distinct_local_methods_across_slices": 158,
+    "combined_ci_methods_each": 157,
+    "combined_shared_methods": 16,
+    "local_mido_optional_passed": true
   },
   "acceptance": {
     "branch_graph": "Exact reproduction of archived nine-view graph; three endings and 27 view-locale pairs. Preserve history and declared knowledge on convergence.",
     "cue": "Original editable MusicXML/MIDI, measured synthetic PCM 2000ms including silence, note-identity and one-ms timing rejection contrasts.",
     "checkpoint": "Unvisited media update preserves valid prefix; previously presented media changes require review. Data-only envelope, no actual player runtime.",
-    "scope": "Three owners admitted; fourth not tested or admitted. Batch not closed. Previous 117 owner trees preserved."
+    "scope": "All four W05D1 owners admitted; prior three exact owner trees unchanged. Preserve the previous partial result and blocker history.",
+    "soundscape": "For a declared closed interval of normalized nonnegative two-channel mixing, affine protected signal positivity and signal minus ratio times background are equivalent to endpoint conditions for one common offered assignment; independent channel solutions do not prove a common feasible arrangement. Separate digital peak budget. Actual selected synthetic stereo WAV 48000 frames at 16000 Hz, 3000 ms, hash and branch/fallback checks. No acoustic or listener evidence."
   },
   "limits": [
-    "Only three owners are available and admitted in this slice; fourth Soundscape source unavailable. Do not close batch or count a placeholder as admitted. Exact musical backup entrypoint unavailable; complete seed source verified. One interactive historical snapshot is partial; its parent archive identity unresolved. Full backup/seed parent containers not rebound.",
     "12 indexed historical maps (11 complete, one partial), 183 file occurrences, 15 origin records, 14 exact owner ZIPs; current reader bodies match all three mounted sources. This is scoped source coverage, not native installation or account-wide completeness.",
     "138 local methods passed, including 26 restored branch-media methods, four new stdlib export methods and ten shared methods. Original mido test executed locally with already-available mido; CI runs it only if dependency already available, otherwise explicitly runs eight remaining original methods and independent stdlib readback of all original examples. No new dependency installation.",
     "Nine reachable views, 27 view/locale pairs, actual emitted original MusicXML/MIDI and synthetic PCM bytes. Declared disclosure and fixed-order timing model only. Data-only checkpoint envelope is not a live player. No actual browser rendering, perceived agency, soundscape/acoustic perception, audience comprehension, rights certification, installation, protected replay or model uplift.",
     "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI.",
-    "Both PR and main new CI step passed 137 methods; full 138 local includes the original optional mido test. Exact backup filename located in Library metadata after initial source searches, but raw bytes denied."
+    "Previous Soundscape source block resolved through exact authorized attachment; original Musical Structure backup entry pin also matches now. One historical indexed map remains partial, one origin unresolved; prior source claims retained at their observation times.",
+    "Final W05D1 slice 20 methods passed locally. Combined 157 methods passed in each PR and main CI, with explicit mido-unavailable branch; 158 distinct local methods across both slices. No native install, real listener/physical acoustics, runtime player, model uplift or publication."
   ],
   "workfront_after_closure": {
-    "active_reconciled": 119,
+    "active_reconciled": 120,
     "ordinary_pending": 71,
     "special": 16,
     "excluded": 48,
     "in_progress": 0,
-    "blocked": 1
+    "blocked": 0
   },
   "effective_scope": {
     "original_names": 255,
     "original_batches": 57,
     "active_names": 207,
     "active_batches": 48,
-    "active_batches_closed": 24
+    "active_batches_closed": 25
   },
-  "next": "W05D1_04_SOUNDSCAPE_AND_SPATIAL_LISTENING_DESIGN_EXACT_SOURCE_RECOVERY"
+  "next": "W05D2_01_LITERARY_NARRATIVE_AESTHETIC_REASONING_CUMULATIVE_RECONCILIATION",
+  "soundscape_admission": {
+    "pr": 66,
+    "pr_head": "f0174ac025084d9c726b8bf86ffe117803435b89",
+    "pr_ci": 46785588797,
+    "pr_ci_conclusion": "success",
+    "merge": "a86ce339920f70fc5318a6894e93cfc5d36aa9e9",
+    "reviewed_repository_tree": "19053d36053199572b96c6c5eff1249591cf7027",
+    "observed_main_tree": "19053d36053199572b96c6c5eff1249591cf7027",
+    "main_ci": 46785715960,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_steps": [
+      "W05D1 branch, original score and media cue regressions",
+      "W05D1 Soundscape recovered owner regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success"
+    ],
+    "pr_and_main_w05d1_test_methods_each": 157,
+    "ci_mido_branch": "Original optional mido export test passed locally; CI observed 8 original stdlib and 4 independent stdlib methods instead, no new dependency installation.",
+    "scope": "Exact fourth owner selected tree admitted after matching complete backup attachment and entry pin; 120 previously existing owner trees unchanged. No actual listener or native installation claim."
+  },
+  "historical_partial_result": {
+    "state": "PARTIAL_RECONCILED_THREE_MERGED_MAIN_CI_SUCCESS_ONE_SOURCE_BLOCKED",
+    "commit": "ff8ba6d7899a9ad11a48f525b1af52cfa5f10ff4",
+    "evidence_ref": "provenance/reconciliation/W05D1_RESULT.json",
+    "blocked_owners": [
+      {
+        "name": "soundscape-and-spatial-listening-design",
+        "evidence_ref": "provenance/reconciliation/soundscape-and-spatial-listening-design.json",
+        "reason": "SOURCE_LOCATOR_FOUND_RAW_BYTES_UNAVAILABLE",
+        "reentry": "Attach the original installed backup to the current conversation or supply an authorized exact owner package; verify container or entry pin and complete owner resource closure, reconcile and test before admission. Do not repeat failed metadata/materialization calls absent changed access."
+      }
+    ],
+    "counts": {
+      "active_reconciled": 119,
+      "ordinary_pending": 71,
+      "special": 16,
+      "excluded": 48,
+      "in_progress": 0,
+      "blocked": 1
+    }
+  }
 }
