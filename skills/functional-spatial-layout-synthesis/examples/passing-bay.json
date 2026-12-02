@@ -1,0 +1,8 @@
+{
+  "size": [3,2],
+  "obstacles": [],
+  "actors": [
+    {"id":"a","size":1,"start":[0,0],"goal":[2,0]},
+    {"id":"b","size":1,"start":[2,0],"goal":[0,0]}
+  ]
+}
