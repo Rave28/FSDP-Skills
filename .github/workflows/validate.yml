@@ -178,3 +178,5 @@ jobs:
           python3 -B -m unittest discover -s skills/human-factors-and-usability-engineering/tests -v
           python3 -B -m unittest discover -s skills/recurring-workflow-design/tests -v
           python3 -B -m unittest discover -s tests/w04e -v
+      - name: W04C exact-candidate lifecycle and mixed-version regressions
+        run: python3 -B -m unittest discover -s tests/w04c -v

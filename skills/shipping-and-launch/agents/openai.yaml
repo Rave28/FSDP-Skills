@@ -1,0 +1,14 @@
+interface:
+  display_name: Shipping And Launch
+  short_description: Prepares production launches. Use when preparing to deploy to
+    production. Use when you need a pre-launch checklist, when setting up monitoring,
+    when planning a staged rollout, o...
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

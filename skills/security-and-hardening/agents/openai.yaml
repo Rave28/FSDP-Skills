@@ -1,0 +1,14 @@
+interface:
+  display_name: Security And Hardening
+  short_description: Hardens code against vulnerabilities. Use when handling user
+    input, authentication, data storage, or external integrations. Use when building
+    any feature that accepts untrusted...
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,55 @@
+{
+  "name": "observability-and-instrumentation",
+  "stage": "W04C.3",
+  "version": "1.1-local",
+  "decision": "ENHANCE",
+  "base_main": "f8e766a13cc104d389bb9fe8ba8a40110b1d4a83",
+  "base_tree": "4cd65480d13296c813550bcde3413f526a106768",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "source_binding": {
+    "backup_entrypoint": "skills/chatgpt-compatible-agent-skills/converted-skills/observability-and-instrumentation/SKILL.md",
+    "backup_entry_sha256": "013328d638cb27cf5499b36ecfd756aa10a24f4fbe0b2c0e846ae077d81193b4",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": null,
+    "seed_entry_pin_matched": null,
+    "seed_container_verified": false,
+    "reader_body_sha256": "a3c1b2c35c9ed417314122c1c8c061487fb6064b457c75b7a7fa1c38e6a51978",
+    "reader_body_matches_selected_base": true,
+    "reader_body_matches_mount": true,
+    "mount_entry_sha256": "013328d638cb27cf5499b36ecfd756aa10a24f4fbe0b2c0e846ae077d81193b4",
+    "historical_maps_indexed": 0,
+    "historical_maps_inspected": 0,
+    "historical_file_occurrences": 0,
+    "original_owner_packages_verified": 0,
+    "unresolved_parent_origin_records": [],
+    "historical_trees": [],
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "disposition": "EXACT_NESTED_BACKUP_ENTRY_AND_READER_MATCH; NO_INDEXED_STANDALONE_TREES"
+  },
+  "selected_files": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "2bf5727a0d19c898b425dbcf79fbaa9366096c8e3d63d84eff299607655145fd",
+    "agents/openai.yaml": "f92843f6223101e23162ef4b02c06fea36d1b3e7c46e3c4371069f6766bcfe22",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/observability-checklist.md": "d7fd5be88399951f9ca552edf7c4916f615ca17c466c3dae37a9d65c213331c6"
+  },
+  "selected_git_tree": "5f8629b3f9d05cb33ec098d8f41f86adba37e0e1",
+  "package_sha256": "2f5c1fdb3cbb134ab19789c4bebd7ab3c5dd00025de61cd0979c237357cadc1c",
+  "changed_paths_relative_to_selected_base": [
+    "SKILL.md",
+    "references/observability-checklist.md"
+  ],
+  "functional_delta": "Bind telemetry to actual artifact/environment/attempt/cohort, separate no observation from zero failures, validate untrusted correlation labels and preserve matched coverage.",
+  "local_test_methods": 0,
+  "shared_suite_ref": "tests/w04c/test_lifecycle_composition.py",
+  "validation": "Package validator and exact 27-file closure checked; one shared 12-method synthetic composition suite passed. No separate owner executable suite.",
+  "limits": [
+    "Full original backup and seed parent containers not rebound. Security has three verified indexed member maps and four exact owner ZIPs; six other parent-origin records remain unresolved.",
+    "Four converted owners have exact nested backup entrypoint pins and no indexed standalone trees. Current reader bodies and selected source closure match the reconstructed candidates; no native activation claim.",
+    "12 tests are one shared finite synthetic witness; no owner production executions, security certification, live deployment, actual service telemetry, independent agent run or measured model benefit.",
+    "Local full repository checkout unavailable (DNS); repository-wide check and regression suite require actual exact-tree CI. No new runtime dependencies."
+  ],
+  "rollback": "Revert scoped owner admission and dependent receipt/status through reviewed branch/PR. Preserve historical bytes; never overwrite native installation."
+}
