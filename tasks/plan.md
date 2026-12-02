@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W04C complete within corrected owner scope
+
+W04C rank 23: five in-scope owners reconciled via PR #58 at `036fbaeb17191eceb4435f42d8fc1c0c09f800a5`, reviewed/main tree `072c233388b811d07d83ad2fa22392df3e8e9f55`; PR CI 46776044345 and main CI 46776174749 successful, including the exact-candidate lifecycle and mixed-version regression step. Security and Hardening 1.2-local ENHANCE, CI/CD and Automation, Observability and Instrumentation, Shipping and Launch, Deprecation and Migration all 1.1-local ENHANCE. Five exact backup entry pins, three complete Security historical maps, 16 historical file occurrences, four exact owner ZIPs verified; six parent-origin records and full original backup/seed parent containers remain unresolved. 27 selected files, five exact validated packages, 12 shared synthetic test methods; five deliberately weakened fixture variants detected by the unchanged tests. 103 previously admitted owner trees unchanged. Retain scoped denial/no-effect evidence, exact-candidate CI, coverage-aware observations, release recovery and protected mixed-version writes. No production deployment, external effect, native installation, protected replay or measured model benefit. See `provenance/reconciliation/W04C_RESULT.json`, owner receipts and `docs/W04C_LIFECYCLE_COMPOSITION.md`.
+
+107 active reconciled, 84 ordinary pending, 16 special, 48 excluded; no blocked/in-progress rows. 22/48 active batches complete. Preserve original 255/57 and effective 207/48; W02H remains protected.
+
+## Next exact run card — W04D.1 (not started)
+
+`W04D_01_CODE_SIMPLIFICATION_CUMULATIVE_RECONCILIATION`
+
+Follow W04D rank 24 in scheduled member order: code-simplification, performance-optimization, frontend-ui-engineering, browser-testing-with-devtools. Rebind actual current main and exact reader/mount/historical sources; preserve behavior while simplifying, compare matched measured baselines, bind rendered state to actual browser/request/build evidence, and distinguish local fixture from live provider and measured speed from assumption. Use safe public or synthetic cases where discriminating. Do not start until requested. No paid runs, live deployment, automatic installation or protected replay.
+
+## Previous checkpoints and planning record (retained for provenance; superseded where stated)
+
 ## Current checkpoint — W04C locally verified; exact repository admission pending
 
 W04C rank 23: all five selected owners ENHANCE: Security and Hardening 1.2-local, CI/CD and Automation, Observability and Instrumentation, Shipping and Launch, Deprecation and Migration 1.1-local. Five exact backup entry pins, three complete Security historical maps, 16 historical file occurrences, four exact owner containers; six parent-origin records and complete parent backup/seed containers unresolved. 27 selected files, five complete validated packages, 12 shared synthetic methods passed. See `provenance/reconciliation/W04C_LOCAL_EVIDENCE.json` and `docs/W04C_LIFECYCLE_COMPOSITION.md`. Exact selected owner trees and test blob matched. No native installation, real production change, external effect or model uplift.

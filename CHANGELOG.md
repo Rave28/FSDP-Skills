@@ -341,3 +341,8 @@
 
 - Enhance five engineering owners: effect-bound denial, exact-candidate CI, coverage-aware telemetry, safe release/recovery and mixed-version write preservation. Restore historical Security reference and correct unsafe illustrative commands.
 - All five package and Git tree identities matched. Three indexed historical maps (16 occurrences), four exact owner packages; six parent-origin records remain unresolved. One shared 12-method synthetic suite passed; no native installation, production deployment or model-benefit claim.
+
+## W04C verified closure (2026-12-02)
+
+- PR #58 merged exact five-owner tree; actual PR CI 46776044345 and main CI 46776174749 successful. Shared 12-method suite and five deliberately weakened local fixture variants; no additional owner suites or model-performance claim.
+- Close five workfront rows only; 107 active reconciled, 84 ordinary pending, 16 special, 48 excluded, 22/48 active batches. Preserve protected W02H and all excluded scope. Next W04D.1, not started.

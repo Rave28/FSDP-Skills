@@ -1,0 +1,260 @@
+{
+  "batch": "W04C",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "scope_record": "provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json",
+  "baseline_members": 5,
+  "active_members": 5,
+  "excluded_members": [],
+  "active_completed": 5,
+  "base_before_admission": "f8e766a13cc104d389bb9fe8ba8a40110b1d4a83",
+  "observed_admission": {
+    "pr": 58,
+    "pr_head": "39935cf22ae1cf36d3ffdc99a747105a79838c99",
+    "pr_ci": 46776044345,
+    "pr_ci_conclusion": "success",
+    "merge": "036fbaeb17191eceb4435f42d8fc1c0c09f800a5",
+    "reviewed_repository_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+    "observed_main_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+    "main_ci": 46776174749,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_new_step": "W04C exact-candidate lifecycle and mixed-version regressions",
+    "required_new_step_conclusion": "success",
+    "scope": "Five exact selected owner trees, 103 previous admitted owner trees unchanged; shared synthetic contract suite and observed repository CI. No native installation, production effect or measured model improvement."
+  },
+  "owners": [
+    {
+      "name": "security-and-hardening",
+      "stage": "W04C.1",
+      "version": "1.2-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "087e7e82a81838ab5d64fc284363d6d790676b31",
+      "selected_files": 6,
+      "package_sha256": "9d4be33265c84c4ba1dac4f84ee56b3a74f6dc66961f46d90ad795db8d8a5dd4",
+      "evidence_ref": "provenance/reconciliation/security-and-hardening.json",
+      "historical_tree_count": 3,
+      "local_test_methods": 0,
+      "admission": {
+        "pr": 58,
+        "pr_head": "39935cf22ae1cf36d3ffdc99a747105a79838c99",
+        "pr_ci": 46776044345,
+        "pr_ci_conclusion": "success",
+        "merge": "036fbaeb17191eceb4435f42d8fc1c0c09f800a5",
+        "reviewed_repository_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+        "observed_main_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+        "main_ci": 46776174749,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "required_new_step": "W04C exact-candidate lifecycle and mixed-version regressions",
+        "required_new_step_conclusion": "success",
+        "scope": "Five exact selected owner trees, 103 previous admitted owner trees unchanged; shared synthetic contract suite and observed repository CI. No native installation, production effect or measured model improvement."
+      }
+    },
+    {
+      "name": "ci-cd-and-automation",
+      "stage": "W04C.2",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "7547ad1dee9a8960fd710749c94e3a61f2707eb8",
+      "selected_files": 4,
+      "package_sha256": "16b486c9af6215487ba34f7621d8f871f71dc3df40b9411003e1ff15372ec7fa",
+      "evidence_ref": "provenance/reconciliation/ci-cd-and-automation.json",
+      "historical_tree_count": 0,
+      "local_test_methods": 0,
+      "admission": {
+        "pr": 58,
+        "pr_head": "39935cf22ae1cf36d3ffdc99a747105a79838c99",
+        "pr_ci": 46776044345,
+        "pr_ci_conclusion": "success",
+        "merge": "036fbaeb17191eceb4435f42d8fc1c0c09f800a5",
+        "reviewed_repository_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+        "observed_main_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+        "main_ci": 46776174749,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "required_new_step": "W04C exact-candidate lifecycle and mixed-version regressions",
+        "required_new_step_conclusion": "success",
+        "scope": "Five exact selected owner trees, 103 previous admitted owner trees unchanged; shared synthetic contract suite and observed repository CI. No native installation, production effect or measured model improvement."
+      }
+    },
+    {
+      "name": "observability-and-instrumentation",
+      "stage": "W04C.3",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "5f8629b3f9d05cb33ec098d8f41f86adba37e0e1",
+      "selected_files": 5,
+      "package_sha256": "2f5c1fdb3cbb134ab19789c4bebd7ab3c5dd00025de61cd0979c237357cadc1c",
+      "evidence_ref": "provenance/reconciliation/observability-and-instrumentation.json",
+      "historical_tree_count": 0,
+      "local_test_methods": 0,
+      "admission": {
+        "pr": 58,
+        "pr_head": "39935cf22ae1cf36d3ffdc99a747105a79838c99",
+        "pr_ci": 46776044345,
+        "pr_ci_conclusion": "success",
+        "merge": "036fbaeb17191eceb4435f42d8fc1c0c09f800a5",
+        "reviewed_repository_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+        "observed_main_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+        "main_ci": 46776174749,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "required_new_step": "W04C exact-candidate lifecycle and mixed-version regressions",
+        "required_new_step_conclusion": "success",
+        "scope": "Five exact selected owner trees, 103 previous admitted owner trees unchanged; shared synthetic contract suite and observed repository CI. No native installation, production effect or measured model improvement."
+      }
+    },
+    {
+      "name": "shipping-and-launch",
+      "stage": "W04C.4",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "9463c3f2ac857d1b5ead0946614f5fc60832b440",
+      "selected_files": 8,
+      "package_sha256": "6550845d0fa3593276aa4cecd9ea90eb18f6b51ad55e387fcbb3447837d19314",
+      "evidence_ref": "provenance/reconciliation/shipping-and-launch.json",
+      "historical_tree_count": 0,
+      "local_test_methods": 0,
+      "admission": {
+        "pr": 58,
+        "pr_head": "39935cf22ae1cf36d3ffdc99a747105a79838c99",
+        "pr_ci": 46776044345,
+        "pr_ci_conclusion": "success",
+        "merge": "036fbaeb17191eceb4435f42d8fc1c0c09f800a5",
+        "reviewed_repository_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+        "observed_main_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+        "main_ci": 46776174749,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "required_new_step": "W04C exact-candidate lifecycle and mixed-version regressions",
+        "required_new_step_conclusion": "success",
+        "scope": "Five exact selected owner trees, 103 previous admitted owner trees unchanged; shared synthetic contract suite and observed repository CI. No native installation, production effect or measured model improvement."
+      }
+    },
+    {
+      "name": "deprecation-and-migration",
+      "stage": "W04C.5",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "334667d343b757f3989f6a1a00b9ca69c36f15fe",
+      "selected_files": 4,
+      "package_sha256": "2e025ee7a77cbb5888d8aa1aaea8a5f1fda3e0a8ffc090c99dce564ab9d96866",
+      "evidence_ref": "provenance/reconciliation/deprecation-and-migration.json",
+      "historical_tree_count": 0,
+      "local_test_methods": 0,
+      "admission": {
+        "pr": 58,
+        "pr_head": "39935cf22ae1cf36d3ffdc99a747105a79838c99",
+        "pr_ci": 46776044345,
+        "pr_ci_conclusion": "success",
+        "merge": "036fbaeb17191eceb4435f42d8fc1c0c09f800a5",
+        "reviewed_repository_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+        "observed_main_tree": "072c233388b811d07d83ad2fa22392df3e8e9f55",
+        "main_ci": 46776174749,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "required_new_step": "W04C exact-candidate lifecycle and mixed-version regressions",
+        "required_new_step_conclusion": "success",
+        "scope": "Five exact selected owner trees, 103 previous admitted owner trees unchanged; shared synthetic contract suite and observed repository CI. No native installation, production effect or measured model improvement."
+      }
+    }
+  ],
+  "source_evidence": {
+    "indexed_maps": 3,
+    "historical_file_occurrences": 16,
+    "origin_records": 10,
+    "exact_original_owner_containers": 4,
+    "unresolved_parent_origin_records": 6,
+    "nested_converted_exact_entrypoints": 4,
+    "all_five_backup_entry_pins_matched": true,
+    "seed_security_entry_pin_matched": true,
+    "full_backup_seed_containers_verified": false,
+    "selected_files": 27,
+    "scope": "Security historical member maps verified against exact indexed bytes and four owner ZIPs; other four have no indexed standalone historical candidates."
+  },
+  "local_evidence": {
+    "owner_test_methods": 0,
+    "shared_test_methods": 12,
+    "total_distinct_methods": 12,
+    "passed": 12,
+    "validated_packages": 5,
+    "selected_files": 27,
+    "composition_test_git_blob": "dd7d16da159842db7829b2d8ec4c81cb88de4f18",
+    "composition_test_sha256": "d7fcc88c33412cb939c86a0ba5749e5d3ab05fd96053c7b71dd01921e39dfefc",
+    "shared_suite": "tests/w04c",
+    "scope": "One fictional in-memory model, no external effects; exact transfer of five selected Git trees and test blob.",
+    "adverse_mutations": [
+      {
+        "mutation": "ignore_revocation",
+        "rejected": true,
+        "failed_methods": [
+          "test_denial_does_not_mutate_or_emit_effect"
+        ]
+      },
+      {
+        "mutation": "green_summary_only",
+        "rejected": true,
+        "failed_methods": [
+          "test_all_required_evidence_and_authority_not_one_green_signal",
+          "test_ci_current_positive_and_stale_green",
+          "test_green_summary_does_not_replace_required_job"
+        ]
+      },
+      {
+        "mutation": "no_observation_means_zero",
+        "rejected": true,
+        "failed_methods": [
+          "test_all_required_evidence_and_authority_not_one_green_signal",
+          "test_observation_duplicate_conflict_and_failure",
+          "test_zero_failure_needs_matched_coverage"
+        ]
+      },
+      {
+        "mutation": "visible_title_only",
+        "rejected": true,
+        "failed_methods": [
+          "test_old_read_compatibility_is_not_old_write_compatibility",
+          "test_rollback_preserves_intervening_protected_write"
+        ]
+      },
+      {
+        "mutation": "ignore_uncertain_effect",
+        "rejected": true,
+        "failed_methods": [
+          "test_all_required_evidence_and_authority_not_one_green_signal"
+        ]
+      }
+    ],
+    "mutation_scope": "Five deliberately weakened fictional models rejected by the unchanged local suite; not five additional owner suites, production defects or model trials."
+  },
+  "acceptance": {
+    "permission_denial": "Current positive control and six denied cases preserve state and effects; revoked/stale/unknown or wrong target distinguished.",
+    "migration_compatibility": "Old read value alone cannot certify write; preserve omission/null, protected newer fields, later writes and reconcile uncertain prior effects.",
+    "ci_evidence": "Current required job coverage and exact artifact/tree/workflow/event/attempt distinguish stale green, skipped and missing; observed actual PR and main CI.",
+    "telemetry_release_recovery": "Covered expected attempts, current artifact/cohort and actual authorization; rollback requires compatible data/policy and reconciled effect state.",
+    "preservation": "103 previously admitted owner trees unchanged, five exact new trees, no new runtime dependencies."
+  },
+  "limits": [
+    "Full original backup and seed parent containers not rebound. Security has three verified indexed member maps and four exact owner ZIPs; six other parent-origin records remain unresolved.",
+    "Four converted owners have exact nested backup entrypoint pins and no indexed standalone trees. Current reader bodies and selected source closure match the reconstructed candidates; no native activation claim.",
+    "12 tests are one shared finite synthetic witness; no owner production executions, security certification, live deployment, actual service telemetry, independent agent run or measured model benefit.",
+    "Local full repository checkout unavailable (DNS); repository-wide check and regression suite require actual exact-tree CI. No new runtime dependencies."
+  ],
+  "workfront_after_closure": {
+    "active_reconciled": 107,
+    "ordinary_pending": 84,
+    "special": 16,
+    "excluded": 48,
+    "in_progress": 0,
+    "blocked": 0
+  },
+  "effective_scope": {
+    "original_names": 255,
+    "original_batches": 57,
+    "active_names": 207,
+    "active_batches": 48,
+    "active_batches_closed": 22
+  },
+  "next": "W04D_01_CODE_SIMPLIFICATION_CUMULATIVE_RECONCILIATION"
+}
