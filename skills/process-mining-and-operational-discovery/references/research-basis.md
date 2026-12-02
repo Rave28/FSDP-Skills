@@ -1,0 +1,12 @@
+# Research basis and scope
+
+Targeted source inspection on 2026-11-26. These are established related mechanisms, not a claim of literature exhaustion or scientific priority.
+
+- OCEL 2.0 official standard overview and JSON format: https://www.ocel-standard.org/ and https://www.ocel-standard.org/specification/formats/json/ . Inspected web text. Supports unique event/object links and role qualifiers. Not validation of the synthetic record's occurrence semantics.
+- Park, Adams, van der Aalst, *OPerA: Object-Centric Performance Analysis* (2022), https://arxiv.org/abs/2204.10662 . Inspected abstract: motivates pooling, lagging and synchronization metrics; distinguishes overlapping case notions. No reproduction of the published empirical study.
+- *Unveiling the causes of waiting time in business processes from event logs*, Information Systems 126 (2024), DOI 10.1016/j.is.2024.102434, https://doi.org/10.1016/j.is.2024.102434 . Inspected publisher abstract/highlights: Kronos distinguishes batching, prioritization, contention, unavailability and extraneous delays. Do not claim the method fails on the synthetic example unless a matched actual run is performed.
+- van der Aalst and Santos, *May I Take Your Order? On the Interplay Between Time and Order in Process Mining* (2021), https://arxiv.org/abs/2107.03937 . Inspected abstract. Motivates partial orders and distinguishing order from causality.
+- Baccelli, Cohen, Olsder, Quadrat, *Synchronization and Linearity* (1992), https://resolver.tudelft.nl/uuid:1add64d4-0dfc-4b5d-9db0-2d4be33dfeb3 . Inspected repository abstract. Max-plus discrete-event models are established.
+- *Analysis and control of max-plus linear discrete-event systems: An introduction*, https://doi.org/10.1007/s10626-019-00294-w . Inspected source text defining synchronization/addition semantics. Fixed-order counterfactual is a scoped mathematical adaptation.
+- *Modelling and control of discrete event systems using switching max-plus-linear systems*, https://www.sciencedirect.com/science/article/pii/S0967066106000232 . Inspected source excerpt. Changing order or synchronization requires a different model, not a fixed-graph claim.
+- Public realistic transfer-order example archive located at https://zenodo.org/records/8433706 (v1, 2023). Exact member `4_transfer_order.jsonocel.zip` could not be retrieved via available web/download calls. No bytes acquired, no public-log analysis or field claim. The bundled examples are constructed synthetic development records, not the Zenodo dataset.

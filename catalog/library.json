@@ -3167,6 +3167,31 @@
     },
     {
       "files": {
+        "SKILL.md": "e3e676c1f6890b1805af2af9ddfea517c33426fe13870b6d5c229c34c835e436",
+        "agents/openai.yaml": "edbba528d41f51fb86b81cdba8713f566b07162d64ef4070b317dbf241219ed3",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/ambiguous-fcfs.json": "35a088ff5c301ae9b1034eaa4686ba840510ebcd88e59a3884abb62a152c28c0",
+        "examples/gate_envelope.json": "4814e72f865e4cec55ddfacf585188013166d47ee51481ec0e97cc643d6f4221",
+        "examples/near_critical.json": "113ec0443d42f27b6c3e3163e8859b3187803eda21344061a4a614ee7f817911",
+        "examples/object_projection.json": "94ce7666fa5aaec06797168dafae99d50fc6c57847ebbfbeaec8ef225e850816",
+        "references/counterfactual-certificates.md": "712025c8598b3c8e423c49dc7485157e5bb4c161e904859a96eaf311bcf3d9b4",
+        "references/event-semantics.md": "a1b6b402353cf87568c7cced62f71e394b4aaa808135bb8fa9c1956eb86897e4",
+        "references/helper-contract.md": "617427ce4dc8858052fa59a75b46daa5ad15ae76b583f18d1d6eef43c0811b2c",
+        "references/order-replay.md": "00379ed0b631e39c4e68efcf6e534bac68c1bee61c8e6a7f4f14204e22e33703",
+        "references/research-basis.md": "a125ae94372a1b022593ef3c335cbad247bc5e61bf56f19b973dd2c81a29c882",
+        "scripts/operational.py": "203e4f0017628061f3a87bf2677b235bc442af575f826a96def6008622fa9d1c",
+        "scripts/order_replay.py": "03c27cbc4333a978c436fe3787dd2747965cbfdb4d5be52bbdfd10ba7319b353",
+        "tests/test_order_replay.py": "d0f10032933953936322f3357758b5d6effd434b582d4f6a6156b008d71f1abc"
+      },
+      "last_change_note": "Preserve event projection, gate and fixed-DAG exact finite-world certificates; add finite ambiguous one-resource FCFS reconstruction with same-world order-changing arrival intervention, compatible observation filter, unique physical job counting, exact target gain and waiting/completion-count extrema.",
+      "name": "process-mining-and-operational-discovery",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/process-mining-and-operational-discovery.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "16767380b42480d3c2224f7835ca1fdd4864b0125fcb79d95e6022f30d7f7159",
         "agents/openai.yaml": "a0ca9a794ac7491c1e23f7d2ede810a3fe5dc76763028796728d949bd67cfd2f",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
