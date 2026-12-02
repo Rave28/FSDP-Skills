@@ -1,5 +1,10 @@
 # Changelog
 
+## W06F2.1 candidate — exact observation-conditioned tolerance recourse (2026-12-02)
+
+- Preserve fixed nominal affine solver, exact shared datum and finite tier allocation. Add partial exact primitive observation, common scalar adjustment, hidden-radius reduction, pair-gap certificate and midpoint policy. Example budget improves from 1 to 2; incompatible two-row gap 2. 19/19 tests; 120 new nested-corner reference cases, 80 original generated cases; 15 original CLI executions byte-identical. Exact owner tree `41a63f8c3cc85302e02bea047da5d81217e424b0`.
+- Candidate admission pending exact PR/main CI. No installation, physical certification or measured cognitive improvement. One owner only; prior trees and scope preserved.
+
 ## W06F1.5 nonlinear owner and W06F1 batch admitted (2026-12-02)
 
 - Exact history-conditioned mixed-control owner tree `32b4acf0451dbb2eeef31feb7a5c9eb32d3ac8e0`; preserve all original constitutive/relaxation/hysteresis operations. 38/38 local methods, 320 new reference cases, 220 original generated cases, six byte-identical original CLI outputs. PR #97 CI 46920148876 and admission main CI 46920659275 each 76/76 successful; merge `099a842099e1fd060a2308f0ac1936ae728fbd70`, reviewed tree `3b5f4f0f7cf1dbbcdc59515a8cb046157f7b049e`.

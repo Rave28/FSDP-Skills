@@ -1,0 +1,21 @@
+# Exact observation-conditioned scalar adjustment
+
+## Model and timing
+
+Choose a tier vector r before errors. Observe the actual values x of the explicitly named primitive coordinates O; remaining coordinates H are unknown and can be any point of their independent box. One common scalar adjustment s(x) in the design interval must satisfy every functional row for all hidden completions. This is `exists r, forall x, exists s(x), forall h`, not one adjustment per functional, and not access to hidden errors. The original fixed nominal solver remains unchanged. Empty O gives its mathematical problem; full O gives perfect per-unit observation. An imperfect gauge, correlated uncertainty, adjustable geometry, load-dependent contact or nonlinear remainder needs a separately justified model.
+
+## Necessary and sufficient certificate
+
+For row i, let D_i=sum_{j in H}|A_ij|r_j and f_i(x)=b_i+sum_{j in O}A_ij x_j. The two-sided requirement is
+
+`L_i + D_i - f_i(x) <= c_i*s <= U_i - D_i - f_i(x)`.
+
+If c_i=0, check both endpoints of b_i plus/minus the full row radius. These are exact over the full primitive box. Otherwise divide by c_i, reversing the endpoints if negative, to obtain an affine lower function l_i(x) and upper function u_i(x). Include constant design lower and upper functions. At any x a common adjustment exists exactly when all pairs l_p(x)<=u_q(x). For a pair difference d+k*x the maximum over |x_j|<=r_j is d+sum |k_j|r_j, attained at x_j=sign(k_j)r_j (either sign for zero). Hence all pair maxima <=0 and all constant-row checks are necessary and sufficient. In the feasible case choose s(x)=(max_p l_p(x)+min_q u_q(x))/2. In the infeasible case the positive pair gap and observed corner show there is no common robust adjustment at that observation; the hidden row extremes can correspond to different completions, both of which must be covered. Do not present them as necessarily simultaneous extrema. A failed constant row supplies a full primitive corner. Repeated occurrences of the same physical error must use one net coefficient.
+
+Enumerate the unique offered tier combinations, maximize the declared nonnegative weighted halfwidth sum, and report feasible count and optimal ties. This is an exact finite family optimum, not a cost or yield prediction. A single example rejection does not by itself certify that all offered choices fail; the exhaustive checks establish that conclusion. The largest pair gap is in adjustment units; constant rows retain separate functional units.
+
+## Executable contract
+
+Run `python -B scripts/recourse.py examples/observed-adjustment.json`. Input uses the original `tolerance.py` fields plus `observed`, an ordered list of distinct zero-based primitive indices (empty allowed). Preserve that order in the returned affine coefficients and observation values. Same rational input rules, row/primitive/tier maxima and unique-tier count as the original. Additionally `(number of unique tier combinations)*((1+number of nonzero c rows)^2+m)*max(1,n)<=4000000`. Inputs outside supported limits are invalid, not infeasible. The solver returns `OPTIMAL_OFFERED_TIERS` or `NO_FEASIBLE_OFFERED_TIERS`, with exact rational strings on the CLI, selected tiers, lower/upper affine functions, constant-row bounds and the maximum pair-gap witness for the selected choice, or an example rejection. `evaluate(result, observation)` in `recourse.py` computes the interval and midpoint for a trusted solver result (including serialized result) and exact in-box observation; it is not an authenticity validator for an externally supplied policy. No unobserved coordinate may be supplied to this policy. Use full input replay for another party's claimed optimum.
+
+Example: `y=s+e_0+e_1`, |s|<=1, |y|<=1 and each offered halfwidth is 0 or 1. With no observation, maximum total halfwidth is 1. If e_0 is observed exactly, `s=-e_0` permits both halfwidths 1, total 2. Observing both gives no additional objective gain in this example. For two rows `s+e_0=0` and `s-e_0=0`, each alone is adjustable but no common adjustment works at e_0=1; pair gap 2. A zero coefficient on adjustment cannot repair a failed constant row. These are conditional mathematical results, not evidence of real measurement availability or fabricated conformance.

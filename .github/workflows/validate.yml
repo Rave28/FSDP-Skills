@@ -289,3 +289,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/nonlinear-constitutive-mechanics/tests -v
           python3 -B skills/nonlinear-constitutive-mechanics/scripts/mixed_control.py skills/nonlinear-constitutive-mechanics/examples/mixed-control.json
+      - name: W06F2.1 engineering tolerance observation-conditioned recourse regressions
+        run: |
+          python3 -B -m unittest discover -s skills/engineering-tolerance-synthesis/tests -v
+          python3 -B skills/engineering-tolerance-synthesis/scripts/recourse.py skills/engineering-tolerance-synthesis/examples/observed-adjustment.json

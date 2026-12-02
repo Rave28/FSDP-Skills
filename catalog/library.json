@@ -1402,6 +1402,30 @@
     },
     {
       "files": {
+        "SKILL.md": "ec686af41a4bd54ea29cf7381a5f1c5467ca0811c09b2473ed7d70d980f40249",
+        "agents/openai.yaml": "c004cb982524d09ee9bc34370896a1d42c7e44543c28e0f45f791c7f56c5e60a",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/centering.json": "ca5fd1a2a33e30b67cb0dba9e7edd84b2110eed7c5dbac7f60fa9430cdd92a50",
+        "examples/infeasible.json": "64b5d0cea1ddc155e71aca99a137872b96d1fb3c6f021a0f33bdca2b14021a2c",
+        "examples/observed-adjustment.json": "93d31d4ae3740eaa15e6ab4650d92ccc0369fd47f75832e74e71c451a8be3aeb",
+        "examples/shared-datum.json": "0ad805fb2c85f25769be4e513f135604869060639e10a10e798ea07a409f0b74",
+        "references/observed-adjustment-contract.md": "e253ad475850c84f81cfabef5becc0689b78983c266b52e7892158ff155f9000",
+        "references/tolerance-contract.md": "7a5c2b09a284c8b9fc7dd06f71365425295327d2d1ac45be34ee62c3e449004b",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/recourse.py": "f7053b13995ee29bdeea4d62eee62177fabf4c3eecf87c09d676108a35d3e32e",
+        "scripts/tolerance.py": "1e2746f4e853afb2df6cb1a7886d7dbd7568fe52b5a8d586a8cc75790726fcbc",
+        "tests/test_recourse.py": "84f0b181617d80895e76bb47987a5f7f88ee41975ae6f36405345a55668c2d8c",
+        "tests/test_tolerance.py": "4052922b20b2b2578d86c0107655d09bff352bb3a5daaa3cd7636bada25f6fec"
+      },
+      "last_change_note": "Preserve fixed nominal exact affine tolerance synthesis; add observation-conditioned scalar recourse with hidden-radius elimination, exact pair-gap feasibility and corner witness, midpoint policy and finite offered-tier optimum. Exact observations only; no noisy-gauge, yield or physical certification claim.",
+      "name": "engineering-tolerance-synthesis",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/engineering-tolerance-synthesis.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
         "agents/openai.yaml": "d3db2c9a20940a934a67092fbe827b8e29c826e7da3a31c80ca290edc6541b85",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",

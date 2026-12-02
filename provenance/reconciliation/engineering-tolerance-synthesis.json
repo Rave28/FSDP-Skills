@@ -1,0 +1,134 @@
+{
+  "name": "engineering-tolerance-synthesis",
+  "stage": "W06F2.1",
+  "version": "1.1-local",
+  "decision": "ENHANCE_EXACT_OBSERVATION_CONDITIONED_TOLERANCE_RECOURSE",
+  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "base_main": "b7c13247c012b0f4c16216205c56028cc01aafa9",
+  "base_tree": "8bc588b2584529d191a1ee6cfd9a469a3bb68c81",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "handoff": "FSDP-RM1-W06F1-20261202",
+    "handoff_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "source_binding_path": "L1/NEXT_OWNER/SOURCE_BINDINGS.json",
+    "source_binding_sha256": "24ff05a486c3742578458ce69d20a4a68b20ed255b27923417be116bc93c3919",
+    "mount_backup_identical": true,
+    "selected_baseline_tree": "17756bffb7f25e729b6ecf6d8e5de739225ea937",
+    "selected_baseline_file_count": 10,
+    "mount_backup_seed_entry_sha256": "e75a9935aaee59d9c9203e6dfaff7093883262fec6e978ab6769ce3871b9a65a",
+    "seed_status": "MATCHING_ENTRY_BYTES_NOT_WHOLE_CONTAINER_VERIFIED",
+    "historical_trees": [
+      {
+        "tree": "bdc6a2f04400dd7aa2979c7e213c62d08a2fa857",
+        "indexed_tree_sha256": "71fc8926489eb132c13945e384629bcd40e557b8d27cf33eed9dffa43af0978e",
+        "file_count": 9,
+        "status": "ALL_DECLARED_MEMBERS_READ",
+        "archive_sha256": "df8fa42baa3ceae80dd11f12dd0be0419620ffa13c8e03063b63bda6f5d70d77"
+      },
+      {
+        "tree": "9cb51ca5630cfc8271d65a7a4075b326703e778d",
+        "indexed_tree_sha256": "847e6c1605f63680fc5f6976b16ae939b364a9bc6a4699c0aad5703213629e9a",
+        "file_count": 6,
+        "status": "PARTIAL_RESOURCE_SNAPSHOT",
+        "archive_sha256": "ebc4bd4f353be21f5b3ac773419005e53e016b06b55986521cf55915ad81e5c9"
+      }
+    ],
+    "original_owner_zip": {
+      "sha256": "8177bfe93361ea4b85a5c8e217a5ebb00343d9f32f5a87864caaf9f89f23fb21",
+      "members": 9
+    },
+    "whole_parent_archive_rehash": "NOT_PERFORMED_IN_RECEIVING_SESSION"
+  },
+  "selected_files": {
+    "SKILL.md": "ec686af41a4bd54ea29cf7381a5f1c5467ca0811c09b2473ed7d70d980f40249",
+    "agents/openai.yaml": "c004cb982524d09ee9bc34370896a1d42c7e44543c28e0f45f791c7f56c5e60a",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/centering.json": "ca5fd1a2a33e30b67cb0dba9e7edd84b2110eed7c5dbac7f60fa9430cdd92a50",
+    "examples/infeasible.json": "64b5d0cea1ddc155e71aca99a137872b96d1fb3c6f021a0f33bdca2b14021a2c",
+    "examples/observed-adjustment.json": "93d31d4ae3740eaa15e6ab4650d92ccc0369fd47f75832e74e71c451a8be3aeb",
+    "examples/shared-datum.json": "0ad805fb2c85f25769be4e513f135604869060639e10a10e798ea07a409f0b74",
+    "references/observed-adjustment-contract.md": "e253ad475850c84f81cfabef5becc0689b78983c266b52e7892158ff155f9000",
+    "references/tolerance-contract.md": "7a5c2b09a284c8b9fc7dd06f71365425295327d2d1ac45be34ee62c3e449004b",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/recourse.py": "f7053b13995ee29bdeea4d62eee62177fabf4c3eecf87c09d676108a35d3e32e",
+    "scripts/tolerance.py": "1e2746f4e853afb2df6cb1a7886d7dbd7568fe52b5a8d586a8cc75790726fcbc",
+    "tests/test_recourse.py": "84f0b181617d80895e76bb47987a5f7f88ee41975ae6f36405345a55668c2d8c",
+    "tests/test_tolerance.py": "4052922b20b2b2578d86c0107655d09bff352bb3a5daaa3cd7636bada25f6fec"
+  },
+  "package_sha256": "abb28556ae9f5adfce36f61a39a8676dcbfa8f4f3011a77608933042c7a0f88b",
+  "package_bytes": 16066,
+  "selected_git_tree": "41a63f8c3cc85302e02bea047da5d81217e424b0",
+  "functional_delta": "Preserve fixed nominal exact affine tolerance synthesis; add observation-conditioned scalar recourse with hidden-radius elimination, exact pair-gap feasibility and corner witness, midpoint policy and finite offered-tier optimum. Exact observations only; no noisy-gauge, yield or physical certification claim.",
+  "operation_dispositions": {
+    "fixed_nominal_affine": "RETAINED_BYTE_IDENTICAL",
+    "shared_primitive_cancellation": "RETAINED",
+    "finite_tier_objective": "RETAINED",
+    "post_observation_adjustment": "IMPLEMENTED_AS_DISTINCT_OPTIONAL_MODEL",
+    "historical_partial_tree": "PRESERVED_ALL_FUNCTIONAL_FILES",
+    "historical_UI_variant": "SUPERSEDED_BY_IDENTICAL_MOUNT_BACKUP_WITH_ICON"
+  },
+  "local_evidence": {
+    "owner_test_methods": 19,
+    "preserved_methods": 8,
+    "new_methods": 11,
+    "new_generated_reference_cases": 120,
+    "preserved_generated_cases": 80,
+    "current_session_owner_rerun": "PASS",
+    "current_session_package_bytes_and_git_blobs": "14/14 match",
+    "preceding_local_preservation": {
+      "original_cli_executions": 15,
+      "original_cli_outputs_sha256": {
+        "centering.json": "3bb4ea84873ae0ccb94742ed8fe06bc8bad40a7bc8b96bc7f21ce1335e87addd",
+        "infeasible.json": "0c35edaee656a3d258cee5e747e0a276b1c8171265163008ab87122db1d0757f",
+        "shared-datum.json": "35359084a440fe136b4e5e54786c582beab15f40e989697f3ca428f93e5c17eb"
+      },
+      "preserved_files": 9,
+      "changed": [
+        "SKILL.md"
+      ],
+      "added": [
+        "examples/observed-adjustment.json",
+        "references/observed-adjustment-contract.md",
+        "scripts/recourse.py",
+        "tests/test_recourse.py"
+      ]
+    },
+    "example": {
+      "fixed_objective": "1",
+      "partial_observed_objective": "2",
+      "full_observation_objective": "2",
+      "selected_halfwidths": [
+        "1",
+        "1"
+      ],
+      "limiting_gap": "0",
+      "incompatible_row_pair_gap": "2"
+    },
+    "adverse_cases": [
+      "jointly incompatible clearances",
+      "hidden error cannot be used",
+      "zero and negative adjustment coefficients",
+      "invalid/out-of-box observation",
+      "order and exact serialization"
+    ]
+  },
+  "validation": {
+    "package_validator": "PASS_PRECEDING_LOCAL_RECONCILIATION",
+    "zip_integrity": "PASS_CURRENT_SESSION",
+    "remote_owner_tree": "MATCH",
+    "repository_wide": "PENDING_PR_CI",
+    "required_ci_step": "W06F2.1 engineering tolerance observation-conditioned recourse regressions"
+  },
+  "limits": [
+    "Exact affine box model and exact selected primitive observations only",
+    "Finite offered tier objective, not cost or manufacturing yield",
+    "No physical validation, native installation or measured model uplift",
+    "No whole-parent rehash or native ancestry authentication"
+  ],
+  "rollback": {
+    "base_main": "b7c13247c012b0f4c16216205c56028cc01aafa9",
+    "base_tree": "8bc588b2584529d191a1ee6cfd9a469a3bb68c81",
+    "owner_was_absent": true,
+    "method": "Revert only this admission and dependent receipt after review; preserve prior owners and records."
+  }
+}
