@@ -3184,6 +3184,36 @@
     },
     {
       "files": {
+        "SKILL.md": "e3df388b61276c4f7c56f9e2b8483fade5444c0855d6553397f5dba047492b79",
+        "agents/openai.yaml": "7624005eefbe77b9ba293d30591950ab75cdf827bf5a6c731b1b6db77b9c2c26",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/adoption-rework.json": "0074452e80576993b1f6914eee87db87a6adaef180e62623cb2b2d0614632eeb",
+        "examples/burst.json": "0b0c18bbfde90484f756f954f02dbba016c428f5cb34534f97ffd81683c69cd3",
+        "examples/capacity.json": "a57aa5146dbcc7f81aab8c3f2e97202fc22288b4ca7b04c390508b74b045cfaf",
+        "examples/offered-demand.json": "49c42a3f711f4122fe610967ece214f0ad699e579130e6565733898fad6c56ed",
+        "examples/service-variability.json": "24b95568b8f411084745ec8530ea7a95545e5f34b18ccb8a80e476a1bede209b",
+        "examples/strict-stability.json": "bc890e88cad1a1273697e39da791d8f2ca557cb3dad0fc1046eae946af5172e4",
+        "examples/unbounded.json": "97f738543f6d0c2c5a8779716e7352fc88af5ebef52fd15dba4a1284287ba470",
+        "references/service-contract.md": "2757acf58507ed08d3102e919f20797bd1e9e89c2d7cc882b6d14c39c7d5b876",
+        "references/transient-service.md": "8d7592956128d53824b52716616ccabafa4d6f5401647181c4069b4164a2ffbc",
+        "references/workflow-network-contract.md": "9afbf4d6befc696f824f1c05eda20273416e5045acdb291028c83d3bbe6ed109",
+        "scripts/practical_exact.py": "1477a5836e30c772977bcf9c7da14926da3416b58e2ff2858d0a466d643f0084",
+        "scripts/service.py": "15ebc2b33f4b6037c26e407b7662067ec39d912d308ed9960f14abbf03e5a021",
+        "scripts/transient_service.py": "a9fe7d81f5549d331e948d94bde6514aefd2ee78eb1c31d0627be97658ffc835",
+        "scripts/workflow_network.py": "f8fe4f803ff5de18972bcef38a38181d5cdd316084f05ac37608772d0653b63e",
+        "tests/test_service.py": "d8ad072c7dc3f6cf0016eff186f3290d4e48852f9b8f171609cee70604ac9453",
+        "tests/test_transient_service.py": "9099e43d7b5d0880fbef91d451503adf5169badc151d0d3c7633644cbd90f82d",
+        "tests/test_workflow_network.py": "0243491a6b69ec950bdf8a03e56c641734ff5a1fe3177ae682a9f108e5dc6793"
+      },
+      "last_change_note": "Preserve exact stationary/FCFS and open-network adoption envelopes. Add common finite offered-arrival-law capacity/occupancy menus with exact completion, deadline, rejection, backlog and accrued waiting identities; enforce per-world service floors and expected waiting bound without censoring or rejection gaming.",
+      "name": "queueing-service-system-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/queueing-service-system-design.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
+    },
+    {
+      "files": {
         "SKILL.md": "5730b12e46d8c4c888018673ff3e3d1f998388fe31e0b8608418134b4f958def",
         "agents/openai.yaml": "7bae559ea37cac03a302430c8eab61aba0c7f38123f8e55887a694e27362b73b",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",

@@ -1,0 +1,36 @@
+{
+  "mode": "replay",
+  "servers": 1,
+  "jobs": [
+    {
+      "id": "0",
+      "arrival": 0,
+      "service": 1
+    },
+    {
+      "id": "1",
+      "arrival": 0,
+      "service": 1
+    },
+    {
+      "id": "2",
+      "arrival": 0,
+      "service": 1
+    },
+    {
+      "id": "3",
+      "arrival": 3,
+      "service": 1
+    },
+    {
+      "id": "4",
+      "arrival": 3,
+      "service": 1
+    },
+    {
+      "id": "5",
+      "arrival": 3,
+      "service": 1
+    }
+  ]
+}

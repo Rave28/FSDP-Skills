@@ -1,0 +1,12 @@
+interface:
+  display_name: Queueing & Service System Design
+  short_description: Exact congestion, delay, throughput and capacity models
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

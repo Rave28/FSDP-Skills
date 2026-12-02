@@ -336,3 +336,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/inventory-production-system-design/tests -v
           python3 -B skills/inventory-production-system-design/scripts/scenario_inventory.py skills/inventory-production-system-design/examples/correlated-regimes.json
+      - name: W06G2.1 finite offered-demand service and preserved queue regressions
+        run: |
+          python3 -B -m unittest discover -s skills/queueing-service-system-design/tests -v
+          python3 -B skills/queueing-service-system-design/scripts/transient_service.py skills/queueing-service-system-design/examples/offered-demand.json
