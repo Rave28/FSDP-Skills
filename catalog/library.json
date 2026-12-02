@@ -331,6 +331,32 @@
       "version": "1.0.1-local"
     },
     {
+      "name": "asymptotic-perturbation-analysis",
+      "version": "1.3-local",
+      "source": "provenance/reconciliation/asymptotic-perturbation-analysis.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Restore missing constrained empirical-law rate operation from exact cumulative v1.2 history matching seed entry. Keep grouped tilt; add uniform sampled fast-exchange bound and fixed-ratio obstruction. Four new methods including exact restored digest, six finite parking counts and rational inequality support.",
+      "files": {
+        "SKILL.md": "dc602d74a7864730e79eb7b1f56a54b2b68c286ca50d1e322d753d01e94cd7eb",
+        "agents/openai.yaml": "547aee2704a75e450570bb421bc8ee0fc4a503c6e5e8b42eddc9d61684d649f3",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/balance.json": "3882bd7d461c86dcf754ea0b136837f6c698dad6bfcfda4e9a6fb77c7ae28a2a",
+        "examples/boundary.json": "7fbae86fb0a33f896a8fd95521c75b52e0ecb0b3758ed1318f78d266a38c9a34",
+        "examples/branch.json": "595a047e4f934ee1de16aa6dafe6e3e9b7c8b76a8e4a23a86d572bce58b60719",
+        "examples/tilted-tail.json": "708bbf64baf43c5dea91e5f9e0505f9c4c52449540edb67f46b1405b458dac19",
+        "references/constrained-empirical-law-rate.md": "adb45b2c20bdd2453a2439c6e9c787a2923a8795fbdcdc0c9ff42c0a3c8008f8",
+        "references/fast-exchange-limit.md": "c72c075b976441ebce8a27f899f72ec38070e9627c7727e36dd1bd0a09f357ad",
+        "references/grouped-large-deviations.md": "a733a8743f1559a7ec2f640f3863f6f94fefc20ef5f377aa0751f21815e3125e",
+        "references/perturbation-contracts.md": "2a158181a9d5d4e6a703f8aec32e87fc143cd3b3f88da7bab7a126d021fb48b8",
+        "scripts/perturbation.py": "9776f2f3755bacb3c57ca7752dbcbdc4678883e06461e0087b4d99fb416969e9",
+        "scripts/tilted_tail.py": "088239cc69938c1189aa897e86b1f894224fd19128b59f81991aa777fe80ebcd",
+        "tests/test_fast_exchange_reference.py": "037542602fda0aaad52173190d1d45e9d052b81851fe4fef8058cea2ff271490",
+        "tests/test_perturbation.py": "1a8d288e70a7d28fd58679a63d6e38e5c212e3ecce97437609e3b858b66ed405",
+        "tests/test_tilted_tail.py": "0235416b47fa9a623f40c7011aaa789a39c5da1f293e7cdda9cd8811736c69b9"
+      }
+    },
+    {
       "files": {
         "SKILL.md": "6ad447b2344b9f902e209cccc4a6b5597a259c2fd75501fd1cd17782e450b728",
         "agents/openai.yaml": "8c4318c8d311e4806ece928448ab8f03ec5c78bae0ad57186507af40c44881a9",
@@ -2202,6 +2228,36 @@
       "version": "1.11-local"
     },
     {
+      "name": "model-composition-and-co-simulation",
+      "version": "1.2-local",
+      "source": "provenance/reconciliation/model-composition-and-co-simulation.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Export exact fixed explicit, implicit and ordered edge-split stock maps; distinguish conservation and positivity and reject state-dependent parallel limiter as linear. Preserve industrial shared port and coupling operations. Six new methods including 16 independent rational pair map cases.",
+      "files": {
+        "SKILL.md": "408c19f8d7a74de4130214cb0dca495bc7e77c83d13db68e6ffc3e91e93f59b1",
+        "agents/openai.yaml": "d242ee1e6d925c3d978ab0d866fc87e198b26d8b5e07dda747b45b6d2753e85a",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/chain.json": "28d2abd4dfe65cfd489a39224a20ec6a94981ac92b9e859fbccca32b0182cecd",
+        "examples/coupled-production.json": "a54428901660a807185e74c14b16657e3eb30f554de8e39ce912c066702dca76",
+        "examples/feedback.json": "bc76051bc9dfc1cab0c927b74b6b3781f4e175e08fc90974aeafd4f74a404dd9",
+        "examples/reconcile.json": "4b4d28619550eb277f875e0e76df736f155bcc3f36b758e12db6d7d3ce13078a",
+        "examples/star.json": "62dae9dd492255ee1de75ad076c981909af4d3ccfd47aacc91136418d78896d7",
+        "references/exchange-laws.md": "cd815b0d70fee274124698e724641a232ee46140351c620f5576fb0fda302690",
+        "references/feedback-and-artifacts.md": "4e896b69fbdc838af68d7a874d86623eee05adf75b43508e28dcac50aab44305",
+        "references/industrial-ports-contract.md": "1681a1a33f08db1ab75d1990563606a7c933abfa01907552060368fe7ebd555d",
+        "references/interface-contract.md": "78bcc4294e6ce36c1a9106c5dc19b8b258eeebe3c3df24072ddaf2d71b7fc267",
+        "references/network-map.md": "dcbe833e132e81a98fda1a7708dd682416eae9ed3397ce22ecf8ad9093564e2c",
+        "references/sources.md": "5f5360efac78bc81b9fc20c55a082f0036c974e0e52c5809bbda313e85eae4be",
+        "references/tool-contract.md": "452e4b574e8d33f6265b23f12e2a58cb40d188019a600dbd7f32e93899c32171",
+        "scripts/compose.py": "e81148ac02474fc1ead63d9139407361b3733bed6c26771b1ffc4ce9f39a59e0",
+        "scripts/industrial_ports.py": "0045fd3f7a0902315e8169d0cdaf2f45291ac2257b7a99974d331b65b41a2f0d",
+        "scripts/network_map.py": "1b4bb87ad1e11ac74292bf7ea1198ac7115f32afdeb3097e1aa1356315276233",
+        "tests/test_industrial_ports.py": "8258e1f1c19e1c06d09d6ab8f65e88a057cd44a654742d436660d66f3948a6a8",
+        "tests/test_network_map.py": "caf3dbb57a4c96d93d28cf82345dadd7f4d88e7495b61ba24301429d98386c7d"
+      }
+    },
+    {
       "files": {
         "SKILL.md": "94bd1237357861866c94d440f4274ea5cb521ccac9713dab39c0fd013c9e23e9",
         "agents/openai.yaml": "1258f528966fbc0e61b28aa5b2e06a807bc1bbe788cda50a5b557f8374681fd7",
@@ -2319,6 +2375,37 @@
       "source": "provenance/reconciliation/multimodal-evidence-reconstruction.json",
       "status": "ADMITTED",
       "version": "1.1-local"
+    },
+    {
+      "name": "multiscale-model-reduction",
+      "version": "1.2-local",
+      "source": "provenance/reconciliation/multiscale-model-reduction.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Construct minimum exact target-containing common invariant row space for externally selected homogeneous linear modes, exact reduced matrices and kernel obstruction. Preserve reciprocal memory, partition and controlled orbit quotient. Five new methods including 40 independent word-span cases.",
+      "files": {
+        "SKILL.md": "e99a20d0487db594da39d830a7d97e0089867a629e03a504930effedd4513908",
+        "agents/openai.yaml": "28879fb699bba9293002384f07b033a5fa8cf4f2a60e3cbac238132290c77b5e",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/conservative.json": "9d38cd809dd5efa8d76bf01d31cd983d43bc11c027c73d2dfbfdd303e9aa0ed6",
+        "examples/lumpable-not-equivariant.json": "9d9090050f385b4fcd078dc067691beb6b0a0086fea5d94ed0e0c55f7eb3ca6e",
+        "examples/orbit-obstruction.json": "af9c13aadd213d0e741e22696b17b10dfcb999218c1e6fae56bd6e40665832ae",
+        "examples/orbit-quotient.json": "7c3e2e1dfb3f23c45ce45a4c74ee64cb3c5899e3016a8e751a41e713ee2b49f7",
+        "examples/partition.json": "93b5fa88b74714fcc961ef3a4a6aaa01675706f5075f5504bf14d4fa8b50593a",
+        "examples/two_port.json": "dd37575bfdca962641753a708322ed7b831c768e9fbc8d9b26d99a8f1d005fba",
+        "references/linear-closure.md": "a36805be8a9d0174f819da83feb7a429462b564ed503b19328bd16f65000d10f",
+        "references/orbit-quotient-contract.md": "ba12fcf8038e8596b6c1991c416e88697f482df2f75a7f2f01f0adafa524404c",
+        "references/reciprocal-memory.md": "88d56f87e009cc61fb69af93914a66a52b0e20154012569c88202b8c91f20c74",
+        "references/sources.md": "7034491b224f23522c479137f9b481dd3cefa681b7d0d521bc281d97a3623df6",
+        "references/tool-contract.md": "39375a6e885fbe1e7d2ca58e42195b9d9c43ab826bd7971812c4603a5f749c9d",
+        "scripts/certify.py": "56314435cfb55ee5c0dd4bc0b3f68cd981881365d578c5a8817184063d609f9f",
+        "scripts/linear_closure.py": "4c70f2399d9475654e45f7b9dd133020b8ccf4908570379eda88be70c31b5840",
+        "scripts/orbit_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/orbit_quotient.py": "9fff5b77c9415ee7fa1f08e019d53984c3b932f479ffa1fc8e2009d527d6cceb",
+        "scripts/partition.py": "24eb0671f75cc160b5f81f5472d8225ab903c952c28418a8ebb0a3e315363db7",
+        "tests/test_linear_closure.py": "7dcca5a1ee5feeaa6f1b571781c294e684e1ff5d34013a9e868f5ed87a177611",
+        "tests/test_orbit_quotient.py": "34a90c7604350a3300693f63c9ea7d50d8cc095201171e3b16af637b8a26c860"
+      }
     },
     {
       "files": {
@@ -3219,6 +3306,29 @@
       "source": "provenance/reconciliation/strategic-communication-judgment.json",
       "status": "ADMITTED",
       "version": "3.1"
+    },
+    {
+      "name": "structure-preserving-scientific-learning",
+      "version": "1.1-local",
+      "source": "provenance/reconciliation/structure-preserving-scientific-learning.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Sharp linear functional range over exactly compatible stochastic maps, attaining vertices, rank-deficient boundary uniqueness and inconsistency. Preserve original noisy fit, verify and compare. Six new methods including 96 independent two-state analytic interval cases.",
+      "files": {
+        "SKILL.md": "7b6badef53cb5111621beeb459705323218c1cbc3223e21022c12b42977ae1b3",
+        "agents/openai.yaml": "0c5bac2f41b311e5a7acd12d1dae0b1894ef473dbf6cd2a5c0558cf25af58df8",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/noisy-fit.json": "7f0b302830ac0d34acc6f2b96aff96f99053b1c288c1d1d153172be6fb687da3",
+        "examples/rank-deficient.json": "861219320dabb2238ad8a057eef365a63257e817e882ade223307fc38878e746",
+        "examples/rollout.json": "253c0b0f6dbfc5e1acf080733c42abca4b9ed9f36391e4bdbaf2bdaabf1358d5",
+        "references/exact-fit-range.md": "3682bcc25ad39838350289633d988dd56bd218b79726f40ae8d0adff7a90004e",
+        "references/learning-contract.md": "cc9a54cc289b0e77bc43985a3cc86bed27bbc82acc2b2f3a84fcb561b9ec403d",
+        "scripts/conservative_fit.py": "d30818f64479dea7a481241d58eeed60fa4a5c6f0dccab723256d58df736d352",
+        "scripts/exact_fit_range.py": "9b541d137f1d8ae7db1d6f559792b944f766b4bdbcf82dbbb7c0f5167873c880",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "tests/test_conservative_fit.py": "3b6435196196f273c17d0b63625007bbbc352a276bdc85d0484c0b1039972676",
+        "tests/test_exact_fit_range.py": "d35d112baaed2001d7e7b9186e9ab9ed78d3d7128f372164158675409c748cad"
+      }
     },
     {
       "files": {

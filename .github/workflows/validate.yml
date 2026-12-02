@@ -255,3 +255,10 @@ jobs:
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/feedback-control-synthesis/tests -v
           python3 -B -m unittest discover -s skills/discrete-event-supervisory-synthesis/tests -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B tests/w06e1/check_w06e1_composition.py
+      - name: W06E2 reduced coupled and asymptotic model regressions
+        run: |
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/multiscale-model-reduction/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/structure-preserving-scientific-learning/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/model-composition-and-co-simulation/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/asymptotic-perturbation-analysis/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B tests/w06e2/check_w06e2_composition.py

@@ -1,0 +1,13 @@
+interface:
+  display_name: Multiscale Model Reduction
+  short_description: Construct reduced dynamics with memory, invariants, and scoped
+    error bounds.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,5 +1,10 @@
 # Changelog
 
+## W06E2 candidate — reduced, coupled and asymptotic models (2026-12-02)
+
+- Reconcile four exact owner trees. Add minimal linear target closure, sharp noiseless stochastic-map target range, exact fixed coupling-map export; restore historical empirical-law rate reference and add fast-exchange scale bound. Preserve all original operations, 51 original tests and 18 byte-identical CLI results; 72 selected tests. Cross-owner synthetic exact changed-mode, calibration and scale witnesses verified.
+- Four validated packages; PR and main CI pending. W06E1 final receipt verified. No excluded/protected changes, native installation or measured model benefit.
+
 ## W06E1 completed (2026-12-02)
 
 - Admit four independently reconciled exact owner trees: no-reset adaptive diagnosis, two model-boundary repairs (eight reproduced failures), complete supervisory v1.2 retained. 73 local tests, 17 byte-identical CLI results and 48 independent adaptive cases. Shared signed-actuation composition passes with observation, stability, policy and termination distinctions.

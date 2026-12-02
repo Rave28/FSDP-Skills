@@ -1,5 +1,18 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06E2 four-owner candidate locally verified; remote admission pending
+
+W06E1 final receipt PR #84 merged at `05671c00acf043021fee654f3ef487b5189fb405`, exact tree `5aba32f4b3da4fc1947db3c07149210610b6fd7a`, main CI 46816463284 successful. W06E2 rank33: multiscale 1.2-local minimum common linear target closure; structure-preserving learning 1.1-local sharp exact-fit target range; composition 1.2-local exact fixed network map export; asymptotic 1.3-local recovered historical empirical-law rate plus uniform sampled fast-exchange bound. 58 current files, 11 historical maps (135 occurrences), 15 original ZIPs, four seed entry pins (one historical match), exact backup agreement; whole seed unverified. 70 selected files, 54 unchanged, four revised, 12 added or recovered, none removed. 72 local methods including 51 original, 18 original CLI outputs byte-identical, four validated packages. Synthetic composition: internal closure dimension two, cross-edge changes to three; same calibration, prospective aggregate 1 versus 2/3, sharp range [0,1]; rank-deficient boundary uniqueness; fixed h/epsilon=1 discrepancy strictly greater than 1/8 of initial difference and analytic uniform bound min(1,h/epsilon). Exact local/remote selected tree identity. No physical validation, native installation or measured cognitive benefit.
+
+143 reconciled, 44 ordinary pending, four in progress, 16 special, 48 excluded; 31/48 effective batches closed. W06E2 remains open pending exact PR/main CI and receipt-only final verification.
+
+## Next exact run card — W06E2 admission
+
+`W06E2_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_BATCH_ADMISSION`
+
+Verify exact reviewed head/tree, PR and main CI; record W06E2 closure preserving all earlier owners and untouched rows. Stop before W06I unless separately authorized.
+
+
 ## Current checkpoint — W06E1 complete within corrected owner scope
 
 W06E1 rank32: Active Behavior Model Learning 1.1-local ENHANCE_EXACT_NO_RESET_ADAPTIVE_DIAGNOSIS; Dynamical Stability and Reachability 1.0.1-local REPAIR_MODE_SPECIFIC_MODEL_BOUNDARY; Feedback Control Synthesis 1.0.1-local REPAIR_ROOT_AND_TUBE_MODEL_BOUNDARY; Discrete-Event Supervisory Synthesis 1.2 KEEP_CURRENT_FUNCTIONAL_TREE. Four exact selected trees admitted, 50 current files and five complete historical maps (63 occurrences), six exact historical ZIPs and three matching seed entry pins; active behavior seed absent, whole seed unverified. 55 selected files, 43 unchanged, seven revised, five added, none removed; four validated packages. 73 local methods, 17 original CLI outputs byte-identical, eight reproduced boundary failures repaired, 48 independent adaptive strategy cases. Exact signed-actuation composition: correct multiplier 1/2, wrong 3/2; mode observation collision; one-step perfect synthetic probe; uncontrollable retry prevents sure completion. PR #83 CI 46815988631 successful, merged `0ca3ba8165145af7858f23db52b2b4da569d4cac`, exact reviewed/main tree `26cb1080adafa9d5149bf9fc9c9e537716dc6e9f`, main push CI 46816118412 successful including four owner suites and shared check. Final receipt-only verification separate. All 140 prior Skill trees preserved. No hardware/native installation or measured cognitive benefit.
