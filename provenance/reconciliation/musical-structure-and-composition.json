@@ -1,0 +1,91 @@
+{
+  "name": "musical-structure-and-composition",
+  "stage": "W05D1.3",
+  "version": "1.1-local",
+  "decision": "ENHANCE",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "base_main": "deb771cf84c1f989791fbad6080a656e6e697153",
+  "base_tree": "bb2f00d3da485418f0e9a36c53df82617e161d44",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "mount_entry_sha256": "4c63d4f486c60bb550cf94b1fdb3cc31cbf3bb8570530864ea1d5defe31345d6",
+    "reader_mount_body_sha256": "bdf314fef1cde1e3963cdc460f2671f0c9869f2cc7eda8606da82d24b895c143",
+    "mount_files": {
+      "SKILL.md": "4c63d4f486c60bb550cf94b1fdb3cc31cbf3bb8570530864ea1d5defe31345d6",
+      "agents/openai.yaml": "e34534b05887fb81728027b4eae025468cde0cb31cf2dcd63d4c3fbd7f63d967",
+      "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+      "examples/lantern.json": "1e18becb97d58905789316eb703a55748ac4cf33a12cf5c486264344d113bbba",
+      "examples/shadow.json": "d74c72707fadbc3c7b99ff150b80d540ec4e926ff3204a99efe4d97b9ea2fd1a",
+      "examples/theme.json": "f69c90e0dcf4e506c8e091f88483ba4a45a9d3d929c1e048aa83ab9362b055ef",
+      "references/composition-case.md": "19cd0028df392a8bb759e09789b9b97858f87c2448a30f24a5d47cf4f39394cb",
+      "references/score-contract.md": "43504c59ab74eb8826778fadd858142e9ea3ef95ea64c0f31ef721a1a344c542",
+      "scripts/score.py": "1ae2f90e63c54e0e26d258d408ce81ab4443d47238d91d8d0c0593b2f962777f",
+      "tests/test_score.py": "b3dfcda7e3dbebd8a7fbc98620355fb5c0da3630edc2955d43820251579772dc"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "f242a8001d37c64488fe79c75d5267357244c412a747b337b22a90a1b002cf09",
+        "entry_sha256": "4c63d4f486c60bb550cf94b1fdb3cc31cbf3bb8570530864ea1d5defe31345d6",
+        "file_count": 9,
+        "heading": "Musical Structure & Composition v1.0",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "origin_records": 1,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "1b562193f83ff4ef005148176ee90825dd9449163ef177f49a7525b07a9dc940",
+        "tree_sha256": "f242a8001d37c64488fe79c75d5267357244c412a747b337b22a90a1b002cf09"
+      }
+    ],
+    "unresolved_origin_records": [],
+    "backup_entrypoint": "skills/musical-structure-and-composition/SKILL.md",
+    "backup_entry_sha256": "6331260aee937323d0ccca08a21a7940072e89a717319a1f0141f5624dddffcd",
+    "backup_entry_pin_matched": false,
+    "backup_container_verified": false,
+    "seed_entry_sha256": "4c63d4f486c60bb550cf94b1fdb3cc31cbf3bb8570530864ea1d5defe31345d6",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "bdf314fef1cde1e3963cdc460f2671f0c9869f2cc7eda8606da82d24b895c143",
+    "reader_body_matches_mount": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 9,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "selected_files": {
+    "SKILL.md": "a903889254eb636728de9a338a0d1c8f41a915c8e9bec94e4cd87d9514509acf",
+    "agents/openai.yaml": "e34534b05887fb81728027b4eae025468cde0cb31cf2dcd63d4c3fbd7f63d967",
+    "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+    "examples/lantern.json": "1e18becb97d58905789316eb703a55748ac4cf33a12cf5c486264344d113bbba",
+    "examples/shadow.json": "d74c72707fadbc3c7b99ff150b80d540ec4e926ff3204a99efe4d97b9ea2fd1a",
+    "examples/theme.json": "f69c90e0dcf4e506c8e091f88483ba4a45a9d3d929c1e048aa83ab9362b055ef",
+    "references/composition-case.md": "19cd0028df392a8bb759e09789b9b97858f87c2448a30f24a5d47cf4f39394cb",
+    "references/score-contract.md": "43504c59ab74eb8826778fadd858142e9ea3ef95ea64c0f31ef721a1a344c542",
+    "references/timed-cue-handoff.md": "de464c8f51d238cd2d56e531cdecc3169efc83b56573712ef27933971b94e417",
+    "scripts/score.py": "1ae2f90e63c54e0e26d258d408ce81ab4443d47238d91d8d0c0593b2f962777f",
+    "tests/test_export_clock.py": "a41f1d07bf2d56bffa5fa81b07710afde6d2f6fefab5baa3c6ed8dee0acddab5",
+    "tests/test_score.py": "b3dfcda7e3dbebd8a7fbc98620355fb5c0da3630edc2955d43820251579772dc"
+  },
+  "selected_git_tree": "fbee12412c52e371f8aa10f158503fb250b205c5",
+  "package_sha256": "85d697775cc7953e31b7aef9a7aeb5e028d959bd2f56c4cdf5d2b66c133b68a2",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths": [
+    "references/timed-cue-handoff.md",
+    "tests/test_export_clock.py"
+  ],
+  "unchanged_mount_files": 9,
+  "functional_delta": "Retain exact mounted seed and original score/export helpers; add optional timed original cue handoff and four-method independent restricted MIDI/MusicXML readback. Preserve rests, distinguish nominal score, encoded MIDI and actual PCM time, bind asset changes to branch and scene revision.",
+  "local_test_methods": 13,
+  "shared_suite_ref": "tests/w05d1/test_branch_cue_composition.py",
+  "validation": "Complete package CRC/member hashes, exact selected Git tree, original applicable and restored/new deterministic regressions plus shared composition.",
+  "limits": [
+    "Only three owners are available and admitted in this slice; fourth Soundscape source unavailable. Do not close batch or count a placeholder as admitted. Exact musical backup entrypoint unavailable; complete seed source verified. One interactive historical snapshot is partial; its parent archive identity unresolved. Full backup/seed parent containers not rebound.",
+    "12 indexed historical maps (11 complete, one partial), 183 file occurrences, 15 origin records, 14 exact owner ZIPs; current reader bodies match all three mounted sources. This is scoped source coverage, not native installation or account-wide completeness.",
+    "138 local methods passed, including 26 restored branch-media methods, four new stdlib export methods and ten shared methods. Original mido test executed locally with already-available mido; CI runs it only if dependency already available, otherwise explicitly runs eight remaining original methods and independent stdlib readback of all original examples. No new dependency installation.",
+    "Nine reachable views, 27 view/locale pairs, actual emitted original MusicXML/MIDI and synthetic PCM bytes. Declared disclosure and fixed-order timing model only. Data-only checkpoint envelope is not a live player. No actual browser rendering, perceived agency, soundscape/acoustic perception, audience comprehension, rights certification, installation, protected replay or model uplift.",
+    "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
+  ],
+  "rollback": "Revert scoped owner admission and dependent receipts/status through reviewed branch/PR; historical bytes and native mounts remain unchanged."
+}

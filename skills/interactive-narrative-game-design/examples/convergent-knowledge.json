@@ -1,0 +1,205 @@
+{
+  "choice_requires": {
+    "blank": [
+      "empty_space_request"
+    ],
+    "defer": [],
+    "from_ledger": [],
+    "from_window": [],
+    "invite": [
+      "invitation_meaning"
+    ],
+    "look": [],
+    "read": []
+  },
+  "facts": [
+    "invitation_meaning",
+    "empty_space_request"
+  ],
+  "initial_known": [],
+  "story": {
+    "flags": [
+      "door_closed"
+    ],
+    "nodes": {
+      "arrival": {
+        "choices": [
+          {
+            "id": "read",
+            "label": "Open the logbook",
+            "to": "ledger"
+          },
+          {
+            "id": "look",
+            "label": "Examine the glass",
+            "to": "window"
+          }
+        ],
+        "text": "Tonight you will close the lantern room for the last time. The caretaker left a logbook by the door and a glass panel by the window. You have time to visit one before the inner door closes."
+      },
+      "hall": {
+        "choices": [
+          {
+            "id": "invite",
+            "label": "Hang a card inviting others to answer",
+            "to": "invitation"
+          },
+          {
+            "id": "blank",
+            "label": "Leave a blank panel for other voices",
+            "to": "space"
+          },
+          {
+            "id": "defer",
+            "label": "Leave an open question and close the room",
+            "to": "question"
+          }
+        ],
+        "text": "The inner door closes. Choose what to leave."
+      },
+      "invitation": {
+        "ending": "invitation",
+        "text": "You hang a card: \"If you hear the call, write your answer here.\" The room no longer asks visitors to preserve an old voice, but to add their own. You gently put out the lamp."
+      },
+      "ledger": {
+        "choices": [
+          {
+            "id": "from_ledger",
+            "label": "Enter the final room",
+            "set": {
+              "door_closed": true
+            },
+            "to": "hall"
+          }
+        ],
+        "text": "Under three ink marks you find the caretaker's note: \"The three rings were an invitation to answer, not a farewell.\" You close the book, carrying its meaning."
+      },
+      "question": {
+        "ending": "question",
+        "text": "You write one question: \"What should we keep from this place?\" You leave the key by the door. No answer tonight, but the question waits for whoever comes next."
+      },
+      "space": {
+        "ending": "space",
+        "text": "You set the empty panel in place, without giving a final interpretation of what was here. Before you leave, you set a pen beside it. The room is ready for words not yet written."
+      },
+      "window": {
+        "choices": [
+          {
+            "id": "from_window",
+            "label": "Enter the final room",
+            "set": {
+              "door_closed": true
+            },
+            "to": "hall"
+          }
+        ],
+        "text": "On the back of the glass the caretaker wrote: \"Leave an empty space. Others may write there.\" You trace the empty patch without erasing a word."
+      }
+    },
+    "start": "arrival"
+  },
+  "variants": {
+    "arrival": [
+      {
+        "id": "arrival",
+        "known": [],
+        "requires": [],
+        "reveals": [],
+        "unknown": [],
+        "when": {}
+      }
+    ],
+    "hall": [
+      {
+        "id": "hall_invite",
+        "known": [
+          "invitation_meaning"
+        ],
+        "requires": [
+          "invitation_meaning"
+        ],
+        "reveals": [],
+        "unknown": [
+          "empty_space_request"
+        ],
+        "when": {
+          "door_closed": true
+        }
+      },
+      {
+        "id": "hall_space",
+        "known": [
+          "empty_space_request"
+        ],
+        "requires": [
+          "empty_space_request"
+        ],
+        "reveals": [],
+        "unknown": [
+          "invitation_meaning"
+        ],
+        "when": {
+          "door_closed": true
+        }
+      }
+    ],
+    "invitation": [
+      {
+        "id": "invitation",
+        "known": [],
+        "requires": [
+          "invitation_meaning"
+        ],
+        "reveals": [],
+        "unknown": [],
+        "when": {}
+      }
+    ],
+    "ledger": [
+      {
+        "id": "ledger",
+        "known": [],
+        "requires": [],
+        "reveals": [
+          "invitation_meaning"
+        ],
+        "unknown": [],
+        "when": {}
+      }
+    ],
+    "question": [
+      {
+        "id": "question",
+        "known": [],
+        "requires": [],
+        "reveals": [],
+        "unknown": [],
+        "when": {}
+      }
+    ],
+    "space": [
+      {
+        "id": "space",
+        "known": [],
+        "requires": [
+          "empty_space_request"
+        ],
+        "reveals": [],
+        "unknown": [],
+        "when": {}
+      }
+    ],
+    "window": [
+      {
+        "id": "window",
+        "known": [],
+        "requires": [],
+        "reveals": [
+          "empty_space_request"
+        ],
+        "unknown": [],
+        "when": {}
+      }
+    ]
+  }
+}

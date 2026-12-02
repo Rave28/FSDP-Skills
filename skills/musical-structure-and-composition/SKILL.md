@@ -1,0 +1,25 @@
+---
+name: musical-structure-and-composition
+description: Compose and develop original musical material when motif, rhythm, harmony, texture, form, register, voice interaction or instrumentation determines the intended expressive effect. Use for original themes, contrasting variations, melodic and contrapuntal construction, musical arrangement from user-authorized material, and editable notation or MIDI export. Preserve the user's expressive aims and any supplied material rights. Distinguish score structure, playable ranges, actual performance, listening judgment and originality relative to existing music. Not routine song identification, lyric quotation, copyrighted score reproduction, imitation of a living artist on request, or automatic claims of aesthetic quality or global novelty.
+---
+
+# Musical Structure & Composition v1.1-local (timed original cue handoff)
+
+Construct actual original musical material, not only a description of a possible piece. Begin with the intended expressive trajectory, instrumentation or performer, duration, musical language, and the user's constraints. If they request a complete composition and sensible defaults are adequate, compose it. Keep ambiguity about style, form and performance separate from exact notation requirements.
+
+## Develop a musical mechanism
+
+- Choose a recognizable seed with a purposeful interval shape, rhythmic grouping, accent placement or harmonic tension. Define what should remain recognizable and what may change. Build phrase, response and return; let cadential placement, register, texture, repetition and silence serve the intended arc. Avoid mechanical transposition as the only development.
+- Contrast two materially different operations when useful: rhythmic compression/dilation or displacement; interval inversion, expansion or retrograde; harmonic reharmonization; register/texture changes; alternating or simultaneous voices; delayed return or transformed cadence. Preserve some recognizable anchor and explain the audible hypothesis, including where it may fail. Do not impose a fixed number of variations or claim a numerical aesthetic score.
+- Construct the actual notes, rests, durations, bar divisions, meter, voices and key/harmonic context. Check phrase continuity, intended dissonance/resolution, accent and harmonic rhythm. For a style with voice-leading conventions, inspect successive actual voice motions and distinguish a deliberate departure from an accidental one. Range alone does not prove playability: consider leaps, breath, hand span, articulation, simultaneous notes, instrument transposition and tempo when relevant.
+- If the request is expressive, choose among alternatives using their intended musical function rather than counting features. Invite actual performance/listening feedback when the result depends on it; distinguish observed playback from merely generating a score. Do not promise a rendered audio performance if no appropriate tool is available.
+
+## Editable result
+
+Use the actual notation host if available. For the bounded helper read [score contract](references/score-contract.md). Run `python -B scripts/score.py examples/theme.json output/theme` to create a MusicXML 4.0 partwise score and Standard MIDI File, or use `examples/lantern.json` and `examples/shadow.json` for two different original variations. Python standard library; `mido` is needed only for the independent MIDI readback test. The module exposes exact motif transformation operations. Do not execute arbitrary imported music macros or infer permission to reproduce protected songs. The helper supports up to eight independently monophonic parts, fixed meter and simple notated durations. It does not solve harmony, automatically compose good music, import arbitrary scores, check all instrumental constraints, certify schema compatibility, or produce audio. Use a more suitable tool for chords within a part, ties, tuplets, complex notation or engraving.
+
+Read [worked composition and contrast](references/composition-case.md) for the musical decisions, retained anchors, and listening rubric. Return the original musical artifact or usable notation, explain only the important expressive operations, and state any performance or import limitations. Use Literary/Narrative/Aesthetic Reasoning for text/narrative meaning and Human Writing Craft for lyrics as needed; this Skill owns the musical mechanism and score. No mandatory specialist sequence.
+
+## Optional timed original cue handoff
+
+When a score must fit a protected scene or interactive window, preserve meaningful silence and distinguish nominal score duration, emitted event-clock duration and measured duration of actual rendered audio. Bind the exact score/export/asset revision; do not use last sounding note time or same duration as a substitute for asset identity. Use [timed cue handoff](references/timed-cue-handoff.md) for exact tempo, original-score readback and conditional retiming. Cinematic Scene Construction owns media admission and cue windows, Interactive Narrative owns prefix replay. Do not add these checks to ordinary composition unless timing or revision matters.

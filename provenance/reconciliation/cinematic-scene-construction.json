@@ -1,0 +1,182 @@
+{
+  "name": "cinematic-scene-construction",
+  "stage": "W05D1.1",
+  "version": "1.3-local",
+  "decision": "RESTORE_CUMULATIVE",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "base_main": "deb771cf84c1f989791fbad6080a656e6e697153",
+  "base_tree": "bb2f00d3da485418f0e9a36c53df82617e161d44",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "mount_entry_sha256": "bea2bd55874e0edd6c0f4034da7a229fe9598b83e78263426479ce83307647ad",
+    "reader_mount_body_sha256": "81f744b9ef5e3df7b2b685b482d1a304cda7107ac33a93f95c0464fea0d8d7d9",
+    "mount_files": {
+      "SKILL.md": "bea2bd55874e0edd6c0f4034da7a229fe9598b83e78263426479ce83307647ad",
+      "agents/openai.yaml": "fcd30ba76b0e879d43657e18e7c82431318bee08860c5eaf72ad1a8b3d953bc7",
+      "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+      "assets/seasonal-model-input.json": "e2dac8e139295af9eebad26477168a862562b956e2ae4413ac65343a03119d4f",
+      "assets/seasonal-model-report.json": "a3654468c684c45145194154a6cb291c1c83d3f2c2705e6b1e227607b65a98b0",
+      "examples/locale-timing-unknown.json": "30c9e34bab933218e24d05ff26a683eee7f96c05626a58023ffaa48b00a1c479",
+      "examples/locale-timing.json": "818571722fda88502273f72adb9aff1f3fb2628178760efdcf2a79d079cbf297",
+      "examples/meaning-windows-pins.json": "a0904099525512cb1e1882536bd025952fbc97900a40db7af878d7ad8e49414d",
+      "examples/meaning-windows.json": "6d5cbc09096d0c5a5f29b96a9d2dbf73aebb92287215f36adf70731d32c2ce79",
+      "examples/when-the-rain-arrives.json": "71fcf6a995bbfad3b8702de11150e32cab2dfc32f32e86c8227a0de1854bb336",
+      "references/locale-timing.md": "250e1d52b238f92c519f385f10ac3292f80a79a6e124d943fc80970d2fed3673",
+      "references/meaning-windows.md": "6cb60a489cc2cfbc6f0f5c2d9ffa7c99a462fd2c7a6f9444418bcfcc15cba4ff",
+      "references/scene-contract.md": "f396358cfc353c418a2d516a417cc38e44a820e85e8935029ed9f2529d2bbac3",
+      "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+      "scripts/locale_timing.py": "c2842716c0fffbb0a6220bbe1868e07c80ae2fbeed3e4d5fb79ed88fa1fa06dc",
+      "scripts/meaning_windows.py": "c2906ad91a92a014e03a572f2f666bff39b7ab292199b4773910819e32746085",
+      "scripts/render_storyboard.py": "879169af973bb3b44cb5d56c30d1c1e23ef12bb253e4a5856c6fc3d4b4253e10",
+      "scripts/scene_cut.py": "09847bd5f8cf1a7d5f260238fbf9ad7402f1058c1fed6ced402dbf895f1746d2",
+      "tests/test_locale_timing.py": "53b36d141b4d6bf7ea72c86cb051671e2354e08741985effab05aea3834131e1",
+      "tests/test_meaning_windows.py": "ce9b1b19ef6837f61439dc1ec3084f45b493394272f0edf26aab5e8c0215547b",
+      "tests/test_scene.py": "becaaa46eadfcd606fc65c1e7f763c0945ea8b87e1bd7f8b869711100a7629e4"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "b6f749bdff8d89ae370852440c3eac55f3516974a02b05fc207b782c46c91eab",
+        "entry_sha256": "92ee5686010131357a5565bf230b92d796f62eae7fd4963d8f9385aaace12776",
+        "file_count": 16,
+        "heading": "Cinematic Scene Construction v1.1 (locale-aware media handoff candidate)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "ec5846997642c9daae9b0c02fcf64909700d2395466427b125eb95babcf87755",
+        "entry_sha256": "92ee5686010131357a5565bf230b92d796f62eae7fd4963d8f9385aaace12776",
+        "file_count": 16,
+        "heading": "Cinematic Scene Construction v1.1 (locale-aware media handoff candidate)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "3ecad58aeb5793dd17cfd47c8e108a4d540f5595d301a1a02355f4e54efde28c",
+        "entry_sha256": "30e332633a07ee7c78c4138dc1920284dd775cca314bdf8d656d3702ea2468b1",
+        "file_count": 21,
+        "heading": "Cinematic Scene Construction v1.2 (branch-bound media delivery candidate)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "17afda652ca26d09c66bc035adb65e079d24c619a832e5eefde051e0ac467291",
+        "entry_sha256": "bea2bd55874e0edd6c0f4034da7a229fe9598b83e78263426479ce83307647ad",
+        "file_count": 21,
+        "heading": "Cinematic Scene Construction v1.2-local (occurrence-level meaning windows)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "bbfa92b1ec797696c5f6f57a8d11f715021010e0504de0ef5cc6278d7b1035ba",
+        "entry_sha256": "bea2bd55874e0edd6c0f4034da7a229fe9598b83e78263426479ce83307647ad",
+        "file_count": 21,
+        "heading": "Cinematic Scene Construction v1.2-local (occurrence-level meaning windows)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "b60b43ee91012c545a8ae7aa4426ee287aac8a8d448adff3bcffac0bdd600bd9",
+        "entry_sha256": "a4a1faf7ddd0d09201a292e6d84d9800d08e34be5f6bea5c5aa758873eebce9d",
+        "file_count": 26,
+        "heading": "Cinematic Scene Construction v1.3-local (occurrence windows and branch delivery)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "origin_records": 8,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "d9da9efde52ee92969d57fe7851adb95b8c66fb4936bd6d7cac9165bbb466cf2",
+        "tree_sha256": "3ecad58aeb5793dd17cfd47c8e108a4d540f5595d301a1a02355f4e54efde28c"
+      },
+      {
+        "archive_sha256": "60e2c9634b9c664e4a9e9ef2e5cf98e361fc01cd30c0772725eb51315c1fecb9",
+        "tree_sha256": "17afda652ca26d09c66bc035adb65e079d24c619a832e5eefde051e0ac467291"
+      },
+      {
+        "archive_sha256": "a913b1532599bb33fe5b3f9341b559696e8c9a64b420b1d634434dfbbe8d3e22",
+        "tree_sha256": "17afda652ca26d09c66bc035adb65e079d24c619a832e5eefde051e0ac467291"
+      },
+      {
+        "archive_sha256": "24100fb970309773ae2f76a3807fd949eb77329d2b2a7ab0e78a8bfbb25df95a",
+        "tree_sha256": "bbfa92b1ec797696c5f6f57a8d11f715021010e0504de0ef5cc6278d7b1035ba"
+      },
+      {
+        "archive_sha256": "a975573d35708822dc2be507f7df536e0467d33ea05c5e192b86679b0d8f2299",
+        "tree_sha256": "ec5846997642c9daae9b0c02fcf64909700d2395466427b125eb95babcf87755"
+      },
+      {
+        "archive_sha256": "62db2c85e1f98e2a9e84d1c101241c07c34600025678ee8a34502901b406c7cb",
+        "tree_sha256": "b60b43ee91012c545a8ae7aa4426ee287aac8a8d448adff3bcffac0bdd600bd9"
+      },
+      {
+        "archive_sha256": "f2a9dbcf8f3c5132188d86f443f59f0ea830de2374257feefef1ec97eee75928",
+        "tree_sha256": "bbfa92b1ec797696c5f6f57a8d11f715021010e0504de0ef5cc6278d7b1035ba"
+      },
+      {
+        "archive_sha256": "0da1a88f5e1b6ffbf1179bce9cf1b3073b2a11ead8ca3e6898c8f8aaded55e56",
+        "tree_sha256": "b6f749bdff8d89ae370852440c3eac55f3516974a02b05fc207b782c46c91eab"
+      }
+    ],
+    "unresolved_origin_records": [],
+    "backup_entrypoint": "skills/cinematic-scene-construction/SKILL.md",
+    "backup_entry_sha256": "30e332633a07ee7c78c4138dc1920284dd775cca314bdf8d656d3702ea2468b1",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": "a4a1faf7ddd0d09201a292e6d84d9800d08e34be5f6bea5c5aa758873eebce9d",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "81f744b9ef5e3df7b2b685b482d1a304cda7107ac33a93f95c0464fea0d8d7d9",
+    "reader_body_matches_mount": true,
+    "historical_maps_inspected": 6,
+    "historical_file_occurrences": 121,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "selected_files": {
+    "SKILL.md": "a4a1faf7ddd0d09201a292e6d84d9800d08e34be5f6bea5c5aa758873eebce9d",
+    "agents/openai.yaml": "fcd30ba76b0e879d43657e18e7c82431318bee08860c5eaf72ad1a8b3d953bc7",
+    "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+    "assets/seasonal-model-input.json": "e2dac8e139295af9eebad26477168a862562b956e2ae4413ac65343a03119d4f",
+    "assets/seasonal-model-report.json": "a3654468c684c45145194154a6cb291c1c83d3f2c2705e6b1e227607b65a98b0",
+    "examples/branch-media.json": "292ff50f493111dfb475e0730dfc0b370b62659e8bc3bcc7a0cb773d9026ef0f",
+    "examples/branch-view-graph.json": "2a361a81585466f7374a350162ea6dad435c40fb954bb2785f4cf2efc39df266",
+    "examples/locale-timing-unknown.json": "30c9e34bab933218e24d05ff26a683eee7f96c05626a58023ffaa48b00a1c479",
+    "examples/locale-timing.json": "818571722fda88502273f72adb9aff1f3fb2628178760efdcf2a79d079cbf297",
+    "examples/meaning-windows-pins.json": "a0904099525512cb1e1882536bd025952fbc97900a40db7af878d7ad8e49414d",
+    "examples/meaning-windows.json": "6d5cbc09096d0c5a5f29b96a9d2dbf73aebb92287215f36adf70731d32c2ce79",
+    "examples/when-the-rain-arrives.json": "71fcf6a995bbfad3b8702de11150e32cab2dfc32f32e86c8227a0de1854bb336",
+    "references/branch-media.md": "c7ccd587e3f9b3e61054613c030b0406b54318949795b24d081ebe0a2c9afe47",
+    "references/locale-timing.md": "250e1d52b238f92c519f385f10ac3292f80a79a6e124d943fc80970d2fed3673",
+    "references/meaning-windows.md": "6cb60a489cc2cfbc6f0f5c2d9ffa7c99a462fd2c7a6f9444418bcfcc15cba4ff",
+    "references/scene-contract.md": "f396358cfc353c418a2d516a417cc38e44a820e85e8935029ed9f2529d2bbac3",
+    "scripts/branch_media.py": "eb90573dc9c96db7cbbfeadefaae87170bb32d42efc4b584288face8796737d4",
+    "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+    "scripts/locale_timing.py": "c2842716c0fffbb0a6220bbe1868e07c80ae2fbeed3e4d5fb79ed88fa1fa06dc",
+    "scripts/meaning_windows.py": "c2906ad91a92a014e03a572f2f666bff39b7ab292199b4773910819e32746085",
+    "scripts/render_storyboard.py": "879169af973bb3b44cb5d56c30d1c1e23ef12bb253e4a5856c6fc3d4b4253e10",
+    "scripts/scene_cut.py": "09847bd5f8cf1a7d5f260238fbf9ad7402f1058c1fed6ced402dbf895f1746d2",
+    "tests/test_branch_media.py": "cfca247cf549514a4da2499ec36ab91a1020a9e193a405f4e0fd80b0c4c7201d",
+    "tests/test_locale_timing.py": "53b36d141b4d6bf7ea72c86cb051671e2354e08741985effab05aea3834131e1",
+    "tests/test_meaning_windows.py": "ce9b1b19ef6837f61439dc1ec3084f45b493394272f0edf26aab5e8c0215547b",
+    "tests/test_scene.py": "becaaa46eadfcd606fc65c1e7f763c0945ea8b87e1bd7f8b869711100a7629e4"
+  },
+  "selected_git_tree": "3855aafa8fb7d38d9b7684fc78c54f0986a1d386",
+  "package_sha256": "d24f817c3272111267669aaab11aea04362edbd8dad674fb4899f00d4624ece3",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths": [
+    "examples/branch-media.json",
+    "examples/branch-view-graph.json",
+    "references/branch-media.md",
+    "scripts/branch_media.py",
+    "tests/test_branch_media.py"
+  ],
+  "unchanged_mount_files": 20,
+  "functional_delta": "Restore exact cumulative seed v1.3-local: keep all 20 mounted non-entrypoint files, recover five branch-media resources and entrypoint containing occurrence-level meaning windows and branch-bound delivery. Actual graph/duration/asset composition tested.",
+  "local_test_methods": 68,
+  "shared_suite_ref": "tests/w05d1/test_branch_cue_composition.py",
+  "validation": "Complete package CRC/member hashes, exact selected Git tree, original applicable and restored/new deterministic regressions plus shared composition.",
+  "limits": [
+    "Only three owners are available and admitted in this slice; fourth Soundscape source unavailable. Do not close batch or count a placeholder as admitted. Exact musical backup entrypoint unavailable; complete seed source verified. One interactive historical snapshot is partial; its parent archive identity unresolved. Full backup/seed parent containers not rebound.",
+    "12 indexed historical maps (11 complete, one partial), 183 file occurrences, 15 origin records, 14 exact owner ZIPs; current reader bodies match all three mounted sources. This is scoped source coverage, not native installation or account-wide completeness.",
+    "138 local methods passed, including 26 restored branch-media methods, four new stdlib export methods and ten shared methods. Original mido test executed locally with already-available mido; CI runs it only if dependency already available, otherwise explicitly runs eight remaining original methods and independent stdlib readback of all original examples. No new dependency installation.",
+    "Nine reachable views, 27 view/locale pairs, actual emitted original MusicXML/MIDI and synthetic PCM bytes. Declared disclosure and fixed-order timing model only. Data-only checkpoint envelope is not a live player. No actual browser rendering, perceived agency, soundscape/acoustic perception, audience comprehension, rights certification, installation, protected replay or model uplift.",
+    "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
+  ],
+  "rollback": "Revert scoped owner admission and dependent receipts/status through reviewed branch/PR; historical bytes and native mounts remain unchanged."
+}

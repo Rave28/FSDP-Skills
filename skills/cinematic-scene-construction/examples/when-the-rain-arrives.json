@@ -1,0 +1,278 @@
+{
+  "mode": "cuts",
+  "title": "When the Rain Arrives",
+  "claims": [
+    {
+      "id": "rain_total",
+      "kind": "model",
+      "text": "Both hypothetical worlds have six units of total pond inflow."
+    },
+    {
+      "id": "early",
+      "kind": "model",
+      "text": "Early-rain world: five units followed by one."
+    },
+    {
+      "id": "late",
+      "kind": "model",
+      "text": "Late-rain world: two units followed by four."
+    },
+    {
+      "id": "small",
+      "kind": "model",
+      "text": "Capacity two is infeasible for the admitted seasonal model."
+    },
+    {
+      "id": "adequate",
+      "kind": "model",
+      "text": "Capacity three, with soil capacity one, meets the modeled seasonal requirements in both worlds."
+    }
+  ],
+  "assets": [
+    {
+      "id": "model_report",
+      "kind": "model_output",
+      "duration_ms": 1000,
+      "locator": "assets/seasonal-model-input.json + assets/seasonal-model-report.json (planned evidence card; not footage)",
+      "declared_preview_permission": true,
+      "anchors": [
+        {
+          "claim": "rain_total",
+          "from_ms": 0,
+          "to_ms": 1000,
+          "locus": "input: scenarios[*].periods[*].pond_inflow (sum by scenario)"
+        },
+        {
+          "claim": "early",
+          "from_ms": 0,
+          "to_ms": 1000,
+          "locus": "input: scenarios[0].periods[*].pond_inflow"
+        },
+        {
+          "claim": "late",
+          "from_ms": 0,
+          "to_ms": 1000,
+          "locus": "input: scenarios[1].periods[*].pond_inflow"
+        },
+        {
+          "claim": "small",
+          "from_ms": 0,
+          "to_ms": 1000,
+          "locus": "report: capacity_results[1].robust_feasible"
+        },
+        {
+          "claim": "adequate",
+          "from_ms": 0,
+          "to_ms": 1000,
+          "locus": "report: minimum_capacity and capacity_results[2].paths"
+        }
+      ]
+    },
+    {
+      "id": "opening_plan",
+      "kind": "planned_illustration",
+      "duration_ms": 6000,
+      "locator": "Original planned illustration: opening",
+      "declared_preview_permission": true
+    },
+    {
+      "id": "early_plan",
+      "kind": "planned_illustration",
+      "duration_ms": 8000,
+      "locator": "Original planned illustration: early",
+      "declared_preview_permission": true
+    },
+    {
+      "id": "late_plan",
+      "kind": "planned_illustration",
+      "duration_ms": 8000,
+      "locator": "Original planned illustration: late",
+      "declared_preview_permission": true
+    },
+    {
+      "id": "small_plan",
+      "kind": "planned_illustration",
+      "duration_ms": 6000,
+      "locator": "Original planned illustration: small",
+      "declared_preview_permission": true
+    },
+    {
+      "id": "adequate_plan",
+      "kind": "planned_illustration",
+      "duration_ms": 8000,
+      "locator": "Original planned illustration: adequate",
+      "declared_preview_permission": true
+    },
+    {
+      "id": "end_plan",
+      "kind": "planned_illustration",
+      "duration_ms": 4000,
+      "locator": "Original planned illustration: end",
+      "declared_preview_permission": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "opening",
+      "visual": "opening_plan",
+      "in_ms": 0,
+      "out_ms": 6000,
+      "label": "ILLUSTRATION | MODEL ONLY",
+      "framing": "Wide overhead",
+      "movement": "Locked",
+      "image_plan": "Two drawn catchments; the same six blue counters beside each.",
+      "sound_plan": "Planned soft rain texture; pause under question.",
+      "narration": "The same total rain. But does it arrive when it is needed?",
+      "claim_ids": [
+        "rain_total"
+      ],
+      "evidence": [
+        {
+          "claim": "rain_total",
+          "asset": "model_report",
+          "from_ms": 0,
+          "to_ms": 1000
+        }
+      ]
+    },
+    {
+      "id": "early",
+      "visual": "early_plan",
+      "in_ms": 0,
+      "out_ms": 8000,
+      "label": "ILLUSTRATION | MODEL ONLY",
+      "framing": "Medium insert",
+      "movement": "Slow lateral move",
+      "image_plan": "Five counters fall in season one; one waits over season two.",
+      "sound_plan": "Five then one gentle taps.",
+      "narration": "In the early-rain world, five units arrive first and one later.",
+      "claim_ids": [
+        "early"
+      ],
+      "evidence": [
+        {
+          "claim": "early",
+          "asset": "model_report",
+          "from_ms": 0,
+          "to_ms": 1000
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "visual": "late_plan",
+      "in_ms": 0,
+      "out_ms": 8000,
+      "label": "ILLUSTRATION | MODEL ONLY",
+      "framing": "Matched medium insert",
+      "movement": "Locked",
+      "image_plan": "Two counters in season one; four in season two.",
+      "sound_plan": "Two then four taps, matching the earlier sound motif.",
+      "narration": "In the late-rain world, the order is different: two, then four.",
+      "claim_ids": [
+        "late"
+      ],
+      "evidence": [
+        {
+          "claim": "late",
+          "asset": "model_report",
+          "from_ms": 0,
+          "to_ms": 1000
+        }
+      ]
+    },
+    {
+      "id": "small",
+      "visual": "small_plan",
+      "in_ms": 0,
+      "out_ms": 6000,
+      "label": "ILLUSTRATION | MODEL ONLY",
+      "framing": "Close insert",
+      "movement": "Hold",
+      "image_plan": "Pond capacity two and soil capacity one; a fourth stored unit spills outside the drawn boundary.",
+      "sound_plan": "Sound falls to a brief silence.",
+      "narration": "With capacity two, the admitted seasonal model cannot meet all the requirements.",
+      "claim_ids": [
+        "small"
+      ],
+      "evidence": [
+        {
+          "claim": "small",
+          "asset": "model_report",
+          "from_ms": 0,
+          "to_ms": 1000
+        }
+      ]
+    },
+    {
+      "id": "adequate",
+      "visual": "adequate_plan",
+      "in_ms": 0,
+      "out_ms": 8000,
+      "label": "ILLUSTRATION | MODEL ONLY",
+      "framing": "Wide overhead",
+      "movement": "Gentle reveal",
+      "image_plan": "Three pond cells and one soil cell retain the four early-season units; both modeled paths complete.",
+      "sound_plan": "Return of the taps, with a wider interval.",
+      "narration": "At capacity three, with one soil unit, a feasible schedule exists in both hypothetical worlds.",
+      "claim_ids": [
+        "adequate"
+      ],
+      "evidence": [
+        {
+          "claim": "adequate",
+          "asset": "model_report",
+          "from_ms": 0,
+          "to_ms": 1000
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "visual": "end_plan",
+      "in_ms": 0,
+      "out_ms": 4000,
+      "label": "ILLUSTRATION | MODEL ONLY",
+      "framing": "Wide",
+      "movement": "Fade plan",
+      "image_plan": "Both diagrams remain visible beside the statement that the model is hypothetical.",
+      "sound_plan": "Rain texture fades.",
+      "narration": "A planning illustration, not a field result.",
+      "claim_ids": [],
+      "evidence": []
+    }
+  ],
+  "required_claims": [
+    "rain_total",
+    "early",
+    "late",
+    "small",
+    "adequate"
+  ],
+  "cuts": [
+    {
+      "id": "chronological",
+      "intent": "Build understanding through the two arrival histories, then reveal the constraint.",
+      "order": [
+        "opening",
+        "early",
+        "late",
+        "small",
+        "adequate",
+        "end"
+      ]
+    },
+    {
+      "id": "question_first",
+      "intent": "Open on the unresolved storage failure; use the matched arrival shots to answer the question without suggesting an observed event.",
+      "order": [
+        "small",
+        "opening",
+        "early",
+        "late",
+        "adequate",
+        "end"
+      ]
+    }
+  ]
+}

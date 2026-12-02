@@ -1,0 +1,439 @@
+{
+  "assets": {},
+  "choice_labels": {
+    "blank": {
+      "ar": {
+        "facts": [
+          "empty_space_request"
+        ],
+        "text": "اترك لوحًا فارغًا لكلمات الآخرين"
+      },
+      "en": {
+        "facts": [
+          "empty_space_request"
+        ],
+        "text": "Leave a blank panel for other voices"
+      },
+      "fr": {
+        "facts": [
+          "empty_space_request"
+        ],
+        "text": "Laisser un panneau vide pour les autres voix"
+      }
+    },
+    "defer": {
+      "ar": {
+        "facts": [],
+        "text": "اترك سؤالًا مفتوحًا وأغلق الغرفة"
+      },
+      "en": {
+        "facts": [],
+        "text": "Leave an open question and close the room"
+      },
+      "fr": {
+        "facts": [],
+        "text": "Laisser une question ouverte et fermer la salle"
+      }
+    },
+    "from_ledger": {
+      "ar": {
+        "facts": [],
+        "text": "انتقل إلى الغرفة الأخيرة"
+      },
+      "en": {
+        "facts": [],
+        "text": "Enter the final room"
+      },
+      "fr": {
+        "facts": [],
+        "text": "Entrer dans la dernière salle"
+      }
+    },
+    "from_window": {
+      "ar": {
+        "facts": [],
+        "text": "انتقل إلى الغرفة الأخيرة"
+      },
+      "en": {
+        "facts": [],
+        "text": "Enter the final room"
+      },
+      "fr": {
+        "facts": [],
+        "text": "Entrer dans la dernière salle"
+      }
+    },
+    "invite": {
+      "ar": {
+        "facts": [
+          "invitation_meaning"
+        ],
+        "text": "علّق بطاقة تدعو الآخرين إلى الرد"
+      },
+      "en": {
+        "facts": [
+          "invitation_meaning"
+        ],
+        "text": "Hang a card inviting others to answer"
+      },
+      "fr": {
+        "facts": [
+          "invitation_meaning"
+        ],
+        "text": "Accrocher une carte invitant les autres à répondre"
+      }
+    },
+    "look": {
+      "ar": {
+        "facts": [],
+        "text": "افحص الزجاج"
+      },
+      "en": {
+        "facts": [],
+        "text": "Examine the glass"
+      },
+      "fr": {
+        "facts": [],
+        "text": "Examiner le verre"
+      }
+    },
+    "read": {
+      "ar": {
+        "facts": [],
+        "text": "افتح الدفتر"
+      },
+      "en": {
+        "facts": [],
+        "text": "Open the logbook"
+      },
+      "fr": {
+        "facts": [],
+        "text": "Ouvrir le registre"
+      }
+    }
+  },
+  "graph_sha256": "4dac5e9da403b648856284f1f715ebf46447d650b592a149a41aa9076a795415",
+  "locales": [
+    "en",
+    "fr",
+    "ar"
+  ],
+  "variants": {
+    "arrival": {
+      "ar": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "الليلة ستغلق غرفة المصباح للمرة الأخيرة. تركت أمينة المكان دفترًا قرب الباب ولوحًا زجاجيًا عند النافذة. لديك وقت لزيارة أحدهما قبل إغلاق الباب الداخلي.",
+        "text_facts": [],
+        "visual": null
+      },
+      "en": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "Tonight you will close the lantern room for the last time. The caretaker left a logbook by the door and a glass panel by the window. You have time to visit one before the inner door closes.",
+        "text_facts": [],
+        "visual": null
+      },
+      "fr": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "Ce soir, vous fermerez la salle de la lanterne pour la dernière fois. La gardienne a laissé un registre près de la porte et une plaque de verre près de la fenêtre. Vous avez le temps de consulter l’un des deux avant la fermeture de la porte intérieure.",
+        "text_facts": [],
+        "visual": null
+      }
+    },
+    "hall_invite": {
+      "ar": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "أُغلق الباب الداخلي. بقي مصباح صغير فوق اللوح الأخير. تتذكر أن الرنات كانت دعوة للرد. كيف ستترك الغرفة لمن يأتي بعدك؟",
+        "text_facts": [
+          "invitation_meaning"
+        ],
+        "visual": null
+      },
+      "en": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "The inner door closes. One small lamp remains above the final panel. You remember the rings were an invitation to answer. What will you leave for those who come after you?",
+        "text_facts": [
+          "invitation_meaning"
+        ],
+        "visual": null
+      },
+      "fr": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "La porte intérieure se ferme. Une petite lampe reste allumée au-dessus du dernier panneau. Vous vous rappelez que les sonneries invitaient à répondre. Que laisserez-vous aux prochains visiteurs ?",
+        "text_facts": [
+          "invitation_meaning"
+        ],
+        "visual": null
+      }
+    },
+    "hall_space": {
+      "ar": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "أُغلق الباب الداخلي. بقي مصباح صغير فوق اللوح الأخير. تتذكر وصية الأمينة بأن تترك مكانًا فارغًا. كيف ستترك الغرفة لمن يأتي بعدك؟",
+        "text_facts": [
+          "empty_space_request"
+        ],
+        "visual": null
+      },
+      "en": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "The inner door closes. One small lamp remains above the final panel. You remember the caretaker's request to leave an empty space. What will you leave for those who come after you?",
+        "text_facts": [
+          "empty_space_request"
+        ],
+        "visual": null
+      },
+      "fr": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "La porte intérieure se ferme. Une petite lampe reste allumée au-dessus du dernier panneau. Vous vous rappelez la demande de la gardienne : laisser une place vide. Que laisserez-vous aux prochains visiteurs ?",
+        "text_facts": [
+          "empty_space_request"
+        ],
+        "visual": null
+      }
+    },
+    "invitation": {
+      "ar": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "علقت بطاقة تقول: «إن سمعت النداء، اكتب جوابك هنا». لم تعد الغرفة تنتظر أن يحفظ الناس صوتًا قديمًا، بل أن يضيفوا أصواتهم. أطفأت المصباح برفق.",
+        "text_facts": [
+          "invitation_meaning"
+        ],
+        "visual": null
+      },
+      "en": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "You hang a card: \"If you hear the call, write your answer here.\" The room no longer asks visitors to preserve an old voice, but to add their own. You gently put out the lamp.",
+        "text_facts": [
+          "invitation_meaning"
+        ],
+        "visual": null
+      },
+      "fr": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "Vous accrochez une carte : « Si vous entendez l’appel, écrivez votre réponse ici. » La salle n’attend plus que l’on conserve une voix ancienne, mais que l’on y ajoute la sienne. Vous éteignez doucement la lampe.",
+        "text_facts": [
+          "invitation_meaning"
+        ],
+        "visual": null
+      }
+    },
+    "ledger": {
+      "ar": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "تحت رسم ثلاث علامات وجدت جملة بخط الأمينة: «كانت الرنات الثلاث دعوة للرد، لا وداعًا». أغلقت الدفتر وحملت معناها معك.",
+        "text_facts": [
+          "invitation_meaning"
+        ],
+        "visual": null
+      },
+      "en": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "Under three ink marks you find the caretaker's note: \"The three rings were an invitation to answer, not a farewell.\" You close the book, carrying its meaning.",
+        "text_facts": [
+          "invitation_meaning"
+        ],
+        "visual": null
+      },
+      "fr": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "Sous trois marques, vous trouvez une note de la gardienne : « Les trois sonneries invitaient à répondre ; ce n’était pas un adieu. » Vous refermez le registre et en emportez le sens.",
+        "text_facts": [
+          "invitation_meaning"
+        ],
+        "visual": null
+      }
+    },
+    "question": {
+      "ar": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "كتبت سؤالًا واحدًا: «ماذا ينبغي أن نبقي من هذا المكان؟» ثم وضعت المفتاح عند الباب. لا جواب الليلة، لكن السؤال بقي لمن سيأتي.",
+        "text_facts": [],
+        "visual": null
+      },
+      "en": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "You write one question: \"What should we keep from this place?\" You leave the key by the door. No answer tonight, but the question waits for whoever comes next.",
+        "text_facts": [],
+        "visual": null
+      },
+      "fr": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "Vous écrivez une seule question : « Que devons-nous garder de ce lieu ? » Puis vous laissez la clé près de la porte. Pas de réponse ce soir, mais la question attend la personne suivante.",
+        "text_facts": [],
+        "visual": null
+      }
+    },
+    "space": {
+      "ar": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "ثبتّ اللوح الفارغ مكانه. لم تضع تفسيرًا نهائيًا لما كان هنا. قبل أن تغادر، تركت قلمًا إلى جواره. الغرفة تتهيأ لكلمات لم تُكتب بعد.",
+        "text_facts": [
+          "empty_space_request"
+        ],
+        "visual": null
+      },
+      "en": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "You set the empty panel in place, without giving a final interpretation of what was here. Before you leave, you set a pen beside it. The room is ready for words not yet written.",
+        "text_facts": [
+          "empty_space_request"
+        ],
+        "visual": null
+      },
+      "fr": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "Vous installez le panneau vide, sans imposer une interprétation définitive de ce lieu. Avant de partir, vous posez un stylo à côté. La salle attend des mots qui ne sont pas encore écrits.",
+        "text_facts": [
+          "empty_space_request"
+        ],
+        "visual": null
+      }
+    },
+    "window": {
+      "ar": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "على ظهر الزجاج كتبت الأمينة: «اترك مكانًا فارغًا، لعل الآخرين يكتبون فيه». مررت إصبعك على المساحة الخالية ولم تمح شيئًا.",
+        "text_facts": [
+          "empty_space_request"
+        ],
+        "visual": null
+      },
+      "en": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "On the back of the glass the caretaker wrote: \"Leave an empty space. Others may write there.\" You trace the empty patch without erasing a word.",
+        "text_facts": [
+          "empty_space_request"
+        ],
+        "visual": null
+      },
+      "fr": {
+        "alt": "",
+        "alt_facts": [],
+        "audio": null,
+        "audio_budget_ms": null,
+        "audio_fallback": "",
+        "fallback_facts": [],
+        "text": "Au dos du verre, la gardienne a écrit : « Laissez une place vide. D’autres y écriront peut-être. » Vous effleurez cet espace sans effacer un mot.",
+        "text_facts": [
+          "empty_space_request"
+        ],
+        "visual": null
+      }
+    }
+  }
+}
