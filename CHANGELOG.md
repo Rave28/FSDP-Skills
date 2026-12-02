@@ -1,5 +1,10 @@
 # Changelog
 
+## W06F1.4 material owner admitted (2026-12-02)
+
+- Exact reciprocal-hierarchy owner tree `43cbf0680123072aacce838e69f058887b60ad24`; 28/28 local methods, 64 direct architectures, 256 associated threshold cases, 100 original generated cases, three byte-identical original CLI results, 80 supplementary scale/replay cases and high-contrast certificate. Preserve prior laminate/cell operations. PR #95 CI 46916437784 and main CI 46916748968 each successful (75/75); merge `5f5683b828b44f04e729be77e7fae3a9210373f5`, reviewed tree `d9526d35165fb8b34d2a19eed19fd4db51224a45`.
+- Record 155 reconciled, 36 pending, 16 special, 48 excluded; W06F1 4/5 and 33/48 effective batches closed. Receipt-only CI separate. No manufactured validation, installation or measured cognitive benefit.
+
 ## W06F1.4 candidate — reciprocal hierarchy and boundary-aware co-design (2026-12-02)
 
 - Recover FPMR-004 conditional derivation, extend to exact phase-inventory-preserving joint target and robust threshold feasibility, minimum coupling, four transverse boundary combinations, algebraic orientation and direct certificate replay. Preserve all original operations; 28 local tests, 64 direct hierarchy cases and 256 associated boundary-threshold cases, 100 original generated cases, three byte-identical original CLI outputs; 14 exact package members. Candidate Git tree `43cbf0680123072aacce838e69f058887b60ad24`.

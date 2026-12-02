@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F1.4 material owner reconciled; W06F1 remains open
+
+Material Microstructure & Homogenization v1.1-local admitted with exact 14-file tree `43cbf0680123072aacce838e69f058887b60ad24`; preserve original laminate and periodic cell operations, 28/28 tests, 64 direct common-geometry hierarchy cases, 256 associated threshold cases, 100 preserved original cases, three byte-identical CLI outputs, 80 supplementary inverse unit-scaling checks and high-contrast certificate replay. Recover FPMR-004 and extend to exact boundary-aware minimum-coupling/robust thresholds; A11 remains an incomplete conditional lead. PR #95 CI 46916437784 and admission main CI 46916748968 each successful (75/75 steps, attempt 1); exact checkout, owner tests and coupling witness verified in logs. Admission merge `5f5683b828b44f04e729be77e7fae3a9210373f5`, tree `d9526d35165fb8b34d2a19eed19fd4db51224a45`. Receipt-only CI separate. 155 reconciled, 36 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; 33/48 effective batches closed. W06F1 4/5 complete; nonlinear owner unchanged. No manufactured validation, native installation or measured cognitive benefit. Protected/excluded scope preserved.
+
+## Next exact run card — W06F1.5 nonlinear constitutive mechanics
+
+`W06F1_05_NONLINEAR_CONSTITUTIVE_MECHANICS_CUMULATIVE_RECONCILIATION`
+
+On owner authorization, recover all exact historical trees and source variants for nonlinear-constitutive-mechanics, preserve valid monotone/relaxed and rate-independent constitutive operations, construct and verify a substantive nonlinear mechanism or certificate with adverse cases. Close W06F1 only after all five owners and the appropriate batch verification are admitted. Do not develop the remaining owner during this receipt-only step.
+
+
 ## Current checkpoint — W06F1.4 material candidate locally verified; remote admission pending
 
 Exact material-microstructure-and-homogenization v1.1-local tree `43cbf0680123072aacce838e69f058887b60ad24`, 14 files, package SHA-256 `6d4085e1f1dfdd94ee9c7236c0af10e124f385ba480484703f2d3525a9636132`. Pinned backup, mount and source vault matched; exact historical nine-file owner ZIP and three indexed development lead occurrences (two objects) verified. FPMR-004 mathematical derivation recovered and extended to four boundary combinations, minimum coupling, reciprocal-error threshold and exact algebraic hierarchy witness; A11 retained as incomplete conditional lead. Preserve original laminate and cell solvers and examples. 28/28 local methods, 64 direct original-operator hierarchies and 256 associated threshold cases; 100 preserved generated cases and three byte-identical original CLI outputs across historical, backup and candidate. Exact certificate replay, negative tests and irrational eigenframe check. Candidate catalog and one IN_PROGRESS workfront row; 154 reconciled, 36 ordinary pending, one in progress, 16 special, 48 excluded; 33/48 effective batches closed. W06F1 remains 3/5 complete until exact PR and main CI are observed. No hardware/material validation, installation or model-benefit claim.

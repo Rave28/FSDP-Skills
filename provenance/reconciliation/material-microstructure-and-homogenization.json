@@ -3,7 +3,7 @@
   "stage": "W06F1.4",
   "version": "1.1-local",
   "decision": "RECOVER_AND_EXTEND_RECIPROCAL_HIERARCHY_BOUNDARY_AWARE_INVERSE_DESIGN",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "d642ad1859d1d0078f74d7fa3b8c27f0617c5461",
   "base_tree": "f02e4baa4abea7302fa91ac2870eb1cf5e4b05a4",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -182,14 +182,22 @@
     "tdd_red": "Missing new hierarchy module (pre-implementation)",
     "tdd_green": "28 tests passed",
     "independent_checks": "Original laminate helper evaluated both reciprocal laws on common geometry and uniform worst-case scaling; separate SymPy symbolic radical/projector and mixture checks. New certificate checker does not call solve.",
-    "package_validation": "Skill Creator validator passed; exact 14 ZIP members matched; custom tree SHA-1 independently matched actual git write-tree."
+    "package_validation": "Skill Creator validator passed; exact 14 ZIP members matched; custom tree SHA-1 independently matched actual git write-tree.",
+    "supplementary_local_checks": {
+      "inverse_unit_scaling_cases": 80,
+      "feasible": 26,
+      "infeasible": 54,
+      "high_contrast_certificate_replay": "EXACT_HIERARCHY_WITNESS",
+      "scope": "Exact inverse primary/secondary law scaling, invariant coupling and hierarchy fractions, scaled boundary responses, matching infeasibility causes and certificate replay on unchanged candidate. Separate from packaged methods."
+    }
   },
   "limits": [
     "Reciprocal positive scalar laws in ideal 2D periodic scale-separated homogenization with compatible units, fixed inventory and perfect contact. Not general elasticity, actual manufactured properties or finite specimen performance.",
     "Uncertainty band assumed, not measured. Coupling cap applies only to nominal reciprocal pair and primary tensor.",
     "FPMR-004 historical test counts not rerun; A11 original geometry and matrices remain incomplete.",
     "No native installation, measured model uplift, scientific novelty certification, protected or excluded owner changes.",
-    "Full repository local regression suite unavailable; exact GitHub admission CI pending."
+    "Full repository local regression suite unavailable; exact GitHub admission CI pending.",
+    "Full local repository regression suite not run; actual GitHub CI and exact tree comparisons used. Supplementary scaling cases are local observations, not separate packaged regression methods."
   ],
   "predecessor_receipt": {
     "pr": 94,
@@ -198,5 +206,59 @@
     "main_ci": 46912126677,
     "main_ci_conclusion": "success",
     "successful_steps": 74
-  }
+  },
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 95,
+    "pr_head": "d70122c583e4b664053591ed9cc0dcb7e8d2bb33",
+    "pr_ci": 46916437784,
+    "pr_ci_attempt": 1,
+    "pr_ci_job": 143585598595,
+    "pr_ci_conclusion": "success",
+    "pr_test_merge": "5cab5413ee0f8bbbbaf5fe9de0a8504fba120560",
+    "pr_successful_steps": 75,
+    "merge": "5f5683b828b44f04e729be77e7fae3a9210373f5",
+    "reviewed_repository_tree": "d9526d35165fb8b34d2a19eed19fd4db51224a45",
+    "observed_main_tree": "d9526d35165fb8b34d2a19eed19fd4db51224a45",
+    "main_ci": 46916748968,
+    "main_ci_attempt": 1,
+    "main_ci_job": 143586733321,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "successful_steps": 75,
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06I ecological biological and transport evidence regressions",
+      "W06F1.1 continuum contact and variational certificate regressions",
+      "W06F1.2 electrical multiport and passive power certificate regressions",
+      "W06F1.3 energy and exergy utility-menu certificate regressions",
+      "W06F1.4 material reciprocal hierarchy and boundary certificate regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      28
+    ],
+    "observed_main_test_methods": [
+      28
+    ],
+    "verified_checkout_logs": {
+      "pr": "5cab5413ee0f8bbbbaf5fe9de0a8504fba120560",
+      "main": "5f5683b828b44f04e729be77e7fae3a9210373f5"
+    },
+    "observed_hierarchy_example": {
+      "status": "EXACT_HIERARCHY_WITNESS",
+      "coupling_squared": "49/625"
+    },
+    "scope": "One exact material owner; all 155 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No manufactured material validation, native installation or measured cognitive benefit."
+  },
+  "validation": "28 local methods (13 preserved, 15 new); 64 direct two-level architectures and 256 associated boundary-threshold cases; 100 original generated cases; three byte-identical historical/backup/candidate CLI outputs; 80 supplementary inverse-unit-scaling checks and high-contrast certificate replay. Exact 14-member validated package; exact PR and main CI successful (75/75 steps each), logs bind 28 owner methods and exact coupling witness. Receipt-only CI separate."
 }
