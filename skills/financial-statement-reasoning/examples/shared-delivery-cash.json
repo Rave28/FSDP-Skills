@@ -1,0 +1,82 @@
+{
+  "acceptance": {
+    "as_of": 5,
+    "authority": "NOT_GRANTED",
+    "currency": "CU",
+    "input_sha256": "3f71249601df447b1bea886268c27faa7ee03d5a3935ac6308940369683281d2",
+    "orders": [
+      {
+        "event_ids": [
+          "EA"
+        ],
+        "status": "ADMITTED_DECLARED_ACCEPTANCE",
+        "terms": {
+          "advance": 2,
+          "due": 1,
+          "earliest": 1,
+          "id": "A",
+          "offer_id": "assisted-setup",
+          "opportunity_id": "O1",
+          "price": 10,
+          "revision": "r1"
+        },
+        "terms_sha256": "33d68ce43f4933a70d89c0ed44cc7c4ba93e754b2a98ddda8563b4aab9d14675"
+      },
+      {
+        "event_ids": [
+          "EB"
+        ],
+        "status": "ADMITTED_DECLARED_ACCEPTANCE",
+        "terms": {
+          "advance": 0,
+          "due": 2,
+          "earliest": 1,
+          "id": "B",
+          "offer_id": "assisted-setup",
+          "opportunity_id": "O2",
+          "price": 5,
+          "revision": "r1"
+        },
+        "terms_sha256": "1e8d6ed7cd70a0f6a44c5208da990f528cf1466da69195e76ddabf0de8edbd67"
+      }
+    ],
+    "scope": "synthetic",
+    "status": "DECLARED_ACCEPTANCE_READY"
+  },
+  "acceptance_sha256": "5c886ffce8c4cd085577d7e0c8258b6368523da84f9f9dae8c994ac96484334a",
+  "costs": {
+    "A": 6,
+    "B": 2
+  },
+  "horizon": 2,
+  "opening_free_cash": 4,
+  "worlds": [
+    {
+      "advances": {
+        "A": {
+          "at": 0,
+          "locked": false
+        },
+        "B": {
+          "at": null,
+          "locked": false
+        }
+      },
+      "available": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "id": "base",
+      "lags": {
+        "A": 0,
+        "B": 0
+      }
+    }
+  ]
+}

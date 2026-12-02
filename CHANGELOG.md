@@ -1,5 +1,10 @@
 # Changelog
 
+## W06G2.3 candidate — settlement-order funding extrema (2026-12-02)
+
+- Financial Statement Reasoning v1.4-local; exact 27-file owner tree `7790b8f5cc3f15caaaa1e86a2b8261280b7d2f40`. Preserve richer mounted 23-file source: 22 byte-identical files, extended entrypoint and four new resources. Retain double-entry, delivery/cash, strict acceptance and revision-sensitive settlement allocation. Add exact prefix-ideal dynamic programming for minimum and maximum required free opening cash across complete admissible balanced posting orders, enforcing nonnegative restricted pools, with attaining journal witnesses. 79/79 tests (71 preserved, eight new), 80 independent permutation-oracle cases and 39 matching historical CLI comparisons. Example: fixed profit 40 and closing free cash 60; exact additional opening cash extrema 0 and 40; free topup cannot fix an unfunded restricted release. No native installation, actual banking or accounting compliance, or measured cognitive benefit.
+- Stage on observed process-mining merge. Merge only after preceding exact push CI and this PR CI succeed. Record all three distinct receipts in a final receipt-only slice after individual verification. Preserve prior owners and protected/excluded scope.
+
 ## W06G2.2 candidate — ambiguous FCFS order replay (2026-12-02)
 
 - Process Mining and Operational Discovery v1.1-local; exact 15-file owner tree `17ef2173693a6cc4d83ab3f4e09643ffb77d83eb`. Preserve ten unchanged resources and extend entrypoint with four additions. No indexed historical tree or seed pin in the source register; exact current mounted and backup source maps agree. Reconstruct finite true-arrival/tie candidates consistent with baseline observations and replay an order-changing FCFS intervention in the same worlds. 8/8 new tests, 60 independent permutation-oracle cases and six matching preserved CLI comparisons. Example target gain extrema [-5,0], four compatible worlds, completion gain [-1,0]; shared physical job counts once. No real log completeness or causal improvement claim.

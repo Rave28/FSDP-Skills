@@ -1,0 +1,766 @@
+{
+  "base_main": "49185550ee8dc0700d80aa3676dd6574914ccb5d",
+  "base_tree": "410868dd9e84e204a54a9db3a0a968086e36300a",
+  "decision": "ENHANCE_DISTINCT_OPTIONAL_OPERATION",
+  "functional_delta": "Preserve richer 23-file mounted ledger, delivery/acceptance and joint settlement revision contracts; add exact prefix-set funding extrema across mandatory balanced transaction partial orders with separate nonnegative restricted cash accounts and attaining reconciled journal witnesses.",
+  "limits": [
+    "Exact bounded declared mathematical models only; limits are not proofs of real impossibility.",
+    "No installation, actual service/financial operation, statutory or field validation, or measured cognitive benefit.",
+    "Original historical source corpus is retained offline; no native full repo or account-history completeness inferred."
+  ],
+  "local_evidence": {
+    "added": [
+      "examples/settlement-order.json",
+      "references/liquidity-order.md",
+      "scripts/liquidity_order.py",
+      "tests/test_liquidity_order.py"
+    ],
+    "all": 79,
+    "baseline_existing_tests": 71,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "bb1d9096304aa4237d1b30d6649f718dfae5bd9931568b597cd6014875b9ac52",
+    "green": "PASS",
+    "new_generated_cases": 80,
+    "new_test_methods": 8,
+    "preserved_cli_replay": {
+      "comparisons": 39,
+      "records": [
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "example": "capital-and-debt.json",
+          "exit": 0,
+          "source": "backup",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "example": "profit-liquidity.json",
+          "exit": 0,
+          "source": "backup",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "example": "receipt-first.json",
+          "exit": 0,
+          "source": "backup",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "example": "capital-and-debt.json",
+          "exit": 0,
+          "source": "mount",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "2fa649c5de39c63697369b5a0d7d6ba2ee27619897469f5ead921fdf569c2423",
+          "example": "funding-gap.json",
+          "exit": 0,
+          "source": "mount",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "2fa649c5de39c63697369b5a0d7d6ba2ee27619897469f5ead921fdf569c2423",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "32b068f16189dbaff0c6612744e4d1ebfbcc638a5757a2a24d407f8776dd0df9",
+          "example": "hidden-future-availability.json",
+          "exit": 0,
+          "source": "mount",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "32b068f16189dbaff0c6612744e4d1ebfbcc638a5757a2a24d407f8776dd0df9",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d328c1a6e4b8b1f2a08757f8ada4533911680848222a7236ecd8dc9407483672",
+          "example": "observed-availability.json",
+          "exit": 0,
+          "source": "mount",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d328c1a6e4b8b1f2a08757f8ada4533911680848222a7236ecd8dc9407483672",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "example": "profit-liquidity.json",
+          "exit": 0,
+          "source": "mount",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "example": "receipt-first.json",
+          "exit": 0,
+          "source": "mount",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "0ee4bc561db7dc6a3bd9a95a13d35552bb29c263b5ad8f776317d60a5c9843a0",
+          "example": "settlement-ambiguity.json",
+          "exit": 0,
+          "source": "mount",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "0ee4bc561db7dc6a3bd9a95a13d35552bb29c263b5ad8f776317d60a5c9843a0",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "676590c44c20a6e587439b9561378c6d64c0d47c805b8dce9d35c4fdda753f27",
+          "example": "shared-delivery-cash.json",
+          "exit": 0,
+          "source": "mount",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "676590c44c20a6e587439b9561378c6d64c0d47c805b8dce9d35c4fdda753f27",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "example": "capital-and-debt.json",
+          "exit": 0,
+          "source": "history/5940f32666f58730a99264291ec88a8caa06f85b5c3e0cd0e8e93a536196aeaf",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "2fa649c5de39c63697369b5a0d7d6ba2ee27619897469f5ead921fdf569c2423",
+          "example": "funding-gap.json",
+          "exit": 0,
+          "source": "history/5940f32666f58730a99264291ec88a8caa06f85b5c3e0cd0e8e93a536196aeaf",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "2fa649c5de39c63697369b5a0d7d6ba2ee27619897469f5ead921fdf569c2423",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "32b068f16189dbaff0c6612744e4d1ebfbcc638a5757a2a24d407f8776dd0df9",
+          "example": "hidden-future-availability.json",
+          "exit": 0,
+          "source": "history/5940f32666f58730a99264291ec88a8caa06f85b5c3e0cd0e8e93a536196aeaf",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "32b068f16189dbaff0c6612744e4d1ebfbcc638a5757a2a24d407f8776dd0df9",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d328c1a6e4b8b1f2a08757f8ada4533911680848222a7236ecd8dc9407483672",
+          "example": "observed-availability.json",
+          "exit": 0,
+          "source": "history/5940f32666f58730a99264291ec88a8caa06f85b5c3e0cd0e8e93a536196aeaf",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d328c1a6e4b8b1f2a08757f8ada4533911680848222a7236ecd8dc9407483672",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "example": "profit-liquidity.json",
+          "exit": 0,
+          "source": "history/5940f32666f58730a99264291ec88a8caa06f85b5c3e0cd0e8e93a536196aeaf",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "example": "receipt-first.json",
+          "exit": 0,
+          "source": "history/5940f32666f58730a99264291ec88a8caa06f85b5c3e0cd0e8e93a536196aeaf",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "676590c44c20a6e587439b9561378c6d64c0d47c805b8dce9d35c4fdda753f27",
+          "example": "shared-delivery-cash.json",
+          "exit": 0,
+          "source": "history/5940f32666f58730a99264291ec88a8caa06f85b5c3e0cd0e8e93a536196aeaf",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "676590c44c20a6e587439b9561378c6d64c0d47c805b8dce9d35c4fdda753f27",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "example": "capital-and-debt.json",
+          "exit": 0,
+          "source": "history/6ddf009d501853f20717e59714dbe00756bf53fa60255ab409c8194c509b894a",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "2fa649c5de39c63697369b5a0d7d6ba2ee27619897469f5ead921fdf569c2423",
+          "example": "funding-gap.json",
+          "exit": 0,
+          "source": "history/6ddf009d501853f20717e59714dbe00756bf53fa60255ab409c8194c509b894a",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "2fa649c5de39c63697369b5a0d7d6ba2ee27619897469f5ead921fdf569c2423",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "32b068f16189dbaff0c6612744e4d1ebfbcc638a5757a2a24d407f8776dd0df9",
+          "example": "hidden-future-availability.json",
+          "exit": 0,
+          "source": "history/6ddf009d501853f20717e59714dbe00756bf53fa60255ab409c8194c509b894a",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "32b068f16189dbaff0c6612744e4d1ebfbcc638a5757a2a24d407f8776dd0df9",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d328c1a6e4b8b1f2a08757f8ada4533911680848222a7236ecd8dc9407483672",
+          "example": "observed-availability.json",
+          "exit": 0,
+          "source": "history/6ddf009d501853f20717e59714dbe00756bf53fa60255ab409c8194c509b894a",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d328c1a6e4b8b1f2a08757f8ada4533911680848222a7236ecd8dc9407483672",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "example": "profit-liquidity.json",
+          "exit": 0,
+          "source": "history/6ddf009d501853f20717e59714dbe00756bf53fa60255ab409c8194c509b894a",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "example": "receipt-first.json",
+          "exit": 0,
+          "source": "history/6ddf009d501853f20717e59714dbe00756bf53fa60255ab409c8194c509b894a",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "676590c44c20a6e587439b9561378c6d64c0d47c805b8dce9d35c4fdda753f27",
+          "example": "shared-delivery-cash.json",
+          "exit": 0,
+          "source": "history/6ddf009d501853f20717e59714dbe00756bf53fa60255ab409c8194c509b894a",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "676590c44c20a6e587439b9561378c6d64c0d47c805b8dce9d35c4fdda753f27",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "example": "capital-and-debt.json",
+          "exit": 0,
+          "source": "history/7888dfc8573ddf161d572c664e42860e4531e99ecf5946f2b5c526cb57b6dc7c",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "example": "profit-liquidity.json",
+          "exit": 0,
+          "source": "history/7888dfc8573ddf161d572c664e42860e4531e99ecf5946f2b5c526cb57b6dc7c",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "example": "receipt-first.json",
+          "exit": 0,
+          "source": "history/7888dfc8573ddf161d572c664e42860e4531e99ecf5946f2b5c526cb57b6dc7c",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "example": "capital-and-debt.json",
+          "exit": 0,
+          "source": "history/7e997f722d68b25b7d3f75b2d306be7177b26aae937906e34f4eaaccaa18fec4",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "example": "profit-liquidity.json",
+          "exit": 0,
+          "source": "history/7e997f722d68b25b7d3f75b2d306be7177b26aae937906e34f4eaaccaa18fec4",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "example": "receipt-first.json",
+          "exit": 0,
+          "source": "history/7e997f722d68b25b7d3f75b2d306be7177b26aae937906e34f4eaaccaa18fec4",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "example": "capital-and-debt.json",
+          "exit": 0,
+          "source": "history/8436e3fb702722dd8b2b0e6242a936d52d95dd32121d35ed291e355439c09e99",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d4e72dbd7d22cffdb403be14838c49114c7dc0e02daf58ee223cdbf2cbdd6d6d",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "2fa649c5de39c63697369b5a0d7d6ba2ee27619897469f5ead921fdf569c2423",
+          "example": "funding-gap.json",
+          "exit": 0,
+          "source": "history/8436e3fb702722dd8b2b0e6242a936d52d95dd32121d35ed291e355439c09e99",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "2fa649c5de39c63697369b5a0d7d6ba2ee27619897469f5ead921fdf569c2423",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "32b068f16189dbaff0c6612744e4d1ebfbcc638a5757a2a24d407f8776dd0df9",
+          "example": "hidden-future-availability.json",
+          "exit": 0,
+          "source": "history/8436e3fb702722dd8b2b0e6242a936d52d95dd32121d35ed291e355439c09e99",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "32b068f16189dbaff0c6612744e4d1ebfbcc638a5757a2a24d407f8776dd0df9",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d328c1a6e4b8b1f2a08757f8ada4533911680848222a7236ecd8dc9407483672",
+          "example": "observed-availability.json",
+          "exit": 0,
+          "source": "history/8436e3fb702722dd8b2b0e6242a936d52d95dd32121d35ed291e355439c09e99",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d328c1a6e4b8b1f2a08757f8ada4533911680848222a7236ecd8dc9407483672",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "example": "profit-liquidity.json",
+          "exit": 0,
+          "source": "history/8436e3fb702722dd8b2b0e6242a936d52d95dd32121d35ed291e355439c09e99",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "1e0f9b4e6c9c9820a40578977cb5b72ad8900bd2c19c25337e208a24aaeeb1b4",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "example": "receipt-first.json",
+          "exit": 0,
+          "source": "history/8436e3fb702722dd8b2b0e6242a936d52d95dd32121d35ed291e355439c09e99",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "3d1bc74e2c202aca82abd29403d736b8ba72de0c8d7d83678d93a58df86d1d2b",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "0ee4bc561db7dc6a3bd9a95a13d35552bb29c263b5ad8f776317d60a5c9843a0",
+          "example": "settlement-ambiguity.json",
+          "exit": 0,
+          "source": "history/8436e3fb702722dd8b2b0e6242a936d52d95dd32121d35ed291e355439c09e99",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "0ee4bc561db7dc6a3bd9a95a13d35552bb29c263b5ad8f776317d60a5c9843a0",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "676590c44c20a6e587439b9561378c6d64c0d47c805b8dce9d35c4fdda753f27",
+          "example": "shared-delivery-cash.json",
+          "exit": 0,
+          "source": "history/8436e3fb702722dd8b2b0e6242a936d52d95dd32121d35ed291e355439c09e99",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "676590c44c20a6e587439b9561378c6d64c0d47c805b8dce9d35c4fdda753f27",
+          "status": "MATCH"
+        }
+      ]
+    },
+    "preserved_files": 22,
+    "red": "MODULE_NOT_FOUND_BEFORE_IMPLEMENTATION",
+    "tests_log_sha256": "f3403f5ce74b0b084f82700e3e52ab454530f36f88f3affb837bb0c03520c660"
+  },
+  "name": "financial-statement-reasoning",
+  "operation_dispositions": {
+    "baseline_resources_except_entrypoint": "PRESERVED_BYTE_IDENTICAL",
+    "entrypoint": "ADDITIVE_EXTENSION_WITH_VERSION_LABEL",
+    "historical_operation_replay": "MATCH",
+    "new_operation": "ADDED_DISTINCT_OPTIONAL_OPERATION"
+  },
+  "package_bytes": 47209,
+  "package_sha256": "f446d5a45805e1e3ee5a0c514a3453a13b9fd952969caa7790724c5d9126a89c",
+  "rollback": {
+    "base_main": "49185550ee8dc0700d80aa3676dd6574914ccb5d",
+    "base_tree": "410868dd9e84e204a54a9db3a0a968086e36300a",
+    "method": "Revert only this admission and dependent receipt after review.",
+    "owner_was_absent": true
+  },
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "208c47c7d052ba1f36af458f134d151e8e49b8d59b9256a51bcb9da6f17f301e",
+    "agents/openai.yaml": "eef1d31535f80e40e12bfa807d0975a97e75be8d6780a779bc24516e7fd4fbe1",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/capital-and-debt.json": "550b73a14758cfd68abac58c8cdc272be0e478619c634ea3ebf794bd3e1ab46f",
+    "examples/funding-gap.json": "51f231b51b2b7fd4c96f264245ff37dc1413d4208c651d918d744487eab0c5f4",
+    "examples/hidden-future-availability.json": "0d76d9bab54ea3666232c6c51bd2866647ecbfddf786cd2c1b4ece9257f0f550",
+    "examples/observed-availability.json": "e854be864990fcda9636c4ca8f585c03614973def4afcc3806edd5438d1b3311",
+    "examples/profit-liquidity.json": "2ddb9fec7b2b3b44bc4254b680f5bf19f1945b597af906a3e803b21f9ea1a977",
+    "examples/receipt-first.json": "f95dff371c8b3a6871b14db64b163671a742cc71884825f3c74d7bdbc7ed448c",
+    "examples/settlement-ambiguity.json": "4e42db5e4ca55055b5256be4e22a6b18bbb33da48b004f7cd03f1b05f6b400de",
+    "examples/settlement-order.json": "d18077bc63d85b2daa28cd7c5ca485f931cfa3a50d5488ba779f20232e8e61a0",
+    "examples/shared-delivery-cash.json": "d8074916818eda9991ca522d45d795f2d275aec922b24a1dd46acc0a9505e67f",
+    "references/acceptance-projection-contract.md": "12c2ef1cf1aa5dcc6ecfd286fcf23af168ac801dff5f1fca964f87c79cdb37bc",
+    "references/financial-contract.md": "5f0ba9657c7971f99a2964defcc6f43dab0a055b9d7e36682b085db9a36421f6",
+    "references/joint-settlement.md": "64b9ac225e2521fe1439a7569b1e2e3b2e943d9b299741a1223f8283af7cf157",
+    "references/liquidity-order.md": "198e99e695eeba954813c7a745c926596966507ba5addadea2371c3f522cb095",
+    "references/shared-delivery-cash.md": "aabf4ff0de514fd270add8a6975d69ff1a65160fd428996c86d0305ced1e9d38",
+    "scripts/acceptance_contract.py": "fb2e4be5382430d80300aa083b0a1e246daed24af378184fa3a5fd8eed0f371d",
+    "scripts/delivery_cash.py": "0a0948c8846642ef1613b5c504ee51866af2edc8eeeffe976ceacbfa12219d86",
+    "scripts/liquidity_order.py": "1a91590e36f68d8d64b2e2c4a7761b87272f37c3ad3ee3d198f11d62568f5899",
+    "scripts/settlement_worlds.py": "33aa28b8142da3ee02d75c9761c75c470d7ce82106869e2d2e81771981ea2b13",
+    "scripts/statements.py": "afc0b94c1b3162946c6dccb94e0fbffb54007ed75b3f8bfdc3711550771876d8",
+    "tests/test_acceptance_contract.py": "38c6e2d759db5a0ca9c5500eb1b73d16a17b5ca95410f6ebede0fbd2e157b517",
+    "tests/test_delivery_cash.py": "abbe1bce2477273891420cd2a3543e58ecb7b0a1220f10d3aa7c27c0c957e70e",
+    "tests/test_liquidity_order.py": "f5b1341523b53b7c64ab8e1fb55de606aab06538ed85317a17e41732c25834e4",
+    "tests/test_settlement_worlds.py": "a4a45936776f42b77660d3f99bbbe23ba20847425307a8e11de0739af96665bf",
+    "tests/test_statements.py": "a5a341287a50da356d946b41663024b86dbb7835495e950d08024d385f3f9e97"
+  },
+  "selected_git_blobs": {
+    "SKILL.md": "8024bb1847beb9f3ada9bfdfc90deb10e736dc70",
+    "agents/openai.yaml": "c37c9d1326cabfd1024d465132fb3d161f097773",
+    "assets/icon.svg": "2468028d1ed0fc8009b1fc45e7bb027adaf0d079",
+    "examples/capital-and-debt.json": "6eed68a879f7d6d943118063c973d8dc7c71f4a4",
+    "examples/funding-gap.json": "31600000937a9dbc573ea110168ce545a2cb5424",
+    "examples/hidden-future-availability.json": "fa3d1f60c8f024efe38b99a8b6f38556be1f4c61",
+    "examples/observed-availability.json": "9e0fb52599475efd04741ed51288e255c8e06e0e",
+    "examples/profit-liquidity.json": "54975736ccaac677b3c700c3f2665e3944fe0bf4",
+    "examples/receipt-first.json": "dd68092cf1ee369268e72a392d0c88a997e79a66",
+    "examples/settlement-ambiguity.json": "a5862adbf9a7bc8036129a561ea127ee34cf3f9a",
+    "examples/settlement-order.json": "dbd1acef7b7d089ffc5347e3246fd304d8096442",
+    "examples/shared-delivery-cash.json": "5a0331188f04f41ff5e73bfc63487a653d33e9ab",
+    "references/acceptance-projection-contract.md": "90370a6b9b7d1ecf5bb78f63b3fcfb9d7c2b63b9",
+    "references/financial-contract.md": "9b95da77f585530131b1d144b2a6b5f6bc7d2c14",
+    "references/joint-settlement.md": "a3ac1e803cac80170e5dd95efe0bbb423d186a79",
+    "references/liquidity-order.md": "74058d78d80291289c3ec3c07eb8fc9d03d7844f",
+    "references/shared-delivery-cash.md": "2b338a341d95938ee99c119d97cf418aa953e24d",
+    "scripts/acceptance_contract.py": "76f8dac3bdf3354b3d67a6a915dab5b51e5a9cab",
+    "scripts/delivery_cash.py": "bf1f1833aacda7d3b138a5b994382a40545a97a1",
+    "scripts/liquidity_order.py": "642bae7b4fe91a29db20ed470c32e15e87aa7a5f",
+    "scripts/settlement_worlds.py": "98eeab75e0b29cbab6a39fbddba05dd497a17ca0",
+    "scripts/statements.py": "192aff6172edc7c33c77d593a0b102d12c712c68",
+    "tests/test_acceptance_contract.py": "7355c894f19965204d058a3de4ecbce5733b4f05",
+    "tests/test_delivery_cash.py": "bf7fd832cc9df81f37823501f7878395f080aee6",
+    "tests/test_liquidity_order.py": "a9445d5ee1c28bc1252c8d174326685196929b86",
+    "tests/test_settlement_worlds.py": "8a6e9b0862725397b793f3747da9b08ddcbdfdc5",
+    "tests/test_statements.py": "06af21ceea39ef9086f670b7151d7cf4f2c987a4"
+  },
+  "selected_git_tree": "7790b8f5cc3f15caaaa1e86a2b8261280b7d2f40",
+  "source_binding": {
+    "backup_entry": "fe4f67b459c387810a2793cf17391784ee672e912b522a5d1abfcca3708a33b1",
+    "backup_files": {
+      "SKILL.md": "fe4f67b459c387810a2793cf17391784ee672e912b522a5d1abfcca3708a33b1",
+      "agents/openai.yaml": "eef1d31535f80e40e12bfa807d0975a97e75be8d6780a779bc24516e7fd4fbe1",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/capital-and-debt.json": "550b73a14758cfd68abac58c8cdc272be0e478619c634ea3ebf794bd3e1ab46f",
+      "examples/profit-liquidity.json": "2ddb9fec7b2b3b44bc4254b680f5bf19f1945b597af906a3e803b21f9ea1a977",
+      "examples/receipt-first.json": "f95dff371c8b3a6871b14db64b163671a742cc71884825f3c74d7bdbc7ed448c",
+      "references/financial-contract.md": "5f0ba9657c7971f99a2964defcc6f43dab0a055b9d7e36682b085db9a36421f6",
+      "scripts/statements.py": "afc0b94c1b3162946c6dccb94e0fbffb54007ed75b3f8bfdc3711550771876d8",
+      "tests/test_statements.py": "a5a341287a50da356d946b41663024b86dbb7835495e950d08024d385f3f9e97"
+    },
+    "baseline": "mount",
+    "baseline_files": {
+      "SKILL.md": "a736bc7032af460ae7ecbb29d1d7b7fda5ee657741f6c41d9c0dcb1581df870f",
+      "agents/openai.yaml": "eef1d31535f80e40e12bfa807d0975a97e75be8d6780a779bc24516e7fd4fbe1",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/capital-and-debt.json": "550b73a14758cfd68abac58c8cdc272be0e478619c634ea3ebf794bd3e1ab46f",
+      "examples/funding-gap.json": "51f231b51b2b7fd4c96f264245ff37dc1413d4208c651d918d744487eab0c5f4",
+      "examples/hidden-future-availability.json": "0d76d9bab54ea3666232c6c51bd2866647ecbfddf786cd2c1b4ece9257f0f550",
+      "examples/observed-availability.json": "e854be864990fcda9636c4ca8f585c03614973def4afcc3806edd5438d1b3311",
+      "examples/profit-liquidity.json": "2ddb9fec7b2b3b44bc4254b680f5bf19f1945b597af906a3e803b21f9ea1a977",
+      "examples/receipt-first.json": "f95dff371c8b3a6871b14db64b163671a742cc71884825f3c74d7bdbc7ed448c",
+      "examples/settlement-ambiguity.json": "4e42db5e4ca55055b5256be4e22a6b18bbb33da48b004f7cd03f1b05f6b400de",
+      "examples/shared-delivery-cash.json": "d8074916818eda9991ca522d45d795f2d275aec922b24a1dd46acc0a9505e67f",
+      "references/acceptance-projection-contract.md": "12c2ef1cf1aa5dcc6ecfd286fcf23af168ac801dff5f1fca964f87c79cdb37bc",
+      "references/financial-contract.md": "5f0ba9657c7971f99a2964defcc6f43dab0a055b9d7e36682b085db9a36421f6",
+      "references/joint-settlement.md": "64b9ac225e2521fe1439a7569b1e2e3b2e943d9b299741a1223f8283af7cf157",
+      "references/shared-delivery-cash.md": "aabf4ff0de514fd270add8a6975d69ff1a65160fd428996c86d0305ced1e9d38",
+      "scripts/acceptance_contract.py": "fb2e4be5382430d80300aa083b0a1e246daed24af378184fa3a5fd8eed0f371d",
+      "scripts/delivery_cash.py": "0a0948c8846642ef1613b5c504ee51866af2edc8eeeffe976ceacbfa12219d86",
+      "scripts/settlement_worlds.py": "33aa28b8142da3ee02d75c9761c75c470d7ce82106869e2d2e81771981ea2b13",
+      "scripts/statements.py": "afc0b94c1b3162946c6dccb94e0fbffb54007ed75b3f8bfdc3711550771876d8",
+      "tests/test_acceptance_contract.py": "38c6e2d759db5a0ca9c5500eb1b73d16a17b5ca95410f6ebede0fbd2e157b517",
+      "tests/test_delivery_cash.py": "abbe1bce2477273891420cd2a3543e58ecb7b0a1220f10d3aa7c27c0c957e70e",
+      "tests/test_settlement_worlds.py": "a4a45936776f42b77660d3f99bbbe23ba20847425307a8e11de0739af96665bf",
+      "tests/test_statements.py": "a5a341287a50da356d946b41663024b86dbb7835495e950d08024d385f3f9e97"
+    },
+    "exact_current_mount_compared": true,
+    "handoff": "FSDP-RM1-W06F1-20261202",
+    "handoff_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "historical": [
+      {
+        "different_common_paths": [
+          "SKILL.md"
+        ],
+        "files": {
+          "SKILL.md": "1008c26231756fa5986912a559214e6fc17c251bb2e706e6a313c03d50b2e3af",
+          "agents/openai.yaml": "eef1d31535f80e40e12bfa807d0975a97e75be8d6780a779bc24516e7fd4fbe1",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/capital-and-debt.json": "550b73a14758cfd68abac58c8cdc272be0e478619c634ea3ebf794bd3e1ab46f",
+          "examples/funding-gap.json": "51f231b51b2b7fd4c96f264245ff37dc1413d4208c651d918d744487eab0c5f4",
+          "examples/hidden-future-availability.json": "0d76d9bab54ea3666232c6c51bd2866647ecbfddf786cd2c1b4ece9257f0f550",
+          "examples/observed-availability.json": "e854be864990fcda9636c4ca8f585c03614973def4afcc3806edd5438d1b3311",
+          "examples/profit-liquidity.json": "2ddb9fec7b2b3b44bc4254b680f5bf19f1945b597af906a3e803b21f9ea1a977",
+          "examples/receipt-first.json": "f95dff371c8b3a6871b14db64b163671a742cc71884825f3c74d7bdbc7ed448c",
+          "examples/shared-delivery-cash.json": "d8074916818eda9991ca522d45d795f2d275aec922b24a1dd46acc0a9505e67f",
+          "references/acceptance-projection-contract.md": "12c2ef1cf1aa5dcc6ecfd286fcf23af168ac801dff5f1fca964f87c79cdb37bc",
+          "references/financial-contract.md": "5f0ba9657c7971f99a2964defcc6f43dab0a055b9d7e36682b085db9a36421f6",
+          "references/shared-delivery-cash.md": "aabf4ff0de514fd270add8a6975d69ff1a65160fd428996c86d0305ced1e9d38",
+          "scripts/acceptance_contract.py": "fb2e4be5382430d80300aa083b0a1e246daed24af378184fa3a5fd8eed0f371d",
+          "scripts/delivery_cash.py": "0a0948c8846642ef1613b5c504ee51866af2edc8eeeffe976ceacbfa12219d86",
+          "scripts/statements.py": "afc0b94c1b3162946c6dccb94e0fbffb54007ed75b3f8bfdc3711550771876d8",
+          "tests/test_acceptance_contract.py": "38c6e2d759db5a0ca9c5500eb1b73d16a17b5ca95410f6ebede0fbd2e157b517",
+          "tests/test_delivery_cash.py": "abbe1bce2477273891420cd2a3543e58ecb7b0a1220f10d3aa7c27c0c957e70e",
+          "tests/test_statements.py": "a5a341287a50da356d946b41663024b86dbb7835495e950d08024d385f3f9e97"
+        },
+        "tree": "5940f32666f58730a99264291ec88a8caa06f85b5c3e0cd0e8e93a536196aeaf"
+      },
+      {
+        "different_common_paths": [
+          "SKILL.md",
+          "scripts/delivery_cash.py",
+          "tests/test_delivery_cash.py"
+        ],
+        "files": {
+          "SKILL.md": "c5acec111577e4eefc4d58645df845b95da2ce584de0e6adc468842169c024a5",
+          "agents/openai.yaml": "eef1d31535f80e40e12bfa807d0975a97e75be8d6780a779bc24516e7fd4fbe1",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/capital-and-debt.json": "550b73a14758cfd68abac58c8cdc272be0e478619c634ea3ebf794bd3e1ab46f",
+          "examples/funding-gap.json": "51f231b51b2b7fd4c96f264245ff37dc1413d4208c651d918d744487eab0c5f4",
+          "examples/hidden-future-availability.json": "0d76d9bab54ea3666232c6c51bd2866647ecbfddf786cd2c1b4ece9257f0f550",
+          "examples/observed-availability.json": "e854be864990fcda9636c4ca8f585c03614973def4afcc3806edd5438d1b3311",
+          "examples/profit-liquidity.json": "2ddb9fec7b2b3b44bc4254b680f5bf19f1945b597af906a3e803b21f9ea1a977",
+          "examples/receipt-first.json": "f95dff371c8b3a6871b14db64b163671a742cc71884825f3c74d7bdbc7ed448c",
+          "examples/shared-delivery-cash.json": "d8074916818eda9991ca522d45d795f2d275aec922b24a1dd46acc0a9505e67f",
+          "references/financial-contract.md": "5f0ba9657c7971f99a2964defcc6f43dab0a055b9d7e36682b085db9a36421f6",
+          "references/shared-delivery-cash.md": "aabf4ff0de514fd270add8a6975d69ff1a65160fd428996c86d0305ced1e9d38",
+          "scripts/delivery_cash.py": "fba07383d39baf231cb39e006289e437e84766a22e7583b73f8e7a412acd07ad",
+          "scripts/statements.py": "afc0b94c1b3162946c6dccb94e0fbffb54007ed75b3f8bfdc3711550771876d8",
+          "tests/test_delivery_cash.py": "448ba5370209687cce61f69c1a01e818a19457d70aa53436e35fcb13f7ee6cd0",
+          "tests/test_statements.py": "a5a341287a50da356d946b41663024b86dbb7835495e950d08024d385f3f9e97"
+        },
+        "tree": "6ddf009d501853f20717e59714dbe00756bf53fa60255ab409c8194c509b894a"
+      },
+      {
+        "different_common_paths": [
+          "SKILL.md",
+          "agents/openai.yaml"
+        ],
+        "files": {
+          "SKILL.md": "fe4f67b459c387810a2793cf17391784ee672e912b522a5d1abfcca3708a33b1",
+          "agents/openai.yaml": "b34b0ab31275fcaf435c5ac912f8ec4f0ba9fa27b83b566d55d3d56e7cbf7460",
+          "examples/capital-and-debt.json": "550b73a14758cfd68abac58c8cdc272be0e478619c634ea3ebf794bd3e1ab46f",
+          "examples/profit-liquidity.json": "2ddb9fec7b2b3b44bc4254b680f5bf19f1945b597af906a3e803b21f9ea1a977",
+          "examples/receipt-first.json": "f95dff371c8b3a6871b14db64b163671a742cc71884825f3c74d7bdbc7ed448c",
+          "references/financial-contract.md": "5f0ba9657c7971f99a2964defcc6f43dab0a055b9d7e36682b085db9a36421f6",
+          "scripts/statements.py": "afc0b94c1b3162946c6dccb94e0fbffb54007ed75b3f8bfdc3711550771876d8",
+          "tests/test_statements.py": "a5a341287a50da356d946b41663024b86dbb7835495e950d08024d385f3f9e97"
+        },
+        "tree": "7888dfc8573ddf161d572c664e42860e4531e99ecf5946f2b5c526cb57b6dc7c"
+      },
+      {
+        "different_common_paths": [
+          "SKILL.md"
+        ],
+        "files": {
+          "SKILL.md": "fe4f67b459c387810a2793cf17391784ee672e912b522a5d1abfcca3708a33b1",
+          "agents/openai.yaml": "eef1d31535f80e40e12bfa807d0975a97e75be8d6780a779bc24516e7fd4fbe1",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/capital-and-debt.json": "550b73a14758cfd68abac58c8cdc272be0e478619c634ea3ebf794bd3e1ab46f",
+          "examples/profit-liquidity.json": "2ddb9fec7b2b3b44bc4254b680f5bf19f1945b597af906a3e803b21f9ea1a977",
+          "examples/receipt-first.json": "f95dff371c8b3a6871b14db64b163671a742cc71884825f3c74d7bdbc7ed448c",
+          "references/financial-contract.md": "5f0ba9657c7971f99a2964defcc6f43dab0a055b9d7e36682b085db9a36421f6",
+          "scripts/statements.py": "afc0b94c1b3162946c6dccb94e0fbffb54007ed75b3f8bfdc3711550771876d8",
+          "tests/test_statements.py": "a5a341287a50da356d946b41663024b86dbb7835495e950d08024d385f3f9e97"
+        },
+        "tree": "7e997f722d68b25b7d3f75b2d306be7177b26aae937906e34f4eaaccaa18fec4"
+      },
+      {
+        "different_common_paths": [],
+        "files": {
+          "SKILL.md": "a736bc7032af460ae7ecbb29d1d7b7fda5ee657741f6c41d9c0dcb1581df870f",
+          "agents/openai.yaml": "eef1d31535f80e40e12bfa807d0975a97e75be8d6780a779bc24516e7fd4fbe1",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/capital-and-debt.json": "550b73a14758cfd68abac58c8cdc272be0e478619c634ea3ebf794bd3e1ab46f",
+          "examples/funding-gap.json": "51f231b51b2b7fd4c96f264245ff37dc1413d4208c651d918d744487eab0c5f4",
+          "examples/hidden-future-availability.json": "0d76d9bab54ea3666232c6c51bd2866647ecbfddf786cd2c1b4ece9257f0f550",
+          "examples/observed-availability.json": "e854be864990fcda9636c4ca8f585c03614973def4afcc3806edd5438d1b3311",
+          "examples/profit-liquidity.json": "2ddb9fec7b2b3b44bc4254b680f5bf19f1945b597af906a3e803b21f9ea1a977",
+          "examples/receipt-first.json": "f95dff371c8b3a6871b14db64b163671a742cc71884825f3c74d7bdbc7ed448c",
+          "examples/settlement-ambiguity.json": "4e42db5e4ca55055b5256be4e22a6b18bbb33da48b004f7cd03f1b05f6b400de",
+          "examples/shared-delivery-cash.json": "d8074916818eda9991ca522d45d795f2d275aec922b24a1dd46acc0a9505e67f",
+          "references/acceptance-projection-contract.md": "12c2ef1cf1aa5dcc6ecfd286fcf23af168ac801dff5f1fca964f87c79cdb37bc",
+          "references/financial-contract.md": "5f0ba9657c7971f99a2964defcc6f43dab0a055b9d7e36682b085db9a36421f6",
+          "references/joint-settlement.md": "64b9ac225e2521fe1439a7569b1e2e3b2e943d9b299741a1223f8283af7cf157",
+          "references/shared-delivery-cash.md": "aabf4ff0de514fd270add8a6975d69ff1a65160fd428996c86d0305ced1e9d38",
+          "scripts/acceptance_contract.py": "fb2e4be5382430d80300aa083b0a1e246daed24af378184fa3a5fd8eed0f371d",
+          "scripts/delivery_cash.py": "0a0948c8846642ef1613b5c504ee51866af2edc8eeeffe976ceacbfa12219d86",
+          "scripts/settlement_worlds.py": "33aa28b8142da3ee02d75c9761c75c470d7ce82106869e2d2e81771981ea2b13",
+          "scripts/statements.py": "afc0b94c1b3162946c6dccb94e0fbffb54007ed75b3f8bfdc3711550771876d8",
+          "tests/test_acceptance_contract.py": "38c6e2d759db5a0ca9c5500eb1b73d16a17b5ca95410f6ebede0fbd2e157b517",
+          "tests/test_delivery_cash.py": "abbe1bce2477273891420cd2a3543e58ecb7b0a1220f10d3aa7c27c0c957e70e",
+          "tests/test_settlement_worlds.py": "a4a45936776f42b77660d3f99bbbe23ba20847425307a8e11de0739af96665bf",
+          "tests/test_statements.py": "a5a341287a50da356d946b41663024b86dbb7835495e950d08024d385f3f9e97"
+        },
+        "tree": "8436e3fb702722dd8b2b0e6242a936d52d95dd32121d35ed291e355439c09e99"
+      }
+    ],
+    "mount_backup_delta": {
+      "added": [
+        "examples/funding-gap.json",
+        "examples/hidden-future-availability.json",
+        "examples/observed-availability.json",
+        "examples/settlement-ambiguity.json",
+        "examples/shared-delivery-cash.json",
+        "references/acceptance-projection-contract.md",
+        "references/joint-settlement.md",
+        "references/shared-delivery-cash.md",
+        "scripts/acceptance_contract.py",
+        "scripts/delivery_cash.py",
+        "scripts/settlement_worlds.py",
+        "tests/test_acceptance_contract.py",
+        "tests/test_delivery_cash.py",
+        "tests/test_settlement_worlds.py"
+      ],
+      "changed": [
+        "SKILL.md"
+      ],
+      "removed": []
+    },
+    "mount_files": {
+      "SKILL.md": "a736bc7032af460ae7ecbb29d1d7b7fda5ee657741f6c41d9c0dcb1581df870f",
+      "agents/openai.yaml": "eef1d31535f80e40e12bfa807d0975a97e75be8d6780a779bc24516e7fd4fbe1",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/capital-and-debt.json": "550b73a14758cfd68abac58c8cdc272be0e478619c634ea3ebf794bd3e1ab46f",
+      "examples/funding-gap.json": "51f231b51b2b7fd4c96f264245ff37dc1413d4208c651d918d744487eab0c5f4",
+      "examples/hidden-future-availability.json": "0d76d9bab54ea3666232c6c51bd2866647ecbfddf786cd2c1b4ece9257f0f550",
+      "examples/observed-availability.json": "e854be864990fcda9636c4ca8f585c03614973def4afcc3806edd5438d1b3311",
+      "examples/profit-liquidity.json": "2ddb9fec7b2b3b44bc4254b680f5bf19f1945b597af906a3e803b21f9ea1a977",
+      "examples/receipt-first.json": "f95dff371c8b3a6871b14db64b163671a742cc71884825f3c74d7bdbc7ed448c",
+      "examples/settlement-ambiguity.json": "4e42db5e4ca55055b5256be4e22a6b18bbb33da48b004f7cd03f1b05f6b400de",
+      "examples/shared-delivery-cash.json": "d8074916818eda9991ca522d45d795f2d275aec922b24a1dd46acc0a9505e67f",
+      "references/acceptance-projection-contract.md": "12c2ef1cf1aa5dcc6ecfd286fcf23af168ac801dff5f1fca964f87c79cdb37bc",
+      "references/financial-contract.md": "5f0ba9657c7971f99a2964defcc6f43dab0a055b9d7e36682b085db9a36421f6",
+      "references/joint-settlement.md": "64b9ac225e2521fe1439a7569b1e2e3b2e943d9b299741a1223f8283af7cf157",
+      "references/shared-delivery-cash.md": "aabf4ff0de514fd270add8a6975d69ff1a65160fd428996c86d0305ced1e9d38",
+      "scripts/acceptance_contract.py": "fb2e4be5382430d80300aa083b0a1e246daed24af378184fa3a5fd8eed0f371d",
+      "scripts/delivery_cash.py": "0a0948c8846642ef1613b5c504ee51866af2edc8eeeffe976ceacbfa12219d86",
+      "scripts/settlement_worlds.py": "33aa28b8142da3ee02d75c9761c75c470d7ce82106869e2d2e81771981ea2b13",
+      "scripts/statements.py": "afc0b94c1b3162946c6dccb94e0fbffb54007ed75b3f8bfdc3711550771876d8",
+      "tests/test_acceptance_contract.py": "38c6e2d759db5a0ca9c5500eb1b73d16a17b5ca95410f6ebede0fbd2e157b517",
+      "tests/test_delivery_cash.py": "abbe1bce2477273891420cd2a3543e58ecb7b0a1220f10d3aa7c27c0c957e70e",
+      "tests/test_settlement_worlds.py": "a4a45936776f42b77660d3f99bbbe23ba20847425307a8e11de0739af96665bf",
+      "tests/test_statements.py": "a5a341287a50da356d946b41663024b86dbb7835495e950d08024d385f3f9e97"
+    },
+    "no_historical_tree_index": false,
+    "original_packages": [
+      {
+        "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/originals/FSDP_BALANCED_LIBRARY_WAVE_033.zip!/packages/financial-statement-reasoning/skill.zip",
+        "sha256": "0182b93345c0ad8a340d2a6e85da8ada7b4ad76389853f11824bf4660d23c4db"
+      },
+      {
+        "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/originals/FSDP_BALANCED_LIBRARY_WAVE_033.zip!/rollback/financial-statement-reasoning-mounted.zip",
+        "sha256": "59fe72d1e1e8f56655dfec83a0a5d1d741c9faca56d3e70a458ed573a57012c4"
+      },
+      {
+        "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/originals/FSDP_BALANCED_LIBRARY_WAVE_034(1).zip!/packages/financial-statement-reasoning/skill.zip",
+        "sha256": "5523739b193abd1585909a58b6401a8ee9d9c3d7bd9c23c89a341ac014f24234"
+      },
+      {
+        "locator": "FSDP_BALANCED_LIBRARY_APPLICATION_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_039_20261130.zip!/continuity/FSDP_BALANCED_LIBRARY_WAVE_038H_20261130.zip!/continuity/parent/FSDP_BALANCED_LIBRARY_BRANCH_HANDOFF_W038G_20261130.zip!/L1/resource_snapshots/financial-statement-reasoning.zip",
+        "sha256": "3b189d9b070a0ab9a96362e4f60d4da12a4855fac417d6ef3e2a6f05abeb87f1"
+      },
+      {
+        "locator": "FSDP_BALANCED_LIBRARY_R3_COMPLETE_LOCAL_20261130.zip!/originals/FSDP_BALANCED_LIBRARY_R3_EXACT_BASE_RECONCILIATION_20261130.zip!/packages/financial-statement-reasoning/skill.zip",
+        "sha256": "2ae27f311f5c05ac96432b8c7f751200b43cb07ee9c585273cce3f88a9a6e1ef"
+      },
+      {
+        "locator": "FSDP_BALANCED_LIBRARY_R3_COMPLETE_LOCAL_20261130.zip!/originals/FSDP_BALANCED_LIBRARY_WAVE_037A.zip!/packages/financial-statement-reasoning/skill.zip",
+        "sha256": "3238f24c11051ec097494cac3b91a8120350030c6b749b38c31f70ae902f6716"
+      },
+      {
+        "locator": "FSDP_BALANCED_LIBRARY_R3_COMPLETE_LOCAL_20261130.zip!/originals/FSDP_BALANCED_LIBRARY_WAVE_037A.zip!/rollback/financial-statement-reasoning.zip",
+        "sha256": "a34db6b086723471978d9bc27ae7438ec6de226f0b70c693489282df1852cb60"
+      },
+      {
+        "locator": "FSDP_BALANCED_LIBRARY_R3_COMPLETE_LOCAL_20261130.zip!/originals/FSDP_BALANCED_LIBRARY_WAVE_038C.zip!/packages/financial-statement-reasoning/skill.zip",
+        "sha256": "c2fd1e9fbaf505f69a55f35180e422ef17fcc8674a959414dda6ed16d12f22d8"
+      },
+      {
+        "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/financial-statement-reasoning/skill.zip",
+        "sha256": "cb32471fcba11717f40904b2ef8ace25e384ca1695be274edac9906f79e5c8c6"
+      },
+      {
+        "locator": "New folder (3).zip!/skill (289).zip",
+        "sha256": "0b36537ee92206b5a5f35c004dc4729e878121b6cda780689f5393edf94dd6c8"
+      }
+    ],
+    "seed_entry_pin": "a736bc7032af460ae7ecbb29d1d7b7fda5ee657741f6c41d9c0dcb1581df870f",
+    "whole_backup_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+  },
+  "stage": "W06G2.3",
+  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "validation": {
+    "dependencies": "Python standard library only",
+    "local_owner_suite": "PASS",
+    "package_validator": "PASS",
+    "repository_wide": "PENDING_PR_CI",
+    "zip_integrity": "PASS",
+    "remote_owner_tree": "MATCH_27_BLOBS",
+    "required_ci_step": "W06G2.3 settlement-order liquidity and preserved financial regressions"
+  },
+  "version": "1.4-local"
+}

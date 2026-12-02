@@ -1,0 +1,60 @@
+{
+  "accounts": {
+    "cash": {
+      "kind": "asset",
+      "cash": true
+    },
+    "restricted": {
+      "kind": "asset",
+      "cash": true
+    },
+    "receivable": {
+      "kind": "asset"
+    },
+    "capital": {
+      "kind": "equity"
+    },
+    "sales": {
+      "kind": "revenue"
+    },
+    "wages": {
+      "kind": "expense"
+    }
+  },
+  "opening": {
+    "cash": 20,
+    "capital": -20
+  },
+  "free_cash_account": "cash",
+  "events": [
+    {
+      "id": "sale",
+      "postings": {
+        "receivable": 100,
+        "sales": -100
+      }
+    },
+    {
+      "id": "payment",
+      "postings": {
+        "wages": 60,
+        "cash": -60
+      },
+      "cash_class": "operating"
+    },
+    {
+      "id": "collection",
+      "postings": {
+        "cash": 100,
+        "receivable": -100
+      },
+      "cash_class": "operating"
+    }
+  ],
+  "precedence": [
+    [
+      "sale",
+      "collection"
+    ]
+  ]
+}
