@@ -1,0 +1,1 @@
+{"mode":"parse","tokens":["I","saw","the","man","with","the","telescope"],"start":"S","binary":[["S","NP","VP"],["VP","V","NP"],["VP","VP","PP"],["NP","D","N"],["NP","NP","PP"],["PP","P","NP"]],"lexical":[["NP","I"],["V","saw"],["D","the"],["N","man"],["P","with"],["N","telescope"]]}

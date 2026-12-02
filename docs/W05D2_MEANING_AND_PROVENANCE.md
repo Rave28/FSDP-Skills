@@ -1,0 +1,13 @@
+# W05D2 — meaning, context and record identity
+
+## Fresh fictional contrast (not historical evidence)
+The following documents are invented teaching fixtures. A charter says, "Free keepers shall lodge one register annually." A tariff says, "Free passage for the messenger at Gate B." A later inventory says, "Every keeper deposited a register." No glossary, implementation record, or evidence of completeness is supplied.
+
+The charter's qualifier may identify a status or tenure class; it does not say that the annual deposit is optional. The tariff's local exemption concerns passage, plausibly a fee, not an unrestricted status or freedom from all duties. A later inventory's wording does not establish the charter's actual operation, identical categories of keepers, or the earlier author's intent. An admitted charter definition or contemporary keeper classifications could discriminate between the status and tenure readings; dated gate charges and coverage-qualified deposit records could test separate implementation claims. Preserve the original wording and ambiguity when those sources are missing. This is a desk interpretation, not automatic historical validation or audience evaluation.
+
+## Executed finite composition
+The existing linguistic scope and collection preview helpers jointly distinguish forall audience exists record from exists record forall audience. In two declared synthetic previews, one audience sees the object and another its digital representation. Equal titles make the second statement spuriously true if identities are collapsed. On exact IDs the truths are [true, false]; the deliberately wrong title key yields [true, true]. These are relations of declared preview membership, not grants.
+
+Changing a reported date's role from manufacture to accession makes it a different proposition rather than a competing manufacturing attribution. A conflicting restricted assertion leaves the display projection unchanged under the tested declared scopes; making its metadata eligible changes the display revision and produces an unresolved dispute. Revoking photo preview scope removes that representation without altering the original object's admitted fields. No legal rights, authentication, comprehensive privacy, historical truth or actual reader response is established.
+
+The literary paired-history regression separately preserves reader disclosure versus character knowledge and does not infer motive. The three original historical interpretation reference cases are preserved exactly; no historical sources were newly retrieved for this synthetic comparison. See tests/w05d2 and the four owner receipts. No owner content needed alteration.

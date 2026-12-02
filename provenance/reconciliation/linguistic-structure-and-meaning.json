@@ -1,0 +1,73 @@
+{
+  "name": "linguistic-structure-and-meaning",
+  "stage": "W05D2.2",
+  "version": "1.0",
+  "decision": "KEEP_EXACT_MOUNT",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "105b5328e0cb7dc04f749b141c4146530b0c1517",
+  "base_tree": "a5eeebb12c5149eb1026ec8a403e00af0c859e87",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/linguistic-structure-and-meaning/SKILL.md",
+    "backup_entry_sha256": "894b746f09191be6a25db58a7bc5f923760dd094da015b1c7d14e55add688c95",
+    "backup_complete_owner_map_matches": false,
+    "backup_differences": {
+      "assets/icon.svg": {
+        "backup": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "mount": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6"
+      }
+    },
+    "seed_entry_sha256": "894b746f09191be6a25db58a7bc5f923760dd094da015b1c7d14e55add688c95",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "e0db103ec36776cadd7c4fc81f9e91e235725d0821ae54e4c6c23c15c2156281",
+    "reader_body_matches_mount": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 8,
+    "exact_original_package_sha256": "3f8c51548647dee884a33fa14c3c0672e13794141b1fccf3353b2222a097be97",
+    "historical_locator": "New folder (3).zip!/skill (286).zip!/linguistic-structure-and-meaning/",
+    "historical_tree_sha256": "2e00bb074b2824abb841fbb975f32866c938849f5a5575047e016c6b10b84003",
+    "historical_changed": [
+      "agents/openai.yaml"
+    ],
+    "historical_extra": [
+      "assets/icon.svg"
+    ],
+    "historical_missing": [],
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "894b746f09191be6a25db58a7bc5f923760dd094da015b1c7d14e55add688c95",
+    "tests/test_language.py": "9f9c6ec9ff9fa850c4bb7106d687be098fd6dda43455fe10c84d02706031ebd1",
+    "agents/openai.yaml": "7b2cb860ec74fe63b1591b136a03e48f969187e81801f46a69f82481cbfd8e88",
+    "references/language-contract.md": "2e155079dd4aad7543e61dfd7136f55f46708e72ee91a5d3e3b46e8a27ac3f1a",
+    "examples/scope-search.json": "220d57edf07fec3ad88e294e0579d23e8230ee88362661842ae29de07bc595e9",
+    "examples/scope.json": "9f92e06958f59b3aff5d923ac535c20bb56184cafcf8886c2219b0853222b907",
+    "examples/attachment.json": "1c0842c1e095f7e97e09b9497ae87dd353fa158e2c6232d00afcc0f1f465220a",
+    "scripts/language.py": "e64bbd114b5b1197c658af47e19d1779ba6054f42fe9c0a9ef82a35acbf3cb4b",
+    "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6"
+  },
+  "selected_git_tree": "b2581be393e792acfe94639df07fe7abaa1bcd8c",
+  "package_sha256": "32f2b65d680ed077d6e8ec8875efe4f0b6a82382906ec5c5580470388645f96c",
+  "changed_paths_relative_to_mount": [],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 9,
+  "functional_delta": "KEEP exact mounted v1.0: retain CFG parse witnesses and finite quantifier-scope countermodels, including grammar/domain limitations. No functional change. Shared declared preview-membership contrast shows how wrong title identity collapses distinct witnesses.",
+  "local_test_methods": 13,
+  "original_cli_examples": 3,
+  "shared_suite_ref": "tests/w05d2/test_meaning_and_provenance.py",
+  "shared_suite_sha256": "71cb606221ea3325c5f6a38e04522beb9c9bf0a24fc927fe18425de3c3fc2cd8",
+  "shared_methods_total_across_slice": 4,
+  "desk_interpretation_ref": "docs/W05D2_MEANING_AND_PROVENANCE.md",
+  "validation": "Exact source/resource closure, quick_validate, ZIP CRC and member hashes verified; original applicable tests and CLI examples passed locally; four shared methods passed locally (counted once); exact remote selected owner tree matches local. Historical owner has no executable original tests; desk contrast only.",
+  "limits": [
+    "No owner content changed; mounted icons retained where backup icons differ.",
+    "Finite declared examples and desk interpretation only, no actual speaker/author intention, historical truth, actual visitor reception, access grant, rights/authentication or model performance.",
+    "Full repository CI must be observed; no native install, protected replay, excluded-owner work or publication."
+  ],
+  "rollback": "Scoped PR revert; preserve prior source evidence and independent literary admission."
+}

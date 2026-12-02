@@ -1,0 +1,70 @@
+{
+  "name": "historical-contextual-interpretation",
+  "stage": "W05D2.3",
+  "version": "1.0",
+  "decision": "KEEP_EXACT_MOUNT",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "105b5328e0cb7dc04f749b141c4146530b0c1517",
+  "base_tree": "a5eeebb12c5149eb1026ec8a403e00af0c859e87",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/historical-contextual-interpretation/SKILL.md",
+    "backup_entry_sha256": "09eb6f4a11bd47805879dcfee588d55dd1b25e3ad9ee98afb291788d288951cf",
+    "backup_complete_owner_map_matches": false,
+    "backup_differences": {
+      "assets/icon.svg": {
+        "backup": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "mount": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+      }
+    },
+    "seed_entry_sha256": "09eb6f4a11bd47805879dcfee588d55dd1b25e3ad9ee98afb291788d288951cf",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "725a007ec1655ab3fda4e216f70689431820d41c84102148c28703b54bd3c077",
+    "reader_body_matches_mount": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 5,
+    "exact_original_package_sha256": "725d047345fef1eae3fc739dcdf527cbf5fde20cc6b65dbb8e7dca74213fb7eb",
+    "historical_locator": "New folder (3).zip!/skill (323).zip!/historical-contextual-interpretation/",
+    "historical_tree_sha256": "fd3d48cb777489da23a7b87610fc0a012726cd06c69e3b870b071431df5f2ee6",
+    "historical_changed": [
+      "agents/openai.yaml"
+    ],
+    "historical_extra": [
+      "assets/icon.svg"
+    ],
+    "historical_missing": [],
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "09eb6f4a11bd47805879dcfee588d55dd1b25e3ad9ee98afb291788d288951cf",
+    "agents/openai.yaml": "db9f7dc3d15533a1522001ec626e99dd026ebe584e7c05a96d3983e50b329845",
+    "references/worked-interpretations.md": "de10a3f6ca9e1f14823dacac9ec4f003cb08805bd57716b3fa042f81b0f71c88",
+    "references/interpretation-patterns.md": "bdc70a517a3f9fa33fa220561e88bda9845de1c59d3ef217317b240873d2cbbd",
+    "examples/README.md": "59988640051283398dd7a255c7f8fe2f2d67f5929571bc487d20cdc80ccd4cf2",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+  },
+  "selected_git_tree": "70b5872de6192f49031cc432c8543059cc75dc68",
+  "package_sha256": "1e3bd74fc4f935dd41c33a0ebac03ff4e9eecaeb8ebc468180e2c7a1a44bf477",
+  "changed_paths_relative_to_mount": [],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 6,
+  "functional_delta": "KEEP exact mounted v1.0: preserve source-context, intertextual, competing reading and absence/coverage boundaries and three original reference cases. Fresh fictional desk interpretation separates status, tariff exemption, subsequent inventory and implementation evidence. No automated interpretation score or new historical retrieval.",
+  "local_test_methods": 0,
+  "original_cli_examples": 0,
+  "shared_suite_ref": "tests/w05d2/test_meaning_and_provenance.py",
+  "shared_suite_sha256": "71cb606221ea3325c5f6a38e04522beb9c9bf0a24fc927fe18425de3c3fc2cd8",
+  "shared_methods_total_across_slice": 4,
+  "desk_interpretation_ref": "docs/W05D2_MEANING_AND_PROVENANCE.md",
+  "validation": "Exact source/resource closure, quick_validate, ZIP CRC and member hashes verified; original applicable tests and CLI examples passed locally; four shared methods passed locally (counted once); exact remote selected owner tree matches local. Historical owner has no executable original tests; desk contrast only.",
+  "limits": [
+    "No owner content changed; mounted icons retained where backup icons differ.",
+    "Finite declared examples and desk interpretation only, no actual speaker/author intention, historical truth, actual visitor reception, access grant, rights/authentication or model performance.",
+    "Full repository CI must be observed; no native install, protected replay, excluded-owner work or publication."
+  ],
+  "rollback": "Scoped PR revert; preserve prior source evidence and independent literary admission."
+}

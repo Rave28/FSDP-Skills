@@ -1,0 +1,1 @@
+{"mode":"scope","domain_x":["task1","task2"],"domain_y":["reviewer1","reviewer2"],"patterns":[[["forall","x"],["exists","y"]],[["exists","y"],["forall","x"]]],"relation":[["task1","reviewer1"],["task2","reviewer2"]]}

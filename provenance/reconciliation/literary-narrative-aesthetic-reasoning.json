@@ -3,7 +3,7 @@
   "stage": "W05D2.1",
   "version": "1.0",
   "decision": "KEEP_EXACT",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "2a56c8783e401b27fa74827f17036ebdf8354ade",
   "base_tree": "9ceaa507fcbcb1c53d7b2d3b4367ba9a45224c74",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -64,5 +64,27 @@
     "No Skill enhancement needed; repository admission and additional regression only. No native installation, protected replay, excluded-owner work, publication, or model-benefit claim.",
     "Local GitHub DNS unavailable; complete repository-wide checks pending actual GitHub CI."
   ],
-  "rollback": "Scoped PR revert of admission and later receipt; retain historical evidence."
+  "rollback": "Scoped PR revert of admission and later receipt; retain historical evidence.",
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 68,
+    "pr_head": "c8ebe1e5501514701099f7ace7e99a4208d292aa",
+    "pr_ci": 46789922617,
+    "pr_ci_conclusion": "success",
+    "merge": "105b5328e0cb7dc04f749b141c4146530b0c1517",
+    "reviewed_repository_tree": "a5eeebb12c5149eb1026ec8a403e00af0c859e87",
+    "observed_main_tree": "a5eeebb12c5149eb1026ec8a403e00af0c859e87",
+    "main_ci": 46791111887,
+    "main_ci_conclusion": "success",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W05D2.1 literary disclosure and continuity regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ]
+  }
 }

@@ -1,0 +1,1 @@
+{"mode":"scope","domain_x":["a","b"],"domain_y":["c","d"],"patterns":[[["forall","x"],["exists","y"]],[["exists","y"],["forall","x"]]],"search":true}

@@ -217,3 +217,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/literary-narrative-aesthetic-reasoning/tests -v
           python3 -B -m unittest discover -s tests/w05d2 -v
+      - name: W05D2.2-4 linguistic and collection owner regressions
+        run: |
+          python3 -B -m unittest discover -s skills/linguistic-structure-and-meaning/tests -v
+          python3 -B -m unittest discover -s skills/scientific-cultural-collection-stewardship/tests -v

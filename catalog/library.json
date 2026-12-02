@@ -1487,6 +1487,22 @@
     },
     {
       "files": {
+        "SKILL.md": "09eb6f4a11bd47805879dcfee588d55dd1b25e3ad9ee98afb291788d288951cf",
+        "agents/openai.yaml": "db9f7dc3d15533a1522001ec626e99dd026ebe584e7c05a96d3983e50b329845",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/README.md": "59988640051283398dd7a255c7f8fe2f2d67f5929571bc487d20cdc80ccd4cf2",
+        "references/interpretation-patterns.md": "bdc70a517a3f9fa33fa220561e88bda9845de1c59d3ef217317b240873d2cbbd",
+        "references/worked-interpretations.md": "de10a3f6ca9e1f14823dacac9ec4f003cb08805bd57716b3fa042f81b0f71c88"
+      },
+      "last_change_note": "KEEP exact mounted v1.0: preserve source-context, intertextual, competing reading and absence/coverage boundaries and three original reference cases. Fresh fictional desk interpretation separates status, tariff exemption, subsequent inventory and implementation evidence. No automated interpretation score or new historical retrieval.",
+      "name": "historical-contextual-interpretation",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/historical-contextual-interpretation.json",
+      "status": "ADMITTED",
+      "version": "1.0"
+    },
+    {
+      "files": {
         "SKILL.md": "1b7bc8b22c3a745095dd30fa8e5a93b54d4347c9374f97544d5fc9b1c2856f57",
         "agents/openai.yaml": "a245dbae47d7337c3a5211d95ac8449c45a8b4452713e4a36624d044c8853c37",
         "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
@@ -1663,6 +1679,25 @@
       "source": "provenance/reconciliation/interactive-narrative-game-design.json",
       "status": "ADMITTED",
       "version": "1.2-local"
+    },
+    {
+      "files": {
+        "SKILL.md": "894b746f09191be6a25db58a7bc5f923760dd094da015b1c7d14e55add688c95",
+        "agents/openai.yaml": "7b2cb860ec74fe63b1591b136a03e48f969187e81801f46a69f82481cbfd8e88",
+        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "examples/attachment.json": "1c0842c1e095f7e97e09b9497ae87dd353fa158e2c6232d00afcc0f1f465220a",
+        "examples/scope-search.json": "220d57edf07fec3ad88e294e0579d23e8230ee88362661842ae29de07bc595e9",
+        "examples/scope.json": "9f92e06958f59b3aff5d923ac535c20bb56184cafcf8886c2219b0853222b907",
+        "references/language-contract.md": "2e155079dd4aad7543e61dfd7136f55f46708e72ee91a5d3e3b46e8a27ac3f1a",
+        "scripts/language.py": "e64bbd114b5b1197c658af47e19d1779ba6054f42fe9c0a9ef82a35acbf3cb4b",
+        "tests/test_language.py": "9f9c6ec9ff9fa850c4bb7106d687be098fd6dda43455fe10c84d02706031ebd1"
+      },
+      "last_change_note": "KEEP exact mounted v1.0: retain CFG parse witnesses and finite quantifier-scope countermodels, including grammar/domain limitations. No functional change. Shared declared preview-membership contrast shows how wrong title identity collapses distinct witnesses.",
+      "name": "linguistic-structure-and-meaning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/linguistic-structure-and-meaning.json",
+      "status": "ADMITTED",
+      "version": "1.0"
     },
     {
       "files": {
@@ -2322,6 +2357,27 @@
       "source": "provenance/reconciliation/reversible-change-checkpoint.json",
       "status": "ADMITTED",
       "version": "unversioned"
+    },
+    {
+      "files": {
+        "SKILL.md": "e04b8fff51170c26035943275e509a4811b6e44f69842e233ec1948ccccb3fec",
+        "agents/openai.yaml": "8559ac9fce73e4de350b6eef1b87e1da52b61d44ae6c7fbe852dccbc79f4fb4a",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/rain-gauge-catalog.json": "6f990dd20a4dbbda2feebe8c25d445c5af415aafeec99fd4ed7f575e01ffea16",
+        "references/collection-contract.md": "45f5ded7ee3ef8bf1d6a957327a2c65daf4f6aee83c8bbb96d27e40d5d062b3a",
+        "references/display-handoff.md": "8a3c069859de30a6618ddf57ee36cb8085c2c73c2f86bac7540884b05d25960b",
+        "scripts/collection.py": "693f12765032c8c3538aba724b3ca3a2605267a04006009171956a52484d45f4",
+        "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+        "scripts/preview_export.py": "c8af35b4b1ea9697f05314d2fa8fe7598902ed5660f4c2530bde8c7fc1c10c39",
+        "tests/test_collection.py": "f91719cde5cb5ae47506884bc6046550a4e3fb12d7337f0c9b35ac56e7fa8bf7",
+        "tests/test_preview_export.py": "8a7eefd875f3f23105aab690a898b16f12aad2e5ba92eeffa2f54a2a9081e9ea"
+      },
+      "last_change_note": "KEEP exact mounted v1.1: preserve separate display-only projection, explicit inherited scope, original/representation/model identities and restricted-source isolation. Fresh composition demonstrates typed date roles, visible conflict and revocation; no claims of legal rights or privacy certification.",
+      "name": "scientific-cultural-collection-stewardship",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/scientific-cultural-collection-stewardship.json",
+      "status": "ADMITTED",
+      "version": "1.1"
     },
     {
       "files": {
