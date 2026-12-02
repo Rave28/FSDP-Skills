@@ -1,5 +1,16 @@
 # Changelog
 
+## W06G1 — cumulative admission receipts and closure candidate (2026-12-02)
+
+All four W06G1 owners have exact individual PR/main CI receipts (attempt 1), matching reviewed/tested/merged repository trees and exact owner blobs. 66/66 local methods, 264 generated new reference cases, 44 historical CLI comparisons. Four additive owner trees; all 162 pre-stage skill trees and catalog records unchanged. Scope register, schedule, protected and excluded boundaries preserved. 165 reconciled, 26 ordinary pending, 16 special, 48 excluded; W06G1 4/4 and 36/48 effective batches closed on this receipt candidate. Repository structure: 166 catalog entries and 2366 files. No native installation, empirical validation or measured cognitive benefit.
+
+- `collective-constraint-feasibility` — owner tree `84426396fbc6b083ed359865143df458e3e7ab61`; PR #108 CI 46985484565; merge `f1abec7cc3d2ea9b5f70f28dfda2816419a9431c`; push CI 46985776012; 82/82 steps on each run; 10/10 owner methods.
+- `optimal-transport-and-matching` — owner tree `514effde56bdc806f3a26f6bd6327571165d1aa9`; PR #109 CI 46985874682; merge `c53876cd5ec37fb877d20a538a5f4c72099ffad2`; push CI 46986131213; 83/83 steps on each run; 19/19 owner methods.
+- `network-resilience-and-design` — owner tree `e351939750083cce8d9856a89a1cdd86291982f6`; PR #110 CI 46986227462; merge `2992ba55acb5fcab567188c04c0219bb7cc7bf03`; push CI 46986563898; 84/84 steps on each run; 15/15 owner methods.
+- `inventory-production-system-design` — owner tree `118bfe0b744f26a12bbc8f2e2f2d6d5d6a0e6226`; PR #111 CI 46986664249; merge `25962de8af26fdf9c73e81d9cc40e327a398e05f`; push CI 46986988348; 85/85 steps on each run; 22/22 owner methods.
+
+This receipt-only candidate records observed individual admissions. Its own exact PR/main CI must succeed before claiming stage closure. Next batch W06G2 remains untouched in this slice.
+
 ## W06G1.4 candidate — correlated scenario-tree inventory (2026-12-02)
 
 - Inventory Production System Design v1.1-local; exact 15-file owner tree `118bfe0b744f26a12bbc8f2e2f2d6d5d6a0e6226`. Preserve independent-period exact inventory DP, lead-time, stock and supply-demand accounting and all historical scientific resources. Add finite correlated scenario paths, explicit predecision signals, observed past demand/offered supply, nonanticipative decisions and exact forward replay. 22/22 local methods (14 preserved, eight new), 60 generated independent policy enumerations, 12 matching historical CLI comparisons. Example: expected optimum 5/2 versus 3 under independent paths with equal per-period marginals. No empirical demand-law validation, actual ordering, native installation or measured cognitive benefit.

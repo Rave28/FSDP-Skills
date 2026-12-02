@@ -348,14 +348,74 @@
     "whole_backup_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
   },
   "stage": "W06G1.4",
-  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "validation": {
     "dependencies": "Python standard library only",
     "package_validator": "PASS",
-    "repository_wide": "PENDING_PR_CI",
+    "repository_wide": "PASS_EXACT_PR_AND_MAIN_CI",
     "zip_integrity": "PASS",
     "remote_owner_tree": "MATCH_15_BLOBS",
     "required_ci_step": "W06G1.4 correlated scenario-tree inventory and preserved stock regressions"
   },
-  "version": "1.1-local"
+  "version": "1.1-local",
+  "local_state_before_remote_admission": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "observed_remote_admission": {
+    "catalog_preservation_semantics": "All prior records identical in serialized JSON comparison.",
+    "connector_limits": "No branch-protection changes or direct main push; exact expected-head merge. Installation and cognitive benefit not established.",
+    "main_ci": 46986988348,
+    "main_ci_attempt": 1,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_ci_job": 143843305672,
+    "merge": "25962de8af26fdf9c73e81d9cc40e327a398e05f",
+    "observed_example": {
+      "status": "OPTIMAL_IN_DECLARED_SCENARIO_TREE",
+      "minimum_expected_cost": "5/2",
+      "replayed_expected_cost": "5/2",
+      "expected_lost_units": "1/2",
+      "expected_requested_units": "1/2",
+      "expected_demand_units": "1"
+    },
+    "observed_main_test_methods": [
+      22
+    ],
+    "observed_main_tree": "496d24f7cfe0328f497a1701fabc392990f696a3",
+    "observed_pr_test_methods": [
+      22
+    ],
+    "pr": 111,
+    "pr_ci": 46986664249,
+    "pr_ci_attempt": 1,
+    "pr_ci_conclusion": "success",
+    "pr_ci_job": 143842145397,
+    "pr_head": "ac46e9c1bdfa9bf4b5a98321944525f8e12f4c16",
+    "pr_successful_steps": 85,
+    "pr_test_merge": "0b1511c633f17e0cce407ec51ce2419dbae38034",
+    "prior_catalog_records_preserved": 165,
+    "prior_owner_trees_preserved": 165,
+    "receipt_scope": "Individual owner admission observed; final cumulative receipt-only validation separate. No installation, physical validation or measured model benefit.",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06G1.4 correlated scenario-tree inventory and preserved stock regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "reviewed_repository_tree": "496d24f7cfe0328f497a1701fabc392990f696a3",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "structural_validation": {
+      "admitted": 166,
+      "files": 2366
+    },
+    "successful_steps": 85,
+    "verified_checkout_logs": {
+      "main": "25962de8af26fdf9c73e81d9cc40e327a398e05f",
+      "pr": "0b1511c633f17e0cce407ec51ce2419dbae38034"
+    },
+    "workflow_blob": "14ad83d8fba9e8d291f306b4020871b921d926a4"
+  }
 }
