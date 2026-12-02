@@ -1,5 +1,10 @@
 # Changelog
 
+## W06D2 completed (2026-12-02)
+
+- Admit three independently reconciled exact owner trees: one astronomy boundary repair and two distinct optical/multimodal enhancements. 42 selected files, 52 local tests, ten byte-identical original CLI outputs, 160 optical and 225 multimodal independent finite checks; three-owner local synthetic composition verified without equating geometric support and flux.
+- PR #81 CI 46814150210 successful; merge `24a72016bcc81e6244607442df2acee74bb9f836`, exact main tree `6f41644312ee4274358c42e47e2b77a7e106bffe`, main CI 46814287609 successful. Prior receipt closures verified. Record final multimodal row and W06D2 3/3, 139 active reconciled, 52 pending, 16 special, 48 excluded; 30/48 effective batches closed. Final receipt-only CI separate. No native installation, physical validation or measured model benefit.
+
 ## W06D2.3 candidate — exact joint multimodal reading discrimination (2026-12-02)
 
 - Preserve all original scalar reconstruction operations and six original CLI outputs. Add paired complete-history common-reading feasibility with exact negative cycles or common vectors, common reference anchors, explicit pair caps and no fabricated observation. Identical scalar marginals can have disjoint joint readings.

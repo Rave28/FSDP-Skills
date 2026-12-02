@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06D2 complete within corrected owner scope
+
+W06D2 rank 31: Astronomical Observation Design 1.0.1-local REPAIR_MODEL_FIELD_BOUNDARY; Optical System Synthesis 1.1-local ENHANCE_EXACT_APERTURE_RAY_SUPPORT; Multimodal Evidence Reconstruction 1.1-local ENHANCE_EXACT_JOINT_READING_DISCRIMINATION. All three exact selected owner trees admitted: 34 current files, three complete historical maps (32 occurrences), three original ZIPs, two matching seed entry pins, one absent; complete seed container unverified. 42 selected files, 29 unchanged, five revised, eight added, none removed; three validated packages. 52 local test methods, ten original CLI outputs byte-identical, 160 optical and 225 multimodal independent oracle cases; separate local three-owner synthetic composition verified, short exposure four of four cross-option pairs disjoint, long exposure two overlap. PR #81 head `46699a4b430d86105c3eb76e1f8d78b4c7120cc0`, PR CI 46814150210 successful, merged `24a72016bcc81e6244607442df2acee74bb9f836`, exact reviewed/main tree `6f41644312ee4274358c42e47e2b77a7e106bffe`, main push CI 46814287609 successful including all W06D2 steps. Prior astronomical and optical receipt final CI observed successful. Final W06D2 receipt-only verification separate. All 139 prior Skill trees preserved. No actual media, hardware, native installation or measured model benefit.
+
+139 active reconciled, 52 ordinary pending, 16 special, 48 excluded; no in-progress or blocked rows. 30/48 effective batches closed; W06D2 3/3. Protected studies, W02H, W04D browser-runtime gap and excluded families retained.
+
+## Next exact run card — W06E1.1 (not started)
+
+`W06E1_01_ACTIVE_BEHAVIOR_MODEL_LEARNING_CUMULATIVE_RECONCILIATION`
+
+Begin only on fresh scoped request. Recover exact current and historical active-behavior-model-learning source, preserve predictive-state and reset/trace semantics, and seek a discriminating sequence or scoped counterexample distinguishing observed finite agreement from model equivalence. No W06E1 development performed in W06D2 closure.
+
+## Previous checkpoints (retained for provenance)
+
 ## Current checkpoint — W06D2.3 candidate verified; remote admission pending
 
 W06D2.2 receipt PR #80 merged `8fe9e76002f088ac590943aa8dbcace2fae0138c`, final main CI 46813344497 successful, exact tree `156e7d0b90d11d6beda29e54f62195694ba0fde9`. Multimodal Evidence Reconstruction 1.1-local ENHANCE_EXACT_JOINT_READING_DISCRIMINATION: 16-file exact current reader/mount/backup and 16-file historical map; verified original ZIP/vault. Historical UI metadata and icon differences preserved in source; no seed entry pin. Twenty selected files, 15 unchanged, one revised, four added; no removed paths. Six original CLI outputs byte-identical; no original executable suite. Six new baseline characterization and twelve joint tests passed, including 225 exact independent grid cases; four cross-option pairs separated in the equal-marginal synthetic example. Exact selected tree `e83245120a05ee8170b06130c952114c8fa58fd0` matches local. 138 reconciled, 52 pending, one in progress, 16 special, 48 excluded; 29/48 effective batches closed. W06D2 remains open pending exact admission and receipt verification. No actual media or hardware validation, native installation or measured model benefit.
