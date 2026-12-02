@@ -3,7 +3,7 @@
   "stage": "W06E2.1",
   "version": "1.2-local",
   "decision": "ENHANCE_MINIMAL_COMMON_LINEAR_TARGET_CLOSURE",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "05671c00acf043021fee654f3ef487b5189fb405",
   "base_tree": "5aba32f4b3da4fc1947db3c07149210610b6fd7a",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -132,11 +132,50 @@
       "limits": "Exact finite linear stock maps, noiseless calibration, external fixed modes and two unit-capacity stocks with constant conductance. Analytic error bound separate from finite checks; not physical validation."
     }
   },
-  "validation": "Applicable original and selected local tests passed; all original CLI results byte-identical. Package validator, complete ZIP member digest and CRC checks succeeded. Exact selected remote tree matches locally tested tree. PR/main admission CI pending.",
+  "validation": "Applicable original and selected local tests passed; all original CLI results byte-identical. Package validator, complete ZIP member digest and CRC checks succeeded. Exact selected remote tree matches locally tested tree. Exact PR and admission main CI observed successful; receipt-only verification separate.",
   "limits": [
-    "Full local repository clone unavailable (DNS); exact remote PR and main CI pending. Separate owner tests and composition executed locally.",
+    "Full local repository clone unavailable (DNS); exact remote PR and main CI observed successful. Separate owner tests and composition executed locally; receipt-only verification separate.",
     "Declared exact finite linear and noiseless calibration models; asymptotic rate and fast exchange have their explicit analytic scopes. No actual physical law or field validation, native installation or measured cognitive improvement.",
     "Whole original seed container unverified; entrypoint pins matched through current or historical source. No protected or excluded work."
   ],
-  "rollback": "Scoped PR revert; retain independently admitted prior Skill trees and exact source evidence."
+  "rollback": "Scoped PR revert; retain independently admitted prior Skill trees and exact source evidence.",
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 85,
+    "pr_head": "062880633c4d158fa228c1805cfdf82b8fde71ea",
+    "pr_ci": 46819329017,
+    "pr_ci_conclusion": "success",
+    "pr_test_merge": "0abb624c5b7eae110155f2576f5b3e456a817256",
+    "merge": "9840b8b80b1ab78bdbe1aac4490c02c14adc79ce",
+    "reviewed_repository_tree": "f645c6f5c274a4a8cea32a3e19f55d87e7610e3a",
+    "observed_main_tree": "f645c6f5c274a4a8cea32a3e19f55d87e7610e3a",
+    "main_ci": 46819502668,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06D2.1 astronomical exposure and model-boundary regressions",
+      "W06D2.2 optical ray-transfer and aperture support regressions",
+      "W06D2.3 multimodal reconstruction and joint reading regressions",
+      "W06E1 dynamical systems and control regressions",
+      "W06E2 reduced coupled and asymptotic model regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      15,
+      19,
+      16,
+      22
+    ],
+    "scope": "All four exact selected W06E2 owner trees admitted; all 144 prior Skill trees preserved. PR logs confirm 72 owner tests and exact changed-mode, calibration and fast-exchange composition. Main CI successful. No physical validation, native installation or measured model benefit."
+  }
 }

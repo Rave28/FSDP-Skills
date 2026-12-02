@@ -1,12 +1,12 @@
 {
   "batch": "W06E2",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
-  "batch_closed": false,
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "batch_closed": true,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 4,
   "active_members": 4,
   "excluded_members": 0,
-  "active_completed": 0,
+  "active_completed": 4,
   "base_before_admission": "05671c00acf043021fee654f3ef487b5189fb405",
   "predecessor_receipt": {
     "batch": "W06E1",
@@ -26,7 +26,7 @@
       "version": "1.2-local",
       "decision": "ENHANCE_MINIMAL_COMMON_LINEAR_TARGET_CLOSURE",
       "tree": "6d009f10dc22cebeafee55bf5c819a88f126af15",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/multiscale-model-reduction.json"
     },
     {
@@ -34,7 +34,7 @@
       "version": "1.1-local",
       "decision": "ENHANCE_SHARP_EXACT_FIT_TARGET_RANGE",
       "tree": "3e6ee056f840b6f59daf36cdd8817989a56b7278",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/structure-preserving-scientific-learning.json"
     },
     {
@@ -42,7 +42,7 @@
       "version": "1.2-local",
       "decision": "ENHANCE_EXACT_DISCRETE_NETWORK_MAP_EXPORT",
       "tree": "1136a15d6c550041ce7e6f866e6628927796e0b9",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/model-composition-and-co-simulation.json"
     },
     {
@@ -50,7 +50,7 @@
       "version": "1.3-local",
       "decision": "RESTORE_EMPIRICAL_LAW_RATE_AND_ENHANCE_FAST_EXCHANGE_LIMIT",
       "tree": "1594c14e6c25ba458290678fb4b258fba463f2d9",
-      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
       "receipt": "provenance/reconciliation/asymptotic-perturbation-analysis.json"
     }
   ],
@@ -116,11 +116,65 @@
     "original_batches": 57,
     "active_names": 207,
     "active_batches": 48,
-    "active_batches_closed": 31
+    "active_batches_closed": 32
   },
-  "next": "W06E2_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_BATCH_ADMISSION",
+  "next": "W06I_01_ECOLOGICAL_INTERVENTION_DESIGN_CUMULATIVE_RECONCILIATION",
   "limits": [
     "Distinct owner operations, shared synthetic exact coupling case; no field validation, native installation or measured uplift. No W06I development or protected/excluded work.",
-    "All original test methods and example outputs preserved. Full local repository suite unavailable; exact PR/main CI and receipt required."
-  ]
+    "All original test methods and example outputs preserved. Full local repository suite unavailable; exact PR and admission main CI observed successful; final receipt-only CI separate."
+  ],
+  "prior_partial_state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_admissions": [
+    {
+      "pr": 85,
+      "pr_head": "062880633c4d158fa228c1805cfdf82b8fde71ea",
+      "pr_ci": 46819329017,
+      "pr_ci_conclusion": "success",
+      "pr_test_merge": "0abb624c5b7eae110155f2576f5b3e456a817256",
+      "merge": "9840b8b80b1ab78bdbe1aac4490c02c14adc79ce",
+      "reviewed_repository_tree": "f645c6f5c274a4a8cea32a3e19f55d87e7610e3a",
+      "observed_main_tree": "f645c6f5c274a4a8cea32a3e19f55d87e7610e3a",
+      "main_ci": 46819502668,
+      "main_ci_event": "push",
+      "main_ci_conclusion": "success",
+      "required_steps": [
+        "Repository tool regression tests",
+        "Validate selected library structure",
+        "W06D2.1 astronomical exposure and model-boundary regressions",
+        "W06D2.2 optical ray-transfer and aperture support regressions",
+        "W06D2.3 multimodal reconstruction and joint reading regressions",
+        "W06E1 dynamical systems and control regressions",
+        "W06E2 reduced coupled and asymptotic model regressions"
+      ],
+      "required_steps_conclusions": [
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success",
+        "success"
+      ],
+      "observed_pr_test_methods": [
+        15,
+        19,
+        16,
+        22
+      ],
+      "scope": "All four exact selected W06E2 owner trees admitted; all 144 prior Skill trees preserved. PR logs confirm 72 owner tests and exact changed-mode, calibration and fast-exchange composition. Main CI successful. No physical validation, native installation or measured model benefit."
+    }
+  ],
+  "workfront_after_closure": {
+    "active_reconciled": 147,
+    "ordinary_pending": 44,
+    "in_progress": 0,
+    "special": 16,
+    "excluded": 48,
+    "blocked": 0
+  },
+  "acceptance": {
+    "source_identity": "Four current mounted/reader trees match installed backup. 58 current files, 11 historical maps (135 occurrences), 15 exact original ZIPs, three matching current entry pins and one recovered historical entry pin; whole seed unverified. 70 selected files, 54 unchanged, four revised, 12 added or recovered, none removed; four validated packages.",
+    "functional": "72 local owner test methods including 51 original, 18 original CLI outputs byte-identical; 40 independent word-span, 96 two-state interval, 16 two-stock coupling and six restored uniform-order count cases. Historical empirical-law rate reference restored exactly. Shared exact synthetic case verifies changed-mode closure dimension 2 to 3, indistinguishable calibration with prospective aggregate 1 versus 2/3, sharp [0,1] range, boundary uniqueness and fixed-scale nonvanishing discrepancy with uniform sampled analytic bound.",
+    "remote": "Exact W06E2 admission PR/main CI observed successful including all four owner tests and composition. W06E1 final receipt CI verified. Receipt-only final CI separate."
+  }
 }

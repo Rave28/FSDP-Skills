@@ -1,5 +1,11 @@
 # Changelog
 
+## W06E2 completed (2026-12-02)
+
+- Admit four exact owner trees: minimal linear target closure, sharp exact-fit target ranges, exact fixed network-map export and recovered empirical-law rate plus fast-exchange bound. 72 local tests, 18 original CLI outputs byte-identical, four validated packages and exact synthetic composition passed.
+- PR #85 CI 46819329017 successful; merge `9840b8b80b1ab78bdbe1aac4490c02c14adc79ce`, exact main tree `f645c6f5c274a4a8cea32a3e19f55d87e7610e3a`, main CI 46819502668 successful. Record 147 reconciled, 44 pending, 16 special, 48 excluded; W06E2 4/4 and 32/48 effective batches closed. Receipt-only final CI separate. No physical validation, installation or measured model-benefit claim.
+
+
 ## W06E2 candidate — reduced, coupled and asymptotic models (2026-12-02)
 
 - Reconcile four exact owner trees. Add minimal linear target closure, sharp noiseless stochastic-map target range, exact fixed coupling-map export; restore historical empirical-law rate reference and add fast-exchange scale bound. Preserve all original operations, 51 original tests and 18 byte-identical CLI results; 72 selected tests. Cross-owner synthetic exact changed-mode, calibration and scale witnesses verified.
