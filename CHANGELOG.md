@@ -1,5 +1,11 @@
 # Changelog
 
+## W06I completed (2026-12-02)
+
+- Recover complete ecological v1.3; admit boundary-aware census design, timely fixed transport observation design and sharp bounded flux ranges. 195 local methods, 28 byte-identical CLI outputs, 96 independent interval cases and exact synthetic spatial receipt/evidence contrasts. Four validated exact packages; all prior owners preserved.
+- PR #87 CI 46869291314 successful; merge `bce479b09e279eb6ad4a9097edde71ad30077cbb`, exact main tree `7189b93fa46e54f68cae9fa6dc44fc9e19e0d271`, main CI 46869507769 successful. Record 151 reconciled, 40 pending, 16 special, 48 excluded; W06I 4/4 and 33/48 effective batches closed. Receipt-only final CI separate. No actual field validation, installation or measured model-benefit claim.
+
+
 ## W06I candidate — ecological and biological systems (2026-12-02)
 
 - Recover complete ecological v1.3 source over older mount. Add constrained census menu, timely fixed transport observation design and exact bounded flux target range; 195 selected tests, 28 byte-identical original CLI outputs and 96 independent flux interval cases. Synthetic spatial receipt recomputation and distinct evidence-boundary contrasts verified.
