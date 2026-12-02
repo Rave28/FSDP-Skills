@@ -1,0 +1,12 @@
+interface:
+  display_name: Collective Constraint Feasibility
+  short_description: Find global infeasibility hidden by local checks
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

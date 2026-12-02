@@ -722,6 +722,34 @@
     },
     {
       "files": {
+        "SKILL.md": "26c19740ffd87fd3697860e860adabc30fd95ca54337fae39c427ef54a67c9e8",
+        "agents/openai.yaml": "aab1ed1a268654cff703a719793879597c46845887e138a6714a411c1e522901",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/chain-forbidden.json": "07a1f58ec1e815d3138b30b784c198081001608af00283cc9e445717f3d69718",
+        "examples/chain.json": "5b6220ee1742cfc61dc86f775d88f9085109e94add946f28c3f450556711b470",
+        "examples/joint-resources.json": "c2b4fb9eceb5807d0942b22982e37aa8c895eaa15034aefe4680e7df37368e0d",
+        "examples/oversized-increment.json": "cfcda42e71755427df2cf58135624e500fec37c23ab0287d98bc9ce6a59aa866",
+        "examples/shared-action.json": "6d76a5d08602986d0d1190fbb114ce55fc67a8fb9100b4334edf2412cf7eda9f",
+        "examples/triangle-block-dual.json": "f13d1f92064a21c5e9ed924ab702323502c46d1e59299bbe01ad21b2849b4e8a",
+        "examples/triangle-dual.json": "3a520be97524e1499843513b0065984d2e7afd303eb9d73ca203cd498024a89a",
+        "examples/two-triangles.json": "0443d52e2d14d2cbdde032f1cc1ded5a073789711189351fe6e3677be76a2539",
+        "references/joint-feasibility-contrasts.md": "90ec659f43af9e185c7e2b3fefd14b5667cdb14c3dc2568525f7a8320dd66b79",
+        "references/joint-resources-contract.md": "187cda921a2fb0d6f8a0bf46be211a73db32bcdeefcf219de9963e1d3e5a987c",
+        "references/repair-certificates.md": "e6e098cd4355a4782800066bc82e5d43720fae75c188d83b48e2a2da1595bc54",
+        "scripts/joint_resources.py": "1fd7f11d33489b5737bf9e6f8762e27bae081b16166a78b72e37d90619c84816",
+        "scripts/repair_cuts.py": "93b33376640397d13b274f58da2b31614697a1f73ee084f0d1b64759f1cdb9ce",
+        "tests/test_joint_resources.py": "efc2da1d78566854bd749d716031f48d2c532830ea126f3037fc9655740008cb",
+        "tests/test_preserved_repair_cuts.py": "73e4d6ec6f7c28f6bc6a47b1f77970815ad00c016a53916a5ad45e18227b0dca"
+      },
+      "last_change_note": "Preserve richer mounted 13-file repair/cut/dual source; add exact simultaneous multi-resource option assignment with minimum weighted permitted additive repair, complete bounded capacity-state recursion and witness. Distinguish menu infeasibility and incomplete search.",
+      "name": "collective-constraint-feasibility",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/collective-constraint-feasibility.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
+    },
+    {
+      "files": {
         "SKILL.md": "3e266433102a8d61b88fac432e60714b6027fbc14ceb3c5ce0ee9a9343ebaa5f",
         "agents/openai.yaml": "d352983852a64dcc163a2ec71f17a12a015239c30c6d0ba12bcbc2a714da1edd",
         "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",

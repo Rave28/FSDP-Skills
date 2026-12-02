@@ -1,0 +1,64 @@
+{
+  "resources": {
+    "r1": 1,
+    "r2": 1,
+    "t1": 1,
+    "t2": 1
+  },
+  "tasks": [
+    {
+      "id": "A",
+      "options": [
+        {
+          "id": "a1",
+          "use": {
+            "r1": 1,
+            "t1": 1
+          }
+        },
+        {
+          "id": "a2",
+          "use": {
+            "r2": 1,
+            "t2": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "options": [
+        {
+          "id": "b1",
+          "use": {
+            "r1": 1,
+            "t2": 1
+          }
+        },
+        {
+          "id": "b2",
+          "use": {
+            "r2": 1,
+            "t1": 1
+          }
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": "extra_room",
+      "weight": 2,
+      "increments": {
+        "r1": 1
+      }
+    },
+    {
+      "id": "extra_teacher",
+      "weight": 1,
+      "increments": {
+        "t1": 1
+      }
+    }
+  ]
+}

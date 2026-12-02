@@ -1,0 +1,59 @@
+[
+  {
+    "side": [
+      "s"
+    ],
+    "excluded": [],
+    "multiplier": "1/2"
+  },
+  {
+    "side": [
+      "s",
+      "v1"
+    ],
+    "excluded": [],
+    "multiplier": "1/2"
+  },
+  {
+    "side": [
+      "s",
+      "v1",
+      "v2"
+    ],
+    "excluded": [],
+    "multiplier": "1/2"
+  },
+  {
+    "side": [
+      "s",
+      "v1",
+      "v2",
+      "v3"
+    ],
+    "excluded": [],
+    "multiplier": "1/2"
+  },
+  {
+    "side": [
+      "s",
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ],
+    "excluded": [],
+    "multiplier": "1/2"
+  },
+  {
+    "side": [
+      "s",
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5"
+    ],
+    "excluded": [],
+    "multiplier": "1/2"
+  }
+]

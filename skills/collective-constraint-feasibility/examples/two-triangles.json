@@ -1,0 +1,102 @@
+{
+  "nodes": [
+    "s",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "t"
+  ],
+  "source": "s",
+  "sink": "t",
+  "demand": 1,
+  "edges": [
+    {
+      "id": "e0",
+      "u": "s",
+      "v": "v1",
+      "capacity": 0
+    },
+    {
+      "id": "e1",
+      "u": "v1",
+      "v": "v2",
+      "capacity": 0
+    },
+    {
+      "id": "e2",
+      "u": "v2",
+      "v": "v3",
+      "capacity": 0
+    },
+    {
+      "id": "e3",
+      "u": "v3",
+      "v": "v4",
+      "capacity": 0
+    },
+    {
+      "id": "e4",
+      "u": "v4",
+      "v": "v5",
+      "capacity": 0
+    },
+    {
+      "id": "e5",
+      "u": "v5",
+      "v": "t",
+      "capacity": 0
+    }
+  ],
+  "actions": [
+    {
+      "id": "a",
+      "weight": 1,
+      "increments": {
+        "e0": 1,
+        "e2": 1
+      }
+    },
+    {
+      "id": "b",
+      "weight": 1,
+      "increments": {
+        "e0": 1,
+        "e1": 1
+      }
+    },
+    {
+      "id": "c",
+      "weight": 1,
+      "increments": {
+        "e1": 1,
+        "e2": 1
+      }
+    },
+    {
+      "id": "d",
+      "weight": 1,
+      "increments": {
+        "e3": 1,
+        "e5": 1
+      }
+    },
+    {
+      "id": "e",
+      "weight": 1,
+      "increments": {
+        "e3": 1,
+        "e4": 1
+      }
+    },
+    {
+      "id": "f",
+      "weight": 1,
+      "increments": {
+        "e4": 1,
+        "e5": 1
+      }
+    }
+  ]
+}
