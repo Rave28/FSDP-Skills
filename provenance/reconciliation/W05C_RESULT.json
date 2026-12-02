@@ -1,0 +1,261 @@
+{
+  "batch": "W05C",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS_EFFECTIVE_SCOPE",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "scope_record": "provenance/reconciliation/RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json",
+  "baseline_members": 5,
+  "active_members": 5,
+  "excluded_members": [],
+  "active_completed": 5,
+  "base_before_admission": "463e0cadf97c247cff53fd0f2c31a83cef6ed0c0",
+  "observed_admission": {
+    "pr": 62,
+    "pr_head": "18847c5467c9700d7f675e39ece71dc297c7f49c",
+    "pr_ci": 46780506964,
+    "pr_ci_conclusion": "success",
+    "merge": "9a09833c904e1812812a6b729ee3b1285643e336",
+    "reviewed_repository_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+    "observed_main_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+    "main_ci": 46780649629,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_new_step": "W05C commitment, basket and paired funding regressions",
+    "required_new_step_conclusion": "success",
+    "scope": "Five exact selected owner trees; 112 prior owner trees unchanged. Source-bound local and CI tests of declared synthetic commitments, quote baskets, cash prefixes, nonanticipation and finite incentive obstruction. Desk communication contrast; no actual transaction, audience test, native install or model-performance validation."
+  },
+  "owners": [
+    {
+      "name": "entrepreneurial-product-discovery",
+      "stage": "W05C.1",
+      "version": "1.2-local",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "85e6f3c6c253f0a8ead72c111291c602c100945b",
+      "selected_files": 15,
+      "package_sha256": "83d47a081ccb9f444c0a2935c7dbc268a06535f50a7c4800b4e23463efe9ec19",
+      "evidence_ref": "provenance/reconciliation/entrepreneurial-product-discovery.json",
+      "historical_tree_count": 4,
+      "local_test_methods": 30,
+      "admission": {
+        "pr": 62,
+        "pr_head": "18847c5467c9700d7f675e39ece71dc297c7f49c",
+        "pr_ci": 46780506964,
+        "pr_ci_conclusion": "success",
+        "merge": "9a09833c904e1812812a6b729ee3b1285643e336",
+        "reviewed_repository_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+        "observed_main_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+        "main_ci": 46780649629,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "required_new_step": "W05C commitment, basket and paired funding regressions",
+        "required_new_step_conclusion": "success",
+        "scope": "Five exact selected owner trees; 112 prior owner trees unchanged. Source-bound local and CI tests of declared synthetic commitments, quote baskets, cash prefixes, nonanticipation and finite incentive obstruction. Desk communication contrast; no actual transaction, audience test, native install or model-performance validation."
+      }
+    },
+    {
+      "name": "market-mechanism-discovery",
+      "stage": "W05C.2",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "87e4e5a0f002ad8c512db411b5473c750c66b3e8",
+      "selected_files": 7,
+      "package_sha256": "346b0d271b9eb1e370dcf1328fbf74ec48e54ef0e869d46aca2ef3a725450538",
+      "evidence_ref": "provenance/reconciliation/market-mechanism-discovery.json",
+      "historical_tree_count": 4,
+      "local_test_methods": 0,
+      "admission": {
+        "pr": 62,
+        "pr_head": "18847c5467c9700d7f675e39ece71dc297c7f49c",
+        "pr_ci": 46780506964,
+        "pr_ci_conclusion": "success",
+        "merge": "9a09833c904e1812812a6b729ee3b1285643e336",
+        "reviewed_repository_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+        "observed_main_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+        "main_ci": 46780649629,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "required_new_step": "W05C commitment, basket and paired funding regressions",
+        "required_new_step_conclusion": "success",
+        "scope": "Five exact selected owner trees; 112 prior owner trees unchanged. Source-bound local and CI tests of declared synthetic commitments, quote baskets, cash prefixes, nonanticipation and finite incentive obstruction. Desk communication contrast; no actual transaction, audience test, native install or model-performance validation."
+      }
+    },
+    {
+      "name": "procurement-and-offer-comparison",
+      "stage": "W05C.3",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "444c0cb6d8e72e47763508bc0bae517cc47c59fe",
+      "selected_files": 7,
+      "package_sha256": "ebfbb2874372b5ac4c7cad3fde5c180d30941aba43933e23356ee6d8b204ad10",
+      "evidence_ref": "provenance/reconciliation/procurement-and-offer-comparison.json",
+      "historical_tree_count": 1,
+      "local_test_methods": 20,
+      "admission": {
+        "pr": 62,
+        "pr_head": "18847c5467c9700d7f675e39ece71dc297c7f49c",
+        "pr_ci": 46780506964,
+        "pr_ci_conclusion": "success",
+        "merge": "9a09833c904e1812812a6b729ee3b1285643e336",
+        "reviewed_repository_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+        "observed_main_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+        "main_ci": 46780649629,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "required_new_step": "W05C commitment, basket and paired funding regressions",
+        "required_new_step_conclusion": "success",
+        "scope": "Five exact selected owner trees; 112 prior owner trees unchanged. Source-bound local and CI tests of declared synthetic commitments, quote baskets, cash prefixes, nonanticipation and finite incentive obstruction. Desk communication contrast; no actual transaction, audience test, native install or model-performance validation."
+      }
+    },
+    {
+      "name": "multi-objective-decision-lens",
+      "stage": "W05C.4",
+      "version": "1.2-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "8c1c1972e83f45abf75ffdb138ece3ec4e7326d4",
+      "selected_files": 16,
+      "package_sha256": "b8d300068331b4976b88880526b87fcb967c2cfa857cb193e7fe8d2c7e9577d5",
+      "evidence_ref": "provenance/reconciliation/multi-objective-decision-lens.json",
+      "historical_tree_count": 3,
+      "local_test_methods": 20,
+      "admission": {
+        "pr": 62,
+        "pr_head": "18847c5467c9700d7f675e39ece71dc297c7f49c",
+        "pr_ci": 46780506964,
+        "pr_ci_conclusion": "success",
+        "merge": "9a09833c904e1812812a6b729ee3b1285643e336",
+        "reviewed_repository_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+        "observed_main_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+        "main_ci": 46780649629,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "required_new_step": "W05C commitment, basket and paired funding regressions",
+        "required_new_step_conclusion": "success",
+        "scope": "Five exact selected owner trees; 112 prior owner trees unchanged. Source-bound local and CI tests of declared synthetic commitments, quote baskets, cash prefixes, nonanticipation and finite incentive obstruction. Desk communication contrast; no actual transaction, audience test, native install or model-performance validation."
+      }
+    },
+    {
+      "name": "strategic-communication-judgment",
+      "stage": "W05C.5",
+      "version": "3.1",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "bac722cf9ee9f75f369bd3320786b9c13bf6ea64",
+      "selected_files": 5,
+      "package_sha256": "2beb5595852005797a77bf9b680a08c96b095cb53c6ce9672f7179d834e8bf19",
+      "evidence_ref": "provenance/reconciliation/strategic-communication-judgment.json",
+      "historical_tree_count": 4,
+      "local_test_methods": 0,
+      "admission": {
+        "pr": 62,
+        "pr_head": "18847c5467c9700d7f675e39ece71dc297c7f49c",
+        "pr_ci": 46780506964,
+        "pr_ci_conclusion": "success",
+        "merge": "9a09833c904e1812812a6b729ee3b1285643e336",
+        "reviewed_repository_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+        "observed_main_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+        "main_ci": 46780649629,
+        "main_ci_event": "push",
+        "main_ci_conclusion": "success",
+        "required_new_step": "W05C commitment, basket and paired funding regressions",
+        "required_new_step_conclusion": "success",
+        "scope": "Five exact selected owner trees; 112 prior owner trees unchanged. Source-bound local and CI tests of declared synthetic commitments, quote baskets, cash prefixes, nonanticipation and finite incentive obstruction. Desk communication contrast; no actual transaction, audience test, native install or model-performance validation."
+      }
+    }
+  ],
+  "source_evidence": {
+    "maps": 16,
+    "file_occurrences": 106,
+    "origin_records": 27,
+    "exact_packages": 18,
+    "unresolved_origin_records": 9,
+    "source_bindings_ref": "provenance/reconciliation/W05C_SOURCE_BINDINGS.json",
+    "all_five_backup_entry_pins_matched": true,
+    "reader_mount_matches": 2,
+    "reader_mount_divergences": 3,
+    "original_mount_files": 47,
+    "unchanged_original_files": 44,
+    "enhanced_entrypoints": 3,
+    "restored_historical_resources": 3,
+    "selected_files": 50,
+    "populated_seed_rows_verified": 4,
+    "seed_entry_distinct_from_backup_rows": 3
+  },
+  "local_evidence": {
+    "owner_test_methods": 70,
+    "shared_test_methods": 11,
+    "total_distinct_methods": 81,
+    "passed": 81,
+    "original_cli_examples": 8,
+    "cli_evidence": {
+      "entrepreneurial-product-discovery:synthetic-offers.json": {
+        "exit_code": 0,
+        "output_sha256": "ffc47ab998c9e211810b44102a4517651d90d5844961e13e70c159b0f79be7cd"
+      },
+      "entrepreneurial-product-discovery:accepted-orders.json": {
+        "exit_code": 0,
+        "output_sha256": "7b97df143e91ab15af115ed470d7d9093acf4fa3b6d4e836c365ce89f346ff26"
+      },
+      "procurement-and-offer-comparison:clinic.json": {
+        "exit_code": 0,
+        "output_sha256": "2482de7b1622b3fbc90df80e33cda6b4bebd92dda3de7acb4769e5fbca744e78"
+      },
+      "multi-objective-decision-lens:paired_dominance.json": {
+        "exit_code": 0,
+        "output_sha256": "d69907cbd236b42b374b05bc6d48c87e405d725df5a62cfd4a0ccaeef9e64ba8"
+      },
+      "multi-objective-decision-lens:paired_sensitivity.json": {
+        "exit_code": 0,
+        "output_sha256": "ec7e2176ed51a42bff277b38ba55d15d0477787f421584d09c77a2672e6a7111"
+      },
+      "multi-objective-decision-lens:cash_and_anticipation.json": {
+        "exit_code": 0,
+        "output_sha256": "c7465b4cfd786137f3d74c123de8b26c315adc43899868532caa51d2e8584d9f"
+      },
+      "multi-objective-decision-lens:bilateral_cost_cycle.json": {
+        "exit_code": 0,
+        "output_sha256": "dafca811984c0ff6a1d7b71d8bb98689849ec96cb850e3c571b5b521f263c70c"
+      },
+      "multi-objective-decision-lens:bilateral_subsidy.json": {
+        "exit_code": 0,
+        "output_sha256": "98a718e967bf65117e1236863dcb4b8bef6180f0aeb80c94aefe7ebea2c38951"
+      }
+    },
+    "validated_packages": 5,
+    "selected_files": 50,
+    "composition_test_git_blob": "8ad842279e622231e67548a3f2055251c197ff73",
+    "composition_test_sha256": "42d0756bcf2482e1f732512c67b85a623c5e9af30cc368b66a04021962532468",
+    "shared_suite": "tests/w05c",
+    "transfer_sha256": "74406d380a3212be716f31b408114cbdd2c64f0617c5cf807aefe5fb2585f080",
+    "final_transfer_delta": "Market reference invocation wording Restore -> Read, final local repackage/member verification; final selected Git tree and package digests above.",
+    "communication_scope": "Worked internal/external message desk contrast; no audience test."
+  },
+  "acceptance": {
+    "commitment": "Declared acceptance binds terms/revision and cutoff; promised advance is not received usable funds or authority. Preserve required population and reject equal-price revision change or unavailable evidence.",
+    "shared_cash_delivery": "Actual synthetic admission and quote helper outputs consumed jointly in declared model; two required slots, total quote cost 8 including shared fee once, reserve 6. Available advance >=2 required before unavoidable cost; final net cash +7 in both delayed and timely settlement worlds. Unknown fee, incompatible basket, held receipt and currency mismatch rejected. Later information cannot change earlier same-history action.",
+    "strategic_incentives": "Declared fixed finite efficient binary allocation example DSIC/IR feasible, minimum worst subsidy 4, weak no-deficit and exact balance infeasible. No general market guarantee.",
+    "complementarity": "Two original acquisition frontier choices (7200,150) and (7800,100) retained; distinguish full from named-subset dominance, unknown dimensions and funding from cost/deadline support.",
+    "communication": "Fictional internal message preserves acceptance, funding threshold, protected deadline and conditional witness; no external claim or contact. Desk assessment only.",
+    "preservation": "112 prior owner trees unchanged; 44 of 47 original mounted files unchanged; three enhanced entrypoints and three exact restored references; all original helper and test bytes retained."
+  },
+  "limits": [
+    "16 exact indexed member maps (106 file occurrences), 18 exact owner ZIPs, 27 origin records; nine parent-origin containers remain unverified. Full parent backup and seed containers not rebound. No exhaustive source claim.",
+    "Three actual reader bodies differ from the mount; EPD and Multi-Objective readers match older historical bodies, Market reader matches historical backup. Reconciliation preserves selected newer mounted operations and restores exact missing references. Reader/mount observations are not native installation evidence.",
+    "70 original helper tests and 11 shared synthetic tests plus eight original CLI examples. All original executable code and tests byte-preserved. Market and communication are instruction/resource skills; no separate executable suites. Communication case desk assessment only, not recipient comprehension.",
+    "Synthetic commitment, quote and cash ledgers are declared assumptions, not actual funds, demand, customer behavior, contractual authority or transactions. Finite incentive/subsidy model is conditional. No purchase, spending, contact, publication, native install, protected replay or measured model-benefit claim.",
+    "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
+  ],
+  "workfront_after_closure": {
+    "active_reconciled": 116,
+    "ordinary_pending": 75,
+    "special": 16,
+    "excluded": 48,
+    "in_progress": 0,
+    "blocked": 0
+  },
+  "effective_scope": {
+    "original_names": 255,
+    "original_batches": 57,
+    "active_names": 207,
+    "active_batches": 48,
+    "active_batches_closed": 24
+  },
+  "next": "W05D1_01_CINEMATIC_SCENE_CONSTRUCTION_CUMULATIVE_RECONCILIATION"
+}

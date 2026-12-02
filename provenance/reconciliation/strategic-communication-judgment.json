@@ -3,7 +3,7 @@
   "stage": "W05C.5",
   "version": "3.1",
   "decision": "KEEP_NEWER",
-  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "state": "RECONCILED_MERGED_INDEXED_AND_CURRENT_READER_SOURCE_MAIN_CI_SUCCESS",
   "base_main": "463e0cadf97c247cff53fd0f2c31a83cef6ed0c0",
   "base_tree": "34f94485ed117d7f1ea46043534a2e4696542435",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -108,5 +108,23 @@
     "Synthetic commitment, quote and cash ledgers are declared assumptions, not actual funds, demand, customer behavior, contractual authority or transactions. Finite incentive/subsidy model is conditional. No purchase, spending, contact, publication, native install, protected replay or measured model-benefit claim.",
     "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
   ],
-  "rollback": "Revert scoped admission and dependent receipts/status by reviewed branch/PR. Original historical source and installed host untouched."
+  "rollback": "Revert scoped admission and dependent receipts/status by reviewed branch/PR. Original historical source and installed host untouched.",
+  "local_state_before_remote_admission": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 62,
+    "pr_head": "18847c5467c9700d7f675e39ece71dc297c7f49c",
+    "pr_ci": 46780506964,
+    "pr_ci_conclusion": "success",
+    "merge": "9a09833c904e1812812a6b729ee3b1285643e336",
+    "reviewed_repository_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+    "observed_main_tree": "6c50c04878e1356a7e617b5d5381dd4078a3c559",
+    "main_ci": 46780649629,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_new_step": "W05C commitment, basket and paired funding regressions",
+    "required_new_step_conclusion": "success",
+    "scope": "Five exact selected owner trees; 112 prior owner trees unchanged. Source-bound local and CI tests of declared synthetic commitments, quote baskets, cash prefixes, nonanticipation and finite incentive obstruction. Desk communication contrast; no actual transaction, audience test, native install or model-performance validation."
+  },
+  "admission_scope": "Scoped source reconciliation, exact package and Git tree identity, safe local and actual CI tests; no actual market outcome, external action, installation or model benefit.",
+  "next": "Reopen only upon material new source, functional defect or unsupported claim."
 }
