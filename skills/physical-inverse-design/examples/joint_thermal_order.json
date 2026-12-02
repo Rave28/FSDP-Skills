@@ -1,0 +1,78 @@
+{
+  "scenarios": [
+    {
+      "id": "warm",
+      "layers": [
+        {
+          "id": "A",
+          "thickness": "1/5",
+          "conductivity": 1,
+          "volumetric_heat_capacity": 6
+        },
+        {
+          "id": "B",
+          "thickness": "1/5",
+          "conductivity": 1,
+          "volumetric_heat_capacity": 1
+        },
+        {
+          "id": "C",
+          "thickness": "1/5",
+          "conductivity": 1,
+          "volumetric_heat_capacity": 1
+        },
+        {
+          "id": "D",
+          "thickness": "1/5",
+          "conductivity": 1,
+          "volumetric_heat_capacity": 1
+        },
+        {
+          "id": "E",
+          "thickness": "1/5",
+          "conductivity": 1,
+          "volumetric_heat_capacity": 1
+        }
+      ],
+      "delay_min": "9/25",
+      "delay_max": "29/75"
+    },
+    {
+      "id": "cold",
+      "layers": [
+        {
+          "id": "A",
+          "thickness": "1/5",
+          "conductivity": 1,
+          "volumetric_heat_capacity": 1
+        },
+        {
+          "id": "B",
+          "thickness": "1/5",
+          "conductivity": 1,
+          "volumetric_heat_capacity": 6
+        },
+        {
+          "id": "C",
+          "thickness": "1/5",
+          "conductivity": 1,
+          "volumetric_heat_capacity": 1
+        },
+        {
+          "id": "D",
+          "thickness": "1/5",
+          "conductivity": 1,
+          "volumetric_heat_capacity": 1
+        },
+        {
+          "id": "E",
+          "thickness": "1/5",
+          "conductivity": 1,
+          "volumetric_heat_capacity": 1
+        }
+      ],
+      "delay_min": "9/25",
+      "delay_max": "29/75"
+    }
+  ]
+}

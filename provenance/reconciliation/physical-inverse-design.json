@@ -1,0 +1,170 @@
+{
+  "name": "physical-inverse-design",
+  "stage": "W06F2.2",
+  "version": "1.4-local",
+  "decision": "ENHANCE_EXACT_MULTI_SCENARIO_INTACT_THERMAL_ORDER",
+  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "base_main": "01309a8b187a9620e8d93370af6909d6824116a3",
+  "base_tree": "ba23b1368dfc2173f935411fff4ef7da03564fff",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "handoff": "FSDP-RM1-W06F1-20261202",
+    "handoff_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "owner_source_binding_sha256": "a71d3f617bdfe92ac832dd1876c8be923f30c31f81756c5ded1ebbca6b4d1686",
+    "materialized_files": 128,
+    "mount_backup_identical": true,
+    "selected_baseline_tree": "70ff80f3b12ba30bd139734b65ddf00fc05f5e56",
+    "selected_baseline_file_count": 29,
+    "mount_backup_seed_entry_sha256": "7a0e9924fdaf33dd09b5c77bf90eab10aeb4372367aeab7d15b976469deb1ede",
+    "seed_status": "MATCHING_ENTRY_BYTES_NOT_WHOLE_CONTAINER_VERIFIED",
+    "historical_trees": [
+      {
+        "version": "1.0",
+        "file_count": 14,
+        "indexed_tree_sha256": "c6408b0ea650658f6bd03eae27fd373da32e3dc6e3fa5537d701eea4a69a05e1",
+        "git_tree": "985fcb483a3b335e48c51faa34dfb309c700ff9e",
+        "original_zip_sha256": "3e9b7c0b19f0784fc1604e6040327a63d31cbe873c30684d027382abfac4bc2c"
+      },
+      {
+        "version": "1.2",
+        "file_count": 23,
+        "indexed_tree_sha256": "b7f87633b64c98cab9648d90c8aa6221703d747a5d26fe835ebec06d516d1bca",
+        "git_tree": "572144fa0f1c342b583d1727b5c0ccbf34427739",
+        "original_zip_sha256": "d78d8ec51d13855959080a8ec60e310b88f0237daeb81b550ef078ca514f008e"
+      },
+      {
+        "version": "1.3",
+        "file_count": 29,
+        "indexed_tree_sha256": "c8c8ef3db6028119dfcbd57c154031b53440ab3759471129f2b9e875725053fb",
+        "git_tree": "7ba962bcec2597c1e0c297aec32ee39112f227d1",
+        "original_zip_sha256": "9267aa0d9d9f6084054fcdd4fa058168babafe46a1868eb996c716cbf75fca7e"
+      }
+    ],
+    "original_zip_members_and_crc": "VERIFIED",
+    "historical_latest_delta": "icon only versus mount/backup",
+    "whole_parent_archive_rehash": "NOT_PERFORMED"
+  },
+  "selected_files": {
+    "SKILL.md": "6b3c54b1bab91c43831fda95c0b7b08ebb8d6cdd35f3565f1c1bad566ac74513",
+    "agents/openai.yaml": "ccdba01eff15301fbf2c51c3c3c7f81e58717aa1987d874e1ce61eb101e46e40",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/discrete_thermal_network.json": "a4c8a3e29bd1718715f159dc6710acd3468a4b2bb14194ee7d17d8598b4b6f7b",
+    "examples/fault_tolerant_paths.json": "f0f91a7e90a86ee031f2a61fbaf2eb684913187b0e76eac5dd47a3de01afba59",
+    "examples/joint_thermal_order.json": "6877f61517aa45b0c956c892f797f4cee754f41c01c2b5264ef42c8405599af6",
+    "examples/protocol_fixed_total.json": "7ed184e7f70ec0e8f4586ae5b7d125fd1e84f2583469571fc03898aa300fd238",
+    "examples/protocol_one_edge.json": "048b1dde860552e3d8ac150777c5fdc641931c1916c3bf1713a61186ca879113",
+    "examples/protocol_spectral_design.json": "3a5ac11bbe5a26b77ce821ea79366af7152a7f22e56c84dcfd9bff277f14da95",
+    "examples/reciprocal_obstruction.json": "94d34f4a96e180bd0834620d47b490a2f26e875e1381ef89fabf235f92726d89",
+    "examples/robust_laminate.json": "3bddb0a6a5becb19e288443c420c4ea6669ee0b1e84e8d301354234026e7f325",
+    "examples/robust_silent_tie.json": "ac7c48d6d27b9b3a664a5949fe6fb76e2ac103c06f731a098be7247975b48e0b",
+    "examples/thermal_order_inventory.json": "a6d3ddae248cbdebabcf8f0f7e36be36d6e7c0ec128ff507efbc48eaa1c5f54d",
+    "references/inverse-design-operations.md": "edceae75242c32bcc278ef1a6dd42c3d460152871fa73cec43a3b46ce1b26e54",
+    "references/joint-thermal-order-contract.md": "e17fb1e62ae5479105bead28df12b79bc0f9f5b1e304406fd9375adfe8646cbb",
+    "references/material-architectures.md": "da67569ebaf1c3d7ac22b1019dab48fe7ed34a6345448451a981a3aafd4968c0",
+    "references/protocol-reversal-spectrum.md": "4058fa13a43c0f99bbd3e3add58c2f9ff23a3fbbd921352cd8b6cf2054696b19",
+    "references/robust-tie-and-cascades.md": "dd9e79169677f1cce435004bcbfde58b389456b377fec670b7d9e463e4dd97b1",
+    "references/robust-tie-contract.md": "a3cf2d54f8ca38af1abeb70cded3820e578d566895f005ec5123bd0448925b03",
+    "references/sources.md": "95dee4f45d49d7541ff8f9d9916a69cbaf1742e3250715b434ebdddef4bca4da",
+    "references/thermal-order-design.md": "e445b2a34be136860335cd610d706a210cd74ebe2a77c8715cd802249916571b",
+    "references/tool-contract.md": "fbde4450ac5e59df0330e776d5299532cc87859ab78329052d5a9cea5136dfc6",
+    "references/transport-bounds.md": "7b1fb0deeef5b9c2d56e76d9b3e57c296efb71c1bd0ea1717b92d6d0f43d4dad",
+    "references/worked-cases.md": "e9f4c2d25c899178d26ad8eac5f09ff87213725bdcd94d5e6e4bfc1c8a6c3665",
+    "scripts/inverse_design.py": "f05e9a7f3ff66867b27337f15ecdecc629ad51e8ff0559598e4b09307e9e5bb7",
+    "scripts/joint_thermal_order.py": "51ec41e494c0ad701ec1a4d19f44d7fc0477375cfd0aebfd65572d17bdeff854",
+    "scripts/protocol_reversal.py": "626f707555d05ac9b10c3fbcd48c80cb962d8ebeb27dbd1041a6297339ea8a40",
+    "scripts/robust_tie.py": "4a19caef9f1451ec4c8040ef2f6a0679b8de0e70eb8c64a44c66353a7f51ce11",
+    "scripts/thermal_order.py": "512563b789bee02c4d0130943101f5ec48d3fd839f9cf9f21e7e19352819ae2e",
+    "tests/test_joint_thermal_order.py": "ac62e98be05bc286da5c32abd8dcccec62c4b5c70830d67dfea54c9a9fabb170",
+    "tests/test_protocol_reversal.py": "195e25dbb96b96ce71eee199c97817ae31ab396cd1988f4fe341e0a8702807db",
+    "tests/test_robust_tie.py": "ee3c4c5c19f885fa520e2f8ca6c87ca738fb78b13fc15e0890a24309aff68c65",
+    "tests/test_thermal_order.py": "7cf11cfa02f847796f2d34d8ff2844c33b3276fef75c5b0930ec093a1d5e7381"
+  },
+  "package_sha256": "186bea0b1f5327643a7489279a7b4457a16defb415e11fb72f7ae6fe5d15907d",
+  "package_bytes": 72375,
+  "selected_git_tree": "3ea5287d246db0f3eff07bd7a4ac87123021e99b",
+  "functional_delta": "Retain all prior physical inverse design operations; add exact common intact thermal layer order across finite cases and two-sided first-moment bands, fixed boundary layers and forbidden neighbors. Subset/state moment-vector DP preserves multiplicities and an exact maximum signed margin witness; distinguishes joint infeasibility from no legal order. No full transient, continuous uncertainty, physical validation or model-benefit claim.",
+  "operation_dispositions": {
+    "historical_operations": "PRESERVED",
+    "fixed_single_case_thermal_order": "PRESERVED_BYTE_IDENTICAL",
+    "protocol_reversal_and_spectral_design": "PRESERVED_BYTE_IDENTICAL",
+    "path_bank_and_laminate_and_discrete_network": "PRESERVED_BYTE_IDENTICAL",
+    "robust_tie": "PRESERVED_BYTE_IDENTICAL",
+    "common_multi_case_intact_order": "ADDED_DISTINCT_OPTIONAL_OPERATION"
+  },
+  "local_evidence": {
+    "baseline": 51,
+    "new": 9,
+    "all": 60,
+    "generated_cases": 36,
+    "independent_permutations": 2622,
+    "preserved_files": 28,
+    "changed": [
+      "SKILL.md"
+    ],
+    "added": [
+      "examples/joint_thermal_order.json",
+      "references/joint-thermal-order-contract.md",
+      "scripts/joint_thermal_order.py",
+      "tests/test_joint_thermal_order.py"
+    ],
+    "historical_full_cli_replay": "TIMEOUT_INCOMPLETE_NO_EQUIVALENCE_CLAIM",
+    "baseline_tests": "PASS",
+    "new_tests": "PASS_AFTER_RED",
+    "combined_tests": "PASS",
+    "environment": "Python 3.13.5; NumPy 2.3.5; SciPy 1.17.0",
+    "example": {
+      "band": [
+        "27/75",
+        "29/75"
+      ],
+      "common_delays": [
+        "28/75",
+        "28/75"
+      ],
+      "margin": "1/75",
+      "joint_orders": 12,
+      "total_orders": 120,
+      "distinct_joint_vectors": 8,
+      "individually_feasible_orders": [
+        48,
+        48
+      ],
+      "incompatible_lower_bound_margin": "-1/25"
+    }
+  },
+  "validation": {
+    "package_validator": "PASS",
+    "zip_integrity": "PASS",
+    "remote_owner_tree": "MATCH_33_BLOBS",
+    "repository_wide": "PENDING_PR_CI",
+    "required_ci_step": "W06F2.2 physical inverse shared thermal order and preserved model regressions",
+    "dependency_pins": {
+      "numpy": {
+        "version": "2.3.5",
+        "sha256": "fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520",
+        "filename": "numpy-2.3.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "index": "https://pypi.org/simple/numpy/",
+        "hash_crosscheck": "https://github.com/trailofbits/scribe/blob/main/uv.lock"
+      },
+      "scipy": {
+        "version": "1.17.0",
+        "sha256": "00fb5f8ec8398ad90215008d8b6009c9db9fa924fd4c7d6be307c6f945f9cd73",
+        "filename": "scipy-1.17.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "source": "https://pypi.org/project/scipy/1.17.0/"
+      },
+      "policy": "Isolated owner venv; exact wheel hashes; no change to previous CI dependencies."
+    }
+  },
+  "limits": [
+    "Ideal 1D linear Dirichlet first-moment model, rational finite scenarios, 1-8 labeled intact layers and 1-4 cases.",
+    "No full-transient or continuous uncertainty guarantee, field/device validation, fabrication qualification or measured cognitive uplift.",
+    "Complete historical CLI output replay timed out; byte preservation and original regression tests observed instead.",
+    "No native installation or whole-parent archive rehash."
+  ],
+  "rollback": {
+    "base_main": "01309a8b187a9620e8d93370af6909d6824116a3",
+    "base_tree": "ba23b1368dfc2173f935411fff4ef7da03564fff",
+    "owner_was_absent": true,
+    "method": "Revert only this admission and dependent receipt after review; preserve prior owners and records."
+  }
+}

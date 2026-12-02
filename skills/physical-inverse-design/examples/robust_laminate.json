@@ -1,0 +1,13 @@
+{
+  "mode": "laminate",
+  "material_a": [
+    1,
+    "6/5"
+  ],
+  "material_b": [
+    9,
+    10
+  ],
+  "parallel_min": 5,
+  "perpendicular_max": "11/5"
+}

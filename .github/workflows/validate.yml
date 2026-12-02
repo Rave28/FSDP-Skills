@@ -293,3 +293,18 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/engineering-tolerance-synthesis/tests -v
           python3 -B skills/engineering-tolerance-synthesis/scripts/recourse.py skills/engineering-tolerance-synthesis/examples/observed-adjustment.json
+      - name: W06F2.2 physical inverse shared thermal order and preserved model regressions
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python3 -m venv "$RUNNER_TEMP/w06f2-physical-venv"
+          # CPython 3.14 Linux x86_64 wheel hashes; fail closed on platform drift.
+          printf '%s\n' \
+            'numpy==2.3.5 --hash=sha256:fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520' \
+            'scipy==1.17.0 --hash=sha256:00fb5f8ec8398ad90215008d8b6009c9db9fa924fd4c7d6be307c6f945f9cd73' > "$RUNNER_TEMP/w06f2-physical-requirements.txt"
+          "$RUNNER_TEMP/w06f2-physical-venv/bin/python" -m pip --isolated --disable-pip-version-check install --index-url https://pypi.org/simple --only-binary=:all: --require-hashes --no-deps --no-cache-dir -r "$RUNNER_TEMP/w06f2-physical-requirements.txt"
+          "$RUNNER_TEMP/w06f2-physical-venv/bin/python" -m pip check
+          "$RUNNER_TEMP/w06f2-physical-venv/bin/python" -B -c 'import numpy, scipy; assert numpy.__version__ == "2.3.5" and scipy.__version__ == "1.17.0"'
+          "$RUNNER_TEMP/w06f2-physical-venv/bin/python" -B -m unittest discover -s skills/physical-inverse-design/tests -v
+          python3 -B skills/physical-inverse-design/scripts/joint_thermal_order.py skills/physical-inverse-design/examples/joint_thermal_order.json
