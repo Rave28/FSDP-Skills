@@ -1,0 +1,215 @@
+{
+  "base_main": "5be418c43b5fbe0df2ba6063a34a341d07e7befb",
+  "base_tree": "af9ccb7da7a3d7c36437cd16e504741e3bfd5c69",
+  "decision": "ENHANCE_DISTINCT_OPTIONAL_OPERATION",
+  "functional_delta": "Preserve event projection, gate and fixed-DAG exact finite-world certificates; add finite ambiguous one-resource FCFS reconstruction with same-world order-changing arrival intervention, compatible observation filter, unique physical job counting, exact target gain and waiting/completion-count extrema.",
+  "limits": [
+    "Exact bounded declared mathematical models only; limits are not proofs of real impossibility.",
+    "No installation, actual service/financial operation, statutory or field validation, or measured cognitive benefit.",
+    "Original historical source corpus is retained offline; no native full repo or account-history completeness inferred."
+  ],
+  "local_evidence": {
+    "added": [
+      "examples/ambiguous-fcfs.json",
+      "references/order-replay.md",
+      "scripts/order_replay.py",
+      "tests/test_order_replay.py"
+    ],
+    "all": 8,
+    "baseline_existing_tests": 0,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "2a119ebaadd71e56a5f55c3e687ae12c31569a083ab4366aef70008f684c66b0",
+    "green": "PASS",
+    "new_generated_cases": 60,
+    "new_test_methods": 8,
+    "preserved_cli_replay": {
+      "comparisons": 6,
+      "records": [
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d367dd4918c147787377a6705e65ac3bb45f35e67c7b12cde7323562f50cadd9",
+          "example": "gate_envelope.json",
+          "exit": 0,
+          "source": "backup",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d367dd4918c147787377a6705e65ac3bb45f35e67c7b12cde7323562f50cadd9",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "4d463668e28e72e6c1c8a01ceaca2c59c9b8d0dc1317d54b7c6a87b8ab6170f8",
+          "example": "near_critical.json",
+          "exit": 0,
+          "source": "backup",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "4d463668e28e72e6c1c8a01ceaca2c59c9b8d0dc1317d54b7c6a87b8ab6170f8",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "837b890c24393b8bc80bff0fc1cc96179c740b01af162f6de87220c04cf8f1a0",
+          "example": "object_projection.json",
+          "exit": 0,
+          "source": "backup",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "837b890c24393b8bc80bff0fc1cc96179c740b01af162f6de87220c04cf8f1a0",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "d367dd4918c147787377a6705e65ac3bb45f35e67c7b12cde7323562f50cadd9",
+          "example": "gate_envelope.json",
+          "exit": 0,
+          "source": "mount",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "d367dd4918c147787377a6705e65ac3bb45f35e67c7b12cde7323562f50cadd9",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "4d463668e28e72e6c1c8a01ceaca2c59c9b8d0dc1317d54b7c6a87b8ab6170f8",
+          "example": "near_critical.json",
+          "exit": 0,
+          "source": "mount",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "4d463668e28e72e6c1c8a01ceaca2c59c9b8d0dc1317d54b7c6a87b8ab6170f8",
+          "status": "MATCH"
+        },
+        {
+          "candidate_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "candidate_stdout_sha256": "837b890c24393b8bc80bff0fc1cc96179c740b01af162f6de87220c04cf8f1a0",
+          "example": "object_projection.json",
+          "exit": 0,
+          "source": "mount",
+          "source_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_stdout_sha256": "837b890c24393b8bc80bff0fc1cc96179c740b01af162f6de87220c04cf8f1a0",
+          "status": "MATCH"
+        }
+      ]
+    },
+    "preserved_files": 10,
+    "red": "MODULE_NOT_FOUND_BEFORE_IMPLEMENTATION",
+    "tests_log_sha256": "c15850d3f19501b6c2d3a9f67453cc507b9e7f862b7b94228d3369e56302a1d4"
+  },
+  "name": "process-mining-and-operational-discovery",
+  "operation_dispositions": {
+    "baseline_resources_except_entrypoint": "PRESERVED_BYTE_IDENTICAL",
+    "entrypoint": "ADDITIVE_EXTENSION_WITH_VERSION_LABEL",
+    "historical_operation_replay": "MATCH",
+    "new_operation": "ADDED_DISTINCT_OPTIONAL_OPERATION"
+  },
+  "package_bytes": 22797,
+  "package_sha256": "931d2cd170440d0ddb3b2b866e9a429e63e4c008d25c81ca0ab4eeb9be60720c",
+  "rollback": {
+    "base_main": "5be418c43b5fbe0df2ba6063a34a341d07e7befb",
+    "base_tree": "af9ccb7da7a3d7c36437cd16e504741e3bfd5c69",
+    "method": "Revert only this admission and dependent receipt after review.",
+    "owner_was_absent": true
+  },
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "e3e676c1f6890b1805af2af9ddfea517c33426fe13870b6d5c229c34c835e436",
+    "agents/openai.yaml": "edbba528d41f51fb86b81cdba8713f566b07162d64ef4070b317dbf241219ed3",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/ambiguous-fcfs.json": "35a088ff5c301ae9b1034eaa4686ba840510ebcd88e59a3884abb62a152c28c0",
+    "examples/gate_envelope.json": "4814e72f865e4cec55ddfacf585188013166d47ee51481ec0e97cc643d6f4221",
+    "examples/near_critical.json": "113ec0443d42f27b6c3e3163e8859b3187803eda21344061a4a614ee7f817911",
+    "examples/object_projection.json": "94ce7666fa5aaec06797168dafae99d50fc6c57847ebbfbeaec8ef225e850816",
+    "references/counterfactual-certificates.md": "712025c8598b3c8e423c49dc7485157e5bb4c161e904859a96eaf311bcf3d9b4",
+    "references/event-semantics.md": "a1b6b402353cf87568c7cced62f71e394b4aaa808135bb8fa9c1956eb86897e4",
+    "references/helper-contract.md": "617427ce4dc8858052fa59a75b46daa5ad15ae76b583f18d1d6eef43c0811b2c",
+    "references/order-replay.md": "00379ed0b631e39c4e68efcf6e534bac68c1bee61c8e6a7f4f14204e22e33703",
+    "references/research-basis.md": "a125ae94372a1b022593ef3c335cbad247bc5e61bf56f19b973dd2c81a29c882",
+    "scripts/operational.py": "203e4f0017628061f3a87bf2677b235bc442af575f826a96def6008622fa9d1c",
+    "scripts/order_replay.py": "03c27cbc4333a978c436fe3787dd2747965cbfdb4d5be52bbdfd10ba7319b353",
+    "tests/test_order_replay.py": "d0f10032933953936322f3357758b5d6effd434b582d4f6a6156b008d71f1abc"
+  },
+  "selected_git_blobs": {
+    "SKILL.md": "76287a42e6e4bc926e4b1e13b0eb1208fe355210",
+    "agents/openai.yaml": "91a8a8d3c05840eb66a2cdf4caba5c7711a5c3bc",
+    "assets/icon.svg": "2468028d1ed0fc8009b1fc45e7bb027adaf0d079",
+    "examples/ambiguous-fcfs.json": "6304217b9fadeefb1e1193aca696965d81c38a94",
+    "examples/gate_envelope.json": "0fba0539df7d4d95e2da5800692c36a15b2f6787",
+    "examples/near_critical.json": "acb2fce5bd4d50f76bb0ca84f4f34b80058e2436",
+    "examples/object_projection.json": "2c0ead3436cdebe6e9667035842a81604c303f1a",
+    "references/counterfactual-certificates.md": "820d93414933b04311f4067883250157421f71d4",
+    "references/event-semantics.md": "52ad6179184c7d7192aea6edc6a87cc04aa62802",
+    "references/helper-contract.md": "ab4c459a4a584951000fb499c8815cfe33dc2ba6",
+    "references/order-replay.md": "d702ea58b48edc279786bcab24f27fd6022016bb",
+    "references/research-basis.md": "e72de721d1e096963c95f4bbef3fdf554f8b6efb",
+    "scripts/operational.py": "ceb6bc596f520342c45038b279175860ebeccc11",
+    "scripts/order_replay.py": "b922bbebdcbb4aa29319d4227628d44a4af63133",
+    "tests/test_order_replay.py": "ace3f7f45decf1d46f4ef7806388f3c97ed7d2e9"
+  },
+  "selected_git_tree": "17ef2173693a6cc4d83ab3f4e09643ffb77d83eb",
+  "source_binding": {
+    "backup_entry": "c1982a15d061899ab8001c20fee0d8a9bc6d302540291a4571e244c9ffb7781e",
+    "backup_files": {
+      "SKILL.md": "c1982a15d061899ab8001c20fee0d8a9bc6d302540291a4571e244c9ffb7781e",
+      "agents/openai.yaml": "edbba528d41f51fb86b81cdba8713f566b07162d64ef4070b317dbf241219ed3",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/gate_envelope.json": "4814e72f865e4cec55ddfacf585188013166d47ee51481ec0e97cc643d6f4221",
+      "examples/near_critical.json": "113ec0443d42f27b6c3e3163e8859b3187803eda21344061a4a614ee7f817911",
+      "examples/object_projection.json": "94ce7666fa5aaec06797168dafae99d50fc6c57847ebbfbeaec8ef225e850816",
+      "references/counterfactual-certificates.md": "712025c8598b3c8e423c49dc7485157e5bb4c161e904859a96eaf311bcf3d9b4",
+      "references/event-semantics.md": "a1b6b402353cf87568c7cced62f71e394b4aaa808135bb8fa9c1956eb86897e4",
+      "references/helper-contract.md": "617427ce4dc8858052fa59a75b46daa5ad15ae76b583f18d1d6eef43c0811b2c",
+      "references/research-basis.md": "a125ae94372a1b022593ef3c335cbad247bc5e61bf56f19b973dd2c81a29c882",
+      "scripts/operational.py": "203e4f0017628061f3a87bf2677b235bc442af575f826a96def6008622fa9d1c"
+    },
+    "baseline": "backup",
+    "baseline_files": {
+      "SKILL.md": "c1982a15d061899ab8001c20fee0d8a9bc6d302540291a4571e244c9ffb7781e",
+      "agents/openai.yaml": "edbba528d41f51fb86b81cdba8713f566b07162d64ef4070b317dbf241219ed3",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/gate_envelope.json": "4814e72f865e4cec55ddfacf585188013166d47ee51481ec0e97cc643d6f4221",
+      "examples/near_critical.json": "113ec0443d42f27b6c3e3163e8859b3187803eda21344061a4a614ee7f817911",
+      "examples/object_projection.json": "94ce7666fa5aaec06797168dafae99d50fc6c57847ebbfbeaec8ef225e850816",
+      "references/counterfactual-certificates.md": "712025c8598b3c8e423c49dc7485157e5bb4c161e904859a96eaf311bcf3d9b4",
+      "references/event-semantics.md": "a1b6b402353cf87568c7cced62f71e394b4aaa808135bb8fa9c1956eb86897e4",
+      "references/helper-contract.md": "617427ce4dc8858052fa59a75b46daa5ad15ae76b583f18d1d6eef43c0811b2c",
+      "references/research-basis.md": "a125ae94372a1b022593ef3c335cbad247bc5e61bf56f19b973dd2c81a29c882",
+      "scripts/operational.py": "203e4f0017628061f3a87bf2677b235bc442af575f826a96def6008622fa9d1c"
+    },
+    "exact_current_mount_compared": true,
+    "handoff": "FSDP-RM1-W06F1-20261202",
+    "handoff_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "historical": [],
+    "mount_backup_delta": {
+      "added": [],
+      "changed": [],
+      "removed": []
+    },
+    "mount_files": {
+      "SKILL.md": "c1982a15d061899ab8001c20fee0d8a9bc6d302540291a4571e244c9ffb7781e",
+      "agents/openai.yaml": "edbba528d41f51fb86b81cdba8713f566b07162d64ef4070b317dbf241219ed3",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/gate_envelope.json": "4814e72f865e4cec55ddfacf585188013166d47ee51481ec0e97cc643d6f4221",
+      "examples/near_critical.json": "113ec0443d42f27b6c3e3163e8859b3187803eda21344061a4a614ee7f817911",
+      "examples/object_projection.json": "94ce7666fa5aaec06797168dafae99d50fc6c57847ebbfbeaec8ef225e850816",
+      "references/counterfactual-certificates.md": "712025c8598b3c8e423c49dc7485157e5bb4c161e904859a96eaf311bcf3d9b4",
+      "references/event-semantics.md": "a1b6b402353cf87568c7cced62f71e394b4aaa808135bb8fa9c1956eb86897e4",
+      "references/helper-contract.md": "617427ce4dc8858052fa59a75b46daa5ad15ae76b583f18d1d6eef43c0811b2c",
+      "references/research-basis.md": "a125ae94372a1b022593ef3c335cbad247bc5e61bf56f19b973dd2c81a29c882",
+      "scripts/operational.py": "203e4f0017628061f3a87bf2677b235bc442af575f826a96def6008622fa9d1c"
+    },
+    "no_historical_tree_index": true,
+    "original_packages": [],
+    "seed_entry_pin": null,
+    "whole_backup_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+  },
+  "stage": "W06G2.2",
+  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "validation": {
+    "dependencies": "Python standard library only",
+    "local_owner_suite": "PASS",
+    "package_validator": "PASS",
+    "repository_wide": "PENDING_PR_CI",
+    "zip_integrity": "PASS",
+    "remote_owner_tree": "MATCH_15_BLOBS",
+    "required_ci_step": "W06G2.2 ambiguous FCFS reconstruction and preserved process regressions"
+  },
+  "version": "1.1-local"
+}

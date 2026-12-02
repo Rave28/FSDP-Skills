@@ -1,5 +1,17 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06G2.2 locally verified, admission pending
+
+Process Mining and Operational Discovery v1.1-local; exact 15-file owner tree `17ef2173693a6cc4d83ab3f4e09643ffb77d83eb`. Preserve ten unchanged resources and extend entrypoint with four additions. No indexed historical tree or seed pin in the source register; exact current mounted and backup source maps agree. Reconstruct finite true-arrival/tie candidates consistent with baseline observations and replay an order-changing FCFS intervention in the same worlds. 8/8 new tests, 60 independent permutation-oracle cases and six matching preserved CLI comparisons. Example target gain extrema [-5,0], four compatible worlds, completion gain [-1,0]; shared physical job counts once. No real log completeness or causal improvement claim.
+
+165 reconciled, 24 ordinary pending, two IN_PROGRESS on candidate branch, 16 special, 48 excluded. W06G2 0/3 recorded; 36/48 effective batches closed. Queueing merged, exact push/receipt verification separate.
+
+## Next exact run card — W06G2.2 remote admission
+
+`W06G2_02_COMPLETE_REMOTE_ADMISSION_AND_VERIFY`
+
+Stage on the observed queueing merge. Merge only after preceding exact push CI and this PR CI succeed. Distinct owner receipts follow individual verification, cumulative receipt closure after all three. Preserve all prior owners and protected/excluded scope.
+
 ## Current checkpoint — W06G2.1 locally verified, admission pending
 
 Queueing Service System Design v1.2-local; exact 20-file owner tree `da20cc6101b5dc726cdeddf8979e254db496c9df`. Preserve 15 unchanged files, extend entrypoint and add four resources. Finite common offered-demand menu, pre-service cap, FCFS deadline completions, rejection and terminal backlog, exact accrued waiting area and per-world service floors. 35/35 tests (27 preserved, eight new), 100 independent per-job replay comparisons, 22 matching historical CLI comparisons. Example: zero wait at cap 1 hides loss (expected completions 2); cap 3 completes 3 with accrued wait 3/2 and is the only feasible offered design. No native installation, empirical service guarantee or measured model benefit.

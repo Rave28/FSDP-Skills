@@ -1,0 +1,9 @@
+{
+  "mode": "gate",
+  "start": 10,
+  "advance": 3,
+  "unchanged_max_interval": [
+    "8.1",
+    "8.5"
+  ]
+}

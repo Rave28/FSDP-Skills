@@ -1,0 +1,167 @@
+{
+  "mode": "projection",
+  "object_type": "order",
+  "log": {
+    "eventTypes": [
+      {
+        "name": "created",
+        "attributes": []
+      },
+      {
+        "name": "registered",
+        "attributes": []
+      },
+      {
+        "name": "service_start",
+        "attributes": []
+      },
+      {
+        "name": "service_end",
+        "attributes": []
+      }
+    ],
+    "objectTypes": [
+      {
+        "name": "order",
+        "attributes": []
+      },
+      {
+        "name": "batch",
+        "attributes": []
+      },
+      {
+        "name": "machine",
+        "attributes": []
+      }
+    ],
+    "objects": [
+      {
+        "id": "O1",
+        "type": "order",
+        "attributes": [],
+        "relationships": []
+      },
+      {
+        "id": "O2",
+        "type": "order",
+        "attributes": [],
+        "relationships": []
+      },
+      {
+        "id": "B1",
+        "type": "batch",
+        "attributes": [],
+        "relationships": [
+          {
+            "objectId": "O1",
+            "qualifier": "contains"
+          },
+          {
+            "objectId": "O2",
+            "qualifier": "contains"
+          }
+        ]
+      },
+      {
+        "id": "M1",
+        "type": "machine",
+        "attributes": [],
+        "relationships": []
+      }
+    ],
+    "events": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-01-01T00:00:00+00:00",
+        "attributes": [],
+        "relationships": [
+          {
+            "objectId": "O1",
+            "qualifier": "order"
+          }
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "created",
+        "time": "2026-01-01T00:00:00+00:00",
+        "attributes": [],
+        "relationships": [
+          {
+            "objectId": "O2",
+            "qualifier": "order"
+          }
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "registered",
+        "time": "2026-01-01T00:04:00+00:00",
+        "attributes": [],
+        "relationships": [
+          {
+            "objectId": "B1",
+            "qualifier": "batch"
+          },
+          {
+            "objectId": "O1",
+            "qualifier": "order"
+          },
+          {
+            "objectId": "O2",
+            "qualifier": "order"
+          }
+        ]
+      },
+      {
+        "id": "e4",
+        "type": "service_start",
+        "time": "2026-01-01T00:10:00+00:00",
+        "attributes": [],
+        "relationships": [
+          {
+            "objectId": "B1",
+            "qualifier": "batch"
+          },
+          {
+            "objectId": "O1",
+            "qualifier": "order"
+          },
+          {
+            "objectId": "O2",
+            "qualifier": "order"
+          },
+          {
+            "objectId": "M1",
+            "qualifier": "resource"
+          }
+        ]
+      },
+      {
+        "id": "e5",
+        "type": "service_end",
+        "time": "2026-01-01T00:12:00+00:00",
+        "attributes": [],
+        "relationships": [
+          {
+            "objectId": "B1",
+            "qualifier": "batch"
+          },
+          {
+            "objectId": "O1",
+            "qualifier": "order"
+          },
+          {
+            "objectId": "O2",
+            "qualifier": "order"
+          },
+          {
+            "objectId": "M1",
+            "qualifier": "resource"
+          }
+        ]
+      }
+    ]
+  }
+}

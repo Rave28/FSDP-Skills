@@ -1,0 +1,42 @@
+{
+  "jobs": [
+    {
+      "id": "long",
+      "arrivals": [
+        2,
+        3
+      ],
+      "duration": 5,
+      "objects": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "target",
+      "arrivals": [
+        1
+      ],
+      "duration": 1,
+      "objects": [
+        "B"
+      ]
+    }
+  ],
+  "tie_priorities": [
+    [
+      "long",
+      "target"
+    ],
+    [
+      "target",
+      "long"
+    ]
+  ],
+  "advance": {
+    "long": 2
+  },
+  "target": "target",
+  "horizon": 4,
+  "observations": {}
+}

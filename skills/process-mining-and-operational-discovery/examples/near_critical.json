@@ -1,0 +1,89 @@
+{
+  "mode": "network",
+  "source": "origin",
+  "target": "end",
+  "edges": [
+    {
+      "id": "resource",
+      "from": "origin",
+      "to": "start"
+    },
+    {
+      "id": "inputs",
+      "from": "origin",
+      "to": "start"
+    },
+    {
+      "id": "policy",
+      "from": "origin",
+      "to": "start"
+    },
+    {
+      "id": "floor",
+      "from": "origin",
+      "to": "start"
+    },
+    {
+      "id": "service",
+      "from": "start",
+      "to": "end"
+    }
+  ],
+  "worlds": [
+    {
+      "id": "resource",
+      "weights": {
+        "resource": 10,
+        "inputs": 4,
+        "policy": 9,
+        "floor": 4,
+        "service": 2
+      }
+    },
+    {
+      "id": "inputs",
+      "weights": {
+        "resource": 4,
+        "inputs": 10,
+        "policy": 9,
+        "floor": 4,
+        "service": 2
+      }
+    },
+    {
+      "id": "tie",
+      "weights": {
+        "resource": 10,
+        "inputs": 10,
+        "policy": 9,
+        "floor": 4,
+        "service": 2
+      }
+    },
+    {
+      "id": "logging_delay",
+      "weights": {
+        "resource": 4,
+        "inputs": 4,
+        "policy": 4,
+        "floor": 4,
+        "service": 2
+      }
+    }
+  ],
+  "observations": {
+    "start": [
+      10,
+      10
+    ],
+    "end": [
+      12,
+      12
+    ]
+  },
+  "reductions": {
+    "resource": 3,
+    "inputs": 3
+  },
+  "required_gain": 2
+}
