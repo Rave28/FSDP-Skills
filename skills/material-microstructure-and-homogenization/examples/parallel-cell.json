@@ -1,0 +1,34 @@
+{
+  "mode": "periodic",
+  "nodes": 1,
+  "measure": 1,
+  "edges": [
+    {
+      "tail": 0,
+      "head": 0,
+      "shift": [
+        1,
+        0
+      ],
+      "conductance": 1
+    },
+    {
+      "tail": 0,
+      "head": 0,
+      "shift": [
+        1,
+        0
+      ],
+      "conductance": 3
+    },
+    {
+      "tail": 0,
+      "head": 0,
+      "shift": [
+        0,
+        1
+      ],
+      "conductance": 2
+    }
+  ]
+}

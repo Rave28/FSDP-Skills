@@ -2309,6 +2309,30 @@
       "version": "1.1-local"
     },
     {
+      "name": "material-microstructure-and-homogenization",
+      "version": "1.1-local",
+      "source": "provenance/reconciliation/material-microstructure-and-homogenization.json",
+      "status": "ADMITTED",
+      "native_installation": "NOT_VERIFIED",
+      "last_change_note": "Recover FPMR-004 joint reciprocal scalar-property hierarchy and extend to exact arbitrary phase-value/fraction target pairs, minimum-coupling thresholds across all four transverse macroscopic boundary combinations, sharp multiplicative reciprocal-error correction, algebraic laminate construction and direct certificate replay. Preserve original laminate/cell solvers and examples.",
+      "files": {
+        "SKILL.md": "8d8d555e46b562a850149110dc1045ac2a1f61be46f96eafbf3d706ac8e660d5",
+        "agents/openai.yaml": "fdd9a85892f9fbbd74677c7004ebbd9edf6cf36dfa91d512b6469f97f401d678",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/anisotropic-laminate.json": "05f46966c3e4a3dc8b253052704abd8de917fbeefaceebd22558545ce20558f2",
+        "examples/parallel-cell.json": "43d2177d788cc8e635c0b336c1f375f4598b828853b90393c4cf011d0c831cc5",
+        "examples/periodic-cell.json": "b403ee69067feede5d2f7efaddfaaf0ab1f8535f27437798a771e77066e3a555",
+        "examples/reciprocal-hierarchy.json": "9e8765b194045a426f5bab5385391c9b5a0e4de3ab296191e51ab8c35f125e79",
+        "references/hierarchical-reciprocal-design.md": "e0306ae546df060609649fe9b601e4ce8c3a1a4a68efc234b635822115048e44",
+        "references/homogenization-contract.md": "a638ee2b059acdd077da20b567edd57003bec8212d3ca8a868bcb1ce1158813a",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/hierarchy.py": "bbccf9d446863095daf0a5dc069d77a45ff1e3f9880faf6e771933e003f24f8d",
+        "scripts/homogenize.py": "702bd3d5f917e4b9c03ee1f4e4566872f84ea83811684003902e38dd323883a7",
+        "tests/test_hierarchy.py": "473efca2c63a7cd7e22d30dc39c2e4c8fd129dc827056f1a6ecd9c119b6ea6d6",
+        "tests/test_homogenize.py": "73ee982e5464ab694ae4e2c8561b0983c2a139a6a99e1de45dc036c7278ebe9e"
+      }
+    },
+    {
       "files": {
         "SKILL.md": "1822c7cf4b35fd109ee2bd186bdc450ff7454d78f735a6df3ebf0288d29286c0",
         "agents/openai.yaml": "80839296a9b5247ae4fe645bb97f3d20311f6f7426ba9bdfd3c14d328fe55c16",

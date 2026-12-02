@@ -1,0 +1,47 @@
+{
+  "mode": "periodic",
+  "nodes": 2,
+  "measure": 1,
+  "edges": [
+    {
+      "tail": 0,
+      "head": 1,
+      "shift": [
+        0,
+        0
+      ],
+      "conductance": 1
+    },
+    {
+      "tail": 1,
+      "head": 0,
+      "shift": [
+        1,
+        0
+      ],
+      "conductance": 3
+    },
+    {
+      "tail": 0,
+      "head": 0,
+      "shift": [
+        0,
+        1
+      ],
+      "conductance": 2
+    }
+  ],
+  "gradient": [
+    1,
+    0
+  ],
+  "trial_potential": [
+    0,
+    0
+  ],
+  "trial_flux": [
+    "1/2",
+    "1/2",
+    0
+  ]
+}

@@ -1,5 +1,10 @@
 # Changelog
 
+## W06F1.4 candidate — reciprocal hierarchy and boundary-aware co-design (2026-12-02)
+
+- Recover FPMR-004 conditional derivation, extend to exact phase-inventory-preserving joint target and robust threshold feasibility, minimum coupling, four transverse boundary combinations, algebraic orientation and direct certificate replay. Preserve all original operations; 28 local tests, 64 direct hierarchy cases and 256 associated boundary-threshold cases, 100 original generated cases, three byte-identical original CLI outputs; 14 exact package members. Candidate Git tree `43cbf0680123072aacce838e69f058887b60ad24`.
+- One owner only; PR and main CI pending. A11 original geometry and stiffness remain incomplete; preserve previous and protected/excluded owners. No material validation, native installation or measured cognitive benefit.
+
 ## W06F1.3 energy/exergy owner admitted (2026-12-02)
 
 - Exact finite utility-menu owner tree `ea2cb58d9271be5c9c8cf8ce815280854c1bce88`; 22/22 local methods, 100 new independent enumeration cases, three original CLI results byte-identical, 80 supplementary scale/certificate checks and a feasible suboptimal false-certificate rejection. Preserve prior heat/work and recovery operations. PR #93 CI 46911066085 and main CI 46911320648 each successful (74/74); merge `97906c19fa9c845c10147423843165754797acdc`, reviewed tree `43e5c959b962766e09ab74ab8f3a7eda9f2f2eec`.
