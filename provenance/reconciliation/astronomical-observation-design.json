@@ -3,7 +3,7 @@
   "stage": "W06D2.1",
   "version": "1.0.1-local",
   "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
-  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "state": "RECONCILED_MERGED_MAIN_CI_SUCCESS",
   "base_main": "9bafda30e487fcea0c65d2bf6254629dd89ed9d7",
   "base_tree": "36cbe4f01a376c07f6c84f07ff374d33795bd062",
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
@@ -90,10 +90,35 @@
   },
   "validation": "Local original and new unittest suite 14/14; original CLI byte-identical; quick_validate and package_skill succeeded; complete nine-member ZIP map and CRC verified; exact remote owner tree matches local Git tree.",
   "limits": [
-    "Complete local clone unavailable (DNS). Repository-wide CI and remote admission pending.",
+    "Complete local clone unavailable (DNS) during development; exact remote PR and main CI observed successful. Receipt-only closure verification is separate.",
     "Declared finite periodic piecewise-constant flux model, uniform exposure, independent bounded errors and unknown shared additive offset only. Unknown fields fail closed. No actual telescope evidence or statistical significance.",
     "Search cap remains finite; no unmodeled mechanism exclusion or physical calibration claim.",
     "No other W06D2 owner development, protected replay, excluded-owner work, native installation or measured model benefit."
   ],
-  "rollback": "Scoped PR revert preserving every prior admitted owner tree and historical evidence."
+  "rollback": "Scoped PR revert preserving every prior admitted owner tree and historical evidence.",
+  "local_state_before_remote_admission": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "observed_remote_admission": {
+    "pr": 77,
+    "pr_head": "4c4611ec3b48dae915cf019c786b23f63287bf9b",
+    "pr_ci": 46810958042,
+    "pr_ci_conclusion": "success",
+    "pr_test_merge": "7eeb0e56fbbbbc4db24980971af4e039816c9bb8",
+    "merge": "e6efafc963e9d58abe2582536b2b34745934edb1",
+    "reviewed_repository_tree": "634b3cf86ed8eccf7695e1d18c9de626cc62ad84",
+    "observed_main_tree": "634b3cf86ed8eccf7695e1d18c9de626cc62ad84",
+    "main_ci": 46811108888,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06D2.1 astronomical exposure and model-boundary regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "scope": "Exact selected nine-file owner admitted; 137 prior repository Skill trees preserved. PR logs explicitly show 14/14 tests; exact main CI including owner tests successful. No native installation or measured model benefit."
+  }
 }

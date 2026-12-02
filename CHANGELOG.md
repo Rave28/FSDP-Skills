@@ -1,5 +1,9 @@
 # Changelog
 
+## W06D2.1 admitted (2026-12-02)
+
+- PR #77 CI 46810958042 successful; merge `e6efafc963e9d58abe2582536b2b34745934edb1` and exact main tree `634b3cf86ed8eccf7695e1d18c9de626cc62ad84`; main CI 46811108888 successful. Retain exact tested owner and all previous Skill trees. Reconcile one workfront row; W06D2 stays open at 1/3, 137 active reconciled, 54 pending, 16 special, 48 excluded. No protected/excluded work, native installation or model-benefit claim.
+
 ## W06D2.1 candidate — astronomical observation model boundary (2026-12-02)
 
 - Reconcile exact backup and historical owner; preserve all supported exposure-integrated observation and scheduling mechanisms. Repair four silently ignored unsupported-field cases; seven original plus seven new public synthetic test methods pass, original CLI output byte-identical.

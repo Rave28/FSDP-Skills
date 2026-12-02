@@ -1,5 +1,19 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06D2.1 admitted; W06D2 remains open
+
+Astronomical Observation Design 1.0.1-local REPAIR_MODEL_FIELD_BOUNDARY: exact nine-file owner tree `16f2cd4ac7f15a656142215508aa59ac93dc8268`, prior local 14/14 tests and byte-identical CLI output. PR #77 head `4c4611ec3b48dae915cf019c786b23f63287bf9b`, PR CI 46810958042 successful (14 tests observed in job logs), merged `e6efafc963e9d58abe2582536b2b34745934edb1`, exact reviewed/main tree `634b3cf86ed8eccf7695e1d18c9de626cc62ad84`, main push CI 46811108888 successful including required astronomical regressions. Preserve 137 previous owner trees and all earlier evidence. Receipt-only closure verification separate. No native installation or measured model improvement.
+
+137 active reconciled, 54 ordinary pending, 16 special, 48 excluded; no in-progress or blocked rows. W06D2 active owners completed 1/3; 29/48 effective batches closed. Optical and multimodal owners remain REVIEW_PENDING. W02H, frozen studies, W04D browser-runtime gap and excluded families unchanged.
+
+## Next exact run card — W06D2.2 (not started)
+
+`W06D2_02_OPTICAL_SYSTEM_SYNTHESIS_CUMULATIVE_RECONCILIATION`
+
+Rebind the live base, exact optical owner source and historical resource closure. Preserve paraxial ray-transfer, aperture constraints and explicit model versus physical validity. Develop a discriminating constructive witness and adversarial model-boundary case where needed. Preserve independently admitted owners, protected and excluded work. Begin on fresh scoped request.
+
+## Previous checkpoints (retained for provenance)
+
 ## Current checkpoint — W06D2.1 candidate verified; remote admission pending
 
 Astronomical Observation Design 1.0.1-local REPAIR_MODEL_FIELD_BOUNDARY. Nine selected files, five unchanged mount files, three repaired paths and one new regression file. Exact backup, seven-file historical map and original owner ZIP/vault verified; seed entry pin matches but whole seed unverified. Four reproduced unsupported-field failures repaired; seven original, four repair and three fresh contrast tests passed (14 total); original CLI output byte-identical. Exact selected Git owner tree `16f2cd4ac7f15a656142215508aa59ac93dc8268` verified against local. Owner row IN_PROGRESS until exact PR/main CI. 136 reconciled, 54 ordinary pending, one in progress, 16 special, 48 excluded; 29/48 active batches closed. W06D2 is not closed; optical and multimodal owners remain REVIEW_PENDING. No protected/excluded work, installation or measured model benefit.
