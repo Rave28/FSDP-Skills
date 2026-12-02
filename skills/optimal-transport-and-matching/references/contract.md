@@ -1,0 +1,9 @@
+# Finite transport contract
+
+Input `supply` and `demand` (1..16 entries each, exact nonnegative rational values, equal positive total mass), rectangular `cost` with integer/rational string entries, `null` for forbidden arcs. Mode `min` (default), `range` (minimum and maximum of supplied cost as scalar functional), or `verify` with a `certificate` containing `plan`, `row_potential`, `column_potential` for the minimization cost.
+
+Network: source-to-row capacities a_i, row-to-column allowed capacity total+1, column-to-sink capacities b_j. Successive shortest residual paths (Bellman-Ford with rational costs) augment from zero flow. Initial forward network is acyclic; shortest augmenting paths preserve absence of negative residual cycles. Bound at 10000 augmentations; report SEARCH_LIMIT, not infeasibility. Once balanced, compute residual shortest potentials using zero initial distances at all nodes. Forward arcs enforce u_i+v_j<=c_ij; reverse arcs on positive flow enforce equality. Verify marginal and forbidden constraints and primal=dual directly. Weak duality then certifies global optimum regardless of solver trajectory. In `range`, maximum certificate is for negated cost; negate its objective. All scalar intermediate values are attainable by convex mixture of the two plans.
+
+If sink unreachable before balance, source-reachable rows and their allowed-neighbor columns give a strict Hall mass deficit; their allowed arcs cannot saturate at total+1, so no other neighbor is omitted. This is an exact model obstruction, not an actual operational capacity diagnosis.
+
+Reference: Gabriel Peyre and Marco Cuturi, Computational Optimal Transport (2019), https://optimaltransport.github.io/book/ . Recent complementary public teaching material: https://www.gpeyre.com/ot4ml/ . The local finite rational implementation is not an implementation of those authors' general solvers.

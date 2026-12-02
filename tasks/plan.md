@@ -1,5 +1,17 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06G1.2 local candidate verified; admission pending
+
+Optimal Transport and Matching v1.1-local; exact 14-file owner tree `514effde56bdc806f3a26f6bd6327571165d1aa9`. Preserve rational min-cost flow, Hall mass cuts, primal-dual transport ranges and all historical scientific resources. Add exact sharp target interval under one shared hard moment band, attaining plans, distinction between inconsistent marginals/band and incomplete support enumeration. 19/19 local methods (11 preserved, eight new), 84 generated independent comparison cases, nine matching historical CLI comparisons. Example: target diagonal mass [1/2,3/2] with x11 in [1/4,3/4]. No causal linkage, field validation, native installation or measured cognitive benefit.
+
+161 reconciled, 28 ordinary pending, two IN_PROGRESS on candidate branch; 16 special, 48 excluded; W06G1 0/4 recorded, 35/48 effective batches closed. Collective-feasibility owner merged, push/receipt verification separate.
+
+## Next exact run card — W06G1.2 remote admission
+
+`W06G1_02_COMPLETE_REMOTE_ADMISSION_AND_VERIFY`
+
+Independent candidate on the observed collective-feasibility merge; do not merge until the preceding owner's exact push CI and this PR CI succeed. Record distinct owner receipts after their respective PR/main evidence. Preserve previous owners and protected/excluded scope.
+
 ## Current checkpoint — W06G1.1 local candidate verified; admission pending
 
 Collective Constraint Feasibility v1.2-local; exact 18-file owner tree `84426396fbc6b083ed359865143df458e3e7ab61`. Preserve the richer 13-file mounted historical tree (12 byte-identical files, additive entrypoint, five new resources). General finite simultaneous-resource option assignment and minimum weighted admissible additive repair beyond flow reductions; 10/10 local methods (including four preservation methods), 60 exhaustive-oracle generated cases, 14 matching historical CLI comparisons. Example: separate room and worker matchings exist but their joint pairing fails; weight-1 extra teacher capacity is the exact offered repair. No physical allocation, native installation or measured model benefit.
