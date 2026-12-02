@@ -426,6 +426,42 @@
     },
     {
       "files": {
+        "SKILL.md": "a4a1faf7ddd0d09201a292e6d84d9800d08e34be5f6bea5c5aa758873eebce9d",
+        "agents/openai.yaml": "fcd30ba76b0e879d43657e18e7c82431318bee08860c5eaf72ad1a8b3d953bc7",
+        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "assets/seasonal-model-input.json": "e2dac8e139295af9eebad26477168a862562b956e2ae4413ac65343a03119d4f",
+        "assets/seasonal-model-report.json": "a3654468c684c45145194154a6cb291c1c83d3f2c2705e6b1e227607b65a98b0",
+        "examples/branch-media.json": "292ff50f493111dfb475e0730dfc0b370b62659e8bc3bcc7a0cb773d9026ef0f",
+        "examples/branch-view-graph.json": "2a361a81585466f7374a350162ea6dad435c40fb954bb2785f4cf2efc39df266",
+        "examples/locale-timing-unknown.json": "30c9e34bab933218e24d05ff26a683eee7f96c05626a58023ffaa48b00a1c479",
+        "examples/locale-timing.json": "818571722fda88502273f72adb9aff1f3fb2628178760efdcf2a79d079cbf297",
+        "examples/meaning-windows-pins.json": "a0904099525512cb1e1882536bd025952fbc97900a40db7af878d7ad8e49414d",
+        "examples/meaning-windows.json": "6d5cbc09096d0c5a5f29b96a9d2dbf73aebb92287215f36adf70731d32c2ce79",
+        "examples/when-the-rain-arrives.json": "71fcf6a995bbfad3b8702de11150e32cab2dfc32f32e86c8227a0de1854bb336",
+        "references/branch-media.md": "c7ccd587e3f9b3e61054613c030b0406b54318949795b24d081ebe0a2c9afe47",
+        "references/locale-timing.md": "250e1d52b238f92c519f385f10ac3292f80a79a6e124d943fc80970d2fed3673",
+        "references/meaning-windows.md": "6cb60a489cc2cfbc6f0f5c2d9ffa7c99a462fd2c7a6f9444418bcfcc15cba4ff",
+        "references/scene-contract.md": "f396358cfc353c418a2d516a417cc38e44a820e85e8935029ed9f2529d2bbac3",
+        "scripts/branch_media.py": "eb90573dc9c96db7cbbfeadefaae87170bb32d42efc4b584288face8796737d4",
+        "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+        "scripts/locale_timing.py": "c2842716c0fffbb0a6220bbe1868e07c80ae2fbeed3e4d5fb79ed88fa1fa06dc",
+        "scripts/meaning_windows.py": "c2906ad91a92a014e03a572f2f666bff39b7ab292199b4773910819e32746085",
+        "scripts/render_storyboard.py": "879169af973bb3b44cb5d56c30d1c1e23ef12bb253e4a5856c6fc3d4b4253e10",
+        "scripts/scene_cut.py": "09847bd5f8cf1a7d5f260238fbf9ad7402f1058c1fed6ced402dbf895f1746d2",
+        "tests/test_branch_media.py": "cfca247cf549514a4da2499ec36ab91a1020a9e193a405f4e0fd80b0c4c7201d",
+        "tests/test_locale_timing.py": "53b36d141b4d6bf7ea72c86cb051671e2354e08741985effab05aea3834131e1",
+        "tests/test_meaning_windows.py": "ce9b1b19ef6837f61439dc1ec3084f45b493394272f0edf26aab5e8c0215547b",
+        "tests/test_scene.py": "becaaa46eadfcd606fc65c1e7f763c0945ea8b87e1bd7f8b869711100a7629e4"
+      },
+      "last_change_note": "Restore exact cumulative seed v1.3-local: keep all 20 mounted non-entrypoint files, recover five branch-media resources and entrypoint containing occurrence-level meaning windows and branch-bound delivery. Actual graph/duration/asset composition tested.",
+      "name": "cinematic-scene-construction",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/cinematic-scene-construction.json",
+      "status": "ADMITTED",
+      "version": "1.3-local"
+    },
+    {
+      "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "87a8357f0494e1fa1763cf0c9d3c0afc34410495d361f324187978877e8da07f",
         "agents/openai.yaml": "a00f1118ec25807ad62f2457c5d8e7b6f2314ee23c318ae8fb76e4d750c3b30e",
@@ -1605,6 +1641,31 @@
     },
     {
       "files": {
+        "SKILL.md": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
+        "agents/openai.yaml": "0d1399cb8e89b04d743c05e637c4757249387e2f1b5fbe1799ed39893e9e2f46",
+        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "examples/convergent-knowledge.json": "692adcc77bfb07a30db34b80edd50f2fb4dae7280ecec42db30fd055339b1d32",
+        "examples/listening-station.json": "28d9f8e960623a28d145bec4a2e0a21678a6ad246354e5bc3648d21e1952652d",
+        "references/checkpoint-migration.md": "24d33fcf6afe36f3616764ba8dadef706a6d287a233a3c7b205774771f6506ca",
+        "references/convergent-presentations.md": "4b29a8ace36858e262e0acf7337d904ff19ffdbb6902e770b3a9ca90dbd68b4e",
+        "references/story-contract.md": "e33e59fa6dd3190968ffad56ceaa5e50afbda03aa81e63020a59a9f66611dcce",
+        "scripts/checkpoint_migration.py": "b256864bc9147dc99a73072cb37d821f29aa957a3246743cce4be33fc2c773ec",
+        "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+        "scripts/presentations.py": "f9f200c16955ec7e4950206776cdce5b0de24a593c407b75ff93e4a78e5fda0e",
+        "scripts/story.py": "dbd86a457ee77559d8eb7ff2f11e354b23dee269093c709bbba1f7e24c7ddede",
+        "tests/test_checkpoint_migration.py": "20a5dbb309c087c990d115b05ba594fd9f1d35371a3d89e75a63b9398a5deeb0",
+        "tests/test_presentations.py": "3d760f12e96c16564e900e05a03528b2ea1b1250ca381223d100ac195512a593",
+        "tests/test_story.py": "4e2030ad8e3a16dab0db3f8191f7a75e7735eda8cc4fbaf314bfe7fbe8b432e6"
+      },
+      "last_change_note": "Keep exact 15-file mounted and indexed backup/seed closure, including disclosure-aware convergent graph, choice order and prefix-preserving checkpoint migration. Actual graph reproduces archived branch-media graph exactly.",
+      "name": "interactive-narrative-game-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/interactive-narrative-game-design.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
+    },
+    {
+      "files": {
         "SKILL.md": "6c0c11a92b3a53ed77430ff9ad7c12d827f9eae6a4399a17f9a0e993c5dc254d",
         "agents/openai.yaml": "7dbdebc94bfbd70481109f5463e96670c4e595e405d75e9afc8ecb97d47fdf99",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -1828,6 +1889,28 @@
       "source": "provenance/reconciliation/multilingual-localization-terminology.json",
       "status": "ADMITTED",
       "version": "1.2"
+    },
+    {
+      "files": {
+        "SKILL.md": "a903889254eb636728de9a338a0d1c8f41a915c8e9bec94e4cd87d9514509acf",
+        "agents/openai.yaml": "e34534b05887fb81728027b4eae025468cde0cb31cf2dcd63d4c3fbd7f63d967",
+        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "examples/lantern.json": "1e18becb97d58905789316eb703a55748ac4cf33a12cf5c486264344d113bbba",
+        "examples/shadow.json": "d74c72707fadbc3c7b99ff150b80d540ec4e926ff3204a99efe4d97b9ea2fd1a",
+        "examples/theme.json": "f69c90e0dcf4e506c8e091f88483ba4a45a9d3d929c1e048aa83ab9362b055ef",
+        "references/composition-case.md": "19cd0028df392a8bb759e09789b9b97858f87c2448a30f24a5d47cf4f39394cb",
+        "references/score-contract.md": "43504c59ab74eb8826778fadd858142e9ea3ef95ea64c0f31ef721a1a344c542",
+        "references/timed-cue-handoff.md": "de464c8f51d238cd2d56e531cdecc3169efc83b56573712ef27933971b94e417",
+        "scripts/score.py": "1ae2f90e63c54e0e26d258d408ce81ab4443d47238d91d8d0c0593b2f962777f",
+        "tests/test_export_clock.py": "a41f1d07bf2d56bffa5fa81b07710afde6d2f6fefab5baa3c6ed8dee0acddab5",
+        "tests/test_score.py": "b3dfcda7e3dbebd8a7fbc98620355fb5c0da3630edc2955d43820251579772dc"
+      },
+      "last_change_note": "Retain exact mounted seed and original score/export helpers; add optional timed original cue handoff and four-method independent restricted MIDI/MusicXML readback. Preserve rests, distinguish nominal score, encoded MIDI and actual PCM time, bind asset changes to branch and scene revision.",
+      "name": "musical-structure-and-composition",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/musical-structure-and-composition.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {

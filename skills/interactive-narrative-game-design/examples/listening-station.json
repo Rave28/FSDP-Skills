@@ -1,0 +1,68 @@
+{
+  "flags": [
+    "recorded",
+    "invited"
+  ],
+  "start": "arrival",
+  "nodes": {
+    "arrival": {
+      "text": "The listening station has one battery left. Beyond its shutter, rain writes on the empty square. A voice crackles through the old receiver: a memory, or a request for help?",
+      "choices": [
+        {
+          "id": "listen",
+          "label": "Spend the remaining charge recording the signal.",
+          "to": "square",
+          "set": {
+            "recorded": true
+          }
+        },
+        {
+          "id": "walk",
+          "label": "Carry the battery to the square and invite the neighbors.",
+          "to": "square",
+          "set": {
+            "invited": true
+          }
+        }
+      ]
+    },
+    "square": {
+      "text": "At the square, a caretaker offers the station keys. The council wants a reason to reopen it; the people want somewhere to be heard. What can you bring?",
+      "choices": [
+        {
+          "id": "archive",
+          "label": "Offer the recording as a starting point for a public archive.",
+          "to": "archive",
+          "when": {
+            "recorded": true
+          }
+        },
+        {
+          "id": "meeting",
+          "label": "Invite the neighbors to a listening circle.",
+          "to": "circle",
+          "when": {
+            "invited": true
+          }
+        },
+        {
+          "id": "defer",
+          "label": "Leave a note and ask the council to postpone the decision.",
+          "to": "pause"
+        }
+      ]
+    },
+    "archive": {
+      "text": "You play the saved signal. A pause follows. Someone recognizes a voice, but nobody can agree what it meant. Together you decide to collect accounts without forcing one story.",
+      "ending": "Archive of voices"
+    },
+    "circle": {
+      "text": "The battery powers a small lamp. Neighbors take turns speaking in the square. The council lends a room for the next meeting. No recording captures this evening, but the gathering will return.",
+      "ending": "Living circle"
+    },
+    "pause": {
+      "text": "You leave a note under the shutter: not every question needs an answer tonight. The station waits, its future still open.",
+      "ending": "Unfinished promise"
+    }
+  }
+}

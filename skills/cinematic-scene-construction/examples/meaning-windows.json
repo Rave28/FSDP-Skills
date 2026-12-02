@@ -1,0 +1,127 @@
+{
+  "scene": {
+    "mode": "cuts",
+    "title": "Test",
+    "claims": [],
+    "required_claims": [],
+    "assets": [
+      {
+        "id": "a",
+        "kind": "fictional_scene",
+        "duration_ms": 10,
+        "locator": "authored",
+        "declared_preview_permission": true
+      }
+    ],
+    "shots": [
+      {
+        "id": "first",
+        "visual": "a",
+        "in_ms": 0,
+        "out_ms": 10,
+        "label": "FICTION",
+        "framing": "fixed",
+        "movement": "none",
+        "image_plan": "first",
+        "sound_plan": "silence",
+        "narration": "first",
+        "claim_ids": [],
+        "evidence": []
+      },
+      {
+        "id": "second",
+        "visual": "a",
+        "in_ms": 0,
+        "out_ms": 10,
+        "label": "FICTION",
+        "framing": "fixed",
+        "movement": "none",
+        "image_plan": "second",
+        "sound_plan": "silence",
+        "narration": "second",
+        "claim_ids": [],
+        "evidence": []
+      }
+    ],
+    "cuts": [
+      {
+        "id": "cut",
+        "intent": "Test",
+        "order": [
+          "first",
+          "second"
+        ]
+      }
+    ]
+  },
+  "policy": {
+    "anchors": [
+      "clue",
+      "decision",
+      "scope"
+    ],
+    "cuts": {
+      "cut": {
+        "require": [
+          [
+            "decision",
+            "text"
+          ],
+          [
+            "scope",
+            "text"
+          ]
+        ],
+        "forbid": [],
+        "precede": [
+          [
+            "clue",
+            "decision",
+            "text"
+          ]
+        ],
+        "cover": [
+          [
+            "scope",
+            "decision",
+            "text"
+          ]
+        ]
+      }
+    }
+  },
+  "review": {
+    "cut": [
+      {
+        "shot_id": "first",
+        "shot_sha256": "aeac70b7024ecc93b1cf9998476ccc0e937732e3ed777277e6af333c850e4054",
+        "cues": [
+          {
+            "anchor": "clue",
+            "channel": "text",
+            "from_ms": 0,
+            "to_ms": 10
+          }
+        ]
+      },
+      {
+        "shot_id": "second",
+        "shot_sha256": "c3a1557a7224ecf8f262c2b3f7c4028ea67d41ea04a93ab72a0ad45b35d85ec9",
+        "cues": [
+          {
+            "anchor": "decision",
+            "channel": "text",
+            "from_ms": 2,
+            "to_ms": 9
+          },
+          {
+            "anchor": "scope",
+            "channel": "text",
+            "from_ms": 0,
+            "to_ms": 10
+          }
+        ]
+      }
+    ]
+  }
+}

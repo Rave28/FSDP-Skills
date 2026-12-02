@@ -1,0 +1,27 @@
+{
+  "name": "soundscape-and-spatial-listening-design",
+  "stage": "W05D1.4",
+  "state": "BLOCKED_SOURCE_UNAVAILABLE",
+  "decision": "HOLD",
+  "base_main": "deb771cf84c1f989791fbad6080a656e6e697153",
+  "base_tree": "bb2f00d3da485418f0e9a36c53df82617e161d44",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "disposition": "BLOCKED_SOURCE_UNAVAILABLE",
+    "backup_entry_sha256": "fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d",
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+    "reader_status": "RESOURCE_NOT_FOUND_AND_ABSENT_FROM_ACTUAL_SKILLS_LIST",
+    "mount_status": "ABSENT",
+    "indexed_historical_maps": 0,
+    "vault_entry_pin_present": false,
+    "targeted_file_search": "NO_EXACT_SOURCE_RETURNED",
+    "targeted_drive_search": "NO_RESULTS",
+    "source_limit": "No exact source found in inspected accessible surfaces; not proof of account-wide absence. No substitute package created."
+  },
+  "selected_files": null,
+  "selected_git_tree": null,
+  "package_sha256": null,
+  "admission_scope": "No owner source admitted, no package created, no inferred functionality or substitute version.",
+  "reentry": "Supply original installed backup matching 42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638, or complete exact owner source whose SKILL.md matches fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d; verify closure, compare actual sources, develop only genuine gaps, test and admit. No repeat of identical failed lookups."
+}

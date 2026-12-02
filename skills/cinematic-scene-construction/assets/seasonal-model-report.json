@@ -1,0 +1,422 @@
+{
+  "capacity_results": [
+    {
+      "capacity": 1,
+      "each_scenario_feasible_with_foresight": {
+        "early_rain": false,
+        "late_rain": true
+      },
+      "reason": "at_least_one_scenario_physically_infeasible_in_model",
+      "robust_feasible": false
+    },
+    {
+      "capacity": 2,
+      "each_scenario_feasible_with_foresight": {
+        "early_rain": false,
+        "late_rain": true
+      },
+      "reason": "at_least_one_scenario_physically_infeasible_in_model",
+      "robust_feasible": false
+    },
+    {
+      "capacity": 3,
+      "paths": {
+        "early_rain": [
+          {
+            "balance_residual": 0,
+            "environment_release": 1,
+            "plant_use": 1,
+            "pond_end": 3,
+            "pond_evaporation": 0,
+            "pond_inflow": 5,
+            "pond_spill": 0,
+            "pond_start": 1,
+            "soil_drainage": 0,
+            "soil_end": 1,
+            "soil_loss": 0,
+            "soil_rain": 0,
+            "soil_start": 0,
+            "transfer": 2
+          },
+          {
+            "balance_residual": 0,
+            "environment_release": 2,
+            "plant_use": 3,
+            "pond_end": 0,
+            "pond_evaporation": 0,
+            "pond_inflow": 1,
+            "pond_spill": 0,
+            "pond_start": 3,
+            "soil_drainage": 0,
+            "soil_end": 0,
+            "soil_loss": 0,
+            "soil_rain": 0,
+            "soil_start": 1,
+            "transfer": 2
+          }
+        ],
+        "late_rain": [
+          {
+            "balance_residual": 0,
+            "environment_release": 1,
+            "plant_use": 1,
+            "pond_end": 1,
+            "pond_evaporation": 0,
+            "pond_inflow": 2,
+            "pond_spill": 0,
+            "pond_start": 1,
+            "soil_drainage": 0,
+            "soil_end": 0,
+            "soil_loss": 0,
+            "soil_rain": 0,
+            "soil_start": 0,
+            "transfer": 1
+          },
+          {
+            "balance_residual": 0,
+            "environment_release": 2,
+            "plant_use": 3,
+            "pond_end": 0,
+            "pond_evaporation": 0,
+            "pond_inflow": 4,
+            "pond_spill": 0,
+            "pond_start": 1,
+            "soil_drainage": 0,
+            "soil_end": 0,
+            "soil_loss": 0,
+            "soil_rain": 0,
+            "soil_start": 0,
+            "transfer": 3
+          }
+        ]
+      },
+      "policy": [
+        {
+          "ledger": {
+            "balance_residual": 0,
+            "environment_release": 1,
+            "plant_use": 1,
+            "pond_end": 1,
+            "pond_evaporation": 0,
+            "pond_inflow": 2,
+            "pond_spill": 0,
+            "pond_start": 1,
+            "soil_drainage": 0,
+            "soil_end": 0,
+            "soil_loss": 0,
+            "soil_rain": 0,
+            "soil_start": 0,
+            "transfer": 1
+          },
+          "next": [
+            {
+              "ledger": {
+                "balance_residual": 0,
+                "environment_release": 2,
+                "plant_use": 3,
+                "pond_end": 0,
+                "pond_evaporation": 0,
+                "pond_inflow": 4,
+                "pond_spill": 0,
+                "pond_start": 1,
+                "soil_drainage": 0,
+                "soil_end": 0,
+                "soil_loss": 0,
+                "soil_rain": 0,
+                "soil_start": 0,
+                "transfer": 3
+              },
+              "next": [],
+              "observation": {
+                "environment_release": 2,
+                "plant_use": 3,
+                "pond_inflow": 4,
+                "pond_loss": 0,
+                "soil_loss": 0,
+                "soil_rain": 0
+              },
+              "scenario_ids": [
+                "late_rain"
+              ]
+            }
+          ],
+          "observation": {
+            "environment_release": 1,
+            "plant_use": 1,
+            "pond_inflow": 2,
+            "pond_loss": 0,
+            "soil_loss": 0,
+            "soil_rain": 0
+          },
+          "scenario_ids": [
+            "late_rain"
+          ]
+        },
+        {
+          "ledger": {
+            "balance_residual": 0,
+            "environment_release": 1,
+            "plant_use": 1,
+            "pond_end": 3,
+            "pond_evaporation": 0,
+            "pond_inflow": 5,
+            "pond_spill": 0,
+            "pond_start": 1,
+            "soil_drainage": 0,
+            "soil_end": 1,
+            "soil_loss": 0,
+            "soil_rain": 0,
+            "soil_start": 0,
+            "transfer": 2
+          },
+          "next": [
+            {
+              "ledger": {
+                "balance_residual": 0,
+                "environment_release": 2,
+                "plant_use": 3,
+                "pond_end": 0,
+                "pond_evaporation": 0,
+                "pond_inflow": 1,
+                "pond_spill": 0,
+                "pond_start": 3,
+                "soil_drainage": 0,
+                "soil_end": 0,
+                "soil_loss": 0,
+                "soil_rain": 0,
+                "soil_start": 1,
+                "transfer": 2
+              },
+              "next": [],
+              "observation": {
+                "environment_release": 2,
+                "plant_use": 3,
+                "pond_inflow": 1,
+                "pond_loss": 0,
+                "soil_loss": 0,
+                "soil_rain": 0
+              },
+              "scenario_ids": [
+                "early_rain"
+              ]
+            }
+          ],
+          "observation": {
+            "environment_release": 1,
+            "plant_use": 1,
+            "pond_inflow": 5,
+            "pond_loss": 0,
+            "soil_loss": 0,
+            "soil_rain": 0
+          },
+          "scenario_ids": [
+            "early_rain"
+          ]
+        }
+      ],
+      "robust_feasible": true
+    },
+    {
+      "capacity": 4,
+      "paths": {
+        "early_rain": [
+          {
+            "balance_residual": 0,
+            "environment_release": 1,
+            "plant_use": 1,
+            "pond_end": 4,
+            "pond_evaporation": 0,
+            "pond_inflow": 5,
+            "pond_spill": 0,
+            "pond_start": 1,
+            "soil_drainage": 0,
+            "soil_end": 0,
+            "soil_loss": 0,
+            "soil_rain": 0,
+            "soil_start": 0,
+            "transfer": 1
+          },
+          {
+            "balance_residual": 0,
+            "environment_release": 2,
+            "plant_use": 3,
+            "pond_end": 0,
+            "pond_evaporation": 0,
+            "pond_inflow": 1,
+            "pond_spill": 0,
+            "pond_start": 4,
+            "soil_drainage": 0,
+            "soil_end": 0,
+            "soil_loss": 0,
+            "soil_rain": 0,
+            "soil_start": 0,
+            "transfer": 3
+          }
+        ],
+        "late_rain": [
+          {
+            "balance_residual": 0,
+            "environment_release": 1,
+            "plant_use": 1,
+            "pond_end": 1,
+            "pond_evaporation": 0,
+            "pond_inflow": 2,
+            "pond_spill": 0,
+            "pond_start": 1,
+            "soil_drainage": 0,
+            "soil_end": 0,
+            "soil_loss": 0,
+            "soil_rain": 0,
+            "soil_start": 0,
+            "transfer": 1
+          },
+          {
+            "balance_residual": 0,
+            "environment_release": 2,
+            "plant_use": 3,
+            "pond_end": 0,
+            "pond_evaporation": 0,
+            "pond_inflow": 4,
+            "pond_spill": 0,
+            "pond_start": 1,
+            "soil_drainage": 0,
+            "soil_end": 0,
+            "soil_loss": 0,
+            "soil_rain": 0,
+            "soil_start": 0,
+            "transfer": 3
+          }
+        ]
+      },
+      "policy": [
+        {
+          "ledger": {
+            "balance_residual": 0,
+            "environment_release": 1,
+            "plant_use": 1,
+            "pond_end": 1,
+            "pond_evaporation": 0,
+            "pond_inflow": 2,
+            "pond_spill": 0,
+            "pond_start": 1,
+            "soil_drainage": 0,
+            "soil_end": 0,
+            "soil_loss": 0,
+            "soil_rain": 0,
+            "soil_start": 0,
+            "transfer": 1
+          },
+          "next": [
+            {
+              "ledger": {
+                "balance_residual": 0,
+                "environment_release": 2,
+                "plant_use": 3,
+                "pond_end": 0,
+                "pond_evaporation": 0,
+                "pond_inflow": 4,
+                "pond_spill": 0,
+                "pond_start": 1,
+                "soil_drainage": 0,
+                "soil_end": 0,
+                "soil_loss": 0,
+                "soil_rain": 0,
+                "soil_start": 0,
+                "transfer": 3
+              },
+              "next": [],
+              "observation": {
+                "environment_release": 2,
+                "plant_use": 3,
+                "pond_inflow": 4,
+                "pond_loss": 0,
+                "soil_loss": 0,
+                "soil_rain": 0
+              },
+              "scenario_ids": [
+                "late_rain"
+              ]
+            }
+          ],
+          "observation": {
+            "environment_release": 1,
+            "plant_use": 1,
+            "pond_inflow": 2,
+            "pond_loss": 0,
+            "soil_loss": 0,
+            "soil_rain": 0
+          },
+          "scenario_ids": [
+            "late_rain"
+          ]
+        },
+        {
+          "ledger": {
+            "balance_residual": 0,
+            "environment_release": 1,
+            "plant_use": 1,
+            "pond_end": 4,
+            "pond_evaporation": 0,
+            "pond_inflow": 5,
+            "pond_spill": 0,
+            "pond_start": 1,
+            "soil_drainage": 0,
+            "soil_end": 0,
+            "soil_loss": 0,
+            "soil_rain": 0,
+            "soil_start": 0,
+            "transfer": 1
+          },
+          "next": [
+            {
+              "ledger": {
+                "balance_residual": 0,
+                "environment_release": 2,
+                "plant_use": 3,
+                "pond_end": 0,
+                "pond_evaporation": 0,
+                "pond_inflow": 1,
+                "pond_spill": 0,
+                "pond_start": 4,
+                "soil_drainage": 0,
+                "soil_end": 0,
+                "soil_loss": 0,
+                "soil_rain": 0,
+                "soil_start": 0,
+                "transfer": 3
+              },
+              "next": [],
+              "observation": {
+                "environment_release": 2,
+                "plant_use": 3,
+                "pond_inflow": 1,
+                "pond_loss": 0,
+                "soil_loss": 0,
+                "soil_rain": 0
+              },
+              "scenario_ids": [
+                "early_rain"
+              ]
+            }
+          ],
+          "observation": {
+            "environment_release": 1,
+            "plant_use": 1,
+            "pond_inflow": 5,
+            "pond_loss": 0,
+            "soil_loss": 0,
+            "soil_rain": 0
+          },
+          "scenario_ids": [
+            "early_rain"
+          ]
+        }
+      ],
+      "robust_feasible": true
+    }
+  ],
+  "minimum_capacity": 3,
+  "scope": "integer seasonal volumes; known current-period quantities before transfer; no real hydrology or safety guarantee",
+  "status": "MINIMUM_OFFERED_CAPACITY_FOUND",
+  "visited_states": 28
+}

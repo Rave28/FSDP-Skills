@@ -1,0 +1,144 @@
+{
+  "name": "interactive-narrative-game-design",
+  "stage": "W05D1.2",
+  "version": "1.2-local",
+  "decision": "KEEP_NEWER",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "base_main": "deb771cf84c1f989791fbad6080a656e6e697153",
+  "base_tree": "bb2f00d3da485418f0e9a36c53df82617e161d44",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "mount_entry_sha256": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
+    "reader_mount_body_sha256": "d34864e39938bbfa43573d24c4ef4e7685f20e55ddb0469feb06c9fccb3007b6",
+    "mount_files": {
+      "SKILL.md": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
+      "agents/openai.yaml": "0d1399cb8e89b04d743c05e637c4757249387e2f1b5fbe1799ed39893e9e2f46",
+      "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+      "examples/convergent-knowledge.json": "692adcc77bfb07a30db34b80edd50f2fb4dae7280ecec42db30fd055339b1d32",
+      "examples/listening-station.json": "28d9f8e960623a28d145bec4a2e0a21678a6ad246354e5bc3648d21e1952652d",
+      "references/checkpoint-migration.md": "24d33fcf6afe36f3616764ba8dadef706a6d287a233a3c7b205774771f6506ca",
+      "references/convergent-presentations.md": "4b29a8ace36858e262e0acf7337d904ff19ffdbb6902e770b3a9ca90dbd68b4e",
+      "references/story-contract.md": "e33e59fa6dd3190968ffad56ceaa5e50afbda03aa81e63020a59a9f66611dcce",
+      "scripts/checkpoint_migration.py": "b256864bc9147dc99a73072cb37d821f29aa957a3246743cce4be33fc2c773ec",
+      "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+      "scripts/presentations.py": "f9f200c16955ec7e4950206776cdce5b0de24a593c407b75ff93e4a78e5fda0e",
+      "scripts/story.py": "dbd86a457ee77559d8eb7ff2f11e354b23dee269093c709bbba1f7e24c7ddede",
+      "tests/test_checkpoint_migration.py": "20a5dbb309c087c990d115b05ba594fd9f1d35371a3d89e75a63b9398a5deeb0",
+      "tests/test_presentations.py": "3d760f12e96c16564e900e05a03528b2ea1b1250ca381223d100ac195512a593",
+      "tests/test_story.py": "4e2030ad8e3a16dab0db3f8191f7a75e7735eda8cc4fbaf314bfe7fbe8b432e6"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "6e19e99f6f857737c545860de6670711ca125090b5af1d455ba95a65be6e783a",
+        "entry_sha256": "8fc1c62dccac6b7365c9d03262e4771eddee803699773c94cc9b2fe210281f4f",
+        "file_count": 7,
+        "heading": "Interactive Narrative & Game-System Design v1.0",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "d61359821ab7544ace1cf588e1e5fd81baf85a1163b1f84af6f872a90d5f3723",
+        "entry_sha256": "8fc1c62dccac6b7365c9d03262e4771eddee803699773c94cc9b2fe210281f4f",
+        "file_count": 4,
+        "heading": "Interactive Narrative & Game-System Design v1.0",
+        "tree_status": "PARTIAL_RESOURCE_SNAPSHOT"
+      },
+      {
+        "tree_sha256": "32cd21d1df351c464bd5db04a62b5d04eb532c7e12f87724683c554076934f63",
+        "entry_sha256": "b08f57b55d2dc5ea8e80e5be6f5be25094f1a9cbe03883c826f1a534e0d50e01",
+        "file_count": 12,
+        "heading": "Interactive Narrative & Game-System Design v1.1 (disclosure-aware presentations)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "60836c2b60d0bbbe44bda392fa22bcc738e741e4c961b2e9551c0f97eb89bb51",
+        "entry_sha256": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
+        "file_count": 15,
+        "heading": "Interactive Narrative & Game-System Design v1.2-local (prefix-preserving checkpoint migration)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "b7f911886c7b95f92726ac631ce0e67f95dcb24f4fc164b31f07618c65a9df9f",
+        "entry_sha256": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
+        "file_count": 15,
+        "heading": "Interactive Narrative & Game-System Design v1.2-local (prefix-preserving checkpoint migration)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "origin_records": 6,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "f4414bfc6e1a94fe28a98c10d13627680747b91e9643fa215c653abefb211731",
+        "tree_sha256": "b7f911886c7b95f92726ac631ce0e67f95dcb24f4fc164b31f07618c65a9df9f"
+      },
+      {
+        "archive_sha256": "e7efad37c09acbeb915ffbe8ef7b59f44ed0674a11c36893f324517b6913508c",
+        "tree_sha256": "32cd21d1df351c464bd5db04a62b5d04eb532c7e12f87724683c554076934f63"
+      },
+      {
+        "archive_sha256": "6790ad1db8f1ff6265c25691a080692330e275a09e6662e17e9c44625ca98b0b",
+        "tree_sha256": "60836c2b60d0bbbe44bda392fa22bcc738e741e4c961b2e9551c0f97eb89bb51"
+      },
+      {
+        "archive_sha256": "873533613a306fbfd8de394a9eb5efe29b548ae1af45837b2a9e9f15a3b8b87e",
+        "tree_sha256": "60836c2b60d0bbbe44bda392fa22bcc738e741e4c961b2e9551c0f97eb89bb51"
+      },
+      {
+        "archive_sha256": "c346d79d380dd0de88a97e43001e6f1f7309c6bacdf30c5906bd4561996570cb",
+        "tree_sha256": "6e19e99f6f857737c545860de6670711ca125090b5af1d455ba95a65be6e783a"
+      }
+    ],
+    "unresolved_origin_records": [
+      {
+        "archive_sha256": "ebc4bd4f353be21f5b3ac773419005e53e016b06b55986521cf55915ad81e5c9",
+        "tree_sha256": "d61359821ab7544ace1cf588e1e5fd81baf85a1163b1f84af6f872a90d5f3723",
+        "tree_status": "PARTIAL_RESOURCE_SNAPSHOT"
+      }
+    ],
+    "backup_entrypoint": "skills/interactive-narrative-game-design/SKILL.md",
+    "backup_entry_sha256": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "reader_body_sha256": "d34864e39938bbfa43573d24c4ef4e7685f20e55ddb0469feb06c9fccb3007b6",
+    "reader_body_matches_mount": true,
+    "historical_maps_inspected": 5,
+    "historical_file_occurrences": 53,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4"
+  },
+  "selected_files": {
+    "SKILL.md": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
+    "agents/openai.yaml": "0d1399cb8e89b04d743c05e637c4757249387e2f1b5fbe1799ed39893e9e2f46",
+    "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+    "examples/convergent-knowledge.json": "692adcc77bfb07a30db34b80edd50f2fb4dae7280ecec42db30fd055339b1d32",
+    "examples/listening-station.json": "28d9f8e960623a28d145bec4a2e0a21678a6ad246354e5bc3648d21e1952652d",
+    "references/checkpoint-migration.md": "24d33fcf6afe36f3616764ba8dadef706a6d287a233a3c7b205774771f6506ca",
+    "references/convergent-presentations.md": "4b29a8ace36858e262e0acf7337d904ff19ffdbb6902e770b3a9ca90dbd68b4e",
+    "references/story-contract.md": "e33e59fa6dd3190968ffad56ceaa5e50afbda03aa81e63020a59a9f66611dcce",
+    "scripts/checkpoint_migration.py": "b256864bc9147dc99a73072cb37d821f29aa957a3246743cce4be33fc2c773ec",
+    "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+    "scripts/presentations.py": "f9f200c16955ec7e4950206776cdce5b0de24a593c407b75ff93e4a78e5fda0e",
+    "scripts/story.py": "dbd86a457ee77559d8eb7ff2f11e354b23dee269093c709bbba1f7e24c7ddede",
+    "tests/test_checkpoint_migration.py": "20a5dbb309c087c990d115b05ba594fd9f1d35371a3d89e75a63b9398a5deeb0",
+    "tests/test_presentations.py": "3d760f12e96c16564e900e05a03528b2ea1b1250ca381223d100ac195512a593",
+    "tests/test_story.py": "4e2030ad8e3a16dab0db3f8191f7a75e7735eda8cc4fbaf314bfe7fbe8b432e6"
+  },
+  "selected_git_tree": "b38d7343499f6adce8dff8b06bdef6de512cca48",
+  "package_sha256": "75cfe7064f9580562110e119dc9489748ea590cc392aa1571c415ca37499eaa5",
+  "changed_paths_relative_to_mount": [],
+  "added_paths": [],
+  "unchanged_mount_files": 15,
+  "functional_delta": "Keep exact 15-file mounted and indexed backup/seed closure, including disclosure-aware convergent graph, choice order and prefix-preserving checkpoint migration. Actual graph reproduces archived branch-media graph exactly.",
+  "local_test_methods": 47,
+  "shared_suite_ref": "tests/w05d1/test_branch_cue_composition.py",
+  "validation": "Complete package CRC/member hashes, exact selected Git tree, original applicable and restored/new deterministic regressions plus shared composition.",
+  "limits": [
+    "Only three owners are available and admitted in this slice; fourth Soundscape source unavailable. Do not close batch or count a placeholder as admitted. Exact musical backup entrypoint unavailable; complete seed source verified. One interactive historical snapshot is partial; its parent archive identity unresolved. Full backup/seed parent containers not rebound.",
+    "12 indexed historical maps (11 complete, one partial), 183 file occurrences, 15 origin records, 14 exact owner ZIPs; current reader bodies match all three mounted sources. This is scoped source coverage, not native installation or account-wide completeness.",
+    "138 local methods passed, including 26 restored branch-media methods, four new stdlib export methods and ten shared methods. Original mido test executed locally with already-available mido; CI runs it only if dependency already available, otherwise explicitly runs eight remaining original methods and independent stdlib readback of all original examples. No new dependency installation.",
+    "Nine reachable views, 27 view/locale pairs, actual emitted original MusicXML/MIDI and synthetic PCM bytes. Declared disclosure and fixed-order timing model only. Data-only checkpoint envelope is not a live player. No actual browser rendering, perceived agency, soundscape/acoustic perception, audience comprehension, rights certification, installation, protected replay or model uplift.",
+    "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
+  ],
+  "rollback": "Revert scoped owner admission and dependent receipts/status through reviewed branch/PR; historical bytes and native mounts remain unchanged."
+}

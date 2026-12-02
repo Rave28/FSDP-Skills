@@ -1,0 +1,243 @@
+{
+  "cinematic-scene-construction": {
+    "mount_entry_sha256": "bea2bd55874e0edd6c0f4034da7a229fe9598b83e78263426479ce83307647ad",
+    "reader_mount_body_sha256": "81f744b9ef5e3df7b2b685b482d1a304cda7107ac33a93f95c0464fea0d8d7d9",
+    "mount_files": {
+      "SKILL.md": "bea2bd55874e0edd6c0f4034da7a229fe9598b83e78263426479ce83307647ad",
+      "agents/openai.yaml": "fcd30ba76b0e879d43657e18e7c82431318bee08860c5eaf72ad1a8b3d953bc7",
+      "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+      "assets/seasonal-model-input.json": "e2dac8e139295af9eebad26477168a862562b956e2ae4413ac65343a03119d4f",
+      "assets/seasonal-model-report.json": "a3654468c684c45145194154a6cb291c1c83d3f2c2705e6b1e227607b65a98b0",
+      "examples/locale-timing-unknown.json": "30c9e34bab933218e24d05ff26a683eee7f96c05626a58023ffaa48b00a1c479",
+      "examples/locale-timing.json": "818571722fda88502273f72adb9aff1f3fb2628178760efdcf2a79d079cbf297",
+      "examples/meaning-windows-pins.json": "a0904099525512cb1e1882536bd025952fbc97900a40db7af878d7ad8e49414d",
+      "examples/meaning-windows.json": "6d5cbc09096d0c5a5f29b96a9d2dbf73aebb92287215f36adf70731d32c2ce79",
+      "examples/when-the-rain-arrives.json": "71fcf6a995bbfad3b8702de11150e32cab2dfc32f32e86c8227a0de1854bb336",
+      "references/locale-timing.md": "250e1d52b238f92c519f385f10ac3292f80a79a6e124d943fc80970d2fed3673",
+      "references/meaning-windows.md": "6cb60a489cc2cfbc6f0f5c2d9ffa7c99a462fd2c7a6f9444418bcfcc15cba4ff",
+      "references/scene-contract.md": "f396358cfc353c418a2d516a417cc38e44a820e85e8935029ed9f2529d2bbac3",
+      "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+      "scripts/locale_timing.py": "c2842716c0fffbb0a6220bbe1868e07c80ae2fbeed3e4d5fb79ed88fa1fa06dc",
+      "scripts/meaning_windows.py": "c2906ad91a92a014e03a572f2f666bff39b7ab292199b4773910819e32746085",
+      "scripts/render_storyboard.py": "879169af973bb3b44cb5d56c30d1c1e23ef12bb253e4a5856c6fc3d4b4253e10",
+      "scripts/scene_cut.py": "09847bd5f8cf1a7d5f260238fbf9ad7402f1058c1fed6ced402dbf895f1746d2",
+      "tests/test_locale_timing.py": "53b36d141b4d6bf7ea72c86cb051671e2354e08741985effab05aea3834131e1",
+      "tests/test_meaning_windows.py": "ce9b1b19ef6837f61439dc1ec3084f45b493394272f0edf26aab5e8c0215547b",
+      "tests/test_scene.py": "becaaa46eadfcd606fc65c1e7f763c0945ea8b87e1bd7f8b869711100a7629e4"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "b6f749bdff8d89ae370852440c3eac55f3516974a02b05fc207b782c46c91eab",
+        "entry_sha256": "92ee5686010131357a5565bf230b92d796f62eae7fd4963d8f9385aaace12776",
+        "file_count": 16,
+        "heading": "Cinematic Scene Construction v1.1 (locale-aware media handoff candidate)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "ec5846997642c9daae9b0c02fcf64909700d2395466427b125eb95babcf87755",
+        "entry_sha256": "92ee5686010131357a5565bf230b92d796f62eae7fd4963d8f9385aaace12776",
+        "file_count": 16,
+        "heading": "Cinematic Scene Construction v1.1 (locale-aware media handoff candidate)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "3ecad58aeb5793dd17cfd47c8e108a4d540f5595d301a1a02355f4e54efde28c",
+        "entry_sha256": "30e332633a07ee7c78c4138dc1920284dd775cca314bdf8d656d3702ea2468b1",
+        "file_count": 21,
+        "heading": "Cinematic Scene Construction v1.2 (branch-bound media delivery candidate)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "17afda652ca26d09c66bc035adb65e079d24c619a832e5eefde051e0ac467291",
+        "entry_sha256": "bea2bd55874e0edd6c0f4034da7a229fe9598b83e78263426479ce83307647ad",
+        "file_count": 21,
+        "heading": "Cinematic Scene Construction v1.2-local (occurrence-level meaning windows)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "bbfa92b1ec797696c5f6f57a8d11f715021010e0504de0ef5cc6278d7b1035ba",
+        "entry_sha256": "bea2bd55874e0edd6c0f4034da7a229fe9598b83e78263426479ce83307647ad",
+        "file_count": 21,
+        "heading": "Cinematic Scene Construction v1.2-local (occurrence-level meaning windows)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "b60b43ee91012c545a8ae7aa4426ee287aac8a8d448adff3bcffac0bdd600bd9",
+        "entry_sha256": "a4a1faf7ddd0d09201a292e6d84d9800d08e34be5f6bea5c5aa758873eebce9d",
+        "file_count": 26,
+        "heading": "Cinematic Scene Construction v1.3-local (occurrence windows and branch delivery)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "origin_records": 8,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "d9da9efde52ee92969d57fe7851adb95b8c66fb4936bd6d7cac9165bbb466cf2",
+        "tree_sha256": "3ecad58aeb5793dd17cfd47c8e108a4d540f5595d301a1a02355f4e54efde28c"
+      },
+      {
+        "archive_sha256": "60e2c9634b9c664e4a9e9ef2e5cf98e361fc01cd30c0772725eb51315c1fecb9",
+        "tree_sha256": "17afda652ca26d09c66bc035adb65e079d24c619a832e5eefde051e0ac467291"
+      },
+      {
+        "archive_sha256": "a913b1532599bb33fe5b3f9341b559696e8c9a64b420b1d634434dfbbe8d3e22",
+        "tree_sha256": "17afda652ca26d09c66bc035adb65e079d24c619a832e5eefde051e0ac467291"
+      },
+      {
+        "archive_sha256": "24100fb970309773ae2f76a3807fd949eb77329d2b2a7ab0e78a8bfbb25df95a",
+        "tree_sha256": "bbfa92b1ec797696c5f6f57a8d11f715021010e0504de0ef5cc6278d7b1035ba"
+      },
+      {
+        "archive_sha256": "a975573d35708822dc2be507f7df536e0467d33ea05c5e192b86679b0d8f2299",
+        "tree_sha256": "ec5846997642c9daae9b0c02fcf64909700d2395466427b125eb95babcf87755"
+      },
+      {
+        "archive_sha256": "62db2c85e1f98e2a9e84d1c101241c07c34600025678ee8a34502901b406c7cb",
+        "tree_sha256": "b60b43ee91012c545a8ae7aa4426ee287aac8a8d448adff3bcffac0bdd600bd9"
+      },
+      {
+        "archive_sha256": "f2a9dbcf8f3c5132188d86f443f59f0ea830de2374257feefef1ec97eee75928",
+        "tree_sha256": "bbfa92b1ec797696c5f6f57a8d11f715021010e0504de0ef5cc6278d7b1035ba"
+      },
+      {
+        "archive_sha256": "0da1a88f5e1b6ffbf1179bce9cf1b3073b2a11ead8ca3e6898c8f8aaded55e56",
+        "tree_sha256": "b6f749bdff8d89ae370852440c3eac55f3516974a02b05fc207b782c46c91eab"
+      }
+    ],
+    "unresolved_origin_records": []
+  },
+  "interactive-narrative-game-design": {
+    "mount_entry_sha256": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
+    "reader_mount_body_sha256": "d34864e39938bbfa43573d24c4ef4e7685f20e55ddb0469feb06c9fccb3007b6",
+    "mount_files": {
+      "SKILL.md": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
+      "agents/openai.yaml": "0d1399cb8e89b04d743c05e637c4757249387e2f1b5fbe1799ed39893e9e2f46",
+      "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+      "examples/convergent-knowledge.json": "692adcc77bfb07a30db34b80edd50f2fb4dae7280ecec42db30fd055339b1d32",
+      "examples/listening-station.json": "28d9f8e960623a28d145bec4a2e0a21678a6ad246354e5bc3648d21e1952652d",
+      "references/checkpoint-migration.md": "24d33fcf6afe36f3616764ba8dadef706a6d287a233a3c7b205774771f6506ca",
+      "references/convergent-presentations.md": "4b29a8ace36858e262e0acf7337d904ff19ffdbb6902e770b3a9ca90dbd68b4e",
+      "references/story-contract.md": "e33e59fa6dd3190968ffad56ceaa5e50afbda03aa81e63020a59a9f66611dcce",
+      "scripts/checkpoint_migration.py": "b256864bc9147dc99a73072cb37d821f29aa957a3246743cce4be33fc2c773ec",
+      "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
+      "scripts/presentations.py": "f9f200c16955ec7e4950206776cdce5b0de24a593c407b75ff93e4a78e5fda0e",
+      "scripts/story.py": "dbd86a457ee77559d8eb7ff2f11e354b23dee269093c709bbba1f7e24c7ddede",
+      "tests/test_checkpoint_migration.py": "20a5dbb309c087c990d115b05ba594fd9f1d35371a3d89e75a63b9398a5deeb0",
+      "tests/test_presentations.py": "3d760f12e96c16564e900e05a03528b2ea1b1250ca381223d100ac195512a593",
+      "tests/test_story.py": "4e2030ad8e3a16dab0db3f8191f7a75e7735eda8cc4fbaf314bfe7fbe8b432e6"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "6e19e99f6f857737c545860de6670711ca125090b5af1d455ba95a65be6e783a",
+        "entry_sha256": "8fc1c62dccac6b7365c9d03262e4771eddee803699773c94cc9b2fe210281f4f",
+        "file_count": 7,
+        "heading": "Interactive Narrative & Game-System Design v1.0",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "d61359821ab7544ace1cf588e1e5fd81baf85a1163b1f84af6f872a90d5f3723",
+        "entry_sha256": "8fc1c62dccac6b7365c9d03262e4771eddee803699773c94cc9b2fe210281f4f",
+        "file_count": 4,
+        "heading": "Interactive Narrative & Game-System Design v1.0",
+        "tree_status": "PARTIAL_RESOURCE_SNAPSHOT"
+      },
+      {
+        "tree_sha256": "32cd21d1df351c464bd5db04a62b5d04eb532c7e12f87724683c554076934f63",
+        "entry_sha256": "b08f57b55d2dc5ea8e80e5be6f5be25094f1a9cbe03883c826f1a534e0d50e01",
+        "file_count": 12,
+        "heading": "Interactive Narrative & Game-System Design v1.1 (disclosure-aware presentations)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "60836c2b60d0bbbe44bda392fa22bcc738e741e4c961b2e9551c0f97eb89bb51",
+        "entry_sha256": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
+        "file_count": 15,
+        "heading": "Interactive Narrative & Game-System Design v1.2-local (prefix-preserving checkpoint migration)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      },
+      {
+        "tree_sha256": "b7f911886c7b95f92726ac631ce0e67f95dcb24f4fc164b31f07618c65a9df9f",
+        "entry_sha256": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
+        "file_count": 15,
+        "heading": "Interactive Narrative & Game-System Design v1.2-local (prefix-preserving checkpoint migration)",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "origin_records": 6,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "f4414bfc6e1a94fe28a98c10d13627680747b91e9643fa215c653abefb211731",
+        "tree_sha256": "b7f911886c7b95f92726ac631ce0e67f95dcb24f4fc164b31f07618c65a9df9f"
+      },
+      {
+        "archive_sha256": "e7efad37c09acbeb915ffbe8ef7b59f44ed0674a11c36893f324517b6913508c",
+        "tree_sha256": "32cd21d1df351c464bd5db04a62b5d04eb532c7e12f87724683c554076934f63"
+      },
+      {
+        "archive_sha256": "6790ad1db8f1ff6265c25691a080692330e275a09e6662e17e9c44625ca98b0b",
+        "tree_sha256": "60836c2b60d0bbbe44bda392fa22bcc738e741e4c961b2e9551c0f97eb89bb51"
+      },
+      {
+        "archive_sha256": "873533613a306fbfd8de394a9eb5efe29b548ae1af45837b2a9e9f15a3b8b87e",
+        "tree_sha256": "60836c2b60d0bbbe44bda392fa22bcc738e741e4c961b2e9551c0f97eb89bb51"
+      },
+      {
+        "archive_sha256": "c346d79d380dd0de88a97e43001e6f1f7309c6bacdf30c5906bd4561996570cb",
+        "tree_sha256": "6e19e99f6f857737c545860de6670711ca125090b5af1d455ba95a65be6e783a"
+      }
+    ],
+    "unresolved_origin_records": [
+      {
+        "archive_sha256": "ebc4bd4f353be21f5b3ac773419005e53e016b06b55986521cf55915ad81e5c9",
+        "tree_sha256": "d61359821ab7544ace1cf588e1e5fd81baf85a1163b1f84af6f872a90d5f3723",
+        "tree_status": "PARTIAL_RESOURCE_SNAPSHOT"
+      }
+    ]
+  },
+  "musical-structure-and-composition": {
+    "mount_entry_sha256": "4c63d4f486c60bb550cf94b1fdb3cc31cbf3bb8570530864ea1d5defe31345d6",
+    "reader_mount_body_sha256": "bdf314fef1cde1e3963cdc460f2671f0c9869f2cc7eda8606da82d24b895c143",
+    "mount_files": {
+      "SKILL.md": "4c63d4f486c60bb550cf94b1fdb3cc31cbf3bb8570530864ea1d5defe31345d6",
+      "agents/openai.yaml": "e34534b05887fb81728027b4eae025468cde0cb31cf2dcd63d4c3fbd7f63d967",
+      "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+      "examples/lantern.json": "1e18becb97d58905789316eb703a55748ac4cf33a12cf5c486264344d113bbba",
+      "examples/shadow.json": "d74c72707fadbc3c7b99ff150b80d540ec4e926ff3204a99efe4d97b9ea2fd1a",
+      "examples/theme.json": "f69c90e0dcf4e506c8e091f88483ba4a45a9d3d929c1e048aa83ab9362b055ef",
+      "references/composition-case.md": "19cd0028df392a8bb759e09789b9b97858f87c2448a30f24a5d47cf4f39394cb",
+      "references/score-contract.md": "43504c59ab74eb8826778fadd858142e9ea3ef95ea64c0f31ef721a1a344c542",
+      "scripts/score.py": "1ae2f90e63c54e0e26d258d408ce81ab4443d47238d91d8d0c0593b2f962777f",
+      "tests/test_score.py": "b3dfcda7e3dbebd8a7fbc98620355fb5c0da3630edc2955d43820251579772dc"
+    },
+    "historical_trees": [
+      {
+        "tree_sha256": "f242a8001d37c64488fe79c75d5267357244c412a747b337b22a90a1b002cf09",
+        "entry_sha256": "4c63d4f486c60bb550cf94b1fdb3cc31cbf3bb8570530864ea1d5defe31345d6",
+        "file_count": 9,
+        "heading": "Musical Structure & Composition v1.0",
+        "tree_status": "ALL_DECLARED_MEMBERS_READ"
+      }
+    ],
+    "origin_records": 1,
+    "exact_package_sha256": [
+      {
+        "archive_sha256": "1b562193f83ff4ef005148176ee90825dd9449163ef177f49a7525b07a9dc940",
+        "tree_sha256": "f242a8001d37c64488fe79c75d5267357244c412a747b337b22a90a1b002cf09"
+      }
+    ],
+    "unresolved_origin_records": []
+  },
+  "soundscape-and-spatial-listening-design": {
+    "disposition": "BLOCKED_SOURCE_UNAVAILABLE",
+    "backup_entry_sha256": "fc1699628397bccb81ca468f324c98978284432a07b2c62054955e7cbed66e3d",
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_name": "INSTALLED_SKILLS_BACKUP_2026-12-01(1).zip",
+    "reader_status": "RESOURCE_NOT_FOUND_AND_ABSENT_FROM_ACTUAL_SKILLS_LIST",
+    "mount_status": "ABSENT",
+    "indexed_historical_maps": 0,
+    "vault_entry_pin_present": false,
+    "targeted_file_search": "NO_EXACT_SOURCE_RETURNED",
+    "targeted_drive_search": "NO_RESULTS",
+    "source_limit": "No exact source found in inspected accessible surfaces; not proof of account-wide absence. No substitute package created."
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "all_maximal_traces_end": true,
+  "limits": "Declared monotone disclosure and finite Boolean world only; not prose truth, perception, secrecy or actual playtest.",
+  "revision": "34bc6e5b48ea544aad424bbb20da1b7faa28f09a1b6d584e85353849893ed66d",
+  "start": "v0",
+  "status": "COMPILED",
+  "unused_variants": [],
+  "views": {
+    "v0": {
+      "choice_order": [
+        "read",
+        "look"
+      ],
+      "choices": {
+        "look": "v2",
+        "read": "v1"
+      },
+      "ending": null,
+      "flags": {
+        "door_closed": false
+      },
+      "known_after": [],
+      "known_before": [],
+      "reveals": [],
+      "scene": "arrival",
+      "variant": "arrival",
+      "witness": []
+    },
+    "v1": {
+      "choice_order": [
+        "from_ledger"
+      ],
+      "choices": {
+        "from_ledger": "v3"
+      },
+      "ending": null,
+      "flags": {
+        "door_closed": false
+      },
+      "known_after": [
+        "invitation_meaning"
+      ],
+      "known_before": [],
+      "reveals": [
+        "invitation_meaning"
+      ],
+      "scene": "ledger",
+      "variant": "ledger",
+      "witness": [
+        "read"
+      ]
+    },
+    "v2": {
+      "choice_order": [
+        "from_window"
+      ],
+      "choices": {
+        "from_window": "v4"
+      },
+      "ending": null,
+      "flags": {
+        "door_closed": false
+      },
+      "known_after": [
+        "empty_space_request"
+      ],
+      "known_before": [],
+      "reveals": [
+        "empty_space_request"
+      ],
+      "scene": "window",
+      "variant": "window",
+      "witness": [
+        "look"
+      ]
+    },
+    "v3": {
+      "choice_order": [
+        "invite",
+        "defer"
+      ],
+      "choices": {
+        "defer": "v6",
+        "invite": "v5"
+      },
+      "ending": null,
+      "flags": {
+        "door_closed": true
+      },
+      "known_after": [
+        "invitation_meaning"
+      ],
+      "known_before": [
+        "invitation_meaning"
+      ],
+      "reveals": [],
+      "scene": "hall",
+      "variant": "hall_invite",
+      "witness": [
+        "read",
+        "from_ledger"
+      ]
+    },
+    "v4": {
+      "choice_order": [
+        "blank",
+        "defer"
+      ],
+      "choices": {
+        "blank": "v7",
+        "defer": "v8"
+      },
+      "ending": null,
+      "flags": {
+        "door_closed": true
+      },
+      "known_after": [
+        "empty_space_request"
+      ],
+      "known_before": [
+        "empty_space_request"
+      ],
+      "reveals": [],
+      "scene": "hall",
+      "variant": "hall_space",
+      "witness": [
+        "look",
+        "from_window"
+      ]
+    },
+    "v5": {
+      "choice_order": [],
+      "choices": {},
+      "ending": "invitation",
+      "flags": {
+        "door_closed": true
+      },
+      "known_after": [
+        "invitation_meaning"
+      ],
+      "known_before": [
+        "invitation_meaning"
+      ],
+      "reveals": [],
+      "scene": "invitation",
+      "variant": "invitation",
+      "witness": [
+        "read",
+        "from_ledger",
+        "invite"
+      ]
+    },
+    "v6": {
+      "choice_order": [],
+      "choices": {},
+      "ending": "question",
+      "flags": {
+        "door_closed": true
+      },
+      "known_after": [
+        "invitation_meaning"
+      ],
+      "known_before": [
+        "invitation_meaning"
+      ],
+      "reveals": [],
+      "scene": "question",
+      "variant": "question",
+      "witness": [
+        "read",
+        "from_ledger",
+        "defer"
+      ]
+    },
+    "v7": {
+      "choice_order": [],
+      "choices": {},
+      "ending": "space",
+      "flags": {
+        "door_closed": true
+      },
+      "known_after": [
+        "empty_space_request"
+      ],
+      "known_before": [
+        "empty_space_request"
+      ],
+      "reveals": [],
+      "scene": "space",
+      "variant": "space",
+      "witness": [
+        "look",
+        "from_window",
+        "blank"
+      ]
+    },
+    "v8": {
+      "choice_order": [],
+      "choices": {},
+      "ending": "question",
+      "flags": {
+        "door_closed": true
+      },
+      "known_after": [
+        "empty_space_request"
+      ],
+      "known_before": [
+        "empty_space_request"
+      ],
+      "reveals": [],
+      "scene": "question",
+      "variant": "question",
+      "witness": [
+        "look",
+        "from_window",
+        "defer"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+interface:
+  display_name: Musical Structure & Composition
+  short_description: Develop original musical forms and editable scores.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

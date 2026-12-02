@@ -1,0 +1,278 @@
+{
+  "batch": "W05D1",
+  "state": "THREE_OWNERS_LOCAL_VERIFIED_PR_CI_PENDING_FOURTH_SOURCE_BLOCKED",
+  "base_main": "deb771cf84c1f989791fbad6080a656e6e697153",
+  "base_tree": "bb2f00d3da485418f0e9a36c53df82617e161d44",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "owners": [
+    {
+      "name": "cinematic-scene-construction",
+      "stage": "W05D1.1",
+      "version": "1.3-local",
+      "decision": "RESTORE_CUMULATIVE",
+      "selected_git_tree": "3855aafa8fb7d38d9b7684fc78c54f0986a1d386",
+      "selected_files": 26,
+      "package_sha256": "d24f817c3272111267669aaab11aea04362edbd8dad674fb4899f00d4624ece3",
+      "evidence_ref": "provenance/reconciliation/cinematic-scene-construction.json",
+      "historical_tree_count": 6,
+      "local_test_methods": 68
+    },
+    {
+      "name": "interactive-narrative-game-design",
+      "stage": "W05D1.2",
+      "version": "1.2-local",
+      "decision": "KEEP_NEWER",
+      "selected_git_tree": "b38d7343499f6adce8dff8b06bdef6de512cca48",
+      "selected_files": 15,
+      "package_sha256": "75cfe7064f9580562110e119dc9489748ea590cc392aa1571c415ca37499eaa5",
+      "evidence_ref": "provenance/reconciliation/interactive-narrative-game-design.json",
+      "historical_tree_count": 5,
+      "local_test_methods": 47
+    },
+    {
+      "name": "musical-structure-and-composition",
+      "stage": "W05D1.3",
+      "version": "1.1-local",
+      "decision": "ENHANCE",
+      "selected_git_tree": "fbee12412c52e371f8aa10f158503fb250b205c5",
+      "selected_files": 12,
+      "package_sha256": "85d697775cc7953e31b7aef9a7aeb5e028d959bd2f56c4cdf5d2b66c133b68a2",
+      "evidence_ref": "provenance/reconciliation/musical-structure-and-composition.json",
+      "historical_tree_count": 1,
+      "local_test_methods": 13
+    }
+  ],
+  "blocked_owners": [
+    {
+      "name": "soundscape-and-spatial-listening-design",
+      "evidence_ref": "provenance/reconciliation/soundscape-and-spatial-listening-design.json",
+      "reason": "EXACT_SOURCE_UNAVAILABLE"
+    }
+  ],
+  "source_evidence": {
+    "maps": 12,
+    "complete_maps": 11,
+    "partial_maps": 1,
+    "file_occurrences": 183,
+    "origin_records": 15,
+    "exact_packages": 14,
+    "unresolved_origin_records": 1,
+    "source_bindings_ref": "provenance/reconciliation/W05D1_SOURCE_BINDINGS.json",
+    "backup_entry_pins_matched": 2,
+    "backup_entries_unavailable": 2,
+    "seed_entry_pins_matched": 3,
+    "reader_mount_matches": 3,
+    "original_mount_files": 46,
+    "unchanged_original_files": 44,
+    "changed_entrypoints": 2,
+    "restored_historical_resources": 5,
+    "new_resources": 2,
+    "selected_files": 53
+  },
+  "local_evidence": {
+    "test_counts": {
+      "cinematic_original": 42,
+      "cinematic_restored": 26,
+      "interactive_original": 47,
+      "music_original": 9,
+      "music_new_stdlib": 4,
+      "shared": 10,
+      "total": 138
+    },
+    "cli_evidence": {
+      "scene": {
+        "exit_code": 0,
+        "output_sha256": "1eafe151b57b41d5ce5cf31516e3ef91adb938ef207e30bafb5cb6bf43d508a9"
+      },
+      "storyboard": {
+        "exit_code": 0,
+        "output_sha256": "02e7a939d4256fd9ae331cc4294c99b9fbc78c14c56fecdf7e5e108484afcd53"
+      },
+      "locale_timing": {
+        "exit_code": 0,
+        "output_sha256": "47908d2563f262b52fea71bbcde121ca709c7c0f5b315bd01dba967b94534c6e"
+      },
+      "meaning_windows": {
+        "exit_code": 0,
+        "output_sha256": "8788543005937e20c560845b75347875fbbe88fb3ce22aa7d07988dd7cdd0b2a"
+      },
+      "branch_media": {
+        "exit_code": 0,
+        "output_sha256": "abf844fe4c2702f3444a646addb0fe5115e81a8324008a96844c5b8c8e0fba83"
+      },
+      "story": {
+        "exit_code": 0,
+        "output_sha256": "c20f87c6979f0d4f56fb93999b76c5a1316ddde58ab63d8946ffbcb53851d2d6"
+      },
+      "presentations": {
+        "exit_code": 0,
+        "output_sha256": "2a361a81585466f7374a350162ea6dad435c40fb954bb2785f4cf2efc39df266"
+      },
+      "score": {
+        "exit_code": 0,
+        "output_sha256": "e3d980bc86b5aa671f80d55639a747379dfafb103652675fb3a73aa8197bcdc2"
+      }
+    },
+    "output_hashes": {
+      "branch-media.json": {
+        "sha256": "ea449c7f10fb37a7dcc0ed0980eae3fdd937a430cc239c974db7063dc7e5808c",
+        "bytes": 14741
+      },
+      "branch-review.json": {
+        "sha256": "e60c24ebe7db1d56aed06a3c35de39e1366a65076e5ebda0c9d336d45984ab4d",
+        "bytes": 585
+      },
+      "branch_media.json": {
+        "sha256": "abf844fe4c2702f3444a646addb0fe5115e81a8324008a96844c5b8c8e0fba83",
+        "bytes": 346
+      },
+      "cue.json": {
+        "sha256": "3e78c26cbfd2f272ec1363252986c67a3d127997c0b5e391ae1bc5d77bf7016a",
+        "bytes": 473
+      },
+      "cue.wav": {
+        "sha256": "befce2d40074549ba082db5d328a2e7bde3aa072aefc24417d306409bab4c96c",
+        "bytes": 32044
+      },
+      "data-only-checkpoint-envelope.html": {
+        "sha256": "bdd05737823245907692a575a539c6f03369d4cb98df6f36988dd48e4b622441",
+        "bytes": 56449
+      },
+      "graph.json": {
+        "sha256": "48299019a98322175c63617a109a6caa2648b3b764158e1b0a0e9fd56a5daef1",
+        "bytes": 4324
+      },
+      "locale_timing.json": {
+        "sha256": "47908d2563f262b52fea71bbcde121ca709c7c0f5b315bd01dba967b94534c6e",
+        "bytes": 623
+      },
+      "meaning_windows.json": {
+        "sha256": "8788543005937e20c560845b75347875fbbe88fb3ce22aa7d07988dd7cdd0b2a",
+        "bytes": 818
+      },
+      "presentations.json": {
+        "sha256": "2a361a81585466f7374a350162ea6dad435c40fb954bb2785f4cf2efc39df266",
+        "bytes": 4324
+      },
+      "scene.json": {
+        "sha256": "1eafe151b57b41d5ce5cf31516e3ef91adb938ef207e30bafb5cb6bf43d508a9",
+        "bytes": 15745
+      },
+      "score/score.mid": {
+        "sha256": "255f5be2ff32148f5dc662366084905706305953bc18115200915ff7cf657fb3",
+        "bytes": 81
+      },
+      "score/score.musicxml": {
+        "sha256": "9eea31ef893474a2a0b97788ac77d77757095a10ccf5f7c67560389d51fa76e6",
+        "bytes": 1683
+      },
+      "score.json": {
+        "sha256": "e3d980bc86b5aa671f80d55639a747379dfafb103652675fb3a73aa8197bcdc2",
+        "bytes": 256
+      },
+      "story.json": {
+        "sha256": "c20f87c6979f0d4f56fb93999b76c5a1316ddde58ab63d8946ffbcb53851d2d6",
+        "bytes": 1322
+      },
+      "storyboard.html": {
+        "sha256": "02e7a939d4256fd9ae331cc4294c99b9fbc78c14c56fecdf7e5e108484afcd53",
+        "bytes": 9732
+      },
+      "theme-export/score.mid": {
+        "sha256": "013a6badb03616dd4895bce40a3357fa08938270c01c79bcd2e7877aa513272f",
+        "bytes": 446
+      },
+      "theme-export/score.musicxml": {
+        "sha256": "8136a8b84a0e77d968866955e6917036ff15526e8c4c495884b0724bf4d2b5bb",
+        "bytes": 9658
+      }
+    },
+    "branch_review": {
+      "status": "MATCH",
+      "bundle_revision": "c5ddb411277a3b7591d2abc01bfcc4b97c0ad6540a3ee936c4f0ca90f9f2f907",
+      "view_locale_pairs": 27,
+      "assets": {
+        "cue": {
+          "sha256": "befce2d40074549ba082db5d328a2e7bde3aa072aefc24417d306409bab4c96c",
+          "kind": "wav",
+          "bytes": 32044,
+          "frames": 16000,
+          "rate": 8000,
+          "channels": 1,
+          "duration_ms": 2000
+        }
+      },
+      "limits": "Actual file hashes and PCM duration; declared fact labels and local-preview scope only. No media semantic extraction, rights, rendering, secrecy or accessibility certificate."
+    },
+    "graph_canonical_sha256": "4dac5e9da403b648856284f1f715ebf46447d650b592a149a41aa9076a795415",
+    "graph_reproduced": true,
+    "original_cue_source": {
+      "title": "Two marks and a silence",
+      "meter": [
+        4,
+        4
+      ],
+      "tempo": 120,
+      "parts": [
+        {
+          "name": "Cue",
+          "range": [
+            48,
+            84
+          ],
+          "clef": "G",
+          "program": 0,
+          "velocity": 60,
+          "measures": [
+            [
+              [
+                "C4",
+                "1"
+              ],
+              [
+                "E4",
+                "1"
+              ],
+              [
+                null,
+                "2"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "shared_first_run": "one wrong test expectation of existing helper status; corrected assertion to CONDITIONAL_FIT; runtime helper unchanged",
+    "mido_local_available": true,
+    "mido_independent_export_test_local_passed": true,
+    "no_mido_ci_fallback_locally_tested": {
+      "original_stdlib_methods": 8,
+      "new_independent_stdlib_readback_methods": 4,
+      "pass": true
+    },
+    "log_sha256": {
+      "musical-structure-and-composition.baseline.log": "0f584494bf45a4c5159e7c5e73216fbcd4eb97087c48648a59066b21ae60eed9",
+      "composition.first.log": "289edeac38fe3ee41eb488ecd631471c0c6cb0f6a0891c44cd1bb16e6e3d8f53",
+      "interactive-narrative-game-design.package.log": "4b01bd0e72b04b0634a777258105ad04f6e67ba86ef359f200df9fc7f7454564",
+      "composition.final.log": "a3b653482e56d34e8b84003ae301eb79f4bc815fbc5ceb484b4ffca24b25e408",
+      "cinematic-scene-construction.restored.log": "850978cab8ee8a3b1abcf6b52dfdc82ece6ed3e64ba30952f803d07bae084242",
+      "cinematic-scene-construction.package.log": "05c5c4862ceb4237c15048e21d8af7dd4572e0af2a9e912e1ff9f4ea22770e9d",
+      "interactive-narrative-game-design.baseline.log": "1599edbb4eaba3fffc61cd82a2941f3f891f99c8e5bde073bae8108eda347125",
+      "musical-structure-and-composition.package.log": "8133b04fc4d42636fa788dfae36d725b5e7d4faad6bfc8b1df5b4b9a9484e117",
+      "music.final.log": "4ce29a094d93ea323a6fa94dfee1a342bc86b948df971b77eb97e643f98d3483",
+      "cinematic-scene-construction.baseline.log": "50f791e48a44beadc1efe5e0c9bd9c2c1331897eda900afe95f758a821dbc8b3"
+    },
+    "limits": "Local source, exact generated bytes and synthetic declared media/branch checks; no runtime player, actual synchronization, perception, real spatial listening, native install or model improvement.",
+    "validated_packages": 3,
+    "selected_files": 53,
+    "transfer_sha256": "82cb3f1b9cb2c35a42b63c815a9a5f7a0efe89ba89fd71d9834879e8391f56d8",
+    "exact_transferred_files": 57
+  },
+  "limits": [
+    "Only three owners are available and admitted in this slice; fourth Soundscape source unavailable. Do not close batch or count a placeholder as admitted. Exact musical backup entrypoint unavailable; complete seed source verified. One interactive historical snapshot is partial; its parent archive identity unresolved. Full backup/seed parent containers not rebound.",
+    "12 indexed historical maps (11 complete, one partial), 183 file occurrences, 15 origin records, 14 exact owner ZIPs; current reader bodies match all three mounted sources. This is scoped source coverage, not native installation or account-wide completeness.",
+    "138 local methods passed, including 26 restored branch-media methods, four new stdlib export methods and ten shared methods. Original mido test executed locally with already-available mido; CI runs it only if dependency already available, otherwise explicitly runs eight remaining original methods and independent stdlib readback of all original examples. No new dependency installation.",
+    "Nine reachable views, 27 view/locale pairs, actual emitted original MusicXML/MIDI and synthetic PCM bytes. Declared disclosure and fixed-order timing model only. Data-only checkpoint envelope is not a live player. No actual browser rendering, perceived agency, soundscape/acoustic perception, audience comprehension, rights certification, installation, protected replay or model uplift.",
+    "Local full repository checkout not performed; exact integrated repository check and regressions must be observed in CI."
+  ]
+}

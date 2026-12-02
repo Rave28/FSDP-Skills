@@ -1,0 +1,28 @@
+{
+  "duration_ms": 18000,
+  "min_gap_ms": 250,
+  "locale": "ar",
+  "cues": [
+    {
+      "id": "ar-1",
+      "claim_ids": [
+        "confirmed",
+        "reviewed"
+      ],
+      "earliest_ms": 0,
+      "latest_end_ms": 8000,
+      "duration_upper_ms": null,
+      "basis": "unmeasured"
+    },
+    {
+      "id": "ar-2",
+      "claim_ids": [
+        "caveat"
+      ],
+      "earliest_ms": 8000,
+      "latest_end_ms": 18000,
+      "duration_upper_ms": null,
+      "basis": "unmeasured"
+    }
+  ]
+}

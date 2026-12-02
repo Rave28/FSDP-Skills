@@ -1,0 +1,12 @@
+interface:
+  display_name: Interactive Narrative & Game-System Design
+  short_description: Build playable stories with persistent consequences
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -191,3 +191,23 @@ jobs:
           python3 -B -m unittest discover -s skills/procurement-and-offer-comparison/tests -v
           python3 -B -m unittest discover -s skills/multi-objective-decision-lens/tests -v
           python3 -B -m unittest discover -s tests/w05c -v
+      - name: W05D1 branch, original score and media cue regressions
+        run: |
+          python3 -B -m unittest discover -s skills/cinematic-scene-construction/tests -v
+          python3 -B -m unittest discover -s skills/interactive-narrative-game-design/tests -v
+          if python3 -B -c 'import mido' >/dev/null 2>&1; then
+            python3 -B -m unittest discover -s skills/musical-structure-and-composition/tests -v
+          else
+            echo "mido unavailable: original mido export test passed locally; run the eight original stdlib methods plus four independent stdlib export tests."
+            python3 -B - <<'PY'
+          import sys, unittest
+          sys.path.insert(0, 'skills/musical-structure-and-composition/tests')
+          from test_score import TestScore
+          names = [n for n in unittest.defaultTestLoader.getTestCaseNames(TestScore) if n != 'test_exports']
+          assert len(names) == 8
+          result = unittest.TextTestRunner(verbosity=2).run(unittest.TestSuite(TestScore(n) for n in names))
+          sys.exit(not result.wasSuccessful())
+          PY
+            python3 -B -m unittest discover -s skills/musical-structure-and-composition/tests -p test_export_clock.py -v
+          fi
+          python3 -B -m unittest discover -s tests/w05d1 -v

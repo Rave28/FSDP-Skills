@@ -366,3 +366,8 @@
 
 - PR #62 merged exact five-owner tree; actual PR CI 46780506964 and main CI 46780649629 succeeded. Preserve 81 local deterministic methods, eight CLI examples, and desk communication contrast. Nine source-origin gaps retained. No actual transaction, outreach, installation or model-performance claim.
 - Close five workfront rows only: 116 active reconciled, 75 ordinary pending, 16 special, 48 excluded, 24/48 active batches. Preserve W02H and excluded scope. Next W05D1.1, not started.
+
+## Reconciliation W05D1 partial (2026-12-02)
+
+- Restore exact cumulative Cinematic v1.3-local and keep exact Interactive Narrative v1.2-local; enhance original music with timed cue handoff and independent export readback. 138 local methods, eight CLI examples, actual authored editable score and synthetic audio evidence. 12 indexed maps, including one partial; 14 exact owner packages verified. No runtime player or actual listening claim.
+- Soundscape and Spatial Listening Design source unavailable: BLOCKED, no substitute owner or package admitted; preserve exact backup pin and source-recovery condition. Batch remains open.
