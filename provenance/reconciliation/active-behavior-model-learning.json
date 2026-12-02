@@ -1,0 +1,120 @@
+{
+  "name": "active-behavior-model-learning",
+  "stage": "W06E1.1",
+  "version": "1.1-local",
+  "decision": "ENHANCE_EXACT_NO_RESET_ADAPTIVE_DIAGNOSIS",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "354ee25396fd5f36c030ad8022505386b26e0306",
+  "base_tree": "1ae1bbfe2d8943b26f77ad41f4d75a7f28dedd4a",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "batch": "W06D2",
+    "pr": 82,
+    "pr_head": "3749166a6757afe4c9d12f45885bf68c8190710f",
+    "pr_ci": 46814618649,
+    "pr_ci_conclusion": "success",
+    "merge": "354ee25396fd5f36c030ad8022505386b26e0306",
+    "tree": "1ae1bbfe2d8943b26f77ad41f4d75a7f28dedd4a",
+    "main_ci": 46814907056,
+    "main_ci_conclusion": "success",
+    "successful_steps": 68
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "4e9bc1884e137bc61730745a7e3966ec9a030ffa233b82b9e8ab24d45e3d9e18",
+    "backup_difference_paths": [],
+    "backup_icon_sha256": null,
+    "mounted_git_tree": "c691b1dd3993df64628571f0ff9505c85d2cd56b",
+    "current_reader_reconstructed_full_mount_tree_matches": true,
+    "seed_entry_sha256": null,
+    "seed_status": "NO_RECORDED_ENTRY_PIN",
+    "seed_container_verified": false,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [
+      {
+        "tree_sha256": "32c64ea3169d1fe48c1d712a95af482c0c25fe29cd7912cce6d3a3ccd7f4a55b",
+        "file_count": 11,
+        "changed_vs_mount": [
+          "agents/openai.yaml",
+          "assets/icon.svg"
+        ],
+        "added_in_mount": [],
+        "archives": [
+          {
+            "sha256": "a57612c4ad881e4dde6b9c437edabecaf7b3eb527216f1385ca22e8b26ba8f95",
+            "object": "objects/a5/a57612c4ad881e4dde6b9c437edabecaf7b3eb527216f1385ca22e8b26ba8f95.zip",
+            "locator": "fsdp_skill_source_atlas_20261201/recovered/AWESOME_AI_APPS_HANDOFF_CONTINUITY_20261126_V1.zip!/90_PRESERVED_ORIGINALS/LOCAL/awesome_ai_apps_capability_expansion_010/packages/active-behavior-model-learning/skill.zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      }
+    ],
+    "repository_collision": "ABSENT_FROM_CURRENT_CATALOG_AND_SKILLS",
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "ff63fb5d1504a0fb82a7fcb00b5452c491e874226939b1af9c720471f07aaea3",
+    "agents/openai.yaml": "30e2d2e87950c099a100bf4cd1a8b4c1b8f51f093ebaf0b7b85ab208c1157f14",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/hidden_memory_demo.json": "a2ac7e009422fcbfd7a84727e4276cf2b395a265986539172c979b27f4de2f5f",
+    "examples/history_contrast.json": "3677dc285b8b513d76d401d8144a06de6cdfad084f0ad03cc53793c9219f77a9",
+    "examples/trace_plan.json": "a1629f87c0b7abf583f58a53193a2982c45b0883a60fb0612c4d14001dd9cfa8",
+    "references/adaptive-diagnosis.md": "de75cf2220b5af6690cb6a2e3724ae70bd95c64411be49aabf2d0d8f8d5d8675",
+    "references/finite-learning.md": "ce86684adfae1fdb0a413db3cce00a0a2d9761dd153d8ab5d7db179344e5ca4c",
+    "references/model-contract.md": "851eac148da34d893d5f36087eee150e2c6934396865e966a85c71fba9ee62a7",
+    "references/scientific-transfer.md": "6186388da8ce72252aaadc573f9e7cecc0b3b81aee57871396dbd140c7dc6019",
+    "references/sources.md": "187b64ead7b55edcd16e5b0f27c758392a47849cb5abd250148a44e5ae278f89",
+    "scripts/adaptive_diagnosis.py": "cd3a31e6e2b8b59fae670522a328c14a282da7124f1ab7ba80ba03c2130203ba",
+    "scripts/behavior.py": "f3d6fd484b7f6e3f4dc80cb85a15fb398102f38ee4be72756604c79e8c60ba4e",
+    "tests/test_adaptive_diagnosis.py": "c04affcb7cf89db135c2a18e1d06cda529bc14be6a8ddebad2361255ae6162a4"
+  },
+  "selected_git_tree": "78e45dc3ddfd62a832d3fd43c435a051ebfafbe8",
+  "package_sha256": "76b2aec4903b68a94134d46d34ba85fe80caaada27170f61e48a9f1e19f82d50",
+  "package_bytes": 27405,
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths_relative_to_mount": [
+    "references/adaptive-diagnosis.md",
+    "scripts/adaptive_diagnosis.py",
+    "tests/test_adaptive_diagnosis.py"
+  ],
+  "unchanged_mount_files": 10,
+  "removed_paths": [],
+  "functional_delta": "Optional exact minimum-worst-case no-reset diagnostic policy over paired original/current states, common admitted actions and observed outputs. Keep reset-based learning and conformance unchanged. Four baseline characterization and six new methods including 48 independent recursive strategy cases. Distinguish homing from recovering initial identity; no real experiment or authority.",
+  "local_evidence": {
+    "original_test_methods": 0,
+    "selected_test_methods": 10,
+    "original_cli_examples": 3,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "reproduced_boundary_failures": 0,
+    "repaired_passes": 0,
+    "new_baseline_characterization_methods": 4,
+    "new_adaptive_methods": 6,
+    "independent_adaptive_oracle_cases": 48,
+    "composition": {
+      "path": "tests/w06e1/check_w06e1_composition.py",
+      "blob": "75ebd0788d9bc6263dbaa84746f367ddf214315b",
+      "sha256": "9e60ef9de663eacc2e10049d7ec2540ffe335ae18d41cf0747c020440631c2c1",
+      "local_result_sha256": "513251ad1eb65b50ad1afb072a87e3bc9bcea2fad82f8b51523b151cedf50dca",
+      "status": "LOCAL_EXACT_SYNTHETIC_PASS",
+      "correct_closed_loop": "1/2",
+      "wrong_closed_loop": "3/2",
+      "hidden_mode_memoryless_policy": "OBSERVATION_COLLISION",
+      "perfect_nonactuating_probe_depth": 1,
+      "without_probe": "NO_FINITE_ADAPTIVE_POLICY",
+      "uncontrollable_retry": "NO_SURE_TERMINATING_POLICY",
+      "limits": "Finite synthetic mode/plant relation; perfect mode probe and exact state for gain-law interpretation are explicit assumptions, not hardware evidence."
+    }
+  },
+  "validation": "Applicable original and selected local tests, all original CLI outputs byte-identical, quick_validate/package_skill passed; complete ZIP member hash and CRC verified. Selected GitHub tree matches exact locally tested tree. Remote admission CI pending.",
+  "limits": [
+    "Complete local repository-wide suite not run; exact PR and main CI pending. Only declared finite deterministic or small exact linear models, not field or hardware safety.",
+    "No actual black-box trace, physical reset, actuation, native installation or measured cognitive improvement. All protected and excluded work untouched.",
+    "Whole original seed container unverified; entry pins are not whole-container evidence."
+  ],
+  "rollback": "Scoped branch/PR revert; retain all prior admitted owner trees and historical source variants."
+}

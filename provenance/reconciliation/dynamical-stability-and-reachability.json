@@ -1,0 +1,117 @@
+{
+  "name": "dynamical-stability-and-reachability",
+  "stage": "W06E1.2",
+  "version": "1.0.1-local",
+  "decision": "REPAIR_MODE_SPECIFIC_MODEL_BOUNDARY",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "354ee25396fd5f36c030ad8022505386b26e0306",
+  "base_tree": "1ae1bbfe2d8943b26f77ad41f4d75a7f28dedd4a",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "batch": "W06D2",
+    "pr": 82,
+    "pr_head": "3749166a6757afe4c9d12f45885bf68c8190710f",
+    "pr_ci": 46814618649,
+    "pr_ci_conclusion": "success",
+    "merge": "354ee25396fd5f36c030ad8022505386b26e0306",
+    "tree": "1ae1bbfe2d8943b26f77ad41f4d75a7f28dedd4a",
+    "main_ci": 46814907056,
+    "main_ci_conclusion": "success",
+    "successful_steps": 68
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "5ea978a6e57af3b1ecabb312333452376266d94c1465028e7ad80f8d2eefb42a",
+    "backup_difference_paths": [],
+    "backup_icon_sha256": null,
+    "mounted_git_tree": "37c2a4a1bc7f7b0335103ce867a950bf20af03fe",
+    "current_reader_reconstructed_full_mount_tree_matches": true,
+    "seed_entry_sha256": "5ea978a6e57af3b1ecabb312333452376266d94c1465028e7ad80f8d2eefb42a",
+    "seed_status": "MATCHING_WORKFRONT_ENTRY_PIN",
+    "seed_container_verified": false,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps": [
+      {
+        "tree_sha256": "0ffecfdfb6c2a6456401fff90be6917a1b5ade08ec7189b1d4c62d2f1a2670ae",
+        "file_count": 8,
+        "changed_vs_mount": [
+          "agents/openai.yaml"
+        ],
+        "added_in_mount": [
+          "assets/icon.svg"
+        ],
+        "archives": [
+          {
+            "sha256": "01d860037953ed3b92abf1405957ba9f615122a11d11433893bd1e985022e5a3",
+            "object": "objects/01/01d860037953ed3b92abf1405957ba9f615122a11d11433893bd1e985022e5a3.zip",
+            "locator": "New folder (3).zip!/skill (334).zip",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ]
+      }
+    ],
+    "repository_collision": "ABSENT_FROM_CURRENT_CATALOG_AND_SKILLS",
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "f8e1cef65934f3e1893d8eff7808fdfec975ff3aa7fb54a14d6482cc97c03c92",
+    "agents/openai.yaml": "f7548320aacb8594ccc6a39a762d5a235e51dda11991b96266ea8458281ecc7e",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/common.json": "7073a1b8ff915ab1f0b4455212a29dbc865d27e3b961d04b4fa5fa0551e9f656",
+    "examples/reach.json": "4c3c76a0012db42305e4896857b2c904a7cac70080bede84c95d0ebd28f2ad84",
+    "examples/switching.json": "004c5f3e43b4a8ff43e2e51cccc5258f854ba4522b03fa000b6dbbe2cd46c5a3",
+    "references/certificates.md": "ed9913e00c1d0911ecf72e9c649e1588e48cec8ec9d546f6b2ec87a573e2d026",
+    "scripts/stability.py": "6be62d11e5878377e19de1973abe95a2ed6433398eadc2155bba33988edc6d31",
+    "tests/test_model_boundary.py": "d5313c19a7e62c3a0a12b6b2d1a98face5f21fd74e4c0398bbb4ffa07bb8a3b9",
+    "tests/test_stability.py": "e102cc71fc1c9d46073c1f1d9482ced94f87daf5b644473ab055192b66a2b728"
+  },
+  "selected_git_tree": "b2d331f0ae82f6829f2a06757846e540ef2a7c6f",
+  "package_sha256": "9d64273206658819c4b06ff49e63244e7a8cce4d457892c25ff2706a7d6a1d3c",
+  "package_bytes": 11000,
+  "changed_paths_relative_to_mount": [
+    "SKILL.md",
+    "references/certificates.md",
+    "scripts/stability.py"
+  ],
+  "added_paths_relative_to_mount": [
+    "tests/test_model_boundary.py"
+  ],
+  "unchanged_mount_files": 6,
+  "removed_paths": [],
+  "functional_delta": "Reject unsupported mode-specific fields that would otherwise silently change shared-disturbance, dwell-time, homogeneous stability, or fixed-word/search semantics. Four actual failures reproduced and repaired; 14 original methods preserved and 18 total pass. Original three CLI outputs identical.",
+  "local_evidence": {
+    "original_test_methods": 14,
+    "selected_test_methods": 18,
+    "original_cli_examples": 3,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "reproduced_boundary_failures": 4,
+    "repaired_passes": 4,
+    "new_baseline_characterization_methods": 0,
+    "new_adaptive_methods": 0,
+    "independent_adaptive_oracle_cases": 0,
+    "composition": {
+      "path": "tests/w06e1/check_w06e1_composition.py",
+      "blob": "75ebd0788d9bc6263dbaa84746f367ddf214315b",
+      "sha256": "9e60ef9de663eacc2e10049d7ec2540ffe335ae18d41cf0747c020440631c2c1",
+      "local_result_sha256": "513251ad1eb65b50ad1afb072a87e3bc9bcea2fad82f8b51523b151cedf50dca",
+      "status": "LOCAL_EXACT_SYNTHETIC_PASS",
+      "correct_closed_loop": "1/2",
+      "wrong_closed_loop": "3/2",
+      "hidden_mode_memoryless_policy": "OBSERVATION_COLLISION",
+      "perfect_nonactuating_probe_depth": 1,
+      "without_probe": "NO_FINITE_ADAPTIVE_POLICY",
+      "uncontrollable_retry": "NO_SURE_TERMINATING_POLICY",
+      "limits": "Finite synthetic mode/plant relation; perfect mode probe and exact state for gain-law interpretation are explicit assumptions, not hardware evidence."
+    }
+  },
+  "validation": "Applicable original and selected local tests, all original CLI outputs byte-identical, quick_validate/package_skill passed; complete ZIP member hash and CRC verified. Selected GitHub tree matches exact locally tested tree. Remote admission CI pending.",
+  "limits": [
+    "Complete local repository-wide suite not run; exact PR and main CI pending. Only declared finite deterministic or small exact linear models, not field or hardware safety.",
+    "No actual black-box trace, physical reset, actuation, native installation or measured cognitive improvement. All protected and excluded work untouched.",
+    "Whole original seed container unverified; entry pins are not whole-container evidence."
+  ],
+  "rollback": "Scoped branch/PR revert; retain all prior admitted owner trees and historical source variants."
+}

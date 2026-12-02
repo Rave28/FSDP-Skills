@@ -1,0 +1,13 @@
+interface:
+  display_name: Active Behavior Model Learning
+  short_description: Discover hidden predictive states from adaptive input-output
+    experiments.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
