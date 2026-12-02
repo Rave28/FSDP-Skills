@@ -1,5 +1,16 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06F1.3 energy/exergy candidate locally verified; remote admission pending
+
+Exact energy-and-exergy-system-design v1.1-local tree `ea2cb58d9271be5c9c8cf8ce815280854c1bce88`, 14 files and package SHA-256 `6666978271d8f309c14b71c22bbdd6e10fe2784a24cf325010108cdead8635af`. Pinned backup, mount and source vault matched; historical owner ZIP and all four indexed development lead objects verified. P06 conditional and T01 held; no original application claim admitted. Preserve original thermodynamic solver and examples. 22/22 local regression methods including 12 new, 100 independent finite-menu oracle cases and preserved 80 original recovery cases; three original CLI outputs byte-identical across historical, backup and candidate. Exact finite utility grade/capacity and pair-cap model, lexicographic heat/entropy optimum, independent cut or residual certificate verification. Candidate catalog and one IN_PROGRESS workfront row; 153 reconciled, 37 ordinary pending, one in progress, 16 special, 48 excluded; 33/48 effective batches closed. W06F1 remains 2/5 complete until exact PR and main CI are observed. No hardware validation, installation or model-benefit claim.
+
+## Next exact run card — energy/exergy owner admission
+
+`W06F1_03_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION`
+
+Verify exact PR and main CI and record admission; preserve all other owners and protected/excluded work. Do not develop the remaining two W06F1 owners in this slice.
+
+
 ## Current checkpoint — W06F1.2 electrical owner reconciled; W06F1 remains open
 
 Electrical Network & Circuit Design v1.1-local admitted with exact 13-file tree `b3bf3bf223fe8aee9e816eea8708aebd43884ba7`; all original solver behavior retained, 25/25 local tests rerun, 49 direct stamped comparisons and three original CLI outputs byte-identical to recovered historical ZIP. PR #91 CI 46905963171 and admission main CI 46906270913 each successful (73/73 steps, attempt 1); exact checkout and electrical tests verified in logs. Admission merge `9f0bc765a5381d3a8b627735087bc550eda2c13e`, tree `af72f29a6565040fa2ca74b7c6e5fdad6324e840`. Receipt-only CI separate. 153 reconciled, 38 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; 33/48 effective batches closed. W06F1 2/5 complete; remaining three owners unchanged. No actual hardware validation, native installation or measured cognitive benefit. Protected/excluded scope preserved.

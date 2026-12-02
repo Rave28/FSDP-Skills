@@ -1,0 +1,14 @@
+{
+  "mode": "reversible",
+  "reservoirs": [
+    [
+      500,
+      100
+    ],
+    [
+      400,
+      -60
+    ]
+  ],
+  "ambient": 300
+}

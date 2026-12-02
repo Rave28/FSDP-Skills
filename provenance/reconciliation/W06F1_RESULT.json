@@ -1,6 +1,6 @@
 {
   "batch": "W06F1",
-  "state": "W06F1_02_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_OPEN",
+  "state": "W06F1_03_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
   "batch_closed": false,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 5,
@@ -39,7 +39,11 @@
     },
     {
       "name": "energy-and-exergy-system-design",
-      "state": "REVIEW_PENDING"
+      "version": "1.1-local",
+      "decision": "ENHANCE_FINITE_TEMPERATURE_QUALIFIED_UTILITY_MENU_CERTIFICATES",
+      "tree": "ea2cb58d9271be5c9c8cf8ce815280854c1bce88",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "receipt": "provenance/reconciliation/energy-and-exergy-system-design.json"
     },
     {
       "name": "material-microstructure-and-homogenization",
@@ -91,8 +95,8 @@
     }
   },
   "workfront_after_current_slice": {
-    "active_reconciled": 152,
-    "ordinary_pending": 38,
+    "active_reconciled": 153,
+    "ordinary_pending": 37,
     "in_progress": 1,
     "special": 16,
     "excluded": 48,
@@ -105,12 +109,12 @@
     "active_batches": 48,
     "active_batches_closed": 33
   },
-  "next": "W06F1_03_ENERGY_AND_EXERGY_SYSTEM_DESIGN_CUMULATIVE_RECONCILIATION",
+  "next": "W06F1_03_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION",
   "limits": [
-    "Two of five W06F1 owners admitted; three siblings remain pending. W06F1 stays open; 33 of 48 effective batches closed.",
-    "Ideal linear models only. No native installation, actual hardware validation, measured model uplift or protected/excluded work."
+    "Energy/exergy candidate is a one-owner slice; continuum and electrical admissions retained, two remaining W06F1 owners pending. Batch open; do not record energy closure before exact PR and main CI.",
+    "Divisible isothermal direct-transfer models only. No native installation, actual hardware validation, measured model uplift or protected/excluded work."
   ],
-  "prior_partial_state": "W06F1_02_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "prior_partial_state": "W06F1_02_RECONCILED_MERGED_MAIN_CI_SUCCESS_BATCH_OPEN",
   "observed_admissions": [
     {
       "pr": 89,
@@ -325,6 +329,109 @@
         "upper_bound": "72/5"
       },
       "scope": "One exact electrical owner; all 153 prior Skill trees and catalog records preserved. Exact PR and main CI passed. No hardware validation, native installation or measured cognitive benefit."
+    }
+  },
+  "energy_candidate": {
+    "base_main": "3aa25995b322fc1d57a7a1f051ce1714d7b87de7",
+    "base_tree": "bee7d26eeffd2674e56860c55f397bc532b85c79",
+    "source_binding": {
+      "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+      "backup_container_verified": true,
+      "backup_entry_sha256": "aa8c017d6b42e931e30051ae117feb8ff6277081c28c095d8115b6f856e445c5",
+      "seed_entry_sha256": "aa8c017d6b42e931e30051ae117feb8ff6277081c28c095d8115b6f856e445c5",
+      "seed_status": "MATCHING_CURRENT_ENTRY_PIN",
+      "seed_container_verified": false,
+      "mounted_file_count": 10,
+      "backup_to_mount_delta": {
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "selected_baseline_tree": "a170cf81ef32de95276cad47adf824230eb693ee",
+      "selected_baseline_file_count": 10,
+      "baseline_selection": "EXACT_PINNED_BACKUP_AND_MOUNT",
+      "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+      "vault_verified": true,
+      "historical_maps": [
+        {
+          "tree_sha256": "ce555cdf6fcff618e35eb1a9cdac190acbea4a0fad8b451a176316901d5a918a",
+          "file_count": 9,
+          "exact_original_archives": [
+            {
+              "sha256": "036341c7e850e68185f26535150da383ec28b1c3f02533c6f83fb11cb2dd5e53",
+              "object": "objects/03/036341c7e850e68185f26535150da383ec28b1c3f02533c6f83fb11cb2dd5e53.zip",
+              "member_map_verified": true,
+              "vault_member_verified": true
+            }
+          ]
+        }
+      ],
+      "historical_to_backup_delta": {
+        "added": [
+          "assets/icon.svg"
+        ],
+        "removed": [],
+        "changed": [
+          "agents/openai.yaml"
+        ]
+      },
+      "development_leads_reviewed": 4,
+      "source_lead_dispositions": {
+        "P06": "CONDITIONAL_REFERENCE_ONLY_NO_IMPORTED_FIELD_CLAIM",
+        "T01": "HOLD_ORIGINAL_FOR_CLAIM",
+        "prior_recovery_reports": "Actual owner bytes resolve prior material-comparison requirement; duplicate ZIP names same SHA, not distinct versions."
+      },
+      "selected_remote_tree_matches_local": true
+    },
+    "selected_git_tree": "ea2cb58d9271be5c9c8cf8ce815280854c1bce88",
+    "package_sha256": "6666978271d8f309c14b71c22bbdd6e10fe2784a24cf325010108cdead8635af",
+    "local_evidence": {
+      "original_test_methods": 10,
+      "selected_test_methods": 22,
+      "new_test_methods": 12,
+      "red_test_methods": 12,
+      "red_failure_observations": 18,
+      "new_independent_unit_oracle_cases": 100,
+      "preserved_original_integer_oracle_cases": 80,
+      "original_cli_examples": 3,
+      "original_cli_output_preservation": "BYTE_IDENTICAL_BACKUP_HISTORICAL_CANDIDATE",
+      "original_cli_sha256": {
+        "cycle.json": "e831a7e7841bd63e188cab6908c80a771b11454b0791ad255b6b7fc562b10ade",
+        "recovery.json": "d9756d1ef49d549a15d7a59786b8c0e1b55fb3070936ce9012f27f79f5a8ad9c",
+        "reversible.json": "a8bd708538e2d34c7f83cb86607daa7651acf5da86a78507c59848f208e4532e"
+      },
+      "utility_example": {
+        "status": "OPTIMAL_DIRECT_UTILITY_PLAN",
+        "recovered_heat": "70",
+        "external_heating_required": "30",
+        "external_cooling_required": "30",
+        "heater_used": [
+          "30",
+          "0"
+        ],
+        "cooler_used": [
+          "30",
+          "0"
+        ],
+        "transfer_entropy_generation": "663/15400",
+        "transfer_exergy_destruction": "1989/154",
+        "lexicographic_objective": [
+          "30",
+          "663/15400"
+        ]
+      },
+      "utility_example_result_sha256": "2faf592f44a602c52a55d29b0671ee654b970ef114a28923143e2b14b4577726",
+      "wrong_grade_auxiliary_cut_deficit": "30",
+      "forbidden_pair_reroute": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
     }
   }
 }

@@ -277,3 +277,7 @@ jobs:
         run: |
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/electrical-network-circuit-design/tests -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B skills/electrical-network-circuit-design/scripts/multiport.py skills/electrical-network-circuit-design/examples/shared-source.json
+      - name: W06F1.3 energy and exergy utility-menu certificate regressions
+        run: |
+          python3 -B -m unittest discover -s skills/energy-and-exergy-system-design/tests -v
+          python3 -B skills/energy-and-exergy-system-design/scripts/utility.py skills/energy-and-exergy-system-design/examples/utility-menu.json
