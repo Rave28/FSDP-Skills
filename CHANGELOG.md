@@ -1,5 +1,10 @@
 # Changelog
 
+## W06F1.5 candidate — history-conditioned nonlinear mixed control (2026-12-02)
+
+- Recover all three exact owner versions; preserve every original functional resource. Add exact stress/strain endpoint inversion, unique/interior versus saturation half-line versus infeasible regimes, explicit state witnesses, prefix-only energy/dissipation ledger, and certificate replay without inverse search. 38 local tests, 320 new generated reference cases including 120 active-set checks, six preserved CLI outputs; 20 exact package members. Candidate Git tree `32b4acf0451dbb2eeef31feb7a5c9eb32d3ac8e0`.
+- One owner only; PR and main CI pending. Prior four W06F1 owners and protected/excluded scope preserved. No actual material validation, native installation or measured cognitive benefit.
+
 ## W06F1.4 material owner admitted (2026-12-02)
 
 - Exact reciprocal-hierarchy owner tree `43cbf0680123072aacce838e69f058887b60ad24`; 28/28 local methods, 64 direct architectures, 256 associated threshold cases, 100 original generated cases, three byte-identical original CLI results, 80 supplementary scale/replay cases and high-contrast certificate. Preserve prior laminate/cell operations. PR #95 CI 46916437784 and main CI 46916748968 each successful (75/75); merge `5f5683b828b44f04e729be77e7fae3a9210373f5`, reviewed tree `d9526d35165fb8b34d2a19eed19fd4db51224a45`.

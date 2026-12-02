@@ -1,0 +1,358 @@
+{
+  "name": "nonlinear-constitutive-mechanics",
+  "stage": "W06F1.5",
+  "version": "1.2-local",
+  "decision": "ENHANCE_HISTORY_CONDITIONED_MIXED_CONTROL_AND_SATURATION_CERTIFICATES",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "6d41ba0c238820ba193d9ff379dfd4dd0e2ef5c6",
+  "base_tree": "431243ef447b950bafbd58bb88f05a67f5a61d98",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entry_sha256": "c332a0655518d6aeeb2217e8f7961a645cd23820034c94c459bdd7485daa2bee",
+    "seed_entry_sha256": "c332a0655518d6aeeb2217e8f7961a645cd23820034c94c459bdd7485daa2bee",
+    "seed_status": "MATCHING_CURRENT_ENTRY_PIN",
+    "seed_container_verified": false,
+    "mounted_file_count": 16,
+    "backup_to_mount_delta": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "assets/icon.svg"
+      ]
+    },
+    "mounted_icon_sha256": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "selected_baseline_icon_sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "selected_baseline_tree": "294b96b0fb4a4ec92dd04a4d057abc779c159e47",
+    "selected_baseline_file_count": 16,
+    "baseline_selection": "EXACT_PINNED_BACKUP_AND_V1.1_ORIGINAL; MOUNT_ICON_VARIANT_RECORDED",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "source_container_pins_verified": {
+      "INSTALLED_SKILLS_BACKUP": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+      "SKILL_DEVELOPMENT_SOURCE_VAULT": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+      "SKILL_DEVELOPMENT_SOURCES": "2f03b9ae8d16b0274708542bf1ffec81ad34e1812fbc84355a9f749af2786437",
+      "FSDP_DYNAMIC_ROADMAP_RM1": "8ee78fa03a88f37b4d63dce2b9b2146ac9e4cf339f2dbe7d032ce555d88cc923",
+      "FSDP_CUMULATIVE_SKILL_INTEGRATION": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd"
+    },
+    "historical_maps": [
+      {
+        "tree_sha256": "b8b90ef2aa3fbb9ac977a3c25356a720c2cc6faa233c1e5ffdfa6cac1ece7be3",
+        "entry_sha256": "78bf07f88b9dad1f573ad2d5459d0148333675120faa2f415ab0d473e25a0751",
+        "file_count": 10,
+        "exact_original_archives": [
+          {
+            "sha256": "c50a1c7f3feca9714261f017a077a8675d42e33a17467da68b4e200be669518d",
+            "object": "objects/c5/c50a1c7f3feca9714261f017a077a8675d42e33a17467da68b4e200be669518d.zip",
+            "locator": "New folder (3).zip!/skill (255).zip!/nonlinear-constitutive-mechanics/",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ],
+        "historical_files": {
+          "SKILL.md": "78bf07f88b9dad1f573ad2d5459d0148333675120faa2f415ab0d473e25a0751",
+          "agents/openai.yaml": "85cb17acbf62d5be59f3fb1a07fb822cc5531d693247cfbb2f22000a22c4fde0",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/parallel.json": "cd3dc1d5917f9743aa32285b354c22b9dc692da98e65663fd14b26349e81ff21",
+          "examples/relaxation.json": "5fcd21b84063c5913acf61e908a140620a8da28b323f6bba45488ff173bc501a",
+          "examples/series.json": "01d377b4434ca68fa9da7e37475ce1609f445245576774f163026d78e8b3114e",
+          "references/contract.md": "645928793f67a4d608fe9452e5b9d12f8684798985745c68ea3d5bea54fe24f0",
+          "scripts/constitutive.py": "41394716f5f621d12e0ae18029c94ecf561911c8c7493ec2892faa297b630d18",
+          "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+          "tests/test_constitutive.py": "a4a5f616f8710ebfa1fd4fc2a028e104f9a3191c4f5777db32f69c15d0582e3f"
+        },
+        "delta_to_backup": {
+          "added": [
+            "examples/elastic-reversal.json",
+            "examples/hysteresis-cycle.json",
+            "examples/hysteresis-parallel.json",
+            "references/hysteresis-contract.md",
+            "scripts/hysteresis.py",
+            "tests/test_hysteresis.py"
+          ],
+          "removed": [],
+          "changed": [
+            "SKILL.md"
+          ]
+        },
+        "git_tree": "7fb5c70c6b6cc3501dd07b3f2aa8d3c45bc032d0",
+        "disposition": "PRESERVE_FUNCTIONAL_RESOURCES; METADATA_VARIANT_RECORDED"
+      },
+      {
+        "tree_sha256": "e0d5a1ac92e53d262ffbb93ec50b2432cfa25d763439954287451642fb62c835",
+        "entry_sha256": "78bf07f88b9dad1f573ad2d5459d0148333675120faa2f415ab0d473e25a0751",
+        "file_count": 9,
+        "exact_original_archives": [
+          {
+            "sha256": "68f095e8ccf730a25c1e6e8592a74d9432a50ba80e6c8e0d353b0b1aa19b8f5b",
+            "object": "objects/68/68f095e8ccf730a25c1e6e8592a74d9432a50ba80e6c8e0d353b0b1aa19b8f5b.zip",
+            "locator": "New folder (3).zip!/skill (264).zip!/nonlinear-constitutive-mechanics/",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ],
+        "historical_files": {
+          "SKILL.md": "78bf07f88b9dad1f573ad2d5459d0148333675120faa2f415ab0d473e25a0751",
+          "agents/openai.yaml": "0c16994fa21e235584a0fe6c6749f908934419d8c7c53e3da370d2297ef1e3ac",
+          "examples/parallel.json": "cd3dc1d5917f9743aa32285b354c22b9dc692da98e65663fd14b26349e81ff21",
+          "examples/relaxation.json": "5fcd21b84063c5913acf61e908a140620a8da28b323f6bba45488ff173bc501a",
+          "examples/series.json": "01d377b4434ca68fa9da7e37475ce1609f445245576774f163026d78e8b3114e",
+          "references/contract.md": "645928793f67a4d608fe9452e5b9d12f8684798985745c68ea3d5bea54fe24f0",
+          "scripts/constitutive.py": "41394716f5f621d12e0ae18029c94ecf561911c8c7493ec2892faa297b630d18",
+          "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+          "tests/test_constitutive.py": "a4a5f616f8710ebfa1fd4fc2a028e104f9a3191c4f5777db32f69c15d0582e3f"
+        },
+        "delta_to_backup": {
+          "added": [
+            "assets/icon.svg",
+            "examples/elastic-reversal.json",
+            "examples/hysteresis-cycle.json",
+            "examples/hysteresis-parallel.json",
+            "references/hysteresis-contract.md",
+            "scripts/hysteresis.py",
+            "tests/test_hysteresis.py"
+          ],
+          "removed": [],
+          "changed": [
+            "SKILL.md",
+            "agents/openai.yaml"
+          ]
+        },
+        "git_tree": "1dff53fa1adf05f15fa95683ec75df4f05fd45a9",
+        "disposition": "PRESERVE_FUNCTIONAL_RESOURCES; METADATA_VARIANT_RECORDED"
+      },
+      {
+        "tree_sha256": "6e9979e033d42955ae097b368119d56bc3413e90e26ef7bd84c2058c9324e0ed",
+        "entry_sha256": "c332a0655518d6aeeb2217e8f7961a645cd23820034c94c459bdd7485daa2bee",
+        "file_count": 16,
+        "exact_original_archives": [
+          {
+            "sha256": "6cec3801eff95727edb11d92fee1ffbf39d28f6fa39952f66a0fd7a2dcc11180",
+            "object": "objects/6c/6cec3801eff95727edb11d92fee1ffbf39d28f6fa39952f66a0fd7a2dcc11180.zip",
+            "locator": "New folder (3).zip!/skill (249).zip!/nonlinear-constitutive-mechanics/",
+            "member_map_verified": true,
+            "vault_member_verified": true
+          }
+        ],
+        "historical_files": {
+          "SKILL.md": "c332a0655518d6aeeb2217e8f7961a645cd23820034c94c459bdd7485daa2bee",
+          "agents/openai.yaml": "85cb17acbf62d5be59f3fb1a07fb822cc5531d693247cfbb2f22000a22c4fde0",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/elastic-reversal.json": "87c7347d4f38b69b93c49aebe1674758a912ff2465f20857b7099e1ea2dd046c",
+          "examples/hysteresis-cycle.json": "ea0e492361cc2fa188b64bd269c4c6b9b4b70c22cc463151ce0d3b5cee43e345",
+          "examples/hysteresis-parallel.json": "526cd7838c83b77ccf261fe256b69fe5c436df5576ec1e6f958afda27e618009",
+          "examples/parallel.json": "cd3dc1d5917f9743aa32285b354c22b9dc692da98e65663fd14b26349e81ff21",
+          "examples/relaxation.json": "5fcd21b84063c5913acf61e908a140620a8da28b323f6bba45488ff173bc501a",
+          "examples/series.json": "01d377b4434ca68fa9da7e37475ce1609f445245576774f163026d78e8b3114e",
+          "references/contract.md": "645928793f67a4d608fe9452e5b9d12f8684798985745c68ea3d5bea54fe24f0",
+          "references/hysteresis-contract.md": "3f64ef6702d8291bb3b0e1054fb2413d60753688f4459e0706f171d9bc4728ba",
+          "scripts/constitutive.py": "41394716f5f621d12e0ae18029c94ecf561911c8c7493ec2892faa297b630d18",
+          "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+          "scripts/hysteresis.py": "fd3a08a595aa003374ee0a7ad006c087c885c40c250f368c9e3bc4cd37e77f44",
+          "tests/test_constitutive.py": "a4a5f616f8710ebfa1fd4fc2a028e104f9a3191c4f5777db32f69c15d0582e3f",
+          "tests/test_hysteresis.py": "d3c5785d9ffcb9d4eda05ad5e818eb2f8a6ef2703bb75831921d9c699e88b1d4"
+        },
+        "delta_to_backup": {
+          "added": [],
+          "removed": [],
+          "changed": []
+        },
+        "git_tree": "294b96b0fb4a4ec92dd04a4d057abc779c159e47",
+        "disposition": "EXACT_BASELINE"
+      }
+    ],
+    "historical_file_occurrences_verified": 35,
+    "development_leads_reviewed": 2,
+    "distinct_development_lead_objects": 2,
+    "source_leads": [
+      {
+        "locator": "FSDP_FUNCTIONAL_RECOVERY_UPDATE_20261201.zip!/LIBRARY_DECISIONS.csv",
+        "sha256": "ef14de9755e3b87b63c21dd37075130b94c099a31fcee7d2539fe22650a7d292",
+        "lines": [
+          107,
+          109
+        ],
+        "decision": "REVIEWED_OWNER_VERSION_AND_ICON_NAVIGATION; NO_NEW_CONSTITUTIVE_CLAIM"
+      },
+      {
+        "locator": "fsdp_uploaded_skill_recheck_20261201/ALL_UPLOADED_SKILL_VARIANTS.csv",
+        "sha256": "e7cdcbcc340fd31b7c226c9bd3ed7b31e79f25e89a78ab637161bf754e4b930e",
+        "lines": [
+          246,
+          248
+        ],
+        "decision": "REVIEWED_OWNER_VERSION_AND_ICON_NAVIGATION; NO_NEW_CONSTITUTIVE_CLAIM"
+      }
+    ],
+    "research_leads": [
+      {
+        "id": "A07",
+        "card_sha256": "53c8508f47cb4a08c4591625650e5ffe643e849398e0d9fb3e0f63c3642613cb",
+        "card_verified": true,
+        "disposition": "CONDITIONAL_CORRECTED_SCREENING_MODEL_NOT_RECOVERED"
+      },
+      {
+        "id": "T14",
+        "card_sha256": "b49805aafb96d6eace06e38b638f1ae07193a36acac7767cda6b3912b79efde5",
+        "card_verified": true,
+        "disposition": "HOLD_ORIGINAL_MECHANISM_AND_PHYSICAL_EVIDENCE"
+      }
+    ],
+    "baseline_files": {
+      "SKILL.md": "c332a0655518d6aeeb2217e8f7961a645cd23820034c94c459bdd7485daa2bee",
+      "agents/openai.yaml": "85cb17acbf62d5be59f3fb1a07fb822cc5531d693247cfbb2f22000a22c4fde0",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/elastic-reversal.json": "87c7347d4f38b69b93c49aebe1674758a912ff2465f20857b7099e1ea2dd046c",
+      "examples/hysteresis-cycle.json": "ea0e492361cc2fa188b64bd269c4c6b9b4b70c22cc463151ce0d3b5cee43e345",
+      "examples/hysteresis-parallel.json": "526cd7838c83b77ccf261fe256b69fe5c436df5576ec1e6f958afda27e618009",
+      "examples/parallel.json": "cd3dc1d5917f9743aa32285b354c22b9dc692da98e65663fd14b26349e81ff21",
+      "examples/relaxation.json": "5fcd21b84063c5913acf61e908a140620a8da28b323f6bba45488ff173bc501a",
+      "examples/series.json": "01d377b4434ca68fa9da7e37475ce1609f445245576774f163026d78e8b3114e",
+      "references/contract.md": "645928793f67a4d608fe9452e5b9d12f8684798985745c68ea3d5bea54fe24f0",
+      "references/hysteresis-contract.md": "3f64ef6702d8291bb3b0e1054fb2413d60753688f4459e0706f171d9bc4728ba",
+      "scripts/constitutive.py": "41394716f5f621d12e0ae18029c94ecf561911c8c7493ec2892faa297b630d18",
+      "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+      "scripts/hysteresis.py": "fd3a08a595aa003374ee0a7ad006c087c885c40c250f368c9e3bc4cd37e77f44",
+      "tests/test_constitutive.py": "a4a5f616f8710ebfa1fd4fc2a028e104f9a3191c4f5777db32f69c15d0582e3f",
+      "tests/test_hysteresis.py": "d3c5785d9ffcb9d4eda05ad5e818eb2f8a6ef2703bb75831921d9c699e88b1d4"
+    },
+    "selected_remote_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "cd2afbeee30c0718f888c16da03f0e66ada375dbcef8e8eaebd01ce33e80a2a1",
+    "references/contract.md": "645928793f67a4d608fe9452e5b9d12f8684798985745c68ea3d5bea54fe24f0",
+    "references/mixed-control-contract.md": "65b803f3c37f8c7ae758d82ca86c1c9ec7c26544fb7d9e1fe89195a4becf2338",
+    "references/hysteresis-contract.md": "3f64ef6702d8291bb3b0e1054fb2413d60753688f4459e0706f171d9bc4728ba",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/parallel.json": "cd3dc1d5917f9743aa32285b354c22b9dc692da98e65663fd14b26349e81ff21",
+    "examples/hysteresis-parallel.json": "526cd7838c83b77ccf261fe256b69fe5c436df5576ec1e6f958afda27e618009",
+    "examples/hysteresis-cycle.json": "ea0e492361cc2fa188b64bd269c4c6b9b4b70c22cc463151ce0d3b5cee43e345",
+    "examples/mixed-control.json": "89459840eab966752fd2632472484dee3c0d77d58473b3a6935f048f915e4bc4",
+    "examples/relaxation.json": "5fcd21b84063c5913acf61e908a140620a8da28b323f6bba45488ff173bc501a",
+    "examples/series.json": "01d377b4434ca68fa9da7e37475ce1609f445245576774f163026d78e8b3114e",
+    "examples/elastic-reversal.json": "87c7347d4f38b69b93c49aebe1674758a912ff2465f20857b7099e1ea2dd046c",
+    "agents/openai.yaml": "85cb17acbf62d5be59f3fb1a07fb822cc5531d693247cfbb2f22000a22c4fde0",
+    "scripts/hysteresis.py": "fd3a08a595aa003374ee0a7ad006c087c885c40c250f368c9e3bc4cd37e77f44",
+    "scripts/constitutive.py": "41394716f5f621d12e0ae18029c94ecf561911c8c7493ec2892faa297b630d18",
+    "scripts/exact.py": "30c7ecd8f11d9b80692a1eca63d0e922c57dc69e3898b822710ed2ffade2bf2b",
+    "scripts/mixed_control.py": "0029daf12938cc794828c82c35f95034c072953cc8cc0505b19cd104a377ec3b",
+    "tests/test_hysteresis.py": "d3c5785d9ffcb9d4eda05ad5e818eb2f8a6ef2703bb75831921d9c699e88b1d4",
+    "tests/test_mixed_control.py": "4f099c09f44d4a145cd3863bc7eb8847e005bf26d1a7b9b43e68a0c445dc1e3d",
+    "tests/test_constitutive.py": "a4a5f616f8710ebfa1fd4fc2a028e104f9a3191c4f5777db32f69c15d0582e3f"
+  },
+  "package_sha256": "ff3c8a903853739303ff613c841e58c564bd713f0befdc3ef1413c5215b7cf4e",
+  "package_bytes": 23003,
+  "selected_git_tree": "32b4acf0451dbb2eeef31feb7a5c9eb32d3ac8e0",
+  "functional_delta": "Exact history-conditioned mixed strain/stress control for independent parallel scalar elastic-perfectly-plastic elements; unique inverse with positive elastic branch or strictly interior capacity, exact saturation half-lines with distinct state witnesses, infeasible capacity certificate, prefix-only energy/dissipation ledger and direct certificate replay without inverse interpolation. Preserve all original constitutive and hysteresis functions; explicit finite rational representation limit.",
+  "operation_dispositions": {
+    "monotone_series_parallel": "RETAINED_BYTE_IDENTICAL",
+    "convex_envelope_relaxation": "RETAINED_BYTE_IDENTICAL",
+    "prescribed_strain_hysteresis_and_cycle_projection": "RETAINED_BYTE_IDENTICAL",
+    "history_conditioned_stress_inverse": "NEW_CHECKED",
+    "repeated_stress_cycles": "NOT_INFERRED",
+    "A07": "CONDITIONAL_LEAD",
+    "T14": "HOLD_ORIGINAL"
+  },
+  "local_evidence": {
+    "historical_method_counts": [
+      11,
+      11,
+      20
+    ],
+    "backup_methods": 20,
+    "candidate_methods": 38,
+    "new_methods": 18,
+    "mixed_roundtrip_histories": 120,
+    "zero_elastic_branch_reference_cases": 80,
+    "independent_active_set_oracle_cases": 120,
+    "preserved_convex_hull_cases": 80,
+    "preserved_linear_series_cases": 60,
+    "preserved_hysteresis_histories": 80,
+    "original_cli_outputs": 6,
+    "original_cli_executions": 24,
+    "original_cli_sha256": {
+      "elastic-reversal.json": {
+        "baseline": "0e1c3a092c47b3b277db7bb8c098e38510773d97a5e9ab62ff87686f3a37002d",
+        "candidate": "0e1c3a092c47b3b277db7bb8c098e38510773d97a5e9ab62ff87686f3a37002d",
+        "history-6cec3801": "0e1c3a092c47b3b277db7bb8c098e38510773d97a5e9ab62ff87686f3a37002d"
+      },
+      "hysteresis-cycle.json": {
+        "baseline": "fec9fefc9498ff0779304c15d7d51d692a10085475a14c0d6dd866325279a8c1",
+        "candidate": "fec9fefc9498ff0779304c15d7d51d692a10085475a14c0d6dd866325279a8c1",
+        "history-6cec3801": "fec9fefc9498ff0779304c15d7d51d692a10085475a14c0d6dd866325279a8c1"
+      },
+      "hysteresis-parallel.json": {
+        "baseline": "877d44b53523db01d473bb83c7c64a79a3515fac00c9c403e715163d8449b77d",
+        "candidate": "877d44b53523db01d473bb83c7c64a79a3515fac00c9c403e715163d8449b77d",
+        "history-6cec3801": "877d44b53523db01d473bb83c7c64a79a3515fac00c9c403e715163d8449b77d"
+      },
+      "parallel.json": {
+        "baseline": "bf3da9887f2315f52b02e3d557140b1cbdb8a8f962fe0886e15ddf4a44dffaf6",
+        "candidate": "bf3da9887f2315f52b02e3d557140b1cbdb8a8f962fe0886e15ddf4a44dffaf6",
+        "history-68f095e8": "bf3da9887f2315f52b02e3d557140b1cbdb8a8f962fe0886e15ddf4a44dffaf6",
+        "history-c50a1c7f": "bf3da9887f2315f52b02e3d557140b1cbdb8a8f962fe0886e15ddf4a44dffaf6",
+        "history-6cec3801": "bf3da9887f2315f52b02e3d557140b1cbdb8a8f962fe0886e15ddf4a44dffaf6"
+      },
+      "relaxation.json": {
+        "baseline": "1776b95b73de68a40e2ba11b86a86c79036266062903ae35102a15343d5c51f3",
+        "candidate": "1776b95b73de68a40e2ba11b86a86c79036266062903ae35102a15343d5c51f3",
+        "history-68f095e8": "1776b95b73de68a40e2ba11b86a86c79036266062903ae35102a15343d5c51f3",
+        "history-c50a1c7f": "1776b95b73de68a40e2ba11b86a86c79036266062903ae35102a15343d5c51f3",
+        "history-6cec3801": "1776b95b73de68a40e2ba11b86a86c79036266062903ae35102a15343d5c51f3"
+      },
+      "series.json": {
+        "baseline": "734d4ecfdaef93fab05b061b174a2ec65960ffe873b2a4a51a68260ae260d8ae",
+        "candidate": "734d4ecfdaef93fab05b061b174a2ec65960ffe873b2a4a51a68260ae260d8ae",
+        "history-68f095e8": "734d4ecfdaef93fab05b061b174a2ec65960ffe873b2a4a51a68260ae260d8ae",
+        "history-c50a1c7f": "734d4ecfdaef93fab05b061b174a2ec65960ffe873b2a4a51a68260ae260d8ae",
+        "history-6cec3801": "734d4ecfdaef93fab05b061b174a2ec65960ffe873b2a4a51a68260ae260d8ae"
+      }
+    },
+    "direct_certificate_cli": "CERTIFICATE_VALID",
+    "test_red": "Missing new module before implementation; then all tests pass.",
+    "preservation": "15 of 16 baseline files byte-identical, SKILL.md extended; 4 added. All historical functional resources retained.",
+    "example": {
+      "completed_steps": 4,
+      "strain_path": [
+        "0",
+        "2",
+        "1",
+        "-1",
+        "-1/3"
+      ],
+      "total_work": "43/12",
+      "total_dissipation": "7/2",
+      "stored_energy_change": "1/12"
+    },
+    "adverse_cases": [
+      "saturation ray including repeated already-saturated command",
+      "capacity obstruction",
+      "forged endpoint, energy ledger, terminal ray and early stop",
+      "invalid controls, initial state and derived representation overflow"
+    ],
+    "package_validator": "PASS",
+    "zip_integrity_and_member_hashes": "PASS"
+  },
+  "validation": "All three historical suites and exact backup suite passed; 38 candidate methods passed, 6 original CLI outputs byte-identical across applicable versions. 120 mixed history roundtrips, 80 zero-elastic-branch reference cases and 120 independent active-set cases. Exact package/tree. Remote admission pending.",
+  "limits": [
+    "Declared scalar independent parallel ideal EPP, monotone segment endpoints only; no physical/dynamic stability, coupled multiaxial plasticity, actual material or fatigue validation.",
+    "Computational representation bound inherited from exact parser; overflow is not physical infeasibility.",
+    "Whole seed repository container not verified; owner entry pin matches. A07 and T14 original models incomplete.",
+    "No native installation, actual measured cognitive improvement or protected/excluded owner development.",
+    "Full local repository checkout not executed; repository checks require actual CI."
+  ],
+  "rollback": {
+    "base_main": "6d41ba0c238820ba193d9ff379dfd4dd0e2ef5c6",
+    "preserve_other_owners": true,
+    "method": "Use scoped revert of admission and receipt PRs if required, revalidate prior exact tree and catalog; never mutate historical archive or mounted Skill."
+  },
+  "predecessor_receipt": {
+    "pr": 96,
+    "merge": "6d41ba0c238820ba193d9ff379dfd4dd0e2ef5c6",
+    "tree": "431243ef447b950bafbd58bb88f05a67f5a61d98",
+    "main_ci": 46917534284,
+    "main_ci_conclusion": "success",
+    "successful_steps": 75
+  }
+}

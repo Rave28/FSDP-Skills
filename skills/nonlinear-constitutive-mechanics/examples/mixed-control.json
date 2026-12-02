@@ -1,0 +1,11 @@
+{
+  "elastic_k": 1,
+  "strain0": 0,
+  "elements": [{"k": 2, "yield": 1, "plastic0": 0}],
+  "steps": [
+    {"control": "stress", "target": 3},
+    {"control": "stress", "target": 0},
+    {"control": "strain", "target": -1},
+    {"control": "stress", "target": 0}
+  ]
+}

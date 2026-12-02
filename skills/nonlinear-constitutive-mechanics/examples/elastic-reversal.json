@@ -1,0 +1,15 @@
+{
+  "elastic_k": 0,
+  "elements": [
+    {
+      "k": 2,
+      "yield": 1,
+      "plastic0": 0
+    }
+  ],
+  "strain_path": [
+    0,
+    "1/4",
+    0
+  ]
+}
