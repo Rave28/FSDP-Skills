@@ -1,0 +1,58 @@
+{
+  "name": "frontend-ui-engineering",
+  "stage": "W04D.3",
+  "version": "1.1-local",
+  "decision": "ENHANCE",
+  "base_main": "9e79b9d8c54c36dbf12b44293f43c6e8d4b17b73",
+  "base_tree": "da5a8f4dbc522fb7613639b1bb84589e876d236b",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "state": "SOURCE_RECONCILED_LOCAL_FUNCTIONAL_VERIFIED_PR_CI_PENDING",
+  "source_binding": {
+    "backup_entrypoint": "skills/chatgpt-compatible-agent-skills/converted-skills/frontend-ui-engineering/SKILL.md",
+    "backup_entry_sha256": "070b58a2f721b3179aa80c4c3fecad2eabc057d81e18ec5cac41a746dcc41cff",
+    "backup_entry_pin_matched": true,
+    "backup_container_verified": false,
+    "seed_entry_sha256": null,
+    "seed_container_verified": false,
+    "reader_body_sha256": "c02f741d62f67cdc19d919720e6338d6e44b3ebfb80623317dc1e1aa0a966d65",
+    "reader_body_matches_mount": true,
+    "mounted_source_files": {
+      "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "SKILL.md": "070b58a2f721b3179aa80c4c3fecad2eabc057d81e18ec5cac41a746dcc41cff",
+      "agents/openai.yaml": "9540a9624e20906acf663c96a8797659faee22d9ae90c6a08a5704275f572539",
+      "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+      "references/accessibility-checklist.md": "61c759d94d52296231f5f310b92b401f56c44e4430dc3cc95ebac5d7b1d5ffac"
+    },
+    "historical_maps_indexed": 0,
+    "historical_maps_inspected": 0,
+    "historical_trees": [],
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "disposition": "EXACT_BACKUP_ENTRY_PIN_AND_CURRENT_READER_MATCH; NO_INDEXED_STANDALONE_MAPS"
+  },
+  "selected_files": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "0de263015ca50b94b3723897b3667c1baa328a6c774eea768ddaa927e4d52a2b",
+    "agents/openai.yaml": "9540a9624e20906acf663c96a8797659faee22d9ae90c6a08a5704275f572539",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "references/accessibility-checklist.md": "61c759d94d52296231f5f310b92b401f56c44e4430dc3cc95ebac5d7b1d5ffac"
+  },
+  "selected_git_tree": "0fb4538cc25223a1bd0491df86101ddd9b97f8e9",
+  "package_sha256": "14ca8696939851b31968b85323b174b0ae9d2c404dc7b52ac51f3f32f8a71764",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths": [],
+  "functional_delta": "Bind asynchronous publication to actual selection, revision, build and generation; preserve known zero and later optimistic writes. Correct misleading nonmodal dialog and whole-cache rollback illustrations.",
+  "local_test_methods": 0,
+  "shared_suite_ref": "skills/browser-testing-with-devtools/examples/isolated-response/test_contract.cjs",
+  "validation": "Instruction enhancement and shared synthetic Node/protocol checks, not a separate owner suite.",
+  "runtime_evidence": null,
+  "limits": [
+    "All four exact backup entrypoint pins and actual reader bodies match observed mounts; zero indexed standalone historical maps for these owners in the exact pinned vault. Complete original backup/seed parent containers not rebound; no exhaustive source claim.",
+    "Local 25 unchanged Performance methods, 10 shared Node methods covering 1,620 finite transition contrasts, seven synthetic loopback HTTP protocol cases; eight methods reject a deliberately bad fixture. No live product or user study.",
+    "Chrome DevTools MCP unavailable. Installed Chromium 144.0.7559.96 and Playwright 1.57.0 detected; two isolated browser navigation attempts denied by host (ERR_BLOCKED_BY_ADMINISTRATOR), including local loopback. No policy bypass. Final optional browser branch not executed successfully; no DOM, AX, rendering, browser-network or live-provider validation claimed. Protocol and Node results are not a browser pass.",
+    "Benchmark uses existing unchanged algorithms, two local synthetic graphs, 15 paired alternating warm repetitions per case, exact output equality; no universal speedup/crossover, new algorithm, hardware or model-performance claim.",
+    "Full local repository clone unavailable; actual exact-tree repository-wide CI required. No new installed dependencies, paid actions, native installation, protected replay or deployment."
+  ],
+  "rollback": "Revert scoped owner admission and dependent receipts/status by reviewed branch/PR; preserve historical bytes and native installation."
+}

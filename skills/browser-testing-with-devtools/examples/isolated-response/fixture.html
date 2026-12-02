@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isolated response identity fixture</title>
+<style>body{font:1rem system-ui;max-width:40rem;margin:2rem auto;padding:1rem}button{padding:.6rem;margin:.2rem}#result{padding:1rem;border:1px solid #777}button:focus-visible{outline:3px solid #164b88}</style>
+<h1>Record result</h1><p>Fictional local fixture. Select a record.</p>
+<button data-id="001">Record 001</button><button data-id="002">Record 002</button><button data-id="003">Wrong response identity</button><button data-id="004">Unknown result</button><button data-id="005">Request error</button>
+<p id="result" role="status" aria-live="polite" data-completed="0" data-status="IDLE">No selection</p>
+<script src="/contract.js"></script>
+<script>
+'use strict';
+const view=document.querySelector('#result');
+let state=null, generation=0, completed=0;
+const reduce=location.pathname==='/baseline'?Contract.reference:Contract.settle;
+function render(){
+  view.dataset.status=state.status;view.dataset.generation=state.identity.generation;
+  view.dataset.record=state.identity.record;view.dataset.completed=completed;
+  view.textContent=`Record ${state.identity.record}: ${state.status}${state.status==='READY'?` ${state.value}`:''}`;
+}
+for(const button of document.querySelectorAll('button')) button.addEventListener('click',async()=>{
+  const issued={build:'fixture-v1',scope:'alpha',record:button.dataset.id,revision:2,generation:++generation};
+  state=Contract.begin(issued);render();
+  let payload=null;
+  try{const response=await fetch('/api?'+new URLSearchParams(issued));if(response.ok)payload=await response.json();}catch{}
+  state=reduce(state,issued,payload);completed++;render();
+});
+</script></html>

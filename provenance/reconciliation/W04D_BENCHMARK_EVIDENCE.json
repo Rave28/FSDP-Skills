@@ -1,0 +1,112 @@
+{
+  "scope": "Warm in-process timings; identical immutable model, goal, approximate z, scale and sweeps; sparse matrix construction included, process/import startup excluded. No new algorithm or field speed guarantee.",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "script_sha256": "077bdddfffe5429e746fbed1be97d5f3a0f5a572e0c08055fe640b04267ef7c4",
+  "cases": [
+    {
+      "n": 2,
+      "sweeps": 8,
+      "paired_repetitions": 15,
+      "raw_ns": {
+        "python": [
+          48278,
+          48147,
+          34801,
+          71149,
+          32731,
+          41823,
+          31003,
+          360314,
+          58046,
+          77183,
+          33019,
+          61340,
+          32180,
+          64386,
+          32114
+        ],
+        "accelerator": [
+          361636,
+          279542,
+          305708,
+          199803,
+          233040,
+          215647,
+          236126,
+          185747,
+          275045,
+          203603,
+          259195,
+          217122,
+          205626,
+          183739,
+          217014
+        ]
+      },
+      "median_ns": {
+        "python": 48147,
+        "accelerator": 217122
+      },
+      "baseline_over_candidate": 0.2217509050211402,
+      "accelerator_methods": [
+        "VECTORIZED_INT64"
+      ],
+      "certificate_and_target_equal": true,
+      "model_goal_sha256": "cc54c38191b9affd08b00119363ae14ca817100fda924439deaa784f9c242eab"
+    },
+    {
+      "n": 2048,
+      "sweeps": 8,
+      "paired_repetitions": 15,
+      "raw_ns": {
+        "python": [
+          13147895,
+          10340659,
+          11057420,
+          11933931,
+          11135317,
+          10765184,
+          10506120,
+          11252744,
+          10322504,
+          14802051,
+          12899057,
+          11242947,
+          10694875,
+          10392722,
+          10524598
+        ],
+        "accelerator": [
+          3646978,
+          3072092,
+          3707775,
+          2758475,
+          2694871,
+          2682023,
+          3006191,
+          2916513,
+          2885260,
+          3193675,
+          3190423,
+          3561029,
+          2771631,
+          3087631,
+          3149094
+        ]
+      },
+      "median_ns": {
+        "python": 11057420,
+        "accelerator": 3072092
+      },
+      "baseline_over_candidate": 3.599312780997444,
+      "accelerator_methods": [
+        "VECTORIZED_INT64"
+      ],
+      "certificate_and_target_equal": true,
+      "model_goal_sha256": "0430a5d9e1d7ec453c10804b882d5d75a3333da512f7da9a805f023ba240f54b"
+    }
+  ]
+}

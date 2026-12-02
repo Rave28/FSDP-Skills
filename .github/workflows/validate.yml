@@ -180,3 +180,8 @@ jobs:
           python3 -B -m unittest discover -s tests/w04e -v
       - name: W04C exact-candidate lifecycle and mixed-version regressions
         run: python3 -B -m unittest discover -s tests/w04c -v
+      - name: W04D preserved scientific and observable state contracts
+        run: |
+          python3 -B -m unittest discover -s skills/performance-optimization/tests -v
+          node --test skills/browser-testing-with-devtools/examples/isolated-response/test_contract.cjs
+          python3 -B skills/browser-testing-with-devtools/examples/isolated-response/run_browser.py --protocol-only --output "$RUNNER_TEMP/w04d-protocol"
