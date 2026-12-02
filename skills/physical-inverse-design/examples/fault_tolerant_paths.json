@@ -1,0 +1,27 @@
+{
+  "mode": "path-bank",
+  "budget": 9,
+  "failures": 1,
+  "paths": [
+    {
+      "id": "0",
+      "length": 1,
+      "conductivity": 1
+    },
+    {
+      "id": "1",
+      "length": 2,
+      "conductivity": 1
+    },
+    {
+      "id": "2",
+      "length": 2,
+      "conductivity": 1
+    },
+    {
+      "id": "3",
+      "length": 5,
+      "conductivity": 1
+    }
+  ]
+}

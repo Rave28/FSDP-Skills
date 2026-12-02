@@ -1,0 +1,159 @@
+{
+  "mode": "tie",
+  "nodes": [
+    "s",
+    "a",
+    "b",
+    "t"
+  ],
+  "tie": {
+    "id": "ab",
+    "u": "a",
+    "v": "b",
+    "lo": 0,
+    "hi": 4,
+    "cap": "2/5"
+  },
+  "scenarios": [
+    {
+      "id": "nominal",
+      "edges": [
+        {
+          "id": "sa",
+          "u": "s",
+          "v": "a",
+          "lo": 1,
+          "hi": 1,
+          "cap": 1
+        },
+        {
+          "id": "sb",
+          "u": "s",
+          "v": "b",
+          "lo": 1,
+          "hi": 1,
+          "cap": 1
+        },
+        {
+          "id": "at",
+          "u": "a",
+          "v": "t",
+          "lo": 1,
+          "hi": 1,
+          "cap": "3/4"
+        },
+        {
+          "id": "bt",
+          "u": "b",
+          "v": "t",
+          "lo": 1,
+          "hi": 1,
+          "cap": "3/4"
+        }
+      ],
+      "injections": [
+        1,
+        0,
+        0,
+        -1
+      ],
+      "drops": [
+        {
+          "id": "terminal",
+          "u": "s",
+          "v": "t",
+          "lo": 0,
+          "hi": "7/4"
+        }
+      ]
+    },
+    {
+      "id": "declared_sa_unavailable",
+      "edges": [
+        {
+          "id": "sb",
+          "u": "s",
+          "v": "b",
+          "lo": 1,
+          "hi": 1,
+          "cap": 1
+        },
+        {
+          "id": "at",
+          "u": "a",
+          "v": "t",
+          "lo": 1,
+          "hi": "6/5",
+          "cap": "3/4"
+        },
+        {
+          "id": "bt",
+          "u": "b",
+          "v": "t",
+          "lo": 1,
+          "hi": "6/5",
+          "cap": "3/4"
+        }
+      ],
+      "injections": [
+        1,
+        0,
+        0,
+        -1
+      ],
+      "drops": [
+        {
+          "id": "terminal",
+          "u": "s",
+          "v": "t",
+          "lo": 0,
+          "hi": "7/4"
+        }
+      ]
+    },
+    {
+      "id": "declared_sb_unavailable",
+      "edges": [
+        {
+          "id": "sa",
+          "u": "s",
+          "v": "a",
+          "lo": 1,
+          "hi": 1,
+          "cap": 1
+        },
+        {
+          "id": "at",
+          "u": "a",
+          "v": "t",
+          "lo": 1,
+          "hi": "6/5",
+          "cap": "3/4"
+        },
+        {
+          "id": "bt",
+          "u": "b",
+          "v": "t",
+          "lo": 1,
+          "hi": "6/5",
+          "cap": "3/4"
+        }
+      ],
+      "injections": [
+        1,
+        0,
+        0,
+        -1
+      ],
+      "drops": [
+        {
+          "id": "terminal",
+          "u": "s",
+          "v": "t",
+          "lo": 0,
+          "hi": "7/4"
+        }
+      ]
+    }
+  ]
+}

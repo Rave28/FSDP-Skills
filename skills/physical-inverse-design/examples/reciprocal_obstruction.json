@@ -1,0 +1,53 @@
+{
+  "mode": "design",
+  "nodes": [
+    "hot",
+    "cold"
+  ],
+  "edges": [
+    {
+      "id": "rod",
+      "u": "hot",
+      "v": "cold",
+      "options": [
+        {
+          "cost": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        {
+          "cost": 1,
+          "lo": 1,
+          "hi": 1
+        },
+        {
+          "cost": 2,
+          "lo": 2,
+          "hi": 2
+        },
+        {
+          "cost": 3,
+          "lo": 3,
+          "hi": 3
+        }
+      ]
+    }
+  ],
+  "budget": 3,
+  "scenarios": [
+    {
+      "id": "forward",
+      "source": "hot",
+      "sink": "cold",
+      "disabled": [],
+      "min": 2
+    },
+    {
+      "id": "reverse",
+      "source": "cold",
+      "sink": "hot",
+      "disabled": [],
+      "max": 1
+    }
+  ]
+}

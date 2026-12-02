@@ -1,5 +1,10 @@
 # Changelog
 
+## W06F2.2 candidate — shared intact thermal order across finite cases (2026-12-02)
+
+- Physical Inverse Design v1.4-local: exact 33-file owner tree `3ea5287d246db0f3eff07bd7a4ac87123021e99b`. Recovered three historical source trees and original packages; selected identical mount/backup baseline (29 files), preserving 28 files, extending only SKILL.md, adding four joint thermal order resources. Exact common order across finite thermal cases and two-sided first-moment bounds, structural ordering constraints, signed maximum margin and order multiplicity. Local 60/60 tests (51 preserved + 9 new), 36 generated cases and 2622 independently evaluated legal permutations. Full historical CLI replay timed out; no complete output equivalence claim. Exact transfer of all 33 blobs. Prior W06F2.1 receipt main CI 46940151598 completed, 77/77 successful. No installation, physical validation or measured model benefit.
+- Append-only CI step with isolated hash-pinned NumPy/SciPy environment for preserved protocol-reversal tests. New joint thermal order helper requires only the standard library. Remote admission pending.
+
 ## W06F2.1 engineering tolerance owner admitted (2026-12-02)
 
 - Engineering Tolerance Synthesis v1.1-local admitted with exact 14-file tree `41a63f8c3cc85302e02bea047da5d81217e424b0`; fixed nominal affine solver preserved, exact observation-conditioned scalar recourse added. 19/19 owner methods, 120 new nested-corner reference cases, 80 original generated cases, 15 preserved CLI executions. PR #99 CI 46936814561 and admission main CI 46937550018 each 77/77 successful (attempt 1), actual main checkout `074549014d729761c6179e92c103e09edd00ec95`, reviewed tree `61e871d670f2065c6012b73117b047598a18a9d3`; exact example objective 2, gap 0. Structural validation: 158 Skills, 2225 files. 157 prior owner trees/catalog records preserved. 157 reconciled, 34 ordinary pending, 16 special, 48 excluded, no in-progress or blocked rows; W06F2 1/5 and 34/48 effective batches closed. Receipt-only CI separate. No native installation, actual physical validation or measured model benefit. Protected/excluded scope unchanged.

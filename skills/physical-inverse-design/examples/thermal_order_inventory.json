@@ -1,0 +1,9 @@
+{
+  "layers": [
+    {"id": "A", "thickness": "2/5", "conductivity": 2, "volumetric_heat_capacity": 3},
+    {"id": "B", "thickness": "3/10", "conductivity": 1, "volumetric_heat_capacity": 2},
+    {"id": "C", "thickness": "1/2", "conductivity": 5, "volumetric_heat_capacity": 4},
+    {"id": "D", "thickness": "1/5", "conductivity": 1, "volumetric_heat_capacity": 5},
+    {"id": "E", "thickness": "1/2", "conductivity": "5/2", "volumetric_heat_capacity": 1}
+  ]
+}
