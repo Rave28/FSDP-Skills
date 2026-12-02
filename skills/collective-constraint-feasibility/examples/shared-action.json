@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    "s",
+    "m",
+    "t"
+  ],
+  "source": "s",
+  "sink": "t",
+  "demand": 1,
+  "edges": [
+    {
+      "id": "e0",
+      "u": "s",
+      "v": "m",
+      "capacity": 0
+    },
+    {
+      "id": "e1",
+      "u": "m",
+      "v": "t",
+      "capacity": 0
+    }
+  ],
+  "actions": [
+    {
+      "id": "A",
+      "weight": 1,
+      "increments": {
+        "e0": 1,
+        "e1": 1
+      }
+    }
+  ]
+}

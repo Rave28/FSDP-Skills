@@ -1,0 +1,375 @@
+{
+  "base_main": "43b07f65316b946c655f44c87c7124ae640f7b75",
+  "base_tree": "df5cc6f3e399bae8d69f5556a54c7eb2b4f4a681",
+  "decision": "ENHANCE_DISTINCT_OPTIONAL_OPERATION",
+  "functional_delta": "Preserve richer mounted 13-file repair/cut/dual source; add exact simultaneous multi-resource option assignment with minimum weighted permitted additive repair, complete bounded capacity-state recursion and witness. Distinguish menu infeasibility and incomplete search.",
+  "limits": [
+    "Exact bounded declared mathematical models only; incomplete search is not infeasibility.",
+    "No native installation, actual resource allocation, infrastructure operation, safety certification or measured cognitive improvement.",
+    "Source closure scoped to indexed owner histories, exact backup and current mount; no whole historical seed Git container claim."
+  ],
+  "local_evidence": {
+    "added": [
+      "examples/joint-resources.json",
+      "references/joint-resources-contract.md",
+      "scripts/joint_resources.py",
+      "tests/test_joint_resources.py",
+      "tests/test_preserved_repair_cuts.py"
+    ],
+    "all": 10,
+    "baseline_existing_tests": 0,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example": {
+      "assignment": {
+        "A": "a1",
+        "B": "b2"
+      },
+      "baseline_feasible": false,
+      "capacities": {
+        "r1": 1,
+        "r2": 1,
+        "t1": 2,
+        "t2": 1
+      },
+      "evaluated_transitions": 9,
+      "excluded_lower_weight_or_earlier_plans": [
+        {
+          "capacities": {
+            "r1": 1,
+            "r2": 1,
+            "t1": 1,
+            "t2": 1
+          },
+          "selected": [],
+          "weight": 0
+        }
+      ],
+      "model_sha256": "96a36fdcc891e85e304035671a006996787725e718bc0e80237a1a739c629750",
+      "objective": 1,
+      "resource_use": {
+        "r1": 1,
+        "r2": 1,
+        "t1": 2,
+        "t2": 0
+      },
+      "scope": "Finite tasks; exactly one option each, simultaneous nonnegative integer resource use, additive permitted capacity actions; no unmodeled sequencing or physical authorization.",
+      "selected": [
+        "extra_teacher"
+      ],
+      "status": "OPTIMAL_IN_MENU"
+    },
+    "green": "PASS",
+    "new_generated_cases": 60,
+    "new_test_methods": 10,
+    "preserved_cli_replay": {
+      "comparisons": 14,
+      "records": [
+        {
+          "example": "chain-forbidden.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "4cd3067cb801dbcdef6e352f3e457bbcd7a25c8ae461d4f3d1be9fc8825ade15"
+        },
+        {
+          "example": "chain.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "2349855bd8e9a0860ef2cf8a278d80f4cb5659ccd77d8784bb979fe732b03821"
+        },
+        {
+          "example": "oversized-increment.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "d87535a06b375e3a1a8862bad66235a4c1e625397783e4b904ac407530dbad14"
+        },
+        {
+          "example": "shared-action.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "3636fd3680be048bcfb12f4a029badb9991959d9b4add4543a946e1adf4b561e"
+        },
+        {
+          "example": "triangle-block-dual.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "6b0e6f30dcdd87ab7e52a00904f6d5de09fad3f12d0ee5d91b3d57a3644de86b"
+        },
+        {
+          "example": "triangle-dual.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "ea78a1ebf0ea120582a247608efe670d9d7b387c3d7201253a957b092bb576c9"
+        },
+        {
+          "example": "two-triangles.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "2c6cacc34d5ecd3e4e939aa1714c785fc11e040fad394fd5609b8593a89b08fd"
+        },
+        {
+          "example": "chain-forbidden.json",
+          "exit": 0,
+          "source": "history/10e40bc16b98b6e503139ddd63393ad848a67fa93e5aab13cd34606a33e4ffe6",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "4cd3067cb801dbcdef6e352f3e457bbcd7a25c8ae461d4f3d1be9fc8825ade15"
+        },
+        {
+          "example": "chain.json",
+          "exit": 0,
+          "source": "history/10e40bc16b98b6e503139ddd63393ad848a67fa93e5aab13cd34606a33e4ffe6",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "2349855bd8e9a0860ef2cf8a278d80f4cb5659ccd77d8784bb979fe732b03821"
+        },
+        {
+          "example": "oversized-increment.json",
+          "exit": 0,
+          "source": "history/10e40bc16b98b6e503139ddd63393ad848a67fa93e5aab13cd34606a33e4ffe6",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "d87535a06b375e3a1a8862bad66235a4c1e625397783e4b904ac407530dbad14"
+        },
+        {
+          "example": "shared-action.json",
+          "exit": 0,
+          "source": "history/10e40bc16b98b6e503139ddd63393ad848a67fa93e5aab13cd34606a33e4ffe6",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "3636fd3680be048bcfb12f4a029badb9991959d9b4add4543a946e1adf4b561e"
+        },
+        {
+          "example": "triangle-block-dual.json",
+          "exit": 0,
+          "source": "history/10e40bc16b98b6e503139ddd63393ad848a67fa93e5aab13cd34606a33e4ffe6",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "6b0e6f30dcdd87ab7e52a00904f6d5de09fad3f12d0ee5d91b3d57a3644de86b"
+        },
+        {
+          "example": "triangle-dual.json",
+          "exit": 0,
+          "source": "history/10e40bc16b98b6e503139ddd63393ad848a67fa93e5aab13cd34606a33e4ffe6",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "ea78a1ebf0ea120582a247608efe670d9d7b387c3d7201253a957b092bb576c9"
+        },
+        {
+          "example": "two-triangles.json",
+          "exit": 0,
+          "source": "history/10e40bc16b98b6e503139ddd63393ad848a67fa93e5aab13cd34606a33e4ffe6",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "2c6cacc34d5ecd3e4e939aa1714c785fc11e040fad394fd5609b8593a89b08fd"
+        }
+      ]
+    },
+    "preserved_files": 12,
+    "red": "MODULE_NOT_FOUND_BEFORE_IMPLEMENTATION",
+    "test_log_sha256": "10e0f3bf156ec1f088101356e9746c08fcb04893ef797737b0753f164c63bc98"
+  },
+  "name": "collective-constraint-feasibility",
+  "operation_dispositions": {
+    "all_selected_baseline_resources_except_entrypoint": "PRESERVED_BYTE_IDENTICAL",
+    "entrypoint": "ADDITIVE_EXTENSION",
+    "historical_operation_replay": "MATCH",
+    "new_operation": "ADDED_DISTINCT_OPTIONAL_OPERATION"
+  },
+  "package_bytes": 23425,
+  "package_sha256": "def659d5b41b930dc94d50dbdfa32a7732aed78f7309f8fc19b3b48fbac581b7",
+  "rollback": {
+    "base_main": "43b07f65316b946c655f44c87c7124ae640f7b75",
+    "base_tree": "df5cc6f3e399bae8d69f5556a54c7eb2b4f4a681",
+    "method": "Revert only this admission and dependent receipt after review; preserve prior owners and records.",
+    "owner_was_absent": true
+  },
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "selected_files": {
+    "SKILL.md": "26c19740ffd87fd3697860e860adabc30fd95ca54337fae39c427ef54a67c9e8",
+    "agents/openai.yaml": "aab1ed1a268654cff703a719793879597c46845887e138a6714a411c1e522901",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/chain-forbidden.json": "07a1f58ec1e815d3138b30b784c198081001608af00283cc9e445717f3d69718",
+    "examples/chain.json": "5b6220ee1742cfc61dc86f775d88f9085109e94add946f28c3f450556711b470",
+    "examples/joint-resources.json": "c2b4fb9eceb5807d0942b22982e37aa8c895eaa15034aefe4680e7df37368e0d",
+    "examples/oversized-increment.json": "cfcda42e71755427df2cf58135624e500fec37c23ab0287d98bc9ce6a59aa866",
+    "examples/shared-action.json": "6d76a5d08602986d0d1190fbb114ce55fc67a8fb9100b4334edf2412cf7eda9f",
+    "examples/triangle-block-dual.json": "f13d1f92064a21c5e9ed924ab702323502c46d1e59299bbe01ad21b2849b4e8a",
+    "examples/triangle-dual.json": "3a520be97524e1499843513b0065984d2e7afd303eb9d73ca203cd498024a89a",
+    "examples/two-triangles.json": "0443d52e2d14d2cbdde032f1cc1ded5a073789711189351fe6e3677be76a2539",
+    "references/joint-feasibility-contrasts.md": "90ec659f43af9e185c7e2b3fefd14b5667cdb14c3dc2568525f7a8320dd66b79",
+    "references/joint-resources-contract.md": "187cda921a2fb0d6f8a0bf46be211a73db32bcdeefcf219de9963e1d3e5a987c",
+    "references/repair-certificates.md": "e6e098cd4355a4782800066bc82e5d43720fae75c188d83b48e2a2da1595bc54",
+    "scripts/joint_resources.py": "1fd7f11d33489b5737bf9e6f8762e27bae081b16166a78b72e37d90619c84816",
+    "scripts/repair_cuts.py": "93b33376640397d13b274f58da2b31614697a1f73ee084f0d1b64759f1cdb9ce",
+    "tests/test_joint_resources.py": "efc2da1d78566854bd749d716031f48d2c532830ea126f3037fc9655740008cb",
+    "tests/test_preserved_repair_cuts.py": "73e4d6ec6f7c28f6bc6a47b1f77970815ad00c016a53916a5ad45e18227b0dca"
+  },
+  "selected_git_blobs": {
+    "SKILL.md": "4eb3a8e1119555b953c4255201b87fb334e4819d",
+    "agents/openai.yaml": "aa3e6206bd711378dad4c372d9179b3d804ffc61",
+    "assets/icon.svg": "2468028d1ed0fc8009b1fc45e7bb027adaf0d079",
+    "examples/chain-forbidden.json": "a4c9f6ef8be742be747b46a1001ad40fa186a5e2",
+    "examples/chain.json": "9924d7aa9f69af9bac3a698ec61dd4588a7523cc",
+    "examples/joint-resources.json": "fe55f552cb64611dac745ce9e291a1c7d3c336da",
+    "examples/oversized-increment.json": "af88b8c935c713aa9c3b2fd1dd44f2b9bf60fbb9",
+    "examples/shared-action.json": "48f642d18c94257f099f8e7715f3b7144bc17842",
+    "examples/triangle-block-dual.json": "101efff2bf5f4f47a07ddedc2751e91dffea22c9",
+    "examples/triangle-dual.json": "0efa087298d6cfdd2c37a0ef9d108018f98ea7bd",
+    "examples/two-triangles.json": "aae5c1c774f714e319fd70de4016038b70f14f98",
+    "references/joint-feasibility-contrasts.md": "e39e613707edc0a65464e2f7759e6a1b72c3dc62",
+    "references/joint-resources-contract.md": "b4a8d7bd37497e709586427c92e09ffe723ff0e2",
+    "references/repair-certificates.md": "4788a933dc95b1f9b870fd1d39941c65b8e18cfb",
+    "scripts/joint_resources.py": "0cae4ed241c9545fefa576cde1d4bb22cb790d3e",
+    "scripts/repair_cuts.py": "f7c300087a7b7af54bb8eea0e9c51b7de66096ef",
+    "tests/test_joint_resources.py": "f8c4345bce5f8703c68abc16a6e54fb30f895bbc",
+    "tests/test_preserved_repair_cuts.py": "84a40ca09b8a2babaeaa5c45a26b27bcdf1cdd71"
+  },
+  "selected_git_tree": "84426396fbc6b083ed359865143df458e3e7ab61",
+  "source_binding": {
+    "backup_and_handoff_rehashed": true,
+    "backup_entry": "89c8c23173809f64d251cab2ae87fd4616c63c247b245bb781fdc7408ae84b21",
+    "backup_files": {
+      "SKILL.md": "89c8c23173809f64d251cab2ae87fd4616c63c247b245bb781fdc7408ae84b21",
+      "agents/openai.yaml": "aab1ed1a268654cff703a719793879597c46845887e138a6714a411c1e522901",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "references/joint-feasibility-contrasts.md": "90ec659f43af9e185c7e2b3fefd14b5667cdb14c3dc2568525f7a8320dd66b79"
+    },
+    "baseline": "mount",
+    "baseline_files": {
+      "SKILL.md": "70c635dffcabb212ee039136adeaaf28de52bd4014bf6e1355a8e3930b71555e",
+      "agents/openai.yaml": "aab1ed1a268654cff703a719793879597c46845887e138a6714a411c1e522901",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/chain-forbidden.json": "07a1f58ec1e815d3138b30b784c198081001608af00283cc9e445717f3d69718",
+      "examples/chain.json": "5b6220ee1742cfc61dc86f775d88f9085109e94add946f28c3f450556711b470",
+      "examples/oversized-increment.json": "cfcda42e71755427df2cf58135624e500fec37c23ab0287d98bc9ce6a59aa866",
+      "examples/shared-action.json": "6d76a5d08602986d0d1190fbb114ce55fc67a8fb9100b4334edf2412cf7eda9f",
+      "examples/triangle-block-dual.json": "f13d1f92064a21c5e9ed924ab702323502c46d1e59299bbe01ad21b2849b4e8a",
+      "examples/triangle-dual.json": "3a520be97524e1499843513b0065984d2e7afd303eb9d73ca203cd498024a89a",
+      "examples/two-triangles.json": "0443d52e2d14d2cbdde032f1cc1ded5a073789711189351fe6e3677be76a2539",
+      "references/joint-feasibility-contrasts.md": "90ec659f43af9e185c7e2b3fefd14b5667cdb14c3dc2568525f7a8320dd66b79",
+      "references/repair-certificates.md": "e6e098cd4355a4782800066bc82e5d43720fae75c188d83b48e2a2da1595bc54",
+      "scripts/repair_cuts.py": "93b33376640397d13b274f58da2b31614697a1f73ee084f0d1b64759f1cdb9ce"
+    },
+    "handoff": "FSDP-RM1-W06F1-20261202",
+    "handoff_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "historical": [
+      {
+        "files": {
+          "SKILL.md": "70c635dffcabb212ee039136adeaaf28de52bd4014bf6e1355a8e3930b71555e",
+          "agents/openai.yaml": "aab1ed1a268654cff703a719793879597c46845887e138a6714a411c1e522901",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "examples/chain-forbidden.json": "07a1f58ec1e815d3138b30b784c198081001608af00283cc9e445717f3d69718",
+          "examples/chain.json": "5b6220ee1742cfc61dc86f775d88f9085109e94add946f28c3f450556711b470",
+          "examples/oversized-increment.json": "cfcda42e71755427df2cf58135624e500fec37c23ab0287d98bc9ce6a59aa866",
+          "examples/shared-action.json": "6d76a5d08602986d0d1190fbb114ce55fc67a8fb9100b4334edf2412cf7eda9f",
+          "examples/triangle-block-dual.json": "f13d1f92064a21c5e9ed924ab702323502c46d1e59299bbe01ad21b2849b4e8a",
+          "examples/triangle-dual.json": "3a520be97524e1499843513b0065984d2e7afd303eb9d73ca203cd498024a89a",
+          "examples/two-triangles.json": "0443d52e2d14d2cbdde032f1cc1ded5a073789711189351fe6e3677be76a2539",
+          "references/joint-feasibility-contrasts.md": "90ec659f43af9e185c7e2b3fefd14b5667cdb14c3dc2568525f7a8320dd66b79",
+          "references/repair-certificates.md": "e6e098cd4355a4782800066bc82e5d43720fae75c188d83b48e2a2da1595bc54",
+          "scripts/repair_cuts.py": "93b33376640397d13b274f58da2b31614697a1f73ee084f0d1b64759f1cdb9ce"
+        },
+        "locator": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip!/packages/collective-constraint-feasibility/skill.zip!/collective-constraint-feasibility/",
+        "package_sha256": "68e400dc4925c590f52b57d59c0d71da38e779559576cd8bf0f4caa8de462a80",
+        "tree": "10e40bc16b98b6e503139ddd63393ad848a67fa93e5aab13cd34606a33e4ffe6"
+      },
+      {
+        "files": {
+          "SKILL.md": "89c8c23173809f64d251cab2ae87fd4616c63c247b245bb781fdc7408ae84b21",
+          "agents/openai.yaml": "84645794ab48749697d9de1a5d0172c49e81fe7bcea3496c2fbe4d78c73fc2e6",
+          "references/joint-feasibility-contrasts.md": "90ec659f43af9e185c7e2b3fefd14b5667cdb14c3dc2568525f7a8320dd66b79"
+        },
+        "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_GP_SKILLS_STAGE_J3_MULTI_20261124.zip!/FSDP_GP_STAGE_J3_BATCH_20261124/packages/collective-constraint-feasibility/skill.zip!/collective-constraint-feasibility/",
+        "package_sha256": "cddb6e5abeaf3c41ffff74afb74c3efa64db167d376f1a452bc85dbe25106dce",
+        "tree": "6029f4a28486786141040208967a0a1ae2a0c8b0596fe35027ee1d24255314ff"
+      },
+      {
+        "files": {
+          "SKILL.md": "89c8c23173809f64d251cab2ae87fd4616c63c247b245bb781fdc7408ae84b21",
+          "agents/openai.yaml": "aab1ed1a268654cff703a719793879597c46845887e138a6714a411c1e522901",
+          "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "references/joint-feasibility-contrasts.md": "90ec659f43af9e185c7e2b3fefd14b5667cdb14c3dc2568525f7a8320dd66b79"
+        },
+        "locator": "fsdp_integrate_20261130/older_sources/FSDP_PROJECT_HANDOFF_CONTINUITY_20261124_V1.zip!/archive/2026-11-24/FSDP_37_SKILLS_PORTFOLIO_20261124.zip!/skills/collective-constraint-feasibility/skill.zip!/collective-constraint-feasibility/",
+        "package_sha256": "68fc728544eea214d31013f25b94ed634f7b624fd5041ee9db7dd589ae0d70ee",
+        "tree": "cb7d7ddbe52670be2a6eac8008a39700ba26217f3c3484b45df13f237016eaf0"
+      }
+    ],
+    "history_delta": [
+      {
+        "different": [],
+        "tree": "10e40bc16b98b6e503139ddd63393ad848a67fa93e5aab13cd34606a33e4ffe6"
+      },
+      {
+        "different": [
+          "SKILL.md",
+          "agents/openai.yaml"
+        ],
+        "tree": "6029f4a28486786141040208967a0a1ae2a0c8b0596fe35027ee1d24255314ff"
+      },
+      {
+        "different": [
+          "SKILL.md"
+        ],
+        "tree": "cb7d7ddbe52670be2a6eac8008a39700ba26217f3c3484b45df13f237016eaf0"
+      }
+    ],
+    "history_selection_note": "Mounted complete historical 13-file tree selected; earlier entrypoints remain in offline source records and original operations remain in richer entrypoint.",
+    "indexed_original_zip_and_members_verified": true,
+    "mount_backup_delta": [
+      "SKILL.md",
+      "examples/chain-forbidden.json",
+      "examples/chain.json",
+      "examples/oversized-increment.json",
+      "examples/shared-action.json",
+      "examples/triangle-block-dual.json",
+      "examples/triangle-dual.json",
+      "examples/two-triangles.json",
+      "references/repair-certificates.md",
+      "scripts/repair_cuts.py"
+    ],
+    "mount_files": {
+      "SKILL.md": "70c635dffcabb212ee039136adeaaf28de52bd4014bf6e1355a8e3930b71555e",
+      "agents/openai.yaml": "aab1ed1a268654cff703a719793879597c46845887e138a6714a411c1e522901",
+      "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+      "examples/chain-forbidden.json": "07a1f58ec1e815d3138b30b784c198081001608af00283cc9e445717f3d69718",
+      "examples/chain.json": "5b6220ee1742cfc61dc86f775d88f9085109e94add946f28c3f450556711b470",
+      "examples/oversized-increment.json": "cfcda42e71755427df2cf58135624e500fec37c23ab0287d98bc9ce6a59aa866",
+      "examples/shared-action.json": "6d76a5d08602986d0d1190fbb114ce55fc67a8fb9100b4334edf2412cf7eda9f",
+      "examples/triangle-block-dual.json": "f13d1f92064a21c5e9ed924ab702323502c46d1e59299bbe01ad21b2849b4e8a",
+      "examples/triangle-dual.json": "3a520be97524e1499843513b0065984d2e7afd303eb9d73ca203cd498024a89a",
+      "examples/two-triangles.json": "0443d52e2d14d2cbdde032f1cc1ded5a073789711189351fe6e3677be76a2539",
+      "references/joint-feasibility-contrasts.md": "90ec659f43af9e185c7e2b3fefd14b5667cdb14c3dc2568525f7a8320dd66b79",
+      "references/repair-certificates.md": "e6e098cd4355a4782800066bc82e5d43720fae75c188d83b48e2a2da1595bc54",
+      "scripts/repair_cuts.py": "93b33376640397d13b274f58da2b31614697a1f73ee084f0d1b64759f1cdb9ce"
+    },
+    "whole_backup_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638"
+  },
+  "stage": "W06G1.1",
+  "state": "LOCAL_RECONCILIATION_VERIFIED_REMOTE_ADMISSION_PENDING",
+  "validation": {
+    "dependencies": "Python standard library only",
+    "package_validator": "PASS",
+    "repository_wide": "PENDING_PR_CI",
+    "zip_integrity": "PASS",
+    "remote_owner_tree": "MATCH_18_BLOBS",
+    "required_ci_step": "W06G1.1 simultaneous-resource repair and preserved cut certificates"
+  },
+  "version": "1.2-local"
+}

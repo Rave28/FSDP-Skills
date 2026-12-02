@@ -320,3 +320,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/functional-spatial-layout-synthesis/tests -v
           python3 -B skills/functional-spatial-layout-synthesis/scripts/joint_circulation.py skills/functional-spatial-layout-synthesis/examples/passing-bay.json
+      - name: W06G1.1 simultaneous-resource repair and preserved cut certificates
+        run: |
+          python3 -B -m unittest discover -s skills/collective-constraint-feasibility/tests -v
+          python3 -B skills/collective-constraint-feasibility/scripts/joint_resources.py skills/collective-constraint-feasibility/examples/joint-resources.json

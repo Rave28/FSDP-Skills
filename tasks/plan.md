@@ -1,5 +1,17 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06G1.1 local candidate verified; admission pending
+
+Collective Constraint Feasibility v1.2-local; exact 18-file owner tree `84426396fbc6b083ed359865143df458e3e7ab61`. Preserve the richer 13-file mounted historical tree (12 byte-identical files, additive entrypoint, five new resources). General finite simultaneous-resource option assignment and minimum weighted admissible additive repair beyond flow reductions; 10/10 local methods (including four preservation methods), 60 exhaustive-oracle generated cases, 14 matching historical CLI comparisons. Example: separate room and worker matchings exist but their joint pairing fails; weight-1 extra teacher capacity is the exact offered repair. No physical allocation, native installation or measured model benefit.
+
+161 reconciled, 29 ordinary pending and one IN_PROGRESS on candidate branch; 16 special, 48 excluded; W06G1 0/4 recorded, 35/48 effective batches closed.
+
+## Next exact run card — W06G1.1 remote admission
+
+`W06G1_01_COMPLETE_REMOTE_ADMISSION_AND_VERIFY`
+
+Candidate only; record admission after exact PR and push CI. Preserve all prior owner trees, protected/excluded scope and existing workflow. W06G1 remains open until four individual admissions are verified.
+
 ## Current checkpoint — W06F2 all five owner admissions verified; final receipt-only closure
 
 W06F2.4 Computational Geometry Synthesis v1.1-local (14-file tree `ca6617c5f1b4c1fc28fe47539f1b1384b34b3f02`) admitted via PR #105, PR CI 46981581859 and main CI 46981951324, 80/80 successful steps each, exact merge `4e0ec5a162fd08cb1450cabe6e762250a0f157f0`; 23/23 owner tests, forbidden delays [0,2], safe (2,6]. W06F2.5 Functional Spatial Layout Synthesis v1.2-local (20-file tree `1c36935b0de7d85a0bb691e7adb2827f516f6331`) admitted via PR #106, PR CI 46982342616 and main CI 46982684562, 81/81 successful steps each, exact merge `9513daed1357ebaeb06912227a3578ba6575a924`; 27/27 owner tests and exact minimum makespan 4. Both reviewed PR test merge trees match actual admission trees. Prior 160 owner trees and catalog values preserved; layout preserved all 161 immediately prior records. Schedule, exclusions and AGENTS unchanged. 162 repository structural entries, 2305 files. Two distinct owner admissions recorded together in a receipt-only slice; no source or workflow changes. All five W06F2 owner rows are reconciled. 161 reconciled, 30 ordinary pending, 16 special, 48 excluded; W06F2 5/5, 35/48 effective batches closed upon receipt-only PR/main CI. No installation, real physical safety/accessibility validation or measured model benefit.
