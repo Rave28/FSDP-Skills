@@ -1,0 +1,82 @@
+{
+  "name": "optimization-duality-certificates",
+  "stage": "W06B2.4",
+  "version": "1.0.1-local",
+  "decision": "REPAIR_MODEL_FIELD_BOUNDARY",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "5c9357e9f24896d94e65455e45a9da9367104d56",
+  "base_tree": "67f8d4eda738d40dafb7fd0546732f41ea365b96",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/optimization-duality-certificates/SKILL.md",
+    "backup_entry_sha256": "0ab2ef1403592fd09516d6a20d083c416c7741b4e3acb7cc978a928e20da65eb",
+    "backup_complete_owner_map_matches_mount": true,
+    "seed_entry_sha256": "0ab2ef1403592fd09516d6a20d083c416c7741b4e3acb7cc978a928e20da65eb",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "atlas_entry_pin_matched": true,
+    "mounted_git_tree": "db0271891b722bd23eaff1a23dab7a82c596409d",
+    "mounted_reader_body_sha256": "57e923ee279f16b17e442057435f3eeb123fd2725b9d98b62d5bc26ddcf8a9f3",
+    "reader_transfer_reconstructed_selected_tree_matches_local": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 7,
+    "historical_maps": [
+      {
+        "tree_sha256": "115bbf9d456d1dacd1dcbfc7a5daa149f0ba8d7ad1eb7ad5a892f93d7df8056e",
+        "file_count": 7,
+        "difference": "v1.0; icon added, interface metadata revised",
+        "missing": []
+      }
+    ],
+    "exact_original_archives": [
+      {
+        "archive_sha256": "674e3010c0e8c282c6c3954c09f2b92113f3d5a90ffa89685f1155f1d0d8d8e5",
+        "tree_sha256": "115bbf9d456d1dacd1dcbfc7a5daa149f0ba8d7ad1eb7ad5a892f93d7df8056e",
+        "locator": "New folder (3).zip!/skill (326).zip"
+      }
+    ],
+    "origin_rows": 1,
+    "historical_missing": [],
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "6e376e548511fd23fd628efdd653bd9ae8ef21b2bfd736b3497314ee61855933",
+    "agents/openai.yaml": "27cced27e03507ebd96d270bb1379cf7fba62961b89b221ba24b07d15d3d1250",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/allocation.json": "9e6079598a9b215aa1fbba3972fbecb7cd6bdf4428c39f7f6eda5e77485785c1",
+    "examples/infeasible.json": "b55f057b8e50466c326c06c973a474655cd96f197e1a4e20f7a562783268367e",
+    "references/certificate-contract.md": "2aaea4d1c45e7a67f752b65996dd462865c2e7aa8150a16bda92192c95e21c02",
+    "scripts/exact_lp.py": "d3dcaa59ed9c3dc4a147dbb18be7bfc75a149a902cfb6f433906cae981539d92",
+    "tests/test_exact_lp.py": "031cbc252d19de33a0d0af0fc952607526196567a834dc140452114fa7ea6723"
+  },
+  "selected_git_tree": "5d8b2a61c9d702ecdad1812b265ee242382fb9c3",
+  "package_sha256": "e5429289eaca300dfe78a3dc071a3be94452592c9bbabb85d2099f8793ab1822",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md",
+    "references/certificate-contract.md",
+    "scripts/exact_lp.py",
+    "tests/test_exact_lp.py"
+  ],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 4,
+  "functional_delta": "REPAIR_MODEL_FIELD_BOUNDARY: reject unsupported top-level model fields, including integrality and extra_constraints, in both LP solve and verify. Two reproduced negative tests now pass; all original CLI example bytes unchanged. No arithmetic or model-class expansion.",
+  "original_local_test_methods": 14,
+  "repair_test_methods": 2,
+  "original_cli_examples": 2,
+  "original_cli_output_preservation": "BYTE_IDENTICAL_ALL_EXAMPLES",
+  "shared_suite_ref": "tests/w06b2/test_certified_bridges.py",
+  "shared_suite_sha256": "42b897e09a46da4e1f47af5ca6fa1f604487621ac7438542f4f5f507ebf69009",
+  "shared_methods_total_across_batch": 6,
+  "worked_contrasts_ref": "docs/W06B2_CERTIFIED_BRIDGES.md",
+  "validation": "Exact source and selected package closure, CRC/member hashes, applicable original and repair tests, all original CLI examples byte-identical and six shared methods passed locally. Exact remote owner tree matches local selected tree.",
+  "limits": [
+    "Exact declared finite models only; no general complexity, kernel acceptance, empirical validation or measured model benefit.",
+    "Whole original seed container unverified. Local complete repository clone unavailable: DNS failed; remote PR/main CI required.",
+    "No native installation, protected replay, excluded-owner work or publication."
+  ],
+  "rollback": "Scoped PR revert, retaining prior owner trees and historical source evidence."
+}

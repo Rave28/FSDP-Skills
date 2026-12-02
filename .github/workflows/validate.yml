@@ -228,3 +228,10 @@ jobs:
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/formal-program-transformation/tests -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/geometric-topological-structure/tests -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s tests/w06b1 -v
+      - name: W06B2 algorithm numerical and optimization certificate regressions
+        run: |
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/algorithmic-design-and-complexity/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/certified-numerical-linear-algebra/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/computational-numerical-discovery/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/optimization-duality-certificates/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s tests/w06b2 -v

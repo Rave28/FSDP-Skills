@@ -405,3 +405,9 @@
 
 - Record observed successful PR #68 and #69 admission, PR CI and exact main CI. Four owners and 37 unchanged mounted files reconciled; 48 distinct local methods passed in combined rerun, eight CLI examples. Preserve historical interpretation as a desk contrast and declared preview boundaries. No new functional owner changes, native installation, actual reception or measured model benefit.
 - Close W05D2 at 124 active reconciled and 26/48 active batches. Pin W06B1.1 as next unstarted action; all protected and excluded boundaries retained.
+
+## W06B2 local verification and candidate admission (2026-12-02)
+
+- Select exact Algorithmic Design and Complexity 1.0 and Certified Numerical Linear Algebra 1.0. Repair only unsupported model-field acceptance in Computational Numerical Discovery 1.2.1-local and Optimization Duality Certificates 1.0.1-local; preserve all prior paths and exact arithmetic.
+- Four before/after negative cases, 48 original tests, six shared tests, 21 byte-identical original example outputs; validated four complete packages. Seven historical maps and seven exact originals verified. Reuse existing pinned SymPy CI environment.
+- Four workfront rows IN_PROGRESS pending exact PR/main CI. No native installation, general proof-kernel or model-benefit claim. All protected/excluded scope retained.

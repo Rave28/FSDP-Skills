@@ -1,0 +1,79 @@
+{
+  "name": "algorithmic-design-and-complexity",
+  "stage": "W06B2.1",
+  "version": "1.0",
+  "decision": "KEEP_EXACT_MOUNT",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "5c9357e9f24896d94e65455e45a9da9367104d56",
+  "base_tree": "67f8d4eda738d40dafb7fd0546732f41ea365b96",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/algorithmic-design-and-complexity/SKILL.md",
+    "backup_entry_sha256": "eb8d8e71463b840b4de40737af09097180167fab2eb2bdc540d97b3a21ea783d",
+    "backup_complete_owner_map_matches_mount": true,
+    "seed_entry_sha256": "eb8d8e71463b840b4de40737af09097180167fab2eb2bdc540d97b3a21ea783d",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "atlas_entry_pin_matched": true,
+    "mounted_git_tree": "027fa08996c060ceb7f74fcc448317037f9d911a",
+    "mounted_reader_body_sha256": "5be095a22be23d0ea99e68df386ee421d1b2c2babf738f2818c6ddc72e668e0e",
+    "reader_transfer_reconstructed_selected_tree_matches_local": true,
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 9,
+    "historical_maps": [
+      {
+        "tree_sha256": "50121012cc6981cb783b1140fe09d39071c8cd7685a4397d20ae2feb313b4920",
+        "file_count": 9,
+        "difference": "v1.0; icon added, interface metadata revised",
+        "missing": []
+      }
+    ],
+    "exact_original_archives": [
+      {
+        "archive_sha256": "d381d96b516a448382c071720604424eba53bd6aa12fa2fbf933f1254d11b2d7",
+        "tree_sha256": "50121012cc6981cb783b1140fe09d39071c8cd7685a4397d20ae2feb313b4920",
+        "locator": "New folder (3).zip!/skill (325).zip"
+      }
+    ],
+    "origin_rows": 1,
+    "historical_missing": [],
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE"
+  },
+  "selected_files": {
+    "SKILL.md": "eb8d8e71463b840b4de40737af09097180167fab2eb2bdc540d97b3a21ea783d",
+    "agents/openai.yaml": "1703d776b535ca20dc9570a9370c1e882e981215adfd7fe867140e2cac8da174",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/cnf.json": "7ed6c3fb9370ac48c530444fdc8fe0fec45a9332641c17fb9b0fdabcd97deba3",
+    "examples/comparison.json": "4f2b4377349376f6bdaffa024f923349436d0473255e70f21bdb05aff7c4c5ad",
+    "examples/frontier.json": "3c373fb758a17b9e5837009e8bc05ff54566019c23ea32755919e172ac234e69",
+    "references/algorithm-contracts.md": "5d67f38e892b1a1a49f427af5cc3ac0a76f394e5bb60a488669fca94a8cda470",
+    "references/complexity-patterns.md": "02dfede69a3da010df0b3758de6e04026a4833dfefdea8a2ba094a0879e78c66",
+    "scripts/algorithmic.py": "6857cf115387ef8295ff37c6521114d1fbb6daa87132216112ec450402bef9ed",
+    "tests/test_algorithmic.py": "66c8fcc0670c72729bf3ccd783f1429efa3d4592e10147f3462b3f87aea9840e"
+  },
+  "selected_git_tree": "027fa08996c060ceb7f74fcc448317037f9d911a",
+  "package_sha256": "5666c8ce32621c8cdf910977f8a2380340240eef8cd30783dac23de2d969b739",
+  "changed_paths_relative_to_mount": [],
+  "added_paths_relative_to_mount": [],
+  "unchanged_mount_files": 10,
+  "functional_delta": "KEEP_EXACT_MOUNT: exact frontier recurrence, witness decoding, bounded state limit and comparison-model lower bound retained. Fresh triangle relaxation gap and clique cut tested.",
+  "original_local_test_methods": 11,
+  "repair_test_methods": 0,
+  "original_cli_examples": 3,
+  "original_cli_output_preservation": "BYTE_IDENTICAL_ALL_EXAMPLES",
+  "shared_suite_ref": "tests/w06b2/test_certified_bridges.py",
+  "shared_suite_sha256": "42b897e09a46da4e1f47af5ca6fa1f604487621ac7438542f4f5f507ebf69009",
+  "shared_methods_total_across_batch": 6,
+  "worked_contrasts_ref": "docs/W06B2_CERTIFIED_BRIDGES.md",
+  "validation": "Exact source and selected package closure, CRC/member hashes, applicable original and repair tests, all original CLI examples byte-identical and six shared methods passed locally. Exact remote owner tree matches local selected tree.",
+  "limits": [
+    "Exact declared finite models only; no general complexity, kernel acceptance, empirical validation or measured model benefit.",
+    "Whole original seed container unverified. Local complete repository clone unavailable: DNS failed; remote PR/main CI required.",
+    "No native installation, protected replay, excluded-owner work or publication."
+  ],
+  "rollback": "Scoped PR revert, retaining prior owner trees and historical source evidence."
+}

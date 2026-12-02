@@ -1,0 +1,17 @@
+# Refinement, extrapolation and conditional error
+
+A solver result may be accurate for a discretization while inaccurate for the intended model. Preserve error sources: model specification and data, spatial/time truncation, stopping tolerance, conditioning, rounding, event localization and finite observation window. Study one numerical control at a time or use a designed cross-contrast when errors interact. Match physical state/time and branch. Report missing/divergent runs, not just the visually successful regime. Use independent formulations or reference problems that can break a shared premise.
+
+## Diagnostic order versus guaranteed bound
+
+For fixed target and asymptotic regime, suppose Q(h)=Q_*+c h^p+higher-order terms, p>0. With h_c>h_f>0, Richardson estimate is (h_c^p Q(h_f)-h_f^p Q(h_c))/(h_c^p-h_f^p). It is exact if the stated leading-term model is exact. Observed absolute change ratios at a constant refinement factor can suggest the order; cancellation, oscillation, roundoff, branch changes and multiple errors may invalidate this reasoning. A finite sequence of ratios alone does not certify a future error bound. If Q(h)=3+h^2 although the intended model gives 1, observed second order is genuine and convergence is still to the wrong object. A constant sequence can hide a common bias.
+
+A distinct conditional certificate is possible. Let Delta_k=Q_k-Q_(k-1), and suppose a *separately justified* 0<=rho<1 satisfies |Delta_(j+1)|<=rho|Delta_j| at every future j>=k. Then Q_k converges to a limit Q_inf, and by absolute summation of a geometric tail,
+
+    |Q_inf-Q_k| <= |Delta_k| rho/(1-rho).
+
+This is sharp over that sequence class (all future increments same sign with equality). It does not require a particular order or monotone increments. It proves a bound on the numerical sequence limit; identifying that limit with the desired solution requires another valid bridge (convergence theorem, consistency/stability for the declared setting, verified solver, etc.). The helper accepts rho as an explicit assumption and does not infer it from ratios. A zero previous difference means zero future differences only under the separately established contraction premise. Do not silently insert rho=1/2. For Q(h)=1+h^2 at h=1,1/2,1/4, the increments are -3/4 and -3/16, the ratio is 1/4, and a proven future contraction 1/4 gives radius 1/16 around 17/16; extrapolation gives 1. The same ratio with added bias 2 gives 3 instead. Both examples are known exact sequences, not evidence for a generic solver.
+
+## Residuals, conditioning and global effects
+
+For a linear nonsingular system Ax=b with residual r=b-Ax_hat, error is A^{-1}r. A norm bound on A^{-1} gives an error bound; residual alone does not. For nonlinear roots, existence, uniqueness and error need a justified local or global argument (interval methods, contraction or Newton hypotheses), not a converged flag. Near bifurcation, the condition number and relaxation time may grow; continuation can fail precisely where the scientific question is most interesting. Check whether the desired quantity is well-conditioned even if the state is not. Exact interval claims require exact/validated enclosures, not ordinary float endpoint evaluation. Distinguish fixed-time convergence from infinite-time invariant measures or stability: the limits in h and t need not commute. A solver that preserves one invariant can still drift in another, and a preserved indefinite invariant does not imply stability.

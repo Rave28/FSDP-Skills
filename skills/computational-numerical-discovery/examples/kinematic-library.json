@@ -1,0 +1,28 @@
+{
+  "mode": "library",
+  "variables": [
+    "z",
+    "v",
+    "t",
+    "g"
+  ],
+  "dimensions": [
+    [
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      -1,
+      1,
+      -2
+    ]
+  ],
+  "target": [
+    1,
+    0
+  ],
+  "max_degree": 3
+}

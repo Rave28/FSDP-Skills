@@ -205,6 +205,26 @@
     },
     {
       "files": {
+        "SKILL.md": "eb8d8e71463b840b4de40737af09097180167fab2eb2bdc540d97b3a21ea783d",
+        "agents/openai.yaml": "1703d776b535ca20dc9570a9370c1e882e981215adfd7fe867140e2cac8da174",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/cnf.json": "7ed6c3fb9370ac48c530444fdc8fe0fec45a9332641c17fb9b0fdabcd97deba3",
+        "examples/comparison.json": "4f2b4377349376f6bdaffa024f923349436d0473255e70f21bdb05aff7c4c5ad",
+        "examples/frontier.json": "3c373fb758a17b9e5837009e8bc05ff54566019c23ea32755919e172ac234e69",
+        "references/algorithm-contracts.md": "5d67f38e892b1a1a49f427af5cc3ac0a76f394e5bb60a488669fca94a8cda470",
+        "references/complexity-patterns.md": "02dfede69a3da010df0b3758de6e04026a4833dfefdea8a2ba094a0879e78c66",
+        "scripts/algorithmic.py": "6857cf115387ef8295ff37c6521114d1fbb6daa87132216112ec450402bef9ed",
+        "tests/test_algorithmic.py": "66c8fcc0670c72729bf3ccd783f1429efa3d4592e10147f3462b3f87aea9840e"
+      },
+      "last_change_note": "KEEP_EXACT_MOUNT: exact frontier recurrence, witness decoding, bounded state limit and comparison-model lower bound retained. Fresh triangle relaxation gap and clique cut tested.",
+      "name": "algorithmic-design-and-complexity",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/algorithmic-design-and-complexity.json",
+      "status": "ADMITTED",
+      "version": "1.0"
+    },
+    {
+      "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "eb4c3cf54f0eb9285a9ffa7ca4383205bb469448be2df4d875e05c2266f3240a",
         "agents/openai.yaml": "29cdea8430826adb41d1045e476ce03c6ff249ebfb5bcfe613d42b6f2701a6ef",
@@ -465,6 +485,26 @@
     },
     {
       "files": {
+        "SKILL.md": "c03453fbd362932e2ddd7060270bb9b37875f36915db145ba89ec3fdcf65d19f",
+        "agents/openai.yaml": "ab942b3d5964a45a1b00456ae67b1d4ce126172b18620a429a7cf8e24f446c83",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/scaled-box.json": "08bf3512a87a66da85bfd8acdf2261084c2d00f19536ac9704cbc7851194a187",
+        "examples/target-dual.json": "5dabbc2c756b3fe34d9b5a31c3ea936c2cf4c523fdeb97698d8cb9172431c2a6",
+        "examples/uncertified.json": "5c85bd73026e39f6f6421be39b48b845c64d36e2be2334f3ed6555a88532881c",
+        "references/linear-certificate-contract.md": "0a3c6cc31aa893b4140cc443ce6abd8df96ebb463cffc5521a1c3ded520971c6",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/linear_certificate.py": "adde64d6572be1e0a53942053f1207073f091ad940fb0b2f0c6eab262bf09123",
+        "tests/test_linear_certificate.py": "ce1f034c7116866a48565861a7ab43e457563cb32b3a62632a17ba25d6dd4e51"
+      },
+      "last_change_note": "KEEP_EXACT_MOUNT: exact weighted comparison contraction and target dual certificate retained. Sharp target interval independently confirmed by LP and endpoint witnesses.",
+      "name": "certified-numerical-linear-algebra",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/certified-numerical-linear-algebra.json",
+      "status": "ADMITTED",
+      "version": "1.0"
+    },
+    {
+      "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "a4c241bc506d4c455b250916ecc841fe1e4bd730760640f53ced612589cf4af3",
         "agents/openai.yaml": "7f638846afdf5418903daf00e2bf8d5c1e93da94299eca896195f25416508b58",
@@ -591,6 +631,46 @@
       "source": "provenance/reconciliation/community-mediation-and-dialogue.json",
       "status": "ADMITTED",
       "version": "1.1"
+    },
+    {
+      "files": {
+        "SKILL.md": "e2d9e6bb95c576b919e39ccb6baf2d25c49c8b609300c21fcaae3b6b50e5a495",
+        "agents/openai.yaml": "537d4cab7d009d00712136b00731f086d570405d37d6110db1c433db3a9abd27",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/drag-after-contrast.json": "680def4f88c0de025c64087e8367741467fa1130f56ee7f8200ad218abb5dd23",
+        "examples/drag-contrast-plan.json": "7cc2a4e00941b7ebd593a6af1debdf062017eaabdacdaf158b1c560318a420ca",
+        "examples/drag-monomial-conflict.json": "365bf5d748e801d4873a9004b711cbf8fbc5973b4f25f063519c635a97d6a0b0",
+        "examples/drag-similarity-compatible.json": "90318823327f96cb8966209f859f3239ac467b848cd1ef9515d92a6999ece429",
+        "examples/drag-similarity-conflict.json": "289ede642ca72f5b512eb4faacba4518448000c31ada99cfd5fadc68923960c9",
+        "examples/kinematic-library.json": "22d1dbeda1850773c58f3c1c5efd8e9ced4736c1535b3177372314f75e3e26b5",
+        "examples/oscillator-invariant.json": "abebfa34147836fece818b1d28fe242fd2014f4612dfcdd111dad4e1ba63c513",
+        "examples/parameter-scan.json": "f80e39611d821d490c300fcdbce1ec81b32fcd5c9f258034fdff924ddc922da1",
+        "examples/parameterized-invariant.json": "e89e6f59c162f796e0dd467905171e23e9808fd0b4a566e285820b8f7f1ba82e",
+        "examples/refinement.json": "75f99b49a250e946b201fb47cc489ac427758baf9c82bec3cd5f296396f5730c",
+        "examples/validated_range.json": "69d29486a7d88e154225fc969e11bd5913c12f581c8c27eb013d7c3734b6275c",
+        "examples/validated_root.json": "a12ff85f9d371a4ec1297480e47eeec6eebcdd5b790ba99abf15c145e231264f",
+        "examples/validated_system.json": "0c36b3794b568e1fbe86ad4f96a1e6b7df77c2bc2dd42e723ea4ca609458e31e",
+        "references/dimensional-discovery.md": "e4d353dbcbae5ffbc24729232b74eab04861396c2efe086acbc087b95d997e6a",
+        "references/dimensional-helper-contract.md": "99eb9eb62e1b46b5ee0a92be79837184453302610e510fdaf954cd9c0b76036a",
+        "references/helper-contract.md": "06bac2e037882c4884e9127d1966a634ed6d6daeb82ad6a42d30c8bceac5cb91",
+        "references/numerical-contrasts.md": "5ddb62394cfe294e3cca111329c56389d95a8cc74a13394004415788ea71b786",
+        "references/parameter-envelopes.md": "9a9489365cf352fbb4093dd660f92230d4c77b449267b5a9b732bed8178dfea4",
+        "references/refinement.md": "e10bbd8dd6f4c9113b9d69737305a8032cd7a24a33f41e82dec37214118775ac",
+        "references/relation-discovery.md": "aa2d244aea5bb9e3ec5f40009cd60b9139443496bac7a0fc93376adaeff9c53e",
+        "references/research-basis.md": "75edfb40720879bc397957bbfbf1303e4438595369cc6152f63856deaccd4175",
+        "references/validated-numerics.md": "1ae774128391484b29bc1c059b175d0e938f841a532bb1d92a4041d255e30216",
+        "references/worked-cases.md": "6e24af996c1dba44e2b39ea07217abd6ce52ad75bf839a431e1c619b37bbfaa0",
+        "scripts/dimensional_discovery.py": "337d7752502cc7490c99b9826125179562b2fab4a6090f23ba772bc2705b90a3",
+        "scripts/numerical_discovery.py": "7be7a67fad4969847c0523fa135d888682ef3eed016cef72c14e5890a28a95cd",
+        "scripts/validated_numerics.py": "a6b86fe59dbe6ca1b6e7bddb552b295c96a59608e6d1cd267cec2a29d8d23909",
+        "tests/test_validated_numerics.py": "57bddd3a71b6bfaa85706dc924dca9497481b9a8da926ae8f09dd0a325b929b4"
+      },
+      "last_change_note": "REPAIR_MODEL_FIELD_BOUNDARY: retain v1.2 cumulative numerical, dimensional and validated operations; reject undeclared or mode-incompatible top-level fields in root/range before calculations. Two reproduced negative tests now pass; all original CLI example bytes unchanged.",
+      "name": "computational-numerical-discovery",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/computational-numerical-discovery.json",
+      "status": "ADMITTED",
+      "version": "1.2.1-local"
     },
     {
       "files": {
@@ -2144,6 +2224,24 @@
       "source": "provenance/reconciliation/operational-state-reconciler.json",
       "status": "ADMITTED",
       "version": "1.1"
+    },
+    {
+      "files": {
+        "SKILL.md": "6e376e548511fd23fd628efdd653bd9ae8ef21b2bfd736b3497314ee61855933",
+        "agents/openai.yaml": "27cced27e03507ebd96d270bb1379cf7fba62961b89b221ba24b07d15d3d1250",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/allocation.json": "9e6079598a9b215aa1fbba3972fbecb7cd6bdf4428c39f7f6eda5e77485785c1",
+        "examples/infeasible.json": "b55f057b8e50466c326c06c973a474655cd96f197e1a4e20f7a562783268367e",
+        "references/certificate-contract.md": "2aaea4d1c45e7a67f752b65996dd462865c2e7aa8150a16bda92192c95e21c02",
+        "scripts/exact_lp.py": "d3dcaa59ed9c3dc4a147dbb18be7bfc75a149a902cfb6f433906cae981539d92",
+        "tests/test_exact_lp.py": "031cbc252d19de33a0d0af0fc952607526196567a834dc140452114fa7ea6723"
+      },
+      "last_change_note": "REPAIR_MODEL_FIELD_BOUNDARY: reject unsupported top-level model fields, including integrality and extra_constraints, in both LP solve and verify. Two reproduced negative tests now pass; all original CLI example bytes unchanged. No arithmetic or model-class expansion.",
+      "name": "optimization-duality-certificates",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/optimization-duality-certificates.json",
+      "status": "ADMITTED",
+      "version": "1.0.1-local"
     },
     {
       "files": {
