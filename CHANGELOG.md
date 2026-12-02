@@ -1,5 +1,10 @@
 # Changelog
 
+## W06D2.2 candidate — exact optical aperture support (2026-12-02)
+
+- Preserve original strict ABCD/4f helper and three example outputs. Add optional exact surviving ray polygon, degenerate sets, detector-coordinate range witnesses and separate physical-angle screen. Same imaging matrix can have half the attainable height range; area fraction is not flux.
+- 20 local test methods, 160 independently enumerated synthetic chains passed. Exact 13-file package and source closure verified; admission pending exact PR/main CI. W06D2.1 final receipt/main CI observed successful; W06D2.3 and protected/excluded work unchanged.
+
 ## W06D2.1 admitted (2026-12-02)
 
 - PR #77 CI 46810958042 successful; merge `e6efafc963e9d58abe2582536b2b34745934edb1` and exact main tree `634b3cf86ed8eccf7695e1d18c9de626cc62ad84`; main CI 46811108888 successful. Retain exact tested owner and all previous Skill trees. Reconcile one workfront row; W06D2 stays open at 1/3, 137 active reconciled, 54 pending, 16 special, 48 excluded. No protected/excluded work, native installation or model-benefit claim.

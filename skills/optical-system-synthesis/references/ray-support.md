@@ -1,0 +1,13 @@
+# Exact surviving-ray support
+
+Use `python -B scripts/ray_support.py input.json` with the existing `chain` or `relay` input contract. No new fields are accepted; the original helper and its CLI are unchanged. The ray set starts as the full centered rectangle R=[-Y,Y] x [-U,U] in height and reduced-angle coordinates. At each declared half-aperture a_i, the cumulative transfer height row (A_i,B_i) imposes |A_i y+B_i u| <= a_i. The jointly admitted set is the intersection P of R with every such closed strip. Do not clip the marginals independently.
+
+Sequential exact rational half-plane clipping constructs P: retain each feasible vertex and the exact intersection on each edge crossing the boundary. This preserves the polygon including segment and point degeneracies, since the boundary intersects convex edges and all constraints are closed. The centered model always contains the origin. Linear output height and reduced/physical angle attain extrema at vertices of P; the helper returns the input witnesses. The full output joint set is M P, not the Cartesian product of its projected ranges. Area uses the shoelace identity; for a degenerate input rectangle the area fraction is undefined. A zero-area set may still contain a line or point. Determinant one preserves area under the final reduced-angle transfer.
+
+The declared physical-angle screen is evaluated on the surviving set at the input and each encountered plane, dividing reduced angle by the actual medium index. It is not another physical aperture and is not used to silently remove rays. A passed screen is not a bound on paraxial error.
+
+## Discriminating relay
+
+Length 12, magnification -2, focal lengths 2 and 4, input box Y=1/10, U=1/20. Both relays have M=diag(-2,-1/2). With apertures (1/5,3/10), the whole box survives, output height range [-1/5,1/5]. With (1/20,1/10), the simultaneous strips are |s|=|y+2u|<=1/20 and |t|=|-2y+2u|<=1/10. The inverse is y=(s-t)/3, u=(2s+t)/6. All four inverse corners lie in R. The Jacobian determinant magnitude is 6, so area(P)=1/300, area(R)=1/50 and geometric area fraction=1/6. Output height range shrinks to [-1/10,1/10], reduced angle to [-1/60,1/60], although the imaging matrix is unchanged.
+
+Use this distinction to qualify a downstream observation: a ray-coordinate range erased by a declared aperture cannot be assumed observable from the imaging matrix alone. Do not substitute geometric area fraction for throughput, flux, intensity, point-spread function, noise or a detector-response law. Mapping ray support to astronomical exposure predictions additionally needs the admitted radiance, instrument response, time/geometry and calibration. No observational or hardware certification follows from this helper.

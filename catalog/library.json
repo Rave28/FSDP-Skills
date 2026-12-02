@@ -2287,6 +2287,29 @@
     },
     {
       "files": {
+        "SKILL.md": "1f6de2e370acf25dedb005c79a672140676843bc5872d27481990d5c3da9484a",
+        "agents/openai.yaml": "b5e450aeabcfd960edfbc7468e55bca336a82fe20aa6b34eb94688074edade02",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/clipped-image.json": "eab2245b8eb1d645c0c647151a933752bf8312d9e05509b35612cc592e6e4828",
+        "examples/interface.json": "b68284c76f3b6040a49914878d73d55a95138c77d6bffd53dcfb8ae8cc973b33",
+        "examples/relay.json": "fd9d2764e70211055fffeeeece6e85c0a59bd17dc33b334abbf3154c60142741",
+        "references/optical-contract.md": "c63fc85cbeb9304a36331093418e8f9c0d5771cda4a613966b558ea0e7618bd8",
+        "references/ray-support.md": "394277f4d1b7dc0b1375883ed50dc2b83e4805c02942c821ac80e4035703aaf9",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/optics.py": "f7f10daa6047792bbd28c0654e61c9025a1ac6f72d696ce3950fdfde9ad58eed",
+        "scripts/ray_support.py": "5f61b07b86568a044112b57aa93ac961cfb6cd937b2c08d007b32a6df2a37fb4",
+        "tests/test_optics.py": "93304670c3b4ce088393fea0c26c1e1f0fbc8299974efa8a56f7770e81ff96ae",
+        "tests/test_ray_support.py": "8f78c20e2b625093ed8cd5750a2e08ca62f0203f5607e0662342de8b3908299d"
+      },
+      "last_change_note": "ENHANCE_EXACT_APERTURE_RAY_SUPPORT: preserve original strict ABCD and 4f implementation and all three original CLI outputs; optional exact closed-strip intersection constructs the surviving joint ray domain, degenerate sets and output-coordinate extrema with witnesses. Separate angle screen from physical aperture and phase-space area from flux. 13 original + 7 new tests and 160 independently enumerated synthetic chains pass.",
+      "name": "optical-system-synthesis",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/optical-system-synthesis.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "6e376e548511fd23fd628efdd653bd9ae8ef21b2bfd736b3497314ee61855933",
         "agents/openai.yaml": "27cced27e03507ebd96d270bb1379cf7fba62961b89b221ba24b07d15d3d1250",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",

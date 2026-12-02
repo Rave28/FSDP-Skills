@@ -1,0 +1,13 @@
+{
+  "mode": "relay",
+  "length": 12,
+  "magnification": -2,
+  "ray_box": [
+    "1/10",
+    "1/20"
+  ],
+  "lens_apertures": [
+    "19/100",
+    "3/10"
+  ]
+}

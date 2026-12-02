@@ -1,6 +1,6 @@
 {
   "batch": "W06D2",
-  "state": "PARTIAL_RECONCILED_MERGED_MAIN_CI_SUCCESS",
+  "state": "PARTIAL_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
   "batch_closed": false,
   "scope_revision": "RM1_OWNER_SCOPE_20261201",
   "baseline_members": 3,
@@ -17,7 +17,11 @@
     },
     {
       "name": "optical-system-synthesis",
-      "state": "REVIEW_PENDING"
+      "version": "1.1-local",
+      "decision": "ENHANCE_EXACT_APERTURE_RAY_SUPPORT",
+      "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+      "tree": "855483d96ac365b3aefa675c0011c9c97ade9dc1",
+      "receipt": "provenance/reconciliation/optical-system-synthesis.json"
     },
     {
       "name": "multimodal-evidence-reconstruction",
@@ -26,8 +30,8 @@
   ],
   "base_before_admission": "9bafda30e487fcea0c65d2bf6254629dd89ed9d7",
   "workfront_after_current_slice": {
-    "active_reconciled": 136,
-    "ordinary_pending": 54,
+    "active_reconciled": 137,
+    "ordinary_pending": 53,
     "in_progress": 1,
     "special": 16,
     "excluded": 48,
@@ -40,9 +44,9 @@
     "active_batches": 48,
     "active_batches_closed": 29
   },
-  "next": "W06D2_02_OPTICAL_SYSTEM_SYNTHESIS_CUMULATIVE_RECONCILIATION",
+  "next": "W06D2_02_OBSERVE_PR_AND_MAIN_CI_THEN_RECORD_OWNER_ADMISSION",
   "limits": [
-    "Only owner 01 authorized; do not close W06D2 until both remaining owners meet the batch acceptance condition. No native installation or measured model benefit."
+    "W06D2.1 verified closed; W06D2.2 only current scoped candidate. W06D2.3 remains REVIEW_PENDING. Do not close W06D2 until all three active owners meet acceptance. No native installation or measured model benefit."
   ],
   "prior_partial_state": "PARTIAL_LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
   "observed_admissions": [
@@ -78,5 +82,19 @@
     "special": 16,
     "excluded": 48,
     "blocked": 0
+  },
+  "predecessor_receipt_closure": {
+    "pr": 78,
+    "pr_head": "9bdc473d6181fef6fc093ae1c128a22f4fb0198f",
+    "pr_ci": 46811271796,
+    "pr_ci_conclusion": "success",
+    "merge": "04e41dbf02fd65c14c4adb3cbdfdac6a3d6a00e1",
+    "reviewed_tree": "79a4b1e96858ab5b0d81fc9ab1a38276b8660ccb",
+    "observed_main_tree": "79a4b1e96858ab5b0d81fc9ab1a38276b8660ccb",
+    "main_ci": 46811593714,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "successful_steps": 66,
+    "scope": "Astronomical receipt only; exact reviewed tree, successful main CI, live workfront RECONCILED_MERGED."
   }
 }

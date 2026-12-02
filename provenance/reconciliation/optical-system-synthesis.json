@@ -1,0 +1,157 @@
+{
+  "name": "optical-system-synthesis",
+  "stage": "W06D2.2",
+  "version": "1.1-local",
+  "decision": "ENHANCE_EXACT_APERTURE_RAY_SUPPORT",
+  "state": "LOCAL_VERIFIED_PR_AND_MAIN_CI_PENDING",
+  "base_main": "04e41dbf02fd65c14c4adb3cbdfdac6a3d6a00e1",
+  "base_tree": "79a4b1e96858ab5b0d81fc9ab1a38276b8660ccb",
+  "scope_revision": "RM1_OWNER_SCOPE_20261201",
+  "predecessor_receipt": {
+    "pr": 78,
+    "pr_head": "9bdc473d6181fef6fc093ae1c128a22f4fb0198f",
+    "pr_ci": 46811271796,
+    "pr_ci_conclusion": "success",
+    "merge": "04e41dbf02fd65c14c4adb3cbdfdac6a3d6a00e1",
+    "reviewed_tree": "79a4b1e96858ab5b0d81fc9ab1a38276b8660ccb",
+    "observed_main_tree": "79a4b1e96858ab5b0d81fc9ab1a38276b8660ccb",
+    "main_ci": 46811593714,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "successful_steps": 66,
+    "scope": "Astronomical receipt only; exact reviewed tree, successful main CI, live workfront RECONCILED_MERGED."
+  },
+  "source_binding": {
+    "backup_container_sha256": "42f1d490a1328115b3e1f0cd8fa781744577fae4ff54fab402c6b06a3172d638",
+    "backup_container_verified": true,
+    "backup_entrypoint": "skills/optical-system-synthesis/SKILL.md",
+    "backup_entry_sha256": "2f31c8d935598f4ca5d5c035bd93cdff5c753fa6b0815b48e645473a601e701a",
+    "backup_complete_owner_map_matches_mount": false,
+    "backup_difference_only": "assets/icon.svg",
+    "backup_icon_sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "selected_mount_icon_sha256": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "icon_variant_preserved_in_source_capsule": true,
+    "mounted_git_tree": "efab81740028129a684e37056f9fb8e0de6b567f",
+    "current_reader_reconstructed_full_mount_tree_matches": true,
+    "seed_entry_sha256": "2f31c8d935598f4ca5d5c035bd93cdff5c753fa6b0815b48e645473a601e701a",
+    "seed_entry_pin_matched": true,
+    "seed_container_verified": false,
+    "atlas_entry_pin_matched": true,
+    "atlas_status": "NO_DIRECT_LINK_IN_BOUNDED_CAPTURE",
+    "vault_sha256": "e794835944752917105de33ecdcc19a3a78873abeda1f9efec9be20c9f070bd4",
+    "vault_verified": true,
+    "historical_maps_inspected": 1,
+    "historical_file_occurrences": 9,
+    "historical_maps": [
+      {
+        "tree_sha256": "12efc87d6bfae145337fc552a530e9dd2eb3ec0d8ea58c2660c1204979323838",
+        "file_count": 9,
+        "locator": "New folder (3).zip!/skill (282).zip!/optical-system-synthesis/",
+        "changed_vs_mount": [
+          "agents/openai.yaml"
+        ],
+        "added_in_mount": [
+          "assets/icon.svg"
+        ]
+      }
+    ],
+    "exact_original_archives": [
+      {
+        "sha256": "3c31661600ebc309dbe61466b65b13bc6a37334a181eafb650ed15e9268fa97e",
+        "object": "objects/3c/3c31661600ebc309dbe61466b65b13bc6a37334a181eafb650ed15e9268fa97e.zip",
+        "member_map_verified": true,
+        "vault_member_verified": true
+      }
+    ],
+    "origin_rows": 1,
+    "repository_collision": "ABSENT_FROM_CATALOG_AND_SKILLS_AT_BASE",
+    "reader_transfer_reconstructed_selected_tree_matches_local": true
+  },
+  "selected_files": {
+    "SKILL.md": "1f6de2e370acf25dedb005c79a672140676843bc5872d27481990d5c3da9484a",
+    "agents/openai.yaml": "b5e450aeabcfd960edfbc7468e55bca336a82fe20aa6b34eb94688074edade02",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/clipped-image.json": "eab2245b8eb1d645c0c647151a933752bf8312d9e05509b35612cc592e6e4828",
+    "examples/interface.json": "b68284c76f3b6040a49914878d73d55a95138c77d6bffd53dcfb8ae8cc973b33",
+    "examples/relay.json": "fd9d2764e70211055fffeeeece6e85c0a59bd17dc33b334abbf3154c60142741",
+    "references/optical-contract.md": "c63fc85cbeb9304a36331093418e8f9c0d5771cda4a613966b558ea0e7618bd8",
+    "references/ray-support.md": "394277f4d1b7dc0b1375883ed50dc2b83e4805c02942c821ac80e4035703aaf9",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/optics.py": "f7f10daa6047792bbd28c0654e61c9025a1ac6f72d696ce3950fdfde9ad58eed",
+    "scripts/ray_support.py": "5f61b07b86568a044112b57aa93ac961cfb6cd937b2c08d007b32a6df2a37fb4",
+    "tests/test_optics.py": "93304670c3b4ce088393fea0c26c1e1f0fbc8299974efa8a56f7770e81ff96ae",
+    "tests/test_ray_support.py": "8f78c20e2b625093ed8cd5750a2e08ca62f0203f5607e0662342de8b3908299d"
+  },
+  "selected_git_tree": "855483d96ac365b3aefa675c0011c9c97ade9dc1",
+  "package_sha256": "d7912722f23e6377969132b46892afa3d1f12e009a57460fdaa8ff5431e0441a",
+  "changed_paths_relative_to_mount": [
+    "SKILL.md"
+  ],
+  "added_paths_relative_to_mount": [
+    "references/ray-support.md",
+    "scripts/ray_support.py",
+    "tests/test_ray_support.py"
+  ],
+  "unchanged_mount_files": 9,
+  "removed_paths": [],
+  "functional_delta": "ENHANCE_EXACT_APERTURE_RAY_SUPPORT: preserve original strict ABCD and 4f implementation and all three original CLI outputs; optional exact closed-strip intersection constructs the surviving joint ray domain, degenerate sets and output-coordinate extrema with witnesses. Separate angle screen from physical aperture and phase-space area from flux. 13 original + 7 new tests and 160 independently enumerated synthetic chains pass.",
+  "local_evidence": {
+    "original_test_methods": 13,
+    "new_test_methods": 7,
+    "distinct_test_methods": 20,
+    "baseline_new_helper_availability": "ABSENT; not classified as defect",
+    "original_cli_examples": 3,
+    "original_cli_output_preservation": "BYTE_IDENTICAL_ALL",
+    "independent_oracle": {
+      "path": "tests/w06d2/check_optical_ray_support.py",
+      "git_blob": "7640e385e45e5e8607dc440384fb7fa85a875e82",
+      "sha256": "d58b13d11edfe14958a37e5d67154099d0982e3e9d8153edf509ef51ae936cd9",
+      "synthetic_chains": 160,
+      "method": "direct scalar propagation plus pairwise constraint-line intersections, compared against sequential polygon clipping",
+      "result": "ALL_MATCH",
+      "scope": "finite deterministic sample; exact rational vertices, projections, angle maxima and dimension"
+    }
+  },
+  "scientific_contrast": {
+    "matrix": [
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        "-1/2"
+      ]
+    ],
+    "input_box": [
+      "1/10",
+      "1/20"
+    ],
+    "wide_apertures": [
+      "1/5",
+      "3/10"
+    ],
+    "narrow_apertures": [
+      "1/20",
+      "1/10"
+    ],
+    "wide_height_range": [
+      "-1/5",
+      "1/5"
+    ],
+    "narrow_height_range": [
+      "-1/10",
+      "1/10"
+    ],
+    "narrow_geometric_area_fraction": "1/6",
+    "scope": "declared geometric support, not flux"
+  },
+  "validation": "Original 13 tests passed on baseline; all 20 tests passed on selected tree; three old CLI results byte-identical; independent checker passed 160 cases both authoring and repo layout. quick_validate/package_skill and complete ZIP map/CRC verified. Exact current reader reconstructed baseline and selected remote tree match local Git trees.",
+  "limits": [
+    "Complete local repository-wide check not executed; remote PR/main CI pending. Local owner and independent oracle checks executed.",
+    "Only centered ideal first-order meridional model with exact rational inputs and declared apertures. A passed angle screen does not bound paraxial approximation error.",
+    "Geometric phase-space area fraction is not optical throughput, intensity, PSF, flux, statistical significance or actual telescope response. No inferred correlated source distribution or hidden aperture.",
+    "No excluded/protected development, native installation or measured model benefit."
+  ],
+  "rollback": "Scoped PR revert preserving earlier admitted owners and source capsule."
+}
