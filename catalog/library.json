@@ -3270,6 +3270,30 @@
     },
     {
       "files": {
+        "SKILL.md": "0bef396aeb67c76667d94cc40c5dea567c1373b3c0749948e708a3f75c8c4cc3",
+        "agents/openai.yaml": "e09110da8c8f60482f6a8b30b30f3781b0c59ad1ee7edbd3f38e85531594f896",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/channel.json": "9e16883a886df75bdaa2da28c225eff478c3bb3cb7506863c51bfcd9d867cb84",
+        "examples/exact-recovery.json": "78bd00046d410915c992ba2a7d59906f4bd8639a61e2be15d93782e7235cb958",
+        "examples/helstrom.json": "74842b68e7a3a73ee9f321bd4a8b9ec66954aec2ea1428e9cf71da22ee358f92",
+        "examples/ppt.json": "e1b767d1583548453fa0247c0f59972b6ea539e2a2b75c5fde47640d044b4be3",
+        "examples/transpose_mix.json": "81fbfce48582c9c9ca7c541e2f3468c9e9f104351b0403a62585869f4aa2bc18",
+        "references/exact-recovery.md": "5f0203f7b8f1ac3ff95fead1b42c2049bfeeee3f73d907480b74f94b193148ed",
+        "references/quantum-contracts.md": "8212b8df0b566f963d1f631e1f84d08fb0efcd2725c66ef6fd49208651acbc21",
+        "scripts/exact_recovery.py": "ebcc4aaf7bf55e1238dc1e19132b4049c3a0dfe264673e2d51a2107f967b7d8b",
+        "scripts/quantum.py": "952129e687e6123ed2108d08965643c0106a69de105bdd1bdd90fd7fa8ff645d",
+        "tests/test_exact_recovery.py": "c7f23566d248ca7b62ddbaf543c436d049c6355407a9367275d9dcbe57ef7958",
+        "tests/test_quantum.py": "358e0eb6989cece55a68da3acf67c9c26d6e4814028ac7d07a184d60351b4e3c"
+      },
+      "last_change_note": "Preserve Choi/Kraus, PPT, transpose-mixture and Helstrom operations. Add exact Knill-Laflamme obstruction, orthogonal syndrome synthesis and trace-preserving logical recovery including the complement.",
+      "name": "quantum-information-channel-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/quantum-information-channel-design.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "e3df388b61276c4f7c56f9e2b8483fade5444c0855d6553397f5dba047492b79",
         "agents/openai.yaml": "7624005eefbe77b9ba293d30591950ab75cdf827bf5a6c731b1b6db77b9c2c26",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",

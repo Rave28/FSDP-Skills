@@ -355,3 +355,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/classical-information-and-coding-design/tests -v
           python3 -B skills/classical-information-and-coding-design/scripts/side_information.py skills/classical-information-and-coding-design/examples/side-information.json
+      - name: W06H.2 exact quantum recovery and preserved channel regressions
+        run: |
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/quantum-information-channel-design/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B skills/quantum-information-channel-design/scripts/exact_recovery.py skills/quantum-information-channel-design/examples/exact-recovery.json
