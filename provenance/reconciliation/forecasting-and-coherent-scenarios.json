@@ -1,0 +1,80 @@
+{
+  "base_main": "4ccd5560e842b3d95e804d95721f93a3a77aea14",
+  "base_tree": "1e3bf200e9e891f4e9e7b7759c62a84b843c6167",
+  "decision": "PRESERVE_AND_ENHANCE_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "b0064b378370fc9448a951627aff5d091e012438a24f984ba0a85e082cab9573",
+    "agents/openai.yaml": "07c98c435c8dfea6f38dfe3ea45d8ac38514cc8191ea61d93690c7f058bf5be8",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/ambiguous.json": "1578fe6f3b530166a082f2fb6082f1e38737a6f77834d5b9a84204d31b6d57b8",
+    "examples/contrast.json": "1c214d9608307aeeea4ff9acb42c820fcf98a023d601d648d456b64885a36527",
+    "examples/delayed-labels.json": "469573f9c1c89187c69005a314896459b56bd6b5b60d98c8ee59bb6c34738cf1",
+    "examples/inconsistent.json": "d0b2524464753f59ab23d1a7f81cbbabf5ac31c536827d52854cd18639b2fb72",
+    "references/delayed-feedback-mixture.md": "a8862438d7641e3b61e6b06e73bf27af7352aa07c12fbf08ae27f894ae4b7c89",
+    "references/forecasting-evidence.md": "db84a5e09239c3c9b48b8898c2b25c01ccef27fc6a8f8c179a92fe03dd475b14",
+    "references/grid-ambiguity.md": "7d77839feef21e5aa0585f1227f98ccd386836d12796337c1fd78ab96b8cf884",
+    "references/helper-contract.md": "78fc63f345bda3a7aac20a10ae9827e70059e97be91d92b79c708c6212a5d217",
+    "scripts/coherent_grid.py": "98319624d0838d1fb3189ee7a8fc69b1933e31a1449fb1bb42eaa812a8442ff0",
+    "scripts/delayed_mix.py": "aebbc6d2b73280a2ea9f1a89e798864503b21eeda6b6f0426253b46ccf7d0838",
+    "tests/test_coherent_grid.py": "cf493e7105dbbbd6a8da4a0c7dd25d135d5bcd233e82bd9e1a0c6d271ebf8572",
+    "tests/test_delayed_mix.py": "0820ffd9dce62f1d10e98afffaced195fe4a3745c2a96fe31fac16b9e6c83baf"
+  },
+  "functional_delta": "Preserve exact finite grid law ambiguity and witnesses; add delayed feedback finite-law expert mixture with as-of lane assignment and conditional fixed-expert regret certificate.",
+  "git_blobs": {
+    "SKILL.md": "bb50f8db20fa65d69910398946b687985d32959e",
+    "agents/openai.yaml": "96a38b96953ecef656d99843c03b23cf57183867",
+    "assets/icon.svg": "2468028d1ed0fc8009b1fc45e7bb027adaf0d079",
+    "examples/ambiguous.json": "d12692e95db7c151ef0c3cb41e5f67f1a418b39c",
+    "examples/contrast.json": "6be16573074bbf7f4389e9b5f714b792efce8c2e",
+    "examples/delayed-labels.json": "ddae613a6f213ace3234e7872388e73f8de9fefa",
+    "examples/inconsistent.json": "0c6efeeb53b13fde6c4f65c1dcfa619a5b1f64aa",
+    "references/delayed-feedback-mixture.md": "b4213183bf337cd29206c982cb985f385beb4d75",
+    "references/forecasting-evidence.md": "7d72e42236746d7e522e7026ca8ffd6150fb8ffa",
+    "references/grid-ambiguity.md": "4ec98a547f29a78bce069de6e1e5673eafbac14a",
+    "references/helper-contract.md": "48047a1b9f345cb92941398e8efc7307458574cf",
+    "scripts/coherent_grid.py": "c06ee7e6c3ce55887a82105449f6a27f9e4576c9",
+    "scripts/delayed_mix.py": "32a56fd799a86e499e472032a89feb6eb37049aa",
+    "tests/test_coherent_grid.py": "89121868d759e5f62795704aee5d570394571b44",
+    "tests/test_delayed_mix.py": "51e48cf8b269f82b855561ce602f644550159342"
+  },
+  "limits": "Declared finite models and synthetic/conditional tests only; no empirical forecast, actual cause, field feasibility, authority, native installation or measured cognitive benefit.",
+  "local_evidence": {
+    "added": [
+      "examples/delayed-labels.json",
+      "references/delayed-feedback-mixture.md",
+      "scripts/delayed_mix.py",
+      "tests/test_coherent_grid.py",
+      "tests/test_delayed_mix.py"
+    ],
+    "all": 11,
+    "baseline_test_methods": 0,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "77208acab4698a7e87f6216085f5c6607ff22690966a1644d0e26b9d4ae55e1f",
+    "independent_reference_cases": 0,
+    "new_test_methods": 11,
+    "preserved_cli_replays": 3,
+    "red_log_sha256": "1c398de1f37d85de246d9c4972ffe0aac8eae9af24b9aeed6d19a9f6ace72f68",
+    "test_log_sha256": "4905f9159184c4760753dcee1a641cfb4d116aa08b6af6e3058f150bf13ed080",
+    "unchanged": 9
+  },
+  "name": "forecasting-and-coherent-scenarios",
+  "owner_tree": "5b3b9e0a5060499308baa3bceaec84019a3b07ec",
+  "package_sha256": "8f8d415f74dc60054d0ffa491455e04d3aa8c5b0046733aa5ad603842c705f0b",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped owner admission and receipts by PR; original pinned source bytes remain offline.",
+  "source": {
+    "backup_tree": "4ec3a87cead1c7dad097d86d0bbfc32dfba6b5e8",
+    "historical_trees": [],
+    "incoming_capsule_id": "FSDP-RM1-W06K-RETURN-20261203-V1",
+    "incoming_capsule_sha256": "e4532db26b39a61dce2e655629db1a41b41ffffdb6cd07b65488881daed62bb0",
+    "mount_tree": "4ec3a87cead1c7dad097d86d0bbfc32dfba6b5e8",
+    "original_packages": [],
+    "seed_entry_pin": null,
+    "seed_status": "NO_SEED_PIN_IN_WORKFRONT",
+    "selection": "Recovered mount and current mount match; backup and indexed historical resources compared. Preserve all mounted bytes except additive SKILL entrypoint. No historical-only resource omitted.",
+    "source_binding_sha256": "0afb63e1427980a253abacfd7f8eda42779fe5e5e0f223591005d6ea1b294e86"
+  },
+  "version": "1.1-local"
+}

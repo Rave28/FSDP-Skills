@@ -1,0 +1,12 @@
+interface:
+  display_name: Robust Intervention Designer
+  short_description: Synthesize feasible policies under coupled uncertainty.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

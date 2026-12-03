@@ -1,0 +1,72 @@
+{
+  "worlds": {
+    "a": {
+      "initial": "s",
+      "layers": [
+        {
+          "s": {
+            "actions": {
+              "start": {
+                "next": "m",
+                "reward": 10
+              }
+            },
+            "observation": "same"
+          }
+        },
+        {
+          "m": {
+            "actions": {
+              "x": {
+                "next": "z",
+                "reward": -5
+              },
+              "y": {
+                "next": "z",
+                "reward": 2
+              }
+            },
+            "observation": "same"
+          }
+        }
+      ],
+      "terminal": {
+        "z": 0
+      }
+    },
+    "b": {
+      "initial": "s",
+      "layers": [
+        {
+          "s": {
+            "actions": {
+              "start": {
+                "next": "m",
+                "reward": 0
+              }
+            },
+            "observation": "same"
+          }
+        },
+        {
+          "m": {
+            "actions": {
+              "x": {
+                "next": "z",
+                "reward": 4
+              },
+              "y": {
+                "next": "z",
+                "reward": 0
+              }
+            },
+            "observation": "same"
+          }
+        }
+      ],
+      "terminal": {
+        "z": 0
+      }
+    }
+  }
+}

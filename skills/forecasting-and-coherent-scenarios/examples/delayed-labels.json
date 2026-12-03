@@ -1,0 +1,87 @@
+{
+  "cutoff": 8,
+  "eta": "1/2",
+  "evaluation_vintage": "first",
+  "origins": [
+    {
+      "forecasts": {
+        "A": [
+          1,
+          0
+        ],
+        "B": [
+          0,
+          1
+        ]
+      },
+      "label": {
+        "available_at": 4,
+        "outcome": "a",
+        "vintage": "first"
+      },
+      "origin": 0,
+      "target_at": 1
+    },
+    {
+      "forecasts": {
+        "A": [
+          1,
+          0
+        ],
+        "B": [
+          0,
+          1
+        ]
+      },
+      "label": {
+        "available_at": 2,
+        "outcome": "b",
+        "vintage": "first"
+      },
+      "origin": 1,
+      "target_at": 2
+    },
+    {
+      "forecasts": {
+        "A": [
+          1,
+          0
+        ],
+        "B": [
+          0,
+          1
+        ]
+      },
+      "label": {
+        "available_at": 5,
+        "outcome": "b",
+        "vintage": "first"
+      },
+      "origin": 2,
+      "target_at": 3
+    },
+    {
+      "forecasts": {
+        "A": [
+          1,
+          0
+        ],
+        "B": [
+          0,
+          1
+        ]
+      },
+      "label": {
+        "available_at": 6,
+        "outcome": "a",
+        "vintage": "first"
+      },
+      "origin": 4,
+      "target_at": 5
+    }
+  ],
+  "outcomes": [
+    "a",
+    "b"
+  ]
+}

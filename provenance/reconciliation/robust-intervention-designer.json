@@ -1,0 +1,151 @@
+{
+  "base_main": "4ccd5560e842b3d95e804d95721f93a3a77aea14",
+  "base_tree": "1e3bf200e9e891f4e9e7b7759c62a84b843c6167",
+  "decision": "PRESERVE_AND_ENHANCE_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "e50a06b7cce3a96f96032a6a92a729e3aacc838d4a70b1e980b28a3b5e8cc086",
+    "agents/openai.yaml": "f2e3744d0fe341b6b25532c48ead045f2d8c41ea2c9c08e7be6da6229a119902",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/accrued-offsets.json": "c361ff46e46b10dc96e187cb0afe6c78342e42e3f35ee63cd715a6660d766a74",
+    "examples/catalytic_allocation.json": "9b8cb11d153d723749f3a7bdab50111abf979d8588442f981c0d1281b47be86a",
+    "examples/recourse-infeasible.json": "945a3d34aa77dd2d03605cbe1f680081609dd27ed9d3a9cac602946dedc9695b",
+    "examples/recourse.json": "44a595aa458e87c1ec684f8438c61b23d91f7c5bfed729c1d0b3c93990a60809",
+    "examples/stock_buffer.json": "35cac7a7275ac6ba58ee4acb6a196651f4913e3bdee2e85f4db2853bd061dc3a",
+    "references/bounds-and-pairing.md": "5285c98dcfd9a0caf9a7c2fafdad4fa5dda97567ce6b5a46c04e2f91432b57f9",
+    "references/finite-recourse.md": "ccf244270013430e1d39e3a2bca48b109075f982968fe89cf50b0322d463884d",
+    "references/multistage-recourse.md": "90f14c49403dc02f9fbf7294742641ec22a564a6b5a38833b158515d4e3da861",
+    "references/policy-bounds.md": "024905d85efb78cf61110abf61de07a6bc6e9f2c26f320957ae5f41576a4e711",
+    "references/policy-construction.md": "12356e16cff0e9622599b0bd3d847fdcc2dce641835a9334b39ac7d9c3d3568b",
+    "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+    "references/stock-envelope-control.md": "6c7daf5fedfdf25d32bc44b687baacb3988799208103cc7ffc6f964eb693376e",
+    "scripts/finite_recourse.py": "0de57f14b37f58e6f2760c4b549c1907d7e8eb80a72ceaf226ebcd862011eaf3",
+    "scripts/multistage_recourse.py": "339ec79d3cad091ea3230795f896c421e22ca0d944152d1539078713597f494b",
+    "scripts/stock_envelope.py": "074747a7b88fa69d48a8feb794422bd6c91adc2f4127d7a62ce6159a082b0ddb",
+    "scripts/w15_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "tests/test_finite_recourse.py": "8661e05171b03e4fa63e229455608a23249f018079087c386af1b0ae33b5ad5d",
+    "tests/test_multistage_recourse.py": "6205f08b0149a4f6227cfdcdc9c28a6d3b9b7a53a1d86a4142295d60690dbaa5",
+    "tests/test_stock_envelope.py": "12de2bab4abf2f0864cb03ff592243208692d05a821023ace00d4c4338d8b241"
+  },
+  "functional_delta": "Preserve exact finite two-stage recourse and scalar envelope operations; add exact finite multistage nonanticipative maximin with action-dependent observations and accumulated world payoff offsets.",
+  "git_blobs": {
+    "SKILL.md": "00d20851aae918949b701bbf9e74d61747337891",
+    "agents/openai.yaml": "c2772420727c1940a20848760b6d6fd45d474f31",
+    "assets/icon.svg": "2468028d1ed0fc8009b1fc45e7bb027adaf0d079",
+    "examples/accrued-offsets.json": "7a9ace17d078462e7c3230c817a5153633078361",
+    "examples/catalytic_allocation.json": "a058cca2d16d746d12931e9394a0ae5f0b09b1d0",
+    "examples/recourse-infeasible.json": "4f3394d767d38cefc5c68b9b1a8f1186f7e394e8",
+    "examples/recourse.json": "98feff6c97790c44d4cec3ec380bdf2cb8f5bbe0",
+    "examples/stock_buffer.json": "32ce1f2f631d3660a58f313e2563e3a4dda91e1d",
+    "references/bounds-and-pairing.md": "620fd72faa24947b18c524aefb0513fe5b0d1528",
+    "references/finite-recourse.md": "c5b54de4cd7c30df0f638a1c453ab9a93c942a8e",
+    "references/multistage-recourse.md": "5eff1256d124fa91fe44561af523cd3d4ad3e223",
+    "references/policy-bounds.md": "5f59cde45fdc3006aaad881276173f1b071ae1fe",
+    "references/policy-construction.md": "dc2ee13098b85330c9ef2f809951586100ef29ca",
+    "references/semantic-interoperability.md": "c9b3364414e892416d9a728a32fa910d08f4d87f",
+    "references/stock-envelope-control.md": "07280b10acec0c272146d4042baed6266339055a",
+    "scripts/finite_recourse.py": "bfbf53db2a7b7dd60a48d113a8f64b5ab103c7e6",
+    "scripts/multistage_recourse.py": "540ba8888815cfedd1eefcdda9a6f983e17162ba",
+    "scripts/stock_envelope.py": "e003102a1e5e0e40643741fe02a835f1d492429d",
+    "scripts/w15_io.py": "91f4e5b325bb69b689179050799452555789634f",
+    "tests/test_finite_recourse.py": "f2a5df64de66af31052b890a89ec6b7ac926a12a",
+    "tests/test_multistage_recourse.py": "5a397e40a706a218e4868dba966c786c0b6c6f52",
+    "tests/test_stock_envelope.py": "55762394d743558ba1f705420f2ecfa3f174c05f"
+  },
+  "limits": "Declared finite models and synthetic/conditional tests only; no empirical forecast, actual cause, field feasibility, authority, native installation or measured cognitive benefit.",
+  "local_evidence": {
+    "added": [
+      "examples/accrued-offsets.json",
+      "references/multistage-recourse.md",
+      "scripts/multistage_recourse.py",
+      "tests/test_multistage_recourse.py"
+    ],
+    "all": 27,
+    "baseline_test_methods": 20,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "879107c56d83df0712519bfc48f8e2903b904492553dcf99d576ba393cbda6cb",
+    "independent_reference_cases": 60,
+    "new_test_methods": 7,
+    "preserved_cli_replays": 4,
+    "red_log_sha256": "ae2e69e098aed886b296d09475da541839e6f7cb235d7b638f35c60a87c7d8a7",
+    "test_log_sha256": "141fae0e8f5b52623a429f0ca4df1b639ea8521f9b94260962d4d13c5769bf60",
+    "unchanged": 17
+  },
+  "name": "robust-intervention-designer",
+  "owner_tree": "c7c5d9cf8fffccab1d502b24237e228f92f786a0",
+  "package_sha256": "47a4ae533924fdd9ea261b2b99c53b1361d89498fc16d968a186838e5426854f",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped owner admission and receipts by PR; original pinned source bytes remain offline.",
+  "source": {
+    "backup_tree": "9824f360cb91e228e9001c5e1a2733823eadece4",
+    "historical_trees": [
+      {
+        "changed_from_mount": [
+          "SKILL.md",
+          "assets/icon.svg"
+        ],
+        "git_tree": "c4b4a755c4261c17d191726e9749dbbe6131a482",
+        "indexed_tree_sha256": "43f74cf8625208cbac9aa550ec76017de55687ecf2524940cfd47af31df8571d",
+        "missing_from_mount": []
+      },
+      {
+        "changed_from_mount": [],
+        "git_tree": "9824f360cb91e228e9001c5e1a2733823eadece4",
+        "indexed_tree_sha256": "94b392cf6734e9b5003b9149f5df5adea6cf3e3851443f64ab130b3d167df667",
+        "missing_from_mount": []
+      },
+      {
+        "changed_from_mount": [
+          "SKILL.md",
+          "assets/icon.svg"
+        ],
+        "git_tree": "24529a994dc916bb87b438cca35a705ba5b983d3",
+        "indexed_tree_sha256": "b818ae43432283d0c4a8de00c76ffe3e3eda78b6479e4e7e93104bfb5bc94141",
+        "missing_from_mount": []
+      },
+      {
+        "changed_from_mount": [
+          "SKILL.md",
+          "agents/openai.yaml"
+        ],
+        "git_tree": "4f466a57143e25aa3156bdabefae6a7c8a6cca3d",
+        "indexed_tree_sha256": "e260bb6371830eff4b875cac562e2c55335df2b2cbccbb583d0071c40e4f27a9",
+        "missing_from_mount": []
+      },
+      {
+        "changed_from_mount": [
+          "assets/icon.svg"
+        ],
+        "git_tree": "5da6e12e35ea85a84beda093bdf3fbaed9d462c2",
+        "indexed_tree_sha256": "e7de87a474c75a0f5f38846e43bd4a5de0fae9b1f3ed821991b2a06603517880",
+        "missing_from_mount": []
+      },
+      {
+        "changed_from_mount": [
+          "SKILL.md",
+          "agents/openai.yaml"
+        ],
+        "git_tree": "6c05085d570baaddeed87c16b54560e9341e7368",
+        "indexed_tree_sha256": "f72ce550415e141dfb2a1b83b23ac5a8b75077eaa82f2c4c912b3fb97a433a5d",
+        "missing_from_mount": []
+      }
+    ],
+    "incoming_capsule_id": "FSDP-RM1-W06K-RETURN-20261203-V1",
+    "incoming_capsule_sha256": "e4532db26b39a61dce2e655629db1a41b41ffffdb6cd07b65488881daed62bb0",
+    "mount_tree": "9824f360cb91e228e9001c5e1a2733823eadece4",
+    "original_packages": [
+      "1aaa1cfce0085b1dc6f6cb52ae3426164f59cb8247c06e2df0726545cf576938",
+      "53014eda6c4395f2bc4f1d0752d5289a027e5627ace2aea11a2ddcb715f7244d",
+      "cf33429d8dc562aa203999f4d5da4730daeddc7fe0179166cea1e2c4bc8029ce",
+      "b87e0dc06e61c1c5180ca6b6734dca9b554eeb69976cd63a6e34451b98ed17d8",
+      "e3e09cf5d7e3c43288ac344fb81bad40d2c079a02e3073193f0817c74b2589f9",
+      "6f363cb13c250d5126ff1df72594553af67694d6685a7ab530a0476391dace23"
+    ],
+    "seed_entry_pin": "ecb6354e209cdcd079a67e2a589a105750f60c8aa3268d94862cdf0ae01731f0",
+    "seed_status": "MATCHING_ENTRY_BYTES",
+    "selection": "Recovered mount and current mount match; backup and indexed historical resources compared. Preserve all mounted bytes except additive SKILL entrypoint. No historical-only resource omitted.",
+    "source_binding_sha256": "13ea1e02bf0ba911fcad8562e3717d883b9b0630f450c222d3a33ffa7eee1300"
+  },
+  "version": "1.3-local"
+}

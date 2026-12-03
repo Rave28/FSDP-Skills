@@ -1,0 +1,13 @@
+interface:
+  display_name: Forecasting & Coherent Scenarios
+  short_description: Build vintage-aware forecasts, coherent joint scenarios and decision-risk
+    bounds.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

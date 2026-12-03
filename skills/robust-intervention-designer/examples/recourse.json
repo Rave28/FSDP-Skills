@@ -1,0 +1,54 @@
+{
+  "worlds": [
+    "dry",
+    "wet"
+  ],
+  "designs": {
+    "cheap": {
+      "dry": {
+        "observation": "same",
+        "payoffs": {
+          "A": 8,
+          "B": 0
+        }
+      },
+      "wet": {
+        "observation": "same",
+        "payoffs": {
+          "A": 0,
+          "B": 8
+        }
+      }
+    },
+    "instrumented": {
+      "dry": {
+        "observation": "dry",
+        "payoffs": {
+          "A": 6,
+          "B": -2
+        }
+      },
+      "wet": {
+        "observation": "wet",
+        "payoffs": {
+          "A": -2,
+          "B": 6
+        }
+      }
+    },
+    "fixed-safe": {
+      "dry": {
+        "observation": "same",
+        "payoffs": {
+          "safe": 3
+        }
+      },
+      "wet": {
+        "observation": "same",
+        "payoffs": {
+          "safe": 3
+        }
+      }
+    }
+  }
+}

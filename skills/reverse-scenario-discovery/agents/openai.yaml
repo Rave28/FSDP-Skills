@@ -1,0 +1,12 @@
+interface:
+  display_name: Reverse Scenario Discovery
+  short_description: Construct forward-feasible histories from a target event.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
