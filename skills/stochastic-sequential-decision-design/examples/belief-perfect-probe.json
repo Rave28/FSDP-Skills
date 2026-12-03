@@ -1,0 +1,158 @@
+{
+  "states": [
+    "A",
+    "B",
+    "F",
+    "D"
+  ],
+  "belief": [
+    "1/2",
+    "1/2",
+    0,
+    0
+  ],
+  "horizon": 2,
+  "failure": [
+    "F"
+  ],
+  "actions": {
+    "probe": [
+      [
+        {
+          "next": "A",
+          "observation": "A",
+          "p": 1,
+          "reward": -1
+        }
+      ],
+      [
+        {
+          "next": "B",
+          "observation": "B",
+          "p": 1,
+          "reward": -1
+        }
+      ],
+      [
+        {
+          "next": "F",
+          "observation": "none",
+          "p": 1,
+          "reward": 0
+        }
+      ],
+      [
+        {
+          "next": "D",
+          "observation": "none",
+          "p": 1,
+          "reward": 0
+        }
+      ]
+    ],
+    "guessA": [
+      [
+        {
+          "next": "D",
+          "observation": "none",
+          "p": 1,
+          "reward": 8
+        }
+      ],
+      [
+        {
+          "next": "F",
+          "observation": "none",
+          "p": 1,
+          "reward": 0
+        }
+      ],
+      [
+        {
+          "next": "F",
+          "observation": "none",
+          "p": 1,
+          "reward": 0
+        }
+      ],
+      [
+        {
+          "next": "D",
+          "observation": "none",
+          "p": 1,
+          "reward": 0
+        }
+      ]
+    ],
+    "guessB": [
+      [
+        {
+          "next": "F",
+          "observation": "none",
+          "p": 1,
+          "reward": 0
+        }
+      ],
+      [
+        {
+          "next": "D",
+          "observation": "none",
+          "p": 1,
+          "reward": 8
+        }
+      ],
+      [
+        {
+          "next": "F",
+          "observation": "none",
+          "p": 1,
+          "reward": 0
+        }
+      ],
+      [
+        {
+          "next": "D",
+          "observation": "none",
+          "p": 1,
+          "reward": 0
+        }
+      ]
+    ],
+    "safe": [
+      [
+        {
+          "next": "D",
+          "observation": "none",
+          "p": 1,
+          "reward": 2
+        }
+      ],
+      [
+        {
+          "next": "D",
+          "observation": "none",
+          "p": 1,
+          "reward": 2
+        }
+      ],
+      [
+        {
+          "next": "F",
+          "observation": "none",
+          "p": 1,
+          "reward": 0
+        }
+      ],
+      [
+        {
+          "next": "D",
+          "observation": "none",
+          "p": 1,
+          "reward": 0
+        }
+      ]
+    ]
+  },
+  "risk_limit": 0,
+  "allow_initial_mixture": true
+}

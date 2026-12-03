@@ -1,0 +1,97 @@
+{
+  "mode": "maintenance",
+  "capacity": [
+    1,
+    1
+  ],
+  "assets": [
+    {
+      "id": "A",
+      "repair_cost": "1/2",
+      "repair_resources": [
+        1,
+        1
+      ],
+      "failure_loss": 0
+    },
+    {
+      "id": "B",
+      "repair_cost": "1/2",
+      "repair_resources": [
+        1,
+        1
+      ],
+      "failure_loss": 0
+    }
+  ],
+  "worlds": [
+    {
+      "id": "a",
+      "probability": "1/2",
+      "unrepaired_failures": [
+        "A"
+      ]
+    },
+    {
+      "id": "b",
+      "probability": "1/4",
+      "unrepaired_failures": [
+        "B"
+      ]
+    },
+    {
+      "id": "both",
+      "probability": "1/4",
+      "unrepaired_failures": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "residual_loss": {
+    "": "0",
+    "A": "2",
+    "B": "4",
+    "A,B": "4"
+  },
+  "inspections": [
+    {
+      "id": "shared_crew",
+      "cost": 0,
+      "resources": [
+        1,
+        0
+      ],
+      "reports": {
+        "a": {
+          "a": 1
+        },
+        "b": {
+          "b": 1
+        },
+        "both": {
+          "both": 1
+        }
+      }
+    },
+    {
+      "id": "independent_sensor",
+      "cost": 0,
+      "resources": [
+        0,
+        0
+      ],
+      "reports": {
+        "a": {
+          "a": 1
+        },
+        "b": {
+          "b": 1
+        },
+        "both": {
+          "both": 1
+        }
+      }
+    }
+  ]
+}

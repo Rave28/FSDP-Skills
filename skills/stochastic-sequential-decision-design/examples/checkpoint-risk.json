@@ -1,0 +1,68 @@
+{
+  "states": [
+    "start",
+    "good",
+    "failed"
+  ],
+  "belief": [
+    1,
+    0,
+    0
+  ],
+  "horizon": 2,
+  "failure": [
+    "failed"
+  ],
+  "actions": {
+    "safe": [
+      [
+        {
+          "next": "good",
+          "observation": "ok",
+          "p": 1,
+          "reward": 2
+        }
+      ],
+      [
+        {
+          "next": "good",
+          "observation": "ok",
+          "p": 1,
+          "reward": 0
+        }
+      ],
+      [
+        {
+          "next": "failed",
+          "observation": "bad",
+          "p": 1,
+          "reward": 0
+        }
+      ]
+    ],
+    "risky": [
+      [
+        {
+          "next": "good",
+          "observation": "ok",
+          "p": "3/4",
+          "reward": 8
+        },
+        {
+          "next": "failed",
+          "observation": "bad",
+          "p": "1/4",
+          "reward": 0
+        }
+      ],
+      null,
+      null
+    ]
+  },
+  "risk_limit": "1/4",
+  "conditional_caps": [
+    null,
+    "1/2",
+    null
+  ]
+}

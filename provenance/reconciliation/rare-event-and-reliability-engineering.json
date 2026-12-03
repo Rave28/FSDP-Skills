@@ -1,0 +1,124 @@
+{
+  "base_main": "06f9c377b97d4c089ec41be96c1a3052dff6d4a6",
+  "base_tree": "fac0affb31c1b9096894330f945f164273ad8291",
+  "decision": "PRESERVE_AND_ENHANCE_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "f80aa4a39c0fae0d8815f50430fc0777491f0caaabdac22227aa2c51d2e3d1b9",
+    "agents/openai.yaml": "7d35f696d72df6ebfc91aa9990c32be2d73bfe302881c432a664346f282f510f",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/hitting-deadline.json": "6f6f0901659f8d7c4789693394b05e298eedd517c2c828dcd9a2cc3201646452",
+    "examples/inspection-crew.json": "f5863ef6c74c5a6dc183a21cdb0e9bf1b98332baf1828627dd0e33d801d3dbf2",
+    "examples/markov-edge-tilt.json": "32887b737f38375424ff1b79e40aa1d67152af5687316edde7a99d4e77d4734b",
+    "examples/markov-tilt.json": "7c01c6b8ad167a8199c63cef46e43613120ccef735a7c8785fc6f96d27232557",
+    "examples/matched-panel.json": "1cce603ef279c028ff840e0969546384fa7a6b253b3fb592d0690544588c1b28",
+    "examples/production-coupled.json": "31d82009cc624512c86919fbfddd6499f8256cd0b47e948fdd38e11142ee486d",
+    "examples/two-moment.json": "acb05c0f2948f6f612405cf24dc46ccc051c6503cccf16db2a5cab3f692d9942",
+    "references/hitting-importance.md": "e3c08bac11632dc470f7bc9a63c85721b2e7b33ebe774877d60ca5b47c9b66ea",
+    "references/maintenance-contract.md": "7316c3df008dcf34b29d019efefe86a2a5868624312fcd6516199d9e8801c6d0",
+    "references/markov-additive-measure-change.md": "cfbecb6b72304bca7c8ae0e28d3e97fb7f0ef48bd19dc6535fc30285d1476f25",
+    "references/panel-evidence.md": "c50de6e9fec2323c81c820c71a83ac67da16d374ad393510c1451e76584c1e65",
+    "references/simulation-contract.md": "c98eef8fc7f5c0ca27bb7113add950cb5d336991ad7411a53b8b43d5afeda92b",
+    "references/sources.md": "142491a6da32cac8e45223221abc11ff2b52e439d93265372fd5c72b8a160ad2",
+    "scripts/hitting_importance.py": "a8aafcda3f663fff74e9b76458194285dd6a3c4d530db3538fa8b2aa90d954da",
+    "scripts/maintenance.py": "97c21ef59957e8d77b4a7603439ad9da8140c3d8bb4b181f91b1662739de78b6",
+    "scripts/markov_tilt.py": "c0c210970cd8e3d362d16e004796d733e3011bd72c6d7af545394bf1c9716b60",
+    "scripts/panel_bounds.py": "19761a3f09f88f5746cc5cad5ed05af256f2996bd30a91f3997c137fff392899",
+    "tests/test_hitting_importance.py": "77eb1c1175b344a0479e58d45817b579d4f6c0843893547a957fbd887fef455e",
+    "tests/test_maintenance.py": "e0f2fb945d4761ca945bd106aa026c11ade7ffb3fc2791af668bb1a8fa8c595b",
+    "tests/test_markov_tilt.py": "33f98f270aa68af9c7c91cb3eb39d200e9d35ea03279b8d161e9f47e26278c0b"
+  },
+  "functional_delta": "Preserve dependent failure bounds, maintenance and Markov-additive eigenpair transform; add exact deadline hitting committor, conditional proposal, event-support counterexample and stopped-path second-moment certificate.",
+  "git_blobs": {
+    "SKILL.md": "edca6dd94dac2ce421fa891aaf6cd6c010a27ec6",
+    "agents/openai.yaml": "171e7b3a4d6e4b8855f6ac13d0afd79a241d217c",
+    "assets/icon.svg": "2468028d1ed0fc8009b1fc45e7bb027adaf0d079",
+    "examples/hitting-deadline.json": "2d9b3877afc1e90ec893586fef783511fd4b1d1c",
+    "examples/inspection-crew.json": "8a74f4df58904293bd66bf418b1a896c0e57d7b0",
+    "examples/markov-edge-tilt.json": "97ee776e51a24346a0811c8e02b600d56bc7c76a",
+    "examples/markov-tilt.json": "881c4a7302bee5910061f1603c35bf85d0337979",
+    "examples/matched-panel.json": "9ab94d3a9845abfa05e0b1e4d926d8e37216c1fd",
+    "examples/production-coupled.json": "fe250b52571381f9dbb48ede56a96e7d5a25429e",
+    "examples/two-moment.json": "24d1647be13f88e866d5aa2b7af9ea8c5a21d942",
+    "references/hitting-importance.md": "a3f2371d07145ff8991333d17326a7df8d350142",
+    "references/maintenance-contract.md": "d8f1fd3efeffe3fb9d928563f28d3c16619c1f14",
+    "references/markov-additive-measure-change.md": "76040558f3035982993ecb479a955542178a588d",
+    "references/panel-evidence.md": "c6fad5a8ec6dfa158f567c5080b89e1a316c05c0",
+    "references/simulation-contract.md": "a5dc0c62d02cef316feb590acb359d85d9df96be",
+    "references/sources.md": "9a424a761a4324b54daf04c068b52bab3d286912",
+    "scripts/hitting_importance.py": "4d5f01b49b016efa1ace3a3101ff943bcfaf17b0",
+    "scripts/maintenance.py": "d3b2b88c69e74fdbb540ec2a351b2b7215314f3a",
+    "scripts/markov_tilt.py": "0aa75d6b4c5f597e26d9bdca8e1a5c2d2e0515d3",
+    "scripts/panel_bounds.py": "5e1fcee43a49e91a2444dcff8381020162ef98e2",
+    "tests/test_hitting_importance.py": "a2494af763b72ec1b023cdb3d781a4eaf8f1e768",
+    "tests/test_maintenance.py": "e671dafbada25475cbf5a8987a99b76b155dff1f",
+    "tests/test_markov_tilt.py": "38a562fb7c6bfb1ed845e2dadec38ac1b4edec7f"
+  },
+  "limits": "Declared finite model and synthetic reference tests only; no actual safety, reliability, physical heat/work, native installation, external action authority or measured cognitive benefit. Conditional checkpoint solver uses a parallel restricted recurrence to preserve original unconditional/mixture executable bytes; future maintenance should compare both on null caps. Path enumeration limited, not a scalable general inference engine.",
+  "local_evidence": {
+    "added": [
+      "examples/hitting-deadline.json",
+      "references/hitting-importance.md",
+      "scripts/hitting_importance.py",
+      "tests/test_hitting_importance.py"
+    ],
+    "all": 27,
+    "baseline_test_methods": 18,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "c0c6c840635dae2f4c64926d134942f019f43c0ecef01d0d35c860e7a885b837",
+    "independent_reference_cases": 50,
+    "new_test_methods": 9,
+    "preserved_cli_replays": 6,
+    "red_log_sha256": "c849c60930d4e64018fe1fb3f7d53b8803b873f8b44a41a56a27241e96eae7c6",
+    "test_log_sha256": "f6bdaf2da75fdaa8a38fc517fe1a5ee7e81659b56768c8709a1aa25127e59c92",
+    "unchanged": 18
+  },
+  "name": "rare-event-and-reliability-engineering",
+  "owner_tree": "8f6911b76e794afb4739672c6a6271d9aead545c",
+  "package_sha256": "68ab0395e4d869ee7cee89baceb59705a2a1e7706dd5ce3921e8fe5bd21e4392",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped owner admission and receipt commits by PR; original pinned source bytes remain offline.",
+  "source": {
+    "backup_tree": "3a3a71367f8c9697ddb763de45ac6859e0c3e419",
+    "historical_trees": [
+      {
+        "changed_from_mount": [],
+        "git_tree": "e85a630b144c5f69be7d7e66c78dfbb21baf7ce2",
+        "indexed_tree_sha256": "4a0d58335a30cede95c4c38aef41878b9bbea31555ec84b29e05dec631c5d937",
+        "missing_from_mount": []
+      },
+      {
+        "changed_from_mount": [
+          "SKILL.md"
+        ],
+        "git_tree": "25b9fdf2fc87ed55f126241f5c1ac0f97cefcdf1",
+        "indexed_tree_sha256": "8dfdfa804812345f5d88a61a3b16fb9e447d93e0c7698973783a84ec510242d0",
+        "missing_from_mount": []
+      },
+      {
+        "changed_from_mount": [
+          "SKILL.md"
+        ],
+        "git_tree": "3a3a71367f8c9697ddb763de45ac6859e0c3e419",
+        "indexed_tree_sha256": "b4125d07d76f1563e31f7fd3f64df694e99487f09d8276f412ab91908a1f76e4",
+        "missing_from_mount": []
+      }
+    ],
+    "incoming_capsule_id": "FSDP-RM1-W06L1-RETURN-20261203-V1",
+    "incoming_capsule_sha256": "5fba5db41bad5c9ab0c257fcaeb30103a5a37725cdb358bb81760ee25b7a427e",
+    "mount_tree": "e85a630b144c5f69be7d7e66c78dfbb21baf7ce2",
+    "original_packages": [
+      "e8247f372592c7fbefd06c7569eafbaf2d423b946f8d165a6d00535d9848686b",
+      "2048eabb3f0503a588d8b0c7f37fa64798523df590b942122d6bcd0f84badf2d",
+      "26cc8b95ed5b47cb8d8f8b15495b27e85c204aa607368e963523d3e03758d8cf",
+      "4eeaad03d6d6a64001a3edf5f319f12a8f80c72cb830b10bf573723f61a3c1c2",
+      "7de574c63486c5b13138fb465dffd7a2cb7c7fd8f0b66bc65c43bc0b86a968ca"
+    ],
+    "seed_entry_pin": "13b7578bd16c94527dea059f32c1a2ca97301431f3daee7ecf1d51d3184ac1f2",
+    "seed_status": "MATCHING_ENTRY_BYTES",
+    "selection": "Recovered mount equals current mounted bytes. Backup and all indexed historical file closures compared. Historical-only resources: none; historical code, tests, references and examples covered byte-exact by the mount; earlier entrypoint/UI revisions retained offline. Only additive SKILL.md change and four new resources.",
+    "source_binding_sha256": "d5a1a4a4b1e906d0f75c11dca4ebeba776b27a843fa44a816e5fd04031eca116"
+  },
+  "version": "1.5-local"
+}

@@ -1,0 +1,88 @@
+{
+  "base_main": "06f9c377b97d4c089ec41be96c1a3052dff6d4a6",
+  "base_tree": "fac0affb31c1b9096894330f945f164273ad8291",
+  "decision": "PRESERVE_AND_ENHANCE_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "34393754797b256c1ec856a44d488d660e3401cd31d98a7c6576d6cfc9c1d0bb",
+    "agents/openai.yaml": "465abd80283015bc45ac881c9fc00e64d6847f0d785355a51a6cdc75d7835330",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/continuous.json": "ab44b6f10b56c59b2cb3823aac05933303a9c54e81df78d7522b782074df8cbc",
+    "examples/hidden-cycle-word.json": "4c789c450e28e97fe330ecb944af36c0f309df0be0221afd8f0238090a107e83",
+    "examples/reversed-protocol.json": "0ecd6ae771b39ceb412f93c841a5950d09ed4feede176aa587347ebc9385e256",
+    "examples/stationary-cycle.json": "58a677fd5249e07def8d9162aec026a8967751de973f7788d2b62467adbc4cf8",
+    "references/observed-path-irreversibility.md": "55ff24ae90a84bc31e11ac4f4616ae91bf1f29a9012a0ffde933af4281824e49",
+    "references/stochastic-contract.md": "1cbc6aa816fdcf426ae7b462968f1462dd3721edf981a631324346c9401b8af3",
+    "scripts/common.py": "bdd5f214a8aaaac8a8a5caf15f8d259771eefcc24b0f4595918293adbacbf536",
+    "scripts/observed_path.py": "0c104f4f2f405a93a9c92b773dcb68b4583c4b6a99e1eec239f45e635d9e07e6",
+    "scripts/stochastic.py": "d010f712c781902300e8c8e51ac594f71cf39715e10b3a0a31f5dec2baa0a235",
+    "tests/test_observed_path.py": "92523dfa52e3187abbaa584f960a4cdae6818e8c99cc86098064d4c3a4d2667c",
+    "tests/test_stochastic.py": "3c412926ed929fd37da2f5b03cf25d1e6c4334f3138fc2064db78450eb62cf8e"
+  },
+  "functional_delta": "Preserve stationary currents, cycles, coarse edge and protocol comparisons; add exact observed word KL, earliest distinguishing prefix, and hidden conditional path divergence under explicit reversal.",
+  "git_blobs": {
+    "SKILL.md": "1969ebae2722784e197f45700c6c11e734eca36f",
+    "agents/openai.yaml": "bbffe712f1d50f77da7fc42577485586e647202d",
+    "assets/icon.svg": "2468028d1ed0fc8009b1fc45e7bb027adaf0d079",
+    "examples/continuous.json": "2e950c425a57e21e8ec4724b0b449e12b0e6b51c",
+    "examples/hidden-cycle-word.json": "24131b65033f02f6798248c333e4cdacd21529ea",
+    "examples/reversed-protocol.json": "d159784eccc94d5aff28c1562b9eba88e41aaa83",
+    "examples/stationary-cycle.json": "401b2ec4f85b33e1ad4cb07e8d479be52fb17465",
+    "references/observed-path-irreversibility.md": "3fbe952bbc0861bc1c0f630e5359378693d3decf",
+    "references/stochastic-contract.md": "11608356ceb6f8aa0ce225cf52e1aff3936fb68e",
+    "scripts/common.py": "177c131ed971defddc456a94e334cef03296b947",
+    "scripts/observed_path.py": "8d2f9dcf2d1c8cd2c5cad106609012dce570558d",
+    "scripts/stochastic.py": "2909fc0c2df3e8517fc6063a9f29b2017a066b9f",
+    "tests/test_observed_path.py": "781b59003015fa9b2c553f6cd41e1cb9e9b7beb3",
+    "tests/test_stochastic.py": "141caeb15ac7a1b76df5b629d6b2b98059d147e0"
+  },
+  "limits": "Declared finite model and synthetic reference tests only; no actual safety, reliability, physical heat/work, native installation, external action authority or measured cognitive benefit. Conditional checkpoint solver uses a parallel restricted recurrence to preserve original unconditional/mixture executable bytes; future maintenance should compare both on null caps. Path enumeration limited, not a scalable general inference engine.",
+  "local_evidence": {
+    "added": [
+      "examples/hidden-cycle-word.json",
+      "references/observed-path-irreversibility.md",
+      "scripts/observed_path.py",
+      "tests/test_observed_path.py"
+    ],
+    "all": 22,
+    "baseline_test_methods": 15,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "562189ec57468c9efbc26158cb2e204ad4b65a05ac9db1d4acbd1418a4851618",
+    "independent_reference_cases": 40,
+    "new_test_methods": 7,
+    "preserved_cli_replays": 3,
+    "red_log_sha256": "e6e92c5e8f621fbffa18b85ee892d8c10eb5bf22898ff6294e1aea30aea4bf52",
+    "test_log_sha256": "61a8d5b18cc66d076c4c6144225d06f4c6dbbae3a453c9b17a43fa3c1e7de052",
+    "unchanged": 9
+  },
+  "name": "stochastic-thermodynamic-reasoning",
+  "owner_tree": "63abc2587845aab30851b6bd62cb84310a9d45a5",
+  "package_sha256": "075a446b79a18a08aa6a5782b1d6018de33be3ba32adbb25389fb7b8100336ca",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped owner admission and receipt commits by PR; original pinned source bytes remain offline.",
+  "source": {
+    "backup_tree": "c4fb59b9c2e70ff035ff6392c407e5a438ea1b11",
+    "historical_trees": [
+      {
+        "changed_from_mount": [
+          "agents/openai.yaml"
+        ],
+        "git_tree": "967aa26b25cfefd3492cded52361e20027d742f2",
+        "indexed_tree_sha256": "90538a148329d51e7e0871fbd371938ca3172bd5d98f5ed916e39a7d597248ad",
+        "missing_from_mount": []
+      }
+    ],
+    "incoming_capsule_id": "FSDP-RM1-W06L1-RETURN-20261203-V1",
+    "incoming_capsule_sha256": "5fba5db41bad5c9ab0c257fcaeb30103a5a37725cdb358bb81760ee25b7a427e",
+    "mount_tree": "c4fb59b9c2e70ff035ff6392c407e5a438ea1b11",
+    "original_packages": [
+      "ab9949251a4eb0bb1dd9a50cabf7718223c50717f05c33f1881ee0b19df8c0d1"
+    ],
+    "seed_entry_pin": "5fd2193d7bb3a2f2eff72879d022d54605fd4c2c87b58b3ca9f2624efcdcfeb0",
+    "seed_status": "MATCHING_ENTRY_BYTES",
+    "selection": "Recovered mount equals current mounted bytes. Backup and all indexed historical file closures compared. Historical-only resources: none; historical code, tests, references and examples covered byte-exact by the mount; earlier entrypoint/UI revisions retained offline. Only additive SKILL.md change and four new resources.",
+    "source_binding_sha256": "c703ae1cea70984166fa239c0d0acb75484d16b22d1d2975ae057322295387a6"
+  },
+  "version": "1.1-local"
+}
