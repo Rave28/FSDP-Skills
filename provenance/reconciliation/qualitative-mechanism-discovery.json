@@ -1,0 +1,134 @@
+{
+  "base_main": "4c16c3949d7373fba1ef87d65efab340d0feb118",
+  "base_tree": "caabdc117e9a54a5ab6b4082f23700500ea64cc2",
+  "decision": "PRESERVE_AND_ENHANCE_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "bd6a941b37a8effb0996a6f3f0d4ef00acd8e818ec9245c66227254a1de9ef29",
+    "agents/openai.yaml": "3a24e8c6e82388a4038fe13d426480be5700baa560b05e429e188a8ff5bb9842",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/paired-support.json": "a39e131a8bda538012307cb41620a0fa2f2e4346bb33125afd296dc48c794563",
+    "examples/pattern.json": "b878190061138a60cec4793f3745a425bfc9fea6705f42469189dbd9cacaf019",
+    "examples/shared-code.json": "08a2a5cd741a92caa8d5e4d1c367c9310fd485c804e4b3e4472652329f808c9e",
+    "examples/uncertain-reports.json": "313ebac74d3c865c1ac518179cc0a3447d9d2bef4b0decc6be7e69fc98045656",
+    "references/episode-contrasts.md": "aef9af4f2d35f580256ce5952c0266dd7dd31817f6072ffdd605a6e1c83be54f",
+    "references/finite-contract.md": "7bc7cd4c4037b5f712086f214e3d56550ed9f0ecc63c5f14961cec3a79753c8a",
+    "references/sources.md": "3b7e69caf11e9acab7e7f3c65509e0e373b58a71922567c3b82742a9fb81a265",
+    "references/uncertain-report-support.md": "cf31e100aeb0015f0a9de58517571a68d49e9811f3e66c1bc00e37d41f90da96",
+    "scripts/report_support.py": "d16d79a4feb20818e2ffbc7ab342a17f95f7337de2299a73e6930a5a7ca83df4",
+    "scripts/trace_contrast.py": "c94953b60ef8753d5aff3615bf508b9d189086d1e95389079c28348484af4f7c",
+    "tests/test_report_support.py": "72c307e834905b03be5e911703ca51e3a137b90b315bd5b894f1513888044a85"
+  },
+  "functional_delta": "Preserve deterministic finite trace and relabeling contrasts; add factored within-world report supports, marginal-only holds, exact minimum separating bundles and common-transcript witnesses.",
+  "limits": "Conditional mathematical or declared evidence model; no actual source authenticity, security clearance, external experiment, consent, human comprehension, native installation or measured cognitive benefit.",
+  "local_evidence": {
+    "added": [
+      "examples/uncertain-reports.json",
+      "references/uncertain-report-support.md",
+      "scripts/report_support.py",
+      "tests/test_report_support.py"
+    ],
+    "added_test_methods": 10,
+    "all": 10,
+    "baseline_existing_tests": 0,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "030c323c283ed3b566ae4094e5755ea4e02ff7bb61162b1755590014953677e0",
+    "independent_reference_cases": 81,
+    "observed_example": {
+      "compatible_worlds": [
+        "A1",
+        "B1"
+      ],
+      "cross_target_pairs": 1,
+      "minimum_size": 1,
+      "pair_witnesses": [
+        {
+          "disjoint_probe": "trace",
+          "left": "A1",
+          "right": "B1"
+        }
+      ],
+      "scope": "Declared joint worlds and within-world Cartesian supports only; no participant coding, causal finding or actual acquisition.",
+      "selected": [
+        "trace"
+      ],
+      "status": "MINIMUM_SEPARATOR_IN_MODEL",
+      "targets": [
+        "delivery-only",
+        "uptake"
+      ]
+    },
+    "preserved_cli_replay": {
+      "comparisons": 6,
+      "executed_comparisons": 3,
+      "records": [
+        {
+          "case": "examples/paired-support.json",
+          "source": "mount",
+          "status": "MATCH",
+          "stdout_sha256": "cd8eee1918aa779b3de317e01b679ab9d8161693f5efebb8e3a2628275676d2e",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "case": "examples/paired-support.json",
+          "source": "backup",
+          "status": "MATCH",
+          "stdout_sha256": "cd8eee1918aa779b3de317e01b679ab9d8161693f5efebb8e3a2628275676d2e",
+          "verification_mode": "IDENTICAL_EXECUTABLE_INPUT_REUSE"
+        },
+        {
+          "case": "examples/pattern.json",
+          "source": "mount",
+          "status": "MATCH",
+          "stdout_sha256": "2044916c31563bef378c358e8e49fe37cbcb03c8735fcedc2f05e35af35a17cc",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "case": "examples/pattern.json",
+          "source": "backup",
+          "status": "MATCH",
+          "stdout_sha256": "2044916c31563bef378c358e8e49fe37cbcb03c8735fcedc2f05e35af35a17cc",
+          "verification_mode": "IDENTICAL_EXECUTABLE_INPUT_REUSE"
+        },
+        {
+          "case": "examples/shared-code.json",
+          "source": "mount",
+          "status": "MATCH",
+          "stdout_sha256": "814e6cee3661cde5c125a674d52f73d1d958785283bbd95e8b32ceb40a9575c6",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "case": "examples/shared-code.json",
+          "source": "backup",
+          "status": "MATCH",
+          "stdout_sha256": "814e6cee3661cde5c125a674d52f73d1d958785283bbd95e8b32ceb40a9575c6",
+          "verification_mode": "IDENTICAL_EXECUTABLE_INPUT_REUSE"
+        }
+      ]
+    },
+    "test_log_sha256": "bd1401dbeccd54dec8feade0e2ee6b03c4d7e4bf895051277f438a9e8fe515fc",
+    "unchanged": 9
+  },
+  "name": "qualitative-mechanism-discovery",
+  "owner_tree": "fa4f37bd70153f07637f17cd7e7cb79381958a4f",
+  "package_sha256": "107d263e0a848ccc73a2f0c7d5fbe050826c19a1d598a231627b00d463ef9256",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped admission and receipts through PR; retain original source bytes by digest. No unrelated changes.",
+  "source": {
+    "backup_entry_sha256": "5f235398553df2c84e5908235640e159fad6e26b59131f5b2476bbadbc2ac05c",
+    "backup_tree": "db2d4ac4eecc990214e358c851d029abaca843c5",
+    "capsule_owner_map": "L1/SOURCE_CLOSURE.json",
+    "capsule_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "historical_git_trees": [],
+    "historical_package_sha256s": [],
+    "historical_tree_count": 0,
+    "installed_source_entry_sha256": "5f235398553df2c84e5908235640e159fad6e26b59131f5b2476bbadbc2ac05c",
+    "installed_source_tree": "db2d4ac4eecc990214e358c851d029abaca843c5",
+    "restored_resources": [],
+    "seed_entry_sha256": null,
+    "seed_status": "NO_SEED_PIN_IN_WORKFRONT",
+    "source_selection": "All mounted bytes match recovered mount. Preserve baseline files except additive entrypoint; recover omitted historical operation, retain older alternatives offline. No forced historical behavior or permission restoration. No indexed seed or historical tree for qualitative owner."
+  },
+  "version": "1.1-local"
+}

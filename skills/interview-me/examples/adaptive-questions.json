@@ -1,0 +1,136 @@
+{
+  "actions": [
+    {
+      "admission": "LOCAL_ALLOWED",
+      "availability": "READY",
+      "description": "a",
+      "id": "a"
+    },
+    {
+      "admission": "LOCAL_ALLOWED",
+      "availability": "READY",
+      "description": "b",
+      "id": "b"
+    },
+    {
+      "admission": "LOCAL_ALLOWED",
+      "availability": "READY",
+      "description": "c",
+      "id": "c"
+    },
+    {
+      "admission": "LOCAL_ALLOWED",
+      "availability": "READY",
+      "description": "d",
+      "id": "d"
+    }
+  ],
+  "coverage": "DECLARED_MENU",
+  "probes": [
+    {
+      "answers": {
+        "left": [
+          "a",
+          "b"
+        ],
+        "right": [
+          "c",
+          "d"
+        ]
+      },
+      "availability": "READY",
+      "description": "route",
+      "id": "route",
+      "kind": "CLARIFY_USER"
+    },
+    {
+      "answers": {
+        "a": [
+          "a",
+          "c",
+          "d"
+        ],
+        "b": [
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "availability": "READY",
+      "description": "left",
+      "id": "left",
+      "kind": "CLARIFY_USER"
+    },
+    {
+      "answers": {
+        "c": [
+          "c",
+          "a",
+          "b"
+        ],
+        "d": [
+          "d",
+          "a",
+          "b"
+        ]
+      },
+      "availability": "READY",
+      "description": "right",
+      "id": "right",
+      "kind": "CLARIFY_USER"
+    }
+  ],
+  "readings": [
+    {
+      "basis": "declared example",
+      "id": "a",
+      "outcomes": {
+        "a": "COMPLETE",
+        "b": "CONFLICT",
+        "c": "CONFLICT",
+        "d": "CONFLICT"
+      },
+      "target": "a"
+    },
+    {
+      "basis": "declared example",
+      "id": "b",
+      "outcomes": {
+        "a": "CONFLICT",
+        "b": "COMPLETE",
+        "c": "CONFLICT",
+        "d": "CONFLICT"
+      },
+      "target": "b"
+    },
+    {
+      "basis": "declared example",
+      "id": "c",
+      "outcomes": {
+        "a": "CONFLICT",
+        "b": "CONFLICT",
+        "c": "COMPLETE",
+        "d": "CONFLICT"
+      },
+      "target": "c"
+    },
+    {
+      "basis": "declared example",
+      "id": "d",
+      "outcomes": {
+        "a": "CONFLICT",
+        "b": "CONFLICT",
+        "c": "CONFLICT",
+        "d": "COMPLETE"
+      },
+      "target": "d"
+    }
+  ],
+  "schema_version": 1,
+  "scope": {
+    "branch": "main",
+    "goal_revision": "r1",
+    "project": "example",
+    "request_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  }
+}

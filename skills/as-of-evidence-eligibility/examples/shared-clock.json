@@ -1,0 +1,38 @@
+{
+  "parameters": {
+    "offset": [
+      "-2",
+      "2"
+    ]
+  },
+  "times": {
+    "publication": {
+      "constant": 10,
+      "coefficients": {
+        "offset": -1
+      }
+    },
+    "receipt": {
+      "constant": 11,
+      "coefficients": {
+        "offset": -1
+      }
+    },
+    "ready": {
+      "constant": 13,
+      "coefficients": {
+        "offset": -1
+      }
+    },
+    "decision": {
+      "constant": 12,
+      "coefficients": {
+        "offset": -1
+      }
+    }
+  },
+  "required_stage": "ready",
+  "content_bound": true,
+  "semantic_match": true,
+  "policy_admitted": true
+}

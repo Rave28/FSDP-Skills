@@ -1,0 +1,7 @@
+# Clock uncertainty and actionability
+
+For source release R and decision D, let W contain jointly compatible true times. For a no-later-than cutoff, the timing part of eligibility requires R<=D in every w in W. Definite lateness requires R>D in every w. If W is empty the timing evidence is inconsistent; if both outcomes occur, do not claim certain eligibility. Other requirements (identity, definition, evidence authority and applicable policy) still apply.
+
+Example: logged release 10 and decision 11 have the same proven unknown additive offset b. True release=10-b, true decision=11-b; ordering survives without knowing b. If offsets are independent in [-1,1], the pair release=11 and decision=10 is also possible, so logs alone cannot prove order. These are illustrative numbers, not authenticated clocks.
+
+Actual usable information may arrive or finish processing later than public release. If an actor needs a processing interval c>=0 before acting, the relevant timing condition can be R+c<=D only when R is the appropriate availability/receipt event and c models the remaining delay. Do not insert unmeasured delays or confuse publication evidence with actual receipt. Separate chronology, as-of admissibility and actionability. Use the temporal-attribution specialist for a genuine causal-order dispute. REFLEX-specific frozen admission policy remains authoritative; this generic example cannot change it.

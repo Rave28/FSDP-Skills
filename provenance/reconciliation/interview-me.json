@@ -1,0 +1,210 @@
+{
+  "base_main": "4c16c3949d7373fba1ef87d65efab340d0feb118",
+  "base_tree": "caabdc117e9a54a5ab6b4082f23700500ea64cc2",
+  "decision": "PRESERVE_AND_ENHANCE_OPTIONAL_OPERATION",
+  "files": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "ea0259fd1a997e31d695c499dc19093f5deb5b372ad6c68d8e43f7bcf40dd54c",
+    "agents/openai.yaml": "b6c4da9d662dfb77c5fd3afe74ca18c7b35a4bffe43d897ac3dc4c94678ce3e1",
+    "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+    "examples/adaptive-questions-observations.json": "514c77dc62e90fbab06c238ba57283945b4462d803a520657edaec351eebfa83",
+    "examples/adaptive-questions-pin.txt": "bbf46ff6af062f3b1b457747433ccd56b1043720d60de0f2e9b6ecb68c9997d4",
+    "examples/adaptive-questions.json": "4ea6a07e94bc27bec9856d2c8e9961ea50dfb13316892bc13aef18724ca7c4b2",
+    "examples/continuation-expected.json": "7dabb73feae3bac89a3d941cb5ae6dfe0246f2205a7948b796dcc952d6ade561",
+    "examples/continuation-observations.json": "27c43836e1a4ed57f0f0eff06dc6e16ed1f3fe1043ad2efb443b0b63c7df61e3",
+    "examples/continuation-pin.txt": "f51465a14e9a377506bb32463190f594ac852b8aed472f692847a8334dbc0094",
+    "examples/continuation.json": "8c247aa724750ce6413b821f67b39b7c163377d5c9835d01f2ef70aa34a546f0",
+    "references/adaptive-clarification-policy.md": "5056b13bb69a50da7b568710f80906b7e13c3ad2caeaf1d4bc8cb748dc438af5",
+    "references/decision-sensitive-cases.md": "e5e48654b908a67f4d07f263729343941fb4cce95f36f9994d75424738f121e9",
+    "references/intent-frontier.md": "a1eaf722741b3b17f150fccf641bef542fc03ebac754816c7dc3659e258e7f85",
+    "scripts/clarification_policy.py": "c04da93f9cb81680b17a0c4d022114f480502cab7e419a57ed81ebab6ccc8ae8",
+    "scripts/intent_frontier.py": "0aefdea0575b9740dd08c04b9363823c465f835f8f257578f4341dd76428b784",
+    "tests/test_clarification_policy.py": "946db9c7747412965e75d964cdb843d89490d49487228289eebdb3d5e8897f32",
+    "tests/test_intent_frontier.py": "212e43ddfa53d41c26d1d054e7daf7e45a133c5c24f0f8236fae469c70489ddb"
+  },
+  "functional_delta": "Preserve pinned intent frontier, one-step clarification and common progress; add exact bounded adaptive minimax clarification with overlapping answers, source-first recovery and fixed-subset comparator.",
+  "limits": "Conditional mathematical or declared evidence model; no actual source authenticity, security clearance, external experiment, consent, human comprehension, native installation or measured cognitive benefit.",
+  "local_evidence": {
+    "added": [
+      "examples/adaptive-questions-observations.json",
+      "examples/adaptive-questions-pin.txt",
+      "examples/adaptive-questions.json",
+      "references/adaptive-clarification-policy.md",
+      "scripts/clarification_policy.py",
+      "tests/test_clarification_policy.py"
+    ],
+    "added_test_methods": 10,
+    "all": 37,
+    "baseline_existing_tests": 27,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "8ede1762b544638615a6d5cecee32eea40157fceabe079c31afb006a4f11ee9c",
+    "independent_reference_cases": 0,
+    "observed_example": {
+      "authorization_granted": false,
+      "execution_performed": false,
+      "fixed_comparison_status": "OPTIMAL",
+      "goal": "COMPLETE",
+      "limitations": "Static declared answer supports, one use per question, no probabilities, no actual interview or permission. Shared answer history correlations must be represented in readings.",
+      "minimum_fixed_questions": 3,
+      "minimum_worst_case_questions": 2,
+      "model_sha256": "5cd27d0dba5d1f0e7b25a85867dbea405f815c57aa66ab5960049df2f0f385df",
+      "policy": {
+        "s0": {
+          "branches": {
+            "left": "s1",
+            "right": "s4"
+          },
+          "question": "route",
+          "readings": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "remaining_budget": 3,
+          "worst_case_questions": 2
+        },
+        "s1": {
+          "branches": {
+            "a": "s2",
+            "b": "s3"
+          },
+          "question": "left",
+          "readings": [
+            "a",
+            "b"
+          ],
+          "remaining_budget": 2,
+          "worst_case_questions": 1
+        },
+        "s2": {
+          "actions": [
+            "a"
+          ],
+          "readings": [
+            "a"
+          ],
+          "remaining_budget": 1,
+          "worst_case_questions": 0
+        },
+        "s3": {
+          "actions": [
+            "b"
+          ],
+          "readings": [
+            "b"
+          ],
+          "remaining_budget": 1,
+          "worst_case_questions": 0
+        },
+        "s4": {
+          "branches": {
+            "c": "s5",
+            "d": "s6"
+          },
+          "question": "right",
+          "readings": [
+            "c",
+            "d"
+          ],
+          "remaining_budget": 2,
+          "worst_case_questions": 1
+        },
+        "s5": {
+          "actions": [
+            "c"
+          ],
+          "readings": [
+            "c"
+          ],
+          "remaining_budget": 1,
+          "worst_case_questions": 0
+        },
+        "s6": {
+          "actions": [
+            "d"
+          ],
+          "readings": [
+            "d"
+          ],
+          "remaining_budget": 1,
+          "worst_case_questions": 0
+        }
+      },
+      "root": "s0",
+      "scope": {
+        "branch": "main",
+        "goal_revision": "r1",
+        "project": "example",
+        "request_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "states_checked": 21,
+      "status": "OPTIMAL_IN_DECLARED_MENU"
+    },
+    "preserved_cli_replay": {
+      "comparisons": 3,
+      "executed_comparisons": 1,
+      "records": [
+        {
+          "case": "examples/continuation.json",
+          "source": "mount",
+          "status": "MATCH",
+          "stdout_sha256": "7dabb73feae3bac89a3d941cb5ae6dfe0246f2205a7948b796dcc952d6ade561",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "case": "examples/continuation.json",
+          "source": "backup",
+          "status": "MATCH",
+          "stdout_sha256": "7dabb73feae3bac89a3d941cb5ae6dfe0246f2205a7948b796dcc952d6ade561",
+          "verification_mode": "IDENTICAL_EXECUTABLE_INPUT_REUSE"
+        },
+        {
+          "case": "examples/continuation.json",
+          "source": "648777bf739bdea79e8e7b5f8ce5d0eeeeecafe571043a0f8335e47d055be901",
+          "status": "MATCH",
+          "stdout_sha256": "7dabb73feae3bac89a3d941cb5ae6dfe0246f2205a7948b796dcc952d6ade561",
+          "verification_mode": "IDENTICAL_EXECUTABLE_INPUT_REUSE"
+        }
+      ]
+    },
+    "test_log_sha256": "f665e58193b632974fe98ed6fc4b68227173e4a53b5eb9a6802ae79d90121b9b",
+    "unchanged": 11
+  },
+  "name": "interview-me",
+  "owner_tree": "3b44e48ad3511b72faeee648e584fe048ceef44d",
+  "package_sha256": "f6d70f4c364d137a496ae2e5ebc595364023f62f9549c84b80a2f856c3a01f71",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped admission and receipts through PR; retain original source bytes by digest. No unrelated changes.",
+  "source": {
+    "backup_entry_sha256": "254865bd302744f54d3f94ec594288871476f0677b9571566cfd9ef225d49d23",
+    "backup_tree": "3beb9abd2ece22aa8cc2fd1fc50bf90ddd59582e",
+    "capsule_owner_map": "L1/SOURCE_CLOSURE.json",
+    "capsule_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "historical_git_trees": [
+      "2b8ca5d2026b4c16cb39dd858363173365684ff8",
+      "3beb9abd2ece22aa8cc2fd1fc50bf90ddd59582e",
+      "0037ae69b660544a5f9df7471ee7b2c598e160ae",
+      "dfa13875495950d240d83a95c302c9fba10e130d"
+    ],
+    "historical_package_sha256s": [
+      "3f2d576adaeaf6e657e5c36710e32be91c599e20f21e356f7983c3c8d5a2a8fc",
+      "9f1db02fac549b878814c1b7336975a9dad01d072d264b0239bab6b09f945202",
+      "605a4fcb729e86c2a3756f6432733c5866bdfec8709cf6b8bc9c2c01f703d837",
+      "6066543ad97e67b5f5655d15b9fcd2b8ba228b720c31c7fa62ef6bc92d09500f",
+      "e3ed9fbad6ffeade561f1f36dcc9a9fb446b33c27a23014afd1a41c2f92be866",
+      "3d113fbc883b8f17ec0ef14c2ddbf6197491a833be87b08d12b407b7d24c8430",
+      "5b41903bf3038f1fa991b33dd9af5dba44a1a70af9065c2644cf79038c284b4c"
+    ],
+    "historical_tree_count": 4,
+    "installed_source_entry_sha256": "254865bd302744f54d3f94ec594288871476f0677b9571566cfd9ef225d49d23",
+    "installed_source_tree": "3beb9abd2ece22aa8cc2fd1fc50bf90ddd59582e",
+    "restored_resources": [],
+    "seed_entry_sha256": "254865bd302744f54d3f94ec594288871476f0677b9571566cfd9ef225d49d23",
+    "seed_status": "MATCHING_ENTRY_BYTES",
+    "source_selection": "All mounted bytes match recovered mount. Preserve baseline files except additive entrypoint; recover omitted historical operation, retain older alternatives offline. No forced historical behavior or permission restoration. No indexed seed or historical tree for qualitative owner."
+  },
+  "version": "1.3-local"
+}

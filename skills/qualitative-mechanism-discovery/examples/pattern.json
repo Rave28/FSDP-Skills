@@ -1,0 +1,13 @@
+{
+  "mode": "pattern",
+  "sequence": [
+    "A",
+    "B",
+    "A",
+    "C",
+    "B"
+  ],
+  "anchors": {
+    "B": "known_role"
+  }
+}

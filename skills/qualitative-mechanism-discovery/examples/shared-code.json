@@ -1,0 +1,78 @@
+{
+  "probes": [
+    "first",
+    "second"
+  ],
+  "worlds": [
+    {
+      "id": "TT_0",
+      "target": "stable",
+      "responses": {
+        "first": "A",
+        "second": "A"
+      }
+    },
+    {
+      "id": "TT_1",
+      "target": "stable",
+      "responses": {
+        "first": "B",
+        "second": "B"
+      }
+    },
+    {
+      "id": "TL_0",
+      "target": "changed",
+      "responses": {
+        "first": "A",
+        "second": "B"
+      }
+    },
+    {
+      "id": "TL_1",
+      "target": "changed",
+      "responses": {
+        "first": "B",
+        "second": "A"
+      }
+    },
+    {
+      "id": "LT_0",
+      "target": "changed",
+      "responses": {
+        "first": "B",
+        "second": "A"
+      }
+    },
+    {
+      "id": "LT_1",
+      "target": "changed",
+      "responses": {
+        "first": "A",
+        "second": "B"
+      }
+    },
+    {
+      "id": "LL_0",
+      "target": "stable",
+      "responses": {
+        "first": "B",
+        "second": "B"
+      }
+    },
+    {
+      "id": "LL_1",
+      "target": "stable",
+      "responses": {
+        "first": "A",
+        "second": "A"
+      }
+    }
+  ],
+  "observations": [],
+  "future_probes": [
+    "first",
+    "second"
+  ],
+  "common_future_contract": true
+}

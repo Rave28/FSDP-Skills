@@ -389,3 +389,23 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/benchmark-integrity-diagnosis/tests -v
           python3 -B skills/benchmark-integrity-diagnosis/scripts/joint_completion.py skills/benchmark-integrity-diagnosis/examples/joint-completions.json
+      - name: W06J2.1 shared-clock evidence and actionability bounds
+        run: |
+          python3 -B -m unittest discover -s skills/as-of-evidence-eligibility/tests -v
+          python3 -B skills/as-of-evidence-eligibility/scripts/clock_bounds.py skills/as-of-evidence-eligibility/examples/shared-clock.json
+      - name: W06J2.2 joint qualitative report supports and preserved contrasts
+        run: |
+          python3 -B -m unittest discover -s skills/qualitative-mechanism-discovery/tests -v
+          python3 -B skills/qualitative-mechanism-discovery/scripts/trace_contrast.py skills/qualitative-mechanism-discovery/examples/paired-support.json
+          python3 -B skills/qualitative-mechanism-discovery/scripts/trace_contrast.py skills/qualitative-mechanism-discovery/examples/pattern.json
+          python3 -B skills/qualitative-mechanism-discovery/scripts/trace_contrast.py skills/qualitative-mechanism-discovery/examples/shared-code.json
+          python3 -B skills/qualitative-mechanism-discovery/scripts/report_support.py skills/qualitative-mechanism-discovery/examples/uncertain-reports.json
+      - name: W06J2.3 revision-bound passive intake review closure
+        run: |
+          python3 -B -m unittest discover -s skills/skill-supply-chain-intake/tests -v
+          python3 -B skills/skill-supply-chain-intake/scripts/review_delta.py skills/skill-supply-chain-intake/examples/changed-dependency.json
+      - name: W06J2.4 adaptive clarification and preserved intent frontier
+        run: |
+          python3 -B -m unittest discover -s skills/interview-me/tests -v
+          python3 -B skills/interview-me/scripts/intent_frontier.py skills/interview-me/examples/continuation.json skills/interview-me/examples/continuation-observations.json --model-sha256 "$(cat skills/interview-me/examples/continuation-pin.txt)"
+          python3 -B skills/interview-me/scripts/clarification_policy.py skills/interview-me/examples/adaptive-questions.json skills/interview-me/examples/adaptive-questions-observations.json --model-sha256 "$(cat skills/interview-me/examples/adaptive-questions-pin.txt)" --budget 3 --goal COMPLETE
