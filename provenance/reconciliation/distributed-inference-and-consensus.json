@@ -1,0 +1,126 @@
+{
+  "base_main": "20a26b35b3d368e99df25fac14a6f25b413719d4",
+  "base_tree": "5d40240a5e23340ed65667fa8d51c21a61930156",
+  "decision": "ENHANCE_DISTINCT_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "13fc77f30440dca8b34fd0840ae177c90d1d96984af91543dcb3844f49280d98",
+    "agents/openai.yaml": "6086928841c66554c5c42252b4bbdff581fa62e0575fedac1f703c3ae56cea95",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/agreement-obstruction.json": "ce812e2265b205d3cde7ef4a82b0e916e939c8830fc8a15a959bf8b78a608048",
+    "examples/summary-menu.json": "a089f0bfa19e0ef402027bae81acbe3091ed6cf19de51da998a2083e7d25c859",
+    "examples/xor-chain.json": "dbc2ef478421363b1def68909a2f41f8e02d72dbfd676a71db3969799ae6b80a",
+    "references/distributed-contract.md": "dc85fab01d85846a0faaf62be58ce978093c4b0b2cbc5962ad56af583e44530e",
+    "references/summary-menu.md": "051a5cfd416a4a05119deb4f92d6d98d2c49062ccae335e9032343eecf3365f1",
+    "scripts/distributed.py": "20ef302b9e73bf052a203fcb33d353c02e62aeae2db832471faa3c0e89dedd8a",
+    "scripts/summary_menu.py": "cd499d51a7754377cd6fa73c644323370f021a7cf33df8f6fde2f1fa5268b62a",
+    "scripts/w15_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "tests/test_distributed.py": "ce2e72af3b87d10156dc62b2b18435f726fc04d8b3ec8a59269e84453a2a376d",
+    "tests/test_summary_menu.py": "b847c71b4291b0d6b364231bc8eedca76d3eb1cf43968763d50c414fc2901b39"
+  },
+  "functional_delta": "Preserve synchronous full-record propagation and common-action component certificates. Add exact fixed one-round lawful-summary menu optimization with shared plan, resource count, agreement decoders and ambiguity witness.",
+  "limits": [
+    "Finite exact declared mathematical model and supported resource limits only.",
+    "No actual channel, hardware, network, or privacy deployment; no native installation or measured model benefit.",
+    "No protected or excluded materials included."
+  ],
+  "local_evidence": {
+    "added": [
+      "examples/summary-menu.json",
+      "references/summary-menu.md",
+      "scripts/summary_menu.py",
+      "tests/test_summary_menu.py"
+    ],
+    "all": 12,
+    "baseline_existing_tests": 6,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "1e669e3e2db26162df0f68472c0aa7f606c455c54d2690114eed17400bbc5f34",
+    "green": "PASS",
+    "new_test_methods": 6,
+    "preserved_cli_replay": {
+      "comparisons": 6,
+      "records": [
+        {
+          "example": "agreement-obstruction.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "dde97a6cb4bb16c9298996959dc3c9b803a57047f6e90357ad03053253c4871a",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "xor-chain.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "4dfc1a343656ae1e6e7c22213e4df0667c496f022a81516c97a6a4451c286026",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "agreement-obstruction.json",
+          "exit": 0,
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "dde97a6cb4bb16c9298996959dc3c9b803a57047f6e90357ad03053253c4871a",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "xor-chain.json",
+          "exit": 0,
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "4dfc1a343656ae1e6e7c22213e4df0667c496f022a81516c97a6a4451c286026",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "agreement-obstruction.json",
+          "exit": 0,
+          "source": "history",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "dde97a6cb4bb16c9298996959dc3c9b803a57047f6e90357ad03053253c4871a",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "xor-chain.json",
+          "exit": 0,
+          "source": "history",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "4dfc1a343656ae1e6e7c22213e4df0667c496f022a81516c97a6a4451c286026",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        }
+      ]
+    },
+    "red": "EXPECTED_MISSING_NEW_MODULE",
+    "unchanged": 8
+  },
+  "name": "distributed-inference-and-consensus",
+  "owner_tree": "451f3d87dd3902968ff10de47268d0e165a1700f",
+  "package_sha256": "7b67484d4c2d9d5d73f06a8053ae02f4ff76ca95ac71577e583f11dec9985860",
+  "remote_admission": "PENDING",
+  "rollback": "Do not modify prior owner trees; revert only this owner addition and corresponding catalog, workfront, CI and receipt delta if admitted.",
+  "source": {
+    "backup_entry_sha256": "e41f1c220e75234a5cb7d68d4e5ac46dec771ca96c5781804ac3ba96bbf79218",
+    "backup_tree": "1803f81386b73ec7a3453da36a4b078fd85a6bd2",
+    "historical_locator": "New folder (3).zip!/skill (231).zip",
+    "historical_tree": "d7c15ef5d6947217759c105abd31e135cdf43a9d",
+    "history_note": "Preserve every historical computational file and operation; mounted UI metadata and icon retained; original package preserved offline.",
+    "mount_backup_delta": {
+      "added": [],
+      "changed": [],
+      "removed": []
+    },
+    "mount_tree": "1803f81386b73ec7a3453da36a4b078fd85a6bd2",
+    "original_package_sha256": "0334730ae907cb8e99a31af3b392af4ba3fd1574c36e6dec114e29d7bb37733c",
+    "seed_entry_sha256": "e41f1c220e75234a5cb7d68d4e5ac46dec771ca96c5781804ac3ba96bbf79218",
+    "seed_scope": "Matching entry bytes, not a full independent seed tree verification.",
+    "source_binding_sha256": "40f260746ddf73da9fbb85756dea5618720f06b3b86ef4b097897b800ee6b81e"
+  },
+  "version": "1.1-local"
+}

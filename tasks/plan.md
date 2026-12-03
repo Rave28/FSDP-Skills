@@ -1,5 +1,13 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06H.3 candidate
+
+W06H.3 — Distributed Inference & Consensus v1.1-local. Preserve synchronous full-record propagation and common-action component certificates. Add exact fixed one-round lawful-summary menu optimization with shared plan, resource count, agreement decoders and ambiguity witness. 12/12 local methods (6 preserved, 6 new), 6 historical CLI matches. Exact local owner tree 451f3d87dd3902968ff10de47268d0e165a1700f; candidate staged on 90bb8ec21901a2d87ba6474e00a018f94057fb9f; preceding owner merged, main CI separately gated. Original local receipt unchanged at provenance/reconciliation/distributed-inference-and-consensus.json. No installation, actual communication or measured cognitive-benefit claim.
+
+## Next exact run card
+
+`W06H_03_COMPLETE_REMOTE_ADMISSION_AND_VERIFY` — require preceding exact main CI and current PR CI before merge; verify exact merge tree and main CI. Final receipt closure remains pending.
+
 ## Current checkpoint — W06H.2 candidate
 
 W06H.2 — Quantum Information Channel Design v1.1-local. Preserve Choi/Kraus, PPT, transpose-mixture and Helstrom operations. Add exact Knill-Laflamme obstruction, orthogonal syndrome synthesis and trace-preserving logical recovery including the complement. 22/22 local methods (15 preserved, 7 new), 12 historical CLI matches. Exact local owner tree 4976e654faa2830f82711d3d8f4b876d21912063; candidate staged on 0fcac76c11c7ba936c742d448cd1305c3075ca75; W06H.1 merged, main CI separately gated. Local receipt retained unchanged at provenance/reconciliation/quantum-information-channel-design.json. No installation, hardware or measured cognitive-benefit claim.

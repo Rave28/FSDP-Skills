@@ -1342,6 +1342,29 @@
     },
     {
       "files": {
+        "SKILL.md": "13fc77f30440dca8b34fd0840ae177c90d1d96984af91543dcb3844f49280d98",
+        "agents/openai.yaml": "6086928841c66554c5c42252b4bbdff581fa62e0575fedac1f703c3ae56cea95",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/agreement-obstruction.json": "ce812e2265b205d3cde7ef4a82b0e916e939c8830fc8a15a959bf8b78a608048",
+        "examples/summary-menu.json": "a089f0bfa19e0ef402027bae81acbe3091ed6cf19de51da998a2083e7d25c859",
+        "examples/xor-chain.json": "dbc2ef478421363b1def68909a2f41f8e02d72dbfd676a71db3969799ae6b80a",
+        "references/distributed-contract.md": "dc85fab01d85846a0faaf62be58ce978093c4b0b2cbc5962ad56af583e44530e",
+        "references/summary-menu.md": "051a5cfd416a4a05119deb4f92d6d98d2c49062ccae335e9032343eecf3365f1",
+        "scripts/distributed.py": "20ef302b9e73bf052a203fcb33d353c02e62aeae2db832471faa3c0e89dedd8a",
+        "scripts/summary_menu.py": "cd499d51a7754377cd6fa73c644323370f021a7cf33df8f6fde2f1fa5268b62a",
+        "scripts/w15_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "tests/test_distributed.py": "ce2e72af3b87d10156dc62b2b18435f726fc04d8b3ec8a59269e84453a2a376d",
+        "tests/test_summary_menu.py": "b847c71b4291b0d6b364231bc8eedca76d3eb1cf43968763d50c414fc2901b39"
+      },
+      "last_change_note": "Preserve synchronous full-record propagation and common-action component certificates. Add exact fixed one-round lawful-summary menu optimization with shared plan, resource count, agreement decoders and ambiguity witness.",
+      "name": "distributed-inference-and-consensus",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/distributed-inference-and-consensus.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "0c101818c0ec8c2a488f53890e6dd447b0c0ba2d4fc4382a4d6667350074e36c",
         "agents/openai.yaml": "2ec46b2b766edbcc8917b23adca55319ffd33a3d92184dc6bef6a63e25953116",
