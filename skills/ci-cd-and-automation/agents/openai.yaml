@@ -1,8 +1,6 @@
 interface:
   display_name: CI CD And Automation
-  short_description: Automates CI/CD pipeline setup. Use when setting up or modifying
-    build and deployment pipelines. Use when you need to automate quality gates, configure
-    test runners in CI, or es...
+  short_description: Configure CI/CD and verify exact run evidence before resuming dependent work.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

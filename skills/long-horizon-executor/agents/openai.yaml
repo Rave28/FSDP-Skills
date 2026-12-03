@@ -1,7 +1,6 @@
 interface:
   display_name: Long-Horizon Executor
-  short_description: Finish complex multi-step work with verified checkpoints and
-    safe recovery.
+  short_description: Finish complex work with verified checkpoints, external-result waits and safe recovery.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

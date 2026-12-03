@@ -1,9 +1,9 @@
 ---
 name: cross-account-evidence-transfer
-description: Prepare or reconcile a portable, source-grounded handoff of research findings, work decisions, reusable methods, and selected artifacts between separate ChatGPT accounts or disconnected projects when the user explicitly requests such a transfer. Produce a sanitized export with an evidence/source manifest, access limits, conflict records, and receiving-side re-admission steps. Do not trigger for an ordinary summary, a single-project checkpoint, source retrieval alone, Skill installation, automatic account synchronization, or a generic file backup.
+description: Prepare, receive, or reconcile a source-grounded Portable Knowledge Handoff (PKH) within a ChatGPT account or across accounts, chats, disconnected projects, or environments. Use for explicit handoffs for continuation, verification, independent evaluation, advice, knowledge transfer, reproduction, or returning findings from a branch. Select purpose-specific context, preserve lineage and evidence, verify packet bytes and dependencies, separate protected evaluation material, and review return deltas without overwriting authority. Supports multilingual transfer requests. Skip routine summaries, simple same-project resumes/checkpoints without a transfer need, ordinary retrieval, generic file backup, automatic account synchronization, or Skill installation.
 ---
 
-# Cross-Account Evidence Transfer
+# Cross-Account Evidence Transfer — PKH/1 candidate
 
 ## Distinct outcome
 
@@ -13,7 +13,17 @@ Transfer **attributable knowledge**, not account authority. Produce a portable h
 
 Establish the source and intended destination, the particular work to continue, the user's explicit transfer scope, accessible original files and connectors, any version cutoff, protected/non-shareable classes, and desired package format. If only partial data are accessible, proceed within that scope, label it partial and preserve exact missing-source locators. Do **not** search unrelated projects/accounts or access external records without the corresponding permission.
 
-When the request is merely to summarize, retrieve, continue or audit material in the **same** active context, use the existing retrieval, continuity, claim-lineage, or domain owner instead. A project-specific authority policy always remains with that project's responsible Skill and primary sources.
+When the request is merely to summarize, retrieve, continue or audit material in the **same** active context without a portable handoff need, use the existing retrieval, continuity, claim-lineage, or domain owner instead. A project-specific authority policy always remains with that project's responsible Skill and primary sources.
+
+## Purpose-aware portable handoff (PKH/1)
+
+Start from the receiving task rather than the sender's full history. For a routine same-project continuation with sufficient accessible context, reuse native Project sources or a small state note; do not force a ZIP. For a consequential explicit transfer, select one primary purpose (continuation, verification, independent evaluation/solve or judge, advisory, knowledge transfer, reproduction), recipient scope and branch. Split incompatible purposes into separately reviewed packets. Preserve the archive at the source; keep a short `START_HERE.md` and `RECEIVER_TASK.md` first, selectively load the state, evidence and originals. Record gaps even if the recipient can do independent work. See [PKH profiles and protocol](references/pkh-protocol.md).
+
+For blind evaluation, construct the input from a positive allowlist before the receiver sees any archive, earlier answer, scoring or evaluator-only material. Review filenames, manifest, citations, prompts, summaries, code, examples, metadata, and combinations of files for direct and indirect disclosure. Keep protected/unknown items, private review records and answer keys physically out of the receiver packet, not merely in a folder the receiver is asked to ignore. Distinguish an independent attempt from judging a supplied candidate; preserve output before any later reveal; do not claim isolation or causal uplift from another chat/account alone. For authorized independent advice, control exposure similarly. See [receiving and returning work](references/pkh-receive-return.md).
+
+For an explicit material ZIP, optionally use the local [PKH helper](references/pkh-local-tools.md) and `scripts/pkh.py`. Stage only reviewed payloads in a separate directory; bind exact file and whole-packet review to scope, purpose, selected records and bytes; generate a byte-verified manifest. Preserve missing routes without deleting valid alternatives. Never create review receipts automatically just because a hash matches. Use the older receiver-bound projection below for its distinct destination admission semantics, not as a substitute for original inspection. A new packet with matching checksums is still only a local deliverable until received and re-admitted. For a return packet, bind to the exact base packet and branch, carry new results and explicit changes, and reconcile against current state rather than replaying or replacing the base. The helper is advisory and never applies changes. For actual reproduction, use Reproducibility Capsule Builder for recipe, environment, inputs, expected checks and observed reruns.
+
+Use [platform/source notes](references/pkh-platform-and-sources.md) for route selection and source limits; verify live capabilities if they matter. Use [validation and preservation](references/pkh-validation.md) for local evidence, not as a mandatory workflow or proof of real transfer success. Localize output, prompts and action labels to the receiving task; preserve stable IDs and technical syntax. If a meaningful interactive handoff choice or resume boundary exists, use Adaptive Interaction Design's native controls when supported; provide an equivalent text instruction. Do not force an approval prompt for authorized work or create a false background wait.
 
 ## Build the handoff
 

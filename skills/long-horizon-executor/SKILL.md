@@ -1,9 +1,10 @@
 ---
 name: long-horizon-executor
-description: Execute and resume substantial multi-step work across any project or conversation with dependency-aware tasks, evidence-backed completion, blocker routing, bounded autonomy, and truthful handoffs. Use for long-running development, research, document pipelines, migrations, multi-file changes, cross-session continuations, and requests such as 'carry out all remaining steps', 'continue until complete', 'implement in phases', or 'resume from the last milestone'. Also use for selective workfront repair after changed goals, dependent results, Skill/resource availability or interrupted attempts. Invoke only when execution and continuity materially benefit; skip simple requests, ordinary one-off answers, and unconstrained brainstorming.
+description: >-
+  Execute and resume substantial multi-step work across any project or conversation with dependency-aware tasks, evidence-backed completion, blocker routing, bounded autonomy, and truthful handoffs. Use for long-running development, research, document pipelines, migrations, multi-file changes, cross-session continuations, and requests such as 'carry out all remaining steps', 'continue until complete', 'implement in phases', or 'resume from the last milestone'. Also use for selective workfront repair after changed goals, dependent results, Skill/resource availability or interrupted attempts. Invoke only when execution and continuity materially benefit; skip simple requests, ordinary one-off answers, and unconstrained brainstorming. Also use when a dependent step awaits an external run, CI result, long job or user completion signal; checkpoint and resume without replay.
 ---
 
-# Long-Horizon Executor - v1.9-local consumer-bound execution candidate
+# Long-Horizon Executor - v1.9-local consumer-bound execution + EDAR.1 candidate
 
 Deliver the user's actual result, not a task-management performance. Use available tools; no required vendor, Taskmaster dependency, agent swarm, or new external service. This is a globally reusable execution discipline, not a background worker or a replacement for specialist skills.
 
@@ -12,6 +13,12 @@ Deliver the user's actual result, not a task-management performance. Use availab
 - Start directly when a task is simple or fully answerable in one pass. Do not force a ledger or phases for two routine steps.
 - Activate for a material dependency chain, multiple deliverables/files, difficult verification, prolonged research, or cross-conversation continuation. For a request to plan only, provide a plan; do not execute beyond authorization.
 - Preserve the project's existing scientific, legal, security, creative, financial, and release authorities. Specialist skills govern their domains; this skill governs execution continuity only. Do not embed project-specific policies as global rules.
+
+## Await external results and resume (EDAR.1)
+
+When a launched or identified external operation is still pending or its result is unavailable, keep only the dependent work blocked. Make a bounded status check if supported; do not consume the turn in unbounded polling. Continue ready independent work, then preserve a compact wait record and finish the response with a clear pending status and exact re-entry request. Ask the user to signal completion if no authorized native continuation is available; use Adaptive Interaction Design for an actual waiting card or equivalent text, never as a second approval gate. An ordinary completed turn is not a live background worker.
+
+On “Runner completed”, “Continue”, or equivalent contextual signal, recover the exact wait record, revalidate its current goal, revision, attempt, acceptance contract and authority, and obtain the domain verifier's actual evidence. A user signal is not proof of success. If the result is already verified and ready, resume immediately without an unnecessary confirmation. If still pending, retain the wait; on a failure or changed run, diagnose or rebind the affected branch within scope. Reconcile unknown prior effects before retry; retain completed work and do not repeat a verified consumer action. Check the live gate again before a consequential dependent effect. Use [EDAR wait and resume](references/external-dependency-await-resume.md) for the state contract and optional offline checker. Preserve all existing checkpoint states and project-specific gates.
 
 ## Execute with a minimal truth chain
 
