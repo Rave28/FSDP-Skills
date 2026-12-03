@@ -1,0 +1,109 @@
+{
+  "base_main": "4ccd5560e842b3d95e804d95721f93a3a77aea14",
+  "base_tree": "1e3bf200e9e891f4e9e7b7759c62a84b843c6167",
+  "decision": "PRESERVE_AND_ENHANCE_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "d84ab9c3ec514de2ee30a4c2024ae011b622729d2886240417c0bcf44165062f",
+    "agents/openai.yaml": "6000df89a5ff2badec16ce83ab4ab354b03bc2b150724c29a3165ee398b6a74e",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/late-separation.json": "3fd125929d886a70a1a7ad2931bb4a6a7a1b073af0077019f7af1675f6b77ea8",
+    "references/backward-construction.md": "817298a00fab9ea4785e6945052e6be6c10e44550e535f46fa3ac67716915f61",
+    "references/precursor-frontier.md": "36e96d1f22026822711b084a703ba9a7d205b0994b0e58b55183aff8139502d2",
+    "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+    "references/trajectory-contract.md": "1ff74ef1b721ce40a838534138818c15844d89a598a21be17972f113a60cee98",
+    "scripts/precursor_frontier.py": "20445f6894b3fa52c3ba147c002e1d8a8adee84e6ea8d4a5d303f8eb6251e9e7",
+    "tests/test_precursor_frontier.py": "305578ae5d4cca1f95560ced2bdfce29bb07e4af2aa6570993241818e49a519a"
+  },
+  "functional_delta": "Preserve backward and scalar precursor-window constructions including historical trajectory coverage; add exact persistent-world event/non-event backward viability and earliest equal-record separation frontier.",
+  "git_blobs": {
+    "SKILL.md": "f2c20439ac20485437a5014ede4a3cdaad9ec0cf",
+    "agents/openai.yaml": "669998e43a3301572b5a00e2e3d3974160469e9a",
+    "assets/icon.svg": "2468028d1ed0fc8009b1fc45e7bb027adaf0d079",
+    "examples/late-separation.json": "d2921c9188e6fdfde24b391ce0706becac52ab02",
+    "references/backward-construction.md": "9b9b443518efb8a6dbaa1ba12d847dc05433b56a",
+    "references/precursor-frontier.md": "369eb3ec1cb71a5faa1fb8e87f01e68b571f2859",
+    "references/semantic-interoperability.md": "c9b3364414e892416d9a728a32fa910d08f4d87f",
+    "references/trajectory-contract.md": "7040779569a9278b1b0199ae5feeadbc99388d57",
+    "scripts/precursor_frontier.py": "bbf624e320c2db56c5503dd1d4172cbe067a0323",
+    "tests/test_precursor_frontier.py": "3f37b1955c67c12d0fa1db5cd0a1e05b583ea189"
+  },
+  "limits": "Declared finite models and synthetic/conditional tests only; no empirical forecast, actual cause, field feasibility, authority, native installation or measured cognitive benefit.",
+  "local_evidence": {
+    "added": [
+      "examples/late-separation.json",
+      "references/precursor-frontier.md",
+      "scripts/precursor_frontier.py",
+      "tests/test_precursor_frontier.py"
+    ],
+    "all": 8,
+    "baseline_test_methods": 0,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "0577164ccf417b9a43e0cb0ff05915b4e6c3a65fe187142ce450bf764e77e379",
+    "independent_reference_cases": 40,
+    "new_test_methods": 8,
+    "preserved_cli_replays": 0,
+    "red_log_sha256": "f3310c9aaf8e7a1e43b8774fce4d2d99ea4afd1fb35e967bfddaa398eec8fc4e",
+    "test_log_sha256": "270af4d1f08ec09b86231cd93811741dd89c0ccbf91e4aa40a873924b5f74b3f",
+    "unchanged": 5
+  },
+  "name": "reverse-scenario-discovery",
+  "owner_tree": "fb4f57c058ad727464b51506c5f1c2da9fa87ed5",
+  "package_sha256": "1202b27c4fcb200236b7818f20348239e625c610dee318d52bc2b9f7a5340bb0",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped owner admission and receipts by PR; original pinned source bytes remain offline.",
+  "source": {
+    "backup_tree": "1f8bac39fe781411584b87032824cbd653ee79d0",
+    "historical_trees": [
+      {
+        "changed_from_mount": [
+          "SKILL.md",
+          "agents/openai.yaml",
+          "references/backward-construction.md"
+        ],
+        "git_tree": "8f5655f7133d85081d8747117e518c8946bda0f1",
+        "indexed_tree_sha256": "0ba8d4d854cd0a4e635098f7a3613c6ce02b468f61bc3c505d2bcd7ebde10273",
+        "missing_from_mount": []
+      },
+      {
+        "changed_from_mount": [],
+        "git_tree": "84b3f795a15727514160035951869bfee0865168",
+        "indexed_tree_sha256": "44d07fb3a7d0e86b447c32a5de47cc1fde33718a2dce9b2786b21c40554abfa4",
+        "missing_from_mount": []
+      },
+      {
+        "changed_from_mount": [
+          "SKILL.md",
+          "references/backward-construction.md"
+        ],
+        "git_tree": "1f8bac39fe781411584b87032824cbd653ee79d0",
+        "indexed_tree_sha256": "7a98cd9a3c23c66a2fe99ce92128bcd33b12a020fb11c24d71f0528373cc25be",
+        "missing_from_mount": []
+      },
+      {
+        "changed_from_mount": [
+          "SKILL.md",
+          "agents/openai.yaml"
+        ],
+        "git_tree": "27e6b701c106413d79323213e121572679519650",
+        "indexed_tree_sha256": "f47ddb0042801a9b5223384453d9057592aa41e9da8526d4b8bdb2b7826720e2",
+        "missing_from_mount": []
+      }
+    ],
+    "incoming_capsule_id": "FSDP-RM1-W06K-RETURN-20261203-V1",
+    "incoming_capsule_sha256": "e4532db26b39a61dce2e655629db1a41b41ffffdb6cd07b65488881daed62bb0",
+    "mount_tree": "84b3f795a15727514160035951869bfee0865168",
+    "original_packages": [
+      "ce362b0165ee2aa69eaeb9b4ea524cadc620231d333eeff0a5a373928a7e9133",
+      "e7a440a6159bca47c9329ee4ebd50208469277eff33cbd851590880cf65514bd",
+      "117f59bbc763d4d2ef09efa0ef9e6070a94d9389408d5809a935e947ea92e4e5",
+      "6aa95f928db06b970cd577f902b4e8c82b6869b4443a0c8a18a8f28745c29a8c"
+    ],
+    "seed_entry_pin": "e75452f5898672ec9b4abb202666a2e9c1c1984ba6160c6f215fefe123613371",
+    "seed_status": "MATCHING_ENTRY_BYTES",
+    "selection": "Recovered mount and current mount match; backup and indexed historical resources compared. Preserve all mounted bytes except additive SKILL entrypoint. No historical-only resource omitted.",
+    "source_binding_sha256": "caf07f0317ee74bf1be99103062614d4deac7d14fb9b7b5ce927723f494e8615"
+  },
+  "version": "1.2-local"
+}

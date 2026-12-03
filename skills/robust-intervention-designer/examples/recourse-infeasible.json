@@ -1,0 +1,22 @@
+{
+  "worlds": [
+    "a",
+    "b"
+  ],
+  "designs": {
+    "D": {
+      "a": {
+        "observation": "same",
+        "payoffs": {
+          "A": 5
+        }
+      },
+      "b": {
+        "observation": "same",
+        "payoffs": {
+          "B": 7
+        }
+      }
+    }
+  }
+}

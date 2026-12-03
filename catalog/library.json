@@ -1879,6 +1879,31 @@
     },
     {
       "files": {
+        "SKILL.md": "b0064b378370fc9448a951627aff5d091e012438a24f984ba0a85e082cab9573",
+        "agents/openai.yaml": "07c98c435c8dfea6f38dfe3ea45d8ac38514cc8191ea61d93690c7f058bf5be8",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/ambiguous.json": "1578fe6f3b530166a082f2fb6082f1e38737a6f77834d5b9a84204d31b6d57b8",
+        "examples/contrast.json": "1c214d9608307aeeea4ff9acb42c820fcf98a023d601d648d456b64885a36527",
+        "examples/delayed-labels.json": "469573f9c1c89187c69005a314896459b56bd6b5b60d98c8ee59bb6c34738cf1",
+        "examples/inconsistent.json": "d0b2524464753f59ab23d1a7f81cbbabf5ac31c536827d52854cd18639b2fb72",
+        "references/delayed-feedback-mixture.md": "a8862438d7641e3b61e6b06e73bf27af7352aa07c12fbf08ae27f894ae4b7c89",
+        "references/forecasting-evidence.md": "db84a5e09239c3c9b48b8898c2b25c01ccef27fc6a8f8c179a92fe03dd475b14",
+        "references/grid-ambiguity.md": "7d77839feef21e5aa0585f1227f98ccd386836d12796337c1fd78ab96b8cf884",
+        "references/helper-contract.md": "78fc63f345bda3a7aac20a10ae9827e70059e97be91d92b79c708c6212a5d217",
+        "scripts/coherent_grid.py": "98319624d0838d1fb3189ee7a8fc69b1933e31a1449fb1bb42eaa812a8442ff0",
+        "scripts/delayed_mix.py": "aebbc6d2b73280a2ea9f1a89e798864503b21eeda6b6f0426253b46ccf7d0838",
+        "tests/test_coherent_grid.py": "cf493e7105dbbbd6a8da4a0c7dd25d135d5bcd233e82bd9e1a0c6d271ebf8572",
+        "tests/test_delayed_mix.py": "0820ffd9dce62f1d10e98afffaced195fe4a3745c2a96fe31fac16b9e6c83baf"
+      },
+      "last_change_note": "Preserve exact finite grid law ambiguity and witnesses; add delayed feedback finite-law expert mixture with as-of lane assignment and conditional fixed-expert regret certificate.",
+      "name": "forecasting-and-coherent-scenarios",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/forecasting-and-coherent-scenarios.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "77d798ff323d3e8bbf1f3270831108d39dba8058b6661f282264aeed1d63b6c0",
         "agents/openai.yaml": "481024184fd340bbd6bdb889b5a77aa1f499c9ce59967a794a3d494eb96514fa",
         "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
@@ -3703,6 +3728,26 @@
     },
     {
       "files": {
+        "SKILL.md": "d84ab9c3ec514de2ee30a4c2024ae011b622729d2886240417c0bcf44165062f",
+        "agents/openai.yaml": "6000df89a5ff2badec16ce83ab4ab354b03bc2b150724c29a3165ee398b6a74e",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/late-separation.json": "3fd125929d886a70a1a7ad2931bb4a6a7a1b073af0077019f7af1675f6b77ea8",
+        "references/backward-construction.md": "817298a00fab9ea4785e6945052e6be6c10e44550e535f46fa3ac67716915f61",
+        "references/precursor-frontier.md": "36e96d1f22026822711b084a703ba9a7d205b0994b0e58b55183aff8139502d2",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "references/trajectory-contract.md": "1ff74ef1b721ce40a838534138818c15844d89a598a21be17972f113a60cee98",
+        "scripts/precursor_frontier.py": "20445f6894b3fa52c3ba147c002e1d8a8adee84e6ea8d4a5d303f8eb6251e9e7",
+        "tests/test_precursor_frontier.py": "305578ae5d4cca1f95560ced2bdfce29bb07e4af2aa6570993241818e49a519a"
+      },
+      "last_change_note": "Preserve backward and scalar precursor-window constructions including historical trajectory coverage; add exact persistent-world event/non-event backward viability and earliest equal-record separation frontier.",
+      "name": "reverse-scenario-discovery",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/reverse-scenario-discovery.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
+    },
+    {
+      "files": {
         "SKILL.md": "ad3d146086cf0d84630d2074b9f351a9b662cb3376123698c59d218b992ed2bf",
         "agents/openai.yaml": "4fdcbed4a65c3130ff9db98bc73d1fb2f6663e897cc608266594858ec687f389",
         "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
@@ -3714,6 +3759,38 @@
       "source": "provenance/reconciliation/reversible-change-checkpoint.json",
       "status": "ADMITTED",
       "version": "unversioned"
+    },
+    {
+      "files": {
+        "SKILL.md": "e50a06b7cce3a96f96032a6a92a729e3aacc838d4a70b1e980b28a3b5e8cc086",
+        "agents/openai.yaml": "f2e3744d0fe341b6b25532c48ead045f2d8c41ea2c9c08e7be6da6229a119902",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/accrued-offsets.json": "c361ff46e46b10dc96e187cb0afe6c78342e42e3f35ee63cd715a6660d766a74",
+        "examples/catalytic_allocation.json": "9b8cb11d153d723749f3a7bdab50111abf979d8588442f981c0d1281b47be86a",
+        "examples/recourse-infeasible.json": "945a3d34aa77dd2d03605cbe1f680081609dd27ed9d3a9cac602946dedc9695b",
+        "examples/recourse.json": "44a595aa458e87c1ec684f8438c61b23d91f7c5bfed729c1d0b3c93990a60809",
+        "examples/stock_buffer.json": "35cac7a7275ac6ba58ee4acb6a196651f4913e3bdee2e85f4db2853bd061dc3a",
+        "references/bounds-and-pairing.md": "5285c98dcfd9a0caf9a7c2fafdad4fa5dda97567ce6b5a46c04e2f91432b57f9",
+        "references/finite-recourse.md": "ccf244270013430e1d39e3a2bca48b109075f982968fe89cf50b0322d463884d",
+        "references/multistage-recourse.md": "90f14c49403dc02f9fbf7294742641ec22a564a6b5a38833b158515d4e3da861",
+        "references/policy-bounds.md": "024905d85efb78cf61110abf61de07a6bc6e9f2c26f320957ae5f41576a4e711",
+        "references/policy-construction.md": "12356e16cff0e9622599b0bd3d847fdcc2dce641835a9334b39ac7d9c3d3568b",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "references/stock-envelope-control.md": "6c7daf5fedfdf25d32bc44b687baacb3988799208103cc7ffc6f964eb693376e",
+        "scripts/finite_recourse.py": "0de57f14b37f58e6f2760c4b549c1907d7e8eb80a72ceaf226ebcd862011eaf3",
+        "scripts/multistage_recourse.py": "339ec79d3cad091ea3230795f896c421e22ca0d944152d1539078713597f494b",
+        "scripts/stock_envelope.py": "074747a7b88fa69d48a8feb794422bd6c91adc2f4127d7a62ce6159a082b0ddb",
+        "scripts/w15_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "tests/test_finite_recourse.py": "8661e05171b03e4fa63e229455608a23249f018079087c386af1b0ae33b5ad5d",
+        "tests/test_multistage_recourse.py": "6205f08b0149a4f6227cfdcdc9c28a6d3b9b7a53a1d86a4142295d60690dbaa5",
+        "tests/test_stock_envelope.py": "12de2bab4abf2f0864cb03ff592243208692d05a821023ace00d4c4338d8b241"
+      },
+      "last_change_note": "Preserve exact finite two-stage recourse and scalar envelope operations; add exact finite multistage nonanticipative maximin with action-dependent observations and accumulated world payoff offsets.",
+      "name": "robust-intervention-designer",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/robust-intervention-designer.json",
+      "status": "ADMITTED",
+      "version": "1.3-local"
     },
     {
       "files": {

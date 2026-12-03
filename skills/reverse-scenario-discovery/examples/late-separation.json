@@ -1,0 +1,77 @@
+{
+  "deadline": 1,
+  "worlds": {
+    "benign": {
+      "edges": [
+        [
+          [
+            "s",
+            "m"
+          ]
+        ],
+        [
+          [
+            "m",
+            "z"
+          ]
+        ]
+      ],
+      "event_states": [
+        [],
+        [],
+        []
+      ],
+      "initial": [
+        "s"
+      ],
+      "layers": [
+        {
+          "s": "start"
+        },
+        {
+          "m": "x"
+        },
+        {
+          "z": "good"
+        }
+      ]
+    },
+    "event": {
+      "edges": [
+        [
+          [
+            "s",
+            "m"
+          ]
+        ],
+        [
+          [
+            "m",
+            "z"
+          ]
+        ]
+      ],
+      "event_states": [
+        [],
+        [],
+        [
+          "z"
+        ]
+      ],
+      "initial": [
+        "s"
+      ],
+      "layers": [
+        {
+          "s": "start"
+        },
+        {
+          "m": "x"
+        },
+        {
+          "z": "bad"
+        }
+      ]
+    }
+  }
+}

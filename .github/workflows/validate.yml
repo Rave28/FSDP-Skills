@@ -429,3 +429,25 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/strategic-game-equilibrium-reasoning/tests -v
           python3 -B skills/strategic-game-equilibrium-reasoning/scripts/common_recommendation.py skills/strategic-game-equilibrium-reasoning/examples/common-recommendation.json
+      - name: W06L1.1 delayed feedback and preserved coherent law regressions
+        run: |
+          python3 -m venv "$RUNNER_TEMP/w06l1-forecast-venv"
+          printf '%s\n' \
+            'sympy==1.14.0 --hash=sha256:e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5' \
+            'mpmath==1.3.0 --hash=sha256:a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c' \
+            'numpy==2.3.5 --hash=sha256:fffe29a1ef00883599d1dc2c51aa2e5d80afe49523c261a74933df395c15c520' \
+            'scipy==1.17.0 --hash=sha256:00fb5f8ec8398ad90215008d8b6009c9db9fa924fd4c7d6be307c6f945f9cd73' > "$RUNNER_TEMP/w06l1-forecast-requirements.txt"
+          py="$RUNNER_TEMP/w06l1-forecast-venv/bin/python"
+          "$py" -m pip --isolated --disable-pip-version-check install --index-url https://pypi.org/simple --only-binary=:all: --require-hashes --no-deps --no-cache-dir -r "$RUNNER_TEMP/w06l1-forecast-requirements.txt"
+          "$py" -m pip check
+          "$py" -B -c 'import numpy, scipy, sympy, mpmath; assert (numpy.__version__, scipy.__version__, sympy.__version__, mpmath.__version__) == ("2.3.5", "1.17.0", "1.14.0", "1.3.0")'
+          "$py" -B -m unittest discover -s skills/forecasting-and-coherent-scenarios/tests -v
+          "$py" -B skills/forecasting-and-coherent-scenarios/scripts/delayed_mix.py skills/forecasting-and-coherent-scenarios/examples/delayed-labels.json
+      - name: W06L1.2 exact persistent-world precursor frontier
+        run: |
+          python3 -B -m unittest discover -s skills/reverse-scenario-discovery/tests -v
+          python3 -B skills/reverse-scenario-discovery/scripts/precursor_frontier.py skills/reverse-scenario-discovery/examples/late-separation.json
+      - name: W06L1.3 multistage robust recourse and preserved policy regressions
+        run: |
+          python3 -B -m unittest discover -s skills/robust-intervention-designer/tests -v
+          python3 -B skills/robust-intervention-designer/scripts/multistage_recourse.py skills/robust-intervention-designer/examples/accrued-offsets.json
