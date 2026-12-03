@@ -1,0 +1,31 @@
+{
+  "base_main": "2b2f24847d110c34ce9e3bf7ddf309cdd93af52f",
+  "candidate_files": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "e6076fb14084065303d6fd7ef72a27e42da46169981962e583faf5ae33d3a16c",
+    "agents/openai.yaml": "2b54ae4844c5ada7252d4249e36077a5c76b11e79f309c63d6198af687ae39f2",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "references/shared/agent-first-clis.md": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
+    "references/source-lineage.md": "f7d4b4ce0a6a55ad24194d3ff6819397a469effbf51fb27a25707b33d07f7654"
+  },
+  "candidate_tree": "e9ade9772af6faabc3fdcde22171dfb49f93491a",
+  "checks": {
+    "CI": "NOT_RUN",
+    "executable_scripts": 0,
+    "full_repository_checks": "PENDING",
+    "local_git_workflow_trial": "NOT_RUN",
+    "skill_structure": "PASS"
+  },
+  "native_installation": "NOT_VERIFIED",
+  "note": "Admit the public MIT-derived general-purpose Git workflow owner, preserving explicit authorization and dirty-worktree boundaries.",
+  "owner": "git-workflow-and-versioning",
+  "public_source": {
+    "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "license": "MIT",
+    "repository": "https://github.com/addyosmani/agent-skills",
+    "upstream_entry_blob": "29032bb413f69037f13a3a0c1b0ecea2336be514"
+  },
+  "rollback": "Review an isolated corrective commit; do not rewrite history or restore private details automatically.",
+  "schema": "FSDP_SCOPED_ADMISSION_OR_CORRECTION_1",
+  "status": "LOCAL_CANDIDATE_FULL_REPOSITORY_GATES_PENDING"
+}
