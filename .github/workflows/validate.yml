@@ -371,3 +371,21 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/information-privacy-and-disclosure/tests -v
           python3 -B skills/information-privacy-and-disclosure/scripts/graph_release.py skills/information-privacy-and-disclosure/examples/graph-release.json
+      - name: W06J1.1 shared-domain fault-tolerant experiment design and preserved regressions
+        run: |
+          python3 -B -m unittest discover -s skills/scientific-experiment-architect/scripts -p 'test_*.py' -v
+          python3 -B -m unittest discover -s skills/scientific-experiment-architect/tests -v
+          python3 -B skills/scientific-experiment-architect/scripts/fault_domain_design.py skills/scientific-experiment-architect/examples/fault-domains.json
+      - name: W06J1.2 lineage-disjoint contrast acquisition and preserved dataset regressions
+        run: |
+          python3 -B -m unittest discover -s skills/scientific-dataset-engineering/tests -v
+          python3 -B skills/scientific-dataset-engineering/scripts/contrast_pairs.py skills/scientific-dataset-engineering/examples/independent-contrasts.json
+      - name: W06J1.3 selective joint-signature oracle and preserved regressions
+        run: |
+          python3 -B -m unittest discover -s skills/scenario-oracle-engineering/scripts -p 'test_*.py' -v
+          python3 -B -m unittest discover -s skills/scenario-oracle-engineering/tests -v
+          python3 -B skills/scenario-oracle-engineering/scripts/selective_oracle.py skills/scenario-oracle-engineering/examples/joint-verdict.json
+      - name: W06J1.4 shared-world benchmark bounds and preserved sensitivity regressions
+        run: |
+          python3 -B -m unittest discover -s skills/benchmark-integrity-diagnosis/tests -v
+          python3 -B skills/benchmark-integrity-diagnosis/scripts/joint_completion.py skills/benchmark-integrity-diagnosis/examples/joint-completions.json

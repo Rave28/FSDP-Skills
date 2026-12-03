@@ -1,0 +1,53 @@
+{
+  "mode": "quarantine",
+  "rows": [
+    {
+      "id": "A",
+      "groups": [
+        "root:a"
+      ],
+      "side": "train",
+      "stratum": "r",
+      "weight": 1
+    },
+    {
+      "id": "B",
+      "groups": [
+        "root:b"
+      ],
+      "side": "test",
+      "stratum": "r",
+      "weight": 1
+    },
+    {
+      "id": "ab",
+      "groups": [
+        "root:a",
+        "root:b"
+      ],
+      "side": "free",
+      "stratum": "r",
+      "weight": 2
+    },
+    {
+      "id": "ac",
+      "groups": [
+        "root:a",
+        "root:c"
+      ],
+      "side": "free",
+      "stratum": "r",
+      "weight": 3
+    },
+    {
+      "id": "cb",
+      "groups": [
+        "root:c",
+        "root:b"
+      ],
+      "side": "free",
+      "stratum": "r",
+      "weight": 1
+    }
+  ]
+}

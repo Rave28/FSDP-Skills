@@ -1,0 +1,8 @@
+{
+  "input_basis":[[1,0],[0,1]],"readout":[[1,0],[0,1]],"target":[[1,0],[0,1]],
+  "stages":[{"id":"correction_stage","nominal":[[1,0],[0,1]],"faults":[
+    {"id":"a","delta":[[0,1],[0,0]]},
+    {"id":"b","delta":[[1,-1],[0,0]]},
+    {"id":"c","delta":[[-1,0],[0,0]]}
+  ]}]
+}

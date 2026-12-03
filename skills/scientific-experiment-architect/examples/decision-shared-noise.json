@@ -1,0 +1,97 @@
+{
+  "worlds": [
+    {
+      "id": "normal_neg",
+      "prior": "18/25"
+    },
+    {
+      "id": "normal_pos",
+      "prior": "9/50"
+    },
+    {
+      "id": "fault_neg",
+      "prior": "1/50"
+    },
+    {
+      "id": "fault_pos",
+      "prior": "2/25"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "normal",
+      "loss": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "fault",
+      "loss": [
+        1,
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "probe1",
+      "duration": 1,
+      "penalty": "1/100",
+      "outcomes": [
+        "negative",
+        "positive"
+      ],
+      "likelihood": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "probe2",
+      "duration": 1,
+      "penalty": "1/100",
+      "outcomes": [
+        "negative",
+        "positive"
+      ],
+      "likelihood": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "budget": 2
+}

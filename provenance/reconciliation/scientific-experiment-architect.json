@@ -1,0 +1,649 @@
+{
+  "base_main": "121eb0311386fc2f8ad0f3d3536d8a415b30e391",
+  "base_tree": "3ab66be26f49c4344c6a22bb5092f0d1765615f1",
+  "decision": "ENHANCE_DISTINCT_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "e95915014552fbeea30fc395b04607e0b3fe8b18f6a1a5f0ab2703c92471e6dc",
+    "agents/openai.yaml": "3e9964f8ca85f3014cc3038e305f764ef24f319541819602de947a06914a08af",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/adaptive-routing.json": "f49bc2cd01877ffa1cc5e7cce9b0eeeb5c16bb27962166a313ca436c499e3bd4",
+    "examples/curtail-majority.json": "139baeaeaa679f6851519a010243fcc173090c7db9588b5abf40c8f45d96e2ca",
+    "examples/decision-noisy-routing.json": "457c31273e67a620c80951439c328d6774c681c27dfe0743a8a188268e12ed70",
+    "examples/decision-rare-fault.json": "7711af3bd1a005e79ae4c1db6cb6572a4ad5baed61fc3b7bb05bcaed19ab5302",
+    "examples/decision-routing.json": "33b1fa0cdc5c4388d9575c3cfe1aea3f9f63684ced371198044b60f999b6a2c6",
+    "examples/decision-shared-noise.json": "6fbbf4a3b6fdd5a02e9a8ddbd428937d3852979d071793f3e8ca74585a9f0c57",
+    "examples/decision-xor.json": "24451fb5048c55ce10265b6db19bc5f78551e5ad5d064679b013cfe0acf76245",
+    "examples/failed-observation.json": "023f35785c62f14844b91b8f2a18567095d9b28106a4e152643be845d4ca3360",
+    "examples/fault-domains.json": "df829a67e8d037d1856c3f57b7b23c4a87f1579c77bb345dbc5f5e6f007213b8",
+    "examples/port-load-dual.json": "12a941fa76ea7b927a5201f99746e17efee98440e3ec49016408464701cb9022",
+    "examples/port-load-hybrid.json": "47132eb5d9a08ed05dc530a0675e7f393fa492b989c032f3d8e1289ac01d3015",
+    "examples/preparation.json": "dca5626bfdb7e2765b4b99ce71540f06104ef20df8769072956ddb6a6ae26e8d",
+    "examples/temporal-certificate.json": "b1ca19ba8868984888f387572595cc69e4fec301927b17ab4a3aee1927fef438",
+    "examples/temporal-window.json": "efa19c24f764bfb56c5219a37fe233dbe9bd2739461d54dd36bd98a5f458d5fa",
+    "references/conservation-compatible-excitation.md": "e799fbada32909c6e7af39a028d2cbe84cc356197f17e3625839e79d30a5f7ee",
+    "references/contact-aware-port-load.md": "3bbcd9b27d337b6ece14b21317b201bec3f3a275a4262424ba9d26c98ed81ee5",
+    "references/contrast-constructions.md": "0157007bb4e1b1749bc3d30383d6dabec7033748cb092cb0fb2b23b251bc429f",
+    "references/controlled-parameter-contrast.md": "fa8893ee4022d63c03972a46c9ea7e98843f925749bd40348a539e61e206b117",
+    "references/decision-focused-acquisition.md": "e0a3c5337abcdd6e0b68289ec9fb65c9422fa4bb22e83114a053708af415fe9c",
+    "references/decision-planner-contract.md": "0bff548b1baa035ed610f04c2fc69027da50ed9e7ac6489c398dda5a847eff79",
+    "references/decision-preserving-curtailment.md": "61774ed94d837d34e367bda3a2ff5951230f86598a5ea04fcfaa01d0026ac3e9",
+    "references/decision-source-notes.md": "6e8f1f2e7035d5f80391c6c19ae3b1b46e133b6063f16b228d587810452fc388",
+    "references/fault-domain-discrimination.md": "d82c7b15fa227d3b285faf442eabd26ff14f16a110dcacb12cf32d0400b02f2b",
+    "references/finite-experiment-planner.md": "956daa8dee60079488fa35b4345a2e3dea6bd1e9252e4395a1c7d9a1809e0394",
+    "references/protocol-and-handoffs.md": "fcdf4aca7aa8f924e169094f63fd1d9c5935a332a90f38db0da1d58c5c9a0727",
+    "references/research-basis.md": "230fe8895fa4d240e5e0a03fba65d77dfacb9623b6cf83c65c7f9fdb4707d4a7",
+    "references/state-changing-design.md": "12922b23bea86b80c263ab55c04ea7844e63139aac50b46441cae720cc63359a",
+    "references/temporal-nuisance-separation.md": "51b7507d6024ed03324f0272d7279e8d52448131bf1860513c022b6a6c94b226",
+    "scripts/curtail_fixed.py": "4c90dfb05c08cd844b21339a1b4030b7e0c665b80f47391cf7a1c886bb82b75a",
+    "scripts/decision_experiment.py": "7057724fcdf4421a721ee3150fa367113c8a9159b6a8ece198841e16be57ea86",
+    "scripts/experiment_tree.py": "d226bd3b2fd1ea53b0913b5b2b1da274306475f42b4e51544ae39c6091db46c6",
+    "scripts/fault_domain_design.py": "f0304a398bd8d21f1076d468e495440b380b03963e2109069556f489ff64bbe4",
+    "scripts/hybrid_thermal.py": "9e03efd318e90658e5d4936d083454d2a29c7d7adbca8cf6dfdf5346bf1d8ba8",
+    "scripts/port_load_record.py": "5fb0741b44fbfee0f244c9bb5a6b078d41ecd46f2d93cd6e9c9122e5703a7826",
+    "scripts/temporal_contrast.py": "586544336ffb42f3d3d922f49d892389e370cc890dec5166676e0c8aa2354948",
+    "scripts/test_dual_load.py": "3d48ab46a5f3142dd283c266bde04ae58634719c3ab6c18f8709df6e8148d8fa",
+    "scripts/test_hybrid_thermal.py": "a0b5042576d6b52893a914b211db48ebbcd2af4ebb23aa775b714ca5e7ad01fe",
+    "scripts/test_port_load_record.py": "a87c73fe033f990dc3b1dd53b7f1033d127fd07928572ddeb5f37db8a8add91f",
+    "scripts/test_temporal_contrast.py": "261d59c39b0e20fde6b4057577df39f1e9bf11fdc3a8ac63d0c755e4f8d1df93",
+    "tests/test_fault_domain_design.py": "5e79a8f0c59d012c5886c3f9874b0de76906f6799fd79aa29974b359c5b63242"
+  },
+  "functional_delta": "Preserve finite state-changing, decision-focused, curtailment, thermal and port-load experiments; add exact fixed-probe design against bounded shared-domain corruption with explicit collision witnesses.",
+  "limits": "Finite conditional model and local validation only; no field validation, actual evaluated learner benefit, installed skill mutation, or protected experiment execution.",
+  "local_evidence": {
+    "added": [
+      "examples/fault-domains.json",
+      "references/fault-domain-discrimination.md",
+      "scripts/fault_domain_design.py",
+      "tests/test_fault_domain_design.py"
+    ],
+    "all": 54,
+    "baseline_existing_tests": 48,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "19bca59c40c523987416155552a68844f8c7a77b75d049d57896a555190ec171",
+    "green": "PASS",
+    "new_regression_methods": 0,
+    "new_test_methods": 6,
+    "observed_example": {
+      "checked_budget_feasible_subsets": 15,
+      "effort": 4,
+      "minimum_domain_distance": 3,
+      "required_domain_distance": 3,
+      "selected": [
+        "a",
+        "c",
+        "d"
+      ],
+      "status": "OPTIMAL_IN_MODEL"
+    },
+    "preserved_cli_replay": {
+      "comparisons": 53,
+      "executed_comparisons": 24,
+      "records": [
+        {
+          "example": "adaptive-routing.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "86986d1f2b1c08b9b7aaefba86e304be5fd6f7603b5efd1b211dbb7ef756658f",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "curtail-majority.json",
+          "exit": 0,
+          "script": "curtail_fixed.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "d6c6832d34e492ced0b2a82f9e42109fa5c5246f7f4448c77277d9426c1001ca",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "decision-noisy-routing.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "c488becec8d19b8993d619407156579c6943ee0bd1c1f717e257149fe1a63541",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "decision-rare-fault.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "d95fbe7d3b7820fc7ca23fdb3aad53d37478a6586b08dc0bac6c39f5311194f8",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "decision-routing.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "b8db7c16b49dc6c03116926b73a04cb3841628ac78a41dd0fcd9596ea2fd3f8f",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "decision-shared-noise.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "b3118ae9554eca795fdc0063ba52c4a00d2f6854b8dd04822466fd8301c08907",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "decision-xor.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "41542187d825f74aae89eb21c9cc036de321f4f4d1f5752e9a29c9eb057c6e9a",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "failed-observation.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "afd547cb3f9758a18d4005d384b7e1504dd4ac3e17f0f4fd5d91c6a6a0aee5f6",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "port-load-dual.json",
+          "exit": 0,
+          "script": "port_load_record.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "5e936510356f2509c3db5e9f8fdb8cacc7d7535f52c9882e276f27984326c552",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "port-load-hybrid.json",
+          "exit": 0,
+          "script": "port_load_record.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "85b6f471d65c96a8c9d4049d381c3d628925b419ffcd00ecfb3f9de739e3f679",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "preparation.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "f1388e2a2c68c9adef47f3d4cdb5ee67702a6c5331b57b1cfbbbbf39fef28357",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "temporal-certificate.json",
+          "exit": 0,
+          "script": "temporal_contrast.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "15f3e0a58b64891ad8a567856e6096cee0669a5886f286e4f7e8c94c143fbe94",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "temporal-window.json",
+          "exit": 0,
+          "script": "temporal_contrast.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "6f2e58ba75cd46a71ca2c59f9f3c1637e1d95c331f31563cc107e379f346fc27",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "adaptive-routing.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "86986d1f2b1c08b9b7aaefba86e304be5fd6f7603b5efd1b211dbb7ef756658f",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "curtail-majority.json",
+          "exit": 0,
+          "script": "curtail_fixed.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "d6c6832d34e492ced0b2a82f9e42109fa5c5246f7f4448c77277d9426c1001ca",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "decision-noisy-routing.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "c488becec8d19b8993d619407156579c6943ee0bd1c1f717e257149fe1a63541",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "decision-rare-fault.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "d95fbe7d3b7820fc7ca23fdb3aad53d37478a6586b08dc0bac6c39f5311194f8",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "decision-routing.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "b8db7c16b49dc6c03116926b73a04cb3841628ac78a41dd0fcd9596ea2fd3f8f",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "decision-shared-noise.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "b3118ae9554eca795fdc0063ba52c4a00d2f6854b8dd04822466fd8301c08907",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "decision-xor.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "41542187d825f74aae89eb21c9cc036de321f4f4d1f5752e9a29c9eb057c6e9a",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "failed-observation.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "afd547cb3f9758a18d4005d384b7e1504dd4ac3e17f0f4fd5d91c6a6a0aee5f6",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "port-load-dual.json",
+          "exit": 0,
+          "script": "port_load_record.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "5e936510356f2509c3db5e9f8fdb8cacc7d7535f52c9882e276f27984326c552",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "port-load-hybrid.json",
+          "exit": 0,
+          "script": "port_load_record.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "85b6f471d65c96a8c9d4049d381c3d628925b419ffcd00ecfb3f9de739e3f679",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "preparation.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "f1388e2a2c68c9adef47f3d4cdb5ee67702a6c5331b57b1cfbbbbf39fef28357",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "temporal-certificate.json",
+          "exit": 0,
+          "script": "temporal_contrast.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "15f3e0a58b64891ad8a567856e6096cee0669a5886f286e4f7e8c94c143fbe94",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "temporal-window.json",
+          "exit": 0,
+          "script": "temporal_contrast.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "6f2e58ba75cd46a71ca2c59f9f3c1637e1d95c331f31563cc107e379f346fc27",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "adaptive-routing.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "history/653c8ceb3a655fc2a2bd4bdb26fa468807788dc17204b1031384be238c238080",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "86986d1f2b1c08b9b7aaefba86e304be5fd6f7603b5efd1b211dbb7ef756658f",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "failed-observation.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "history/653c8ceb3a655fc2a2bd4bdb26fa468807788dc17204b1031384be238c238080",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "afd547cb3f9758a18d4005d384b7e1504dd4ac3e17f0f4fd5d91c6a6a0aee5f6",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "preparation.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "history/653c8ceb3a655fc2a2bd4bdb26fa468807788dc17204b1031384be238c238080",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "f1388e2a2c68c9adef47f3d4cdb5ee67702a6c5331b57b1cfbbbbf39fef28357",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "adaptive-routing.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "history/b8ad14b6bf8c97181fbeb42179460cbc497adcd94eab85a64dbe83bd5c95487f",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "86986d1f2b1c08b9b7aaefba86e304be5fd6f7603b5efd1b211dbb7ef756658f",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "failed-observation.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "history/b8ad14b6bf8c97181fbeb42179460cbc497adcd94eab85a64dbe83bd5c95487f",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "afd547cb3f9758a18d4005d384b7e1504dd4ac3e17f0f4fd5d91c6a6a0aee5f6",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "preparation.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "history/b8ad14b6bf8c97181fbeb42179460cbc497adcd94eab85a64dbe83bd5c95487f",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "f1388e2a2c68c9adef47f3d4cdb5ee67702a6c5331b57b1cfbbbbf39fef28357",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "adaptive-routing.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "86986d1f2b1c08b9b7aaefba86e304be5fd6f7603b5efd1b211dbb7ef756658f",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "curtail-majority.json",
+          "exit": 0,
+          "script": "curtail_fixed.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "d6c6832d34e492ced0b2a82f9e42109fa5c5246f7f4448c77277d9426c1001ca",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "decision-noisy-routing.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "c488becec8d19b8993d619407156579c6943ee0bd1c1f717e257149fe1a63541",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "decision-rare-fault.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "d95fbe7d3b7820fc7ca23fdb3aad53d37478a6586b08dc0bac6c39f5311194f8",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "decision-routing.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "b8db7c16b49dc6c03116926b73a04cb3841628ac78a41dd0fcd9596ea2fd3f8f",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "decision-shared-noise.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "b3118ae9554eca795fdc0063ba52c4a00d2f6854b8dd04822466fd8301c08907",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "decision-xor.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "41542187d825f74aae89eb21c9cc036de321f4f4d1f5752e9a29c9eb057c6e9a",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "failed-observation.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "afd547cb3f9758a18d4005d384b7e1504dd4ac3e17f0f4fd5d91c6a6a0aee5f6",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "port-load-dual.json",
+          "exit": 0,
+          "script": "port_load_record.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "5e936510356f2509c3db5e9f8fdb8cacc7d7535f52c9882e276f27984326c552",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "port-load-hybrid.json",
+          "exit": 0,
+          "script": "port_load_record.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "85b6f471d65c96a8c9d4049d381c3d628925b419ffcd00ecfb3f9de739e3f679",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "preparation.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "f1388e2a2c68c9adef47f3d4cdb5ee67702a6c5331b57b1cfbbbbf39fef28357",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "temporal-certificate.json",
+          "exit": 0,
+          "script": "temporal_contrast.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "15f3e0a58b64891ad8a567856e6096cee0669a5886f286e4f7e8c94c143fbe94",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "temporal-window.json",
+          "exit": 0,
+          "script": "temporal_contrast.py",
+          "source": "history/c9e0f11db16ac310da0c9e9a0a562dd838b3a993e6a9b5752fe00925f74bcfc7",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "6f2e58ba75cd46a71ca2c59f9f3c1637e1d95c331f31563cc107e379f346fc27",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "adaptive-routing.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "history/e60d42fbb49b75bccf85266d97d4435210e12764d5b6fccaea43baff448a8a64",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "86986d1f2b1c08b9b7aaefba86e304be5fd6f7603b5efd1b211dbb7ef756658f",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "decision-noisy-routing.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "history/e60d42fbb49b75bccf85266d97d4435210e12764d5b6fccaea43baff448a8a64",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "c488becec8d19b8993d619407156579c6943ee0bd1c1f717e257149fe1a63541",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "decision-rare-fault.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "history/e60d42fbb49b75bccf85266d97d4435210e12764d5b6fccaea43baff448a8a64",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "d95fbe7d3b7820fc7ca23fdb3aad53d37478a6586b08dc0bac6c39f5311194f8",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "decision-routing.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "history/e60d42fbb49b75bccf85266d97d4435210e12764d5b6fccaea43baff448a8a64",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "b8db7c16b49dc6c03116926b73a04cb3841628ac78a41dd0fcd9596ea2fd3f8f",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "decision-shared-noise.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "history/e60d42fbb49b75bccf85266d97d4435210e12764d5b6fccaea43baff448a8a64",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "b3118ae9554eca795fdc0063ba52c4a00d2f6854b8dd04822466fd8301c08907",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "decision-xor.json",
+          "exit": 0,
+          "script": "decision_experiment.py",
+          "source": "history/e60d42fbb49b75bccf85266d97d4435210e12764d5b6fccaea43baff448a8a64",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "41542187d825f74aae89eb21c9cc036de321f4f4d1f5752e9a29c9eb057c6e9a",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "failed-observation.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "history/e60d42fbb49b75bccf85266d97d4435210e12764d5b6fccaea43baff448a8a64",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "afd547cb3f9758a18d4005d384b7e1504dd4ac3e17f0f4fd5d91c6a6a0aee5f6",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "preparation.json",
+          "exit": 0,
+          "script": "experiment_tree.py",
+          "source": "history/e60d42fbb49b75bccf85266d97d4435210e12764d5b6fccaea43baff448a8a64",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "f1388e2a2c68c9adef47f3d4cdb5ee67702a6c5331b57b1cfbbbbf39fef28357",
+          "verification_mode": "EXECUTED_COMPARISON"
+        }
+      ]
+    },
+    "red": "EXPECTED_MISSING_NEW_MODULE",
+    "unchanged": 38
+  },
+  "name": "scientific-experiment-architect",
+  "owner_tree": "4b83762e99532eeb2a2aec5f06096453dff7ebe6",
+  "package_sha256": "4361285003988fcf2a54437411ebd6d7e2adca81c94038b1c9e735b6fafaeb9d",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped owner admission and receipt updates through PR; original source packages remain available by digest. Do not change unrelated owners.",
+  "source": {
+    "backup_entry_sha256": "9e45d6a8f72ab2dfdbbae68aca6d4e3e03f26748c2b2c54330810e66970a09a2",
+    "backup_tree": "4e31e32df4c53f382d7d11ae4744cd8ba7dc5067",
+    "capsule_owner_map": "L1/SOURCE_CLOSURE.json",
+    "capsule_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "historical_git_trees": [
+      "75017022ff568547efa9701f83254cd7e0498df4",
+      "ef2ce3f4b2b26b325625735dffe2c4b0b6142255",
+      "4e31e32df4c53f382d7d11ae4744cd8ba7dc5067",
+      "80111142cccd9555e3fa84a3b7cb5e7c09bcbfd9"
+    ],
+    "historical_package_sha256s": [
+      "393ffc823f555639f0144dda849f83043c9b2247e25e15e8743990a6196333f5",
+      "c0c68efbcacb890dd97fb3373dfbdd5e7fa7529b5dd71d961f975b3460009307",
+      "5599d3725f9fd78c887a911040dde9c46c9321d370e94041a8f64b8237e77916",
+      "5e69523bff430c96f32639cb1b21b916b7917c19b70001ee6ae118d903b85931"
+    ],
+    "historical_tree_count": 4,
+    "installed_source_entry_sha256": "9e45d6a8f72ab2dfdbbae68aca6d4e3e03f26748c2b2c54330810e66970a09a2",
+    "installed_source_tree": "4e31e32df4c53f382d7d11ae4744cd8ba7dc5067",
+    "seed_entry_sha256": "9e45d6a8f72ab2dfdbbae68aca6d4e3e03f26748c2b2c54330810e66970a09a2",
+    "seed_status": "MATCHING_ENTRY_BYTES",
+    "source_selection": "Current mounted bytes match recovered mount tree; preserve all current files except additive SKILL.md. Historical narrower trees retained offline; old executable cases matched."
+  },
+  "version": "1.7-local"
+}

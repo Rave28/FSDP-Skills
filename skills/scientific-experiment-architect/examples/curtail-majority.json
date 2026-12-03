@@ -1,0 +1,78 @@
+{
+  "scope": "Three binary reads, frozen majority decision, fair independent words for illustrative mean only",
+  "support_complete": true,
+  "traces": [
+    {
+      "observations": [
+        "0",
+        "0",
+        "0"
+      ],
+      "decision": "0",
+      "mass": "1/8"
+    },
+    {
+      "observations": [
+        "0",
+        "0",
+        "1"
+      ],
+      "decision": "0",
+      "mass": "1/8"
+    },
+    {
+      "observations": [
+        "0",
+        "1",
+        "0"
+      ],
+      "decision": "0",
+      "mass": "1/8"
+    },
+    {
+      "observations": [
+        "0",
+        "1",
+        "1"
+      ],
+      "decision": "1",
+      "mass": "1/8"
+    },
+    {
+      "observations": [
+        "1",
+        "0",
+        "0"
+      ],
+      "decision": "0",
+      "mass": "1/8"
+    },
+    {
+      "observations": [
+        "1",
+        "0",
+        "1"
+      ],
+      "decision": "1",
+      "mass": "1/8"
+    },
+    {
+      "observations": [
+        "1",
+        "1",
+        "0"
+      ],
+      "decision": "1",
+      "mass": "1/8"
+    },
+    {
+      "observations": [
+        "1",
+        "1",
+        "1"
+      ],
+      "decision": "1",
+      "mass": "1/8"
+    }
+  ]
+}

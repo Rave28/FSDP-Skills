@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "deadline": 4,
+  "worlds": {
+    "a": "H0",
+    "b": "H1"
+  },
+  "actions": {
+    "fragile": 1
+  },
+  "states": {
+    "a_raw": {
+      "world": "a",
+      "transitions": {
+        "fragile": [
+          {
+            "observation": "H0",
+            "next": "a_spent"
+          },
+          {
+            "observation": "missing",
+            "next": "a_spent"
+          }
+        ]
+      }
+    },
+    "a_spent": {
+      "world": "a",
+      "transitions": {}
+    },
+    "b_raw": {
+      "world": "b",
+      "transitions": {
+        "fragile": [
+          {
+            "observation": "H1",
+            "next": "b_spent"
+          },
+          {
+            "observation": "missing",
+            "next": "b_spent"
+          }
+        ]
+      }
+    },
+    "b_spent": {
+      "world": "b",
+      "transitions": {}
+    }
+  },
+  "initial": [
+    "a_raw",
+    "b_raw"
+  ]
+}

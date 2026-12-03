@@ -1,0 +1,48 @@
+{
+  "context": "synthetic-reset",
+  "target": "simulated-guard",
+  "control": {
+    "attempt_id": "control-1",
+    "context": "synthetic-reset",
+    "target": "simulated-guard",
+    "events": [
+      "delivered",
+      "accepted",
+      "used"
+    ],
+    "complete": true
+  },
+  "challenge": {
+    "attempt_id": "challenge-1",
+    "context": "synthetic-reset",
+    "target": "simulated-guard",
+    "events": [
+      "delivered",
+      "rejected"
+    ],
+    "complete": true
+  },
+  "control_rule": {
+    "opportunity": [
+      "delivered"
+    ],
+    "required_after": [
+      "accepted",
+      "used"
+    ],
+    "forbidden_after": [
+      "rejected"
+    ]
+  },
+  "challenge_rule": {
+    "opportunity": [
+      "delivered"
+    ],
+    "required_after": [
+      "rejected"
+    ],
+    "forbidden_after": [
+      "used"
+    ]
+  }
+}

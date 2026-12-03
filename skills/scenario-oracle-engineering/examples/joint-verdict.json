@@ -1,0 +1,48 @@
+{
+  "checks": [
+    "x",
+    "y"
+  ],
+  "quotas": {
+    "ACCEPT": 2,
+    "FAULT": 2
+  },
+  "worlds": [
+    {
+      "id": "a",
+      "label": "ACCEPT",
+      "weight": 1,
+      "outcomes": {
+        "x": "PASS",
+        "y": "PASS"
+      }
+    },
+    {
+      "id": "b",
+      "label": "ACCEPT",
+      "weight": 1,
+      "outcomes": {
+        "x": "FAIL",
+        "y": "FAIL"
+      }
+    },
+    {
+      "id": "c",
+      "label": "FAULT",
+      "weight": 1,
+      "outcomes": {
+        "x": "PASS",
+        "y": "FAIL"
+      }
+    },
+    {
+      "id": "d",
+      "label": "FAULT",
+      "weight": 1,
+      "outcomes": {
+        "x": "FAIL",
+        "y": "PASS"
+      }
+    }
+  ]
+}

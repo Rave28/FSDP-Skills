@@ -1,0 +1,134 @@
+{
+  "worlds": [
+    {
+      "id": "w0",
+      "prior": "1/4"
+    },
+    {
+      "id": "w1",
+      "prior": "1/4"
+    },
+    {
+      "id": "w2",
+      "prior": "1/4"
+    },
+    {
+      "id": "w3",
+      "prior": "1/4"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "zero",
+      "loss": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "one",
+      "loss": [
+        1,
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "route",
+      "duration": 1,
+      "penalty": 0,
+      "outcomes": [
+        "left",
+        "right"
+      ],
+      "likelihood": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/4",
+          "3/4"
+        ]
+      ]
+    },
+    {
+      "id": "left",
+      "duration": 2,
+      "penalty": 0,
+      "outcomes": [
+        "zero",
+        "one",
+        "missing"
+      ],
+      "likelihood": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "right",
+      "duration": 2,
+      "penalty": 0,
+      "outcomes": [
+        "zero",
+        "one",
+        "missing"
+      ],
+      "likelihood": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "budget": 3
+}

@@ -1,0 +1,48 @@
+{
+  "error_domains": 1,
+  "budget": 4,
+  "probes": [
+    {
+      "id": "a",
+      "domain": "g1",
+      "effort": 1
+    },
+    {
+      "id": "b",
+      "domain": "g1",
+      "effort": 1
+    },
+    {
+      "id": "c",
+      "domain": "g2",
+      "effort": 1
+    },
+    {
+      "id": "d",
+      "domain": "g3",
+      "effort": 2
+    }
+  ],
+  "worlds": [
+    {
+      "id": "u",
+      "target": "A",
+      "readings": {
+        "a": "0",
+        "b": "0",
+        "c": "0",
+        "d": "0"
+      }
+    },
+    {
+      "id": "v",
+      "target": "B",
+      "readings": {
+        "a": "1",
+        "b": "1",
+        "c": "1",
+        "d": "1"
+      }
+    }
+  ]
+}

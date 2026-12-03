@@ -1,0 +1,97 @@
+{
+  "labels": [
+    "a",
+    "b",
+    "c"
+  ],
+  "views": {
+    "reading_only": [
+      "reading"
+    ]
+  },
+  "required_strata": {
+    "evaluation": [
+      "observed",
+      "rare-regime"
+    ]
+  },
+  "rows": [
+    {
+      "id": "case-01",
+      "split": "development",
+      "stratum": "observed",
+      "groups": [
+        "specimen:shared"
+      ],
+      "weight": 1,
+      "observations": {
+        "reading": 0
+      },
+      "reference": {
+        "basis": "hypothetical sound outer label set, not a weak-model guess",
+        "compatible_labels": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "case-02",
+      "split": "development",
+      "stratum": "observed",
+      "groups": [
+        "specimen:2"
+      ],
+      "weight": 1,
+      "observations": {
+        "reading": 0
+      },
+      "reference": {
+        "basis": "hypothetical sound outer label set, not a weak-model guess",
+        "compatible_labels": [
+          "b",
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "case-03",
+      "split": "development",
+      "stratum": "observed",
+      "groups": [
+        "specimen:3"
+      ],
+      "weight": 1,
+      "observations": {
+        "reading": 0
+      },
+      "reference": {
+        "basis": "hypothetical sound outer label set, not a weak-model guess",
+        "compatible_labels": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "case-04",
+      "split": "evaluation",
+      "stratum": "observed",
+      "groups": [
+        "specimen:shared"
+      ],
+      "weight": 1,
+      "observations": {
+        "reading": 1
+      },
+      "reference": {
+        "basis": "hypothetical sound outer label set, not a weak-model guess",
+        "compatible_labels": [
+          "a",
+          "b",
+          "c"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "deadline": 3,
+  "worlds": {
+    "h0": "H0",
+    "h1": "H1"
+  },
+  "actions": {
+    "prepare": 1,
+    "probe": 1
+  },
+  "states": {
+    "h0_raw": {
+      "world": "h0",
+      "transitions": {
+        "prepare": [
+          {
+            "observation": "ack",
+            "next": "h0_ready"
+          }
+        ],
+        "probe": [
+          {
+            "observation": "flat",
+            "next": "h0_spent"
+          }
+        ]
+      }
+    },
+    "h0_ready": {
+      "world": "h0",
+      "transitions": {
+        "probe": [
+          {
+            "observation": "h0",
+            "next": "h0_spent"
+          }
+        ]
+      }
+    },
+    "h0_spent": {
+      "world": "h0",
+      "transitions": {}
+    },
+    "h1_raw": {
+      "world": "h1",
+      "transitions": {
+        "prepare": [
+          {
+            "observation": "ack",
+            "next": "h1_ready"
+          }
+        ],
+        "probe": [
+          {
+            "observation": "flat",
+            "next": "h1_spent"
+          }
+        ]
+      }
+    },
+    "h1_ready": {
+      "world": "h1",
+      "transitions": {
+        "probe": [
+          {
+            "observation": "h1",
+            "next": "h1_spent"
+          }
+        ]
+      }
+    },
+    "h1_spent": {
+      "world": "h1",
+      "transitions": {}
+    }
+  },
+  "initial": [
+    "h0_raw",
+    "h1_raw"
+  ]
+}

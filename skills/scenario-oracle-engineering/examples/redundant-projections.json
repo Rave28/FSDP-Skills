@@ -1,0 +1,14 @@
+{
+  "input_basis": [[1,0,0],[0,1,0],[0,0,1]],
+  "readout": [[1,0,0],[0,1,1]],
+  "target": [[1,0,0],[0,0,0]],
+  "check_cross_stage_pairs": true,
+  "stages": [
+    {"id":"first_filter","nominal":[[1,0,0],[0,0,0],[0,0,0]],"faults":[
+      {"id":"first_a","left":[0,1,0],"right":[0,1,0]},
+      {"id":"first_b","left":[0,0,1],"right":[0,0,1]}]},
+    {"id":"second_filter","nominal":[[1,0,0],[0,0,0],[0,0,0]],"faults":[
+      {"id":"second_a","left":[0,1,0],"right":[0,1,0]},
+      {"id":"second_b","left":[0,0,1],"right":[0,0,1]}]}
+  ]
+}
