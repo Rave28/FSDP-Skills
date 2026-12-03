@@ -1,0 +1,18 @@
+interface:
+  display_name: Adaptive Interaction Design
+  short_description: Interactive workflow steps, external waits, recovery and multilingual
+    exploration.
+  default_prompt: Execute the current authorized work, then present a precise interactive
+    next-step card when a real next action remains and native controls are supported.
+    Apply the same policy in English, Arabic, French and mixed-language conversations,
+    with an equivalent text fallback. For external-result waits, show the bound status
+    and a verify-and-continue action; do not treat the completion signal as verification.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,9 +1,10 @@
 ---
 name: ci-cd-and-automation
-description: Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.
+description: >-
+  Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies. Also verify pending/completed GitHub Actions, exact run and attempt, tested revision, required checks, result provenance and CI gates before resuming dependent work.
 ---
 
-# CI/CD and Automation — v1.1-local (exact candidate evidence)
+# CI/CD and Automation — v1.1-local exact candidate evidence + EDAR.1 candidate
 
 ## ChatGPT Compatibility Notes
 
@@ -16,6 +17,10 @@ description: Automates CI/CD pipeline setup. Use when setting up or modifying bu
 For a consequential gate, bind the repository, actual tested commit/tree or artifact digest, workflow revision, event, run/attempt, required job identities and their observed conclusions. Distinguish passed from skipped, cancelled, not run, stale or missing; a green overall status is not proof that a specific required test ran. A reviewed merge tree can inherit a check only under an explicit equivalence and policy contract; otherwise test the actual candidate. Record exact failure signatures and preserve valid independent paths. Do not change required checks to make a candidate green.
 
 The examples below are illustrative, not executable authorization. Separate untrusted PR verification (least privilege, isolated fixtures, no production credentials) from trusted artifact publication and deployment. Pin reviewed action and dependency identities as appropriate. Never put untrusted expressions directly into shell source; pass typed data through a validated interface. Do not run paid jobs, preview deployments, installs, change branch protection or deploy without applicable authority. Use scoped synthetic tests when sufficient; do not claim an external CI run without observing it.
+
+## GitHub Actions result admission (EDAR.1)
+
+When dependent work awaits CI, distinguish provider execution status, user completion signals, verification evidence and authorization for the consuming action. Bind repository, workflow, event/ref or PR, exact run ID/attempt, expected target and actual tested revision, plus the project-defined required jobs, steps and artifacts. Use current read-only provider observations and attempt-specific jobs/logs; do not accept a green badge, a different SHA, an outdated attempt, or user confirmation alone. Account for PR merge refs, fork identity, partial reruns, skipped checks and masked failures. Verify artifact origin/digest/attestation only as required by the existing acceptance policy. A run may be complete without meeting that policy. Missing access or evidence is not success or failure. Return a scoped wait, verified result, failure, recovery or rebind status; hand pending work to Long-Horizon Executor and its user-triggered continuation, not indefinite polling. Never dispatch, retry, merge, change branch protection or deploy merely because a result arrived. Read [GitHub Actions verification and EDAR](references/github-actions-edar.md) for the provider-specific procedure and optional offline consistency checker. Keep repository-specific requirements and approval gates intact.
 
 ## Overview
 

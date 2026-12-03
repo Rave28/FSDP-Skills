@@ -1,6 +1,6 @@
 interface:
   display_name: Cross-Account Evidence Transfer
-  short_description: Build source-grounded handoffs across authorized account boundaries
+  short_description: Portable handoffs for continuation, review, reproduction and return
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
