@@ -1,0 +1,10 @@
+# Research anchors and scope
+
+- A. Prekopa (1990), Sharp Bounds on Probabilities Using Linear Programming, Operations Research 38(2), 227-239. https://doi.org/10.1287/opre.38.2.227 . Publisher abstract inspected: exact/exceedance event-count probabilities constrained by binomial moments. The endpoint specialization and sparse rival witnesses are locally derived; do not claim new priority.
+- S.-K. Au and J. L. Beck (2001), Estimation of small failure probabilities in high dimensions by subset simulation. https://doi.org/10.1016/S0266-8920(01)00019-4 . Indexed publisher text inspected: nested event probabilities and conditional MCMC. No subset-simulation implementation or MCMC mixing study in this release.
+- J. F. Shortle and P. L'Ecuyer (2011), Introduction to Rare-Event Simulation. https://doi.org/10.1002/9780470400531.eorms0006 . Publisher abstract and references inspected; importance sampling and splitting.
+- T. Hesterberg (1995), Weighted Average Importance Sampling and Defensive Mixture Distributions. https://doi.org/10.1080/00401706.1995.10484303 . Publisher abstract inspected; target-law mixture for bounded weights. Here the ordinary unnormalized unbiased weighted estimator is used.
+- Reliability space digital handbook, 9.4.7, Modelling of common cause failure. https://nrpmhandbook.reliability.space/en/stable/system/handbook/reliability_prediction/modelling_common_cause_failure.html . HTML section inspected: beta, multiple greek letter and alpha-factor models. Do not equate event-count probabilities with alpha-factor rate parameters.
+- NIST Dataplot exact binomial confidence limits. https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbici.htm . HTML inspected; inversion of binomial probabilities. Here Bonferroni projection uses a separate simultaneous claim.
+
+Source inspection was targeted, not a systematic review or a complete prior-art search. No empirical reliability dataset or field test was used. All formal witnesses and numerical experiments are synthetic. No claim of causal benefit from the Skill.

@@ -1,0 +1,12 @@
+interface:
+  display_name: Stochastic Sequential Decision Design
+  short_description: Construct exact contingent policies and risk-reward frontiers.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

@@ -1,0 +1,117 @@
+{
+  "base_main": "06f9c377b97d4c089ec41be96c1a3052dff6d4a6",
+  "base_tree": "fac0affb31c1b9096894330f945f164273ad8291",
+  "decision": "PRESERVE_AND_ENHANCE_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "94bbb82b3cdd1c9ab0880f412b9810e62e70d61eb15429517efee90cbe7975f0",
+    "agents/openai.yaml": "ee20b67fb9bfc6b6333c20b89128b74116d978f6dfed41d42936553558780153",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/belief-noisy-probe.json": "56d00aa2e39ed64baa3ddb43fda731a15bd43024426347fd71e08f4b97e55eb5",
+    "examples/belief-perfect-probe.json": "a4b328ac841526c388721a3a6bf466f57aaa00cdf8efc0de34295a5b6762b334",
+    "examples/belief-uninformative-probe.json": "763681aba477c585e34938589d53b8cc51bffd119d44c412036dba917583bb10",
+    "examples/checkpoint-risk.json": "5189b089f22425fd4219a9085717aa57fa2dfa6a57060e21761ec0477c9389e1",
+    "examples/contingent.json": "d7a3b6b272c874e46115479c9009f402e15aec1cab7274729f1b0f8119ea123f",
+    "examples/infeasible-risk.json": "aa937e2aef609cce0ef58520d13551233b39ef3d0651c2c6e0036fbc8a2fd100",
+    "examples/randomized.json": "39b36efbc61d857e5643082fe2ed9bd390800125c51928f0af71a1f9d467083d",
+    "references/belief-policy-contract.md": "9427ee667d7c72a6f4146df684c62841f527d1605688b8264f58c7e8e5092f55",
+    "references/conditional-checkpoints.md": "4edd7dbc11eb1d33ab5d6a588c2eee645c55ddf06cdceca63f89219f8627125b",
+    "references/contract.md": "5fb3758fc8b113df754cc7956955631fffb113ba99a058f85c62618e94f56b8c",
+    "scripts/belief_policy.py": "7dd04071585c4aeade6ca55f0ba53ce288fb16ebbcedb3b1c8815c88276608e2",
+    "scripts/conditional_risk.py": "d99dae26ccf1906a038d5a5a2883afb2ea470f89422d8905dbe478fe5036dace",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/policy.py": "e97aff27f78c632cf496c2798cbb5f76507cf85beec41c5e906f7592233e3339",
+    "tests/test_belief_policy.py": "edc08215145529e7d4c79ff5b094be4c220306b7f3ac55974afe957efe4b710a",
+    "tests/test_conditional_risk.py": "55878c990ab56e2bd669568dac5d5c5cad5f1312077d682e2d7596cbd154f77c",
+    "tests/test_policy.py": "1b118a9fcefe4f91f074460e8f8706b457c8895a26e93454e2a51aa0119071c1"
+  },
+  "functional_delta": "Preserve exact unconditional fully observed and belief policy frontiers; add exact deterministic observation-history conditional risk checkpoints and time-bound policy witnesses.",
+  "git_blobs": {
+    "SKILL.md": "bfd0b9da8aba516a7c958f0ec2112d0aba163aa7",
+    "agents/openai.yaml": "8114388e1f3fe2a7a42600671275d2c51fbcc60f",
+    "assets/icon.svg": "2468028d1ed0fc8009b1fc45e7bb027adaf0d079",
+    "examples/belief-noisy-probe.json": "b2b73a6ea4edf0a7479863ada769b45cfaf52837",
+    "examples/belief-perfect-probe.json": "be5862cb5df0db2b67c51d833fd7ee2a21496e46",
+    "examples/belief-uninformative-probe.json": "0bbf335dee7fd4b980bfb84c3c00942f23ca8c4f",
+    "examples/checkpoint-risk.json": "7fde2d58528dfaf391676c0db22dab6617030d4e",
+    "examples/contingent.json": "41109c55a557dc1ffee2365da2dd630840892069",
+    "examples/infeasible-risk.json": "731b903d0f67e35e8d3f8f2d4ded17c4d0a5c590",
+    "examples/randomized.json": "8aea049aa9ff2bbaddbe18367d460b5fdebb7535",
+    "references/belief-policy-contract.md": "f8f00b7233473dc7c5a16346c00f40dad75e4c0d",
+    "references/conditional-checkpoints.md": "66507f908fb9a79a777b8b083ed6a8798586d15b",
+    "references/contract.md": "de1264a8d5e14f66ccb6b194b1f3bb1eb0021ef3",
+    "scripts/belief_policy.py": "c112753fe123666b974a11c5796285b520ca3e41",
+    "scripts/conditional_risk.py": "f92221c7c7e155c36006322c4dc7d7db7f8515a4",
+    "scripts/exact_io.py": "91f4e5b325bb69b689179050799452555789634f",
+    "scripts/policy.py": "840a4a5e910cc8e6c40c03a2503798f1f855902c",
+    "tests/test_belief_policy.py": "b75556f1486491bc26d9a87a5c3e74405205c06e",
+    "tests/test_conditional_risk.py": "73b63714840a7f7df4d696ef7eedbd5ee80032c0",
+    "tests/test_policy.py": "27298a64a9e4998d3c1ce7cd90d696d7c9def940"
+  },
+  "limits": "Declared finite model and synthetic reference tests only; no actual safety, reliability, physical heat/work, native installation, external action authority or measured cognitive benefit. Conditional checkpoint solver uses a parallel restricted recurrence to preserve original unconditional/mixture executable bytes; future maintenance should compare both on null caps. Path enumeration limited, not a scalable general inference engine.",
+  "local_evidence": {
+    "added": [
+      "examples/checkpoint-risk.json",
+      "references/conditional-checkpoints.md",
+      "scripts/conditional_risk.py",
+      "tests/test_conditional_risk.py"
+    ],
+    "all": 29,
+    "baseline_test_methods": 20,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "188351c3740ef5fcc798391f6c21ad1cf2d10fd4fd2f8fd525b9da610f290b6c",
+    "independent_reference_cases": 48,
+    "new_test_methods": 9,
+    "preserved_cli_replays": 6,
+    "red_log_sha256": "f200fd68b6ab4fb4710b021243fb2d2385b401b0e451010ffd72ac3d7ccf14c2",
+    "test_log_sha256": "3f1d7f8d0f91cf80be92ca51b5999732f2b6b55cfefa978452323e9d5c841f45",
+    "unchanged": 15
+  },
+  "name": "stochastic-sequential-decision-design",
+  "owner_tree": "0d70b2214725040f99dcea5c65ffb872acc2e0dc",
+  "package_sha256": "63283d60f301ef31d54a7b311b74cd8085064bba962eb3615abbfe5cacfe7cb1",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped owner admission and receipt commits by PR; original pinned source bytes remain offline.",
+  "source": {
+    "backup_tree": "bb54b561724edf545f328fe57ea1904af8815328",
+    "historical_trees": [
+      {
+        "changed_from_mount": [
+          "SKILL.md",
+          "agents/openai.yaml"
+        ],
+        "git_tree": "c6649cb37718c435ce226f44766878d1a7cba992",
+        "indexed_tree_sha256": "3cc2050be5aebe9c2102db085b03320bb48494c489b4e39252ec0d4d2c463f00",
+        "missing_from_mount": []
+      },
+      {
+        "changed_from_mount": [],
+        "git_tree": "bb54b561724edf545f328fe57ea1904af8815328",
+        "indexed_tree_sha256": "b64e54e621c130e4ece423a3eea06daf71ae07192ae2ac67374baef4a4bbaa4b",
+        "missing_from_mount": []
+      },
+      {
+        "changed_from_mount": [
+          "SKILL.md"
+        ],
+        "git_tree": "5839d40a534a16c2b564f16b5ad50974bad89365",
+        "indexed_tree_sha256": "ebb451000979171e50e728dd3e0d36d3fe807e14934b267b7fd35f09f6e4d2f9",
+        "missing_from_mount": []
+      }
+    ],
+    "incoming_capsule_id": "FSDP-RM1-W06L1-RETURN-20261203-V1",
+    "incoming_capsule_sha256": "5fba5db41bad5c9ab0c257fcaeb30103a5a37725cdb358bb81760ee25b7a427e",
+    "mount_tree": "bb54b561724edf545f328fe57ea1904af8815328",
+    "original_packages": [
+      "d662ab7a2a6f24525c0a0223f3f7875610acb9e48a142b22c64ecd6d78caf824",
+      "32bc452ff008bda0de0739f39e4b8e0f97e52b54936eb911411500e7a14a370a",
+      "81cca2af54dc4e8268f48d555c31f455e9ec44c6c076b4ed8d9787c37243e51c"
+    ],
+    "seed_entry_pin": "719df86bf1350cf080d4b7f897af2ea21217851f1fad3f3054cf88f12b5922d9",
+    "seed_status": "MATCHING_ENTRY_BYTES",
+    "selection": "Recovered mount equals current mounted bytes. Backup and all indexed historical file closures compared. Historical-only resources: none; historical code, tests, references and examples covered byte-exact by the mount; earlier entrypoint/UI revisions retained offline. Only additive SKILL.md change and four new resources.",
+    "source_binding_sha256": "a5721136e99c214fb54c6624af35e4f19323615d1f804fb32b44a4e3c726779f"
+  },
+  "version": "1.2-local"
+}

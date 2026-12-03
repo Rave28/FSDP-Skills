@@ -451,3 +451,15 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/robust-intervention-designer/tests -v
           python3 -B skills/robust-intervention-designer/scripts/multistage_recourse.py skills/robust-intervention-designer/examples/accrued-offsets.json
+      - name: W06L2.1 conditional checkpoint risk and preserved stochastic policy regressions
+        run: |
+          python3 -B -m unittest discover -s skills/stochastic-sequential-decision-design/tests -v
+          python3 -B skills/stochastic-sequential-decision-design/scripts/conditional_risk.py skills/stochastic-sequential-decision-design/examples/checkpoint-risk.json
+      - name: W06L2.2 exact hitting importance support and preserved reliability regressions
+        run: |
+          python3 -B -m unittest discover -s skills/rare-event-and-reliability-engineering/tests -v
+          python3 -B skills/rare-event-and-reliability-engineering/scripts/hitting_importance.py skills/rare-event-and-reliability-engineering/examples/hitting-deadline.json
+      - name: W06L2.3 observed path KL and preserved thermodynamic regressions
+        run: |
+          python3 -B -m unittest discover -s skills/stochastic-thermodynamic-reasoning/tests -v
+          python3 -B skills/stochastic-thermodynamic-reasoning/scripts/observed_path.py skills/stochastic-thermodynamic-reasoning/examples/hidden-cycle-word.json

@@ -1,0 +1,76 @@
+{
+  "states": [
+    "start",
+    "good",
+    "bad",
+    "done",
+    "failure"
+  ],
+  "initial": "good",
+  "horizon": 2,
+  "failure": [
+    "failure"
+  ],
+  "actions": {
+    "start": {
+      "inspect": [
+        {
+          "next": "good",
+          "p": "1/2",
+          "reward": 0
+        },
+        {
+          "next": "bad",
+          "p": "1/2",
+          "reward": 0
+        }
+      ]
+    },
+    "good": {
+      "advance": [
+        {
+          "next": "done",
+          "p": "3/4",
+          "reward": 10
+        },
+        {
+          "next": "failure",
+          "p": "1/4",
+          "reward": 10
+        }
+      ]
+    },
+    "bad": {
+      "safe": [
+        {
+          "next": "done",
+          "p": 1,
+          "reward": 2
+        }
+      ],
+      "advance": [
+        {
+          "next": "done",
+          "p": "1/4",
+          "reward": 10
+        },
+        {
+          "next": "failure",
+          "p": "3/4",
+          "reward": 10
+        }
+      ]
+    },
+    "done": {},
+    "failure": {}
+  },
+  "terminal_rewards": {
+    "start": 0,
+    "good": 0,
+    "bad": 0,
+    "done": 0,
+    "failure": 0
+  },
+  "risk_limit": 0,
+  "allow_initial_mixture": true
+}
