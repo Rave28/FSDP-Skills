@@ -2350,6 +2350,22 @@
     },
     {
       "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "e6076fb14084065303d6fd7ef72a27e42da46169981962e583faf5ae33d3a16c",
+        "agents/openai.yaml": "2b54ae4844c5ada7252d4249e36077a5c76b11e79f309c63d6198af687ae39f2",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/shared/agent-first-clis.md": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
+        "references/source-lineage.md": "f7d4b4ce0a6a55ad24194d3ff6819397a469effbf51fb27a25707b33d07f7654"
+      },
+      "last_change_note": "Admit public MIT-derived Git workflow guidance with explicit authorization, dirty-worktree preservation and cautious recovery.",
+      "name": "git-workflow-and-versioning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/conversation-integrations/GIT_WORKFLOW_IMPORT_20261203.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "dac2babfb862b5144acaf93ec048d8df7d86a241f0b10c3aed4bfe1ee2202dde",
         "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",

@@ -1,0 +1,3 @@
+# Public source lineage
+
+Based on [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) at commit `57d90c8b288b6d87787e6451f24af6e095ef4488`. Upstream SKILL.md blob `29032bb413f69037f13a3a0c1b0ecea2336be514`; bundled shared CLI reference blob `b10dcb010c66f22d8db94e13e5189ca460c2cee0`. The earlier converted entrypoint traces to upstream commit `1ffce563cf8a77c474f09b194ca93004a6f4a2b8`, blob `6b33aefe602eee4d43ae77e12329827eba5b70cc` after removing the compatibility notes. Preserve the upstream MIT LICENSE. Local candidate adds host compatibility and explicit authorization, dirty-worktree preservation, and cautious recovery; retains newer upstream triggers and worktree/CLI guidance. No claim of installed behavior or upstream endorsement.
