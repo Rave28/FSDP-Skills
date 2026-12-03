@@ -1,0 +1,9 @@
+interface:
+  display_name: Skill Supply-Chain Intake
+  short_description: Review untrusted Skill packages before a proposed import.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  allow_implicit_invocation: true

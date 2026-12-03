@@ -1,0 +1,13 @@
+interface:
+  display_name: Interview Me
+  short_description: Clarify consequential intent and preferences without unnecessary
+    questions or approval loops.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,128 @@
+{
+  "base_main": "4c16c3949d7373fba1ef87d65efab340d0feb118",
+  "base_tree": "caabdc117e9a54a5ab6b4082f23700500ea64cc2",
+  "decision": "PRESERVE_AND_ENHANCE_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "3a5b005d5706710c4b94436242d3afd48c1d45cff02d1b4105c3bbb19da7cb5c",
+    "agents/openai.yaml": "9e1018563e8577e5b2cc8d675ba2345bb6a6600d18289cda7672939acadc78d2",
+    "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+    "examples/changed-dependency.json": "78b99b8fc28a5eec365dc27c3ea3075e87c1cb147e6098f951db323c58efea04",
+    "references/intake-matrix.md": "087817658e979ca73773ad0f9a57a85aea207d98a9a7496fe79da8f75db6dc48",
+    "references/revision-review-closure.md": "c98381d0c84bc3c020036e979868779af62c94119c8122bb46f3253597e4d4da",
+    "references/routing-cases.md": "fa83ecfa5dfc0a4a20894bd6fbb5aacce263e1f118cee9c7e4e3aeeec181c7a8",
+    "scripts/review_delta.py": "1572fbb2bf484623416263311e8a40a926706afb4cf0cd53d9f778a56b3b25ad",
+    "tests/test_review_delta.py": "b5d9d061f02439323eb7202e4ffda3d75b96f2956237a034e252923989208bd1"
+  },
+  "functional_delta": "Preserve passive intake and risk matrix; add revision-bound transitive review closure, changed-dependency paths, missing nodes and context invalidation without adoption authority.",
+  "limits": "Conditional mathematical or declared evidence model; no actual source authenticity, security clearance, external experiment, consent, human comprehension, native installation or measured cognitive benefit.",
+  "local_evidence": {
+    "added": [
+      "examples/changed-dependency.json",
+      "references/revision-review-closure.md",
+      "scripts/review_delta.py",
+      "tests/test_review_delta.py"
+    ],
+    "added_test_methods": 8,
+    "all": 8,
+    "baseline_existing_tests": 0,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "e7729f375b79066948734df8f622d6cb7569e72218f799f93eda026e46eb9e1d",
+    "independent_reference_cases": 0,
+    "observed_example": {
+      "changed_nodes": [
+        "lib"
+      ],
+      "context_changed": false,
+      "execution_performed": false,
+      "installation_authorized": false,
+      "missing_reachable_nodes": [],
+      "nodes": {
+        "docs": {
+          "changed_dependency_path": null,
+          "entrypoint_path": [
+            "docs"
+          ],
+          "new_binding": "15f2012ad57f7c36514fa97b543e682aa8e3d0be29b0df70ed11d22d1f25b94c",
+          "old_binding": "15f2012ad57f7c36514fa97b543e682aa8e3d0be29b0df70ed11d22d1f25b94c",
+          "status": "REUSABLE_INSPECTION_EVIDENCE_ONLY",
+          "valid_prior_binding": true
+        },
+        "lib": {
+          "changed_dependency_path": [
+            "lib"
+          ],
+          "entrypoint_path": [
+            "main",
+            "lib"
+          ],
+          "new_binding": "a57f3839603c0f0a0740fd525f178fe18826ef24e1cf0e92f638ebef4c4f5637",
+          "old_binding": "5b84b1b54ab22ecd90755f02603ad253fe5ec5fc5ddfaee115dbc812857afaed",
+          "status": "REVIEW_REQUIRED",
+          "valid_prior_binding": true
+        },
+        "main": {
+          "changed_dependency_path": [
+            "main",
+            "lib"
+          ],
+          "entrypoint_path": [
+            "main"
+          ],
+          "new_binding": "fa6241fe329c18d62b9ffa13eb0d2b2db20d7b2a0ffcb1ea8af69fe88371c5be",
+          "old_binding": "15486f6bac28d354d2dc2de49933005e1dcf94e6a4f4bcf03811138dc70bd5c4",
+          "status": "REVIEW_REQUIRED",
+          "valid_prior_binding": true
+        }
+      },
+      "prior_findings_requiring_disposition": [],
+      "recommendation": "CONDITIONAL_REVIEW",
+      "removed_reachable_nodes": [],
+      "reusable_inspection_evidence": [
+        "docs"
+      ],
+      "review_required": [
+        "lib",
+        "main"
+      ],
+      "scope": "Declared graph and context digest comparison only. No package opened, provenance authenticated, review truth validated, or approval transferred.",
+      "status": "DECLARED_MANIFEST_DELTA"
+    },
+    "preserved_cli_replay": {
+      "comparisons": 0,
+      "executed_comparisons": 0,
+      "records": []
+    },
+    "test_log_sha256": "c1108bf20ff4c9f67900377ee39ff5e6a0ec1e0df884cbe05f655fa1f45db448",
+    "unchanged": 4
+  },
+  "name": "skill-supply-chain-intake",
+  "owner_tree": "ac1a82b13127c3d1f96ff364b29093efc95d7321",
+  "package_sha256": "ecee675d38c757eededa38a8f55f70b0652084605625899a5f9d4628c5a1e991",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped admission and receipts through PR; retain original source bytes by digest. No unrelated changes.",
+  "source": {
+    "backup_entry_sha256": "a58a943a0a509e1e4f04a367a77e1e2bb6eb24adaf0236493122d1b510458699",
+    "backup_tree": "29b9f2d2a4f3a6feced36d23adb1ea71259e5bf7",
+    "capsule_owner_map": "L1/SOURCE_CLOSURE.json",
+    "capsule_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "historical_git_trees": [
+      "a193b1d1de4283923000f8c3318e12fe4f014562",
+      "c94c12cf3ef27a83ae83f680f142fd7d47fc4190"
+    ],
+    "historical_package_sha256s": [
+      "24cf0fd8631d32ebfab750ac0002d1b51961cf03293684baf17124a01e8c6e1b",
+      "6669237020d8489b9f22deab5f26b22491a9c14d7b24a5fa9f2977d96c5b4cd9",
+      "d3ed3dcfbbb247b8ae156cf64d5efc752b30280ca6bdabc330163210aadd554b"
+    ],
+    "historical_tree_count": 2,
+    "installed_source_entry_sha256": "a58a943a0a509e1e4f04a367a77e1e2bb6eb24adaf0236493122d1b510458699",
+    "installed_source_tree": "c94c12cf3ef27a83ae83f680f142fd7d47fc4190",
+    "restored_resources": [],
+    "seed_entry_sha256": "a58a943a0a509e1e4f04a367a77e1e2bb6eb24adaf0236493122d1b510458699",
+    "seed_status": "MATCHING_ENTRY_BYTES",
+    "source_selection": "All mounted bytes match recovered mount. Preserve baseline files except additive entrypoint; recover omitted historical operation, retain older alternatives offline. No forced historical behavior or permission restoration. No indexed seed or historical tree for qualitative owner."
+  },
+  "version": "1.1-local"
+}

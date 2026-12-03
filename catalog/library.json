@@ -298,6 +298,25 @@
     },
     {
       "files": {
+        "SKILL.md": "6008cd31f583df759de161b53306e8870e664541e1a8f7c5482f55124c8792e7",
+        "agents/openai.yaml": "caa0c7d02d08233c3af74f81fb4cac4fd7d0e556d4eb7fffef2cd77e6e2f701b",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/shared-clock.json": "6fb61f79ae901e79cac57710d374038684c6a3bca17835227e03b1f41d50071b",
+        "references/clock-actionability-w4h.md": "c41d57efe787609efd1d0122624845cd72ec2c3b0fa8ff6f52a0cf961bf7c98b",
+        "references/historical-information-card.md": "e35ea90529c5bcab711334b3ffa751285fbed55e199ab87e9b35b17c65892b59",
+        "references/shared-clock-box.md": "dfbae98f997109896277e1d9962a6d70c76d622b1795d6b61872bf88808ca366",
+        "scripts/clock_bounds.py": "1b4a572a945e6141a3ee62bbabf072ef532f842bafcbe6de13e3b6f4b29f3c9f",
+        "tests/test_clock_bounds.py": "57a04b67c388f4f2522fbe27b6d19894cae22c25954978678c25fc5fbf754bf0"
+      },
+      "last_change_note": "Restore the exact historical clock-actionability reference; preserve version/content and policy gates; add sharp affine shared-clock box bounds with distinct publication, receipt and readiness cutoffs.",
+      "name": "as-of-evidence-eligibility",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/as-of-evidence-eligibility.json",
+      "status": "ADMITTED",
+      "version": "1.2-local"
+    },
+    {
+      "files": {
         "SKILL.md": "65d98ce981e7743a66851b8d9688cf43c93de4ccd7e36fec6a4a3063b2a5d1ca",
         "agents/openai.yaml": "b761e4039f84260fd288b0b34a40910b05bc3755f4df6dfa99493ca51385b927",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -2470,6 +2489,34 @@
     },
     {
       "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "ea0259fd1a997e31d695c499dc19093f5deb5b372ad6c68d8e43f7bcf40dd54c",
+        "agents/openai.yaml": "b6c4da9d662dfb77c5fd3afe74ca18c7b35a4bffe43d897ac3dc4c94678ce3e1",
+        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "examples/adaptive-questions-observations.json": "514c77dc62e90fbab06c238ba57283945b4462d803a520657edaec351eebfa83",
+        "examples/adaptive-questions-pin.txt": "bbf46ff6af062f3b1b457747433ccd56b1043720d60de0f2e9b6ecb68c9997d4",
+        "examples/adaptive-questions.json": "4ea6a07e94bc27bec9856d2c8e9961ea50dfb13316892bc13aef18724ca7c4b2",
+        "examples/continuation-expected.json": "7dabb73feae3bac89a3d941cb5ae6dfe0246f2205a7948b796dcc952d6ade561",
+        "examples/continuation-observations.json": "27c43836e1a4ed57f0f0eff06dc6e16ed1f3fe1043ad2efb443b0b63c7df61e3",
+        "examples/continuation-pin.txt": "f51465a14e9a377506bb32463190f594ac852b8aed472f692847a8334dbc0094",
+        "examples/continuation.json": "8c247aa724750ce6413b821f67b39b7c163377d5c9835d01f2ef70aa34a546f0",
+        "references/adaptive-clarification-policy.md": "5056b13bb69a50da7b568710f80906b7e13c3ad2caeaf1d4bc8cb748dc438af5",
+        "references/decision-sensitive-cases.md": "e5e48654b908a67f4d07f263729343941fb4cce95f36f9994d75424738f121e9",
+        "references/intent-frontier.md": "a1eaf722741b3b17f150fccf641bef542fc03ebac754816c7dc3659e258e7f85",
+        "scripts/clarification_policy.py": "c04da93f9cb81680b17a0c4d022114f480502cab7e419a57ed81ebab6ccc8ae8",
+        "scripts/intent_frontier.py": "0aefdea0575b9740dd08c04b9363823c465f835f8f257578f4341dd76428b784",
+        "tests/test_clarification_policy.py": "946db9c7747412965e75d964cdb843d89490d49487228289eebdb3d5e8897f32",
+        "tests/test_intent_frontier.py": "212e43ddfa53d41c26d1d054e7daf7e45a133c5c24f0f8236fae469c70489ddb"
+      },
+      "last_change_note": "Preserve pinned intent frontier, one-step clarification and common progress; add exact bounded adaptive minimax clarification with overlapping answers, source-first recovery and fixed-subset comparator.",
+      "name": "interview-me",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/interview-me.json",
+      "status": "ADMITTED",
+      "version": "1.3-local"
+    },
+    {
+      "files": {
         "SKILL.md": "85123d441b4e17234242c2b59bdaf8a15008beb4b39ee463956107485fd24e2c",
         "agents/openai.yaml": "8777cc804f645d478f734e4b9ce748535bec350357958a4537e8da8ae3fa5146",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -3338,6 +3385,30 @@
     },
     {
       "files": {
+        "SKILL.md": "bd6a941b37a8effb0996a6f3f0d4ef00acd8e818ec9245c66227254a1de9ef29",
+        "agents/openai.yaml": "3a24e8c6e82388a4038fe13d426480be5700baa560b05e429e188a8ff5bb9842",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/paired-support.json": "a39e131a8bda538012307cb41620a0fa2f2e4346bb33125afd296dc48c794563",
+        "examples/pattern.json": "b878190061138a60cec4793f3745a425bfc9fea6705f42469189dbd9cacaf019",
+        "examples/shared-code.json": "08a2a5cd741a92caa8d5e4d1c367c9310fd485c804e4b3e4472652329f808c9e",
+        "examples/uncertain-reports.json": "313ebac74d3c865c1ac518179cc0a3447d9d2bef4b0decc6be7e69fc98045656",
+        "references/episode-contrasts.md": "aef9af4f2d35f580256ce5952c0266dd7dd31817f6072ffdd605a6e1c83be54f",
+        "references/finite-contract.md": "7bc7cd4c4037b5f712086f214e3d56550ed9f0ecc63c5f14961cec3a79753c8a",
+        "references/sources.md": "3b7e69caf11e9acab7e7f3c65509e0e373b58a71922567c3b82742a9fb81a265",
+        "references/uncertain-report-support.md": "cf31e100aeb0015f0a9de58517571a68d49e9811f3e66c1bc00e37d41f90da96",
+        "scripts/report_support.py": "d16d79a4feb20818e2ffbc7ab342a17f95f7337de2299a73e6930a5a7ca83df4",
+        "scripts/trace_contrast.py": "c94953b60ef8753d5aff3615bf508b9d189086d1e95389079c28348484af4f7c",
+        "tests/test_report_support.py": "72c307e834905b03be5e911703ca51e3a137b90b315bd5b894f1513888044a85"
+      },
+      "last_change_note": "Preserve deterministic finite trace and relabeling contrasts; add factored within-world report supports, marginal-only holds, exact minimum separating bundles and common-transcript witnesses.",
+      "name": "qualitative-mechanism-discovery",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/qualitative-mechanism-discovery.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "0bef396aeb67c76667d94cc40c5dea567c1373b3c0749948e708a3f75c8c4cc3",
         "agents/openai.yaml": "e09110da8c8f60482f6a8b30b30f3781b0c59ad1ee7edbd3f38e85531594f896",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -3936,6 +4007,25 @@
       "source": "provenance/reconciliation/skill-optimizer.json",
       "status": "ADMITTED",
       "version": "1.2"
+    },
+    {
+      "files": {
+        "SKILL.md": "3a5b005d5706710c4b94436242d3afd48c1d45cff02d1b4105c3bbb19da7cb5c",
+        "agents/openai.yaml": "9e1018563e8577e5b2cc8d675ba2345bb6a6600d18289cda7672939acadc78d2",
+        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "examples/changed-dependency.json": "78b99b8fc28a5eec365dc27c3ea3075e87c1cb147e6098f951db323c58efea04",
+        "references/intake-matrix.md": "087817658e979ca73773ad0f9a57a85aea207d98a9a7496fe79da8f75db6dc48",
+        "references/revision-review-closure.md": "c98381d0c84bc3c020036e979868779af62c94119c8122bb46f3253597e4d4da",
+        "references/routing-cases.md": "fa83ecfa5dfc0a4a20894bd6fbb5aacce263e1f118cee9c7e4e3aeeec181c7a8",
+        "scripts/review_delta.py": "1572fbb2bf484623416263311e8a40a926706afb4cf0cd53d9f778a56b3b25ad",
+        "tests/test_review_delta.py": "b5d9d061f02439323eb7202e4ffda3d75b96f2956237a034e252923989208bd1"
+      },
+      "last_change_note": "Preserve passive intake and risk matrix; add revision-bound transitive review closure, changed-dependency paths, missing nodes and context invalidation without adoption authority.",
+      "name": "skill-supply-chain-intake",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/skill-supply-chain-intake.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {

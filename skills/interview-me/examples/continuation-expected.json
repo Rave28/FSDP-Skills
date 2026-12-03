@@ -1,0 +1,170 @@
+{
+  "authorization_granted": false,
+  "blocked_actions": {
+    "install": "EXTERNAL_PREFLIGHT"
+  },
+  "candidate_action_ids": [
+    "local",
+    "retain"
+  ],
+  "common_complete": [],
+  "common_progress": [
+    "local",
+    "retain"
+  ],
+  "compatible_readings": [
+    "all",
+    "one"
+  ],
+  "coverage": "DECLARED_MENU",
+  "decision": "COMMON_PROGRESS",
+  "decision_relevant_questions": [
+    "ask"
+  ],
+  "decision_relevant_source_probes": [
+    "source"
+  ],
+  "execution_performed": false,
+  "limitations": "Declared static reading/action and answer menu only; no inferred intent, quality ranking, question effect, permission, joint action compatibility, or execution guarantee.",
+  "model_sha256": "0ff481ae2beba10fb0aafd2dfa6c8e4aeacf93cd5e01c1205879233e5b8fbf42",
+  "observations": [],
+  "per_reading": {
+    "all": {
+      "complete": [
+        "whole"
+      ],
+      "progress": [
+        "local",
+        "retain"
+      ],
+      "target": "finish whole phase"
+    },
+    "one": {
+      "complete": [
+        "local"
+      ],
+      "progress": [
+        "retain"
+      ],
+      "target": "finish this subtask"
+    }
+  },
+  "probes": {
+    "ask": {
+      "answer_cases": {
+        "all": {
+          "compatible_readings": [
+            "all"
+          ],
+          "complete": [
+            "whole"
+          ],
+          "progress": [
+            "local",
+            "retain"
+          ]
+        },
+        "one": {
+          "compatible_readings": [
+            "one"
+          ],
+          "complete": [
+            "local"
+          ],
+          "progress": [
+            "retain"
+          ]
+        }
+      },
+      "changes_action_options": true,
+      "guarantees_completion": true,
+      "guarantees_progress": true,
+      "kind": "CLARIFY_USER",
+      "narrows_all": true,
+      "narrows_some": true
+    },
+    "source": {
+      "answer_cases": {
+        "all": {
+          "compatible_readings": [
+            "all"
+          ],
+          "complete": [
+            "whole"
+          ],
+          "progress": [
+            "local",
+            "retain"
+          ]
+        },
+        "ambiguous": {
+          "compatible_readings": [
+            "all",
+            "one"
+          ],
+          "complete": [],
+          "progress": [
+            "local",
+            "retain"
+          ]
+        },
+        "one": {
+          "compatible_readings": [
+            "one"
+          ],
+          "complete": [
+            "local"
+          ],
+          "progress": [
+            "retain"
+          ]
+        }
+      },
+      "changes_action_options": true,
+      "guarantees_completion": false,
+      "guarantees_progress": true,
+      "kind": "RECOVER_SOURCE",
+      "narrows_all": false,
+      "narrows_some": true
+    },
+    "yes": {
+      "answer_cases": {
+        "no": {
+          "compatible_readings": [
+            "all",
+            "one"
+          ],
+          "complete": [],
+          "progress": [
+            "local",
+            "retain"
+          ]
+        },
+        "yes": {
+          "compatible_readings": [
+            "all",
+            "one"
+          ],
+          "complete": [],
+          "progress": [
+            "local",
+            "retain"
+          ]
+        }
+      },
+      "changes_action_options": false,
+      "guarantees_completion": false,
+      "guarantees_progress": true,
+      "kind": "CLARIFY_USER",
+      "narrows_all": false,
+      "narrows_some": false
+    }
+  },
+  "schema_version": 1,
+  "scope": {
+    "branch": "main",
+    "goal_revision": "r2",
+    "project": "example",
+    "request_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  }
+}

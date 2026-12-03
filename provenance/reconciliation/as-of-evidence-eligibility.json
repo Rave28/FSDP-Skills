@@ -1,0 +1,158 @@
+{
+  "base_main": "4c16c3949d7373fba1ef87d65efab340d0feb118",
+  "base_tree": "caabdc117e9a54a5ab6b4082f23700500ea64cc2",
+  "decision": "PRESERVE_AND_ENHANCE_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "6008cd31f583df759de161b53306e8870e664541e1a8f7c5482f55124c8792e7",
+    "agents/openai.yaml": "caa0c7d02d08233c3af74f81fb4cac4fd7d0e556d4eb7fffef2cd77e6e2f701b",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/shared-clock.json": "6fb61f79ae901e79cac57710d374038684c6a3bca17835227e03b1f41d50071b",
+    "references/clock-actionability-w4h.md": "c41d57efe787609efd1d0122624845cd72ec2c3b0fa8ff6f52a0cf961bf7c98b",
+    "references/historical-information-card.md": "e35ea90529c5bcab711334b3ffa751285fbed55e199ab87e9b35b17c65892b59",
+    "references/shared-clock-box.md": "dfbae98f997109896277e1d9962a6d70c76d622b1795d6b61872bf88808ca366",
+    "scripts/clock_bounds.py": "1b4a572a945e6141a3ee62bbabf072ef532f842bafcbe6de13e3b6f4b29f3c9f",
+    "tests/test_clock_bounds.py": "57a04b67c388f4f2522fbe27b6d19894cae22c25954978678c25fc5fbf754bf0"
+  },
+  "functional_delta": "Restore the exact historical clock-actionability reference; preserve version/content and policy gates; add sharp affine shared-clock box bounds with distinct publication, receipt and readiness cutoffs.",
+  "limits": "Conditional mathematical or declared evidence model; no actual source authenticity, security clearance, external experiment, consent, human comprehension, native installation or measured cognitive benefit.",
+  "local_evidence": {
+    "added": [
+      "examples/shared-clock.json",
+      "references/clock-actionability-w4h.md",
+      "references/shared-clock-box.md",
+      "scripts/clock_bounds.py",
+      "tests/test_clock_bounds.py"
+    ],
+    "added_test_methods": 7,
+    "all": 7,
+    "baseline_existing_tests": 0,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "bff753d4fff52e4a33cdf0cee719a80244b1c3cab1449425121e41fb55aa0a48",
+    "independent_reference_cases": 25,
+    "observed_example": {
+      "chronology": [
+        {
+          "earlier": "publication",
+          "later": "receipt",
+          "max_witness": {
+            "offset": "2"
+          },
+          "min_witness": {
+            "offset": "-2"
+          },
+          "range": [
+            "-1",
+            "-1"
+          ],
+          "timing": "ON_TIME"
+        },
+        {
+          "earlier": "receipt",
+          "later": "ready",
+          "max_witness": {
+            "offset": "2"
+          },
+          "min_witness": {
+            "offset": "-2"
+          },
+          "range": [
+            "-2",
+            "-2"
+          ],
+          "timing": "ON_TIME"
+        }
+      ],
+      "required_stage": "ready",
+      "scope": "Conditional on supplied jointly admissible affine box, exact version binding and policy assertions; no clock authentication, receipt proof or domain-specific admission.",
+      "stages": {
+        "publication": {
+          "max_witness": {
+            "offset": "2"
+          },
+          "min_witness": {
+            "offset": "-2"
+          },
+          "range": [
+            "-2",
+            "-2"
+          ],
+          "timing": "ON_TIME"
+        },
+        "ready": {
+          "max_witness": {
+            "offset": "2"
+          },
+          "min_witness": {
+            "offset": "-2"
+          },
+          "range": [
+            "1",
+            "1"
+          ],
+          "timing": "LATE"
+        },
+        "receipt": {
+          "max_witness": {
+            "offset": "2"
+          },
+          "min_witness": {
+            "offset": "-2"
+          },
+          "range": [
+            "-1",
+            "-1"
+          ],
+          "timing": "ON_TIME"
+        }
+      },
+      "status": "EXACT_BOX_BOUNDS",
+      "verdict": "INELIGIBLE_LATE"
+    },
+    "preserved_cli_replay": {
+      "comparisons": 0,
+      "executed_comparisons": 0,
+      "records": []
+    },
+    "test_log_sha256": "1e725586e53ec8d8f6d181c75f97979d7b9451ade22ae08b731dbb9bc56fdb2c",
+    "unchanged": 3
+  },
+  "name": "as-of-evidence-eligibility",
+  "owner_tree": "2ee2d503555d7c473b0846cf4b98623d8a77421f",
+  "package_sha256": "14468d7ce0ee90d1bef63cfbf59d844fd38ab633df1857da3aacf9fae9c5d19e",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped admission and receipts through PR; retain original source bytes by digest. No unrelated changes.",
+  "source": {
+    "backup_entry_sha256": "4ebb55d33d9c70641f84f718f8bc77d77c5cf95e89f1127e2e664cb1b372632a",
+    "backup_tree": "9d56658ca90d1f8604d48acbef28e009cbce7660",
+    "capsule_owner_map": "L1/SOURCE_CLOSURE.json",
+    "capsule_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "historical_git_trees": [
+      "ff9a52afe07c6e66390b0386a1f3d84753906a2d",
+      "5040baaa2c89e0dec32f6bc1a8d7ca8651e19390",
+      "080e988beb7f3a2aa953147565a5a416ed642aa9",
+      "9d56658ca90d1f8604d48acbef28e009cbce7660"
+    ],
+    "historical_package_sha256s": [
+      "6e610181b57654a8d3d94cedfe0761e72eb22c116a7154b6940c24edc1087e8a",
+      "44a1878f2424a2bb76d9c80aa9b43ad954a718d9a2760b589978342df7be6186",
+      "d84f01e4818fe7764f5d71dac07f6e341ace62ed01f84a588acaa31606db30de",
+      "09f6e118f2b1a51fcba680591ffe28a37aa6a0d40079bdab55c28412dd53a15d"
+    ],
+    "historical_tree_count": 4,
+    "installed_source_entry_sha256": "4ebb55d33d9c70641f84f718f8bc77d77c5cf95e89f1127e2e664cb1b372632a",
+    "installed_source_tree": "9d56658ca90d1f8604d48acbef28e009cbce7660",
+    "restored_resources": [
+      {
+        "historical_tree_sha256": "45a539c52a88e6de03aac3b9a042446306a2b8f71502c9302e94f02a022b12d6",
+        "path": "references/clock-actionability-w4h.md",
+        "sha256": "c41d57efe787609efd1d0122624845cd72ec2c3b0fa8ff6f52a0cf961bf7c98b"
+      }
+    ],
+    "seed_entry_sha256": "4ebb55d33d9c70641f84f718f8bc77d77c5cf95e89f1127e2e664cb1b372632a",
+    "seed_status": "MATCHING_ENTRY_BYTES",
+    "source_selection": "All mounted bytes match recovered mount. Preserve baseline files except additive entrypoint; recover omitted historical operation, retain older alternatives offline. No forced historical behavior or permission restoration. No indexed seed or historical tree for qualitative owner."
+  },
+  "version": "1.2-local"
+}

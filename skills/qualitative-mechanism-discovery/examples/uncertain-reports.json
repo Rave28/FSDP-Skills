@@ -1,0 +1,50 @@
+{
+  "probes": [
+    "interview",
+    "trace",
+    "followup"
+  ],
+  "future_probes": [
+    "interview",
+    "trace",
+    "followup"
+  ],
+  "joint_product_contract": true,
+  "observations": [],
+  "worlds": [
+    {
+      "id": "A1",
+      "target": "uptake",
+      "supports": {
+        "interview": [
+          "yes",
+          "nonmention"
+        ],
+        "trace": [
+          "used"
+        ],
+        "followup": [
+          "nonmention",
+          "checked"
+        ]
+      }
+    },
+    {
+      "id": "B1",
+      "target": "delivery-only",
+      "supports": {
+        "interview": [
+          "yes",
+          "nonmention"
+        ],
+        "trace": [
+          "not-used"
+        ],
+        "followup": [
+          "nonmention",
+          "not-checked"
+        ]
+      }
+    }
+  ]
+}

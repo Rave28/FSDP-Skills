@@ -1,0 +1,110 @@
+{
+  "actions": [
+    {
+      "admission": "LOCAL_ALLOWED",
+      "availability": "READY",
+      "description": "local",
+      "id": "local"
+    },
+    {
+      "admission": "LOCAL_ALLOWED",
+      "availability": "READY",
+      "description": "whole",
+      "id": "whole"
+    },
+    {
+      "admission": "EXTERNAL_PREFLIGHT",
+      "availability": "READY",
+      "description": "install",
+      "id": "install"
+    },
+    {
+      "admission": "LOCAL_ALLOWED",
+      "availability": "READY",
+      "description": "retain",
+      "id": "retain"
+    }
+  ],
+  "coverage": "DECLARED_MENU",
+  "probes": [
+    {
+      "answers": {
+        "all": [
+          "all"
+        ],
+        "ambiguous": [
+          "one",
+          "all"
+        ],
+        "one": [
+          "one"
+        ]
+      },
+      "availability": "READY",
+      "description": "recover current phase boundary",
+      "id": "source",
+      "kind": "RECOVER_SOURCE"
+    },
+    {
+      "answers": {
+        "all": [
+          "all"
+        ],
+        "one": [
+          "one"
+        ]
+      },
+      "availability": "READY",
+      "description": "which completion target?",
+      "id": "ask",
+      "kind": "CLARIFY_USER"
+    },
+    {
+      "answers": {
+        "no": [
+          "one",
+          "all"
+        ],
+        "yes": [
+          "one",
+          "all"
+        ]
+      },
+      "availability": "READY",
+      "description": "continue?",
+      "id": "yes",
+      "kind": "CLARIFY_USER"
+    }
+  ],
+  "readings": [
+    {
+      "basis": "actual wording and current next step",
+      "id": "one",
+      "outcomes": {
+        "install": "CONFLICT",
+        "local": "COMPLETE",
+        "retain": "ADVANCES",
+        "whole": "CONFLICT"
+      },
+      "target": "finish this subtask"
+    },
+    {
+      "basis": "earlier phase instruction",
+      "id": "all",
+      "outcomes": {
+        "install": "COMPLETE",
+        "local": "ADVANCES",
+        "retain": "ADVANCES",
+        "whole": "COMPLETE"
+      },
+      "target": "finish whole phase"
+    }
+  ],
+  "schema_version": 1,
+  "scope": {
+    "branch": "main",
+    "goal_revision": "r2",
+    "project": "example",
+    "request_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  }
+}

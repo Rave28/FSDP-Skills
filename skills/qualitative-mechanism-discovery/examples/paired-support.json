@@ -1,0 +1,76 @@
+{
+  "mode": "contrast",
+  "probes": [
+    "baseline",
+    "joint",
+    "time_only",
+    "rehearsal_only"
+  ],
+  "worlds": [
+    {
+      "id": "TIME",
+      "target": "TIME",
+      "responses": {
+        "baseline": "no_use",
+        "joint": "use",
+        "time_only": "use",
+        "rehearsal_only": "no_use"
+      }
+    },
+    {
+      "id": "REHEARSAL",
+      "target": "REHEARSAL",
+      "responses": {
+        "baseline": "no_use",
+        "joint": "use",
+        "time_only": "no_use",
+        "rehearsal_only": "use"
+      }
+    },
+    {
+      "id": "AND",
+      "target": "AND",
+      "responses": {
+        "baseline": "no_use",
+        "joint": "use",
+        "time_only": "no_use",
+        "rehearsal_only": "no_use"
+      }
+    },
+    {
+      "id": "OR",
+      "target": "OR",
+      "responses": {
+        "baseline": "no_use",
+        "joint": "use",
+        "time_only": "use",
+        "rehearsal_only": "use"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "probe": "baseline",
+      "status": "verified",
+      "allowed": [
+        "no_use"
+      ]
+    },
+    {
+      "probe": "joint",
+      "status": "verified",
+      "allowed": [
+        "use"
+      ]
+    },
+    {
+      "probe": "time_only",
+      "status": "unobserved"
+    }
+  ],
+  "future_probes": [
+    "time_only",
+    "rehearsal_only"
+  ],
+  "common_future_contract": true
+}
