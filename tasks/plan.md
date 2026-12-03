@@ -1,5 +1,13 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06H.4 candidate
+
+W06H.4 — Spectral Graph & Operator Design v1.1-local. Preserve combinatorial Laplacian exact thresholds, brackets and minimum-cardinality offered edge designs. Add exact weighted-mean-zero generalized Rayleigh certificates and common minimum-cardinality augmentation across finite mass scenarios. 16/16 local methods (10 preserved, 6 new), 9 historical CLI matches. Exact local owner tree 0e22e51e3057fa1bc35a369a36a91b7a7b1c1143; conditional candidate requires actual predecessor merge tree 950541c1b03b993103153c8e7a11cb8323992eda and its main CI before this merge. Original local receipt unchanged at provenance/reconciliation/spectral-graph-and-operator-design.json. No native installation, physical network validation or measured cognitive-benefit claim.
+
+## Next exact run card
+
+`W06H_04_COMPLETE_REMOTE_ADMISSION_AND_VERIFY` — bind actual predecessor merge to its required tree; require preceding main and current PR CI, then verify exact merge tree and main CI. W06H final receipt closure remains pending.
+
 ## Current checkpoint — W06H.3 candidate
 
 W06H.3 — Distributed Inference & Consensus v1.1-local. Preserve synchronous full-record propagation and common-action component certificates. Add exact fixed one-round lawful-summary menu optimization with shared plan, resource count, agreement decoders and ambiguity witness. 12/12 local methods (6 preserved, 6 new), 6 historical CLI matches. Exact local owner tree 451f3d87dd3902968ff10de47268d0e165a1700f; candidate staged on 90bb8ec21901a2d87ba6474e00a018f94057fb9f; preceding owner merged, main CI separately gated. Original local receipt unchanged at provenance/reconciliation/distributed-inference-and-consensus.json. No installation, actual communication or measured cognitive-benefit claim.
