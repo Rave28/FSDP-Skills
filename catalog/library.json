@@ -2400,6 +2400,30 @@
     },
     {
       "files": {
+        "SKILL.md": "3ce3665728398e3f69f8ec2e99012754ef9d322f4d46aa8b0d6c7476f9632bbb",
+        "agents/openai.yaml": "43f60b24bb9285da47d7900be6961ae6330263e0092fb30b21455d685734159b",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/approximate-response.json": "1f7415837eacc1e7295d48bc01658dc16414f0d7049d71c46f5969f6c33e95ea",
+        "examples/correlated-transcript.json": "d3f158314c0234a47a18923642e156d0381a3f3f52c69e84248acdae4d68202d",
+        "examples/graph-release.json": "bc8bd0edcdc4c8bd1dc63b7951003918e7d6056399a51503c6331009b1ad97a9",
+        "examples/randomized-response.json": "851e0221feeb3ed0be696475f042d461c2319c5d8dcc0757b00ee33ab8cbbef3",
+        "references/contract.md": "204088255d0e2e8974ec2073f245ce4401fb4dd742e95f675263ef253607506e",
+        "references/graph-release.md": "1c364821c0423209f5750425bfc8cad682a5df537cc31cd9cec334b62f8b8d19",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/graph_release.py": "d72570a65f9be9f3fbb223fcb46a82b37fe92051e6432ded7e854406240e8f26",
+        "scripts/privacy.py": "0633632009eea6b963b3f8ceb4f3899acb65a572922188b9e1833f1d3398124f",
+        "tests/test_graph_release.py": "facde66d6eaac4a98174de50a691a2455fc26548f29df7cdd8ae9d04c058d5bd",
+        "tests/test_privacy.py": "ef86e4a0b2b7ad98dd1d9e116b88ebaa5071d87aa63a2166ba707bbd6cc11b13"
+      },
+      "last_change_note": "Preserve finite privacy audit, conditional transcript composition and two-state binary optimization. Add exact graph-constrained binary release over 2..4 abstract worlds with attaining primal and independently checkable nonnegative dual certificate.",
+      "name": "information-privacy-and-disclosure",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/information-privacy-and-disclosure.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
         "agents/openai.yaml": "0d1399cb8e89b04d743c05e637c4757249387e2f1b5fbe1799ed39893e9e2f46",
         "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",

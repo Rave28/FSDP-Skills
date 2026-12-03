@@ -1,0 +1,6 @@
+{
+  "mode": "binary_design",
+  "factor": 2,
+  "delta": "1/10",
+  "prior_one": "1/2"
+}
