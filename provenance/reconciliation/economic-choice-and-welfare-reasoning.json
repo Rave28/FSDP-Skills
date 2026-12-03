@@ -1,0 +1,47 @@
+{
+  "base_main": "6db323b2dcb7d1f08c30f702af9ad7b74e2b86dc",
+  "base_tree": "2f653755af5b12fd5178e46b96292cf6df4d3bb1",
+  "decision": "PRESERVE_AND_ENHANCE_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "bcb39c3111e69116a08756b58fabebd5fc15641970b5b76eb69591bb638b30cc",
+    "agents/openai.yaml": "bc8f2e0c6885c76a2c8f5b8285a7645b89112bb03b44829b029f4cdf1ffc6d4a",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/consistent.json": "b7118624a7916f0b0d3c6be9599cf2d112fed230fe0b922df174bc1b9f41ee09",
+    "examples/joint-offers.json": "4c1e88abde2a788f741aa11bad44a76c015001c50b0c3eaa7be7776748912fc6",
+    "examples/ties.json": "05fe50bfcd55132335fc794488fbe36b4e92a02d3576908a8113bde8852b8ae3",
+    "examples/violation.json": "4099f06146023bbdb8b1aede945215fe48b5bf1abbed99868958e8d524f0260a",
+    "references/joint-choices.md": "8edca2e2a0106853ddcccccc1a69f117490f517fc1e66b7040014d41debd468a",
+    "references/revealed-choice-contract.md": "0dc8b971b03c7968b71fee292b00c3f8f758304499c508f01c82913aa7948388",
+    "scripts/common.py": "bdd5f214a8aaaac8a8a5caf15f8d259771eefcc24b0f4595918293adbacbf536",
+    "scripts/joint_choices.py": "431081c25f9bc9217ab36f094e05f24463c9ba0a35027af6d569b2342f482450",
+    "scripts/revealed_choice.py": "6f90da0b1b720dc5d9c2f1993c44b88b0d10c364d5f537cf52289df86bf80f69",
+    "tests/test_choice.py": "2a233d98ac1f0637b18ed640fe87efd080abc443e34ee016d25e13b1a1f41160",
+    "tests/test_joint_choices.py": "598748a14b220de9aa3037c7f5071bc81daf281fd58f3800d5a2521ae44540e4"
+  },
+  "functional_delta": "Exact joint offered choice profiles under common stable preference.",
+  "limits": "Finite declared mathematical models only; no native installation, actual behavior, authority or measured cognitive gain.",
+  "local_evidence": {
+    "added_tests": 6,
+    "admission_recheck": "PASS",
+    "all": 21,
+    "baseline": 15,
+    "historical_replay": {
+      "executed_comparisons": 3,
+      "identical_input_reuses": 6,
+      "matches": 9
+    }
+  },
+  "local_file_map_sha256": "ad69dd423c3c926742d278839bd1b47091260e85324f6447916ff5570154a0cd",
+  "local_original_receipt_sha256": "ff63d5af64254bf1b76633bbe3d4b1fbf597be9acc7ee78ee058b93576bacf4b",
+  "name": "economic-choice-and-welfare-reasoning",
+  "owner_tree": "0b5311929e70a32a54f0cc3213775579614f3bd2",
+  "package_sha256": "5ea6a71183525b60fe136f1a82ffcb091f23cc4959cf3304da54b43dab2ac238",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped admission via PR; retain exact source bytes and original local receipts.",
+  "source": {
+    "capsule_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "return_sha256": "ed163c1483018bdabe237e6385bbd875fee1cb6280b3cb7d180387098bc1f958",
+    "selection": "Exact source and historical tree bindings in original local receipt; retained in return package."
+  },
+  "version": "1.1-local"
+}

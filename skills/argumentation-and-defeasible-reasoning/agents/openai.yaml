@@ -1,0 +1,12 @@
+interface:
+  display_name: Argumentation And Defeasible Reasoning
+  short_description: Construct defended arguments and minimal evidence additions.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

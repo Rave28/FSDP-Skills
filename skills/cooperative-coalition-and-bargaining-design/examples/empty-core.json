@@ -1,0 +1,23 @@
+{
+  "players": [
+    "A",
+    "B",
+    "C"
+  ],
+  "values": {
+    "": 0,
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "A,B": 1,
+    "A,C": 1,
+    "B,C": 1,
+    "A,B,C": 1
+  },
+  "allocation": [
+    "1/2",
+    "1/2",
+    0
+  ],
+  "compute_uplift": true
+}

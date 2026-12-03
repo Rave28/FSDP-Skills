@@ -1,0 +1,39 @@
+{
+  "arguments": [
+    "a",
+    "b"
+  ],
+  "target": "a",
+  "semantics": "preferred",
+  "worlds": {
+    "one": [],
+    "two": [
+      [
+        "b",
+        "a"
+      ]
+    ],
+    "three": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "a"
+      ]
+    ]
+  },
+  "observations": {
+    "x": {
+      "one": "0",
+      "two": "1",
+      "three": "1"
+    },
+    "y": {
+      "one": "0",
+      "two": "0",
+      "three": "1"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+interface:
+  display_name: Economic Choice & Welfare Reasoning
+  short_description: Construct revealed preference and utility certificates
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

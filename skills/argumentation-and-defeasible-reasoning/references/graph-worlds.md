@@ -1,0 +1,7 @@
+# Target verdict under graph uncertainty
+
+Bind a common set of arguments and a finite list of jointly possible complete attack graphs. Each offered observation has a deterministic string readout in every world. Do not independently vary uncertain edges unless that combination is actually admitted. Classify the target under one declared semantics: skeptical, credulous only, rejected, or undefined (no extensions). An empty extension family is not skeptical acceptance.
+
+For each pair with different verdicts, at least one selected observation must have different readouts. Conversely, separation of all such pairs makes each joint signature verdict-homogeneous. Thus exact minimum fixed observation selection is set cover on those pairs; enumerate subsets by increasing cardinality, retaining all ties. A pair indistinguishable under the entire menu is an impossibility witness. If every world has the same verdict, zero observations suffice, even if the graph itself is unknown. The solver returns actual accepting/omitting extensions where they exist. This is not a proof that the accepted argument is true, or that the graph worlds/readouts are complete. No permission to obtain observations is inferred. Caps: ten nodes, 24 worlds, 12 observations. Use the original analysis/repair for a single fixed graph.
+
+Run `python -B scripts/graph_worlds.py examples/uncertain-graphs.json` and `python -B -m unittest discover -s tests -v`.

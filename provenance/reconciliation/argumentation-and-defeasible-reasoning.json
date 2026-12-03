@@ -1,0 +1,47 @@
+{
+  "base_main": "6db323b2dcb7d1f08c30f702af9ad7b74e2b86dc",
+  "base_tree": "2f653755af5b12fd5178e46b96292cf6df4d3bb1",
+  "decision": "PRESERVE_AND_ENHANCE_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "ee63ff19eba8bd5af5990e57e981803cc956eda2d1a63776d4440fe54a53beeb",
+    "agents/openai.yaml": "c3d27d4a8c4186e3a5331fd92f2a2a4ed3bec5c31b5dc56f40776e7aea54093f",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/additive-defense.json": "e6eb0a27a95c58346fa3471fb21a90fe7edfae2310a1ad7ccc5dd13c4bfb4f19",
+    "examples/competing-claims.json": "2c872cf757f6bfda549f212925e11ab207f342d48ceba980ae5f8052ad777c6c",
+    "examples/no-stable-extension.json": "8ec64157e7c5c006bc072e2c1afc22fd2e1499a617df791c31084b2767b84676",
+    "examples/uncertain-graphs.json": "bfe9ad8624dd2120027640962b6788e7ccaac5c0a491a39dae02c56b64b8486a",
+    "references/argumentation-contract.md": "840ba4e36ec9ad58df19db603583ca3de4fe9f41c136f4038842bb9e6986d28a",
+    "references/graph-worlds.md": "1a821d24ac2f60c4b480b4314a715396736b9e799ee095a609b9c81883285ff1",
+    "scripts/argumentation.py": "957af98d9b17e8ebe065277a694e0a4e92bdaab98ceb9ae481c530d19c1a4c58",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/graph_worlds.py": "028e5301a5879f387e315496cdcce472c7dbab16f51513cafc23f950a8eae73b",
+    "tests/test_argumentation.py": "b76b7a22b173502773db5660a64395ba8cf24864d975cd1dca39cec5a45d8203",
+    "tests/test_graph_worlds.py": "640c7d36c6b78e70f212b4c687cf5e9870b76150a4f9ad54a026dbed2d8c60d3"
+  },
+  "functional_delta": "Fixed minimum target-verdict observation sets under graph uncertainty.",
+  "limits": "Finite declared mathematical models only; no native installation, actual behavior, authority or measured cognitive gain.",
+  "local_evidence": {
+    "added_tests": 6,
+    "admission_recheck": "PASS",
+    "all": 17,
+    "baseline": 11,
+    "historical_replay": {
+      "executed_comparisons": 3,
+      "identical_input_reuses": 6,
+      "matches": 9
+    }
+  },
+  "local_file_map_sha256": "7696652d943ae7eced291a71c6eedc60d902742d61b3043802324b2d03197870",
+  "local_original_receipt_sha256": "16d9381b95adff88ce0348ad335ab8fbc3674dfe39c66d9c5781eb66e16807bd",
+  "name": "argumentation-and-defeasible-reasoning",
+  "owner_tree": "f4e30f8f292d9022d9fbbaa539a27ff3242a6751",
+  "package_sha256": "06d8096a64ee5635f42bcb3aded3fd99170e5e9f30842087dd6e19d3b8457baf",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped admission via PR; retain exact source bytes and original local receipts.",
+  "source": {
+    "capsule_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "return_sha256": "ed163c1483018bdabe237e6385bbd875fee1cb6280b3cb7d180387098bc1f958",
+    "selection": "Exact source and historical tree bindings in original local receipt; retained in return package."
+  },
+  "version": "1.1-local"
+}
