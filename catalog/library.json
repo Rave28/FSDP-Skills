@@ -263,6 +263,30 @@
     },
     {
       "files": {
+        "SKILL.md": "ee63ff19eba8bd5af5990e57e981803cc956eda2d1a63776d4440fe54a53beeb",
+        "agents/openai.yaml": "c3d27d4a8c4186e3a5331fd92f2a2a4ed3bec5c31b5dc56f40776e7aea54093f",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/additive-defense.json": "e6eb0a27a95c58346fa3471fb21a90fe7edfae2310a1ad7ccc5dd13c4bfb4f19",
+        "examples/competing-claims.json": "2c872cf757f6bfda549f212925e11ab207f342d48ceba980ae5f8052ad777c6c",
+        "examples/no-stable-extension.json": "8ec64157e7c5c006bc072e2c1afc22fd2e1499a617df791c31084b2767b84676",
+        "examples/uncertain-graphs.json": "bfe9ad8624dd2120027640962b6788e7ccaac5c0a491a39dae02c56b64b8486a",
+        "references/argumentation-contract.md": "840ba4e36ec9ad58df19db603583ca3de4fe9f41c136f4038842bb9e6986d28a",
+        "references/graph-worlds.md": "1a821d24ac2f60c4b480b4314a715396736b9e799ee095a609b9c81883285ff1",
+        "scripts/argumentation.py": "957af98d9b17e8ebe065277a694e0a4e92bdaab98ceb9ae481c530d19c1a4c58",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/graph_worlds.py": "028e5301a5879f387e315496cdcce472c7dbab16f51513cafc23f950a8eae73b",
+        "tests/test_argumentation.py": "b76b7a22b173502773db5660a64395ba8cf24864d975cd1dca39cec5a45d8203",
+        "tests/test_graph_worlds.py": "640c7d36c6b78e70f212b4c687cf5e9870b76150a4f9ad54a026dbed2d8c60d3"
+      },
+      "last_change_note": "Fixed minimum target-verdict observation sets under graph uncertainty.",
+      "name": "argumentation-and-defeasible-reasoning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/argumentation-and-defeasible-reasoning.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "53ecbd1413c14240a6a1b92f6d59f57b3690494a20af42ebab6806b4ff7757d7",
         "agents/openai.yaml": "58ca4a6fdcd4ec5f4761fd95925fa6580b46c52ddbbeb1f9ad21a0b3f9d4cd86",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
@@ -1132,6 +1156,30 @@
     },
     {
       "files": {
+        "SKILL.md": "e4baf71c7d67f7d425eafd6fd58fb4ad0fa67bd808954aa861675dd2d255a5de",
+        "agents/openai.yaml": "b6df7fc360fdc65675eadc3e6d71f69da947592adfb2bd243e5951ef79810393",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/empty-core.json": "721b05069b4f225bc70f54d65262fa565d3c1756ecbcfd6371b915756b9a4f7f",
+        "examples/outside-options.json": "c2d4aad23b7858843b639ed13bf10f03727f5b59749dbc48acb9e52cb564a22d",
+        "examples/shared-allocation.json": "1e51cd5c48464d44863ae1ee9ed2e6b794e57f5615bcffda615a31fe7721bb67",
+        "examples/stable-core.json": "7d6b7b9ab744bcd6d8aa554702e4935cf5ed4b191994290f29884ab96c217d12",
+        "references/coalition-contract.md": "de0ea1934e5ac805b191c4852789534d34a2dbb653bb1bdaea317a5affa14ce8",
+        "references/shared-core.md": "cee25d8102936a35a412280477eb73a0290a06a9860dc63ce184c3b55cf4c412",
+        "scripts/coalition.py": "da116f0cf5b6ce8e194d036e46e1f9d1f0b4221822a1a173efbcbb53df72dc31",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/shared_core.py": "ceeec17c377f93298bf76ceda7dc7b67ce0a57ce3602eeb2233a3755b435dcd1",
+        "tests/test_coalition.py": "def38ea1b6cf835720676318f4229b85f8d57936db808b87340001fcfbac1214",
+        "tests/test_shared_core.py": "e7ad543a6141895a64d3a46867a8c9552ae56c699cf5876a58d91e90129dba21"
+      },
+      "last_change_note": "Exact common precommitted TU core/least-core across scenarios.",
+      "name": "cooperative-coalition-and-bargaining-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/cooperative-coalition-and-bargaining-design.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "d0f614a8caf67317df8681004cd2c6f8ff08a4b2bd568a537ee48ad5398750c4",
         "agents/openai.yaml": "e092d1d5b871f848f596e45654cf83003902538188649e10304a35cb0566e7d5",
         "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
@@ -1514,6 +1562,30 @@
       "source": "provenance/reconciliation/ecological-intervention-design.json",
       "status": "ADMITTED",
       "version": "1.3"
+    },
+    {
+      "files": {
+        "SKILL.md": "bcb39c3111e69116a08756b58fabebd5fc15641970b5b76eb69591bb638b30cc",
+        "agents/openai.yaml": "bc8f2e0c6885c76a2c8f5b8285a7645b89112bb03b44829b029f4cdf1ffc6d4a",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/consistent.json": "b7118624a7916f0b0d3c6be9599cf2d112fed230fe0b922df174bc1b9f41ee09",
+        "examples/joint-offers.json": "4c1e88abde2a788f741aa11bad44a76c015001c50b0c3eaa7be7776748912fc6",
+        "examples/ties.json": "05fe50bfcd55132335fc794488fbe36b4e92a02d3576908a8113bde8852b8ae3",
+        "examples/violation.json": "4099f06146023bbdb8b1aede945215fe48b5bf1abbed99868958e8d524f0260a",
+        "references/joint-choices.md": "8edca2e2a0106853ddcccccc1a69f117490f517fc1e66b7040014d41debd468a",
+        "references/revealed-choice-contract.md": "0dc8b971b03c7968b71fee292b00c3f8f758304499c508f01c82913aa7948388",
+        "scripts/common.py": "bdd5f214a8aaaac8a8a5caf15f8d259771eefcc24b0f4595918293adbacbf536",
+        "scripts/joint_choices.py": "431081c25f9bc9217ab36f094e05f24463c9ba0a35027af6d569b2342f482450",
+        "scripts/revealed_choice.py": "6f90da0b1b720dc5d9c2f1993c44b88b0d10c364d5f537cf52289df86bf80f69",
+        "tests/test_choice.py": "2a233d98ac1f0637b18ed640fe87efd080abc443e34ee016d25e13b1a1f41160",
+        "tests/test_joint_choices.py": "598748a14b220de9aa3037c7f5071bc81daf281fd58f3800d5a2521ae44540e4"
+      },
+      "last_change_note": "Exact joint offered choice profiles under common stable preference.",
+      "name": "economic-choice-and-welfare-reasoning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/economic-choice-and-welfare-reasoning.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {
@@ -4253,6 +4325,30 @@
       "source": "provenance/reconciliation/strategic-communication-judgment.json",
       "status": "ADMITTED",
       "version": "3.1"
+    },
+    {
+      "files": {
+        "SKILL.md": "da07d13f2dbe884eb56bd753312c8f4daae1891f867c4be16538608a64c3d7cf",
+        "agents/openai.yaml": "b933fe35dc68b19caac318ce33f5d886ef24c40dae60ed333ccf07f27d5a6a5d",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/chicken-correlated.json": "3210417a6f509aecb437cbb416dfff4c0be8971751fc973f2ada9dbb62fa1d4e",
+        "examples/chicken-nash.json": "5b71b1bb6f6e4d3e7b3f1e574917c30eddf55e1646db7cb9a4ef081ad5718149",
+        "examples/common-recommendation.json": "84b31b365318210429ef5d64883df98d6bbec5cb7e00ee37c04e6f0f1046a60e",
+        "examples/matching-pennies.json": "f628077cd51fa62593ce86db1f116ab555ae73562135ece448d55b75aa35a41a",
+        "references/common-recommendation.md": "6ca418e694639da5afa856ea858141a5317f9d825991259cd2511ceb64671cbd",
+        "references/equilibrium-contracts.md": "c21b73d02758bba0f88492bc3752b5e14cccfb73482f9747e988c5ba53912a36",
+        "references/strategic-cases.md": "ba67260ca700f91bdf0ddd2d4a06a8f3f666bfbb5244b276e0f359f7b2d63b55",
+        "scripts/common_recommendation.py": "6a66c22b29e236fd930b2dfc981124bcecde22f453784b0af979f86f9d489b44",
+        "scripts/games.py": "f9d3e8d7f2c0a1e9a48a43f94cf84e43944e221301faf79b3aedf53f78b43651",
+        "tests/test_common_recommendation.py": "c67730320a75dff316797c82d25ecb3c7ad5a24a082b86ae90aaf4dc681debc9",
+        "tests/test_games.py": "8f81d4bda4bca9824e64c7b5f26649ebdd64ea9f71a8a4a90fef07c951f51ba4"
+      },
+      "last_change_note": "Exact shared recommendation and worst-case welfare or regret under payoff worlds.",
+      "name": "strategic-game-equilibrium-reasoning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/strategic-game-equilibrium-reasoning.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
     },
     {
       "files": {

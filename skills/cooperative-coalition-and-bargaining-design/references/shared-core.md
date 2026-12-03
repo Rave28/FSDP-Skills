@@ -1,0 +1,7 @@
+# Shared allocation across TU scenarios
+
+Declare one precommitted transfer vector x; no recourse after the world is learned. Require efficiency in every world and hard singleton participation. With common grand total V, let c(S)=max_w v_w(S). Then x(S)>=v_w(S)-epsilon for every non-singleton proper coalition and world iff x(S)>=c(S)-epsilon. Hard singleton requirements similarly reduce to maxima. This is an exact conjunction, not a claim that all maximizing claims occur in one physical world. Each maximum names its source worlds. If grand totals differ, exact common efficiency is impossible. If sum of singleton maxima exceeds V, no individually rational efficient common allocation exists; the deficit certifies it even when each scenario separately has a core.
+
+Otherwise solve the existing deterministic least-core LP on c, retain its primal-dual certificate, and verify each original scenario's excesses. Its epsilon is the minimum common nonnegative allowance, not the maximum of the independently optimized allowances. A contingent allocation or a common reserve under inequality rather than efficiency is a different model. Caps: 2-4 players, 1-8 full rational scenario tables. SymPy dependency inherited. No probabilities, actual payments, enforceability or moral fairness inferred.
+
+Run `python -B scripts/shared_core.py examples/shared-allocation.json` and `python -B -m unittest discover -s tests -v`.

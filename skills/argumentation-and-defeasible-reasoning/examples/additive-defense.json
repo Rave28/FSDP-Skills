@@ -1,0 +1,30 @@
+{
+  "mode": "repair",
+  "arguments": [
+    "claim",
+    "objection",
+    "protected"
+  ],
+  "optional": [
+    "calibration_evidence",
+    "irrelevant"
+  ],
+  "attacks": [
+    [
+      "objection",
+      "claim"
+    ],
+    [
+      "calibration_evidence",
+      "objection"
+    ],
+    [
+      "irrelevant",
+      "protected"
+    ]
+  ],
+  "target": "claim",
+  "protected": [
+    "protected"
+  ]
+}

@@ -1,5 +1,18 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06K cumulative owner admission candidate
+
+Four W06K owners independently reconciled from the W06G2 return and pinned historical sources. 77/77 local test methods (53 inherited, 24 added), rechecked without changing candidates; 36 inherited historical replay matches (12 executed comparisons, 24 identical-input reuses). 56 skill files across four exact owner trees. Preserve 182 prior catalog records and owner trees, all special and excluded rows. Scope and schedule unchanged. Exact PR/main CI and receipt closure required. Finite declared models only; no actual preference, agreement, real behavior, native installation or measured cognitive benefit.
+
+- `argumentation-and-defeasible-reasoning` 1.1-local: Fixed minimum target-verdict observation sets under graph uncertainty. 17 local methods; tree `f4e30f8f292d9022d9fbbaa539a27ff3242a6751`.
+- `cooperative-coalition-and-bargaining-design` 1.1-local: Exact common precommitted TU core/least-core across scenarios. 17 local methods; tree `d7b03e919b05907a626f40e9a729f11600346fe6`.
+- `economic-choice-and-welfare-reasoning` 1.1-local: Exact joint offered choice profiles under common stable preference. 21 local methods; tree `0b5311929e70a32a54f0cc3213775579614f3bd2`.
+- `strategic-game-equilibrium-reasoning` 1.1-local: Exact shared recommendation and worst-case welfare or regret under payoff worlds. 22 local methods; tree `0a05d3ee0a4d69c5dcb40c556357dd57fdb1dce4`.
+
+## Next exact run card
+
+`W06K_COMPLETE_REMOTE_ADMISSION_AND_VERIFY` — verify exact batch PR and main CI, record per-owner admission in a receipt-only PR, then verify its own exact PR/main CI. Do not start W06L1 before closure.
+
 ## Current checkpoint — W06J2 cumulative receipt closure candidate
 
 Four W06J2 owners individually reconciled and admitted together through PR #125. Exact PR CI 47026876687 and exact main CI 47027089246, attempt 1, 101/101 successful steps each; checkout logs confirm tested merge and main identities. Merge `ff63b23193bb34815013952032b77f41454c2dcb`, tested and merged repository tree `bd00b4017a92ebd900986c283f302810e786bb8f`. 62/62 local methods (27 inherited, 35 added), 9 exact preserved CLI matches (4 executed comparisons and 5 identical-input reuses), 106 reference cases embedded in tests. Ten historical trees and 14 source packages verified offline; exact historical clock-actionability reference restored. Qualitative owner has no indexed historical tree or seed pin; mounted and backup sources verified. 50 new skill files, four exact owner trees; all 178 previous skill trees and catalog records preserved. Repository structure 182 admitted records, 2649 files. Scope and schedule unchanged. Receipt candidate: 181 reconciled, 10 ordinary pending, 16 special, 48 excluded; W06J2 4/4 and 40/48 effective batches. No native installation, actual source authentication, security clearance, external interview or measured cognitive benefit.

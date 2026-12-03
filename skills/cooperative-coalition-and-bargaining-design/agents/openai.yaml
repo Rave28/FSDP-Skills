@@ -1,0 +1,13 @@
+interface:
+  display_name: Cooperative Coalition & Bargaining Design
+  short_description: Construct stable cooperative allocations and exact agreement
+    repairs.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

@@ -1,0 +1,23 @@
+{
+  "mode": "analyse",
+  "arguments": [
+    "a",
+    "b",
+    "c"
+  ],
+  "attacks": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "b",
+      "c"
+    ],
+    [
+      "c",
+      "a"
+    ]
+  ],
+  "target": "a"
+}
