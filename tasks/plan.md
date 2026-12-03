@@ -1,5 +1,20 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06K cumulative receipt closure candidate
+
+Four W06K owner trees independently verified and merged through PR #127. Corrected PR CI 47032165639 and exact main CI 47032418845, attempt 1, 105/105 successful steps each; checkout logs confirm tested merge and main identities. Merge `30b993825b9276d2e1e8585e52747a39e891ba68`, reviewed and merged repository tree `50f970fd954b59cb1281aaaee4142e917b9ec138`. 77/77 local methods (53 inherited, 24 added), 36 historical CLI matches (12 executed comparisons, 24 identical-input reuses retained from prior local development). All four owner trees reused exactly; 56 skill files, all 182 prior owner trees and catalog records preserved, 186 admitted records and 2705 skill files. First CI 47031882538 failed on the missing inherited SymPy dependency; CI-only repair isolated pinned SymPy 1.14.0/mpmath 1.3.0 without changing any owner tree. Scope and schedule unchanged. Receipt candidate: 185 reconciled, 6 ordinary pending, 16 special, 48 excluded; W06K 4/4, 41/48 effective batches. No native installation, actual behavior, economic or strategic authority, or measured cognitive benefit.
+
+- `argumentation-and-defeasible-reasoning` — exact owner tree `f4e30f8f292d9022d9fbbaa539a27ff3242a6751`; observed unit methods 17.
+- `cooperative-coalition-and-bargaining-design` — exact owner tree `d7b03e919b05907a626f40e9a729f11600346fe6`; observed unit methods 17.
+- `economic-choice-and-welfare-reasoning` — exact owner tree `0b5311929e70a32a54f0cc3213775579614f3bd2`; observed unit methods 21.
+- `strategic-game-equilibrium-reasoning` — exact owner tree `0a05d3ee0a4d69c5dcb40c556357dd57fdb1dce4`; observed unit methods 22.
+
+This receipt-only candidate records actual observed admission. Its own exact PR and main CI must pass before final W06K closure. Do not start W06L1 in this slice.
+
+## Next exact run card — after receipt closure verification
+
+`W06L1_01_FORECASTING_AND_COHERENT_SCENARIOS_CUMULATIVE_RECONCILIATION` — after exact receipt PR/main CI succeeds, recover indexed sources, preserve valid forecast operations and add a complementary meaningful transformation only if justified. Keep W06L2, protected and excluded scope unchanged.
+
 ## Current checkpoint — W06K cumulative owner admission candidate
 
 Four W06K owners independently reconciled from the W06G2 return and pinned historical sources. 77/77 local test methods (53 inherited, 24 added), rechecked without changing candidates; 36 inherited historical replay matches (12 executed comparisons, 24 identical-input reuses). 56 skill files across four exact owner trees. Preserve 182 prior catalog records and owner trees, all special and excluded rows. Scope and schedule unchanged. Exact PR/main CI and receipt closure required. Finite declared models only; no actual preference, agreement, real behavior, native installation or measured cognitive benefit.

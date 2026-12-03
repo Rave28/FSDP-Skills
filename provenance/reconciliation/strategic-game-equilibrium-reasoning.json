@@ -33,10 +33,73 @@
   },
   "local_file_map_sha256": "535e1f3b28c8ed4904bd16fb843e7f0edbcac82b87c78199a633cae0c6136fb4",
   "local_original_receipt_sha256": "316dab6197ac797fb6fe7b74b4dddf3ed810b5a501048f7301f469706750c756",
+  "local_state_before_remote_admission": "PENDING",
   "name": "strategic-game-equilibrium-reasoning",
+  "observed_remote_admission": {
+    "failed_initial_run": {
+      "cause": "ModuleNotFoundError: sympy",
+      "head": "eb8bdecd2243563d0c6f9c1955994d8b1a3a664f",
+      "id": 47031882538,
+      "job": 143998487980,
+      "repair": "CI-only isolated pinned SymPy 1.14.0 and mpmath 1.3.0; no owner-tree change."
+    },
+    "main_ci": 47032418845,
+    "main_ci_attempt": 1,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_ci_job": 144000257559,
+    "merge": "30b993825b9276d2e1e8585e52747a39e891ba68",
+    "observed_main_test_methods": [
+      22
+    ],
+    "observed_main_tree": "50f970fd954b59cb1281aaaee4142e917b9ec138",
+    "observed_pr_test_methods": [
+      22
+    ],
+    "original_local_receipt_sha256": "316dab6197ac797fb6fe7b74b4dddf3ed810b5a501048f7301f469706750c756",
+    "original_pending_receipt_blob": "e87cf56b0e88e63bc1120be39bbee188103b6bc4",
+    "owner_tree": "0a05d3ee0a4d69c5dcb40c556357dd57fdb1dce4",
+    "pr": 127,
+    "pr_base": "6db323b2dcb7d1f08c30f702af9ad7b74e2b86dc",
+    "pr_ci": 47032165639,
+    "pr_ci_attempt": 1,
+    "pr_ci_conclusion": "success",
+    "pr_ci_job": 143999400336,
+    "pr_head": "4ed2d0cdc44e3f8bb642cea99612bc06ccec3bf3",
+    "pr_successful_steps": 105,
+    "pr_test_merge": "fd788f832048ec3e8826362654b89c9cdfd387b7",
+    "prior_catalog_records_preserved": 182,
+    "prior_owner_trees_preserved": 182,
+    "receipt_scope": "Four individually reconciled owners. Owner test steps and exact checkout verified in PR and main CI. Receipt-only closure requires its own exact PR/main CI. No installation, actual behavior, authority or measured cognitive benefit.",
+    "repository": "Rave28/FSDP-Skills",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06K.4 common_recommendation"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "reviewed_repository_tree": "50f970fd954b59cb1281aaaee4142e917b9ec138",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "structural_validation": {
+      "admitted": 186,
+      "files": 2705
+    },
+    "successful_steps": 105,
+    "verified_checkout_logs": {
+      "main": "30b993825b9276d2e1e8585e52747a39e891ba68",
+      "pr": "fd788f832048ec3e8826362654b89c9cdfd387b7"
+    },
+    "workflow_blob": "a7c0f4e35fd0550a15d1c70453072036869fff03",
+    "workflow_id": 436356238
+  },
   "owner_tree": "0a05d3ee0a4d69c5dcb40c556357dd57fdb1dce4",
   "package_sha256": "ba618ac871e68df97d38a6d6043fcab6b440cc876826afc94bb34e66168633bc",
-  "remote_admission": "PENDING",
+  "remote_admission": "VERIFIED_INDIVIDUAL_OWNER_IN_BATCH_MERGE_AND_MAIN_CI",
   "rollback": "Revert scoped admission via PR; retain exact source bytes and original local receipts.",
   "source": {
     "capsule_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",

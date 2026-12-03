@@ -33,10 +33,73 @@
   },
   "local_file_map_sha256": "236183a702a41f7ea4268404bf76e4c39c4e53f4f9510232c728a477af624653",
   "local_original_receipt_sha256": "d1567a943b0dfd203dc3bdbd7763352b0902c5b594ebd851bef8ccaa6815b177",
+  "local_state_before_remote_admission": "PENDING",
   "name": "cooperative-coalition-and-bargaining-design",
+  "observed_remote_admission": {
+    "failed_initial_run": {
+      "cause": "ModuleNotFoundError: sympy",
+      "head": "eb8bdecd2243563d0c6f9c1955994d8b1a3a664f",
+      "id": 47031882538,
+      "job": 143998487980,
+      "repair": "CI-only isolated pinned SymPy 1.14.0 and mpmath 1.3.0; no owner-tree change."
+    },
+    "main_ci": 47032418845,
+    "main_ci_attempt": 1,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_ci_job": 144000257559,
+    "merge": "30b993825b9276d2e1e8585e52747a39e891ba68",
+    "observed_main_test_methods": [
+      17
+    ],
+    "observed_main_tree": "50f970fd954b59cb1281aaaee4142e917b9ec138",
+    "observed_pr_test_methods": [
+      17
+    ],
+    "original_local_receipt_sha256": "d1567a943b0dfd203dc3bdbd7763352b0902c5b594ebd851bef8ccaa6815b177",
+    "original_pending_receipt_blob": "2df84b5c438fa4fff6f9a3a9f032555c27628bcb",
+    "owner_tree": "d7b03e919b05907a626f40e9a729f11600346fe6",
+    "pr": 127,
+    "pr_base": "6db323b2dcb7d1f08c30f702af9ad7b74e2b86dc",
+    "pr_ci": 47032165639,
+    "pr_ci_attempt": 1,
+    "pr_ci_conclusion": "success",
+    "pr_ci_job": 143999400336,
+    "pr_head": "4ed2d0cdc44e3f8bb642cea99612bc06ccec3bf3",
+    "pr_successful_steps": 105,
+    "pr_test_merge": "fd788f832048ec3e8826362654b89c9cdfd387b7",
+    "prior_catalog_records_preserved": 182,
+    "prior_owner_trees_preserved": 182,
+    "receipt_scope": "Four individually reconciled owners. Owner test steps and exact checkout verified in PR and main CI. Receipt-only closure requires its own exact PR/main CI. No installation, actual behavior, authority or measured cognitive benefit.",
+    "repository": "Rave28/FSDP-Skills",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06K.2 shared_core"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "reviewed_repository_tree": "50f970fd954b59cb1281aaaee4142e917b9ec138",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "structural_validation": {
+      "admitted": 186,
+      "files": 2705
+    },
+    "successful_steps": 105,
+    "verified_checkout_logs": {
+      "main": "30b993825b9276d2e1e8585e52747a39e891ba68",
+      "pr": "fd788f832048ec3e8826362654b89c9cdfd387b7"
+    },
+    "workflow_blob": "a7c0f4e35fd0550a15d1c70453072036869fff03",
+    "workflow_id": 436356238
+  },
   "owner_tree": "d7b03e919b05907a626f40e9a729f11600346fe6",
   "package_sha256": "79480cf504fd0a015b1fba533507ed2f86c3ec630d9dca55278a4610bf3b1720",
-  "remote_admission": "PENDING",
+  "remote_admission": "VERIFIED_INDIVIDUAL_OWNER_IN_BATCH_MERGE_AND_MAIN_CI",
   "rollback": "Revert scoped admission via PR; retain exact source bytes and original local receipts.",
   "source": {
     "capsule_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
