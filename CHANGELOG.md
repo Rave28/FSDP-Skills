@@ -1,5 +1,15 @@
 # Changelog
 
+## W06L1 — cumulative admission receipts and closure candidate (2026-12-03)
+
+Three W06L1 owners individually reconciled and merged in PR #129. Exact PR CI 47035154820 (job 144009378574), exact admission main CI 47035458442 (job 144010402546), attempt 1, 108/108 successful steps each; checked checkout `53ba5ff2463c0a5820a46d34d813e8a4f8421116` and `92c2008729777dcf5f48c65047124e4510cae538` respectively. Reviewed and merged repository tree `a6d0be7ce96c49211966c8884fc22529b1be109f`. 46/46 methods locally and in each CI, 7 exact inherited CLI outputs locally, 100 independent finite reference cases locally. Three exact skill trees (47 files), all 186 prior catalog records and owner trees preserved, 189 admitted records and 2752 files. Receipt candidate: 188 reconciled, 3 ordinary pending, 16 special, 48 excluded; W06L1 3/3, 42/48 effective batches. Scope and schedule unchanged. No native installation, empirical forecast, actual causal attribution, intervention authority or measured cognitive gain.
+
+- `forecasting-and-coherent-scenarios` — exact owner tree `5b3b9e0a5060499308baa3bceaec84019a3b07ec`; observed unit methods 11.
+- `reverse-scenario-discovery` — exact owner tree `fb4f57c058ad727464b51506c5f1c2da9fa87ed5`; observed unit methods 8.
+- `robust-intervention-designer` — exact owner tree `c7c5d9cf8fffccab1d502b24237e228f92f786a0`; observed unit methods 27.
+
+This receipt-only candidate records actual observed admission. Its own exact PR and main CI must pass before W06L1 closure; W06L2 not executed in this slice.
+
 ## W06L1 — coherent forecast, reverse precursor and robust recourse candidate (2026-12-03)
 
 Three W06L1 owners individually reconciled from W06K RETURN V1 (SHA-256 e4532db26b39a61dce2e655629db1a41b41ffffdb6cd07b65488881daed62bb0), with exact recovered/current mount bindings, 10 historical trees and 10 original packages. 46/46 local test methods (20 inherited, 26 new), 7 exact inherited CLI replays, 100 independent finite reference cases (40 precursor, 60 robust). Preserve all mounted bytes except additive SKILL.md entrypoints; 47 skill files, 3 exact owner trees. Preserve 186 prior catalog records and all prior owner trees, scope and schedule; catalog candidate 189 admitted records, 2752 files. Prior dependency hashes reused in isolated forecast CI environment. No actual forecasts, causal attribution, intervention authority, native installation or measured cognitive benefit. Workfront remains pending until exact PR/main CI and receipt closure.

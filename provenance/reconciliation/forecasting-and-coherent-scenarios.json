@@ -59,10 +59,66 @@
     "test_log_sha256": "4905f9159184c4760753dcee1a641cfb4d116aa08b6af6e3058f150bf13ed080",
     "unchanged": 9
   },
+  "local_state_before_remote_admission": "PENDING",
   "name": "forecasting-and-coherent-scenarios",
+  "observed_remote_admission": {
+    "main_ci": 47035458442,
+    "main_ci_attempt": 1,
+    "main_ci_conclusion": "success",
+    "main_ci_event": "push",
+    "main_ci_job": 144010402546,
+    "merge": "92c2008729777dcf5f48c65047124e4510cae538",
+    "observed_main_test_methods": [
+      11
+    ],
+    "observed_main_tree": "a6d0be7ce96c49211966c8884fc22529b1be109f",
+    "observed_pr_test_methods": [
+      11
+    ],
+    "original_local_receipt_sha256": "db1827157ffede21910d4e27deb1008ee1c27bb9a1272caba053386ab0b91544",
+    "original_pending_receipt_blob": "79c533d22935f9d3736532ea326f2184c503fbd4",
+    "owner_tree": "5b3b9e0a5060499308baa3bceaec84019a3b07ec",
+    "pr": 129,
+    "pr_base": "4ccd5560e842b3d95e804d95721f93a3a77aea14",
+    "pr_ci": 47035154820,
+    "pr_ci_attempt": 1,
+    "pr_ci_conclusion": "success",
+    "pr_ci_job": 144009378574,
+    "pr_head": "85b257c8a11ff0498865755e0ea24dad44bf5896",
+    "pr_successful_steps": 108,
+    "pr_test_merge": "53ba5ff2463c0a5820a46d34d813e8a4f8421116",
+    "prior_catalog_records_preserved": 186,
+    "prior_owner_trees_preserved": 186,
+    "receipt_scope": "Three individually reconciled owners; exact owner steps, checkout and repository tree verified in PR and main CI. Receipt-only closure requires its own exact PR/main CI. No native installation, field or measured cognitive benefit.",
+    "repository": "Rave28/FSDP-Skills",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06L1.1 delayed feedback and preserved coherent law regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "reviewed_repository_tree": "a6d0be7ce96c49211966c8884fc22529b1be109f",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "structural_validation": {
+      "admitted": 189,
+      "files": 2752
+    },
+    "successful_steps": 108,
+    "verified_checkout_logs": {
+      "main": "92c2008729777dcf5f48c65047124e4510cae538",
+      "pr": "53ba5ff2463c0a5820a46d34d813e8a4f8421116"
+    },
+    "workflow_blob": "3b5763f613092c31115d805504ebcacae96fe091",
+    "workflow_id": 436356238
+  },
   "owner_tree": "5b3b9e0a5060499308baa3bceaec84019a3b07ec",
   "package_sha256": "8f8d415f74dc60054d0ffa491455e04d3aa8c5b0046733aa5ad603842c705f0b",
-  "remote_admission": "PENDING",
+  "remote_admission": "VERIFIED_INDIVIDUAL_OWNER_IN_BATCH_MERGE_AND_MAIN_CI",
   "rollback": "Revert scoped owner admission and receipts by PR; original pinned source bytes remain offline.",
   "source": {
     "backup_tree": "4ec3a87cead1c7dad097d86d0bbfc32dfba6b5e8",
