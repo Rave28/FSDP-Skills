@@ -403,7 +403,7 @@
   "name": "scenario-oracle-engineering",
   "owner_tree": "fe4efdf4b33ef3bce711385129c9d210e4c906dc",
   "package_sha256": "a44b38f212c6e0b8120117cf14d50d9259a694db48c2780bb1e833fd443b4e9c",
-  "remote_admission": "PENDING",
+  "remote_admission": "VERIFIED_INDIVIDUAL_OWNER_IN_BATCH_MERGE_AND_MAIN_CI",
   "rollback": "Revert scoped owner admission and receipt updates through PR; original source packages remain available by digest. Do not change unrelated owners.",
   "source": {
     "backup_entry_sha256": "ea31ebd2c08014231a9e3948a7f6e7c83834cdd42c01dfc8a37ff037d7c6f649",
@@ -427,5 +427,63 @@
     "seed_status": "MATCHING_ENTRY_BYTES",
     "source_selection": "Current mounted bytes match recovered mount tree; preserve all current files except additive SKILL.md. Historical narrower trees retained offline; old executable cases matched."
   },
-  "version": "1.3-local"
+  "version": "1.3-local",
+  "local_state_before_remote_admission": "PENDING",
+  "observed_remote_admission": {
+    "repository": "Rave28/FSDP-Skills",
+    "repository_id": 1478601518,
+    "workflow_id": 436356238,
+    "original_local_receipt_blob": "d32a3d2a2c9ee4e0114af01fbf31eb192010a381",
+    "pr": 123,
+    "pr_base": "121eb0311386fc2f8ad0f3d3536d8a415b30e391",
+    "pr_head": "5a49fc11c2bb8e206babaeb1701d965134bc3c05",
+    "pr_test_merge": "b4848d6d9c42e4df57f92ba5fb73b43df7771e28",
+    "pr_ci": 47023209491,
+    "pr_ci_attempt": 1,
+    "pr_ci_job": 143969758374,
+    "pr_ci_conclusion": "success",
+    "pr_successful_steps": 97,
+    "merge": "b478a6c24eadaa8282ed7dee92588b0263332dc1",
+    "main_ci": 47023456969,
+    "main_ci_attempt": 1,
+    "main_ci_job": 143970571983,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "successful_steps": 97,
+    "reviewed_repository_tree": "0956a8a2d1b0f990f60a98c549594ced331ba022",
+    "observed_main_tree": "0956a8a2d1b0f990f60a98c549594ced331ba022",
+    "verified_checkout_logs": {
+      "pr": "b4848d6d9c42e4df57f92ba5fb73b43df7771e28",
+      "main": "b478a6c24eadaa8282ed7dee92588b0263332dc1"
+    },
+    "owner_tree": "fe4efdf4b33ef3bce711385129c9d210e4c906dc",
+    "workflow_blob": "94b01b276f66ed6b44c10c692aca8961ffb1bc67",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06J1.3 selective joint-signature oracle and preserved regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      13,
+      6
+    ],
+    "observed_main_test_methods": [
+      13,
+      6
+    ],
+    "structural_validation": {
+      "admitted": 178,
+      "files": 2599
+    },
+    "prior_catalog_records_preserved": 174,
+    "prior_owner_trees_preserved": 174,
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "receipt_scope": "Four independently reconciled owner trees admitted in a single scoped batch PR; each owner's CI step and exact main execution observed. Receipt-only closure requires its own PR and main CI. No native installation, actual external experiment, or measured model benefit."
+  }
 }

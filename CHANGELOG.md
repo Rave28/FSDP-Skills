@@ -1,5 +1,17 @@
 # Changelog
 
+## W06J1 — cumulative admission receipts and closure candidate (2026-12-03)
+
+Four W06J1 owners individually reconciled and admitted together through PR #123. Exact PR CI 47023209491 and exact main CI 47023456969, attempt 1, 97/97 successful steps on each; checkout logs confirm tested merge and main identities. Merge `b478a6c24eadaa8282ed7dee92588b0263332dc1`, tested and merged repository tree `0956a8a2d1b0f990f60a98c549594ced331ba022`. 91/91 local methods (61 inherited, 24 new-operation, 6 additional old-contract regressions), 119 historical CLI matches (52 executed and 67 identical-source reuses). 102 new skill files, four exact owner trees; all 174 previous skill trees and catalog records preserved. Repository structure 178 admitted records, 2599 files. Scope and schedule unchanged. Receipt candidate: 177 reconciled, 14 ordinary pending, 16 special, 48 excluded; W06J1 4/4 and 39/48 effective batches. No native installation, actual external experiments, field validation or measured cognitive benefit.
+
+- `scientific-experiment-architect` — exact owner tree `4b83762e99532eeb2a2aec5f06096453dff7ebe6`; observed unit methods 48+6.
+- `scientific-dataset-engineering` — exact owner tree `4d4131a5b9306612bad3af6d0e1bde47f28d48b7`; observed unit methods 10.
+- `scenario-oracle-engineering` — exact owner tree `fe4efdf4b33ef3bce711385129c9d210e4c906dc`; observed unit methods 13+6.
+- `benchmark-integrity-diagnosis` — exact owner tree `a20979f41c24bea1456f17b7cb0fa1d2e1732cf4`; observed unit methods 8.
+
+This receipt-only candidate records the actual observed owner admission. Its own exact PR and main CI must pass before final W06J1 closure. Preserve all prior records and do not start W06J2 in this slice.
+
+
 ## W06J1 — experimental and dataset architecture candidate (2026-12-03)
 
 W06J1 four individually reconciled owner candidates on exact W06H closure 121eb0311386fc2f8ad0f3d3536d8a415b30e391. 91/91 local methods (61 preserved, 24 new-operation, 6 added old-contract regressions); 119 exact historical CLI matches, including 52 executed comparisons and 67 identical-source reuses. Four owner trees and 102 skill files verified byte-for-byte against validated packages and source bindings. Missing original unit suites for dataset and benchmark addressed by exact historical example comparisons and new regression methods; no claim of inherited unit tests there. All 174 prior catalog records retained. Source archives remain offline; scope and schedule unchanged. Aggregate candidate PR and exact main CI required before final receipt closure. No native installation, experimental execution in the world, field validation or measured model benefit.
