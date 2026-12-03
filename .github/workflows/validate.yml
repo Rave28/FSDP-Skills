@@ -351,3 +351,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/financial-statement-reasoning/tests -v
           python3 -B skills/financial-statement-reasoning/scripts/liquidity_order.py skills/financial-statement-reasoning/examples/settlement-order.json
+      - name: W06H.1 receiver side information and preserved coding regressions
+        run: |
+          python3 -B -m unittest discover -s skills/classical-information-and-coding-design/tests -v
+          python3 -B skills/classical-information-and-coding-design/scripts/side_information.py skills/classical-information-and-coding-design/examples/side-information.json

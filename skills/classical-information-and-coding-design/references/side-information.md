@@ -1,0 +1,15 @@
+# One-use target coding with receiver side information
+
+## Model and exactness
+
+Use `scripts/side_information.py` when every declared world must be served, not when selecting a subset of channel inputs to carry independent messages. A world is `[x,z,t]`: sender sees only x, receiver sees z and the channel output y, and t is the required symbol-level label. The same deterministic encoder f(x) applies in all worlds. The fixed row-stochastic channel W has positive support S(a) for input a. There are no extra messages or hidden world labels. No probability on worlds is needed for exact zero error; only admitted possible worlds and output supports matter.
+
+If two worlds have the same x,z and different t, no code under this information pattern can work. Otherwise put an edge between sender records x,x' if some worlds have equal z and different t. A map f is feasible iff for every edge, S(f(x)) and S(f(x')) are disjoint. Necessity: a shared output would produce the same receiver record for different targets. Sufficiency: every reachable (z,y) has one required target, so its decoder is well defined. Nonadjacent sender records can share a symbol even if their targets differ in other side records. This is a graph-homomorphism constraint into channel-input distinguishability, not ordinary independent-set codebook selection or a generic semantic representation claim.
+
+Enumerate all m^n assignments of n distinct sender records to m offered inputs; among feasible assignments minimize the number of distinct used inputs. The exact optimum is for this single-use deterministic contract, not asymptotic rate, minimum bits, or arbitrary interactive encoding. The graph edges carry source-world witnesses; a successful encoder and output table directly certify all worlds. Exhaustion within the declared finite cap establishes scoped infeasibility/optimality; the helper rejects oversize inputs instead of pretending exhaustion. A cap rejection is not a no-code theorem.
+
+## Contract and example
+
+`channel`: original exact rational row-stochastic format (1..16 rows/outputs). `worlds`: 1..64 triples of nonempty strings (<=100 characters each). At most 8 distinct x and m^n <=250000. JSON only; duplicate keys rejected. Run `python -B scripts/side_information.py examples/side-information.json`. The example has a-b and b-c conflicts but not a-c, so a and c share one symbol and b uses the other; 2 distinct inputs suffice and 1 cannot. One noisy common output for every offered pair can defeat an otherwise colorable graph. Return `INTRINSIC_TARGET_AMBIGUITY`, `NO_FEASIBLE_ENCODER`, or `MINIMUM_SYMBOL_ENCODER`, with matching scope. Test oracle directly builds receiver tables across all assignments, rather than reusing conflict edges.
+
+This finite construction uses established confusability and zero-error side-information ideas. It is not a claim of new information theory, secure/authenticated communication, channel calibration or demonstrated GPT improvement. If the target is semantic query transfer, bind the target meanings separately before invoking this symbol-level operation.

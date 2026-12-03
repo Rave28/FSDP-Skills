@@ -1,5 +1,13 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06H.1 candidate
+
+W06H.1 — Classical Information & Coding Design v1.1-local; Preserve channel capacity, one-shot codebooks, linear code synthesis and bounded decoding. Add exact minimal distinct-symbol encoders for all declared sender/side/target worlds under a fixed offered noisy channel, with conflict and decoder witnesses. 22/22 local methods (15 preserved, seven new), 12 historical CLI comparisons. Exact owner tree 11fa0b4eff994cbd791c9082c0c188ff2c7bde10. Local evidence verified; remote admission and batch closure pending. Source and rollback recorded in provenance/reconciliation/classical-information-and-coding-design.json. No native installation, actual channel validation or measured model benefit.
+
+## Next exact run card
+
+`W06H_01_COMPLETE_REMOTE_ADMISSION_AND_VERIFY` — verify exact PR and main CI before W06H.2; preserve 168 prior reconciled names, 16 special and 48 excluded. W06H remains open.
+
 ## Current checkpoint — W06G2 owner admissions verified; cumulative receipt closure candidate
 
 All three W06G2 owners individually reconciled with exact PR and push CI, attempt 1, matching tested and merged trees. 122/122 local methods (98 preserved + 24 new), 240 generated reference cases, 67 exact historical CLI matches; 62 exact owner blobs. All 166 pre-stage owner trees and catalog records preserved. Scope register, schedule and protected/excluded boundaries unchanged. Process owner has no indexed historical package/seed; exact mounted and backup bytes verified. 168 reconciled, 23 ordinary pending, 16 special, 48 excluded; W06G2 3/3 and 37/48 effective batches closed on this receipt candidate. Repository structure 169 entries, 2428 files. No native installation, real operational/financial validation or measured cognitive benefit.
