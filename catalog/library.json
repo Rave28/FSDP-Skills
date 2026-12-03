@@ -3938,6 +3938,30 @@
     },
     {
       "files": {
+        "SKILL.md": "1b059248a747c672670278a25809de0447f7165de9973f76c22244c329be4050",
+        "agents/openai.yaml": "fcfc162e75fb8240ec22b115994e3b109a9083a981f826e1a985eed2ef8e896c",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/cycle-augmentation.json": "a6f2adfba98b4f3ef9b8b3f7f75289acde426f5fe69e5e2419831dc40a03ed22",
+        "examples/disconnected.json": "441641c980a4e0471c1069661b17871e74daf95a5d91524cc4d145994afde371",
+        "examples/mass-robust.json": "5dc624b40080f0a5ae9e009fea1e72b184326202c8f354dd91fe4084975c6a81",
+        "examples/weighted-path.json": "493670b3eeba6702ea571d02a7d087718c5e5d267b0d47360602c0b7c64758b1",
+        "references/contract.md": "aeaf86e52bdeecf91c6375802ca61372b953c87bd4f6df5020ce7d6860429a38",
+        "references/mass-robust.md": "34bcdc20f5041f92a79d0cbe6da7ec70f9287a25d152650705bacda96bd9bcf9",
+        "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+        "scripts/mass_robust.py": "76440b9ff4b93a39b3d4c2cd6e9efeca537523550dcd073a9dfc16ca81bba0c4",
+        "scripts/spectral.py": "c0d3c81fa35b0e394f67ab5661d66cf5497a1e7dedf5fa9b06257dec23c694ae",
+        "tests/test_mass_robust.py": "7e08f1cee248bf3611d5245abddb232eed354997432b10ba19ddebd4b40ef37a",
+        "tests/test_spectral.py": "3f3acd04793e606d044531baf14120b8cbd7594ebbe5155dd7e23f2592282fd8"
+      },
+      "last_change_note": "Preserve combinatorial Laplacian exact thresholds, brackets and minimum-cardinality offered edge designs. Add exact weighted-mean-zero generalized Rayleigh certificates and common minimum-cardinality augmentation across finite mass scenarios.",
+      "name": "spectral-graph-and-operator-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/spectral-graph-and-operator-design.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "SKILL.md": "7e3bb9ae322c0a2c8dddd5c99ee5ddc9aebe6da930a46ea09314d31a3385be2f",
         "agents/openai.yaml": "158959a6a7c7cbc5a6e62d06d0aac1770bf41f9232a15539b91f1889ebeacc9b",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",

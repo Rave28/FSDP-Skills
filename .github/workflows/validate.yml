@@ -363,3 +363,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/distributed-inference-and-consensus/tests -v
           python3 -B skills/distributed-inference-and-consensus/scripts/summary_menu.py skills/distributed-inference-and-consensus/examples/summary-menu.json
+      - name: W06H.4 mass-robust spectral certificate and preserved regressions
+        run: |
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/spectral-graph-and-operator-design/tests -v
+          "$RUNNER_TEMP/w03b2-venv/bin/python" -B skills/spectral-graph-and-operator-design/scripts/mass_robust.py skills/spectral-graph-and-operator-design/examples/mass-robust.json
