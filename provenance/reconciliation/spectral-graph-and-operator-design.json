@@ -131,7 +131,7 @@
   "name": "spectral-graph-and-operator-design",
   "owner_tree": "0e22e51e3057fa1bc35a369a36a91b7a7b1c1143",
   "package_sha256": "3d4a7e967b1205eb4b33740d2226006e2a6ab92e72516d03ceb61cce89b2bc0f",
-  "remote_admission": "PENDING",
+  "remote_admission": "VERIFIED_INDIVIDUAL_MERGE_AND_MAIN_CI",
   "rollback": "Do not modify prior owner trees; revert only this owner addition and corresponding catalog, workfront, CI and receipt delta if admitted.",
   "source": {
     "backup_entry_sha256": "28496a6d425b40f11ae88084f4746dd66213745e14de0b6b9ab8bc658f8c8d8c",
@@ -150,5 +150,61 @@
     "seed_scope": "Matching entry bytes, not a full independent seed tree verification.",
     "source_binding_sha256": "d3aca6969f2ba780ca0eafbdfa4d6a88c20adbb119aef827d85b6cf52e19203a"
   },
-  "version": "1.1-local"
+  "version": "1.1-local",
+  "local_state_before_remote_admission": "PENDING",
+  "observed_remote_admission": {
+    "repository": "Rave28/FSDP-Skills",
+    "repository_id": 1478601518,
+    "workflow_id": 436356238,
+    "original_local_receipt_blob": "8109c5b9a4b94c0f1ed1dc8c6695ddd255276f93",
+    "pr": 120,
+    "pr_base": "6ca7bfb8d0b228c454eaa479345a86fcd8836603",
+    "pr_head": "08f7aa087582cbf2cd31539b8d0d65f8209b2004",
+    "pr_test_merge": "a320b43e01a9e9e6763aabf321a7a0978044827e",
+    "pr_ci": 47020268971,
+    "pr_ci_attempt": 1,
+    "pr_ci_job": 143959900956,
+    "pr_ci_conclusion": "success",
+    "pr_successful_steps": 92,
+    "merge": "54caaaeacc97e962046085f70616484a31fa6a22",
+    "main_ci": 47020476546,
+    "main_ci_attempt": 1,
+    "main_ci_job": 143960586491,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "successful_steps": 92,
+    "reviewed_repository_tree": "50c883c9a12eb64be453414657569b946da4545a",
+    "observed_main_tree": "50c883c9a12eb64be453414657569b946da4545a",
+    "verified_checkout_logs": {
+      "pr": "a320b43e01a9e9e6763aabf321a7a0978044827e",
+      "main": "54caaaeacc97e962046085f70616484a31fa6a22"
+    },
+    "owner_tree": "0e22e51e3057fa1bc35a369a36a91b7a7b1c1143",
+    "workflow_blob": "5a267d9ff0286d1bc50533db75254a93eb3f0a4b",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06H.4 mass-robust spectral certificate and preserved regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      16
+    ],
+    "observed_main_test_methods": [
+      16
+    ],
+    "structural_validation": {
+      "admitted": 173,
+      "files": 2483
+    },
+    "prior_catalog_records_preserved": 172,
+    "prior_owner_trees_preserved": 172,
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "receipt_scope": "Individual exact owner admission and main CI observed; batch receipt-only PR/main validation separate. No native installation, physical or field validation, or measured cognitive benefit."
+  }
 }
