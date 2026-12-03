@@ -176,7 +176,7 @@
   "name": "interview-me",
   "owner_tree": "3b44e48ad3511b72faeee648e584fe048ceef44d",
   "package_sha256": "f6d70f4c364d137a496ae2e5ebc595364023f62f9549c84b80a2f856c3a01f71",
-  "remote_admission": "PENDING",
+  "remote_admission": "VERIFIED_INDIVIDUAL_OWNER_IN_BATCH_MERGE_AND_MAIN_CI",
   "rollback": "Revert scoped admission and receipts through PR; retain original source bytes by digest. No unrelated changes.",
   "source": {
     "backup_entry_sha256": "254865bd302744f54d3f94ec594288871476f0677b9571566cfd9ef225d49d23",
@@ -206,5 +206,61 @@
     "seed_status": "MATCHING_ENTRY_BYTES",
     "source_selection": "All mounted bytes match recovered mount. Preserve baseline files except additive entrypoint; recover omitted historical operation, retain older alternatives offline. No forced historical behavior or permission restoration. No indexed seed or historical tree for qualitative owner."
   },
-  "version": "1.3-local"
+  "version": "1.3-local",
+  "local_state_before_remote_admission": "PENDING",
+  "observed_remote_admission": {
+    "repository": "Rave28/FSDP-Skills",
+    "repository_id": 1478601518,
+    "workflow_id": 436356238,
+    "original_local_receipt_blob": "4ce0e160b3d2c9507f46bd615b5f4692660ab583",
+    "pr": 125,
+    "pr_base": "4c16c3949d7373fba1ef87d65efab340d0feb118",
+    "pr_head": "33e6a156a33ae59946fe458a84c9fa6153486636",
+    "pr_test_merge": "af1ec54af1a931c2d416d9dec65a25277de07852",
+    "pr_ci": 47026876687,
+    "pr_ci_attempt": 1,
+    "pr_ci_job": 143981847038,
+    "pr_ci_conclusion": "success",
+    "pr_successful_steps": 101,
+    "merge": "ff63b23193bb34815013952032b77f41454c2dcb",
+    "main_ci": 47027089246,
+    "main_ci_attempt": 1,
+    "main_ci_job": 143982553742,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "successful_steps": 101,
+    "reviewed_repository_tree": "bd00b4017a92ebd900986c283f302810e786bb8f",
+    "observed_main_tree": "bd00b4017a92ebd900986c283f302810e786bb8f",
+    "verified_checkout_logs": {
+      "pr": "af1ec54af1a931c2d416d9dec65a25277de07852",
+      "main": "ff63b23193bb34815013952032b77f41454c2dcb"
+    },
+    "owner_tree": "3b44e48ad3511b72faeee648e584fe048ceef44d",
+    "workflow_blob": "a630abd09aec5b086a767b50c24cc1764a7cd29c",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06J2.4 adaptive clarification and preserved intent frontier"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      37
+    ],
+    "observed_main_test_methods": [
+      37
+    ],
+    "structural_validation": {
+      "admitted": 182,
+      "files": 2649
+    },
+    "prior_catalog_records_preserved": 178,
+    "prior_owner_trees_preserved": 178,
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "receipt_scope": "Four independently reconciled owners in a scoped batch PR. Owner test steps and exact checkout verified in PR and main CI. Receipt-only closure requires its own PR and main CI. No native installation, actual source authenticity, security clearance, live interview or measured cognitive benefit."
+  }
 }
