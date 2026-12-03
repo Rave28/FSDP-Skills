@@ -1,5 +1,17 @@
 # Changelog
 
+## W06J2 — cumulative admission receipts and closure candidate (2026-12-03)
+
+Four W06J2 owners individually reconciled and admitted together through PR #125. Exact PR CI 47026876687 and exact main CI 47027089246, attempt 1, 101/101 successful steps each; checkout logs confirm tested merge and main identities. Merge `ff63b23193bb34815013952032b77f41454c2dcb`, tested and merged repository tree `bd00b4017a92ebd900986c283f302810e786bb8f`. 62/62 local methods (27 inherited, 35 added), 9 exact preserved CLI matches (4 executed comparisons and 5 identical-input reuses), 106 reference cases embedded in tests. Ten historical trees and 14 source packages verified offline; exact historical clock-actionability reference restored. Qualitative owner has no indexed historical tree or seed pin; mounted and backup sources verified. 50 new skill files, four exact owner trees; all 178 previous skill trees and catalog records preserved. Repository structure 182 admitted records, 2649 files. Scope and schedule unchanged. Receipt candidate: 181 reconciled, 10 ordinary pending, 16 special, 48 excluded; W06J2 4/4 and 40/48 effective batches. No native installation, actual source authentication, security clearance, external interview or measured cognitive benefit.
+
+- `as-of-evidence-eligibility` — exact owner tree `2ee2d503555d7c473b0846cf4b98623d8a77421f`; observed unit methods 7.
+- `qualitative-mechanism-discovery` — exact owner tree `fa4f37bd70153f07637f17cd7e7cb79381958a4f`; observed unit methods 10.
+- `skill-supply-chain-intake` — exact owner tree `ac1a82b13127c3d1f96ff364b29093efc95d7321`; observed unit methods 8.
+- `interview-me` — exact owner tree `3b44e48ad3511b72faeee648e584fe048ceef44d`; observed unit methods 37.
+
+This receipt-only candidate records actual observed owner admission. Its own exact PR and main CI must pass before final W06J2 closure. Preserve all previous records and do not start W06K in this slice.
+
+
 ## W06J2 — source admission and qualitative inquiry candidate (2026-12-03)
 
 W06J2 four individually reconciled owner candidates on exact W06J1 closure 4c16c3949d7373fba1ef87d65efab340d0feb118. 62/62 local methods (27 inherited, 35 added); 9 exact preserved CLI matches (4 executed comparisons, 5 identical-input reuses), including original qualitative examples and pinned intent frontier. 25 affine corner-oracle and 81 explicit product-support reference cases embedded in tests. 10 indexed historical trees and 14 source packages verified; qualitative owner has no indexed historical tree or seed pin, recovered mount/backup verified. Restore the historical clock-actionability reference exactly, and retain all prior mounted files except additive entrypoint updates. 50 skill files and four receipts; all 178 prior owner trees and catalog records preserved. Scope and schedule unchanged. No native installation, actual source authenticity, security clearance, real interview, or measured cognitive benefit. Exact PR/main CI required before receipt closure.
