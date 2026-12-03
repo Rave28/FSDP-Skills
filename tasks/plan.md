@@ -1,5 +1,21 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06H cumulative receipt closure candidate
+
+All five W06H owners individually admitted by PRs #117–121, exact attempt-1 PR and push CI success, matching tested and merged trees. 89/89 local methods (56 preserved + 33 new); 48 historical CLI matches including identical-source contract reuse. All five new skill trees match local validated trees; all 169 pre-stage owner trees and catalog records preserved. 69 new admitted skill files; no deleted files. Scope and schedule unchanged. 173 reconciled, 18 ordinary pending, 16 special, 48 excluded; W06H 5/5 and 38/48 effective batches on this receipt candidate. Repository structure 174 admitted entries, 2497 files. No native installation, field or hardware validation, or measured model benefit.
+
+- Classical Information and Coding Design — PR #117 CI 47019031912; merge `0fcac76c11c7ba936c742d448cd1305c3075ca75`; main CI 47019443541; 89/89 steps, 22/22 owner tests.
+- Quantum Information Channel Design — PR #118 CI 47019586434; merge `90bb8ec21901a2d87ba6474e00a018f94057fb9f`; main CI 47019841294; 90/90 steps, 22/22 owner tests.
+- Distributed Inference and Consensus — PR #119 CI 47019940120; merge `6ca7bfb8d0b228c454eaa479345a86fcd8836603`; main CI 47020217889; 91/91 steps, 12/12 owner tests.
+- Spectral Graph and Operator Design — PR #120 CI 47020268971; merge `54caaaeacc97e962046085f70616484a31fa6a22`; main CI 47020476546; 92/92 steps, 16/16 owner tests.
+- Information Privacy and Disclosure — PR #121 CI 47020526537; merge `d3c178121a3ed2b0a197ae2f5cadbe959ec192c6`; main CI 47020756710; 93/93 steps, 17/17 owner tests.
+
+This receipt-only candidate records all five individually observed admissions. Its own exact PR/main CI is still required before claiming final W06H closure. Do not reopen development or start W06J1 in this slice.
+
+## Next exact run card — after receipt closure verification
+
+`W06J1_01_SCIENTIFIC_EXPERIMENT_ARCHITECT_CUMULATIVE_RECONCILIATION` — after exact receipt PR/main CI success and next authorized slice, recover the exact indexed owner sources, preserve valid experimental-design operations, add a substantive complementary scientific-experiment operation where justified, validate and admit through the scoped GitHub path. Preserve all prior and excluded boundaries.
+
 ## Current checkpoint — W06H.5 candidate
 
 W06H.5 — Information Privacy & Disclosure v1.1-local. Preserve finite privacy audit, conditional transcript composition and two-state binary optimization. Add exact graph-constrained binary release over 2..4 abstract worlds with attaining primal and independently checkable nonnegative dual certificate. 17/17 local methods (10 preserved, 7 new), 9 historical CLI matches. Exact local owner tree 166b18982037d0eaf371c85e3f2af458eab35845; conditional candidate requires actual predecessor merge tree 50c883c9a12eb64be453414657569b946da4545a and its main CI before this merge. Original local receipt unchanged at provenance/reconciliation/information-privacy-and-disclosure.json. No native installation, real privacy deployment or measured cognitive-benefit claim.

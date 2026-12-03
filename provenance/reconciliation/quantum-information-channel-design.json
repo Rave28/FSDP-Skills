@@ -158,7 +158,7 @@
   "name": "quantum-information-channel-design",
   "owner_tree": "4976e654faa2830f82711d3d8f4b876d21912063",
   "package_sha256": "ff5d6da5e893166f08f59d49bb2e168c70737462d066431d450d9261b7dd9318",
-  "remote_admission": "PENDING",
+  "remote_admission": "VERIFIED_INDIVIDUAL_MERGE_AND_MAIN_CI",
   "rollback": "Do not modify prior owner trees; revert only this owner addition and corresponding catalog, workfront, CI and receipt delta if admitted.",
   "source": {
     "backup_entry_sha256": "0bf1521844dde9e43ba938ad4d1efd25bbaaff18a68bf6561aeffdf43aa1e7f2",
@@ -177,5 +177,61 @@
     "seed_scope": "Matching entry bytes, not a full independent seed tree verification.",
     "source_binding_sha256": "4d5729e795f45c3fafd507e82d108a7b11c14ec08bf89f94867c1bdfc05508ae"
   },
-  "version": "1.1-local"
+  "version": "1.1-local",
+  "local_state_before_remote_admission": "PENDING",
+  "observed_remote_admission": {
+    "repository": "Rave28/FSDP-Skills",
+    "repository_id": 1478601518,
+    "workflow_id": 436356238,
+    "original_local_receipt_blob": "59424995ea654321100796fd973dbc8230c1d4b3",
+    "pr": 118,
+    "pr_base": "0fcac76c11c7ba936c742d448cd1305c3075ca75",
+    "pr_head": "8fa06451aa86968cd77e598d51b3d013361bc2f7",
+    "pr_test_merge": "74d587deb2096a08f7d676a10d2ac51cfbf74976",
+    "pr_ci": 47019586434,
+    "pr_ci_attempt": 1,
+    "pr_ci_job": 143957629971,
+    "pr_ci_conclusion": "success",
+    "pr_successful_steps": 90,
+    "merge": "90bb8ec21901a2d87ba6474e00a018f94057fb9f",
+    "main_ci": 47019841294,
+    "main_ci_attempt": 1,
+    "main_ci_job": 143958477999,
+    "main_ci_event": "push",
+    "main_ci_conclusion": "success",
+    "successful_steps": 90,
+    "reviewed_repository_tree": "d515adadce8fdee83846c05ff0d45ddac4273de7",
+    "observed_main_tree": "d515adadce8fdee83846c05ff0d45ddac4273de7",
+    "verified_checkout_logs": {
+      "pr": "74d587deb2096a08f7d676a10d2ac51cfbf74976",
+      "main": "90bb8ec21901a2d87ba6474e00a018f94057fb9f"
+    },
+    "owner_tree": "4976e654faa2830f82711d3d8f4b876d21912063",
+    "workflow_blob": "1ce37945dfff0addcff714d601f9500e03d09e2a",
+    "required_steps": [
+      "Repository tool regression tests",
+      "Validate selected library structure",
+      "W06H.2 exact quantum recovery and preserved channel regressions"
+    ],
+    "required_steps_conclusions": [
+      "success",
+      "success",
+      "success"
+    ],
+    "observed_pr_test_methods": [
+      22
+    ],
+    "observed_main_test_methods": [
+      22
+    ],
+    "structural_validation": {
+      "admitted": 171,
+      "files": 2456
+    },
+    "prior_catalog_records_preserved": 170,
+    "prior_owner_trees_preserved": 170,
+    "scope_register_blob": "da738c3d331f6b7c25037d18e13eb1d2b87f525f",
+    "schedule_blob": "65f33e4731fc09f2f90fe56c60a21cd14ae82b73",
+    "receipt_scope": "Individual exact owner admission and main CI observed; batch receipt-only PR/main validation separate. No native installation, physical or field validation, or measured cognitive benefit."
+  }
 }
