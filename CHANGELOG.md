@@ -1,5 +1,9 @@
 # Changelog
 
+## W06H.2 — exact quantum error correction recovery (2026-12-03)
+
+W06H.2 — Quantum Information Channel Design v1.1-local. Preserve Choi/Kraus, PPT, transpose-mixture and Helstrom operations. Add exact Knill-Laflamme obstruction, orthogonal syndrome synthesis and trace-preserving logical recovery including the complement. 22/22 local methods (15 preserved, 7 new), 12 historical CLI matches. Exact local owner tree 4976e654faa2830f82711d3d8f4b876d21912063; candidate staged on 0fcac76c11c7ba936c742d448cd1305c3075ca75; W06H.1 merged, main CI separately gated. Local receipt retained unchanged at provenance/reconciliation/quantum-information-channel-design.json. No installation, hardware or measured cognitive-benefit claim.
+
 ## W06H.1 — finite receiver-side-information target coding (2026-12-03)
 
 W06H.1 — Classical Information & Coding Design v1.1-local; Preserve channel capacity, one-shot codebooks, linear code synthesis and bounded decoding. Add exact minimal distinct-symbol encoders for all declared sender/side/target worlds under a fixed offered noisy channel, with conflict and decoder witnesses. 22/22 local methods (15 preserved, seven new), 12 historical CLI comparisons. Exact owner tree 11fa0b4eff994cbd791c9082c0c188ff2c7bde10. Local evidence verified; remote admission and batch closure pending. Source and rollback recorded in provenance/reconciliation/classical-information-and-coding-design.json. No native installation, actual channel validation or measured model benefit.
