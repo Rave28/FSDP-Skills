@@ -1,7 +1,7 @@
 """FSDP library: local structural checks, explicit indexing and reproducible packages.
 No network, no Skill execution, no native installation. Historical holds are not installable.
 """
-import argparse, ast, hashlib, io, json, pathlib, re, stat, tempfile, zipfile
+import argparse, ast, csv, hashlib, io, json, pathlib, re, stat, tempfile, zipfile
 from pathlib import Path, PurePosixPath
 
 MAX_FILES=20000
@@ -82,8 +82,30 @@ def check(root):
     need((c['state']=='IMPORTED' and bool(admitted)) or (c['state']=='BOOTSTRAP_EMPTY' and not seen),'state/count mismatch')
     return {'state':c['state'],'admitted':len(admitted),'held':held,'files':files,'frontmatter_modes':sorted(modes),'scope':'Static file closure, frontmatter and Python syntax; no Skill execution, installation or model-performance claim.'}
 
+def check_adoption_scope(root, name):
+    records = root / 'provenance/reconciliation'
+    workfront = records / 'WORKFRONT.csv'
+    scope = records / 'RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json'
+    excluded = set()
+    if workfront.exists():
+        with workfront.open(encoding='utf-8', newline='') as stream:
+            rows = csv.DictReader(stream, strict=True)
+            need({'name', 'status'} <= set(rows.fieldnames or []), 'invalid adoption workfront')
+            for row in rows:
+                need(row['name'] and row['status'] and None not in row, 'invalid adoption workfront row')
+                if row['status'] == 'EXCLUDED_OWNER_SCOPE':
+                    excluded.add(row['name'])
+    if scope.exists():
+        recorded = json.loads(scope.read_text(encoding='utf-8'))['excluded_rows']
+        need(isinstance(recorded, list), 'invalid RM1 scope exclusions')
+        names = {row['name'] for row in recorded}
+        need(workfront.is_file() and excluded == names, 'adoption scope records disagree')
+    need(name not in excluded, 'skill excluded from adoption: ' + name)
+
 def package(root,name,out):
-    root=Path(root); check(root); r=next((x for x in load_catalog(root)['skills'] if x['name']==name),None)
+    root=Path(root)
+    check_adoption_scope(root, name)
+    check(root); r=next((x for x in load_catalog(root)['skills'] if x['name']==name),None)
     need(r is not None and r['status']=='ADMITTED','skill not admitted')
     p=Path(out)/name/'skill.zip'; p.parent.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(p,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
@@ -141,12 +163,12 @@ def reindex(root,name,note):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]); sub=p.add_subparsers(dest='op',required=True)
-    sub.add_parser('check'); q=sub.add_parser('package');q.add_argument('skill');q.add_argument('--out',type=Path,default=Path('dist'))
+    sub.add_parser('check'); q=sub.add_parser('package', help='build a scope-eligible adoption package');q.add_argument('skill');q.add_argument('--out',type=Path,default=Path('dist'))
     q=sub.add_parser('import-seed');q.add_argument('archive',type=Path);q.add_argument('--sha256',required=True);q.add_argument('--apply',action='store_true',required=True)
     q=sub.add_parser('reindex');q.add_argument('skill');q.add_argument('--note',required=True)
     a=p.parse_args()
     try:
         r=check(a.root) if a.op=='check' else {'package':str(package(a.root,a.skill,a.out))} if a.op=='package' else import_seed(a.root,a.archive,a.sha256) if a.op=='import-seed' else reindex(a.root,a.skill,a.note)
         print(json.dumps(r,ensure_ascii=False,indent=2))
-    except (ValueError,OSError,SyntaxError,KeyError,TypeError,zipfile.BadZipFile) as e: p.exit(2,'ERROR: '+str(e)+'\n')
+    except (ValueError,OSError,SyntaxError,KeyError,TypeError,csv.Error,zipfile.BadZipFile) as e: p.exit(2,'ERROR: '+str(e)+'\n')
 if __name__=='__main__': main()
