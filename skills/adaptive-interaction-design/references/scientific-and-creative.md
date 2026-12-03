@@ -9,7 +9,7 @@ Use domain Skills and tools to establish substantive content. AID owns represent
 - Counterexample explorer / assumption inspector: identify the quantified claim and scope; display a valid witness or changed assumption, not merely a negative example outside the theorem's domain. Indicate what remains true. An illustrative example cannot certify a universal claim.
 - Experiment designer / research tree: preserve the actual research goal and alternative routes. Allow meaningful parameter or hypothesis selection and reveal dependencies and discriminating observations. Separate planned, simulated and observed evidence. Never authorize actual experiments, spending or protected study changes via a preview.
 
-Example local model: given base duration 2, deadline 5, nonnegative bounded delay d and clock uncertainty e, worst-case completion is 2+d+e under additive worst-case assumptions. Deadline guaranteed when d+e<=3, including equality. A preview of d=2,e=1 yields margin 0; d=2,e=1.25 yields -0.25, a possible miss rather than inevitable failure. Supply the formula and text values if no controls are supported. This is not a REFLEX operational result.
+Example local model: given base duration 2, deadline 5, nonnegative bounded delay d and clock uncertainty e, worst-case completion is 2+d+e under additive worst-case assumptions. Deadline guaranteed when d+e<=3, including equality. A preview of d=2,e=1 yields margin 0; d=2,e=1.25 yields -0.25, a possible miss rather than inevitable failure. Supply the formula and text values if no controls are supported. This is a synthetic illustration, not an operational result.
 
 ## Creative portfolio
 
