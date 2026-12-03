@@ -1,0 +1,76 @@
+{
+  "mode": "coverage",
+  "rows": [
+    {
+      "id": "ax",
+      "groups": [
+        "root:a"
+      ],
+      "side": "free",
+      "stratum": "x",
+      "weight": 1
+    },
+    {
+      "id": "ay",
+      "groups": [
+        "root:a"
+      ],
+      "side": "free",
+      "stratum": "y",
+      "weight": 1
+    },
+    {
+      "id": "by",
+      "groups": [
+        "root:b"
+      ],
+      "side": "free",
+      "stratum": "y",
+      "weight": 1
+    },
+    {
+      "id": "bz",
+      "groups": [
+        "root:b"
+      ],
+      "side": "free",
+      "stratum": "z",
+      "weight": 1
+    },
+    {
+      "id": "cx",
+      "groups": [
+        "root:c"
+      ],
+      "side": "free",
+      "stratum": "x",
+      "weight": 1
+    },
+    {
+      "id": "cz",
+      "groups": [
+        "root:c"
+      ],
+      "side": "free",
+      "stratum": "z",
+      "weight": 1
+    }
+  ],
+  "quotas": {
+    "train": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "test": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    }
+  },
+  "new_strata": [
+    "x",
+    "y",
+    "z"
+  ]
+}

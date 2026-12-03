@@ -1,0 +1,431 @@
+{
+  "base_main": "121eb0311386fc2f8ad0f3d3536d8a415b30e391",
+  "base_tree": "3ab66be26f49c4344c6a22bb5092f0d1765615f1",
+  "decision": "ENHANCE_DISTINCT_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "8e0ee905843d86d028507eb847710334ae4067e584755e5fbbc6f9da6af9a4bf",
+    "agents/openai.yaml": "0e3b3e93f1eb0f40e29a8050c52c97b2dee054acc5b819e79d7f8895866636c7",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/canceling-corrections.json": "e4a4ba69027f96b8493f508bc59b3dcb3824da25a27b12b5a4a0aa9e114eca13",
+    "examples/constrained-interactions.json": "ad528b3cb16823a1332c13750411eb0b9aa613c11f441713404a5382542bc136",
+    "examples/fault-diagnosis.json": "42744a88e46deb819b82b4dc1656fe1d58f1d04b6ea9825b45984c48751ab8d9",
+    "examples/joint-verdict.json": "33b3ceeb6bc84910c12253196ce900a33f3989020a1656a5b610214e54e4164e",
+    "examples/paired-verification.json": "7d80afc8f5e08c616980f19bf4c2f09b6b556cd1505cc76b9340732e78580954",
+    "examples/redundant-projections.json": "9df7411b2089a65843515e3e1a0fb7fe3296762860786875c1efa1fd2d12d0ab",
+    "examples/response-anchor.json": "18e66f7cba92c0e4036948e86081209cb52cc15eba531c1371faaf735cb6a918",
+    "examples/response-unanchored.json": "f85b8b24c3a7940d1278ab05d6608eff4ba277dd5f71b8b4cead0438979769a2",
+    "references/composed-linear-fault-certificates.md": "35142da8abbdcb610661c9e22c690bd187282e55a7bc74986204310a4963823b",
+    "references/finite-design-tool.md": "76227c2c71269c1317995f3c79454d11cd5a747efdc4b5e2217553dc878f767a",
+    "references/opportunity-bound-challenges.md": "1c206d1c9ae5dea6dc1b817c19e27e7e71616396c351cc37c3b1febc187fdbfe",
+    "references/oracle-construction.md": "b178590713b0fbad0306d6425c3a2049212afb0e4b6eb9c9d4b6442ec66d5143",
+    "references/research-basis.md": "cfeb06c691ac6056189c25ed567ec1b8c80add83789dda60f57a57a6fdd4ea51",
+    "references/scenario-construction.md": "e80e22b41097c75527e8e130b754b5f0b24c8b6f8befecf6a79758cbe332ec0d",
+    "references/selective-joint-oracle.md": "6af132a2b9dd10371aab37fa00385f0e3744c26fcb3621c9b0b611edf6c38d0b",
+    "references/worked-cases.md": "79baeb5b8d7277e378a62c500e729b2401aa0ca061a033c0eedcc28d4f9ab5e3",
+    "scripts/linear_fault_oracle.py": "be891924c483c66078a73b19480a07104bd4fc325e783bc8ad5ef7589ec2fe63",
+    "scripts/oracle_design.py": "9326e781a0963d993680818de7482aa37ab5e1cf41089b758892f04d8a3334b3",
+    "scripts/paired_trace_oracle.py": "dd5e12a6e7eaa0fe8172d7d9f9a244ca802eed1c3afdaef2487e367cc71fdd72",
+    "scripts/selective_oracle.py": "3392ef40e5b873cf21d789dc19c5c662a8c489e567f0d674088a6381f5bfbce0",
+    "scripts/test_linear_fault_oracle.py": "d04f831e4e0b5245cbe76b7eddcc39df20b0785775b59cc79ae994a740dbc1cc",
+    "tests/test_selective_oracle.py": "94d60a3d6b685ac6a9ff57cf32bf64dd4aafe42534e0045af1fca47a9c54f9ec"
+  },
+  "functional_delta": "Preserve finite closure/suite/cover, paired traces and composed linear fault oracles; add selective joint-signature oracle with per-verdict coverage quotas and exact minimum offered checks.",
+  "limits": "Finite conditional model and local validation only; no field validation, actual evaluated learner benefit, installed skill mutation, or protected experiment execution.",
+  "local_evidence": {
+    "added": [
+      "examples/joint-verdict.json",
+      "references/selective-joint-oracle.md",
+      "scripts/selective_oracle.py",
+      "tests/test_selective_oracle.py"
+    ],
+    "all": 19,
+    "baseline_existing_tests": 13,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "63cbb05a612f91cf887488b22bf9f6b29252eb40cac748082cb0784a4f05063e",
+    "green": "PASS",
+    "new_regression_methods": 0,
+    "new_test_methods": 6,
+    "observed_example": {
+      "ambiguities": [],
+      "certified_weight": {
+        "ACCEPT": 2,
+        "FAULT": 2
+      },
+      "checked_subsets": 4,
+      "decoder": [
+        {
+          "label": "ACCEPT",
+          "pattern": [
+            "FAIL",
+            "FAIL"
+          ]
+        },
+        {
+          "label": "FAULT",
+          "pattern": [
+            "FAIL",
+            "PASS"
+          ]
+        },
+        {
+          "label": "FAULT",
+          "pattern": [
+            "PASS",
+            "FAIL"
+          ]
+        },
+        {
+          "label": "ACCEPT",
+          "pattern": [
+            "PASS",
+            "PASS"
+          ]
+        }
+      ],
+      "selected": [
+        "x",
+        "y"
+      ],
+      "status": "OPTIMAL_IN_MODEL",
+      "unlisted_pattern_action": "ABSTAIN"
+    },
+    "preserved_cli_replay": {
+      "comparisons": 30,
+      "executed_comparisons": 16,
+      "records": [
+        {
+          "example": "canceling-corrections.json",
+          "exit": 0,
+          "script": "linear_fault_oracle.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "2af4a7f10a66564b447ee343dce040b1218c5d3bdff0a65bb6437206cfad7274",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "constrained-interactions.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "1af5ba3069b675425329bcbaa3d916aded7c7e81d4e51436eaf8cd74a8d9f228",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "fault-diagnosis.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "91e1ecfef3ef289c3e5706246ccca81ef6cfd1b486c886c666070ad560387fb7",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "paired-verification.json",
+          "exit": 0,
+          "script": "paired_trace_oracle.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0a24673f13f03aecc2ce9f553a4a8dbe1f49971bf72f64c872ca002c6e9af9de",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "redundant-projections.json",
+          "exit": 0,
+          "script": "linear_fault_oracle.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "6345a42c1445f0c5c61b4e50c0bc7b7909b8b96b9e3c0888d29d9e1688f1defd",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "response-anchor.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "66beda8df6bf2d7d6eef0fd2220a55a7ea34fe1d235e49c9a5fd126293beb071",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "response-unanchored.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "611876c2cfec0f5e694a2a9732014aef57de011702d07e9d09f35e656fb0bba6",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "canceling-corrections.json",
+          "exit": 0,
+          "script": "linear_fault_oracle.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "2af4a7f10a66564b447ee343dce040b1218c5d3bdff0a65bb6437206cfad7274",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "constrained-interactions.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "1af5ba3069b675425329bcbaa3d916aded7c7e81d4e51436eaf8cd74a8d9f228",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "fault-diagnosis.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "91e1ecfef3ef289c3e5706246ccca81ef6cfd1b486c886c666070ad560387fb7",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-verification.json",
+          "exit": 0,
+          "script": "paired_trace_oracle.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0a24673f13f03aecc2ce9f553a4a8dbe1f49971bf72f64c872ca002c6e9af9de",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "redundant-projections.json",
+          "exit": 0,
+          "script": "linear_fault_oracle.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "6345a42c1445f0c5c61b4e50c0bc7b7909b8b96b9e3c0888d29d9e1688f1defd",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "response-anchor.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "66beda8df6bf2d7d6eef0fd2220a55a7ea34fe1d235e49c9a5fd126293beb071",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "response-unanchored.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "611876c2cfec0f5e694a2a9732014aef57de011702d07e9d09f35e656fb0bba6",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "constrained-interactions.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "history/574385435cdcd1df7bf86ae56b09a8b87406423b80c23d2c928b8f4622ebee4e",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "1af5ba3069b675425329bcbaa3d916aded7c7e81d4e51436eaf8cd74a8d9f228",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "fault-diagnosis.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "history/574385435cdcd1df7bf86ae56b09a8b87406423b80c23d2c928b8f4622ebee4e",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "91e1ecfef3ef289c3e5706246ccca81ef6cfd1b486c886c666070ad560387fb7",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "paired-verification.json",
+          "exit": 0,
+          "script": "paired_trace_oracle.py",
+          "source": "history/574385435cdcd1df7bf86ae56b09a8b87406423b80c23d2c928b8f4622ebee4e",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0a24673f13f03aecc2ce9f553a4a8dbe1f49971bf72f64c872ca002c6e9af9de",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "response-anchor.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "history/574385435cdcd1df7bf86ae56b09a8b87406423b80c23d2c928b8f4622ebee4e",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "66beda8df6bf2d7d6eef0fd2220a55a7ea34fe1d235e49c9a5fd126293beb071",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "response-unanchored.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "history/574385435cdcd1df7bf86ae56b09a8b87406423b80c23d2c928b8f4622ebee4e",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "611876c2cfec0f5e694a2a9732014aef57de011702d07e9d09f35e656fb0bba6",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "constrained-interactions.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "history/5d3f7a461da20c44b8667b5df21c234da32ab7c495fc93aa773d337b85561142",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "1af5ba3069b675425329bcbaa3d916aded7c7e81d4e51436eaf8cd74a8d9f228",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "fault-diagnosis.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "history/5d3f7a461da20c44b8667b5df21c234da32ab7c495fc93aa773d337b85561142",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "91e1ecfef3ef289c3e5706246ccca81ef6cfd1b486c886c666070ad560387fb7",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "response-anchor.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "history/5d3f7a461da20c44b8667b5df21c234da32ab7c495fc93aa773d337b85561142",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "66beda8df6bf2d7d6eef0fd2220a55a7ea34fe1d235e49c9a5fd126293beb071",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "response-unanchored.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "history/5d3f7a461da20c44b8667b5df21c234da32ab7c495fc93aa773d337b85561142",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "611876c2cfec0f5e694a2a9732014aef57de011702d07e9d09f35e656fb0bba6",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "canceling-corrections.json",
+          "exit": 0,
+          "script": "linear_fault_oracle.py",
+          "source": "history/d841b70d2132268c73bcd21638d7595a1a195f694afbbe99c543f7f85f0a42cc",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "2af4a7f10a66564b447ee343dce040b1218c5d3bdff0a65bb6437206cfad7274",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "constrained-interactions.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "history/d841b70d2132268c73bcd21638d7595a1a195f694afbbe99c543f7f85f0a42cc",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "1af5ba3069b675425329bcbaa3d916aded7c7e81d4e51436eaf8cd74a8d9f228",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "fault-diagnosis.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "history/d841b70d2132268c73bcd21638d7595a1a195f694afbbe99c543f7f85f0a42cc",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "91e1ecfef3ef289c3e5706246ccca81ef6cfd1b486c886c666070ad560387fb7",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-verification.json",
+          "exit": 0,
+          "script": "paired_trace_oracle.py",
+          "source": "history/d841b70d2132268c73bcd21638d7595a1a195f694afbbe99c543f7f85f0a42cc",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0a24673f13f03aecc2ce9f553a4a8dbe1f49971bf72f64c872ca002c6e9af9de",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "redundant-projections.json",
+          "exit": 0,
+          "script": "linear_fault_oracle.py",
+          "source": "history/d841b70d2132268c73bcd21638d7595a1a195f694afbbe99c543f7f85f0a42cc",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "6345a42c1445f0c5c61b4e50c0bc7b7909b8b96b9e3c0888d29d9e1688f1defd",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "response-anchor.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "history/d841b70d2132268c73bcd21638d7595a1a195f694afbbe99c543f7f85f0a42cc",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "66beda8df6bf2d7d6eef0fd2220a55a7ea34fe1d235e49c9a5fd126293beb071",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "response-unanchored.json",
+          "exit": 0,
+          "script": "oracle_design.py",
+          "source": "history/d841b70d2132268c73bcd21638d7595a1a195f694afbbe99c543f7f85f0a42cc",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "611876c2cfec0f5e694a2a9732014aef57de011702d07e9d09f35e656fb0bba6",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        }
+      ]
+    },
+    "red": "EXPECTED_MISSING_NEW_MODULE",
+    "unchanged": 20
+  },
+  "name": "scenario-oracle-engineering",
+  "owner_tree": "fe4efdf4b33ef3bce711385129c9d210e4c906dc",
+  "package_sha256": "a44b38f212c6e0b8120117cf14d50d9259a694db48c2780bb1e833fd443b4e9c",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped owner admission and receipt updates through PR; original source packages remain available by digest. Do not change unrelated owners.",
+  "source": {
+    "backup_entry_sha256": "ea31ebd2c08014231a9e3948a7f6e7c83834cdd42c01dfc8a37ff037d7c6f649",
+    "backup_tree": "42cca59cb06ab1269b7d2f6e105f07c12cdd8ab8",
+    "capsule_owner_map": "L1/SOURCE_CLOSURE.json",
+    "capsule_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "historical_git_trees": [
+      "0dc0fd66e2133e9a30d702d993a425f14ac0308c",
+      "be1c0c931d86c823f72582ebab2792696a5fc755",
+      "42cca59cb06ab1269b7d2f6e105f07c12cdd8ab8"
+    ],
+    "historical_package_sha256s": [
+      "59e18b08f5c3c02edbe2b39ecc20f888433389fb20f79e61c432ff02237f6e70",
+      "ea7692a8d47a9d7b78bfc62c12d8268f2825561c7a50f209ca30c4bb94f1d4b2",
+      "7e22949af3fd238c8d046c8f76a6e338071e60131ee34203892cb2d5a6097cb3"
+    ],
+    "historical_tree_count": 3,
+    "installed_source_entry_sha256": "ea31ebd2c08014231a9e3948a7f6e7c83834cdd42c01dfc8a37ff037d7c6f649",
+    "installed_source_tree": "dad542f1902350c97a4352f4b10b3a6ca4e08add",
+    "seed_entry_sha256": "ea31ebd2c08014231a9e3948a7f6e7c83834cdd42c01dfc8a37ff037d7c6f649",
+    "seed_status": "MATCHING_ENTRY_BYTES",
+    "source_selection": "Current mounted bytes match recovered mount tree; preserve all current files except additive SKILL.md. Historical narrower trees retained offline; old executable cases matched."
+  },
+  "version": "1.3-local"
+}

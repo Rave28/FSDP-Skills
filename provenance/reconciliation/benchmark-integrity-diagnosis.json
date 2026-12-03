@@ -1,0 +1,350 @@
+{
+  "base_main": "121eb0311386fc2f8ad0f3d3536d8a415b30e391",
+  "base_tree": "3ab66be26f49c4344c6a22bb5092f0d1765615f1",
+  "decision": "ENHANCE_DISTINCT_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "aba5dc0af19e58ab165ef466f5c6a15d5393e6786680cf3550c99a13fef4119a",
+    "agents/openai.yaml": "a01207bb2aee45fc6a60ff14a40ac2e4f6f8e92c884d37d44ad440a9f91a3e8e",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/joint-completions.json": "56077be928fbb8e46b642a13bd837f735e923a7b4d466279c5fc3c499a3439d4",
+    "references/causal-robustness-lenses.md": "e81f0bb60336e9c39d7f31d526fe483c9a99964192d898c1d9354d7af938bf06",
+    "references/diagnostic-patterns.md": "2bf20b9d2b495c8f7f825590962333c985868b77109b5388357e1a08236d266d",
+    "references/joint-completion-bounds.md": "fb146b3c731424e9ad872d8923f2ec37da3e38369f74b3bf0d92bd5019aff572",
+    "scripts/joint_completion.py": "c2ff7a58d144b71ea96b809a42619fb9b1637051a5f7d1599b578d01dea08252",
+    "scripts/paired_sensitivity.py": "4dc37c2adb0aeed1de9b8cbc6d38e85a49843acca5cf05be494c9edd66e51e35",
+    "tests/test_joint_completion.py": "beb4da66e47a09b5a0ee79ed84a1afa5829c50b7346f456a618171726554a273",
+    "tests/test_preserved_sensitivity.py": "b98d31a0153099ccf56611289f215feb8db7af0ada8dc8fb49e244f9517cc9fe"
+  },
+  "functional_delta": "Preserve existing benchmark diagnostic lenses and paired sensitivity; add sharp shared-world completion bounds on the fixed paired estimand, marginal relaxation and minimax single missing-read choice.",
+  "limits": "Finite conditional model and local validation only; no field validation, actual evaluated learner benefit, installed skill mutation, or protected experiment execution.",
+  "local_evidence": {
+    "added": [
+      "examples/joint-completions.json",
+      "references/joint-completion-bounds.md",
+      "scripts/joint_completion.py",
+      "tests/test_joint_completion.py",
+      "tests/test_preserved_sensitivity.py"
+    ],
+    "all": 8,
+    "baseline_existing_tests": 0,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "6f639e00fd881d3713606c330684a162f2be47b11764b1348e4593807fd889a3",
+    "green": "PASS",
+    "new_regression_methods": 2,
+    "new_test_methods": 6,
+    "observed_example": {
+      "cartesian_bounds": [
+        "-1",
+        "1"
+      ],
+      "compatible_worlds": [
+        "w1",
+        "w2",
+        "w3"
+      ],
+      "extrema_worlds": [
+        "w1",
+        "w3"
+      ],
+      "joint_bounds": [
+        "0",
+        "1"
+      ],
+      "ranking": "B_NEVER_WORSE",
+      "reads": [
+        {
+          "conditional_bounds": {
+            "-1": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "1"
+            ]
+          },
+          "read": [
+            "t1",
+            "B"
+          ],
+          "worst_width": "1"
+        },
+        {
+          "conditional_bounds": {
+            "-1": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "1"
+            ]
+          },
+          "read": [
+            "t2",
+            "B"
+          ],
+          "worst_width": "1"
+        }
+      ],
+      "recommended_read": null,
+      "status": "EXACT_FINITE_COMPLETION_BOUNDS"
+    },
+    "preserved_cli_replay": {
+      "comparisons": 21,
+      "executed_comparisons": 3,
+      "records": [
+        {
+          "example": "paired-0",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "eef519c1861338f7ef27e2a30b721a4fc464bc96b9ca2cb3a51797db59107bd0",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "paired-1",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "bb12aca7339e147860fa750e393fc969347e84c549738fa359c31b2b7039ad45",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "paired-2",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0d67c2392abfe959b7a1d19bf58eaf7405fc6bf950d4af7f13dc0bb5328328e4",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "paired-0",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "eef519c1861338f7ef27e2a30b721a4fc464bc96b9ca2cb3a51797db59107bd0",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-1",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "bb12aca7339e147860fa750e393fc969347e84c549738fa359c31b2b7039ad45",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-2",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0d67c2392abfe959b7a1d19bf58eaf7405fc6bf950d4af7f13dc0bb5328328e4",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-0",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/57e1fdd5f8967e4a7bc4f6204fe719d7a029e66d1185bb979fe8336418d91c52",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "eef519c1861338f7ef27e2a30b721a4fc464bc96b9ca2cb3a51797db59107bd0",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-1",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/57e1fdd5f8967e4a7bc4f6204fe719d7a029e66d1185bb979fe8336418d91c52",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "bb12aca7339e147860fa750e393fc969347e84c549738fa359c31b2b7039ad45",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-2",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/57e1fdd5f8967e4a7bc4f6204fe719d7a029e66d1185bb979fe8336418d91c52",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0d67c2392abfe959b7a1d19bf58eaf7405fc6bf950d4af7f13dc0bb5328328e4",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-0",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/a7c8f555dcd4c0db51b4fad6433fd307a200fd7434a9ceebbe9c1f74aa882bbf",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "eef519c1861338f7ef27e2a30b721a4fc464bc96b9ca2cb3a51797db59107bd0",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-1",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/a7c8f555dcd4c0db51b4fad6433fd307a200fd7434a9ceebbe9c1f74aa882bbf",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "bb12aca7339e147860fa750e393fc969347e84c549738fa359c31b2b7039ad45",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-2",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/a7c8f555dcd4c0db51b4fad6433fd307a200fd7434a9ceebbe9c1f74aa882bbf",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0d67c2392abfe959b7a1d19bf58eaf7405fc6bf950d4af7f13dc0bb5328328e4",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-0",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/b0282371849033ecb418501cfad442513b6c955ba9514b18947436dbd68864df",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "eef519c1861338f7ef27e2a30b721a4fc464bc96b9ca2cb3a51797db59107bd0",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-1",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/b0282371849033ecb418501cfad442513b6c955ba9514b18947436dbd68864df",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "bb12aca7339e147860fa750e393fc969347e84c549738fa359c31b2b7039ad45",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-2",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/b0282371849033ecb418501cfad442513b6c955ba9514b18947436dbd68864df",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0d67c2392abfe959b7a1d19bf58eaf7405fc6bf950d4af7f13dc0bb5328328e4",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-0",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/caccd353fa8dc78f66aaeeee97cf9d4e0979623f2651c66942bceae813d85190",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "eef519c1861338f7ef27e2a30b721a4fc464bc96b9ca2cb3a51797db59107bd0",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-1",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/caccd353fa8dc78f66aaeeee97cf9d4e0979623f2651c66942bceae813d85190",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "bb12aca7339e147860fa750e393fc969347e84c549738fa359c31b2b7039ad45",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-2",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/caccd353fa8dc78f66aaeeee97cf9d4e0979623f2651c66942bceae813d85190",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0d67c2392abfe959b7a1d19bf58eaf7405fc6bf950d4af7f13dc0bb5328328e4",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-0",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/db07c253d6a1f7176df6b1073815d3016b6c2674c8d4612e54c75d133d7f04c0",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "eef519c1861338f7ef27e2a30b721a4fc464bc96b9ca2cb3a51797db59107bd0",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-1",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/db07c253d6a1f7176df6b1073815d3016b6c2674c8d4612e54c75d133d7f04c0",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "bb12aca7339e147860fa750e393fc969347e84c549738fa359c31b2b7039ad45",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "paired-2",
+          "exit": 0,
+          "script": "paired_sensitivity.py",
+          "source": "history/db07c253d6a1f7176df6b1073815d3016b6c2674c8d4612e54c75d133d7f04c0",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0d67c2392abfe959b7a1d19bf58eaf7405fc6bf950d4af7f13dc0bb5328328e4",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        }
+      ]
+    },
+    "red": "EXPECTED_MISSING_NEW_MODULE",
+    "unchanged": 5
+  },
+  "name": "benchmark-integrity-diagnosis",
+  "owner_tree": "a20979f41c24bea1456f17b7cb0fa1d2e1732cf4",
+  "package_sha256": "acde4f8633409d78a02a391cbfede4db51cb83ebc13c1971dd439b2af2a83956",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped owner admission and receipt updates through PR; original source packages remain available by digest. Do not change unrelated owners.",
+  "source": {
+    "backup_entry_sha256": "791971eed1d644747e36fe59b3c758a294eb483149f657b333251b031e98385b",
+    "backup_tree": "fd836fed3ac52015c5eb5f3bbc7463e256a75788",
+    "capsule_owner_map": "L1/SOURCE_CLOSURE.json",
+    "capsule_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "historical_git_trees": [
+      "c1538b3cb48996e545eaf8ecb2a927b9dba7db5e",
+      "68742fd7840c5b12aacc25f19c117a1e349cb244",
+      "e19bf93d991ee060bf20a0fff1b36d9dab84c718",
+      "f6cfb37e4d23eeaabbbfece0aba278395271f028",
+      "fd836fed3ac52015c5eb5f3bbc7463e256a75788",
+      "360bc115f38112dc3fdaee5bd5435290a4a0da1c",
+      "38e0b0dca4ade6264225a5bb1ca2ad9c3cb430de"
+    ],
+    "historical_package_sha256s": [
+      "0fa9017d939865b6495e5bf44003028303d6db2e4711605d53a0ebfb81a91a8e",
+      "2f6827803227c943769afefb035c545b908834eece75ab396db3c0dac9d173d1",
+      "1cf7b3a28d102959c3fe3dddd5d7a2d563bc94e511399dfbd7be14c92a4dc704",
+      "95da94d5ea333da32a21f137d54c32d928c490ff40fc6be90ad71b3371eaff93",
+      "5e6efb5c357f57524d616236bfad3039e92190fb6425d6912fcbf8fd798aaad2",
+      "6473b45dc0c5f9a35ebad6e0367080c4998a5297965c8ddfa1229cb0df63f203",
+      "3f6bf3ba8f81d8b6da5cc27d33d261a4aeb7c97420f3bd0d758991b28bef942b"
+    ],
+    "historical_tree_count": 7,
+    "installed_source_entry_sha256": "791971eed1d644747e36fe59b3c758a294eb483149f657b333251b031e98385b",
+    "installed_source_tree": "fd836fed3ac52015c5eb5f3bbc7463e256a75788",
+    "seed_entry_sha256": null,
+    "seed_status": "NO_SEED_PIN_IN_WORKFRONT",
+    "source_selection": "Current mounted bytes match recovered mount tree; preserve all current files except additive SKILL.md. Historical narrower trees retained offline; old executable cases matched."
+  },
+  "version": "3.5-local"
+}

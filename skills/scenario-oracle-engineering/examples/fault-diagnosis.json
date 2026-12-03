@@ -1,0 +1,102 @@
+{
+  "mode": "suite",
+  "worlds": [
+    {
+      "id": "sum",
+      "kind": "ACCEPT"
+    },
+    {
+      "id": "ignore_a",
+      "kind": "FAULT",
+      "diagnosis": "ignore_a"
+    },
+    {
+      "id": "ignore_b",
+      "kind": "FAULT",
+      "diagnosis": "ignore_b"
+    },
+    {
+      "id": "offset",
+      "kind": "FAULT",
+      "diagnosis": "offset"
+    },
+    {
+      "id": "interaction",
+      "kind": "FAULT",
+      "diagnosis": "interaction"
+    },
+    {
+      "id": "double_interaction",
+      "kind": "FAULT",
+      "diagnosis": "double_interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "origin",
+      "outcomes": {
+        "sum": "PASS",
+        "ignore_a": "PASS",
+        "ignore_b": "PASS",
+        "offset": "FAIL",
+        "interaction": "PASS",
+        "double_interaction": "PASS"
+      }
+    },
+    {
+      "id": "axis_a",
+      "outcomes": {
+        "sum": "PASS",
+        "ignore_a": "FAIL",
+        "ignore_b": "PASS",
+        "offset": "FAIL",
+        "interaction": "PASS",
+        "double_interaction": "PASS"
+      }
+    },
+    {
+      "id": "axis_b",
+      "outcomes": {
+        "sum": "PASS",
+        "ignore_a": "PASS",
+        "ignore_b": "FAIL",
+        "offset": "FAIL",
+        "interaction": "PASS",
+        "double_interaction": "PASS"
+      }
+    },
+    {
+      "id": "mixed_exact",
+      "outcomes": {
+        "sum": "PASS",
+        "ignore_a": "FAIL",
+        "ignore_b": "FAIL",
+        "offset": "FAIL",
+        "interaction": "FAIL",
+        "double_interaction": "FAIL"
+      }
+    },
+    {
+      "id": "mixed_residual_bound",
+      "outcomes": {
+        "sum": "PASS",
+        "ignore_a": "PASS",
+        "ignore_b": "PASS",
+        "offset": "PASS",
+        "interaction": "PASS",
+        "double_interaction": "FAIL"
+      }
+    },
+    {
+      "id": "false_rejection",
+      "outcomes": {
+        "sum": "FAIL",
+        "ignore_a": "FAIL",
+        "ignore_b": "FAIL",
+        "offset": "PASS",
+        "interaction": "FAIL",
+        "double_interaction": "FAIL"
+      }
+    }
+  ]
+}

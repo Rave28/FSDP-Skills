@@ -1,0 +1,323 @@
+{
+  "base_main": "121eb0311386fc2f8ad0f3d3536d8a415b30e391",
+  "base_tree": "3ab66be26f49c4344c6a22bb5092f0d1765615f1",
+  "decision": "ENHANCE_DISTINCT_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "89f790a40e98a35a4863794d4454b96e2976f31b880b6128eea020b5fc29bf1c",
+    "agents/openai.yaml": "6aadd61a548a0ddd60e46f370394ddb6c4f44dd239c4e25c1d21c04a897115dd",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/anchored-quarantine.json": "26a5258aca1407d24c24ee781c21335dc1052f78bcc95c11ba866ce85f1153f8",
+    "examples/coverage-triangle.json": "d33fbe9649eab23167e8ab12b66784c92b97cb509042348ef23d2566f9319606",
+    "examples/independent-contrasts.json": "0b7ef3db71897549a6989bf49bdb075e59a7699f939603a855a56eeb167990e0",
+    "examples/leak-design.json": "a54c6046a0975ba8f372f38001dcdde6a8a9367ea85026bf743d6a77c9ccd84f",
+    "examples/parity-design.json": "4e2b405405b789cd5931a7e4429a60f2ebedb00a80297fb9d0c502bdb207f5bc",
+    "examples/reference-ambiguity.json": "12fb6957128df149777656179024b0dcda2b199508acb033504b1d9d32fb6533",
+    "examples/source-shortcut.json": "40c71b892735f9e07aead23d5721e114e2421af12411296096a2db4b71fbfa98",
+    "references/construction-and-handoffs.md": "12ede2091c33b9de70edecced32d5edbbf3e6e952d1eb645dd5ec797f551ed2f",
+    "references/contrast-design.md": "f5d96d2c41fc279734361faafda3d6ef43b4104f2a3f689df952f475ab51f037",
+    "references/lineage-disjoint-contrasts.md": "8902ea1f478098f59640efa5b1e614ff60e069603594129fec4ce8e55c4c557b",
+    "references/reference-design.md": "8168c9a26d9ede1245bb9611870b547cb40432130668889cb01db35b55bbadee",
+    "references/research-basis.md": "b86050f5e1705a0831c7308134cdca18739189ca8cfb4c936ae7e58bbce8d42c",
+    "references/structured-helper-contract.md": "67b824769e7c3664bef6e0bc8590e386cb4e97127ec33b2b5e8e46f429c24965",
+    "references/structured-partitions.md": "669c497b3e6a6d9a149b5c8eab40a257ff8ced17964cd420267da8f6c8c80679",
+    "references/structured-sources.md": "a761999179b9500dedf3cab31989c1766d9a4d2c8bcd8601e5af4dfcd31e60a9",
+    "scripts/audit_finite_design.py": "17baea988ff3192d138df70ae7c4dc77cc14961b0a34f2c19d641a17365b1f2a",
+    "scripts/contrast_pairs.py": "3170e8f2903ff083c0daca1a771d2bad7b1b3fc03b3bc2a3346a823d4bbe6f3c",
+    "scripts/structured_split.py": "82c562e351f3899e17c7d9a6bd66f13895bb5569fbe77c5e024a5db89e9fc5d4",
+    "tests/test_contrast_pairs.py": "968bcfb4ff745287ab510fdd3f1b551dd9a775e9feed1b7a2b40762639f0a70d",
+    "tests/test_preserved_designs.py": "86e84379c76dabb88678252707f5096b9aa0f428cdbc44c434d952b3168a0f50"
+  },
+  "functional_delta": "Preserve categorical audit and structured lineage partition/quarantine/coverage/parity; add exact joint lineage-disjoint matched target/nuisance contrast acquisition and joint coverage obstruction.",
+  "limits": "Finite conditional model and local validation only; no field validation, actual evaluated learner benefit, installed skill mutation, or protected experiment execution.",
+  "local_evidence": {
+    "added": [
+      "examples/independent-contrasts.json",
+      "references/lineage-disjoint-contrasts.md",
+      "scripts/contrast_pairs.py",
+      "tests/test_contrast_pairs.py",
+      "tests/test_preserved_designs.py"
+    ],
+    "all": 10,
+    "baseline_existing_tests": 0,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "2ab6842001930ac603446586e1d25303a0fd45a4e9e32a37a82de6ac0388b2be",
+    "green": "PASS",
+    "new_regression_methods": 4,
+    "new_test_methods": 6,
+    "observed_example": {
+      "candidate_pairs": [
+        {
+          "kind": "target_change",
+          "rows": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "kind": "nuisance_change",
+          "rows": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "kind": "nuisance_change",
+          "rows": [
+            "a",
+            "e"
+          ]
+        },
+        {
+          "kind": "target_change",
+          "rows": [
+            "b",
+            "d"
+          ]
+        },
+        {
+          "kind": "nuisance_change",
+          "rows": [
+            "c",
+            "d"
+          ]
+        },
+        {
+          "kind": "nuisance_change",
+          "rows": [
+            "d",
+            "e"
+          ]
+        }
+      ],
+      "coverage_profiles": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "enumerated_nodes": 18,
+      "planned_count": 2,
+      "planned_rows": [
+        "d",
+        "e"
+      ],
+      "selected_pairs": [
+        {
+          "kind": "target_change",
+          "rows": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "kind": "nuisance_change",
+          "rows": [
+            "d",
+            "e"
+          ]
+        }
+      ],
+      "status": "OPTIMAL_IN_MODEL"
+    },
+    "preserved_cli_replay": {
+      "comparisons": 15,
+      "executed_comparisons": 9,
+      "records": [
+        {
+          "example": "anchored-quarantine.json",
+          "exit": 0,
+          "script": "structured_split.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "48cdd51323c8ae16e62f1519340522bee5320286c8e46e43f9420927788d9b0f",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "coverage-triangle.json",
+          "exit": 0,
+          "script": "structured_split.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "887088e2c73c4c79d8469578ddcc44296b3b981c0ed34483a1b6a9a27ce0d465",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "leak-design.json",
+          "exit": 0,
+          "script": "audit_finite_design.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "fcc8d7a4a356ebfc8f83758e6fa07b72c5ca9fa3e6d664fffd3722fee3664f54",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "parity-design.json",
+          "exit": 0,
+          "script": "audit_finite_design.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "41f4accfa06152641128362cb30a8d3e5726a05239b0ca5c422d288ecc8e6a5e",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "reference-ambiguity.json",
+          "exit": 0,
+          "script": "audit_finite_design.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "3e93098c8b310a5eef1cd45cf5190946bacb6572e5ae7adb9d1d963cc20059ad",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "source-shortcut.json",
+          "exit": 0,
+          "script": "structured_split.py",
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "41428dce70d97881a2fc02054cacf5284f3d88771fe6220bbb001f51c61a6b6f",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "anchored-quarantine.json",
+          "exit": 0,
+          "script": "structured_split.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "48cdd51323c8ae16e62f1519340522bee5320286c8e46e43f9420927788d9b0f",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "coverage-triangle.json",
+          "exit": 0,
+          "script": "structured_split.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "887088e2c73c4c79d8469578ddcc44296b3b981c0ed34483a1b6a9a27ce0d465",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "leak-design.json",
+          "exit": 0,
+          "script": "audit_finite_design.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "fcc8d7a4a356ebfc8f83758e6fa07b72c5ca9fa3e6d664fffd3722fee3664f54",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "parity-design.json",
+          "exit": 0,
+          "script": "audit_finite_design.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "41f4accfa06152641128362cb30a8d3e5726a05239b0ca5c422d288ecc8e6a5e",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "reference-ambiguity.json",
+          "exit": 0,
+          "script": "audit_finite_design.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "3e93098c8b310a5eef1cd45cf5190946bacb6572e5ae7adb9d1d963cc20059ad",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "source-shortcut.json",
+          "exit": 0,
+          "script": "structured_split.py",
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "41428dce70d97881a2fc02054cacf5284f3d88771fe6220bbb001f51c61a6b6f",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "leak-design.json",
+          "exit": 0,
+          "script": "audit_finite_design.py",
+          "source": "history/5be27ea3811992f84aa00dd1ee0143701c4ab6864589ef39ef0ab8f5f191048c",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "fcc8d7a4a356ebfc8f83758e6fa07b72c5ca9fa3e6d664fffd3722fee3664f54",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "parity-design.json",
+          "exit": 0,
+          "script": "audit_finite_design.py",
+          "source": "history/5be27ea3811992f84aa00dd1ee0143701c4ab6864589ef39ef0ab8f5f191048c",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "41f4accfa06152641128362cb30a8d3e5726a05239b0ca5c422d288ecc8e6a5e",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "reference-ambiguity.json",
+          "exit": 0,
+          "script": "audit_finite_design.py",
+          "source": "history/5be27ea3811992f84aa00dd1ee0143701c4ab6864589ef39ef0ab8f5f191048c",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "3e93098c8b310a5eef1cd45cf5190946bacb6572e5ae7adb9d1d963cc20059ad",
+          "verification_mode": "EXECUTED_COMPARISON"
+        }
+      ]
+    },
+    "red": "EXPECTED_MISSING_NEW_MODULE",
+    "unchanged": 17
+  },
+  "name": "scientific-dataset-engineering",
+  "owner_tree": "4d4131a5b9306612bad3af6d0e1bde47f28d48b7",
+  "package_sha256": "3f5b0e3672436bb5f8e5e64ee2bea5f0faab1f2b1ae3f93588e7fb93411cdfaf",
+  "remote_admission": "PENDING",
+  "rollback": "Revert scoped owner admission and receipt updates through PR; original source packages remain available by digest. Do not change unrelated owners.",
+  "source": {
+    "backup_entry_sha256": "dae777c0ecd1c147dd89fa136376cfc5c821d390c4c47ac2ca55a18ef0bdf8c6",
+    "backup_tree": "5fea759cbcdb68029175a88966e512b00e5f05d4",
+    "capsule_owner_map": "L1/SOURCE_CLOSURE.json",
+    "capsule_sha256": "652827dd384188e253e29ae4ec2470c70aa9c72ce6b83917bb28c11af4eddd1c",
+    "historical_git_trees": [
+      "d3cc76e32be799386189d56335ef20b9de791698"
+    ],
+    "historical_package_sha256s": [
+      "a54a8cddc45396269778bf23d2cd7e60182491fdaeb1e2fb9695efe891e5a793"
+    ],
+    "historical_tree_count": 1,
+    "installed_source_entry_sha256": "dae777c0ecd1c147dd89fa136376cfc5c821d390c4c47ac2ca55a18ef0bdf8c6",
+    "installed_source_tree": "5fea759cbcdb68029175a88966e512b00e5f05d4",
+    "seed_entry_sha256": null,
+    "seed_status": "NO_SEED_PIN_IN_WORKFRONT",
+    "source_selection": "Current mounted bytes match recovered mount tree; preserve all current files except additive SKILL.md. Historical narrower trees retained offline; old executable cases matched."
+  },
+  "version": "1.2-local"
+}

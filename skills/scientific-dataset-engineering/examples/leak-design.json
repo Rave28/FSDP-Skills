@@ -1,0 +1,175 @@
+{
+  "labels": [
+    "no-leak",
+    "leak"
+  ],
+  "views": {
+    "flow_only": [
+      "flow"
+    ],
+    "flow_and_demand": [
+      "flow",
+      "demand"
+    ]
+  },
+  "required_strata": {
+    "challenge": [
+      "leak-present",
+      "leak-absent"
+    ]
+  },
+  "rows": [
+    {
+      "id": "case-01",
+      "split": "challenge",
+      "stratum": "leak-absent",
+      "groups": [
+        "run:toy-1"
+      ],
+      "weight": 1,
+      "observations": {
+        "flow": 0,
+        "demand": 0
+      },
+      "reference": {
+        "basis": "exact synthetic static balance, generated L",
+        "compatible_labels": [
+          "no-leak"
+        ]
+      }
+    },
+    {
+      "id": "case-02",
+      "split": "challenge",
+      "stratum": "leak-absent",
+      "groups": [
+        "run:toy-2"
+      ],
+      "weight": 1,
+      "observations": {
+        "flow": 1,
+        "demand": 1
+      },
+      "reference": {
+        "basis": "exact synthetic static balance, generated L",
+        "compatible_labels": [
+          "no-leak"
+        ]
+      }
+    },
+    {
+      "id": "case-03",
+      "split": "challenge",
+      "stratum": "leak-absent",
+      "groups": [
+        "run:toy-3"
+      ],
+      "weight": 1,
+      "observations": {
+        "flow": 2,
+        "demand": 2
+      },
+      "reference": {
+        "basis": "exact synthetic static balance, generated L",
+        "compatible_labels": [
+          "no-leak"
+        ]
+      }
+    },
+    {
+      "id": "case-04",
+      "split": "challenge",
+      "stratum": "leak-absent",
+      "groups": [
+        "run:toy-4"
+      ],
+      "weight": 1,
+      "observations": {
+        "flow": 3,
+        "demand": 3
+      },
+      "reference": {
+        "basis": "exact synthetic static balance, generated L",
+        "compatible_labels": [
+          "no-leak"
+        ]
+      }
+    },
+    {
+      "id": "case-05",
+      "split": "challenge",
+      "stratum": "leak-present",
+      "groups": [
+        "run:toy-5"
+      ],
+      "weight": 1,
+      "observations": {
+        "flow": 1,
+        "demand": 0
+      },
+      "reference": {
+        "basis": "exact synthetic static balance, generated L",
+        "compatible_labels": [
+          "leak"
+        ]
+      }
+    },
+    {
+      "id": "case-06",
+      "split": "challenge",
+      "stratum": "leak-present",
+      "groups": [
+        "run:toy-6"
+      ],
+      "weight": 1,
+      "observations": {
+        "flow": 2,
+        "demand": 1
+      },
+      "reference": {
+        "basis": "exact synthetic static balance, generated L",
+        "compatible_labels": [
+          "leak"
+        ]
+      }
+    },
+    {
+      "id": "case-07",
+      "split": "challenge",
+      "stratum": "leak-present",
+      "groups": [
+        "run:toy-7"
+      ],
+      "weight": 1,
+      "observations": {
+        "flow": 3,
+        "demand": 2
+      },
+      "reference": {
+        "basis": "exact synthetic static balance, generated L",
+        "compatible_labels": [
+          "leak"
+        ]
+      }
+    },
+    {
+      "id": "case-08",
+      "split": "challenge",
+      "stratum": "leak-present",
+      "groups": [
+        "run:toy-8"
+      ],
+      "weight": 1,
+      "observations": {
+        "flow": 4,
+        "demand": 3
+      },
+      "reference": {
+        "basis": "exact synthetic static balance, generated L",
+        "compatible_labels": [
+          "leak"
+        ]
+      }
+    }
+  ]
+}

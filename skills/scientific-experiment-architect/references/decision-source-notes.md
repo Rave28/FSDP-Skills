@@ -1,0 +1,12 @@
+# Research basis for the v1.1 addition
+
+Selective literature intake, 2026-11-26. Original abstracts/official bibliographic pages inspected via web search; not a systematic literature review, full implementation reproduction, or priority assessment. No external source code was imported. The new helper is a small independent implementation of finite decision-theoretic design, not a reproduction of the papers' numerical benchmarks.
+
+| Source | Inspected scope | Mechanism transferred / boundary |
+|---|---|---|
+| Chaloner & Verdinelli (1995), Bayesian Experimental Design: A Review, Statistical Science 10(3), 273-304, https://doi.org/10.1214/ss/1177009939 | publisher-linked abstract and record | Design criterion derives from utility/loss and prior. Not evidence for the specific finite model examples. |
+| Huan, Jagalur & Marzouk (2024), Optimal experimental design: Formulations and computations, Acta Numerica 33, 715-840, https://doi.org/10.1017/S0962492924000023 | publisher abstract and metadata; arXiv abstract https://arxiv.org/abs/2407.16212 | Bayesian/decision-theoretic criteria, sequential policy with feedback and lookahead; not a universal best criterion. |
+| Huan & Marzouk (2016 preprint), Sequential Bayesian optimal experimental design via approximate dynamic programming, https://arxiv.org/abs/1604.08320 | arXiv abstract | Sequential dynamic programming; batch and greedy comparisons. The present finite exact recursion is not their continuous approximation algorithm. |
+| Golovin & Krause (2011), Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization, https://doi.org/10.1613/jair.3278 | JAIR/AAAI abstract | Greedy approximation guarantees require adaptive submodularity and related hypotheses; parity and threshold examples demonstrate why zero immediate value alone cannot justify pruning. |
+
+Internal derivations: the posterior-optimal-set intersection criterion follows from a finite Bayes risk minimum; the Bellman proof uses induction on unused measurements. The exact routing family and rare-fault/correlated-error examples are constructed applications of these known principles. They are useful training and design patterns, not asserted to be new scientific theorems. No human subjects, clinical tests, instruments, external simulation package or separate LLM arm was run. Empirical priors, channel dependencies, experimental feasibility and performance require independent evidence.

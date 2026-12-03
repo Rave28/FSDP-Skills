@@ -1,0 +1,13 @@
+interface:
+  display_name: Scientific Dataset & Ground Truth Engineering
+  short_description: Construct informative research data and defensible reference
+    labels.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

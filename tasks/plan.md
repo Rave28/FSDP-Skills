@@ -1,5 +1,18 @@
 # RM1 implementation plan and next run card
 
+## Current checkpoint — W06J1 cumulative owner admission candidate
+
+W06J1 four individually reconciled owner candidates on exact W06H closure 121eb0311386fc2f8ad0f3d3536d8a415b30e391. 91/91 local methods (61 preserved, 24 new-operation, 6 added old-contract regressions); 119 exact historical CLI matches, including 52 executed comparisons and 67 identical-source reuses. Four owner trees and 102 skill files verified byte-for-byte against validated packages and source bindings. Missing original unit suites for dataset and benchmark addressed by exact historical example comparisons and new regression methods; no claim of inherited unit tests there. All 174 prior catalog records retained. Source archives remain offline; scope and schedule unchanged. Aggregate candidate PR and exact main CI required before final receipt closure. No native installation, experimental execution in the world, field validation or measured model benefit.
+
+- `scientific-experiment-architect` 1.7-local — Preserve finite state-changing, decision-focused, curtailment, thermal and port-load experiments; add exact fixed-probe design against bounded shared-domain corruption with explicit collision witnesses. 54 local methods; tree `4b83762e99532eeb2a2aec5f06096453dff7ebe6`.
+- `scientific-dataset-engineering` 1.2-local — Preserve categorical audit and structured lineage partition/quarantine/coverage/parity; add exact joint lineage-disjoint matched target/nuisance contrast acquisition and joint coverage obstruction. 10 local methods; tree `4d4131a5b9306612bad3af6d0e1bde47f28d48b7`.
+- `scenario-oracle-engineering` 1.3-local — Preserve finite closure/suite/cover, paired traces and composed linear fault oracles; add selective joint-signature oracle with per-verdict coverage quotas and exact minimum offered checks. 19 local methods; tree `fe4efdf4b33ef3bce711385129c9d210e4c906dc`.
+- `benchmark-integrity-diagnosis` 3.5-local — Preserve existing benchmark diagnostic lenses and paired sensitivity; add sharp shared-world completion bounds on the fixed paired estimand, marginal relaxation and minimax single missing-read choice. 8 local methods; tree `a20979f41c24bea1456f17b7cb0fa1d2e1732cf4`.
+
+## Next exact run card
+
+`W06J1_COMPLETE_REMOTE_ADMISSION_AND_VERIFY` — verify aggregate PR and exact main CI with each owner's full declared regressions; then record the four exact admissions in a receipt-only PR and verify its PR/main CI. Do not start W06J2 until W06J1 closure.
+
 ## Current checkpoint — W06H cumulative receipt closure candidate
 
 All five W06H owners individually admitted by PRs #117–121, exact attempt-1 PR and push CI success, matching tested and merged trees. 89/89 local methods (56 preserved + 33 new); 48 historical CLI matches including identical-source contract reuse. All five new skill trees match local validated trees; all 169 pre-stage owner trees and catalog records preserved. 69 new admitted skill files; no deleted files. Scope and schedule unchanged. 173 reconciled, 18 ordinary pending, 16 special, 48 excluded; W06H 5/5 and 38/48 effective batches on this receipt candidate. Repository structure 174 admitted entries, 2497 files. No native installation, field or hardware validation, or measured model benefit.

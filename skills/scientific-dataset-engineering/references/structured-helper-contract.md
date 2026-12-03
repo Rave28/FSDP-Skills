@@ -1,0 +1,17 @@
+# Structured split helper (standard library, exact finite scope)
+
+`python -B scripts/structured_split.py INPUT.json`
+
+For `quarantine`, optionally save stdout to RESULT.json then run `python -B scripts/structured_split.py INPUT.json --check RESULT.json`. The checker reconstructs the graph, checks mode, anchor conflicts or an integer flow satisfying capacities/conservation, cut membership/value, original row assignment, and equality of weighted loss. It never calls maxflow; shares the graph construction so mathematical proof and independent checks still matter. Exit 0 valid, 1 invalid certificate, 2 invalid input. Result scope depends on the input's actual declared dependencies. Do not treat tool acceptance as physical data validation.
+
+## Quarantine and coverage modes
+
+Top-level object `{"mode":"quarantine","rows":[...]}`. Each row requires exactly `id` (unique nonblank string), `groups` (nonempty unique namespaced IDs `type:identity`, including all relevant transitive primitive ancestors and separately marked artificial constraints), `side` (`train`, `test`, `free`; nonfree mandatory), `stratum` (nonblank string), `weight` (positive integer 1..1e9). Limit 300 rows, 300 distinct groups, 2000 incidences. No input schema conversion, time/proximity calculation, statistical model or source discovery. Every crossing free row is quarantined; all other rows retained. All mandatory groups pinned. `OPTIMAL_IN_MODEL` includes `loss`, folds, quarantine, root sides, certificate flow list in rebuilt graph arc order and source-side integer node IDs. `ANCHORS_CONFLICT` contains conflicting roots; no valid split in this model. Positive weights and two folds only. A solution without anchors or quotas can have an empty fold. Keep an independent coverage obligation.
+
+For coverage, set `mode` to `coverage` and include `quotas`: `{"train":{"x":1},"test":{"x":1}}`, optionally `new_strata` array of distinct strata in which unlimited fresh single-stratum one-fold blocks are allowed. Defaults to none. Quotas are nonnegative integers at most 300, at most 40 fold-stratum entries. All rows retained, weights unused, connected components indivisible, at most 18 free components (larger returns `SEARCH_LIMIT`). Enumerates all assignments, returns exact minimum count of fresh blocks for the declared acquisition menu, one witness and counts. `INFEASIBLE_IN_MODEL` means none of the complete placements can cover quotas within the fresh-block menu; `ANCHORS_CONFLICT` indicates contradictory fixed sides in a component. `SEARCH_LIMIT` is not infeasibility. New blocks are hypothetical, not acquired. The mode does not optimize joint quarantine/acquisition; do not independently combine objectives and call the result globally optimal.
+
+## Parity mode
+
+`{"mode":"parity","edges":[["u1","v2",1],...],"queries":[["u1","v1"],...]}`. Up to 5000 edges/queries each; binary integer labels, nonempty string IDs, undirected parity relation, self-query has answer 0. Label 1 on self-edge or inconsistent cycle yields `INCONSISTENT_LABEL_LAW`; this rejects the exact-law model, not the dataset generally. `EXACT_CONDITIONAL_LAW` returns predictions 0/1 or null for structural ambiguity. Does not fit a noisy law, infer probability from data, or approve using source IDs as learner inputs. Restrict to harmless abstract law examples and protect reference fields.
+
+All JSON parsers reject duplicate keys and nonfinite constants. Do not use these helpers to change a live dataset or protected evaluation. Original categorical audit remains unchanged.

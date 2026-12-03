@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "deadline": 4,
+  "worlds": {
+    "LH0": "H0",
+    "LH1": "H1",
+    "RH0": "H0",
+    "RH1": "H1"
+  },
+  "actions": {
+    "route": 1,
+    "probe_L": 1,
+    "probe_R": 1,
+    "universal": 4
+  },
+  "states": {
+    "LH0_raw": {
+      "world": "LH0",
+      "transitions": {
+        "route": [
+          {
+            "observation": "L",
+            "next": "LH0_ready"
+          }
+        ],
+        "universal": [
+          {
+            "observation": "H0",
+            "next": "LH0_spent"
+          }
+        ]
+      }
+    },
+    "LH0_ready": {
+      "world": "LH0",
+      "transitions": {
+        "probe_L": [
+          {
+            "observation": "H0",
+            "next": "LH0_spent"
+          }
+        ]
+      }
+    },
+    "LH0_spent": {
+      "world": "LH0",
+      "transitions": {}
+    },
+    "LH1_raw": {
+      "world": "LH1",
+      "transitions": {
+        "route": [
+          {
+            "observation": "L",
+            "next": "LH1_ready"
+          }
+        ],
+        "universal": [
+          {
+            "observation": "H1",
+            "next": "LH1_spent"
+          }
+        ]
+      }
+    },
+    "LH1_ready": {
+      "world": "LH1",
+      "transitions": {
+        "probe_L": [
+          {
+            "observation": "H1",
+            "next": "LH1_spent"
+          }
+        ]
+      }
+    },
+    "LH1_spent": {
+      "world": "LH1",
+      "transitions": {}
+    },
+    "RH0_raw": {
+      "world": "RH0",
+      "transitions": {
+        "route": [
+          {
+            "observation": "R",
+            "next": "RH0_ready"
+          }
+        ],
+        "universal": [
+          {
+            "observation": "H0",
+            "next": "RH0_spent"
+          }
+        ]
+      }
+    },
+    "RH0_ready": {
+      "world": "RH0",
+      "transitions": {
+        "probe_R": [
+          {
+            "observation": "H0",
+            "next": "RH0_spent"
+          }
+        ]
+      }
+    },
+    "RH0_spent": {
+      "world": "RH0",
+      "transitions": {}
+    },
+    "RH1_raw": {
+      "world": "RH1",
+      "transitions": {
+        "route": [
+          {
+            "observation": "R",
+            "next": "RH1_ready"
+          }
+        ],
+        "universal": [
+          {
+            "observation": "H1",
+            "next": "RH1_spent"
+          }
+        ]
+      }
+    },
+    "RH1_ready": {
+      "world": "RH1",
+      "transitions": {
+        "probe_R": [
+          {
+            "observation": "H1",
+            "next": "RH1_spent"
+          }
+        ]
+      }
+    },
+    "RH1_spent": {
+      "world": "RH1",
+      "transitions": {}
+    }
+  },
+  "initial": [
+    "LH0_raw",
+    "LH1_raw",
+    "RH0_raw",
+    "RH1_raw"
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "labels": [
+    "even",
+    "odd"
+  ],
+  "views": {
+    "badge_only": [
+      "badge"
+    ],
+    "structural_bits": [
+      "a",
+      "b"
+    ],
+    "both": [
+      "a",
+      "b",
+      "badge"
+    ]
+  },
+  "required_strata": {
+    "development": [
+      "badge-matches"
+    ],
+    "challenge": [
+      "badge-matches",
+      "badge-disagrees"
+    ]
+  },
+  "rows": [
+    {
+      "id": "case-01",
+      "split": "development",
+      "stratum": "badge-matches",
+      "groups": [
+        "render:development-1"
+      ],
+      "weight": 1,
+      "observations": {
+        "a": 0,
+        "b": 0,
+        "badge": 0
+      },
+      "reference": {
+        "basis": "exact XOR of a and b in synthetic model",
+        "compatible_labels": [
+          "even"
+        ]
+      }
+    },
+    {
+      "id": "case-02",
+      "split": "development",
+      "stratum": "badge-matches",
+      "groups": [
+        "render:development-2"
+      ],
+      "weight": 1,
+      "observations": {
+        "a": 0,
+        "b": 1,
+        "badge": 1
+      },
+      "reference": {
+        "basis": "exact XOR of a and b in synthetic model",
+        "compatible_labels": [
+          "odd"
+        ]
+      }
+    },
+    {
+      "id": "case-03",
+      "split": "development",
+      "stratum": "badge-matches",
+      "groups": [
+        "render:development-3"
+      ],
+      "weight": 1,
+      "observations": {
+        "a": 1,
+        "b": 0,
+        "badge": 1
+      },
+      "reference": {
+        "basis": "exact XOR of a and b in synthetic model",
+        "compatible_labels": [
+          "odd"
+        ]
+      }
+    },
+    {
+      "id": "case-04",
+      "split": "development",
+      "stratum": "badge-matches",
+      "groups": [
+        "render:development-4"
+      ],
+      "weight": 1,
+      "observations": {
+        "a": 1,
+        "b": 1,
+        "badge": 0
+      },
+      "reference": {
+        "basis": "exact XOR of a and b in synthetic model",
+        "compatible_labels": [
+          "even"
+        ]
+      }
+    },
+    {
+      "id": "case-05",
+      "split": "challenge",
+      "stratum": "badge-matches",
+      "groups": [
+        "render:challenge-5"
+      ],
+      "weight": 1,
+      "observations": {
+        "a": 0,
+        "b": 0,
+        "badge": 0
+      },
+      "reference": {
+        "basis": "exact XOR of a and b in synthetic model",
+        "compatible_labels": [
+          "even"
+        ]
+      }
+    },
+    {
+      "id": "case-06",
+      "split": "challenge",
+      "stratum": "badge-disagrees",
+      "groups": [
+        "render:challenge-6"
+      ],
+      "weight": 1,
+      "observations": {
+        "a": 0,
+        "b": 0,
+        "badge": 1
+      },
+      "reference": {
+        "basis": "exact XOR of a and b in synthetic model",
+        "compatible_labels": [
+          "even"
+        ]
+      }
+    },
+    {
+      "id": "case-07",
+      "split": "challenge",
+      "stratum": "badge-disagrees",
+      "groups": [
+        "render:challenge-7"
+      ],
+      "weight": 1,
+      "observations": {
+        "a": 0,
+        "b": 1,
+        "badge": 0
+      },
+      "reference": {
+        "basis": "exact XOR of a and b in synthetic model",
+        "compatible_labels": [
+          "odd"
+        ]
+      }
+    },
+    {
+      "id": "case-08",
+      "split": "challenge",
+      "stratum": "badge-matches",
+      "groups": [
+        "render:challenge-8"
+      ],
+      "weight": 1,
+      "observations": {
+        "a": 0,
+        "b": 1,
+        "badge": 1
+      },
+      "reference": {
+        "basis": "exact XOR of a and b in synthetic model",
+        "compatible_labels": [
+          "odd"
+        ]
+      }
+    },
+    {
+      "id": "case-09",
+      "split": "challenge",
+      "stratum": "badge-disagrees",
+      "groups": [
+        "render:challenge-9"
+      ],
+      "weight": 1,
+      "observations": {
+        "a": 1,
+        "b": 0,
+        "badge": 0
+      },
+      "reference": {
+        "basis": "exact XOR of a and b in synthetic model",
+        "compatible_labels": [
+          "odd"
+        ]
+      }
+    },
+    {
+      "id": "case-10",
+      "split": "challenge",
+      "stratum": "badge-matches",
+      "groups": [
+        "render:challenge-10"
+      ],
+      "weight": 1,
+      "observations": {
+        "a": 1,
+        "b": 0,
+        "badge": 1
+      },
+      "reference": {
+        "basis": "exact XOR of a and b in synthetic model",
+        "compatible_labels": [
+          "odd"
+        ]
+      }
+    },
+    {
+      "id": "case-11",
+      "split": "challenge",
+      "stratum": "badge-matches",
+      "groups": [
+        "render:challenge-11"
+      ],
+      "weight": 1,
+      "observations": {
+        "a": 1,
+        "b": 1,
+        "badge": 0
+      },
+      "reference": {
+        "basis": "exact XOR of a and b in synthetic model",
+        "compatible_labels": [
+          "even"
+        ]
+      }
+    },
+    {
+      "id": "case-12",
+      "split": "challenge",
+      "stratum": "badge-disagrees",
+      "groups": [
+        "render:challenge-12"
+      ],
+      "weight": 1,
+      "observations": {
+        "a": 1,
+        "b": 1,
+        "badge": 1
+      },
+      "reference": {
+        "basis": "exact XOR of a and b in synthetic model",
+        "compatible_labels": [
+          "even"
+        ]
+      }
+    }
+  ]
+}

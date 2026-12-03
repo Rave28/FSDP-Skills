@@ -1,0 +1,53 @@
+{
+  "quotas": {
+    "target_change": 1,
+    "nuisance_change": 1
+  },
+  "rows": [
+    {
+      "id": "a",
+      "target": "0",
+      "nuisance": "x",
+      "groups": [
+        "g1"
+      ],
+      "kind": "existing"
+    },
+    {
+      "id": "b",
+      "target": "1",
+      "nuisance": "x",
+      "groups": [
+        "g1"
+      ],
+      "kind": "existing"
+    },
+    {
+      "id": "c",
+      "target": "0",
+      "nuisance": "y",
+      "groups": [
+        "g1"
+      ],
+      "kind": "existing"
+    },
+    {
+      "id": "d",
+      "target": "0",
+      "nuisance": "x",
+      "groups": [
+        "g2"
+      ],
+      "kind": "planned"
+    },
+    {
+      "id": "e",
+      "target": "0",
+      "nuisance": "y",
+      "groups": [
+        "g2"
+      ],
+      "kind": "planned"
+    }
+  ]
+}

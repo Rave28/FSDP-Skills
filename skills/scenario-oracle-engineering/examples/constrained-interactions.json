@@ -1,0 +1,6 @@
+{
+  "mode": "cover",
+  "factors": {"a": ["0", "1"], "b": ["0", "1"], "c": ["0", "1"]},
+  "strength": 2,
+  "admissibility": [{"id": "not-both-a-and-b", "variables": ["a", "b"], "allowed": [["0", "0"], ["0", "1"], ["1", "0"]]}]
+}
