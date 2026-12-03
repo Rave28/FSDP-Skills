@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    "A",
+    "B"
+  ],
+  "worlds": [
+    {
+      "id": "w0",
+      "observations": {
+        "A": "a0",
+        "B": "?"
+      },
+      "acceptable": [
+        "0"
+      ]
+    },
+    {
+      "id": "w1",
+      "observations": {
+        "A": "a1",
+        "B": "?"
+      },
+      "acceptable": [
+        "1"
+      ]
+    },
+    {
+      "id": "w2",
+      "observations": {
+        "A": "a2",
+        "B": "?"
+      },
+      "acceptable": [
+        "0"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "sender": "A",
+      "receiver": "B",
+      "options": [
+        {
+          "cost": 1,
+          "table": {
+            "a0": "0",
+            "a1": "1",
+            "a2": "0"
+          }
+        },
+        {
+          "cost": 2,
+          "table": {
+            "a0": "a0",
+            "a1": "a1",
+            "a2": "a2"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -359,3 +359,7 @@ jobs:
         run: |
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B -m unittest discover -s skills/quantum-information-channel-design/tests -v
           "$RUNNER_TEMP/w03b2-venv/bin/python" -B skills/quantum-information-channel-design/scripts/exact_recovery.py skills/quantum-information-channel-design/examples/exact-recovery.json
+      - name: W06H.3 lawful one-round summary and preserved consensus regressions
+        run: |
+          python3 -B -m unittest discover -s skills/distributed-inference-and-consensus/tests -v
+          python3 -B skills/distributed-inference-and-consensus/scripts/summary_menu.py skills/distributed-inference-and-consensus/examples/summary-menu.json
