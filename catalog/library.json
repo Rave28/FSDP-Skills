@@ -692,6 +692,30 @@
     },
     {
       "files": {
+        "SKILL.md": "90992c738b2afaaf15902f92119f32c589dca670e463e2fa7dbf3825c959dc0c",
+        "agents/openai.yaml": "fe51ac981ad8e08269372cb7173432a533808071a2ba01822a8308a815e49fdb",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/capacity.json": "306fd1359933da56b2c90b6b9f6ef3ceb68f57624469d708fc43d365d76371ba",
+        "examples/decode.json": "7f1065d1f1b11025845e2f4dbd1fed88c9097487a420d7baea0f1a7bde0bf92d",
+        "examples/side-information.json": "66b428f81d50197fc1bfb3096fcbb1af02ed3e038a66a928ae45d06e0db310eb",
+        "examples/synthesize.json": "a303481cd1691575e783169c134e5289532fdc1a728f7b7459d74ea08e3eacfe",
+        "examples/zero_error.json": "8955cc961235339bd8b92ec9802b5e916ad2189d081601371b3973d8a35fe467",
+        "references/coding-contract.md": "06ae5286cc3945faf43d3be1935caa18facd63cdde396779260c771e91583de8",
+        "references/side-information.md": "b7149abb0b7146d67acdc4adf1f404a46371bcc99d1c52bd34e5b6f205e7b8d6",
+        "scripts/coding.py": "1985b5fc3e5eb800b9572e28d30c350bdb1b76c12faa63801804cdf8f0a75404",
+        "scripts/side_information.py": "9f934d5f5756a6e551b6ea1fa29b356c8d2337bce65a1b9c6be59e5be5859566",
+        "tests/test_coding.py": "ff54fb5409d23224a6ba8990c5939e39b25cce862f665d7eb76879358a137dce",
+        "tests/test_side_information.py": "6d6ef300b939a7f08a0e1ec2db09b25c6a6d48eab90fe37715dae5e21e380128"
+      },
+      "last_change_note": "Preserve channel capacity, one-shot codebooks, linear code synthesis and bounded decoding. Add exact minimal distinct-symbol encoders for all declared sender/side/target worlds under a fixed offered noisy channel, with conflict and decoder witnesses.",
+      "name": "classical-information-and-coding-design",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/classical-information-and-coding-design.json",
+      "status": "ADMITTED",
+      "version": "1.1-local"
+    },
+    {
+      "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "87a8357f0494e1fa1763cf0c9d3c0afc34410495d361f324187978877e8da07f",
         "agents/openai.yaml": "a00f1118ec25807ad62f2457c5d8e7b6f2314ee23c318ae8fb76e4d750c3b30e",

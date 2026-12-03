@@ -1,0 +1,171 @@
+{
+  "base_main": "20a26b35b3d368e99df25fac14a6f25b413719d4",
+  "base_tree": "5d40240a5e23340ed65667fa8d51c21a61930156",
+  "decision": "ENHANCE_DISTINCT_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "90992c738b2afaaf15902f92119f32c589dca670e463e2fa7dbf3825c959dc0c",
+    "agents/openai.yaml": "fe51ac981ad8e08269372cb7173432a533808071a2ba01822a8308a815e49fdb",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "examples/capacity.json": "306fd1359933da56b2c90b6b9f6ef3ceb68f57624469d708fc43d365d76371ba",
+    "examples/decode.json": "7f1065d1f1b11025845e2f4dbd1fed88c9097487a420d7baea0f1a7bde0bf92d",
+    "examples/side-information.json": "66b428f81d50197fc1bfb3096fcbb1af02ed3e038a66a928ae45d06e0db310eb",
+    "examples/synthesize.json": "a303481cd1691575e783169c134e5289532fdc1a728f7b7459d74ea08e3eacfe",
+    "examples/zero_error.json": "8955cc961235339bd8b92ec9802b5e916ad2189d081601371b3973d8a35fe467",
+    "references/coding-contract.md": "06ae5286cc3945faf43d3be1935caa18facd63cdde396779260c771e91583de8",
+    "references/side-information.md": "b7149abb0b7146d67acdc4adf1f404a46371bcc99d1c52bd34e5b6f205e7b8d6",
+    "scripts/coding.py": "1985b5fc3e5eb800b9572e28d30c350bdb1b76c12faa63801804cdf8f0a75404",
+    "scripts/side_information.py": "9f934d5f5756a6e551b6ea1fa29b356c8d2337bce65a1b9c6be59e5be5859566",
+    "tests/test_coding.py": "ff54fb5409d23224a6ba8990c5939e39b25cce862f665d7eb76879358a137dce",
+    "tests/test_side_information.py": "6d6ef300b939a7f08a0e1ec2db09b25c6a6d48eab90fe37715dae5e21e380128"
+  },
+  "functional_delta": "Preserve channel capacity, one-shot codebooks, linear code synthesis and bounded decoding. Add exact minimal distinct-symbol encoders for all declared sender/side/target worlds under a fixed offered noisy channel, with conflict and decoder witnesses.",
+  "limits": [
+    "Finite exact declared mathematical model and supported resource limits only.",
+    "No actual channel, hardware, network, or privacy deployment; no native installation or measured model benefit.",
+    "No protected or excluded materials included."
+  ],
+  "local_evidence": {
+    "added": [
+      "examples/side-information.json",
+      "references/side-information.md",
+      "scripts/side_information.py",
+      "tests/test_side_information.py"
+    ],
+    "all": 22,
+    "baseline_existing_tests": 15,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "59f08f86ee235c30cf57e234e3a744404fdb145b8fbfd33e42b7853d1f40daf4",
+    "green": "PASS",
+    "new_test_methods": 7,
+    "preserved_cli_replay": {
+      "comparisons": 12,
+      "records": [
+        {
+          "example": "capacity.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "81faf39fe974be989763f4a75545a5f321ae19a0b4c0af3ce63dc785937d2d2f"
+        },
+        {
+          "example": "decode.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "5756b1ca9d0b38dd0f948ca3a4deb9f6060366d9b7b83ea6d68647402e3810b7"
+        },
+        {
+          "example": "synthesize.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "45e94b27642120f25e6c922362e10a40c89ab89f24253d583df31e0d46fc68e9"
+        },
+        {
+          "example": "zero_error.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0e1a92633097ad6b425102275397d44149a27b50f9858b760262195c9ea4a604"
+        },
+        {
+          "example": "capacity.json",
+          "exit": 0,
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "81faf39fe974be989763f4a75545a5f321ae19a0b4c0af3ce63dc785937d2d2f"
+        },
+        {
+          "example": "decode.json",
+          "exit": 0,
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "5756b1ca9d0b38dd0f948ca3a4deb9f6060366d9b7b83ea6d68647402e3810b7"
+        },
+        {
+          "example": "synthesize.json",
+          "exit": 0,
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "45e94b27642120f25e6c922362e10a40c89ab89f24253d583df31e0d46fc68e9"
+        },
+        {
+          "example": "zero_error.json",
+          "exit": 0,
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0e1a92633097ad6b425102275397d44149a27b50f9858b760262195c9ea4a604"
+        },
+        {
+          "example": "capacity.json",
+          "exit": 0,
+          "source": "history",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "81faf39fe974be989763f4a75545a5f321ae19a0b4c0af3ce63dc785937d2d2f"
+        },
+        {
+          "example": "decode.json",
+          "exit": 0,
+          "source": "history",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "5756b1ca9d0b38dd0f948ca3a4deb9f6060366d9b7b83ea6d68647402e3810b7"
+        },
+        {
+          "example": "synthesize.json",
+          "exit": 0,
+          "source": "history",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "45e94b27642120f25e6c922362e10a40c89ab89f24253d583df31e0d46fc68e9"
+        },
+        {
+          "example": "zero_error.json",
+          "exit": 0,
+          "source": "history",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "0e1a92633097ad6b425102275397d44149a27b50f9858b760262195c9ea4a604"
+        }
+      ]
+    },
+    "red": "EXPECTED_MISSING_NEW_MODULE",
+    "unchanged": 9
+  },
+  "name": "classical-information-and-coding-design",
+  "owner_tree": "11fa0b4eff994cbd791c9082c0c188ff2c7bde10",
+  "package_sha256": "ab07d139283665f0d56c3b715a0336d2ff636a034dc1b9105ea04c00fb2265d0",
+  "remote_admission": "PENDING",
+  "rollback": "Do not modify prior owner trees; revert only this owner addition and corresponding catalog, workfront, CI and receipt delta if admitted.",
+  "source": {
+    "backup_entry_sha256": "be5be8c49cb880c39ab3c05f0625903ea3535269c96a2afced5f95a772eb952e",
+    "backup_tree": "93a5922cc8bbef7cf79d4c8211a51cf6bca017de",
+    "historical_locator": "New folder (3).zip!/skill (327).zip",
+    "historical_tree": "c8c5a6ae9af0478fed30a23ca05b2bfa4c515abc",
+    "history_note": "Preserve every historical computational file and operation; mounted UI metadata and icon retained; original package preserved offline.",
+    "mount_backup_delta": {
+      "added": [],
+      "changed": [
+        "assets/icon.svg"
+      ],
+      "removed": []
+    },
+    "mount_tree": "769d0e847265f8e8443300409ad573bd02b87603",
+    "original_package_sha256": "18bda63cb71b34e89794e892000fedae155a7d730029d65379f59a24de757d88",
+    "seed_entry_sha256": "be5be8c49cb880c39ab3c05f0625903ea3535269c96a2afced5f95a772eb952e",
+    "seed_scope": "Matching entry bytes, not a full independent seed tree verification.",
+    "source_binding_sha256": "35a0c97912e420f6d16cb1d523ce8a3e3ca1b592751fc1c1a48dee3e7bf83641"
+  },
+  "version": "1.1-local"
+}
