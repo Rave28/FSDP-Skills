@@ -61,6 +61,32 @@ class LibraryTests(unittest.TestCase):
             self.assertEqual(z.testzip(),None)
             for fn,digest in library.file_map(self.skill).items():
                 self.assertEqual(hashlib.sha256(z.read('demo-skill/'+fn)).hexdigest(),digest)
+    def test_package_obeys_adoption_scope(self):
+        records = self.root / 'provenance/reconciliation'
+        records.mkdir(parents=True)
+        workfront = records / 'WORKFRONT.csv'
+        scope = records / 'RM1_OWNER_SCOPE_EXCLUSIONS_20261201.json'
+        scope.write_text(json.dumps({'excluded_rows': [{'name': 'demo-skill'}]}), encoding='utf-8')
+        out = self.root / 'dist'
+        for workfront_text, error in [
+            (None, 'adoption scope records disagree'),
+            ('name,status\ndemo-skill,RECONCILED_MERGED\n', 'adoption scope records disagree'),
+            ('name,status\ndemo-skill,EXCLUDED_OWNER_SCOPE\n', 'skill excluded from adoption'),
+        ]:
+            with self.subTest(workfront=workfront_text):
+                if workfront_text is not None:
+                    workfront.write_text(workfront_text, encoding='utf-8')
+                with self.assertRaisesRegex(ValueError, error):
+                    library.package(self.root, 'demo-skill', out)
+                self.assertFalse(out.exists())
+                self.assertEqual(library.check(self.root)['admitted'], 1)
+
+        workfront.write_text(
+            'name,status\ndemo-skill,RECONCILED_MERGED\nother-skill,EXCLUDED_OWNER_SCOPE\n',
+            encoding='utf-8',
+        )
+        scope.write_text(json.dumps({'excluded_rows': [{'name': 'other-skill'}]}), encoding='utf-8')
+        self.assertTrue(library.package(self.root, 'demo-skill', out).is_file())
     def test_bad_seed_rejected_before_write(self):
         p=self.root/'bad.zip'
         with zipfile.ZipFile(p,'w') as z: z.writestr('../x','x')
