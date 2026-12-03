@@ -1,0 +1,154 @@
+{
+  "base_main": "20a26b35b3d368e99df25fac14a6f25b413719d4",
+  "base_tree": "5d40240a5e23340ed65667fa8d51c21a61930156",
+  "decision": "ENHANCE_DISTINCT_OPTIONAL_OPERATION",
+  "files": {
+    "SKILL.md": "3ce3665728398e3f69f8ec2e99012754ef9d322f4d46aa8b0d6c7476f9632bbb",
+    "agents/openai.yaml": "43f60b24bb9285da47d7900be6961ae6330263e0092fb30b21455d685734159b",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/approximate-response.json": "1f7415837eacc1e7295d48bc01658dc16414f0d7049d71c46f5969f6c33e95ea",
+    "examples/correlated-transcript.json": "d3f158314c0234a47a18923642e156d0381a3f3f52c69e84248acdae4d68202d",
+    "examples/graph-release.json": "bc8bd0edcdc4c8bd1dc63b7951003918e7d6056399a51503c6331009b1ad97a9",
+    "examples/randomized-response.json": "851e0221feeb3ed0be696475f042d461c2319c5d8dcc0757b00ee33ab8cbbef3",
+    "references/contract.md": "204088255d0e2e8974ec2073f245ce4401fb4dd742e95f675263ef253607506e",
+    "references/graph-release.md": "1c364821c0423209f5750425bfc8cad682a5df537cc31cd9cec334b62f8b8d19",
+    "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
+    "scripts/graph_release.py": "d72570a65f9be9f3fbb223fcb46a82b37fe92051e6432ded7e854406240e8f26",
+    "scripts/privacy.py": "0633632009eea6b963b3f8ceb4f3899acb65a572922188b9e1833f1d3398124f",
+    "tests/test_graph_release.py": "facde66d6eaac4a98174de50a691a2455fc26548f29df7cdd8ae9d04c058d5bd",
+    "tests/test_privacy.py": "ef86e4a0b2b7ad98dd1d9e116b88ebaa5071d87aa63a2166ba707bbd6cc11b13"
+  },
+  "functional_delta": "Preserve finite privacy audit, conditional transcript composition and two-state binary optimization. Add exact graph-constrained binary release over 2..4 abstract worlds with attaining primal and independently checkable nonnegative dual certificate.",
+  "limits": [
+    "Finite exact declared mathematical model and supported resource limits only.",
+    "No actual channel, hardware, network, or privacy deployment; no native installation or measured model benefit.",
+    "No protected or excluded materials included."
+  ],
+  "local_evidence": {
+    "added": [
+      "examples/graph-release.json",
+      "references/graph-release.md",
+      "scripts/graph_release.py",
+      "tests/test_graph_release.py"
+    ],
+    "all": 17,
+    "baseline_existing_tests": 10,
+    "changed": [
+      "SKILL.md"
+    ],
+    "example_output_sha256": "92a8af91635fc3b34f1f66abf7ec36f115648674438be8809ab0197d3c27b69e",
+    "green": "PASS",
+    "new_test_methods": 7,
+    "preserved_cli_replay": {
+      "comparisons": 9,
+      "records": [
+        {
+          "example": "approximate-response.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "937cc980f921b02480b9716caac59abf7ad0ac5bfe0211240f6431026d861a9e",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "correlated-transcript.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "14a00750089a4bd0472c36671c1a1305acb11bba6de955118215548af52dbbfa",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "randomized-response.json",
+          "exit": 0,
+          "source": "mount",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "f7f232a532d87335e45a8c92538d93141a76502c94ab5a906f224e9619151dd0",
+          "verification_mode": "EXECUTED_COMPARISON"
+        },
+        {
+          "example": "approximate-response.json",
+          "exit": 0,
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "937cc980f921b02480b9716caac59abf7ad0ac5bfe0211240f6431026d861a9e",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "correlated-transcript.json",
+          "exit": 0,
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "14a00750089a4bd0472c36671c1a1305acb11bba6de955118215548af52dbbfa",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "randomized-response.json",
+          "exit": 0,
+          "source": "backup",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "f7f232a532d87335e45a8c92538d93141a76502c94ab5a906f224e9619151dd0",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "approximate-response.json",
+          "exit": 0,
+          "source": "history",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "937cc980f921b02480b9716caac59abf7ad0ac5bfe0211240f6431026d861a9e",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "correlated-transcript.json",
+          "exit": 0,
+          "source": "history",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "14a00750089a4bd0472c36671c1a1305acb11bba6de955118215548af52dbbfa",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        },
+        {
+          "example": "randomized-response.json",
+          "exit": 0,
+          "source": "history",
+          "status": "MATCH",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "f7f232a532d87335e45a8c92538d93141a76502c94ab5a906f224e9619151dd0",
+          "verification_mode": "IDENTICAL_SOURCE_CONTRACT_REUSE"
+        }
+      ]
+    },
+    "red": "EXPECTED_MISSING_NEW_MODULE",
+    "unchanged": 9
+  },
+  "name": "information-privacy-and-disclosure",
+  "owner_tree": "166b18982037d0eaf371c85e3f2af458eab35845",
+  "package_sha256": "7c9696239a24ee10c98f05e839be7e292a01a996d67ea59fef9b7dd4388fe4a4",
+  "remote_admission": "PENDING",
+  "rollback": "Do not modify prior owner trees; revert only this owner addition and corresponding catalog, workfront, CI and receipt delta if admitted.",
+  "source": {
+    "backup_entry_sha256": "2384179814a1c387024e07bf133c19f65bd7378b175c7d7b91576bf2bed7a545",
+    "backup_tree": "e0d0c2cf727654e6b4e2a8a3ff698188e4655159",
+    "historical_locator": "New folder (3).zip!/skill (242).zip",
+    "historical_tree": "2213a83389989eb8826d837670ef582905536b1f",
+    "history_note": "Preserve every historical computational file and operation; mounted UI metadata and icon retained; original package preserved offline.",
+    "mount_backup_delta": {
+      "added": [],
+      "changed": [],
+      "removed": []
+    },
+    "mount_tree": "e0d0c2cf727654e6b4e2a8a3ff698188e4655159",
+    "original_package_sha256": "9dc22a8e251ec00cc7186f3a38f3adbf13bedb58b75c1f410ecd62af449e4090",
+    "seed_entry_sha256": "2384179814a1c387024e07bf133c19f65bd7378b175c7d7b91576bf2bed7a545",
+    "seed_scope": "Matching entry bytes, not a full independent seed tree verification.",
+    "source_binding_sha256": "59565e9280a6b663d4c069d3df3054d447a0ef9726d30a2c82cd8316548cbd37"
+  },
+  "version": "1.1-local"
+}

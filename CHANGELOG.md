@@ -1,5 +1,9 @@
 # Changelog
 
+## W06H.5 — exact graph-constrained binary release (2026-12-03)
+
+W06H.5 — Information Privacy & Disclosure v1.1-local. Preserve finite privacy audit, conditional transcript composition and two-state binary optimization. Add exact graph-constrained binary release over 2..4 abstract worlds with attaining primal and independently checkable nonnegative dual certificate. 17/17 local methods (10 preserved, 7 new), 9 historical CLI matches. Exact local owner tree 166b18982037d0eaf371c85e3f2af458eab35845; conditional candidate requires actual predecessor merge tree 50c883c9a12eb64be453414657569b946da4545a and its main CI before this merge. Original local receipt unchanged at provenance/reconciliation/information-privacy-and-disclosure.json. No native installation, real privacy deployment or measured cognitive-benefit claim.
+
 ## W06H.4 — mass-robust spectral certificate (2026-12-03)
 
 W06H.4 — Spectral Graph & Operator Design v1.1-local. Preserve combinatorial Laplacian exact thresholds, brackets and minimum-cardinality offered edge designs. Add exact weighted-mean-zero generalized Rayleigh certificates and common minimum-cardinality augmentation across finite mass scenarios. 16/16 local methods (10 preserved, 6 new), 9 historical CLI matches. Exact local owner tree 0e22e51e3057fa1bc35a369a36a91b7a7b1c1143; conditional candidate requires actual predecessor merge tree 950541c1b03b993103153c8e7a11cb8323992eda and its main CI before this merge. Original local receipt unchanged at provenance/reconciliation/spectral-graph-and-operator-design.json. No native installation, physical network validation or measured cognitive-benefit claim.
