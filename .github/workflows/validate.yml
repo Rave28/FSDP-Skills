@@ -467,3 +467,5 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/preserve-first-repair/tests -v
           python3 -B skills/source-mining-and-transfer/examples/hxsk-acquisition-cost.py
+      - name: HXSK-05 report-bound acceptance predicate regressions
+        run: python3 -B -m unittest discover -s skills/spec-driven-development/tests -p 'test_quality_report.py' -v

@@ -1,5 +1,9 @@
 # Changelog
 
+## HXSK-05 D09 — report-bound acceptance (2026-12-04)
+
+Enhance `spec-driven-development` with the local revision HXSK-D09-r1-local. Preserve all 12 original files (11 byte-identical; entrypoint append-only, unchanged trigger), add four optional resources for a bounded synthetic report-to-predicate contrast. The checker can execute successfully while reporting a violation; bind the independent threshold, coverage, input revision and attempt, and distinguish PASS, FAIL and HOLD. 10/10 fresh local methods, 81 direct finite comparisons and three byte-identical historical example outputs; exact candidate tree verified. Add a separate CI step for the new fixture without changing existing checks. Source, exact maps, rollback and limitations: `provenance/conversation-integrations/HXSK_05_D09_DESTINATION_INTEGRATION_20261204.json`. Full PR and main CI required; no native adoption, actual scanner accuracy or model-effect claim.
+
 ## HXSK selective integration 02 — witness, evidence and repair operations (2026-12-04)
 
 Five admitted general-purpose owners enhanced from a pinned exact baseline. Preserve all 80 prior non-entrypoint files and the five original triggers; add 19 resources and update five entrypoints. No duplicate Skills or native adoption. Fresh scoped tests: 262/262; local evidence-channel contrast reproduced. New possible-winner/property certificates, finite witness frontiers, aggregate evidence bounds, capture-bound reuse and effect-relative revalidation remain conditional on declared premises. D06 retains existing owners. Add CI coverage for the effect fixture and acquisition demo without changing existing gates. Exact maps, source and rollback: `provenance/conversation-integrations/HXSK_SELECTIVE_INTEGRATION_02_20261204.json`. Full PR and main CI required for repository closure. No model-effect claim.

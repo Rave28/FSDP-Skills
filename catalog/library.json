@@ -4440,24 +4440,29 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "SKILL.md": "3fcdcdd63b1b375fa76d7b01d8086eb3b173d96ef9f061ad2b2983b4dc4bfcd5",
+        "SKILL.md": "a3c961b92a20976d0c6af4d4c5c59dcb24fa95d97ad6607d2547e5aec11f3dae",
         "agents/openai.yaml": "202707e9189bb7542771b352946d262c5b0bf4a3a7d1682a6f8c877a2ce0da45",
         "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
         "examples/aggregate-response.json": "1367de765b13f302453e15267573dfae3b1856ae7157f1e308b3ee9b5a9a495c",
         "examples/bounded-progress.json": "5f363e939f9d125fca25184e6687a2bc924db941e7ba4502f3c23650c90977bf",
         "examples/hidden-stutter.json": "321529629c67443b45c54ed79f33a338071ef94149a2a5a69d0264f11c5af4f3",
+        "examples/quality-report/scanner.py": "061bb42062d2b4e065fefb7d3972403ad9f12994099517212ed8078cd74ca738",
         "references/finite-trace-contract.md": "b661bd6236ae08e44c05e88deb08b019f380c14d06529516c4337166e7621635",
+        "references/report-bound-quality-predicate.md": "62e975a160b5e4ab478d74a63717b96e99d869acd24cc51502ec48607fb4705e",
         "references/semantic-verification.md": "9c057c3502837c11b835ad6009eeec436b632a1ade810326519cbdc76bc9d394",
         "references/sources-and-scope.md": "2d285fe7ee2e3d702ad1eb6bee7d70247ed9f661cd582f90479c7622c8d304bb",
+        "scripts/quality_report.py": "90fd5371b60e0224ba94739529970badfb75de0bd910dc19d4ac15b8f6c0a17f",
         "scripts/refinement_map.py": "d58d69d2bccf0c3590316019a853b92df8e2ba6f25ac88f0a94b0a66724a6eb5",
-        "scripts/temporal_bridge.py": "597c17b0f423e832eb89f19d86af82f40c21769cb0cf762966c20d778b200ba2"
+        "scripts/temporal_bridge.py": "597c17b0f423e832eb89f19d86af82f40c21769cb0cf762966c20d778b200ba2",
+        "tests/test_quality_report.py": "55ddf775f97fffff7075764eb8e6f484e4f90f096f4228b97b456b4cff383fcc"
       },
-      "last_change_note": "Keep exact current 12-file owner including finite temporal verification, bounded progress and stutter refinement; public fixture verifies scope and counterexamples.",
+      "last_change_note": "Add optional report-bound acceptance predicate with independent threshold, coverage and attempt/revision binding; preserve all 12 original files and trigger (11 byte-identical, append-only entrypoint). See provenance/conversation-integrations/HXSK_05_D09_DESTINATION_INTEGRATION_20261204.json.",
       "name": "spec-driven-development",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "7cd8065ac2dfe34c155093ce6c058b6c8a5f4e2d708da450b6525043ab382c85",
       "source": "provenance/reconciliation/spec-driven-development.json",
       "status": "ADMITTED",
-      "version": "unversioned"
+      "version": "HXSK-D09-r1-local"
     },
     {
       "files": {
