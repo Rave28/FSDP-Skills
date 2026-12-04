@@ -1,5 +1,9 @@
 # Changelog
 
+## Three-surface B07_04 independent follow-on S031 — branch-media trigger preservation (2026-12-04)
+
+`cinematic-scene-construction` 1.3.1-local restores the explicit path-dependent media and translated-choice disclosure trigger from the earlier source. Keep occurrence-level meaning windows, branch delivery, locale timing and all 25 other files byte-identical. 68/68 local methods on baseline and candidate. Source and rollback: `provenance/conversation-integrations/THREE_SURFACE_B07_04_S031_FOLLOWON_20261204.json`. Full exact PR and main CI required before repository closure. No claim of native adoption, actual rendered media quality or model benefit.
+
 ## Three-surface B07_04 — preserve engineering, market and premortem routing boundaries (2026-12-04)
 
 Three reviewed entrypoints only; all 22 other files across those owners retained. `doubt-driven-development` 1.2.1-local restores explicit security-sensitive/irreversible and contract-mismatch triggers, scoped reviewer availability and authorization, and the unrelated-invention exclusion. `market-mechanism-discovery` 1.1.1-local restores competitor-research and standalone application-architecture nontriggers. `premortem` 1.2.1-local restores the standalone mathematical reverse-scenario nontrigger; unchanged renderer passed eight baseline and eight candidate local regression checks. No model or dispatcher test. Source pins, exact maps, evidence scope and rollback: `provenance/conversation-integrations/THREE_SURFACE_B07_04_20261204.json`. Full exact PR and main CI required for repository closure. Native adoption remains unverified.

@@ -754,7 +754,7 @@
     },
     {
       "files": {
-        "SKILL.md": "a4a1faf7ddd0d09201a292e6d84d9800d08e34be5f6bea5c5aa758873eebce9d",
+        "SKILL.md": "0b9443cee123439481a82644cfcd3001ebbecf1d85ecd59007642a6c97405494",
         "agents/openai.yaml": "fcd30ba76b0e879d43657e18e7c82431318bee08860c5eaf72ad1a8b3d953bc7",
         "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
         "assets/seasonal-model-input.json": "e2dac8e139295af9eebad26477168a862562b956e2ae4413ac65343a03119d4f",
@@ -781,12 +781,13 @@
         "tests/test_meaning_windows.py": "ce9b1b19ef6837f61439dc1ec3084f45b493394272f0edf26aab5e8c0215547b",
         "tests/test_scene.py": "becaaa46eadfcd606fc65c1e7f763c0945ea8b87e1bd7f8b869711100a7629e4"
       },
-      "last_change_note": "Restore exact cumulative seed v1.3-local: keep all 20 mounted non-entrypoint files, recover five branch-media resources and entrypoint containing occurrence-level meaning windows and branch-bound delivery. Actual graph/duration/asset composition tested.",
+      "last_change_note": "Restore the older explicit trigger for path-dependent media and translated-choice disclosure review; preserve occurrence-level meaning windows, actual branch-media binding, and all resources.",
       "name": "cinematic-scene-construction",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "c65f1a5c7aaebd9b6daf77f4d4e6dfef5b5bb42e49f24793e7f33ceddab00e37",
       "source": "provenance/reconciliation/cinematic-scene-construction.json",
       "status": "ADMITTED",
-      "version": "1.3-local"
+      "version": "1.3.1-local"
     },
     {
       "files": {
