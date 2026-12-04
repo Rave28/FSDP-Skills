@@ -1,9 +1,9 @@
 ---
 name: adaptive-semantic-compiler
-description: Construct a receiver- and query-specific encoding, representation, generic interpretation protocol, decoder or permitted grounding mechanism for semantic communication between heterogeneous systems. Use when a user needs to preserve task-relevant distinctions under constrained messages, side information, interaction or receiver capabilities, or design minimal lawful semantic grounding. Distinguish query sufficiency, law identification, realizable decoding and actual receiver learning; preserve integrity and protected information. Do not trigger for ordinary translation, static handoff, generic prompt polishing, or assessment of an already completed receiver experiment.
+description: Construct a receiver- and query-specific encoding, representation, generic interpretation protocol, decoder or permitted grounding mechanism for semantic communication between heterogeneous systems. Use when a user needs to preserve task-relevant distinctions under constrained messages, side information, interaction or receiver capabilities, or design minimal lawful semantic grounding. Distinguish query sufficiency, law identification, realizable decoding and actual receiver learning; preserve integrity and protected information. Do not trigger for ordinary translation, routine editing or format conversion, static handoff, generic prompt polishing, or assessment of an already completed receiver experiment.
 ---
 
-# Adaptive Semantic Compiler — v1.1-local cumulative semantic repair candidate
+# Adaptive Semantic Compiler — v1.1.1-local cumulative semantic repair candidate (routing boundary preservation)
 
 ## Owned transformation
 

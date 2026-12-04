@@ -42,7 +42,7 @@
     },
     {
       "files": {
-        "SKILL.md": "e5806b1c7c6f8bee4c6a6923af40e500048406e05be8f61583dc18fd8354880d",
+        "SKILL.md": "d057cb353fc1657ca0b68cfbfe4b3aec8c3e48cd9c9107236fb2ce79989aeb16",
         "agents/openai.yaml": "ab25bb9a35a38a18e002979cf0a9da184849e4281e7e17e542eb8c58e00b6008",
         "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
         "examples/action_relevant.json": "c43a354f3dbec36b906fc74635f1851968ddecb1ecf915a5ca3a635b0b4cefae",
@@ -94,12 +94,13 @@
         "tests/test_learning_policy.py": "d9431f8b321b78f29f92e82e944dbbe18d0e4ea4fd355b7da00d4bfb2f97a07a",
         "tests/test_transfer_evidence.py": "d9d6c93cb60b7e6d0f41de1992bbdc1fe12ec209e8df94f24de18715b0416f37"
       },
-      "last_change_note": "Retain exact mounted/cumulative v1.6; all v1.5 non-entrypoint files preserved. Assessment reserve uses declared exposure history, fixed/adaptive pair distinction, no learner inference or actual delayed transfer claim.",
+      "last_change_note": "Restore explicit prior-evidence retention after learning-rule or criterion changes alongside assessment-family reservation. Preserve existing criterion continuity and assessment reserve bodies and all resources.",
       "name": "adaptive-diagnostic-learning",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "bf92e01887db25a6407635428f8915237ab4e6eff1d3beed22286c1183c30773",
       "source": "provenance/reconciliation/adaptive-diagnostic-learning.json",
       "status": "ADMITTED",
-      "version": "1.6"
+      "version": "1.6.1-local"
     },
     {
       "files": {
@@ -154,7 +155,7 @@
     },
     {
       "files": {
-        "SKILL.md": "ccc8ad615b23fb288adba9e3aa244eea2dd58c1dfe05bf453b258b5463e9c393",
+        "SKILL.md": "8e72c865eb2e141176910cd870367be802671658b9516f9a4fe3a15855042f64",
         "agents/openai.yaml": "42a188ca28e69535660cd8af53b3ab301b30e76c17dd48d8c82737422fb85138",
         "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
         "references/encoding-patterns.md": "d53cbe01fd1048c90b43cb54861879e46433a640dcf95fb4a687b61ca91a6217",
@@ -162,12 +163,13 @@
         "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
         "references/shared-semantic-supplement.md": "f14b95ac777f881924ad79a26282c01301c37d1fe4a5e32d6a5a44219436cd01"
       },
-      "last_change_note": "Retain current unnumbered owner and metadata, recover exact v1.0 encoding-patterns and semantic-interoperability resources; add optional common semantic supplement theorem and contrast. No existing helper change, protected answer encoding, forced transfer or receiver performance claim.",
+      "last_change_note": "Restore the explicit routine editing and format-conversion nontrigger while retaining semantic collision, shared-supplement and receiver-boundary operations.",
       "name": "adaptive-semantic-compiler",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "3bf874e638eb9369398e9dfb845b971095a363d22a1cc787fb4ae414e3361775",
       "source": "provenance/reconciliation/adaptive-semantic-compiler.json",
       "status": "ADMITTED",
-      "version": "1.1"
+      "version": "1.1.1-local"
     },
     {
       "files": {
