@@ -2240,24 +2240,29 @@
     },
     {
       "files": {
-        "SKILL.md": "e51de91e6a8c9610f4146139885871f1c6a4cb25f00369ab187646035858ea22",
+        "SKILL.md": "a8deeac9db4b8cf37853782e7ff6a1729f52e0c2453cfc1afdb5cdafdc39093d",
         "agents/openai.yaml": "456328972c9aaeaf1785d74b7782679783152367ce7353bd177aef2cae612efe",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/multi-target-reference.json": "664607f71eec70c343f9303f192ec89cb4d2a60d574b422d2daee8daa6fbf398",
         "examples/two-target-reference.json": "cfd380a034de4db3888b2284435fb2cf6b4575acc2a87533514f18cf1af42bb3",
         "references/bounded-state-recovery.md": "5c0d3b54eb49905a63fc50c268a9c04f3c2fc5406727986f7caf560dfa7cabb0",
+        "references/finite-multi-target-reference.md": "f0ee5ee63c40c40c2579aa2fd7e3959a57a856496344df93ebdcf569aa558bba",
         "references/free-mode-conditional-recovery.md": "297aea66be5e15ebb99d5d2894559d75e653bbbbbedb11eeda011445b34e91c1",
         "references/operator-witnesses.md": "a33746e43d6553d830e4c09b7e4537f58d24f76b70ce4b98b22cecb9e8271ce5",
         "references/shared-exact-reference.md": "7d3db598c3bff460ab388570d80820dd5b3cf15ed517c4d6260d201fedfde75f",
         "scripts/diagonal_target.py": "6e641c5f15c60f9f03d7167ee4a9b948c402ada743948c0339a38349da09aecb",
+        "scripts/multi_target_reference.py": "e5ccc4f79988c7ecebb4ae8f2aff57ea896074876019df9c7a9c0dcc23b1daef",
         "scripts/two_target_reference.py": "34795905673e6c6067023aaf92b7df884ddf26e43bca038f89c0d5d8109d8664",
+        "tests/test_multi_target_reference.py": "9a636d74df45c40b85e6da9a7f6cc4f60e4587c1caf53c06ac148ba73501c5f2",
         "tests/test_two_target_reference.py": "42d87ec97cdbf721cfd08a26d3a38d509b581385cb3cd2a4f9dd9583882e1a89"
       },
-      "last_change_note": "RESTORE exact W039 cumulative v1.3. Preserve six unchanged mounted paths, replace only entrypoint to add optional common reference, recover four resources (reference, helper, test, example). Retain target-specific stable recovery, centered-ball minimax, free-mode and observation-conditioned recovery. Restricted accessible-subspace consequence in W06A proof notes, not a claim that the helper optimizes arbitrary restrictions.",
+      "last_change_note": "Add optional finite-family one-reference design via signed convex-hull projection. Preserve all ten prior non-entrypoint files and the exact trigger; append only to entrypoint, add four resources. Exact certificates, rational bounded helper, independent planar comparison and adverse cases. Existing W06A CI discovers the new tests. Native installation and model benefit remain unverified.",
       "name": "functional-analytic-operator-reasoning",
       "native_installation": "NOT_VERIFIED",
-      "source": "provenance/reconciliation/functional-analytic-operator-reasoning.json",
+      "previous_file_map_sha256": "2324e816723b83f583f25b708c1ee332bcdcfcc7edff5f6cc4b29a0695e2ad46",
+      "source": "provenance/conversation-integrations/S082_FINITE_MULTI_TARGET_REFERENCE_20261205.json",
       "status": "ADMITTED",
-      "version": "1.3"
+      "version": "1.4-local"
     },
     {
       "files": {

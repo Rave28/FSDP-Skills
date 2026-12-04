@@ -1,5 +1,9 @@
 # Changelog
 
+## S082 — finite multi-target common reference (2026-12-05)
+
+Enhance `functional-analytic-operator-reasoning` to 1.4-local from the exact W039 two-target baseline. Preserve ten original files byte-for-byte, the trigger and all prior operations; append one optional entrypoint section and add four resources. Signed convex-hull projection gives sharp one-exact-reference marginal radii for finitely many unit residual targets in the admitted real Hilbert-ball model. Rational helper limited to 1..8 targets and dimension 1..16; retain direct simpler routes. Fresh owner tests 20/20, independent planar comparisons 120/120, four algebraic certificates and two boundary-size checks. Existing W06A CI already discovers the new tests; no workflow changes. Source, exact maps, rollback and limits: `provenance/conversation-integrations/S082_FINITE_MULTI_TARGET_REFERENCE_20261205.json`. No native installation, physical realization, priority or model-effect claim.
+
 ## HXSK-05 D09 — report-bound acceptance (2026-12-04)
 
 Enhance `spec-driven-development` with the local revision HXSK-D09-r1-local. Preserve all 12 original files (11 byte-identical; entrypoint append-only, unchanged trigger), add four optional resources for a bounded synthetic report-to-predicate contrast. The checker can execute successfully while reporting a violation; bind the independent threshold, coverage, input revision and attempt, and distinguish PASS, FAIL and HOLD. 10/10 fresh local methods, 81 direct finite comparisons and three byte-identical historical example outputs; exact candidate tree verified. Add a separate CI step for the new fixture without changing existing checks. Source, exact maps, rollback and limitations: `provenance/conversation-integrations/HXSK_05_D09_DESTINATION_INTEGRATION_20261204.json`. Full PR and main CI required; no native adoption, actual scanner accuracy or model-effect claim.
