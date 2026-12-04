@@ -463,3 +463,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s skills/stochastic-thermodynamic-reasoning/tests -v
           python3 -B skills/stochastic-thermodynamic-reasoning/scripts/observed_path.py skills/stochastic-thermodynamic-reasoning/examples/hidden-cycle-word.json
+      - name: HXSK-02 effect-relative repair and evidence acquisition regressions
+        run: |
+          python3 -B -m unittest discover -s skills/preserve-first-repair/tests -v
+          python3 -B skills/source-mining-and-transfer/examples/hxsk-acquisition-cost.py

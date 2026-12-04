@@ -3,7 +3,7 @@ name: algorithmic-design-and-complexity
 description: Construct algorithms and their resource/correctness arguments when the computational model, decomposition, parameter dependence, reductions, adversary lower bounds or approximation guarantees change the answer. Use for new algorithm design, exploiting structural width or sparsity, deriving recurrence invariants, mapping solutions between problems, proving scoped complexity bounds or identifying the cost of information, memory or computation. Distinguish a finite optimization result, asymptotic guarantee, model-specific lower bound, implementation performance and unproved hardness. Not routine coding, profiling, generic constraint synthesis, or solving a declared optimization model without an algorithmic question.
 ---
 
-# Algorithmic Design & Complexity v1.0
+# Algorithmic Design & Complexity v1.1-local — HXSK finite witness and evidence certificates
 
 Own the operation of constructing a computational procedure with its correctness and resource scope. Start from a direct adequate algorithm where one exists; do not force an exotic method or a hardness argument.
 
@@ -30,3 +30,7 @@ Run `python -B scripts/algorithmic.py examples/frontier.json` for exact maximum-
 ## Deliver
 
 Return the algorithm or scoped obstruction, a witness/recovery map, correctness argument, complexity under named model/parameters, alternatives or adverse inputs, and actual tests. If the question is only performance of an existing implementation use Performance Optimization; if finite candidate grammar discovery is central use Constraint-Guided Constructive Synthesis; if a reusable abstraction/lifting theorem is the target use Certified Generative Observer. Use one primary owner and a complementary specialist only for a distinct unresolved operation. Separate mathematical proof, finite verification, executable candidate and measured scaling.
+
+## Optional finite witness and evidence certificates
+
+When a complete finite candidate relation must preserve attaining witnesses across receiving questions or revisions, use [query-relative witness frontiers](references/query-relative-witness-frontiers.md) and its optional portfolio/revision helpers. For integer box-and-sum squared distances and retrospective shared minimum-read certificates use [aggregate evidence certificates](references/aggregate-evidence-certificates.md). Establish query/preference semantics, complete menu, sound bounds and the cost/access contract; retain reentry for excluded witnesses. Do not treat deferred challengers as infeasible, exact identities as merely values, or retrospective certificates as online policies. Prefer direct adequate enumeration or retrieval; compare all preparation and verification costs. Route property-only targets to Target-First Inference.

@@ -3,7 +3,7 @@ name: source-mining-and-transfer
 description: Mine authorized papers, repositories, standards, datasets, patents, reports, incidents or prior work for reusable mechanisms, methods, negative results and opportunities. Use for explicit source mining, what can we learn or build from these materials, literature-based discovery, complementary-source synthesis, or finding transferable operations for a target function. Recover the evidence-generating units and construct useful consequences by combining or transferring relations, including proof functions and conditional operations, with their applicability conditions. Not routine summaries, fact lookup, coverage or claim audits alone, open brainstorming without a source-mining objective, formal proof of an already specified bridge alone, or automatic import or execution.
 ---
 
-# Source Mining and Transfer - v3.12-local consumer-function and aggregate compatibility
+# Source Mining and Transfer — v3.13-local HXSK candidate (evidence-channel comparison)
 
 Turn sources into usable knowledge: a new question, derivation, method, design, constraint or opportunity. Start with the user's objective and actual access. If no target is named, extract portable consequences and plausible destinations without inventing a mandate. A direct extraction may suffice. Use the following operations selectively; no required search ritual, graph, worksheet, specialist panel or number of sources.
 
@@ -54,3 +54,7 @@ When an inspected proof lemma provides a stronger sufficient interface than its 
 
 ## Optional compatibility check for published aggregates
 When a consequential inference uses reported component and total summaries, inspect whether they refer to the same records, weights, units, event window, missing-data handling and linear aggregation. Accurate transcription is not joint consistency. For declared additive means or common-scaling standard errors, use [aggregate compatibility](references/aggregate-compatibility.md) and optionally `python -B scripts/aggregate_compatibility.py examples/aggregate-compatibility.json`. Preserve rounding intervals, source values and the narrower symbolic result even if the numerical application is excluded. Non-exclusion is not source validation. Do not force this on every reported number.
+
+## Optional evidence-channel direct-route comparison
+
+When selective acquisition or composition is proposed for its resource advantage, use [evidence-channel cost](references/evidence-channel-cost.md). Compare the strongest feasible direct path with the same index/cache, include preparation, bulk/compressed or coalesced access, metadata and audit cost. Keep the negative route if it dominates; distinguish a retrospective block certificate from an online policy and local payload accounting from real-world savings. No new gate for ordinary extraction.

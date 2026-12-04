@@ -3,7 +3,7 @@ name: target-first-inference
 description: "Use when a task asks whether an action ranking, fault, scientific quantity, or other target can be determined from incomplete observations or shared hidden variables, or asks for a measurement that would distinguish compatible alternatives. Preserve shared dependencies and uncertainty; report nonidentifiability when warranted. Do not trigger for routine facts, ordinary forecasting, writing, source chronology, or project-specific authority/readiness decisions."
 ---
 
-# Target-First Inference — shared-aggregate target certificates v1.3
+# Target-First Inference — v1.4-local HXSK candidate (possible-winner property)
 
 ## Purpose
 Solve only the decision-relevant inference problem, not necessarily the entire hidden state. Apply selectively across scientific, engineering, diagnostic, and decision tasks. This is an optional method, not a required reasoning recipe or a claim of improved model creativity.
@@ -38,3 +38,7 @@ Use the scripts only for a matching formal representation; never pretend that a 
 A complete direct solution needs no intervention. This method is **not** a substitute for data-vintage checks, compliance decisions, release/production authorization, privacy controls, medical diagnosis, or an independent scientific referee. When a project's specialist controls or evidence chain apply, they remain authoritative; do not copy their private internals into a general skill. Do not promote a purely synthetic calculation into empirical confirmation.
 
 For additional examples and negative-transfer cases use [boundary examples](references/boundaries-and-examples.md). For source and extraction limits use [provenance](references/provenance.md).
+
+## Optional property of a possible winner
+
+When identity is unresolved but a known property of the deterministic minimizer is sufficient, use [possible-winner property](references/possible-winner-property.md). A complete admitted menu and sound score intervals give a possible-winner outer cover; it is exact with independently attainable row extrema. Establish nonempty compatible worlds, preserve tie order and report singleton-property identification or scoped ambiguity. Coupled worlds need joint inference for sharpness; do not infer true labels or multiple-query joint answers from marginal intervals.

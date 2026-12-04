@@ -259,23 +259,31 @@
     },
     {
       "files": {
-        "SKILL.md": "eb8d8e71463b840b4de40737af09097180167fab2eb2bdc540d97b3a21ea783d",
+        "SKILL.md": "a98fc6688c47eeb54ca436afa6cd8b22fc151d5a0f2a483c58d726378caf04cb",
         "agents/openai.yaml": "1703d776b535ca20dc9570a9370c1e882e981215adfd7fe867140e2cac8da174",
         "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
         "examples/cnf.json": "7ed6c3fb9370ac48c530444fdc8fe0fec45a9332641c17fb9b0fdabcd97deba3",
         "examples/comparison.json": "4f2b4377349376f6bdaffa024f923349436d0473255e70f21bdb05aff7c4c5ad",
         "examples/frontier.json": "3c373fb758a17b9e5837009e8bc05ff54566019c23ea32755919e172ac234e69",
+        "references/aggregate-evidence-certificates.md": "ac100455a5be27dca91e120db288d347407fce2b5fa5cfeb1de544eb16227a35",
         "references/algorithm-contracts.md": "5d67f38e892b1a1a49f427af5cc3ac0a76f394e5bb60a488669fca94a8cda470",
         "references/complexity-patterns.md": "02dfede69a3da010df0b3758de6e04026a4833dfefdea8a2ba094a0879e78c66",
+        "references/query-relative-witness-frontiers.md": "492019572bb6fee847e1bce04401804c8e0ab15e8f9e39f8c36180ddd7c36e3e",
+        "scripts/aggregate_evidence.py": "cfc3c4367091137d36c954cae788e974aa3aa535b093e61f673f7676a0a0ed73",
         "scripts/algorithmic.py": "6857cf115387ef8295ff37c6521114d1fbb6daa87132216112ec450402bef9ed",
-        "tests/test_algorithmic.py": "66c8fcc0670c72729bf3ccd783f1429efa3d4592e10147f3462b3f87aea9840e"
+        "scripts/frontier_revision.py": "e3fb75ffc292cc64d3f5c1adc93b6a1e9e42306d8a07ff1c4a63237faee8fb0b",
+        "scripts/portfolio.py": "81c12b0f2b86cd35a8393a9ab52125ac8cd56451a1a35c95bc366261630f5381",
+        "tests/test_algorithmic.py": "66c8fcc0670c72729bf3ccd783f1429efa3d4592e10147f3462b3f87aea9840e",
+        "tests/test_hxsk_aggregate_evidence.py": "8436d171d3c808f61c6b6f64f2c77d9cc6a3cdd2efa1808d64251886b6cba23c",
+        "tests/test_hxsk_witness.py": "815d8fd75a9c11395a00a03d2056d1bb3a606fc4dda7a9b9193e68ca5f28df5d"
       },
-      "last_change_note": "KEEP_EXACT_MOUNT: exact frontier recurrence, witness decoding, bounded state limit and comparison-model lower bound retained. Fresh triangle relaxation gap and clique cut tested.",
+      "last_change_note": "Add optional exact finite witness retention, revision-aware lower-key certificates, integer box/sum extrema and retrospective joint read certificates; retain prior algorithmic operations. See provenance/conversation-integrations/HXSK_SELECTIVE_INTEGRATION_02_20261204.json.",
       "name": "algorithmic-design-and-complexity",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "98310a70e28157c76c16d1fe417ec965e539bbe1125812639698381f5cfbbdb4",
       "source": "provenance/reconciliation/algorithmic-design-and-complexity.json",
       "status": "ADMITTED",
-      "version": "1.0"
+      "version": "1.1-local"
     },
     {
       "files": {
@@ -3445,17 +3453,22 @@
     },
     {
       "files": {
-        "SKILL.md": "0bba538be8aabb790208687ffde0d0b5499f6b3b54896c01ca3f81ac789c1bbd",
+        "SKILL.md": "4728ab1234dc56674556fcd1228c52d61c0b6afdb53988abf47d88bcf8ade307",
         "agents/openai.yaml": "b6bbd0f06cb4464d6226189722c4fe7e066273542775d8a57b3f7e21136d577b",
         "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
-        "references/repair-patterns.md": "c234559e83ce6281ada215437abf33989a2b6e675775e7dac8525d3d45744301"
+        "references/effect-relative-revalidation.md": "aeaecde568a8d01a7a5569909c06dd9d81b81c1b714dcbb2831e15f73c37e285",
+        "references/repair-patterns.md": "c234559e83ce6281ada215437abf33989a2b6e675775e7dac8525d3d45744301",
+        "scripts/protected_view.py": "0226beadf1d03440b6120cf95e2c5e5e449016a107d444d6b78d615c9fd78014",
+        "scripts/semantic_commit.py": "2f0f977bc506973d32b79801557b893791824647ee6a4ff55c1ea52e793a93c4",
+        "tests/test_hxsk_effect.py": "c49c9b6c805d682f07ccc7568a66a8cb4733cbcd76369ba4d742733cc98b7395"
       },
-      "last_change_note": "Restore two concrete v2.0 witnesses (coupled scheduling and wrong predicate), append optional revision-bound acceptance contrast, and retain all v3.4 operations and trigger. Only heading and reference append changed; no new mandatory workflow.",
+      "last_change_note": "Add optional effect-relative revalidation and bounded slot/SQLite fixtures; preserve exact-revision conditions, intent, epoch and postcondition boundaries. See provenance/conversation-integrations/HXSK_SELECTIVE_INTEGRATION_02_20261204.json.",
       "name": "preserve-first-repair",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "de14b78a68e53b3104b303401a8c6e051d2ee4173b12f6abada34545c10f5f3b",
       "source": "provenance/reconciliation/preserve-first-repair.json",
       "status": "ADMITTED",
-      "version": "3.5"
+      "version": "3.6-local"
     },
     {
       "files": {
@@ -4346,39 +4359,44 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "SKILL.md": "5117bd45595957ec9cb9139bd73bf29632f2132f34b2978dedf02a085f16c453",
+        "SKILL.md": "86d9ea550b8bd310e6db8dede2255928db0c6519c1e466200aa57d996ca1d0ae",
         "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
         "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
         "examples/coupled-team-swap.json": "f1252797eb7ed71e7c9549a616dee9277806c077ce6d219f813ba39f54b52090",
         "examples/mixed-version-record.json": "9b529795c148421a73cc27db25a5acfe7aaad0596f08ef50f8beb630de0a1bda",
         "examples/stock-path-contract.json": "43267ba6eeb828a56132db213f7482d43302b1d371cc95ed0ae263999e7f0f7d",
         "examples/stock-path-observations.json": "589997b1474601908e88487909e02b057fb7df083cd2d44366116e418f9e5de7",
+        "references/capture-bound-sufficiency.md": "666080eadb41d0fb63d76c1669c19b6e9a369e462fe84bbbe5ee1ce01569a4d6",
         "references/coupled-atomic-patches.md": "6f976204592454b8aa16626507fc5986536e47f759c4935cb46b95614cd91d2b",
         "references/mixed-version-migration.md": "0b2136292e92eb5ccbe5ba8d17eeaf3213eac8e4183eb6a447ff3cc75401bb09",
         "references/runtime-path-binding.md": "df2e79d8e680f82a92977008b44557856c71bde64dbe6c0dfefc37fa1cc0875d",
         "references/version-contract-binding-w4g.md": "7e0c0f214c14b1470b76a061a36febd18f7ed8c4c859a6bf5e482ae2905ceddc",
         "scripts/coupled_patch.py": "5c973d3b54da7b0762984eeb6c86ceeea1d10006ada7a1ec572208eca03f5a3e",
+        "scripts/evidence_reuse.py": "52dfccfc766f0de165270ea70c9b9b63b6f9282e709d4cf6e80e085d0ebea43f",
         "scripts/migration_compat.py": "32158e51a258ae5aebff8ef0751a99c45d17b3f005a22541a32facd14f5ffb59",
         "scripts/runtime_paths.py": "73cc813449bfdc3e191104aac9d2433efb15dd78650ea68a952d90cb22f811a0",
         "tests/test_coupled_patch.py": "56a850858775f84b6300b66436749490ec4c7aa7d95cd4a4ad682298167b35c6",
+        "tests/test_hxsk_capture.py": "56a0481fdd83feb39b440bfa184b4b3a225694a09505498c1cb90c2800d84228",
         "tests/test_migration_compat.py": "2893b9b555c4d0de014af54b0e51494a9da751c41ef895e649cdaea8a69b43a6",
         "tests/test_runtime_paths.py": "04037752412d1f9734c29db6f9b3115084f32af6c1618a64b92b4a7be6a4d1ff"
       },
-      "last_change_note": "KEEP_NEWER exact v1.4; preserve all 18 files and source/version, runtime-path, mixed-version and coupled-atomic contracts. Public SQLite integration contrast; no Skill logic change.",
+      "last_change_note": "Add capture-bound evidence reuse and receiving-question sufficiency; retain existing coupled atomic, mixed-version and runtime contracts. See provenance/conversation-integrations/HXSK_SELECTIVE_INTEGRATION_02_20261204.json.",
       "name": "source-driven-development",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "0ec8f5083ec49da62700ad3092198ee11008d05346fcbb2f6b0be3f6b63057cd",
       "source": "provenance/reconciliation/source-driven-development.json",
       "status": "ADMITTED",
-      "version": "1.4"
+      "version": "1.5-local"
     },
     {
       "files": {
-        "SKILL.md": "47200723eca08d4a22382c389598629b355807124e6bcf944b8615dda7634f29",
+        "SKILL.md": "447876bed118362fb231ae99ad8b16e0303b219313f646c92cf958abd0e1d4a3",
         "agents/openai.yaml": "d5d6c3881f0e93877e6d736b190308a2b7eaea18c122d9ba20a168bea7dcf842",
         "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
         "examples/aggregate-compatibility.json": "8c7fc88d211fa9759558bafe846516141e38c58e943eba3ff07bf4dcb42659eb",
         "examples/bound-comparison.json": "83119555bdf5c81c91a3879e7639dbc174c62612fdbd1b3f07e8f189f21f3554",
         "examples/dispatch-route.json": "60989032f8e3170e9a78220650bbd233f131dfcb48ab558aab69a3bce34ba9b9",
+        "examples/hxsk-acquisition-cost.py": "50d5c158eadd2dbb602ff00649c1a27b6c9b60f501ec00a953ecfed48bad8fdd",
         "examples/interpolation-budget.json": "52b8d70febc85c17b09a601926ef6a9bfd84945b9d227f9b6827a3632fe18f2c",
         "examples/joint-replacement-cycle.json": "aa5d1df7af153a54712795252abdf77d84b13fe68d2dfa1476300391d409b1df",
         "examples/joint-replacement-repair.json": "354333f7a754e1a7ece080d145bbdfb6253f9e9470eef37df8e8d093731f2583",
@@ -4386,6 +4404,7 @@
         "references/aggregate-compatibility.md": "20bde08b4a41c311891fc7b62a0d553a131244535c59c238a66d20e5d5d826a7",
         "references/composition-moves.md": "0a3740a3df6618501b05ad19865d5fe3439d8e223ebc85071f9dfd2bbabfe426",
         "references/consumer-exponent-budget.md": "6b127d49c25df861d05e99af23d4b7ce54c8e8ae9dabaf51ddaad189e2dd9bf7",
+        "references/evidence-channel-cost.md": "687c1e6b81ff4026250cee7f68e5509eac7b3a8fce923c052b56b0ce536e4ca1",
         "references/evidence-dependency-preservation.md": "c6a536930a35a871e7b0ad2c7930dbceb77b9ecb99e43dd21964288d9b6cc329",
         "references/functional-proof-roles.md": "879c38760e7782df8a5bb4ec15c8d9ac2b27a870baf9c07c89654483b602e5b0",
         "references/joint-proof-function-replacement.md": "b393da4fbf084246cf4f480c200deafa1d4821c644ee597c23f2ebd246591f11",
@@ -4410,12 +4429,13 @@
         "tests/test_rewrite_modes.py": "55251fccdb541a0ddca984f86e83414a34e16ef50428d2a39c9b4ec3306ae15f",
         "tests/test_route_projection.py": "f6ff6978848a0f5f6707da23cde13c367d09cb80401a418768072eb265356402"
       },
-      "last_change_note": "Restore v3.8-3.11 joint/global replacement, dependency merging, proof trace intake and consumer exponent budget. Add necessary exact common-record mean/SEM aggregate compatibility, restore nuisance cancellation contrast and pre-retrieval direct option.",
+      "last_change_note": "Add optional full evidence-channel cost comparison and actual local payload contrast, preserving direct compressed and prepaid-index alternatives and negative results. See provenance/conversation-integrations/HXSK_SELECTIVE_INTEGRATION_02_20261204.json.",
       "name": "source-mining-and-transfer",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "b32f0411ca92cd4eece62747a95edf09da9808fee85b95bb26e6fb97e69b29e1",
       "source": "provenance/reconciliation/source-mining-and-transfer.json",
       "status": "ADMITTED",
-      "version": "3.12"
+      "version": "3.13-local"
     },
     {
       "files": {
@@ -4604,7 +4624,7 @@
     },
     {
       "files": {
-        "SKILL.md": "5fb2aaa22709cb7302386794293468166011a0498934a0a0e2b8109f3c265831",
+        "SKILL.md": "3dc4ce4b1d0bec9788a847eb9c1d94de8212d6b9c26a0bd29b9c092bb1160775",
         "agents/openai.yaml": "7a15d6dffb73fdba7df6a38caf274cd6bbe398723d79fca89a2b1c53e7cb37da",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "examples/aggregate-target.json": "b435a7c0cfedb58a3e910b33bc0496b4d58b662bc7c9e4b95b3a30a831f08297",
@@ -4615,19 +4635,23 @@
         "references/finite-contract.md": "05f2214a8826fa11756dddb7ad06dbcbe9ad2b56da0b0e0a7175af5dabe3f01d",
         "references/joint-history-invariants.md": "e83fb994b5cb2df402c1cb0af1695c4631622e9c08bcb5862a13dac0dc3cdb17",
         "references/linear-contract.md": "489826af051b3f5504833e5bd1a4941c87782887fd2a1066f54b0ac94358b105",
+        "references/possible-winner-property.md": "86caa122b3a05e8c1ba6f8fa2956c759cb82a0af8b842e583a6d7f194cb2fa9f",
         "references/provenance.md": "decb1ae44827be6a0e863f25e63e1277100422d5d1ccb75922668efb5f67bd50",
         "scripts/affine_decision.py": "78a3b7a7152a8ce7e7a5ce48cefc267966fa19c2ca2ec93f6c9508a8691ff6cb",
         "scripts/aggregate_target.py": "7ce4cd2339b64a985027e4955253f0a56d47bc1e330e87483cd4f4fcd5310a50",
         "scripts/finite_target.py": "c2fa0fde0a03067842dae7edd4a3fcec875c98d0b67f84f14831988ff5e37600",
         "scripts/linear_target.py": "f4102c1f9bbb170f69bde9cfca5d8d9b498cab4fe4696946c2a849f0c3c8ae91",
-        "tests/test_aggregate_target.py": "ca5c63dd2d9188dc8d3b382f8a8e107bbe8d5099f0771064af6899ee79a63b0a"
+        "scripts/winner_property.py": "712f14d5fc24fd6df13951d767a1aeaea9a11f555849a900c49d80dd39abde4f",
+        "tests/test_aggregate_target.py": "ca5c63dd2d9188dc8d3b382f8a8e107bbe8d5099f0771064af6899ee79a63b0a",
+        "tests/test_hxsk_winner_property.py": "f621295cd545140bbec8cf2f8562a52469c0b084098b3fdea0e7ca62c99c8308"
       },
-      "last_change_note": "Reconcile four historical maps, preserve all 13 paths, add optional exact one-aggregate target interval with attained endpoint witnesses, dual certificates and precision boundary. 21 contract tests, 4,374 finite oracle cases and unchanged legacy helpers.",
+      "last_change_note": "Add possible deterministic winner property certificate; exact under attained independent extrema, sound outer cover under coupling, no true-label claim. See provenance/conversation-integrations/HXSK_SELECTIVE_INTEGRATION_02_20261204.json.",
       "name": "target-first-inference",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "87b0020701b68b68b587609ab12a734e0b15979ccf7fac337e020e7dfca4ce4c",
       "source": "provenance/reconciliation/target-first-inference.json",
       "status": "ADMITTED",
-      "version": "1.3"
+      "version": "1.4-local"
     },
     {
       "files": {

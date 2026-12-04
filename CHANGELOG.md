@@ -1,5 +1,9 @@
 # Changelog
 
+## HXSK selective integration 02 — witness, evidence and repair operations (2026-12-04)
+
+Five admitted general-purpose owners enhanced from a pinned exact baseline. Preserve all 80 prior non-entrypoint files and the five original triggers; add 19 resources and update five entrypoints. No duplicate Skills or native adoption. Fresh scoped tests: 262/262; local evidence-channel contrast reproduced. New possible-winner/property certificates, finite witness frontiers, aggregate evidence bounds, capture-bound reuse and effect-relative revalidation remain conditional on declared premises. D06 retains existing owners. Add CI coverage for the effect fixture and acquisition demo without changing existing gates. Exact maps, source and rollback: `provenance/conversation-integrations/HXSK_SELECTIVE_INTEGRATION_02_20261204.json`. Full PR and main CI required for repository closure. No model-effect claim.
+
 ## Three-surface B07_04 independent follow-on S031 — branch-media trigger preservation (2026-12-04)
 
 `cinematic-scene-construction` 1.3.1-local restores the explicit path-dependent media and translated-choice disclosure trigger from the earlier source. Keep occurrence-level meaning windows, branch delivery, locale timing and all 25 other files byte-identical. 68/68 local methods on baseline and candidate. Source and rollback: `provenance/conversation-integrations/THREE_SURFACE_B07_04_S031_FOLLOWON_20261204.json`. Full exact PR and main CI required before repository closure. No claim of native adoption, actual rendered media quality or model benefit.
