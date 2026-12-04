@@ -1,5 +1,9 @@
 # Changelog
 
+## Three-surface B07_03 — preserve routing boundaries (2026-12-04)
+
+Two reviewed entrypoints only, no resource removal. `adaptive-diagnostic-learning` 1.6.1-local restores the prior criterion-continuity trigger without losing fresh assessment-family reservation (162/162 baseline and candidate tests). `adaptive-semantic-compiler` 1.1.1-local restores the routine editing/format conversion nontrigger (reference-only static checks), preserving exact existing construction body and references. Source pins, exact maps and rollback: `provenance/conversation-integrations/THREE_SURFACE_B07_03_20261204.json`. Full repository CI must pass on the exact candidate before merge. No native invocation or adoption claim.
+
 ## Three-surface B07_01 — S052 trigger preservation (2026-12-04)
 
 `data-quality-and-integration` 1.2.1-local restores the explicit complete-record revision, late observation, retraction and as-of projection triggers from the earlier source, while retaining revision-bound enrichment and the entire existing implementation. One reviewed Skill file changes; all twelve other files and existing negative cases retained. 51/51 scoped local methods on baseline and candidate, plus exact trigger/body preservation checks. Source and rollback: `provenance/conversation-integrations/THREE_SURFACE_B07_01_S052_20261204.json`. Full local checkout unavailable (Git DNS failure); full exact-revision draft PR CI required before merge. No native adoption or model-benefit claim.
