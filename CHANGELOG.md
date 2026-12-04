@@ -1,5 +1,9 @@
 # Changelog
 
+## Three-surface B07_01 — S052 trigger preservation (2026-12-04)
+
+`data-quality-and-integration` 1.2.1-local restores the explicit complete-record revision, late observation, retraction and as-of projection triggers from the earlier source, while retaining revision-bound enrichment and the entire existing implementation. One reviewed Skill file changes; all twelve other files and existing negative cases retained. 51/51 scoped local methods on baseline and candidate, plus exact trigger/body preservation checks. Source and rollback: `provenance/conversation-integrations/THREE_SURFACE_B07_01_S052_20261204.json`. Full local checkout unavailable (Git DNS failure); full exact-revision draft PR CI required before merge. No native adoption or model-benefit claim.
+
 ## Three-surface B04 — preserve independent capabilities (2026-12-04)
 
 Four already admitted general-purpose owners reconciled from the two owner-local snapshots against the exact main baseline. Reconcile nine reviewed Skill files (five added, four modified), no removals; 195/195 scoped local regression methods, zero skipped. Source hashes, complete selected file maps, negative cases and rollback in `provenance/conversation-integrations/THREE_SURFACE_B04_20261204.json`. No private raw backup or protected material imported. The PR and main checks must be observed before claiming repository closure; native adoption and model benefit remain unverified.

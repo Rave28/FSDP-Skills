@@ -1373,7 +1373,7 @@
     },
     {
       "files": {
-        "SKILL.md": "e5d267b55d17d22a15bc23fe868743c6c6e1711c65d9b87c8e1160518d2ebbc9",
+        "SKILL.md": "f97315f8995b725e8307d2ec37d21a9f332aab63d0ef661ebe9d851d7ca3797d",
         "agents/openai.yaml": "3c978cb869a4bccf86f05dc68ce343381401a77d87a0006640328c6f3765d50d",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "examples/invoices.json": "f08710aab1f849edad8d00ab778d7b7fe0c686d43869675be132ddd48420fbca",
@@ -1387,12 +1387,13 @@
         "tests/test_revision_enrichment.py": "07a35a6973291da6adec7148beaf2cb0789e812a816ec2e15ea1766f826a47fc",
         "tests/test_revision_projection.py": "b9b6943053c754d605c1cc62c9992ebce570534e44b098438bf39a941ab3edc2"
       },
-      "last_change_note": "Revision-bound enrichment: separate entity, revision and evidence-specific joins, retain protected population and receipt multiplicity; existing executable helpers unchanged.",
+      "last_change_note": "Restore explicit complete-record revision, late observation, retraction and as-of projection triggers from the prior source; retain revision-bound enrichment and all existing executable resources.",
       "name": "data-quality-and-integration",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "f2adaef48861fc3c5ebfb8f5a959c10d8c45e59f35913dfbb24673c94705a703",
       "source": "provenance/reconciliation/data-quality-and-integration.json",
       "status": "ADMITTED",
-      "version": "1.2-local"
+      "version": "1.2.1-local"
     },
     {
       "files": {

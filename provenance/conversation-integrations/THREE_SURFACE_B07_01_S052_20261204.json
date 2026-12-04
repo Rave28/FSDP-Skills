@@ -1,0 +1,37 @@
+{
+  "base_main": "915b07d7f8d631de3e96fdb717e8e20f60a292f5",
+  "base_tree": "ba715cd5ce50c58191624a6317b686833f07be6c",
+  "candidate_entry_sha256": "f97315f8995b725e8307d2ec37d21a9f332aab63d0ef661ebe9d851d7ca3797d",
+  "candidate_files": {
+    "SKILL.md": "f97315f8995b725e8307d2ec37d21a9f332aab63d0ef661ebe9d851d7ca3797d",
+    "agents/openai.yaml": "3c978cb869a4bccf86f05dc68ce343381401a77d87a0006640328c6f3765d50d",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/invoices.json": "f08710aab1f849edad8d00ab778d7b7fe0c686d43869675be132ddd48420fbca",
+    "examples/revised-service-records.json": "3d5efb8ddf2af47f1910964308124fe24830b224cfcd1e36c341831137f6defa",
+    "references/exact-enrichment.md": "da2efc3cf7de10031e3a2cc92d635e116e056c80c518adbed3eff3324a3cc442",
+    "references/revision-bound-enrichment.md": "e3c1241eb9bee474cf1ad37fd443bef8046d4f2a6f79ae78b7f91a24ea7058b9",
+    "references/revision-projection.md": "68be574dd01107541d25253ce1202bdf2869ca00099336115c7aa3c58ad53efa",
+    "scripts/integrate.py": "76506b50b964f7204e71f2127ccbd97a16e4499a02c4f17a4ed729d59935bb24",
+    "scripts/revision_projection.py": "88bf0e8a503f3478ee91849f9ffa7457be00e30368b5ee40f1bd5c3deb4b823c",
+    "tests/test_integrate.py": "554319b06dc881eb5421839b32f2f64640918673dba4760f28ce3fd22e1cce75",
+    "tests/test_revision_enrichment.py": "07a35a6973291da6adec7148beaf2cb0789e812a816ec2e15ea1766f826a47fc",
+    "tests/test_revision_projection.py": "b9b6943053c754d605c1cc62c9992ebce570534e44b098438bf39a941ab3edc2"
+  },
+  "delta": "Restore explicit complete-record revision, late observation, retraction and as-of projection triggers from the prior source; retain revision-bound enrichment and all existing executable resources.",
+  "full_local_repository_check": "NOT_RUN: container cannot resolve github.com and exact local projection is incomplete; draft PR must run full existing repository CI",
+  "id": "B07_01_S052_TRIGGER_PRESERVATION",
+  "limits": "No automatic dispatch, installation, model performance or external evidence claim. No raw private source imported.",
+  "local_evidence": {
+    "all_passed": true,
+    "baseline_unittest_methods": 51,
+    "candidate_unittest_methods": 51,
+    "static_preservation": "Prior explicit trigger restored verbatim; repo body after title unchanged; all twelve other resources unchanged; YAML description 946 characters."
+  },
+  "native_installation": "NOT_VERIFIED",
+  "owner": "data-quality-and-integration",
+  "prior_alternate_entry_sha256": "f46cfa528db851f25b76adab2607db053421ec3e88f19fe83ed6cbcaa8dfc6e8",
+  "prior_owner_tree": "1f74dc0d197a8bfe3fbdf16697fef60f367cc6ff",
+  "prior_repo_entry_sha256": "e5d267b55d17d22a15bc23fe868743c6c6e1711c65d9b87c8e1160518d2ebbc9",
+  "rollback": "Revert reviewed commit; retain original sources privately.",
+  "version": "1.2.1-local"
+}
