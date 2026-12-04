@@ -1,0 +1,6 @@
+{
+  "regime": "exact_finite_unit_targets_residual_euclidean_ball",
+  "r_squared": "16",
+  "s_squared": "4",
+  "targets": [["1", "0"], ["3/5", "4/5"], ["3/5", "-4/5"]]
+}

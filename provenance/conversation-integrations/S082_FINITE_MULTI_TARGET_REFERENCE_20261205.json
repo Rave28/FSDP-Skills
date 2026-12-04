@@ -1,0 +1,135 @@
+{
+  "operation": "S082_FINITE_MULTI_TARGET_REFERENCE_DESTINATION_INTEGRATION",
+  "date": "2026-12-05",
+  "status": "REVIEWED_CANDIDATE_FOR_CI_ADMISSION",
+  "owner": "functional-analytic-operator-reasoning",
+  "version": "1.4-local",
+  "base_main": "d29c91035b1f18b04a5401a14a21bed4f31e50fe",
+  "base_tree": "b4d5b7d479d98f8bfdc42a7ea30467706aafa413",
+  "base_owner_tree": "bdb6e110e25895b2ae492353f2447806e1f16460",
+  "selected_owner_tree": "faf4c676a2cfb4bae5c52c537932316a583d0017",
+  "previous_source": "provenance/reconciliation/functional-analytic-operator-reasoning.json",
+  "source_binding": {
+    "archive": "FSDP_CUMULATIVE_SKILL_INTEGRATION_20261130.zip",
+    "sha256": "623da840845c5ab38ede9e90c581986ce24d1474b6ab941a741ea7a503a91ffd",
+    "member": "project_sources/CUMULATIVE_DISCOVERY.md",
+    "member_sha256": "2c7277f8d543506c007c4e4e8744fe97608068ed32da78459ebcc3a0941058a0",
+    "scope": "W039 two-target residual-ball result; finite multi-target extension is a local conditional derivation",
+    "original_bytes_checked": true
+  },
+  "local_input": {
+    "archive": "FSDP_SOURCE_BOUND_OPERATIONAL_APPLICATION_20261204_V1.zip",
+    "sha256": "1b9163cc19198a9eda2e1b9ee2b644759058fc57bc7cf050b88d0c6e975ed8c8",
+    "manifest_entries_verified": 18,
+    "baseline_package_sha256": "41b76a3d31991313d7a7d2c1283fe5c451abf9af8e25a6f05ee8d6817e5e5852",
+    "selected_package_sha256": "9120b8d6ab6f0362e4ef24be20e71059f2a54f72260a003aadeb9177e2ebbff9"
+  },
+  "baseline_files": {
+    "SKILL.md": "e51de91e6a8c9610f4146139885871f1c6a4cb25f00369ab187646035858ea22",
+    "agents/openai.yaml": "456328972c9aaeaf1785d74b7782679783152367ce7353bd177aef2cae612efe",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/two-target-reference.json": "cfd380a034de4db3888b2284435fb2cf6b4575acc2a87533514f18cf1af42bb3",
+    "references/bounded-state-recovery.md": "5c0d3b54eb49905a63fc50c268a9c04f3c2fc5406727986f7caf560dfa7cabb0",
+    "references/free-mode-conditional-recovery.md": "297aea66be5e15ebb99d5d2894559d75e653bbbbbedb11eeda011445b34e91c1",
+    "references/operator-witnesses.md": "a33746e43d6553d830e4c09b7e4537f58d24f76b70ce4b98b22cecb9e8271ce5",
+    "references/shared-exact-reference.md": "7d3db598c3bff460ab388570d80820dd5b3cf15ed517c4d6260d201fedfde75f",
+    "scripts/diagonal_target.py": "6e641c5f15c60f9f03d7167ee4a9b948c402ada743948c0339a38349da09aecb",
+    "scripts/two_target_reference.py": "34795905673e6c6067023aaf92b7df884ddf26e43bca038f89c0d5d8109d8664",
+    "tests/test_two_target_reference.py": "42d87ec97cdbf721cfd08a26d3a38d509b581385cb3cd2a4f9dd9583882e1a89"
+  },
+  "selected_files": {
+    "SKILL.md": "a8deeac9db4b8cf37853782e7ff6a1729f52e0c2453cfc1afdb5cdafdc39093d",
+    "agents/openai.yaml": "456328972c9aaeaf1785d74b7782679783152367ce7353bd177aef2cae612efe",
+    "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+    "examples/multi-target-reference.json": "664607f71eec70c343f9303f192ec89cb4d2a60d574b422d2daee8daa6fbf398",
+    "examples/two-target-reference.json": "cfd380a034de4db3888b2284435fb2cf6b4575acc2a87533514f18cf1af42bb3",
+    "references/bounded-state-recovery.md": "5c0d3b54eb49905a63fc50c268a9c04f3c2fc5406727986f7caf560dfa7cabb0",
+    "references/finite-multi-target-reference.md": "f0ee5ee63c40c40c2579aa2fd7e3959a57a856496344df93ebdcf569aa558bba",
+    "references/free-mode-conditional-recovery.md": "297aea66be5e15ebb99d5d2894559d75e653bbbbbedb11eeda011445b34e91c1",
+    "references/operator-witnesses.md": "a33746e43d6553d830e4c09b7e4537f58d24f76b70ce4b98b22cecb9e8271ce5",
+    "references/shared-exact-reference.md": "7d3db598c3bff460ab388570d80820dd5b3cf15ed517c4d6260d201fedfde75f",
+    "scripts/diagonal_target.py": "6e641c5f15c60f9f03d7167ee4a9b948c402ada743948c0339a38349da09aecb",
+    "scripts/multi_target_reference.py": "e5ccc4f79988c7ecebb4ae8f2aff57ea896074876019df9c7a9c0dcc23b1daef",
+    "scripts/two_target_reference.py": "34795905673e6c6067023aaf92b7df884ddf26e43bca038f89c0d5d8109d8664",
+    "tests/test_multi_target_reference.py": "9a636d74df45c40b85e6da9a7f6cc4f60e4587c1caf53c06ac148ba73501c5f2",
+    "tests/test_two_target_reference.py": "42d87ec97cdbf721cfd08a26d3a38d509b581385cb3cd2a4f9dd9583882e1a89"
+  },
+  "delta": {
+    "unchanged_files": 10,
+    "append_only_entrypoint": true,
+    "added_files": 4,
+    "removed_files": 0,
+    "trigger_unchanged": true,
+    "changed_paths": [
+      "SKILL.md",
+      "examples/multi-target-reference.json",
+      "references/finite-multi-target-reference.md",
+      "scripts/multi_target_reference.py",
+      "tests/test_multi_target_reference.py"
+    ],
+    "functional_delta": "For finitely many unit targets in an admitted real Hilbert residual ball, optimize the worst marginal radius after a freely selectable single exact observation using signed convex-hull projections, with attaining direction and sector certificates. Retain simpler two-target and planar cases."
+  },
+  "review": {
+    "proof": "Upper bound follows by sign alignment and projection into each compact signed hull; maximizing nonzero projection attains lower witness. Finite union of proper hyperplanes gives positivity. Rational active support enumeration is complete by affine independence.",
+    "no_independent_external_review_claim": true,
+    "helper_limits": "1..8 rational unit targets, dimension 1..16; exponential enumeration; no noisy/weighted/restricted-direction generalization",
+    "fresh_local_checks": {
+      "baseline_tests": "10/10",
+      "candidate_tests": "20/20",
+      "planar_oracle_multisets": 120,
+      "sign_permutation_cases": 48,
+      "algebraic_certificates": 4,
+      "independent_symbolic_planar_oracle": "PASS",
+      "boundary_checks": [
+        "1 target / dimension 16, exact squared worst radius 0",
+        "8 orthonormal targets / dimension 16, 128 sector certificates, exact squared worst radius 14"
+      ],
+      "log_sha256": {
+        "baseline": "ee951a3c0135d4ff499dbd9b2fe7096d923cee91ce56051853ea447bc35de7d7",
+        "candidate": "c75e89bfee5f09047b5d9869921bed5cc6d37d04d9bc3804afa12b31405b2f50",
+        "contrast": "266d97d1baae0764c3204912baf390325b855416b699738545a38b8c5e98e796",
+        "boundary": "042355f06e08659544795414eab2c69d8c17ff0dde8c4b23a7b926b9bfdfc09e",
+        "rational_example": "a40949af17471c0bd7cd8cad0dc0d8655194271827086afa80a6a77e96247225"
+      }
+    },
+    "current_reader_observation": "Four resources and entrypoint addition independently matched reviewed Git blob identities; no account owner or native installation claim.",
+    "ci": "Existing W06A functional analytic restored reference regressions discovers the entire owner test directory; repository tests and library closure check remain unchanged. Full exact-head PR and main CI must be observed separately.",
+    "limitation": "Scoped local tests executed, not full repository local checkout."
+  },
+  "rollback": {
+    "restore_owner_tree": "bdb6e110e25895b2ae492353f2447806e1f16460",
+    "restore_catalog_row": {
+      "files": {
+        "SKILL.md": "e51de91e6a8c9610f4146139885871f1c6a4cb25f00369ab187646035858ea22",
+        "agents/openai.yaml": "456328972c9aaeaf1785d74b7782679783152367ce7353bd177aef2cae612efe",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/two-target-reference.json": "cfd380a034de4db3888b2284435fb2cf6b4575acc2a87533514f18cf1af42bb3",
+        "references/bounded-state-recovery.md": "5c0d3b54eb49905a63fc50c268a9c04f3c2fc5406727986f7caf560dfa7cabb0",
+        "references/free-mode-conditional-recovery.md": "297aea66be5e15ebb99d5d2894559d75e653bbbbbedb11eeda011445b34e91c1",
+        "references/operator-witnesses.md": "a33746e43d6553d830e4c09b7e4537f58d24f76b70ce4b98b22cecb9e8271ce5",
+        "references/shared-exact-reference.md": "7d3db598c3bff460ab388570d80820dd5b3cf15ed517c4d6260d201fedfde75f",
+        "scripts/diagonal_target.py": "6e641c5f15c60f9f03d7167ee4a9b948c402ada743948c0339a38349da09aecb",
+        "scripts/two_target_reference.py": "34795905673e6c6067023aaf92b7df884ddf26e43bca038f89c0d5d8109d8664",
+        "tests/test_two_target_reference.py": "42d87ec97cdbf721cfd08a26d3a38d509b581385cb3cd2a4f9dd9583882e1a89"
+      },
+      "last_change_note": "RESTORE exact W039 cumulative v1.3. Preserve six unchanged mounted paths, replace only entrypoint to add optional common reference, recover four resources (reference, helper, test, example). Retain target-specific stable recovery, centered-ball minimax, free-mode and observation-conditioned recovery. Restricted accessible-subspace consequence in W06A proof notes, not a claim that the helper optimizes arbitrary restrictions.",
+      "name": "functional-analytic-operator-reasoning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/functional-analytic-operator-reasoning.json",
+      "status": "ADMITTED",
+      "version": "1.3"
+    },
+    "previous_receipt_unchanged": true
+  },
+  "boundaries": {
+    "B07": "unchanged",
+    "historical_D01": "unchanged",
+    "HXSK03": "unchanged",
+    "native_targets_59": "open independently; S082 references require revision-bound refresh",
+    "protected_studies": "not reopened",
+    "native_installation": "NOT_VERIFIED",
+    "physical_validation": false,
+    "world_novelty_verified": false,
+    "model_benefit_established": false
+  }
+}
