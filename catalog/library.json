@@ -1132,7 +1132,7 @@
     },
     {
       "files": {
-        "SKILL.md": "69d2ed709d73493630c01debf5c83c410c5d4fb955bae5e12d951df5792fc22e",
+        "SKILL.md": "d0cf04575cf634656b165accb8ef7a75cb89a2fc7f1dde86ee882a1af32ababf",
         "agents/openai.yaml": "8d8f589379390aef1ee7611421d04620cad0b626ab2110078db4c4272f4f59b1",
         "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
         "examples/recovery-case.json": "5eb3dc575fe4c880d07a751dfff1ed9e586de53480e28a8e075ff3fbf113d37e",
@@ -1146,24 +1146,28 @@
         "examples/recovery-sources/S.txt": "0cabad7a41811a52ea1295399f2ee22853e00ad1fbbf856e2cc374602a83e711",
         "references/declared-lineage-checker.md": "e2a874d021f0f41d82ec185927fea53730548e3199bd439c00ac38a5ef8e1f80",
         "references/gap-aware-recovery.md": "0a197daa0373aa6648af1da0d983e0ec42c780d57b4991980ded2486c49b3a4a",
-        "references/index-and-artifacts.md": "7b934ffdb8482572e616549f9d00d7d0dcd79be1971780547d7f091b4f86621c",
+        "references/index-and-artifacts.md": "d0fe93babdef4dca09fa7553158a2896fbdc699c3f1f455964f9d0c0e51aa933",
         "references/lineage-recovery-method.md": "73033ae83982b5d7f73c43c690ee465f6dcb2982610b2f2aaa5752ff30bca10e",
         "references/reconstruction.md": "0c376610548c8ad8ad5234787d1b7631a549c1d6f42e9c5ac08cc993a8cda541",
         "references/recovery-capsule.md": "c6597451862d70252cbc66a2abdc638d8ff16ffa49cc1543d7a59e6a2a772a6b",
         "references/scoped-access-recovery.md": "6dcc1a887322aac088b12b3036d0aa7c7dab2349c83560f7a4bcfd7e408bc1a7",
         "references/selective-consumer-handoff.md": "6feb9d59415d39fa0b8fc37f3ec2fc083a6eb434caff0f1a80bc40e7508e13b1",
         "scripts/inspect_lineage.py": "ae37dcf05fabccd04dcaaffa4e986648daf9b6ba3967cbf0be355df5e776ba71",
-        "scripts/recover_context.py": "0d148ce26b9ad1fef9b52718db0a260ba9da0de0f7a83a476bfb07a3468b905c",
+        "scripts/recover_context.py": "f8fbe5b1418709f795cf0649c77d060eb2e0beaa1367b349614047ba31ddd504",
         "scripts/recover_projection.py": "e39125cee92fcebbeb2f9b0914da70a3e7b9c74b03a458a111804dadad4c271b",
+        "scripts/safe_publish.py": "6422cee9ce49e196f2cfadcf60871e7074f940565d64bc34632d1c2ba6dffb4b",
         "scripts/test_inspect_lineage.py": "a1f1addc8dbf79c0b46cdc1e51f6c427803393f89e16e1e37c49fdf42287be4e",
+        "scripts/test_recover_context_publication.py": "cc0542dbbf9b23372f96cadda300b6927b50ae836539209f778c62d351b6d69e",
         "scripts/test_recover_projection.py": "8742ab365ecaf13e70e6ab44ded95b6a288108510aca9be179764bcf630362bf"
       },
-      "last_change_note": "Retain exact gap-aware recovery and lineage reconstruction; add selective consumer handoff preserving current slot, dependency and evidence identity.",
+      "last_change_note": "Preserve selective consumer recovery; restore staged no-overwrite publication and exact content-bound member guidance. Injected write failure leaves no incomplete final destination; no hostile-directory or power-loss guarantee.",
+      "last_change_source": "provenance/conversation-integrations/THREE_SURFACE_B04_20261204.json",
       "name": "conversation-context-recovery",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "b84ade68f8e3ea1c9b916379ac323a544a89959c1dbe3e25f715a1b5eee6edfe",
       "source": "provenance/reconciliation/conversation-context-recovery.json",
       "status": "ADMITTED",
-      "version": "1.4"
+      "version": "1.4.1-local"
     },
     {
       "files": {
@@ -2439,14 +2443,17 @@
         "scripts/handoffs.py": "843d2e7261e4c5f2b7d8c93c0ca34c2a83cdc4110fcbb9d44607ca170b84077c",
         "scripts/service.py": "862784e61bf0d571ad006ff5f7d7af0335f202e93861797e742756580b8d4116",
         "tests/test_codesign.py": "750ceb5ad7d6542446fd50ef225dddd5a9b01e06a21aae048ec9dc16c31260a6",
+        "tests/test_continuation.py": "7cea5dbc07bff622faf85f9a76019da0471449e981d6c4bcb797258ef13fe334",
         "tests/test_handoffs.py": "6f104d56dc55e42d2c2c31df105e8ee4b4c3363263c751141b32dc1799bac780",
         "tests/test_recovered_continuation.py": "c66f1f687ef90334b3b74e55c86e9723f436a4b1925732f754c1514fab2984f7",
         "tests/test_recovery_paths.py": "8b250a3aed044a66c1b070c4c305966b395998ad7d42a0b7d4203d3ed3f1d721",
         "tests/test_service.py": "99d4562f856408e951328fe1f23264c463a592d043ace2f531a01e117647d724"
       },
-      "last_change_note": "Preserve current continuation and handoff functions; recover distinct reader guidance; allow alternative channel handoff for open service after applied receipt, distinguish unavailable pending channel, recovery authorization and inaccessible required context without leaking field names.",
+      "last_change_note": "Restore 35 historical regression cases; 33 unchanged, two updated to require explicit context access and deny unauthorized recovery. Existing runtime and current tests unchanged.",
+      "last_change_source": "provenance/conversation-integrations/THREE_SURFACE_B04_20261204.json",
       "name": "human-centered-service-architecture",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "33bd7c73f1d58afe089f5d0500884f9ede4ddf4f64a311f0927e155544a1fa21",
       "source": "provenance/reconciliation/human-centered-service-architecture.json",
       "status": "ADMITTED",
       "version": "1.5-local"
@@ -3065,25 +3072,28 @@
     },
     {
       "files": {
-        "SKILL.md": "a903889254eb636728de9a338a0d1c8f41a915c8e9bec94e4cd87d9514509acf",
+        "SKILL.md": "1d24690ac467139a281f33a417c2bbc3909904388f5f0eb3b3fbf2b7f1ec2a4e",
         "agents/openai.yaml": "e34534b05887fb81728027b4eae025468cde0cb31cf2dcd63d4c3fbd7f63d967",
         "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
         "examples/lantern.json": "1e18becb97d58905789316eb703a55748ac4cf33a12cf5c486264344d113bbba",
         "examples/shadow.json": "d74c72707fadbc3c7b99ff150b80d540ec4e926ff3204a99efe4d97b9ea2fd1a",
         "examples/theme.json": "f69c90e0dcf4e506c8e091f88483ba4a45a9d3d929c1e048aa83ab9362b055ef",
         "references/composition-case.md": "19cd0028df392a8bb759e09789b9b97858f87c2448a30f24a5d47cf4f39394cb",
+        "references/interactive-motif-handoff.md": "f28b5aaeccbad74878ef34b45a17505ac3a35e893fd2550837ffaeb2f42e04c0",
         "references/score-contract.md": "43504c59ab74eb8826778fadd858142e9ea3ef95ea64c0f31ef721a1a344c542",
         "references/timed-cue-handoff.md": "de464c8f51d238cd2d56e531cdecc3169efc83b56573712ef27933971b94e417",
         "scripts/score.py": "1ae2f90e63c54e0e26d258d408ce81ab4443d47238d91d8d0c0593b2f962777f",
         "tests/test_export_clock.py": "a41f1d07bf2d56bffa5fa81b07710afde6d2f6fefab5baa3c6ed8dee0acddab5",
         "tests/test_score.py": "b3dfcda7e3dbebd8a7fbc98620355fb5c0da3630edc2955d43820251579772dc"
       },
-      "last_change_note": "Retain exact mounted seed and original score/export helpers; add optional timed original cue handoff and four-method independent restricted MIDI/MusicXML readback. Preserve rests, distinguish nominal score, encoded MIDI and actual PCM time, bind asset changes to branch and scene revision.",
+      "last_change_note": "Retain timed original cue handoff and restore exact interactive motif reference with conditional entrypoint routing. Existing score/export implementation unchanged; no listening or model trial.",
+      "last_change_source": "provenance/conversation-integrations/THREE_SURFACE_B04_20261204.json",
       "name": "musical-structure-and-composition",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "dabde62477bdba8108894828697a754c711f343cc06bce74c7c76b3783f53eb7",
       "source": "provenance/reconciliation/musical-structure-and-composition.json",
       "status": "ADMITTED",
-      "version": "1.1-local"
+      "version": "1.2-local"
     },
     {
       "files": {
@@ -3794,12 +3804,15 @@
         "scripts/practice_trial.py": "01b6fd7eacab8606e2ca6ab18ebdffd99f3089764a8c69b4e1eb3b98e6996bcc",
         "scripts/wave019_io.py": "96fabfe86278682612104acc3cf728cf1e3ad8917fab0def44a732324433873a",
         "tests/test_bounded_reference.py": "9655dfc2e9122fe43d35cb8a5d5945d741f63c88c6d3472bdada932157ea7dd8",
+        "tests/test_fiducial_instrument.py": "2396ea7cc9e7e4e14e5a79dc91d80a8a207afd4f36a6eeb18239eb0d1268259d",
         "tests/test_practice_trial.py": "ac3c760ca1ea83c6db01d9a39c77956273850e6f27f7019c4724475ab28af11a",
         "tests/test_recovered_fiducial.py": "0bbe933c6c715ff5235a71b4f84e664fb1de65884d2eb5c1b74169ce628884e0"
       },
-      "last_change_note": "Preserve cumulative application construction, adoption, and instrument functions, including reader instrument detail and earlier behavior contract. Add optional bounded positive independent reference length, exact calibration identity/units/configuration checks, sharp ratio-space interval propagation. Exact-length mode retained.",
+      "last_change_note": "Restore eight exact fiducial regression cases (affine invariance, extrema, calibration mismatch and invalid input) alongside bounded-reference tests. No runtime change or field certification.",
+      "last_change_source": "provenance/conversation-integrations/THREE_SURFACE_B04_20261204.json",
       "name": "research-to-application-compiler",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "5801fd69e4d9386f08d4a9bf25a5fdf5e45bfd7292bf4aabc551cefed4d39a5b",
       "source": "provenance/reconciliation/research-to-application-compiler.json",
       "status": "ADMITTED",
       "version": "1.5"

@@ -1,0 +1,250 @@
+{
+  "base_catalog_blob": "d7d48ced7e65a6e2d0e87113cc438af17914089b",
+  "base_commit": "2b2f24847d110c34ce9e3bf7ddf309cdd93af52f",
+  "base_tree": "7ba4114a657018355f3399b52b876f07cb5da5ed",
+  "ci": "PENDING_EXACT_PR_REVISION",
+  "date": "2026-12-04",
+  "local_test_total": 195,
+  "map_digest_conventions": {
+    "old_and_selected": "SHA-256 of sorted JSON file map with Python default separators",
+    "source_A_B": "SHA-256 of sorted path TAB hash LF"
+  },
+  "model_uplift": "NOT_MEASURED",
+  "native_installation": "NOT_VERIFIED",
+  "rollback": "Revert this reviewed branch commit through PR. Local pre-update source trees and original test retained in owner-private review bundle.",
+  "rows": [
+    {
+      "changed_files": [
+        {
+          "git_blob": "2a3d9ec09cd188e6900a15f0c5b26ccdc614c7c0",
+          "path": "SKILL.md",
+          "prior_sha256": "69d2ed709d73493630c01debf5c83c410c5d4fb955bae5e12d951df5792fc22e",
+          "sha256": "d0cf04575cf634656b165accb8ef7a75cb89a2fc7f1dde86ee882a1af32ababf"
+        },
+        {
+          "git_blob": "02bfb991fe2c2b1dc927d7fa63589191ce77947d",
+          "path": "scripts/test_recover_context_publication.py",
+          "prior_sha256": null,
+          "sha256": "cc0542dbbf9b23372f96cadda300b6927b50ae836539209f778c62d351b6d69e"
+        },
+        {
+          "git_blob": "52b75f528c068c7ff048b89e128375f9318e1b75",
+          "path": "scripts/safe_publish.py",
+          "prior_sha256": null,
+          "sha256": "6422cee9ce49e196f2cfadcf60871e7074f940565d64bc34632d1c2ba6dffb4b"
+        },
+        {
+          "git_blob": "c46907ac16ddf8eb0237ccb752b687f21ebdc75c",
+          "path": "scripts/recover_context.py",
+          "prior_sha256": "0d148ce26b9ad1fef9b52718db0a260ba9da0de0f7a83a476bfb07a3468b905c",
+          "sha256": "f8fbe5b1418709f795cf0649c77d060eb2e0beaa1367b349614047ba31ddd504"
+        },
+        {
+          "git_blob": "392f28e4924317e638f9d6e25ae17edf3f9f6c4f",
+          "path": "references/index-and-artifacts.md",
+          "prior_sha256": "7b934ffdb8482572e616549f9d00d7d0dcd79be1971780547d7f091b4f86621c",
+          "sha256": "d0fe93babdef4dca09fa7553158a2896fbdc699c3f1f455964f9d0c0e51aa933"
+        }
+      ],
+      "functional_delta": "Preserve selective consumer recovery; restore staged no-overwrite publication and exact content-bound member guidance. Injected write failure leaves no incomplete final destination; no hostile-directory or power-loss guarantee.",
+      "local_package_sha256": "2874a6423425579803c616fed62ea326952fd107ec17744a5bc2ae347ddb30d3",
+      "local_source_A_map_sha256": "3b663a040fcea4c24db1f1a1b21c6d505fbaac213d31f10f50589d6cc951bdc4",
+      "local_source_B_map_sha256": "48e20c2d7867e73a009c69d7224cc0ecc3f8916f4aef9be354a5eb8e98543154",
+      "local_tests": {
+        "executed": 62,
+        "log_sha256": "280b3f29ec09a69d9ac4d7aab51b1e2a87a129e7f6a39a1df65ce953a42f3c6c",
+        "passed": 62,
+        "skipped": 0
+      },
+      "name": "conversation-context-recovery",
+      "native_installation": "NOT_VERIFIED",
+      "old_file_map_sha256": "b84ade68f8e3ea1c9b916379ac323a544a89959c1dbe3e25f715a1b5eee6edfe",
+      "prior_source": "provenance/reconciliation/conversation-context-recovery.json",
+      "selected_file_map_sha256": "45d5e7771e3951977d22971c0b31c0e118643eca6b15cf86e3f5f2e1b1bfc597",
+      "selected_files": {
+        "SKILL.md": "d0cf04575cf634656b165accb8ef7a75cb89a2fc7f1dde86ee882a1af32ababf",
+        "agents/openai.yaml": "8d8f589379390aef1ee7611421d04620cad0b626ab2110078db4c4272f4f59b1",
+        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "examples/recovery-case.json": "5eb3dc575fe4c880d07a751dfff1ed9e586de53480e28a8e075ff3fbf113d37e",
+        "examples/recovery-expected.json": "9b344cff44d0704a9f4b9d04f4db5875db36b25049628f6209c136317f0794dd",
+        "examples/recovery-intent.json": "bbc094a986b139c4d08beb5f5d6ecf521f36d250ad9321e74e1df4671ece0102",
+        "examples/recovery-pins.json": "13726f487d0292b252603773fbf8be85f2e035b60160d563b95758a6cc87bcb7",
+        "examples/recovery-sources/B.txt": "5786b294e8449ca9c7325c373776c5d4cadfcdf5ef7347be0b7d0908f17e2a5b",
+        "examples/recovery-sources/D.txt": "97062d614d61b61972cb48e1c85d7511800d75422283e30cccb81027b50aa3e1",
+        "examples/recovery-sources/G.txt": "64e3f341f2916063fa2a1b390f547c1244247ea485a4d830019216de6ee4520c",
+        "examples/recovery-sources/P.txt": "2a988d73e74699d6f631e54ce05a74ebd7709bd27814fc84a919aec967742d1c",
+        "examples/recovery-sources/S.txt": "0cabad7a41811a52ea1295399f2ee22853e00ad1fbbf856e2cc374602a83e711",
+        "references/declared-lineage-checker.md": "e2a874d021f0f41d82ec185927fea53730548e3199bd439c00ac38a5ef8e1f80",
+        "references/gap-aware-recovery.md": "0a197daa0373aa6648af1da0d983e0ec42c780d57b4991980ded2486c49b3a4a",
+        "references/index-and-artifacts.md": "d0fe93babdef4dca09fa7553158a2896fbdc699c3f1f455964f9d0c0e51aa933",
+        "references/lineage-recovery-method.md": "73033ae83982b5d7f73c43c690ee465f6dcb2982610b2f2aaa5752ff30bca10e",
+        "references/reconstruction.md": "0c376610548c8ad8ad5234787d1b7631a549c1d6f42e9c5ac08cc993a8cda541",
+        "references/recovery-capsule.md": "c6597451862d70252cbc66a2abdc638d8ff16ffa49cc1543d7a59e6a2a772a6b",
+        "references/scoped-access-recovery.md": "6dcc1a887322aac088b12b3036d0aa7c7dab2349c83560f7a4bcfd7e408bc1a7",
+        "references/selective-consumer-handoff.md": "6feb9d59415d39fa0b8fc37f3ec2fc083a6eb434caff0f1a80bc40e7508e13b1",
+        "scripts/inspect_lineage.py": "ae37dcf05fabccd04dcaaffa4e986648daf9b6ba3967cbf0be355df5e776ba71",
+        "scripts/recover_context.py": "f8fbe5b1418709f795cf0649c77d060eb2e0beaa1367b349614047ba31ddd504",
+        "scripts/recover_projection.py": "e39125cee92fcebbeb2f9b0914da70a3e7b9c74b03a458a111804dadad4c271b",
+        "scripts/safe_publish.py": "6422cee9ce49e196f2cfadcf60871e7074f940565d64bc34632d1c2ba6dffb4b",
+        "scripts/test_inspect_lineage.py": "a1f1addc8dbf79c0b46cdc1e51f6c427803393f89e16e1e37c49fdf42287be4e",
+        "scripts/test_recover_context_publication.py": "cc0542dbbf9b23372f96cadda300b6927b50ae836539209f778c62d351b6d69e",
+        "scripts/test_recover_projection.py": "8742ab365ecaf13e70e6ab44ded95b6a288108510aca9be179764bcf630362bf"
+      },
+      "version": "1.4.1-local"
+    },
+    {
+      "changed_files": [
+        {
+          "git_blob": "9dafdd7e3f9da100ae0b605a54c48d92826a1507",
+          "path": "tests/test_continuation.py",
+          "prior_sha256": null,
+          "sha256": "7cea5dbc07bff622faf85f9a76019da0471449e981d6c4bcb797258ef13fe334"
+        }
+      ],
+      "functional_delta": "Restore 35 historical regression cases; 33 unchanged, two updated to require explicit context access and deny unauthorized recovery. Existing runtime and current tests unchanged.",
+      "local_package_sha256": "3033c2bcd5589c85486df1f6cb832ab58416062b872d55da4021b0c432ddb953",
+      "local_source_A_map_sha256": "68e66cdc8305c4f337a93826892f378568b9e2ad9d838781ecd7ad94cd762925",
+      "local_source_B_map_sha256": "effeea30a60dd23202e91666a1656b8f23ee1de3d089ac6efe8f1251bf79fbaa",
+      "local_tests": {
+        "executed": 84,
+        "log_sha256": "b9f9d487bc0b1351adfcc0de4124142dc96428ea6f30fe9ad8c2f8a8c947970d",
+        "passed": 84,
+        "skipped": 0
+      },
+      "name": "human-centered-service-architecture",
+      "native_installation": "NOT_VERIFIED",
+      "old_file_map_sha256": "33bd7c73f1d58afe089f5d0500884f9ede4ddf4f64a311f0927e155544a1fa21",
+      "prior_source": "provenance/reconciliation/human-centered-service-architecture.json",
+      "selected_file_map_sha256": "3686491340c6e6b97229149e01971442c136f32c4c99be256b64200bb89aaa81",
+      "selected_files": {
+        "SKILL.md": "1b7bc8b22c3a745095dd30fa8e5a93b54d4347c9374f97544d5fc9b1c2856f57",
+        "agents/openai.yaml": "a245dbae47d7337c3a5211d95ac8449c45a8b4452713e4a36624d044c8853c37",
+        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+        "examples/codesign-shared.json": "633f702bac861caf03175a0f2ee877c26c17bc1414e84ff7efc05ff4d88f25c9",
+        "examples/continuation.json": "eb7c3c639bb09e8cad3acb4960c28f91980a38848ebec2af062345e10edeebc4",
+        "examples/library-pickup.json": "944a8bf5ac75ac6a2ede4808086690d16e2b645b67e8e17a27ef3aac1494cad5",
+        "examples/role-handoffs.json": "a5c1ef61daef9144159fb0e40a1400ad5b6c1f0738a7b2c8b945b89a5b6660a9",
+        "references/case-continuation.md": "88547e24e8ad47ca2e76640b8fb7d97b78e563e05bdc2a3123fdfaa2698ea185",
+        "references/participatory-codesign.md": "1416da35d3dccf96ed35126e7d844f04d511822ba146bc6212b5d51c03a4735f",
+        "references/pickup-blueprint.md": "c856e3e68d20011a1faa38489f554ee055ef81155120e8a76b18cfa19887e119",
+        "references/role-handoff-contract.md": "f7343b44774979cb3790fc03d4c55170d1ab51e2fbc2df417deda068b429708d",
+        "scripts/continuation.py": "42f365a126ee79d4649b60f9b4c4b693d7e3e537f9fa752ee9d7de87831b5cb6",
+        "scripts/handoffs.py": "843d2e7261e4c5f2b7d8c93c0ca34c2a83cdc4110fcbb9d44607ca170b84077c",
+        "scripts/service.py": "862784e61bf0d571ad006ff5f7d7af0335f202e93861797e742756580b8d4116",
+        "tests/test_codesign.py": "750ceb5ad7d6542446fd50ef225dddd5a9b01e06a21aae048ec9dc16c31260a6",
+        "tests/test_continuation.py": "7cea5dbc07bff622faf85f9a76019da0471449e981d6c4bcb797258ef13fe334",
+        "tests/test_handoffs.py": "6f104d56dc55e42d2c2c31df105e8ee4b4c3363263c751141b32dc1799bac780",
+        "tests/test_recovered_continuation.py": "c66f1f687ef90334b3b74e55c86e9723f436a4b1925732f754c1514fab2984f7",
+        "tests/test_recovery_paths.py": "8b250a3aed044a66c1b070c4c305966b395998ad7d42a0b7d4203d3ed3f1d721",
+        "tests/test_service.py": "99d4562f856408e951328fe1f23264c463a592d043ace2f531a01e117647d724"
+      },
+      "version": "1.5-local"
+    },
+    {
+      "changed_files": [
+        {
+          "git_blob": "5e6203f4e142c2d171162c463872a9b06efe1c7d",
+          "path": "SKILL.md",
+          "prior_sha256": "a903889254eb636728de9a338a0d1c8f41a915c8e9bec94e4cd87d9514509acf",
+          "sha256": "1d24690ac467139a281f33a417c2bbc3909904388f5f0eb3b3fbf2b7f1ec2a4e"
+        },
+        {
+          "git_blob": "0087495d53045181e3ce9091bdf0c120dbe07321",
+          "path": "references/interactive-motif-handoff.md",
+          "prior_sha256": null,
+          "sha256": "f28b5aaeccbad74878ef34b45a17505ac3a35e893fd2550837ffaeb2f42e04c0"
+        }
+      ],
+      "functional_delta": "Retain timed original cue handoff and restore exact interactive motif reference with conditional entrypoint routing. Existing score/export implementation unchanged; no listening or model trial.",
+      "local_package_sha256": "7829dca5fee81067b8f1fcffa5451f0e89341b1771411f018697a11b92d8aa60",
+      "local_source_A_map_sha256": "e1ab92157dfe37b7d8ae158bd1685682ed9c33acc587a64978e6e15d618509e8",
+      "local_source_B_map_sha256": "a826bc06c1ca025e398f4c0d03d397df82fe3fadb9818928ee9b3462d619d622",
+      "local_tests": {
+        "executed": 13,
+        "log_sha256": "ccc9d18fa4a806f4d4042f3ae7e5d5042c68aadb6b03bd090f39a09e892aa8d3",
+        "passed": 13,
+        "skipped": 0
+      },
+      "name": "musical-structure-and-composition",
+      "native_installation": "NOT_VERIFIED",
+      "old_file_map_sha256": "dabde62477bdba8108894828697a754c711f343cc06bce74c7c76b3783f53eb7",
+      "prior_source": "provenance/reconciliation/musical-structure-and-composition.json",
+      "selected_file_map_sha256": "02665aefc6188ff3f383d5259d91f84814285289cc87100f12dfab81cf808ef5",
+      "selected_files": {
+        "SKILL.md": "1d24690ac467139a281f33a417c2bbc3909904388f5f0eb3b3fbf2b7f1ec2a4e",
+        "agents/openai.yaml": "e34534b05887fb81728027b4eae025468cde0cb31cf2dcd63d4c3fbd7f63d967",
+        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "examples/lantern.json": "1e18becb97d58905789316eb703a55748ac4cf33a12cf5c486264344d113bbba",
+        "examples/shadow.json": "d74c72707fadbc3c7b99ff150b80d540ec4e926ff3204a99efe4d97b9ea2fd1a",
+        "examples/theme.json": "f69c90e0dcf4e506c8e091f88483ba4a45a9d3d929c1e048aa83ab9362b055ef",
+        "references/composition-case.md": "19cd0028df392a8bb759e09789b9b97858f87c2448a30f24a5d47cf4f39394cb",
+        "references/interactive-motif-handoff.md": "f28b5aaeccbad74878ef34b45a17505ac3a35e893fd2550837ffaeb2f42e04c0",
+        "references/score-contract.md": "43504c59ab74eb8826778fadd858142e9ea3ef95ea64c0f31ef721a1a344c542",
+        "references/timed-cue-handoff.md": "de464c8f51d238cd2d56e531cdecc3169efc83b56573712ef27933971b94e417",
+        "scripts/score.py": "1ae2f90e63c54e0e26d258d408ce81ab4443d47238d91d8d0c0593b2f962777f",
+        "tests/test_export_clock.py": "a41f1d07bf2d56bffa5fa81b07710afde6d2f6fefab5baa3c6ed8dee0acddab5",
+        "tests/test_score.py": "b3dfcda7e3dbebd8a7fbc98620355fb5c0da3630edc2955d43820251579772dc"
+      },
+      "version": "1.2-local"
+    },
+    {
+      "changed_files": [
+        {
+          "git_blob": "58b6030cdd1be57e9ca7642e8c9d267c538644bc",
+          "path": "tests/test_fiducial_instrument.py",
+          "prior_sha256": null,
+          "sha256": "2396ea7cc9e7e4e14e5a79dc91d80a8a207afd4f36a6eeb18239eb0d1268259d"
+        }
+      ],
+      "functional_delta": "Restore eight exact fiducial regression cases (affine invariance, extrema, calibration mismatch and invalid input) alongside bounded-reference tests. No runtime change or field certification.",
+      "local_package_sha256": "597853a4ea5dc607ffd971be32361a950b62f8110f2d55e4a3c6cd1015ac7a3c",
+      "local_source_A_map_sha256": "3a87d215270ffe04db1b43f020dc060a617489a7adc024214d780ee98b90a4f2",
+      "local_source_B_map_sha256": "609f7681b1fbd767504d026cb03ed655efa5e8044c25f8a4343587940b2e0c60",
+      "local_tests": {
+        "executed": 36,
+        "log_sha256": "6f36e60cd8dba7cb61a66a43c75d6b3b612aa6ab0a3c0121b0fdb0b6b07271e3",
+        "passed": 36,
+        "skipped": 0
+      },
+      "name": "research-to-application-compiler",
+      "native_installation": "NOT_VERIFIED",
+      "old_file_map_sha256": "5801fd69e4d9386f08d4a9bf25a5fdf5e45bfd7292bf4aabc551cefed4d39a5b",
+      "prior_source": "provenance/reconciliation/research-to-application-compiler.json",
+      "selected_file_map_sha256": "8c332cd4eba0af0043fa6c21d79cd6d37b9438ea86df253f25720847b08c06e1",
+      "selected_files": {
+        "SKILL.md": "73ea432824eba3b6c618de84042a34bc530bf7d21cd1f6a1b198a610b926c7dc",
+        "agents/openai.yaml": "fa1a5805ec6b8b1e3c9cb3e692d43b594d33077cf9c24126f725ef0b9e0ca97a",
+        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "examples/fiducial-narrow-band.json": "0435d8cc3404cc90502296589c5c44f645f50617ad5773786861763852b64ae4",
+        "examples/fiducial-stale-reference.json": "c37fe9a5bd52bfe41263c2b3af36b99ef58f4907bcb419ea3f71e9254692778a",
+        "examples/fiducial-wide-band.json": "090e55ac1799266dcb89dfd4e421757e5696a18e7970d60a9a7d546766942964",
+        "examples/inconclusive-practice.json": "0c82b998612f82f29ef5c1ff0382ec4017c2b2a6312e9bc0e2a0fdf514c82033",
+        "examples/model-not-field.json": "fb5c08774cc05d79bfbeb3df77f4f6a8cfa8d2a96d07871d2de5b27d3cf7d05b",
+        "examples/review-candidate.json": "659d7cdad6cfb512adff622687dcf4bd6e37ef15c331bed138488d5b87f3eeac",
+        "references/application-construction-cases.md": "c587331fa09c7ab0f6a05f51f68f0605060202b7d5c089abe8220b6ae534aed4",
+        "references/construction-patterns.md": "f2c15bd1bd8e988a928815bd24bdd37267824df8273a7bcb18474d5cb2439ce2",
+        "references/fiducial-instrument-contract.md": "a22c3b0db4d6fe52462367458e959b7052fb7034a93726a655304ca6f825f238",
+        "references/practice-adoption-contract.md": "4286b282d6dff506bc546c052e7ae5788edaf8704a0f1180bd97fdb98930c0b8",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "references/source-derived-behavior-contract.md": "9642de5f257e36c7573f4d3392ba36180734e6bba6cc27b284e08ec0f1dd1917",
+        "references/worked-examples.md": "77e57e4623a59806cf53deffa605477a8015a862fe10a1357120459f7d94c522",
+        "scripts/fiducial_instrument.py": "b3d4c8951ac2f3f44de90cfe514939d240259f0232c1238f27bf3cd99d984e31",
+        "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
+        "scripts/practice_trial.py": "01b6fd7eacab8606e2ca6ab18ebdffd99f3089764a8c69b4e1eb3b98e6996bcc",
+        "scripts/wave019_io.py": "96fabfe86278682612104acc3cf728cf1e3ad8917fab0def44a732324433873a",
+        "tests/test_bounded_reference.py": "9655dfc2e9122fe43d35cb8a5d5945d741f63c88c6d3472bdada932157ea7dd8",
+        "tests/test_fiducial_instrument.py": "2396ea7cc9e7e4e14e5a79dc91d80a8a207afd4f36a6eeb18239eb0d1268259d",
+        "tests/test_practice_trial.py": "ac3c760ca1ea83c6db01d9a39c77956273850e6f27f7019c4724475ab28af11a",
+        "tests/test_recovered_fiducial.py": "0bbe933c6c715ff5235a71b4f84e664fb1de65884d2eb5c1b74169ce628884e0"
+      },
+      "version": "1.5"
+    }
+  ],
+  "schema": "THREE_SURFACE_B04_RECONCILIATION_V1",
+  "scope": "Four already admitted general-purpose owners only. No original backup bytes, private conversation, account metadata, frozen study, excluded owner, or unrelated PR imported. Preserve original RM1 historical records. Tests-only updates retain runtime version. Prior receipts remain historical.",
+  "source_identities": {
+    "local_backup_A_sha256": "04d6048c6c30978308ffd3d406f3e1a9fee20391918b5f9e0e8089b493f0a396",
+    "local_backup_B_sha256": "a6119566b67fb37cc1e60d1fab070d75195686695af202eed03617790a533dcf",
+    "private_review_state_sha256": "2f910cc801b95359d8d3f74f05bd583d34de3c013cd14b542d6759d04a8db29f"
+  }
+}
