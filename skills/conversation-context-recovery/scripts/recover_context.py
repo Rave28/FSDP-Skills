@@ -207,7 +207,9 @@ def copy_artifact(c,sid,dest):
             with z.open(matches[0]) as f:b=f.read(s['size']+1)
     if len(b)!=s['size'] or digest(b)!=s['sha256']:raise ValueError('Source changed since index')
     # Caller provides exact destination; never use member name as output path.
-    with dest.open('xb') as f:f.write(b)
+    # Stage verified bytes, then publish without overwriting a final path.
+    from safe_publish import publish_new_bytes
+    publish_new_bytes(dest,b)
     if digest(dest.read_bytes())!=s['sha256']:raise ValueError('Copy verification failed')
     return {'status':'EXACT_BYTES_COPIED','path':str(dest),'sha256':s['sha256'],'size':len(b),'source_id':sid}
 
