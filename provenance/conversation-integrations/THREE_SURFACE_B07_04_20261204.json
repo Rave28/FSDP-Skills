@@ -1,0 +1,97 @@
+{
+  "base_main": "894168b943629dfb9fba79ece0df14ea6a88f74f",
+  "base_tree": "870ca728d678ba76a4424bc4f5c96b3072755df0",
+  "id": "B07_04_ROUTING_BOUNDARY_PRESERVATION",
+  "limits": "General-purpose entrypoint routing preservation only. No raw private archives, no protected study, no native mutation, no measured model uplift. Partial local projection; actual full CI gate remains.",
+  "owners": [
+    {
+      "candidate_entry_sha256": "6bb58b356fec2691d2d832184dd1c77b554b86f33bc469b470d281c6586a353c",
+      "candidate_files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "6bb58b356fec2691d2d832184dd1c77b554b86f33bc469b470d281c6586a353c",
+        "agents/code-reviewer.md": "74667b052cb6a75079791cee8f6e465a248e28fd82178505aaaec8db95c40ccf",
+        "agents/openai.yaml": "0aa77285d4821de89f4cb0d3173021e6d0f91f8911ad34cc7d13d3a965904132",
+        "agents/security-auditor.md": "66a3f68f1c691b600ddb44e88afb138e239d0572df37be84e1f9a427c887dd0a",
+        "agents/test-engineer.md": "c4acde91d6307d88515387344a129a2d0679134e587596c3517d73faffcd5aa6",
+        "agents/web-performance-auditor.md": "0928b1cf8103262a364bce0c1fc689a918852e2275441f1b2e687adfa1e607e9",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/consequential-doubt-w4d.md": "cee40774d80f936b63a855374307b49c09c3941578784ef480acfcd1a67ba7a9",
+        "references/orchestration-patterns.md": "61e543d86f19f86b83074f8c1c769455c7085a2c72dd47b1da21a8c63785be4a",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
+      },
+      "candidate_tree": "ce29f6dc87e2b53e1824a6ce7149772901bcc3e3",
+      "delta": "Restore explicit security-sensitive/irreversible operations and consequential contract mismatch triggers, available/authorized distinct fresh-context review, and unrelated scientific invention nontrigger. Preserve the cumulative current review workflow, all resources and authorization rules.",
+      "id": "S059",
+      "local_evidence": {
+        "body_and_all_other_files": "UNCHANGED",
+        "description_characters": 680,
+        "methods": 0,
+        "status": "REFERENCE_ONLY_STATIC"
+      },
+      "native_installation": "NOT_VERIFIED",
+      "owner": "doubt-driven-development",
+      "prior_alternate_entry_sha256": "b36ea04519c8f8dfc9e94ba0089e949e7477d61016d22f190d0665ac06a82da8",
+      "prior_repo_entry_sha256": "97eeac078259489b57bae3f8ce1ca2f4987feb48854ef92fd36223552bb65b27",
+      "prior_tree": "e27986565b2ed1de23030342a19c4a376426da88",
+      "rollback": "Revert reviewed commit.",
+      "version": "1.2.1-local"
+    },
+    {
+      "candidate_entry_sha256": "313efa070c9ff04bd0fbd1caf691ba66d6454b5fbff25861106d276c13cdbd36",
+      "candidate_files": {
+        "SKILL.md": "313efa070c9ff04bd0fbd1caf691ba66d6454b5fbff25861106d276c13cdbd36",
+        "agents/openai.yaml": "38956fb2d1f4ab877e04dcd90f73c73e0df461e5c6f90c4bd19587c88218492a",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/mechanism-construction.md": "afaca8abb5d459d28440e4b3ebd44078cd8f3a234ec2fbfd264a0634bc95f768",
+        "references/mechanism-patterns.md": "2ee1ea972e6a30214ae5da31412db46e607081fde1e6cdca6571a686a93cbf56",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "references/worked-constructions.md": "1f4406f7764330de5fe93379728cd988e7eea1c0f63744b1410d137939542714"
+      },
+      "candidate_tree": "58c32a7d3082ff1015909f25ddf9a2aa3454c712",
+      "delta": "Restore explicit competitor-research and standalone scientific application-architecture nontriggers from older B source. The current composition body already separates these owners; restore preselection boundary without losing strategic and settlement operations.",
+      "id": "S104",
+      "local_evidence": {
+        "body_and_all_other_files": "UNCHANGED",
+        "description_characters": 801,
+        "methods": 0,
+        "status": "REFERENCE_ONLY_STATIC"
+      },
+      "native_installation": "NOT_VERIFIED",
+      "owner": "market-mechanism-discovery",
+      "prior_alternate_entry_sha256": "bc57b7b667cf45cd34fb45e15768eda03e1c3da49df2a26c3a231a4164712f05",
+      "prior_repo_entry_sha256": "4b288ee0246bb1ed849326a79841dc44e51fb9731a25efa61267d50b4140633a",
+      "prior_tree": "87e4e5a0f002ad8c512db411b5473c750c66b3e8",
+      "rollback": "Revert reviewed commit.",
+      "version": "1.1.1-local"
+    },
+    {
+      "candidate_entry_sha256": "07aa50172703d05feaf426889067b25c673724f2f74bd36311a9bc22332ea8cd",
+      "candidate_files": {
+        "SKILL.md": "07aa50172703d05feaf426889067b25c673724f2f74bd36311a9bc22332ea8cd",
+        "agents/openai.yaml": "485394a0f0a02640c23436d6e4ae03de12faf9f831e1abbe9aa012c21c68545c",
+        "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "references/coupled-failure-redesign-w4d.md": "56188400886d15c94583a4878942740d3f7e3c24ce23c0fa8cbdeb361a008dd7",
+        "references/report-json-schema.md": "8d20cdcf27ecf173b9120799a0a96d2c456c02b1a1bbf8ad310ae934a1193a59",
+        "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
+        "scripts/render_premortem_report.py": "193668e899732d35f83ad0cc85b1ade3f15ad6fcea64bf5065c77617b46c3a4d"
+      },
+      "candidate_tree": "929ab1b62d45541cc349c440cb89106f44222d14",
+      "delta": "Restore explicit standalone mathematical reverse-scenario nontrigger, while retaining current failure-first analysis, coupled failure and report-rendering support. No renderer change.",
+      "id": "S130",
+      "local_evidence": {
+        "body_and_all_other_files": "UNCHANGED",
+        "description_characters": 610,
+        "methods": 8,
+        "scope": "Local supplementary renderer checks: explicit horizon and unknown ratings, legacy missing ratings disclosure, legacy horizon, invalid labels and premises rejected, HTML escaping, original allowed labels.",
+        "status": "BASELINE_AND_CANDIDATE_PASS"
+      },
+      "native_installation": "NOT_VERIFIED",
+      "owner": "premortem",
+      "prior_alternate_entry_sha256": "d00ab822fc2d3af6762af4cad952edb6b0a8a4caa3f5952e7d3074cffa5be196",
+      "prior_repo_entry_sha256": "5e87cca7dfddd410ff6fefccdd45c1c89f416414738baa37b098554ca47dd80f",
+      "prior_tree": "26eefe2e2afa07bb753dc1de1e3177b74073e259",
+      "rollback": "Revert reviewed commit.",
+      "version": "1.2.1-local"
+    }
+  ]
+}

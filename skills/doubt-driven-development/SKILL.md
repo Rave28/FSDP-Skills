@@ -1,9 +1,9 @@
 ---
 name: doubt-driven-development
-description: Challenge consequential assumptions, hidden incompatibilities and failure modes during development before relying on a decision, design, or correctness claim. Use for uncertain architecture, concurrency, invariants, unfamiliar code, high-stakes changes, or explicit adversarial checking. Select a decisive local test, counterexample, or genuine fresh-context review according to the remaining uncertainty. Do not trigger a separate review stage for routine work or a direct result already adequately established; preserve required domain verification.
+description: Challenge consequential assumptions, hidden incompatibilities and failure modes during development before relying on a decision, design, or correctness claim. Use for uncertain architecture, concurrency, invariants, unfamiliar code, high-stakes, security-sensitive or irreversible changes, consequential contract mismatches, or explicit adversarial checking. Select a decisive local test, counterexample, or genuine fresh-context review when it adds a distinct check and is available and authorized. Do not trigger a separate review stage for routine work or a direct result already adequately established, or unrelated scientific invention; preserve required domain verification.
 ---
 
-# Doubt-Driven Development — v1.2 RM1 cumulative candidate
+# Doubt-Driven Development — v1.2.1-local RM1 cumulative candidate (routing boundary preservation)
 
 ## ChatGPT Compatibility Notes
 
