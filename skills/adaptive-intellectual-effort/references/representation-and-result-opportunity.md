@@ -1,0 +1,23 @@
+# Choose a new representation or exploit a surprising result
+
+Use only when the next intellectual operation matters. A correct intermediate result can open a valuable new question even without a failure of the current route; a stalled attempt can instead require a new representation, not more reasoning in the same one. Neither event automatically overrides the user's governing objective.
+
+## Distinguish the change that would create capability
+
+- **Information gap:** a candidate observation, source or lawful measurement could remove an uncertainty affecting the target. More views of the same insufficient data cannot create the missing evidence. A different target may nonetheless be identified.
+- **Representation/resource mismatch:** the available representation hides a target-relevant relation or requires excessive operations under a declared resource constraint. Seek an invariant, change of coordinates, explicit primitive, decomposition, diagram or semantic code that makes the required operation realizable. Check target preservation and what is lost; involve the representation/semantic owner only for its distinct construction.
+- **Ambiguous successful behavior:** rival rules produce the same answer on the available case. Use a fresh contrast on which they differ, preserving legitimate tools and the actual task. A tool-supported solution may be exactly what is required. Do not infer an intelligence level, hidden thought, understanding, or general method benefit from a single observed answer. Use the existing educational or oracle-design owner for an actual diagnostic.
+- **Complementary perspective:** seek a different unresolved distinction or proof function rather than another voice. Preserve shared evidence and premises; more votes on the same evidence do not supply independent support. Use source mining or the relevant domain owner for the actual join.
+- **Result opportunity:** an intermediate theorem, no-go, invariant, constructive witness or method port can answer a different consequential question. Use Source Mining and Transfer for consumer discovery and a specialist for the actual proof/experiment; Recursive Scientific Inquiry owns the branch and parent return, Research Frontier Selector owns a real comparative choice of scientific questions. No compulsory ensemble.
+
+## Outcome-conditioned operation choice
+
+Name the original target and strongest direct move. Compare with one materially distinct alternative: what changes, what evidence or relation it needs, what distinct result it could produce, and what would make it fail. Include enabling moves with future scientific value even if no immediate payoff. If a resource advantage matters, charge preprocessing, cache/storage, conversion, coordination and verification symmetrically. Do not invent utility weights or probability estimates. Carry out the selected operation when eligible, then use its actual outcome to continue, repair, skip, return to the parent or retain a dormant option. The number of candidates, hours, tokens or Skills is not a success measure.
+
+## Adverse examples
+
+1. Two bits a,b are available to an encoder and the target is XOR. A single raw-bit read cannot answer it for all four worlds; a precomputed parity bit can. This does not create source information. If both raw bits and direct computation are permitted, direct XOR solves the problem; if the same preprocessing/cache is available, a direct implementation may also store parity. A claim of savings must use the actual channel, query distribution and preparation cost. If a later query asks for a or b, parity alone is insufficient. Reassess the query; do not assert a universal better representation.
+2. Correct answers under equal durations do not distinguish a duration-weighted mean from an unweighted mean. Vary durations (with unequal values) and compare actual predictions. Do not turn a designed contrast into an observed learner diagnosis or strip legitimate accommodations.
+3. A proof of nonidentifiability may leave a common admissible action. Changing the target from mechanism recovery to robust action can unlock a valid result, but does not solve the original target. If the original mechanism is actually needed, do not detour into the easier action problem as a substitute.
+
+A successful construction or negative witness is object-level evidence. An advantage of this operation over direct use requires matched behavior evidence. For portable feedback use Feedback to Method Memory; do not edit the Skill or alter settings from inside an ordinary inquiry. Explicitly authorized candidate revisions remain separately validated and reversible.

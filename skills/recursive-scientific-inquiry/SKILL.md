@@ -3,7 +3,7 @@ name: recursive-scientific-inquiry
 description: Guide sustained, multi-turn scientific or mathematical inquiry by preserving verified findings, rejected branches, changed assumptions, and the next consequential research question. Use for explicit recursive scientific exploration, research question trees, repeated hypothesis development, theory continuation, adversarial discovery across iterations, and source-aware research handoffs. Keep open scientific invention active even after a narrower direct answer succeeds when the user requests broader discovery. Do not trigger for ordinary factual science, isolated calculations, one-off paper reviews, general business ideation, or protected frozen-study administration.
 ---
 
-# Recursive Scientific Inquiry (v1.6 reconciled candidate, 1 December 2026)
+# Recursive Scientific Inquiry (v1.7-local result-driven evolution candidate, 5 December 2026)
 
 ## Specific responsibility and routing
 
@@ -103,3 +103,7 @@ For a substantial live inquiry, normally provide **current question -> best resu
 Use `ADVANCE`, `TEST_FIRST`, `REFRAME`, `HOLD`, or `STOP` when a progression decision adds clarity. Stop the affected task or branch when it is solved, decisively refuted, genuinely blocked by evidence/authority, or another cycle repeats earlier analysis. Continue any independent, authorized branch that advances the governing objective; do not invent work when none remains. **Do not terminate a user's open-invention objective just because its initial subproblem was solved.** No autonomous background work.
 
 Commands: `CONTINUE`, `INVENT`, `DEEPEN`, `FORMALIZE`, `ATTACK`, `TRANSFORM`, `DISTINGUISH`, `QUESTION`, `AUDIT`, `SYNTHESIZE`, `STATE CAPSULE`.
+
+## Optional result-driven frontier and method evolution
+
+When a checked intermediate result or a genuine negative witness changes the questions that are now answerable, retain its exact source, statement, assumptions, original use and adverse boundary. Separate the original target from a new consumer question; choose by distinct scientific payoff and compare with continuing the parent, not by counting branches. Develop the eligible consequence now when useful, preserve dormant alternatives and return obligations, and never count a changed target as closure of the original. Read [result-driven frontier evolution](references/result-driven-frontier-evolution.md) for the conditional continuation and feedback operation. If a result provides a distinct transferable operation, use Feedback to Method Memory to preserve its conditional support and negative case; use the existing owner where adequate. Propose a narrow reversible enhancement only when evidence and a real gap warrant it; actual authorized candidate edits use Skill Creator. No automatic installation, live mutation, protected-study reopening or claim of model benefit. A valid result can justify optional reuse; actual method superiority requires matched evidence on fresh tasks.

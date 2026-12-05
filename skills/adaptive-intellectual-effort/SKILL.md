@@ -1,9 +1,9 @@
 ---
 name: adaptive-intellectual-effort
-description: Select and adapt the next intellectual operation when a consequential task has competing reasoning bottlenecks, repeated unproductive attempts, or uncertain returns from more search, derivation, verification, invention or execution. Use when the user asks to allocate reasoning effort, improve a stalled reasoning trajectory, or compare complementary intellectual operations. Construct an outcome-conditioned next move and carry it out when authorized. Do not trigger for routine direct answers, a clear specialist task, ordinary project scheduling, or as a compulsory supervisor; no claim of control over hidden reasoning tokens or model improvement.
+description: Select and adapt the next intellectual operation when a consequential task has competing reasoning bottlenecks, repeated unproductive attempts, or uncertain returns from more search, derivation, verification, invention or execution. Use when the user asks to allocate reasoning effort, improve a stalled reasoning trajectory, or compare complementary intellectual operations. Construct an outcome-conditioned next move and carry it out when authorized. Also use when a surprising intermediate result makes the choice between distinct intellectual operations consequential. Do not trigger for routine direct answers, a clear specialist task, ordinary project scheduling, or as a compulsory supervisor; no claim of control over hidden reasoning tokens or model improvement.
 ---
 
-# Adaptive Intellectual Effort — ACE v1.1, 28 November 2026
+# Adaptive Intellectual Effort — ACE v1.2-local representation and opportunity candidate (2026-12-05)
 
 ## Own a specific decision
 
@@ -26,3 +26,7 @@ When the user or actual problem supplies a small explicit set of compatible scen
 ## Deliver and learn
 
 Return the useful object-level result first. Where the operation choice materially mattered, briefly state `residual obligation -> changed operation -> observed consequence -> next move`, with evidence and applicability. Reuse Context Engineering and the existing plan owner for continuity; do not create another truth ledger. For supported recurring corrections, let Feedback to Method Memory record a conditional cue and countercase; separate a rule explicitly supplied by the owner from empirical generalization. Never equate a checked toy model, a successful test, a polished answer or a package with evidence of improved GPT behavior. Use [research evidence](references/research-evidence.md) for source basis and [behavioral evaluation](references/behavioral-evaluation.md) only when evaluating the method. No compulsory cross-model review, new agent, paid call, background execution, self-modification or live setting change.
+
+## Optional representation and result-opportunity contrast
+
+When a stalled representation or a productive intermediate result makes the next operation consequential, distinguish missing information, an unsuitable representation/resource model, ambiguous success, complementary proof functions, and a newly enabled consumer question. Compare the strongest direct move with one material transformation or transfer; check actual information access, preparation/cache cost, preserved distinctions and an adverse case. The best operation for discovering a mechanism need not be the best operation for acting under uncertainty. Do not infer intelligence or hidden strategies from performance, count repeated evidence as independence, or use a changed target as a substitute for the parent goal. Read [representation and result opportunity](references/representation-and-result-opportunity.md) for boundary contrasts and adaptive selection. Execute the useful authorized operation; keep this layer optional, with the existing research/domain owners doing the substantive work.
