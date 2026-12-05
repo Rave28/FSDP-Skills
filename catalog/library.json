@@ -681,7 +681,7 @@
     },
     {
       "files": {
-        "SKILL.md": "d0c345ca7d5185bc741134411eb1f2067f533313ad14d34dbe8fa6326e945f61",
+        "SKILL.md": "05c83c6beca4464fae503ea3d709c3ee176f1a421af1fc80adf73163c02ea043",
         "agents/openai.yaml": "584fedf33782cfac50a6fc3f383462d4c054fcc48bdd1b9217d885be23372b0c",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "examples/common-reading-envelope.json": "7caaf0d8a253904cc39f38db59fb0854f2bba22e71d2151c593a127eb7f4f839",
@@ -691,6 +691,8 @@
         "examples/interaction-tied-cancellation.json": "1129a778105072fdc57803401b453ea1af69c7f53053fd7f48fc31feb7337565",
         "examples/mixed-thinning.json": "22ea50a77ff87b5758a5869aee26ba953beb1106c005ce6a64cda069d6693ec3",
         "examples/policy-moments.json": "1a0b3807900d9d8021752cf65df8f93523361c90177e52ad78cce2062fd110f0",
+        "examples/positive-moment-open.json": "163766ce226a65bf8e4dafaec5e93c65db5cd1bb4429acb4e28234152ac84803",
+        "examples/raw-moment-open.json": "57c150c26a257c4ce9d3f2ea12bb68a19c5c402fad23c3e1e15e3bd03af9ae64",
         "examples/shared-lemma.json": "2f97cb6d9b0846ba35fd073e333b1325cc2260f55952ef30cd04183570365354",
         "examples/weighted-signed.json": "e0c0066d63d4145ccc89fc3584e80e5044a93631928925d914646f49a1856241",
         "examples/weighted-zero.json": "915983ac823c3c51dc5d289cbb8eae26fe8808b96ce4bc37584016a33f8e973d",
@@ -703,6 +705,7 @@
         "references/mixed-factorial-stopping.md": "863e44a1d9cffd8d648cf8f67e963fc31885deb5a90873954bcf132ebea154c4",
         "references/output-pattern.md": "d0ef7b37c27d700d8447f6f6f281fdc0ced3531ae9678a6fe044ddc51f669128",
         "references/policy-moment-generator.md": "be2b38dffd6af5836c4cfa9156e1bfc852171bd2e2e258a7f93843ca5855deea",
+        "references/positive-moment-envelope.md": "fee97e365b8fc6c313a64fd8bbd7f23a929fd17e5a886a8e9a3f3a711b518905",
         "references/proof-guided-theory.md": "11069a51b9eb61208d584a36af9c45ddb4ddf9cfc6894fb533445d7867e273a8",
         "references/routing-cases.md": "c604763fe4b0fdb3359fa15f762b5760e56ada42cf5160d15a39bd97ac445403",
         "references/theory-sources.md": "97ef1b4ebef02bd2b8332c541bb73924e1ca1bc948515523113f46f8aed36700",
@@ -713,6 +716,8 @@
         "scripts/interaction_order.py": "858ac347ab835b964a19b608aa6e19ecd747148ffbd03afcb62f59890b9e43d8",
         "scripts/mixed_thinning.py": "34b8cf6c5fa005d3046282745312f021310416c539ebae7ec42866dd8bb9360f",
         "scripts/policy_moments.py": "4f8b54b091f4e66e15ea9ae51160c9381bdc5192a13a6089de47415907ae8fba",
+        "scripts/positive_moment_envelope.py": "2a6872c04ab4896dfc313fc47ab8f6df081ef807e0b1162fef79e3139db7215c",
+        "scripts/raw_moment_envelope.py": "48bfe8f09ba8e85d01d82ac89fbbd420c5835011e32d853cd51f28eddedb2a82",
         "scripts/theory_explore.py": "806413facf2f9f121437801279beeba5f472d30799839a8d309d13a3f4d866fe",
         "scripts/weighted_path.py": "58c87aa8a87676589ba1cfee80ec6fecaa1da342c3bd5b91b28f6af121b6c68a",
         "tests/test_common_reading_components.py": "2dfc6e6fe9401aa042c9489d2b094cf9a0f6baeca11a9623e1264dcd94e5ad69",
@@ -720,15 +725,17 @@
         "tests/test_interaction.py": "47cb1b3cb7ba214983e3c4b1e6c0679c73017e7c8ce0c63f94acba092278eaa9",
         "tests/test_mixed_thinning.py": "447004fc6ef6521e04dece33070d75cfbee031f3301d3f4e3f587ba3dafe1329",
         "tests/test_policy_moments.py": "691ec348a67e62219176d28e9f4392914fc0f5fce303af6cb8a42ffd1f9cd0ca",
+        "tests/test_positive_moment_envelope.py": "f75c414512ad66fd9692db9ee2d081fa1cac523d7ed9675d816f167994acd932",
+        "tests/test_raw_moment_envelope.py": "6ef43f97f3c03bd852fc7777e3d70da2e760e02ac7fe700536e3b3cd79d66f84",
         "tests/test_weighted_path.py": "f332b76ead5cdfa65b491a998bbbe0fbdd84ff4107224c9fb445d9be101d48ff"
       },
-      "last_change_note": "General exact common-reading derivative generator and robust-design candidate theorem; extend calculator to finite closed unions with algebraic endpoints and component value images; preserve legacy API/CLI. 62/62 tests (45 preserved, 9 source, 8 new).",
+      "last_change_note": "Reconcile two independently evolved v1.8 branches: preserve repository common-reading algebraic/disconnected support capability and admit ACK positive-moment generator with four exact source resources. Add raw-record reconstruction and original-model attaining/approximating witnesses (three resources). 76 owner tests and packaged replay; unchanged trigger, 39 prior files exact. Native installation unverified.",
       "name": "certified-generative-observer",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "f80d9f2b31bd721130fbbaffa8e0ffae7fd5926138683ec3e9dc5f30e2c1ea30",
-      "source": "provenance/conversation-integrations/ACK_COGNITIVE_SKILLS_EVOLUTION_20261205.json",
+      "previous_file_map_sha256": "6f089b04450cdbe196a50cc48ae4d10f9b238ebefb981c4337d4f7edf0371d2b",
+      "source": "provenance/conversation-integrations/ACK_CYCLE01_POSITIVE_MOMENT_RECONCILIATION_20261205.json",
       "status": "ADMITTED",
-      "version": "1.8-local"
+      "version": "1.9-local"
     },
     {
       "files": {
