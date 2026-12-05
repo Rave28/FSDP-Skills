@@ -104,7 +104,7 @@
     },
     {
       "files": {
-        "SKILL.md": "33bd2dc4110a9358187f7b36e0cdb018a73a6a231ae2aa889385353dc0724ea6",
+        "SKILL.md": "43f02f5ab2688903e6cf71f2f92445adcaacd5b0dd21c80fa15f70dfbfa29cfa",
         "agents/openai.yaml": "6c91aafedf5670b8fb6ad4d433cc77ef96502aceb564eca766dd6e78b5025a24",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "examples/adaptive-repair.json": "02b03bf3bb31f9c55880353b1560033ea72191f09198140b33f7d8aaeeb914d7",
@@ -113,17 +113,19 @@
         "references/behavioral-evaluation.md": "fffd47e1037a94f2e6f5ca744b54ea0bd9489dce47a52e5fce9017741c62e8d1",
         "references/finite-effort-policy.md": "d4865f1cb0afb8908fab6fa14d3a347e1b4f99b910fc71f9bf5d9ed46db5f0f8",
         "references/operation-selection-and-feedback.md": "2a58172124e7ff45f2345d32ef75b06247fc96f7e1bf6e473ee49b347a35bc78",
+        "references/representation-and-result-opportunity.md": "5d29305beaa84db17884f7fe361d909aa987fda7cd15a1f8f48df93245098496",
         "references/research-evidence.md": "5772e5d39be4b43d204cd1c9e6fa05a2d9ef778b8062fa35c2316879dac29135",
         "references/specialist-composition.md": "58dafe02fa91e79efa5f510e4870f79970b2f48cba984646ef6a62ce7e13ca16",
         "scripts/effort_policy.py": "7d450873a36edfb94d429da0c3ba469e4ec9397fb30b90becbccb5a89e97c451",
         "scripts/test_effort_policy.py": "a757786ac6a7e0b129425444be654ca5fee4a0d64407c2bbae3aa68f693cec89"
       },
-      "last_change_note": "Keep exact current ACE v1.1, newer than v1.0 backup; adds target-preserving dependency elimination. Cumulative archive has no owner package; exact historical v1.1 original supplies full source.",
+      "last_change_note": "Optional selection among missing evidence, representation constraints, ambiguous success, complementary proof functions and newly enabled consumers. Preserve prior operations and adverse boundaries; exact effort-policy example, 34/34 tests.",
       "name": "adaptive-intellectual-effort",
       "native_installation": "NOT_VERIFIED",
-      "source": "provenance/reconciliation/adaptive-intellectual-effort.json",
+      "previous_file_map_sha256": "0f21fa6bd619df6453a249cf04c21aaafbf61f3fab30ddfd2255a7cb34868380",
+      "source": "provenance/conversation-integrations/ACK_COGNITIVE_SKILLS_EVOLUTION_20261205.json",
       "status": "ADMITTED",
-      "version": "1.1"
+      "version": "1.2-local"
     },
     {
       "files": {
@@ -679,9 +681,10 @@
     },
     {
       "files": {
-        "SKILL.md": "adf6733a73d165db5a0eca063db3a81b5ae6bca74c02f174ca3aaac6b181d072",
+        "SKILL.md": "d0c345ca7d5185bc741134411eb1f2067f533313ad14d34dbe8fa6326e945f61",
         "agents/openai.yaml": "584fedf33782cfac50a6fc3f383462d4c054fcc48bdd1b9217d885be23372b0c",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "examples/common-reading-envelope.json": "7caaf0d8a253904cc39f38db59fb0854f2bba22e71d2151c593a127eb7f4f839",
         "examples/failed-induction.json": "308a67ee13ace49c985015234a4ac4d3202711bb6334e02f9c02ed55b6a94ec5",
         "examples/interaction-chain.json": "5dff85de8d73ef3941d965114b78fdb876098c7157bb783c21e5bbcc2103799d",
         "examples/interaction-protected.json": "b2e6813252bc373ba216e6578af94f9e0c5a59c6542b954016a9fc97b0857158",
@@ -692,6 +695,7 @@
         "examples/weighted-signed.json": "e0c0066d63d4145ccc89fc3584e80e5044a93631928925d914646f49a1856241",
         "examples/weighted-zero.json": "915983ac823c3c51dc5d289cbb8eae26fe8808b96ce4bc37584016a33f8e973d",
         "references/certificate-contract.md": "6c32565ca5384d6c7b82b5517ba000bb54f8a9ff5307f99c8365aa0f73184bb3",
+        "references/common-reading-envelope.md": "1872ed8357255ce5baba3336268d8395c19777b7f94624aa80146eed82f1e419",
         "references/conditional-normalization-generators.md": "4f9c14c7380bc237c253c471adcc470fd7caa2ea207e557b54661e91d9058833",
         "references/graph-bridge.md": "1dda4c47e7bf8e3ab54e1bf8e6320367d7049ff88ef94b44cab6ded8925301e8",
         "references/induction-closure.md": "03fb84050ffd6b3c6b4ab78d98f8b7045ae85b2b7527b354f13a2e6af576952e",
@@ -705,22 +709,26 @@
         "references/theory-tool.md": "b9ba9f4582a12dd197a1b07cc3af6b2b2167eda4ed3f4afc3e23aeaf3fd189b8",
         "references/transfer-and-failure.md": "1b79d8ee1a51fff61ee23f3c286fb8cbfe79feeb3202599b226be9284b94d2e9",
         "references/weighted-path-generator.md": "b4a82022872f64e20126d7dcb0b0af7134f17410d350391fc4f3fee9930caeda",
+        "scripts/common_reading_envelope.py": "c182e734a3d1822f99663d6cf66e54dae82c173f17104669cced88bcd7094eb8",
         "scripts/interaction_order.py": "858ac347ab835b964a19b608aa6e19ecd747148ffbd03afcb62f59890b9e43d8",
         "scripts/mixed_thinning.py": "34b8cf6c5fa005d3046282745312f021310416c539ebae7ec42866dd8bb9360f",
         "scripts/policy_moments.py": "4f8b54b091f4e66e15ea9ae51160c9381bdc5192a13a6089de47415907ae8fba",
         "scripts/theory_explore.py": "806413facf2f9f121437801279beeba5f472d30799839a8d309d13a3f4d866fe",
         "scripts/weighted_path.py": "58c87aa8a87676589ba1cfee80ec6fecaa1da342c3bd5b91b28f6af121b6c68a",
+        "tests/test_common_reading_components.py": "2dfc6e6fe9401aa042c9489d2b094cf9a0f6baeca11a9623e1264dcd94e5ad69",
+        "tests/test_common_reading_envelope.py": "407360c727ae74275edb25c3fbaa69bc8884036b6ee6ae75ae5cc8bb2f88d8ba",
         "tests/test_interaction.py": "47cb1b3cb7ba214983e3c4b1e6c0679c73017e7c8ce0c63f94acba092278eaa9",
         "tests/test_mixed_thinning.py": "447004fc6ef6521e04dece33070d75cfbee031f3301d3f4e3f587ba3dafe1329",
         "tests/test_policy_moments.py": "691ec348a67e62219176d28e9f4392914fc0f5fce303af6cb8a42ffd1f9cd0ca",
         "tests/test_weighted_path.py": "f332b76ead5cdfa65b491a998bbbe0fbdd84ff4107224c9fb445d9be101d48ff"
       },
-      "last_change_note": "Restore cumulative v1.5 conditional-normalization reference; add optional weighted-path policy invariant theorem, helper, two examples and tests. Preserve every prior resource and operation; history-dependent signed/zero-weight scope.",
+      "last_change_note": "General exact common-reading derivative generator and robust-design candidate theorem; extend calculator to finite closed unions with algebraic endpoints and component value images; preserve legacy API/CLI. 62/62 tests (45 preserved, 9 source, 8 new).",
       "name": "certified-generative-observer",
       "native_installation": "NOT_VERIFIED",
-      "source": "provenance/reconciliation/certified-generative-observer.json",
+      "previous_file_map_sha256": "f80d9f2b31bd721130fbbaffa8e0ffae7fd5926138683ec3e9dc5f30e2c1ea30",
+      "source": "provenance/conversation-integrations/ACK_COGNITIVE_SKILLS_EVOLUTION_20261205.json",
       "status": "ADMITTED",
-      "version": "1.6"
+      "version": "1.8-local"
     },
     {
       "files": {
@@ -3742,7 +3750,7 @@
     },
     {
       "files": {
-        "SKILL.md": "81d1d291ba2d9488496bc3ab3039e5dd06272b0302932de861fbaaacacf83107",
+        "SKILL.md": "cbfbfd0f88eb31c85d5cf30ac9ea271573ebb1473035089d319c8054524d3968",
         "agents/openai.yaml": "b933802e1a617c3d8eb060465e6a109a00b2b78d931b87fbffe7b2961b0de648",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "references/adversarial-gates.md": "2c8004f32c8c74eed636f8bc0841819763cb6e5796d39354104a063be1cacfad",
@@ -3752,14 +3760,16 @@
         "references/invention-operators.md": "7b17d25cc2495ff408a36eb1ebf3dfbacbc6edcba7477556e1138a543051be39",
         "references/obstruction-to-adaptive-protocol.md": "d9d50d5edeb8e98fb168fe962e48b30264ab8a57b84b9f4692759071db225bf4",
         "references/research-trajectory-gdci.md": "f527d150c49e3dba9abe1f1dd4f4c3b5362aaa7f4d8171254d3f804fa503311a",
+        "references/result-driven-frontier-evolution.md": "9b2de718ac645fc33849430f39fa7766f9354088320855e133d5782ea5cb5a32",
         "references/usage-examples.md": "72c37ba39ecdc832ce537e8c5869c8bda7db3ea514833a0060b47013bd74f442"
       },
-      "last_change_note": "Reconcile eight indexed historical trees with all ten historical paths preserved; add optional obstruction-to-adaptive-protocol construction, proof of three-step minimality, sharp final-readout noise boundary and quantization no-go. 11 new cross-owner tests; 110 batch tests. No model-benefit claim.",
+      "last_change_note": "Optional result-driven frontier and method evolution; retain original parent target, dormant branches, negative results, prior guidance and resource closure. No measured agent behavior claim.",
       "name": "recursive-scientific-inquiry",
       "native_installation": "NOT_VERIFIED",
-      "source": "provenance/reconciliation/recursive-scientific-inquiry.json",
+      "previous_file_map_sha256": "bcf51cae386100df656db716588f8a016563053760c8b39d887ca54fec6931ac",
+      "source": "provenance/conversation-integrations/ACK_COGNITIVE_SKILLS_EVOLUTION_20261205.json",
       "status": "ADMITTED",
-      "version": "1.6"
+      "version": "1.7-local"
     },
     {
       "files": {
@@ -4395,7 +4405,7 @@
     },
     {
       "files": {
-        "SKILL.md": "447876bed118362fb231ae99ad8b16e0303b219313f646c92cf958abd0e1d4a3",
+        "SKILL.md": "163ac337569381b4dacbdac6f8603427c238d98e46786cfdd26e56085664d29a",
         "agents/openai.yaml": "d5d6c3881f0e93877e6d736b190308a2b7eaea18c122d9ba20a168bea7dcf842",
         "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
         "examples/aggregate-compatibility.json": "8c7fc88d211fa9759558bafe846516141e38c58e943eba3ff07bf4dcb42659eb",
@@ -4414,6 +4424,7 @@
         "references/functional-proof-roles.md": "879c38760e7782df8a5bb4ec15c8d9ac2b27a870baf9c07c89654483b602e5b0",
         "references/joint-proof-function-replacement.md": "b393da4fbf084246cf4f480c200deafa1d4821c644ee597c23f2ebd246591f11",
         "references/joint-route-projection.md": "0fab56bd41d58127231919f46d3a016ab5aadc8b568e0b456e038405e9a250bc",
+        "references/latent-consumer-discovery.md": "0e9a5a874507d8c10577bff2bf2c1f08550a0083c6401f8dae7beeac148a14f0",
         "references/proof-function-mining.md": "39d2e9891045b15095a30224cf5e2db5fde8b7173ba054642f86fb3bff5f76b1",
         "references/proof-trace-intake-contract.md": "85e655f74c5035d88c1ba9800b6cb80fc46bd4855d54113744acdedeb0405e1f",
         "references/source-lenses.md": "0dd909116c580141cc9f5069c06d0507290309f2319732e7d1c82317f44e196b",
@@ -4434,13 +4445,13 @@
         "tests/test_rewrite_modes.py": "55251fccdb541a0ddca984f86e83414a34e16ef50428d2a39c9b4ec3306ae15f",
         "tests/test_route_projection.py": "f6ff6978848a0f5f6707da23cde13c367d09cb80401a418768072eb265356402"
       },
-      "last_change_note": "Add optional full evidence-channel cost comparison and actual local payload contrast, preserving direct compressed and prepaid-index alternatives and negative results. See provenance/conversation-integrations/HXSK_SELECTIVE_INTEGRATION_02_20261204.json.",
+      "last_change_note": "Optional forward source mining of latent consumers with direction, quantifier, size and source-semantics bridge. Complement backward missing-function mining. Preserve HXSK acquisition-cost and prior functions; 123/123 tests.",
       "name": "source-mining-and-transfer",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "b32f0411ca92cd4eece62747a95edf09da9808fee85b95bb26e6fb97e69b29e1",
-      "source": "provenance/reconciliation/source-mining-and-transfer.json",
+      "previous_file_map_sha256": "6cca0033b675ceffbfa03f7d9e7be6b68a465f2b2ca9b5a1e3958f5a2c351469",
+      "source": "provenance/conversation-integrations/ACK_COGNITIVE_SKILLS_EVOLUTION_20261205.json",
       "status": "ADMITTED",
-      "version": "3.13-local"
+      "version": "3.14-local"
     },
     {
       "files": {

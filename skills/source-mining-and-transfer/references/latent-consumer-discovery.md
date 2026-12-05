@@ -1,0 +1,27 @@
+# Latent consumer discovery: a forward source-mining operation
+
+Use selectively when an authorized result, proof fragment, reusable construction, negative result or exact relation has a plausible scientific use beyond the consumer for which it was produced. Do not infer that the author overlooked it, that it is novel, or that every intermediate statement deserves exploration. Direct solution remains a legitimate comparator. This operation complements backward missing-function retrieval: start with the provider and discover useful consumers.
+
+## Work from an admitted result to a different question
+
+1. Recover the exact result or construction, its source unit and revision, admissible inputs, assumptions, quantifiers, output and original use. Record which parts were actually checked. Treat a source-reported theorem as conditional even if a new consequence has a correct proof.
+2. Express its functional port: what does this result bound, distinguish, preserve, eliminate, construct or make computable? Identify information or work that the consumer no longer needs. A failed proof route is not a theorem of impossibility; a genuine no-go can be a useful port.
+3. Seek a consequential *different* consumer: change the scientific target, operating question, admissible operations, domain, or level of abstraction. Examples: a constraint on a representation yields a lower bound for another model; a nonidentifiability proof supplies a compatible-state set for a robust decision; a local transformation reveals a global invariant. Ask which independent question is now answerable rather than collecting new wording for the original result.
+4. Bind the bridge: source objects, target objects, map, preserved property, direction, quantifiers, cost/size scaling, applicable states and excluded cases. For a lower bound, show that a hypothetical cheap target implementation yields a cheap admitted source object. For an existential construction, give a concrete admissible lift. Do not reverse these directions. Distinguish output equivalence, mechanism equivalence and physical implementation. If the bridge is missing, name the exact missing condition or find a counterexample instead of promoting an analogy.
+5. Test a consequential use and a failure case when feasible. If a familiar direct route gives the same result at no greater cost, retain the discovery as a useful reference or proof, not an improvement claim. Compare prior mechanisms for any novelty claim; an absence in the inspected passage is not worldwide novelty or evidence of the author's internal awareness.
+
+## Complementary perspectives, not repeated evidence
+
+When a new representation or specialist view may help, ask which *unresolved distinction, proof obligation or constructive operation* it adds. Two derivations from the same assumptions may provide different uses or error checks without independent factual support. Keep a shared source/evidence identity. A transformed copy, translation or repeated reading cannot by itself resolve a conflict with its original. Conversely, two fragments from one source can have genuinely complementary logical functions. Test joint compatibility and contribution at the actual consumer, not by vote count.
+
+## Conditional worked bridge: size lower bound
+
+Suppose an admitted theorem bounds the minimum representation size of F_N by c*N*(log N)^sigma with sigma>0. Suppose every size-g implementation of the target function produces an admitted representation with size at most C*(N+g), with uniform positive constants and unchanged input semantics. Then C*(N+g) >= c*N*(log N)^sigma and g is Omega(N*(log N)^sigma). The second model now has a consequence not confined to the original proof. The bridge fails if translation costs O(N+g^2), changes the target, uses uncounted resources, or only covers a restricted target implementation class. In that case derive the weaker consequence with its actual cost and quantifiers. This generic example is a proof pattern, not an independently verified breakthrough.
+
+## Conditional worked bridge: obstruction to useful action
+
+If an observation leaves a nonempty compatible set W rather than a unique world, do not claim that every target is unanswerable. A new query might be constant on W, a robust action might be admissible in every w, or a tight bound could still follow. Preserve the original nonidentifiability witness. For actual robust intervention, observation design or a reusable consequence generator route to the appropriate existing domain owner; do not install another mandatory workflow. A different target is a new research question, not completion of the old identification obligation.
+
+## Return and stop
+
+Return the original result/locator, original use, distinct consumer and bridge, supported consequence or exact obstruction, and the cheapest meaningful next check if needed. Use a small note rather than a ledger when one result suffices. Stop when no plausible distinct consumer remains, direct work is more valuable, or authority/evidence blocks the bridge. Preserve important dormant options for later reconsideration. Route sustained inquiry to Recursive Scientific Inquiry and choice of competing operations to Adaptive Intellectual Effort only when their separate decision matters. Use Certified Generative Observer for construction of a shared generator across distinct targets. Do not claim performance gain from exposed examples or mutate a Skill merely because its reference was useful.
