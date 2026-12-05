@@ -450,7 +450,7 @@
   "preserved_original_files": 93,
   "removed_files": 0,
   "scope": "No dedicated executable RSI agent test; static preservation and existing cross-owner CI. Full repository not checked out locally; full repository tests and closure via CI required.",
-  "ci_change": "One interpreter line for W03C generative observer suite, using existing w03b2-venv pinned SymPy 1.14.0 and mpmath 1.3.0; no skipped or weakened checks.",
+  "ci_change": "Change the W03C generative observer test invocation to the existing pinned w03b2-venv (SymPy 1.14.0, mpmath 1.3.0), expressed as a YAML literal block; retain complete test discovery and all other gates.",
   "native_installation": "USER_REPORTED_SUPPLIED_VERSIONS_INSTALLED_CURRENT_ACCOUNT; ACCOUNT_ID_AND_EXACT_NATIVE_EXPORT_UNVERIFIED; REVIEWED_CGO_1.8_NOT_REPORTED_INSTALLED",
   "model_benefit": "NOT_ESTABLISHED",
   "protected": {
@@ -462,5 +462,17 @@
     "excluded": "unchanged",
     "frozen": "not reopened"
   },
-  "rollback": "Revert scoped integration or restore exact four baseline owner trees, prior catalog rows, original workflow line and changelog; retain historical receipts."
+  "rollback": "Revert scoped integration or restore exact four baseline owner trees, prior catalog rows, original workflow line and changelog; retain historical receipts.",
+  "ci_repair": {
+    "failed_head": "1a5b22c73c84087fa8f7ce31a407a68e87ada6d6",
+    "failed_tree": "f6fe04f2284e2505944d261b6bb649cb57842d98",
+    "run_id": 47466033249,
+    "event": "push",
+    "attempt": 1,
+    "conclusion": "failure",
+    "jobs_observed": 0,
+    "local_reproduction": "PyYAML rejects run scalar beginning with a quoted executable and followed by arguments; fixed block scalar parses to the exact intended shell command.",
+    "local_reproduction_sha256": "fad2752d4d1f9074ef057aa384ff53db35ae0e16f89be3ea28389f571f3f4f32",
+    "scope": "Only workflow YAML and repair evidence; four reviewed skill trees and catalog remain identical."
+  }
 }
