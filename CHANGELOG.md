@@ -1,5 +1,9 @@
 # Changelog
 
+## AID V2.5 — presentation delivery and reusable prompt library (2026-12-10)
+
+Enhance `adaptive-interaction-design` to 2.5+EDAR.1. Preserve all 18 upstream owner files and the complete V2.4 delivery repair; add a six-entry public starter registry in Arabic, English and French, explicit menu invocation, preview-only selection, exact-entry revalidation, and scoped custom-registry update proposals. Preserve prior EDAR and interaction patterns. 23/23 local owner tests; existing finite validation output byte-identical; exact remote owner tree matches locally checked candidate. Existing root composition test discovers all owner tests. No native installation, live UI, persistent user-registry write or model-effect claim. Full repository CI pending. Source and rollback: `provenance/conversation-integrations/AID25_PROMPT_LIBRARY_20261210.json`.
+
 ## ACK Cycle01 — reconcile positive-moment and common-reading generators (2026-12-05)
 
 Enhance `certified-generative-observer` to 1.9-local. Preserve the independent repository v1.8 algebraic/disconnected common-reading capability and all 39 non-entrypoint files. Admit four exact ACK source resources, and add a raw-record inverse-difference helper, example and tests. The same principal profiles bound exact future power moments and, with parity reversal, raw positive-mixture readings under a common polynomial nuisance. Preserve open-support limiting certificates separately from attaining original models. 76/76 owner tests, 76/76 package replay, 60 independently generated original-model cases; no noisy-record, native adoption, empirical validation or model-effect claim. Reuse existing CI. Source, exact file maps, review and rollback: `provenance/conversation-integrations/ACK_CYCLE01_POSITIVE_MOMENT_RECONCILIATION_20261205.json`.

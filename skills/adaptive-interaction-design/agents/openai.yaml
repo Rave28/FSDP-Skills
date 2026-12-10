@@ -1,12 +1,15 @@
 interface:
   display_name: Adaptive Interaction Design
   short_description: Interactive workflow steps, external waits, recovery and multilingual
-    exploration.
-  default_prompt: Execute the current authorized work, then present a precise interactive
-    next-step card when a real next action remains and native controls are supported.
+    exploration and reusable prompt menus.
+  default_prompt: Execute authorized work first, then deliver a real native next-step
+    card when a genuine continuation remains and the host supports it. Check the final
+    presentation; do not substitute card descriptions or inert controls.
     Apply the same policy in English, Arabic, French and mixed-language conversations,
     with an equivalent text fallback. For external-result waits, show the bound status
     and a verify-and-continue action; do not treat the completion signal as verification.
+    Open a saved-prompt menu on /prompts or an equivalent explicit request, preview
+    the exact selected prompt, and submit only on Execute.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
