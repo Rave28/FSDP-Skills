@@ -129,8 +129,8 @@
     },
     {
       "files": {
-        "SKILL.md": "4f7f3bcab46731f2ae69695acbb22478780e694bed641949b1187eacc6583b07",
-        "agents/openai.yaml": "942aedfd55f7162c6e7dcfb48751f0c81ecf4b4ec5586d81700a20ef26270d58",
+        "SKILL.md": "866cae08f24963291684f9361fd26f67bf04f3fbbe617897ba9a1f96bc3f5d52",
+        "agents/openai.yaml": "82a4344f454eb242fd3f9eeb0ed958fe15d61e649433538d400a2e18276da0bb",
         "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
         "references/action-integrity.md": "f773fb2b2d4a8be710fde40d025586bcb909ec041ded86cdc2bf4015af8fe1a8",
         "references/decisions-and-revisions.md": "d279f02cad7c22208978ac61bd8a84426e963e5f7b726ee713642d9fccfa6498",
@@ -140,20 +140,28 @@
         "references/interaction-catalog.md": "7e32881cc39db6a9fd0fc3d90ac8e1542f855ca96745efe14579d1c005574781",
         "references/language-parity.md": "edc4c7d23520042f8578f43f60b3c7a466b4406bf8f1ad3e41061d83333a7898",
         "references/presentation-and-host.md": "377cd8cecd9d6376990f4d2d05006bb9447774d16e5fe15a401633b013e3892e",
+        "references/presentation-delivery.md": "a356409ced6c8717e125c2f5ad3385cf2f6e5c8a314f2e7209ee52d66c8c9141",
+        "references/prompt-library.md": "7129212826527b2cedd7034a6b13ab6d8463f15311e5b8e9fb83d9d50fd6ae19",
+        "references/prompt-starters.json": "1ece9b6010db71a4c2353f89dd30894881a3db1d9f2f4628f4b82a0f9b8597cc",
         "references/scientific-and-creative.md": "ace5a1f3b386af0b1e11a3c1619613be187f27c1cfaded79a9edc22dd0626619",
         "references/validation.md": "3e4a0ce1144875d8e80fc2a0c4745229417fe5fdb09eae0215ef582d630a1fa0",
         "references/workflow-and-continuity.md": "fcf92e824785ed2f3367094ecf5abed37cda3bbfba01db31e78b16a2e8a60efd",
         "scripts/checkpoint_plan.py": "7bf481d04854af03abcbad440cbff9cfe47d2905323c70268c1d3b179b565069",
         "scripts/edar_wait_view.py": "bde506d7454ac591b09a5d83634a0e4bbe657412605fdc3db8aa44ebe4f63e68",
+        "scripts/presentation_delivery.py": "54324ebf5fe344311e1de9228601f43b89dcc03a3b448f17bb3cf06463c9a1e0",
+        "scripts/prompt_library.py": "ad24e53792f90e255aac935ae12337983f74079ae52da40ca65dcab58753db0b",
         "scripts/test_edar_wait_view.py": "dde67dab2c2544d5e3d0e4791d68eeed3ab0ea989cf1e2b1a98a6ede1f8868d1",
+        "scripts/test_presentation_delivery.py": "3e742f6710f39b45990e901e066edde94374606dd023573b6addc42c984ff266",
+        "scripts/test_prompt_library.py": "206dc2105fa1f38e2de1d5207b77235c0d8b65b3b15351e7c0d5e96b535e6db2",
         "scripts/validate_examples.py": "312ae68f6d0ed8d0815402b185b0e5dc5b215263434d60e6ea378eaf2e3e115b"
       },
-      "last_change_note": "Admit AID v2.3 cumulative interaction catalog, language parity, exact action binding, checkpoint planning and EDAR wait view as a new post-RM1 owner.",
+      "last_change_note": "Preserve EDAR and V2.4 presentation delivery; add explicit multilingual saved-prompt menu, exact selection and scoped registry proposal contracts.",
       "name": "adaptive-interaction-design",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "9e86e11e80ce6c6e7e003dd308cd694a29dd03b7237e388c05422e15796f7d12",
       "source": "provenance/conversation-integrations/PKH_EDAR_AID_20261203.json",
       "status": "ADMITTED",
-      "version": "2.3+EDAR.1"
+      "version": "2.5+EDAR.1"
     },
     {
       "files": {

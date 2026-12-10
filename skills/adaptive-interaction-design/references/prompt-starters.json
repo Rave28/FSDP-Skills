@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "registry_id": "aid-starters",
+  "scope": "public",
+  "revision": 1,
+  "entries": [
+    {
+      "id": "continue",
+      "category": "execution",
+      "variants": {
+        "ar": {
+          "title": "متابعة العمل",
+          "prompt": "تابع الخطوة التالية المؤهلة في العمل الحالي ونفّذ الخطوات المستقلة المأذون بها حتى أقصى نتيجة متحققة. حافظ على القرارات والنتائج السابقة، ولا توسّع الصلاحيات. اعرض النتيجة والدليل والعوائق."
+        },
+        "en": {
+          "title": "Continue work",
+          "prompt": "Execute the next eligible step of the current work and independent authorized steps to the furthest verified result. Preserve previous decisions and results; do not expand authority. Report the result, evidence and blockers."
+        },
+        "fr": {
+          "title": "Poursuivre le travail",
+          "prompt": "Exécutez la prochaine étape admissible du travail en cours et les étapes indépendantes autorisées jusqu’au résultat vérifié maximal. Préservez les décisions et résultats précédents, sans élargir les autorisations. Présentez le résultat, les preuves et les obstacles."
+        }
+      }
+    },
+    {
+      "id": "review",
+      "category": "quality",
+      "variants": {
+        "ar": {
+          "title": "مراجعة معمّقة",
+          "prompt": "راجع العمل الحالي مراجعة دقيقة وبنّاءة. افحص الصحة والتناقضات والافتراضات والأدلة والفجوات، واقترح تصحيحًا محددًا يحافظ على النتائج الصحيحة. لا تدّعِ تحققًا لم يحدث."
+        },
+        "en": {
+          "title": "Deep review",
+          "prompt": "Review the current work precisely and constructively. Check correctness, contradictions, assumptions, evidence and gaps; propose a concrete correction preserving valid results. Do not claim verification that did not occur."
+        },
+        "fr": {
+          "title": "Revue approfondie",
+          "prompt": "Examinez le travail actuel avec précision et de façon constructive. Vérifiez la justesse, les contradictions, les hypothèses, les preuves et les lacunes ; proposez une correction concrète qui préserve les résultats valides."
+        }
+      }
+    },
+    {
+      "id": "recover",
+      "category": "continuity",
+      "variants": {
+        "ar": {
+          "title": "استعادة السياق",
+          "prompt": "استرجع السياق والملفات ذات الصلة المأذون بها قبل تكرار العمل. حدّد الحالة الحالية والقرارات والمصادر والنتائج والفجوات والخطوة التالية، وميّز التاريخ عن الحالة المتحققة."
+        },
+        "en": {
+          "title": "Recover context",
+          "prompt": "Recover relevant authorized context and files before repeating work. Identify current state, decisions, sources, results, gaps and the next step; distinguish history from verified current state."
+        },
+        "fr": {
+          "title": "Récupérer le contexte",
+          "prompt": "Récupérez le contexte et les fichiers pertinents autorisés avant de répéter le travail. Identifiez l’état actuel, les décisions, les sources, les résultats, les lacunes et la prochaine étape ; distinguez l’historique de l’état vérifié."
+        }
+      }
+    },
+    {
+      "id": "handoff",
+      "category": "continuity",
+      "variants": {
+        "ar": {
+          "title": "تسليم واستئناف",
+          "prompt": "أنشئ حزمة تسليم قابلة للاستئناف وفق الغرض والوجهة الفعليين. احفظ الأصول والتبعيات والقرارات والأدلة والحدود والخطوة التالية، وتحقق من الحزمة. لا تنقل مواد محمية أو ترسلها خارجيًا دون إذن."
+        },
+        "en": {
+          "title": "Prepare handoff",
+          "prompt": "Prepare a resumable handoff for the actual purpose and destination. Preserve needed originals, dependencies, decisions, evidence, limits and the next step; verify the package. Do not transfer protected material or send externally without authority."
+        },
+        "fr": {
+          "title": "Préparer une passation",
+          "prompt": "Préparez une passation reprise selon le but et la destination réels. Préservez les sources nécessaires, les dépendances, décisions, preuves, limites et la prochaine étape ; vérifiez le paquet. Aucun transfert protégé ou envoi externe sans autorisation."
+        }
+      }
+    },
+    {
+      "id": "research",
+      "category": "research",
+      "variants": {
+        "ar": {
+          "title": "بحث موثّق",
+          "prompt": "ابحث في المصادر الأولية المتاحة عن السؤال الحالي. ميّز الحقائق والفرضيات والأدلة الناقصة، واختبر التفسيرات البديلة واستخلص نتيجة مفيدة وحدودها."
+        },
+        "en": {
+          "title": "Evidence-based research",
+          "prompt": "Research the current question using available primary sources. Distinguish facts, hypotheses and missing evidence; test alternative explanations and derive a useful bounded conclusion."
+        },
+        "fr": {
+          "title": "Recherche documentée",
+          "prompt": "Étudiez la question actuelle à partir des sources primaires accessibles. Distinguez les faits, les hypothèses et les preuves manquantes ; testez les explications alternatives et tirez une conclusion utile et délimitée."
+        }
+      }
+    },
+    {
+      "id": "improve",
+      "category": "creativity",
+      "variants": {
+        "ar": {
+          "title": "تطوير وابتكار",
+          "prompt": "طوّر الفكرة أو الحل الحالي من حيث الوظيفة لا الصياغة فقط. استكشف بدائل مختلفة، اشتق نتيجة أو آلية قابلة للفحص، واختبرها مع المحافظة على القيود والنتائج الصحيحة."
+        },
+        "en": {
+          "title": "Improve and invent",
+          "prompt": "Improve the current idea or solution functionally, not just in wording. Explore distinct alternatives, derive a checkable result or mechanism, and test it while preserving constraints and valid results."
+        },
+        "fr": {
+          "title": "Améliorer et inventer",
+          "prompt": "Améliorez l’idée ou la solution actuelle sur le plan fonctionnel, pas seulement rédactionnel. Explorez des alternatives distinctes, dérivez un résultat ou mécanisme vérifiable et testez-le en préservant contraintes et résultats valides."
+        }
+      }
+    }
+  ]
+}
