@@ -261,31 +261,43 @@
     },
     {
       "files": {
-        "SKILL.md": "a98fc6688c47eeb54ca436afa6cd8b22fc151d5a0f2a483c58d726378caf04cb",
+        "SKILL.md": "085b881556cb5f9ffccffb16691cf68ebeb10d327ff607860a47fa6f65eb240f",
         "agents/openai.yaml": "1703d776b535ca20dc9570a9370c1e882e981215adfd7fe867140e2cac8da174",
         "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
         "examples/cnf.json": "7ed6c3fb9370ac48c530444fdc8fe0fec45a9332641c17fb9b0fdabcd97deba3",
         "examples/comparison.json": "4f2b4377349376f6bdaffa024f923349436d0473255e70f21bdb05aff7c4c5ad",
+        "examples/divisible-widths.json": "2ab8920ac05db5b0b1c7bfdc3c9539130a4ed76459365d6caac4812dc659ca07",
         "examples/frontier.json": "3c373fb758a17b9e5837009e8bc05ff54566019c23ea32755919e172ac234e69",
+        "examples/two-width.json": "42171488ba851f5118920057939ec03bf9224ba917da9d1943ad2875dbdfb1cb",
         "references/aggregate-evidence-certificates.md": "ac100455a5be27dca91e120db288d347407fce2b5fa5cfeb1de544eb16227a35",
         "references/algorithm-contracts.md": "5d67f38e892b1a1a49f427af5cc3ac0a76f394e5bb60a488669fca94a8cda470",
+        "references/common-scalar-winner-frontier.md": "681bf104872499c7976187d6a45efb93d7262a6a9a21e7b08a5849058a51834b",
         "references/complexity-patterns.md": "02dfede69a3da010df0b3758de6e04026a4833dfefdea8a2ba094a0879e78c66",
+        "references/divisible-width-preservation.md": "ed2c44ed3a043fc9f9ffeabe921e22f1d209f86c21e8338920c9b5018c115b32",
         "references/query-relative-witness-frontiers.md": "492019572bb6fee847e1bce04401804c8e0ab15e8f9e39f8c36180ddd7c36e3e",
+        "references/two-width-preservation.md": "cc3cb4f55ae2eaaaced8e14f8abf5e6f8adb89866d316ef7afad4c4be36e0456",
         "scripts/aggregate_evidence.py": "cfc3c4367091137d36c954cae788e974aa3aa535b093e61f673f7676a0a0ed73",
         "scripts/algorithmic.py": "6857cf115387ef8295ff37c6521114d1fbb6daa87132216112ec450402bef9ed",
+        "scripts/common_scalar_frontier.py": "60da04c587c38a1905b6242fe3a2b6a8a52c7146fe309d4e28788eb43ef96ede",
+        "scripts/divisible_widths.py": "072f82505d061daedbcbc775875f46ef869a61ffec21d6c2746705ce09fd3796",
         "scripts/frontier_revision.py": "e3fb75ffc292cc64d3f5c1adc93b6a1e9e42306d8a07ff1c4a63237faee8fb0b",
         "scripts/portfolio.py": "81c12b0f2b86cd35a8393a9ab52125ac8cd56451a1a35c95bc366261630f5381",
+        "scripts/two_width.py": "3f88d59c704c511a2dbb0ad7fae0a5371db8d0947d3fc64c79a361bcbc32b278",
         "tests/test_algorithmic.py": "66c8fcc0670c72729bf3ccd783f1429efa3d4592e10147f3462b3f87aea9840e",
+        "tests/test_common_scalar_frontier.py": "c72469068841d7d37f4067adc4988d28204b74bcbfb29e4186ae61ca2ec32f92",
+        "tests/test_common_scalar_integration.py": "f933cb96460cbabaee2c402164e3bed977da301ae66b231f83ed83cdfc3c7c87",
+        "tests/test_divisible_widths.py": "5d55028679b81f9ce7c208ece23121cb0838c3ebe20f73b1295bf577e941d253",
         "tests/test_hxsk_aggregate_evidence.py": "8436d171d3c808f61c6b6f64f2c77d9cc6a3cdd2efa1808d64251886b6cba23c",
-        "tests/test_hxsk_witness.py": "815d8fd75a9c11395a00a03d2056d1bb3a606fc4dda7a9b9193e68ca5f28df5d"
+        "tests/test_hxsk_witness.py": "815d8fd75a9c11395a00a03d2056d1bb3a606fc4dda7a9b9193e68ca5f28df5d",
+        "tests/test_two_width.py": "3a235c6eacbc57e80970f606453eb08df6250967e95e7eef4e652d58ca58625c"
       },
-      "last_change_note": "Add optional exact finite witness retention, revision-aware lower-key certificates, integer box/sum extrema and retrospective joint read certificates; retain prior algorithmic operations. See provenance/conversation-integrations/HXSK_SELECTIVE_INTEGRATION_02_20261204.json.",
+      "last_change_note": "Preserve HXSK and later ACK two-width/divisible-width operations; add exact common-scalar deterministic winner frontier and normalized direct comparison. See provenance/conversation-integrations/SE_KCAP_01_20261211.json.",
       "name": "algorithmic-design-and-complexity",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "98310a70e28157c76c16d1fe417ec965e539bbe1125812639698381f5cfbbdb4",
+      "previous_file_map_sha256": "5661f0cc4d281d9931c8cb56a837ec6ae28bf3df3688eaeea4fa78605da1b316",
       "source": "provenance/reconciliation/algorithmic-design-and-complexity.json",
       "status": "ADMITTED",
-      "version": "1.1-local"
+      "version": "1.4-local"
     },
     {
       "files": {
@@ -4652,7 +4664,7 @@
     },
     {
       "files": {
-        "SKILL.md": "3dc4ce4b1d0bec9788a847eb9c1d94de8212d6b9c26a0bd29b9c092bb1160775",
+        "SKILL.md": "c337014fe250504bd35fa5946c9de0610c1286acfffd96ba28deaf5d12232a6f",
         "agents/openai.yaml": "7a15d6dffb73fdba7df6a38caf274cd6bbe398723d79fca89a2b1c53e7cb37da",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "examples/aggregate-target.json": "b435a7c0cfedb58a3e910b33bc0496b4d58b662bc7c9e4b95b3a30a831f08297",
@@ -4663,23 +4675,26 @@
         "references/finite-contract.md": "05f2214a8826fa11756dddb7ad06dbcbe9ad2b56da0b0e0a7175af5dabe3f01d",
         "references/joint-history-invariants.md": "e83fb994b5cb2df402c1cb0af1695c4631622e9c08bcb5862a13dac0dc3cdb17",
         "references/linear-contract.md": "489826af051b3f5504833e5bd1a4941c87782887fd2a1066f54b0ac94358b105",
+        "references/outcome-conditioned-certificates.md": "f0ec0da29ed655a4e426405a86192bfc7ada119056ae8b2b4fe46747f841b1bc",
         "references/possible-winner-property.md": "86caa122b3a05e8c1ba6f8fa2956c759cb82a0af8b842e583a6d7f194cb2fa9f",
         "references/provenance.md": "decb1ae44827be6a0e863f25e63e1277100422d5d1ccb75922668efb5f67bd50",
+        "references/shared-scalar-winner-property.md": "120f2c8fe6b1e321ac69e8a78c93d4775dc20775b76d40f038415fe1643baa8b",
         "scripts/affine_decision.py": "78a3b7a7152a8ce7e7a5ce48cefc267966fa19c2ca2ec93f6c9508a8691ff6cb",
         "scripts/aggregate_target.py": "7ce4cd2339b64a985027e4955253f0a56d47bc1e330e87483cd4f4fcd5310a50",
         "scripts/finite_target.py": "c2fa0fde0a03067842dae7edd4a3fcec875c98d0b67f84f14831988ff5e37600",
         "scripts/linear_target.py": "f4102c1f9bbb170f69bde9cfca5d8d9b498cab4fe4696946c2a849f0c3c8ae91",
         "scripts/winner_property.py": "712f14d5fc24fd6df13951d767a1aeaea9a11f555849a900c49d80dd39abde4f",
         "tests/test_aggregate_target.py": "ca5c63dd2d9188dc8d3b382f8a8e107bbe8d5099f0771064af6899ee79a63b0a",
-        "tests/test_hxsk_winner_property.py": "f621295cd545140bbec8cf2f8562a52469c0b084098b3fdea0e7ca62c99c8308"
+        "tests/test_hxsk_winner_property.py": "f621295cd545140bbec8cf2f8562a52469c0b084098b3fdea0e7ca62c99c8308",
+        "tests/test_outcome_conditioned_reference.py": "5789aa160d2e31216e787d0aa54817e271216b31c37d1f08b5c78b66ab7bcc7e"
       },
-      "last_change_note": "Add possible deterministic winner property certificate; exact under attained independent extrema, sound outer cover under coupling, no true-label claim. See provenance/conversation-integrations/HXSK_SELECTIVE_INTEGRATION_02_20261204.json.",
+      "last_change_note": "Preserve HXSK possible-winner outer cover; add ARS-G02 outcome-conditioned evidence certificates and shared-scalar winner property with exact direct inequality fallback. See provenance/conversation-integrations/SE_KCAP_01_20261211.json.",
       "name": "target-first-inference",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "87b0020701b68b68b587609ab12a734e0b15979ccf7fac337e020e7dfca4ce4c",
+      "previous_file_map_sha256": "14502cca4c69eb642f714589eeb7148a457ce7f2f5d7c6d9b240d02b73ca4b12",
       "source": "provenance/reconciliation/target-first-inference.json",
       "status": "ADMITTED",
-      "version": "1.4-local"
+      "version": "1.5-local"
     },
     {
       "files": {

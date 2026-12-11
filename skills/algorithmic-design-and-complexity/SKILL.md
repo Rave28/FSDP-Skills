@@ -3,7 +3,7 @@ name: algorithmic-design-and-complexity
 description: Construct algorithms and their resource/correctness arguments when the computational model, decomposition, parameter dependence, reductions, adversary lower bounds or approximation guarantees change the answer. Use for new algorithm design, exploiting structural width or sparsity, deriving recurrence invariants, mapping solutions between problems, proving scoped complexity bounds or identifying the cost of information, memory or computation. Distinguish a finite optimization result, asymptotic guarantee, model-specific lower bound, implementation performance and unproved hardness. Not routine coding, profiling, generic constraint synthesis, or solving a declared optimization model without an algorithmic question.
 ---
 
-# Algorithmic Design & Complexity v1.1-local — HXSK finite witness and evidence certificates
+# Algorithmic Design & Complexity v1.4-local — cumulative common-scalar winner frontier (preserves HXSK and ACK width operations)
 
 Own the operation of constructing a computational procedure with its correctness and resource scope. Start from a direct adequate algorithm where one exists; do not force an exotic method or a hardness argument.
 
@@ -34,3 +34,15 @@ Return the algorithm or scoped obstruction, a witness/recovery map, correctness 
 ## Optional finite witness and evidence certificates
 
 When a complete finite candidate relation must preserve attaining witnesses across receiving questions or revisions, use [query-relative witness frontiers](references/query-relative-witness-frontiers.md) and its optional portfolio/revision helpers. For integer box-and-sum squared distances and retrospective shared minimum-read certificates use [aggregate evidence certificates](references/aggregate-evidence-certificates.md). Establish query/preference semantics, complete menu, sound bounds and the cost/access contract; retain reentry for excluded witnesses. Do not treat deferred challengers as infeasible, exact identities as merely values, or retrospective certificates as online policies. Prefer direct adequate enumeration or retrieval; compare all preparation and verification costs. Route property-only targets to Target-First Inference.
+
+
+## Optional two-width future-preserving allocation
+When finite independent residual bins must accept an irrevocable arrival while preserving every feasible future multiset of two fixed positive widths, compare prefix slot losses. A shorter eligible bin wins if it has a strictly cheaper common prefix; otherwise the longer bin wins. The exchange theorem lifts through Minkowski sums to any finite number of bins, and exact rational instances use a Euclidean floor-sum selector, not capacity enumeration. Read [two-width preservation](references/two-width-preservation.md) and optionally run `python -B scripts/two_width.py examples/two-width.json`. The proof covers exact real widths, the helper only rational inputs. Preserve the three-width counterexample, zero-kerf/independent-bin conditions and distinction between model feasibility and physical fit. Do not replace existing frontier, reduction or witness tools; no mandatory allocation abstraction.
+
+
+## Optional divisible-width-chain preservation (v1.3)
+For independent residual bins and an arbitrary finite chain of positive widths with each adjacent ratio an integer, the aggregate floor-slot vector is an exact simultaneous demand-feasibility interface. For an arriving width, lower-level slot losses are fixed, and higher-level losses form nested prefixes of ones. Select an eligible bin minimizing that prefix length; its successor dominates every alternative and preserves every feasible future demand. Read [divisible-width preservation](references/divisible-width-preservation.md) and optionally run `python -B scripts/divisible_widths.py examples/divisible-widths.json`. Preserve the arbitrary-two-width theorem, nonchain three-width obstruction, zero-kerf and independent-bin conditions. The proof permits exact real scaled chains; the helper is rational only. Do not infer actual physical fit or generalize to incompatible or coupled bins.
+
+
+## Optional common-scalar deterministic winner frontier (v1.4)
+When a complete fixed finite feasible menu has exact affine costs on one shared scalar and several receiving intervals need deterministic minimizer identities or their known properties, use [common-scalar winner frontier](references/common-scalar-winner-frontier.md). Retain point-only tie winners and independently bind the complete menu, evaluator, labels and domain before reuse. Restrict only within the verified interval; use direct argmin or direct pairwise inequalities when sufficient. A containing interval is an outer cover for a smaller actual feasible set. No general coupled-variable solver, variable feasible-menu assumption, mandatory Skill stack or time/benefit claim. Route target sufficiency to Target-First Inference.
