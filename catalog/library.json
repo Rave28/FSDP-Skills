@@ -3485,22 +3485,25 @@
     },
     {
       "files": {
-        "SKILL.md": "4728ab1234dc56674556fcd1228c52d61c0b6afdb53988abf47d88bcf8ade307",
+        "SKILL.md": "47043c152456552a96dee4bf7cec2353008e1d298b4d8dc25952cf444d9ea903",
         "agents/openai.yaml": "b6bbd0f06cb4464d6226189722c4fe7e066273542775d8a57b3f7e21136d577b",
         "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
         "references/effect-relative-revalidation.md": "aeaecde568a8d01a7a5569909c06dd9d81b81c1b714dcbb2831e15f73c37e285",
+        "references/projected-union-repair.md": "861f688db9fa8f55f343370e6a48c998ac7e1773d203baf7cc4f292af7230238",
         "references/repair-patterns.md": "c234559e83ce6281ada215437abf33989a2b6e675775e7dac8525d3d45744301",
+        "scripts/projected_union_repair.py": "b54221a78d7d3624435ab0a705925ecd97193ed5722a724d4a9e1efa7c724ae2",
         "scripts/protected_view.py": "0226beadf1d03440b6120cf95e2c5e5e449016a107d444d6b78d615c9fd78014",
         "scripts/semantic_commit.py": "2f0f977bc506973d32b79801557b893791824647ee6a4ff55c1ea52e793a93c4",
-        "tests/test_hxsk_effect.py": "c49c9b6c805d682f07ccc7568a66a8cb4733cbcd76369ba4d742733cc98b7395"
+        "tests/test_hxsk_effect.py": "c49c9b6c805d682f07ccc7568a66a8cb4733cbcd76369ba4d742733cc98b7395",
+        "tests/test_projected_union_repair.py": "1ef5b842b2737bd7727916e710eb5898c968b1dbe476436f5bfd6d6623c2eca8"
       },
-      "last_change_note": "Add optional effect-relative revalidation and bounded slot/SQLite fixtures; preserve exact-revision conditions, intent, epoch and postcondition boundaries. See provenance/conversation-integrations/HXSK_SELECTIVE_INTEGRATION_02_20261204.json.",
+      "last_change_note": "Preserve v3.6 effect-relative repair; add exact target-projected set-union repair with current SCCs, duplicate supports and independent oracles. See provenance/conversation-integrations/SE_KCAP_02_20261211.json.",
       "name": "preserve-first-repair",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "de14b78a68e53b3104b303401a8c6e051d2ee4173b12f6abada34545c10f5f3b",
+      "previous_file_map_sha256": "087cf4ca5340c42c5029331307a7815e3c6ba3335d9d78c9f1357686f829e6cb",
       "source": "provenance/reconciliation/preserve-first-repair.json",
       "status": "ADMITTED",
-      "version": "3.6-local"
+      "version": "3.7-local"
     },
     {
       "files": {

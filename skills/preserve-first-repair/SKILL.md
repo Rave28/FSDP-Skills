@@ -3,7 +3,7 @@ name: preserve-first-repair
 description: Repair or plan a repair to an existing partly verified proof, model, dataset, workflow, document, schedule or codebase when a concrete defect must be corrected without losing warranted properties, interfaces or hard constraints. Use for selective revision, regression-sensitive repair, historical defect reconciliation, alternative proof recovery, or local-to-coupled repair escalation. Distinguish artifact, assumption, environment and checker defects; retain independently supported results and test semantic effects of changes. Not routine typos, greenfield design, unrestricted refactoring, read-only premise-impact or consistency analysis alone, or inferring a false theorem from proof failure.
 ---
 
-# Preserve First Repair — v3.6-local HXSK candidate (effect-relative revalidation)
+# Preserve First Repair — v3.7-local cumulative projected-union repair (preserves v3.6)
 
 Restore the intended function or warranted truth. Preserve valid properties, not every line, old assumption, or historical test. A direct fix or verified no-op is enough when it resolves the task. Use the following moves selectively; do not mandate a graph, solver or full audit.
 
@@ -35,3 +35,7 @@ Give the correction or no-op, its evidence, affected and surviving properties, m
 ## Optional effect-relative repair revalidation
 
 When an independently bound target/effect must survive benign current dependency changes, use [effect-relative revalidation](references/effect-relative-revalidation.md). Distinguish a protected-view proposal from a supported atomic write; bind target and policy epochs, current semantic constraints and preserved non-target state. An equality-only guard may reject a legitimate current effect or be too weak; use a fresh atomic check of the same intent where supported, never silently rebind the intent or bypass a necessary exact-revision condition. The local fixtures establish only their declared SQLite and slot models.
+
+## Optional target-projected union repair
+
+When a complete fixed finite directed graph is revised and the protected consumer needs reachable label sets rather than origin or path identities, use [projected union repair](references/projected-union-repair.md). Include changed outgoing rows AND changed local label sets in the old reverse-reachable repair region. Recompute current SCCs with exact retained outside unions; duplicated supports need not change the consumer output, and removed origins cannot persist through an unsupported cycle. Bind the same consumer and a verified old report to exact admitted snapshots. Recheck path witnesses or effects separately. Prefer direct traversal for cheap or one-off queries; no arbitrary recursive-query, native runtime, or atomic-write guarantee.

@@ -1,5 +1,9 @@
 # Changelog
 
+## SE-KCAP-02 — target-projected union repair (2026-12-11)
+
+Reconcile `preserve-first-repair` to 3.7-local. Preserve all seven non-entrypoint v3.6 resources, frontmatter and prior effect-relative/SQLite contracts. Add exact finite reachable-label set repair after complete edge or label revisions, with duplicate origins and current SCC boundary proof. Keep direct SCC and grouped reverse routes and separate path/atomic effect contracts. Local owner and extracted-package tests 14/14; 43 fixed-universe cases and 22,145 output rows independently matched, one changed-universe case required full rebind. Source ESCD07-B/C, exact candidate pins, costs, adverse examples and rollback: `provenance/conversation-integrations/SE_KCAP_02_20261211.json`. No native install, protected study replay, runtime package guarantee or model benefit. Full unchanged PR CI and main CI required.
+
 ## SE-KCAP-01 — cumulative shared-scalar witness and outcome-conditioned evidence (2026-12-11)
 
 Reconcile `algorithmic-design-and-complexity` to 1.4-local and `target-first-inference` to 1.5-local from the exact V2 packet. Preserve all 35 prior non-entrypoint files and restore eight later mounted ACK width resources. Add exact one-shared-scalar affine deterministic winner frontiers, including point-only tie winners and direct inequalities; preserve the independent marginal outer cover and add ARS-G02 outcome-conditioned evidence certificates. Exact owner tests 54/54 and 32/32, extracted package replay 86/86 and 416 prior cross-owner queries with 583 witness checks, bound to unchanged candidate trees. Direct alternatives and negative results retained. No new triggers, native installation, empirical classification or model benefit. Source, preservation, limits and rollback: `provenance/conversation-integrations/SE_KCAP_01_20261211.json`. Full repository acceptance requires the unchanged PR CI, subsequent owner merge authorization and exact main CI if merged.

@@ -1,0 +1,106 @@
+{
+  "base_main": "1cc8682d753f2c61d9a74a9801b8c71e6b94f595",
+  "base_tree": "52f7a1fbe6988ae0942615e0e9afa81661d64eaa",
+  "date": "2026-12-11",
+  "id": "SE_KCAP_02_TARGET_PROJECTED_UNION_REPAIR",
+  "limits": [
+    "Local timings are calculation medians with prior verified report; complete input scan and preparation still required; no network/token/memory measurement",
+    "Inherited SQLite ResourceWarning observed during local test GC; no new failure; unchanged historical fixture",
+    "No native installation or activation"
+  ],
+  "local_evidence": {
+    "affected_region_rows": 127,
+    "baseline_metadata_prep_ms": 668.593226,
+    "baseline_methods": 4,
+    "changed_reports": 74,
+    "changed_universe_fallback": 1,
+    "exhaustive_edge_revisions": 3072,
+    "extracted_package_methods": 14,
+    "independent_forward_rows": 22145,
+    "local_median_ms": {
+      "direct_reverse": 2.223443,
+      "direct_scc": 3.787355,
+      "repair": 0.467945
+    },
+    "local_reports": {
+      "forward_check_sha256": "bceb91aead4c6d0e4f635049777f761689de940a7b3c98e56dc3d4659712479b",
+      "new_results_sha256": "17afa1875d420843ddd1d40dc1a7bde1ba7760d60bd9ee4119a5091dbdcff16b",
+      "preservation_sha256": "de2a0e65e74dbc874a3954aa75af05fea8862bec675578cb21f0e66bf57dc5cb"
+    },
+    "metadata_fixed_cases": 19,
+    "model_only_cases": 24,
+    "new_methods": 10,
+    "original_library_tool": "604bb943fd95de24fb0fd5b066ba534383463741",
+    "owner_methods": 14,
+    "projection_check": "Exact one-owner baseline and candidate; original reindex/check/package succeeded; projection retains all 48 excluded names; not full local checkout.",
+    "random_joint_revisions": 250,
+    "unchanged_within_region": 53
+  },
+  "owner": {
+    "candidate_files": {
+      "SKILL.md": "47043c152456552a96dee4bf7cec2353008e1d298b4d8dc25952cf444d9ea903",
+      "agents/openai.yaml": "b6bbd0f06cb4464d6226189722c4fe7e066273542775d8a57b3f7e21136d577b",
+      "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+      "references/effect-relative-revalidation.md": "aeaecde568a8d01a7a5569909c06dd9d81b81c1b714dcbb2831e15f73c37e285",
+      "references/projected-union-repair.md": "861f688db9fa8f55f343370e6a48c998ac7e1773d203baf7cc4f292af7230238",
+      "references/repair-patterns.md": "c234559e83ce6281ada215437abf33989a2b6e675775e7dac8525d3d45744301",
+      "scripts/projected_union_repair.py": "b54221a78d7d3624435ab0a705925ecd97193ed5722a724d4a9e1efa7c724ae2",
+      "scripts/protected_view.py": "0226beadf1d03440b6120cf95e2c5e5e449016a107d444d6b78d615c9fd78014",
+      "scripts/semantic_commit.py": "2f0f977bc506973d32b79801557b893791824647ee6a4ff55c1ea52e793a93c4",
+      "tests/test_hxsk_effect.py": "c49c9b6c805d682f07ccc7568a66a8cb4733cbcd76369ba4d742733cc98b7395",
+      "tests/test_projected_union_repair.py": "1ef5b842b2737bd7727916e710eb5898c968b1dbe476436f5bfd6d6623c2eca8"
+    },
+    "candidate_tree": "a38d6b14d13a49bac43dea93770dece9b66f104b",
+    "candidate_version": "3.7-local",
+    "changed_paths": [
+      "SKILL.md",
+      "references/projected-union-repair.md",
+      "scripts/projected_union_repair.py",
+      "tests/test_projected_union_repair.py"
+    ],
+    "name": "preserve-first-repair",
+    "package_members": 11,
+    "package_sha256": "1e0b57c746453126807b997ccc154a0a2a830d19cde4bb0acd167207afa9619d",
+    "previous_files": {
+      "SKILL.md": "4728ab1234dc56674556fcd1228c52d61c0b6afdb53988abf47d88bcf8ade307",
+      "agents/openai.yaml": "b6bbd0f06cb4464d6226189722c4fe7e066273542775d8a57b3f7e21136d577b",
+      "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+      "references/effect-relative-revalidation.md": "aeaecde568a8d01a7a5569909c06dd9d81b81c1b714dcbb2831e15f73c37e285",
+      "references/repair-patterns.md": "c234559e83ce6281ada215437abf33989a2b6e675775e7dac8525d3d45744301",
+      "scripts/protected_view.py": "0226beadf1d03440b6120cf95e2c5e5e449016a107d444d6b78d615c9fd78014",
+      "scripts/semantic_commit.py": "2f0f977bc506973d32b79801557b893791824647ee6a4ff55c1ea52e793a93c4",
+      "tests/test_hxsk_effect.py": "c49c9b6c805d682f07ccc7568a66a8cb4733cbcd76369ba4d742733cc98b7395"
+    },
+    "prior_tree": "56a48f093f7ba8a31b0243d52cb4a16fd153cd4e",
+    "prior_version": "3.6-local",
+    "unchanged_files": 7
+  },
+  "rollback": "Close pending PR if rejected; scoped revert if merged. No force-push, reset or widening.",
+  "scope": [
+    "Same complete finite stable ordered vertex set and deterministic untagged label union consumer only",
+    "Original effect-relative repair and all non-entrypoint files preserved",
+    "Direct SCC and grouped reverse alternatives retained; independent forward traversal verifies",
+    "Source and report pins require independent admission; changed universe or consumer requires rebind",
+    "No path witness reuse, atomic write, runtime package behavior, global novelty or model benefit claim",
+    "No raw private metadata, historical archives or protected studies imported",
+    "Unrelated 192 owners and 48 exclusions unchanged; unchanged workflow must run full PR and main CI"
+  ],
+  "source": {
+    "KCAP_SHA256": "563e9317c76e5c58745e5d8343994babd890b3925d1667c7fbe83daab5f981af",
+    "R2_SHA256": "5c8c348b521fd9f395c8319a2e3183167aa8931fce0ad464e755ef8fa981ef6a",
+    "contracts_SHA256": "70278f1f919eedadd448866e2db69be783e5f5085f3ad5fe84f55cc0f8157af5",
+    "exchange_SHA256": "1a0689713b4ee997dcbda91962500187cdae6a4c5cfde4ed45b3eeac11e0fa8c",
+    "metadata_SHA256": "a4f5ea4e4db12a79a3d5f0ea4870327a13dad857af1037fe546185840f7ffb7e",
+    "operations": [
+      "ESCD07-B",
+      "ESCD07-C"
+    ],
+    "original_member_pins_checked": 6,
+    "prior_HXSK_package_SHA256": "077cff40f09ecff61f2b576613826773bc63f96b79c606d177fe1051ad9f6253",
+    "private_evidence_SHA256": "78975164b32243aa89b3755ef1fb81381a31d3e2f2777ee734770ebc644bfa95",
+    "private_evidence_packet": "SE_KCAP_02_UNTAGGED_GRAPH_REPAIR_20261211_V1.zip",
+    "revisions_SHA256": "c4058af9577bb4a031143a2475ce4182a012dcf73a2c5a7f04b4054148fde218",
+    "source_compiler_SHA256": "68f210a96206eb2dc0ed323170a4f037320c6fced83963c0c44623e3cc6bf863"
+  },
+  "state": "LOCAL_OWNER_PACKAGE_VERIFIED__PR_CI_PENDING"
+}
