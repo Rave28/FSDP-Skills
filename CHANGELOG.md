@@ -1,5 +1,9 @@
 # Changelog
 
+## SE-KCAP-03 — shared-child conjunction evidence (2026-12-11)
+
+Reconcile `target-first-inference` to 1.6-local. Preserve all 22 prior non-entrypoint resources, frontmatter, and existing HXSK/ARS/shared-scalar functions. Add exact minimum signed-conjunction count, rowwise possibility/certainty, and Hall cut under a complete common child universe with independently admissible cardinality-bounded atom columns. Use a direct formula when observation masks coincide. Local and extracted tests 42/42, 5,120 exact independent flow/attainment checks, five sharper heterogeneous minima including one additional existential certificate; common-mask negative result retained. Source, scope, verification and rollback: `provenance/conversation-integrations/SE_KCAP_03_20261211.json`. No native FEK/COC registration, acquisition or model benefit claim. Full unchanged PR and main CI required.
+
 ## SE-KCAP-02 — target-projected union repair (2026-12-11)
 
 Reconcile `preserve-first-repair` to 3.7-local. Preserve all seven non-entrypoint v3.6 resources, frontmatter and prior effect-relative/SQLite contracts. Add exact finite reachable-label set repair after complete edge or label revisions, with duplicate origins and current SCC boundary proof. Keep direct SCC and grouped reverse routes and separate path/atomic effect contracts. Local owner and extracted-package tests 14/14; 43 fixed-universe cases and 22,145 output rows independently matched, one changed-universe case required full rebind. Source ESCD07-B/C, exact candidate pins, costs, adverse examples and rollback: `provenance/conversation-integrations/SE_KCAP_02_20261211.json`. No native install, protected study replay, runtime package guarantee or model benefit. Full unchanged PR CI and main CI required.

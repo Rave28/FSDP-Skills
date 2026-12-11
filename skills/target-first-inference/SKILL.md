@@ -3,7 +3,7 @@ name: target-first-inference
 description: "Use when a task asks whether an action ranking, fault, scientific quantity, or other target can be determined from incomplete observations or shared hidden variables, or asks for a measurement that would distinguish compatible alternatives. Preserve shared dependencies and uncertainty; report nonidentifiability when warranted. Do not trigger for routine facts, ordinary forecasting, writing, source chronology, or project-specific authority/readiness decisions."
 ---
 
-# Target-First Inference — v1.5-local cumulative HXSK/ARS/SE-KCAP candidate
+# Target-First Inference — v1.6-local cumulative fiber-conjunction evidence (preserves v1.5)
 
 ## Purpose
 Solve only the decision-relevant inference problem, not necessarily the entire hidden state. Apply selectively across scientific, engineering, diagnostic, and decision tasks. This is an optional method, not a required reasoning recipe or a claim of improved model creativity.
@@ -49,3 +49,6 @@ When the requested output needs all minimal sufficient partial records, or reval
 
 ## Optional common-scalar winner property
 When known affine scores share one scalar, use [shared-scalar winner property](references/shared-scalar-winner-property.md) instead of interpreting the independent marginal outer cover as exact. Keep source, menu, label, tie and domain semantics. For a repeated interval workload consume a separately verified Algorithmic Design & Complexity frontier if available; otherwise solve the exact pairwise inequalities directly. Preserve the direct route and never assume the cross-Skill helper is installed. A singleton known property over a sound nonempty outer cover identifies only the declared property, not a true label, actual feasibility or causal event.
+
+## Optional aggregate-conditioned shared-child conjunction
+When complete child identities share a fiber and the target is a signed conjunction on the same child, use [fiber conjunction evidence](references/fiber-conjunction.md) if exact parent existential/count bands and partial atom masks are admitted. Under independent column completions, exact Hall deficiency bounds the minimum match count, even when no named child is guaranteed. Use the common-mask direct formula or ordinary postings when sufficient; the helper caps subset enumeration at 12 literals. Preserve joint constraints, row/evaluator binding and distinction between rowwise possible witnesses and simultaneous matches. No generic FEK/COC replacement, acquisition, or semantic proof claim.
