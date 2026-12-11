@@ -1,0 +1,16 @@
+{
+  "project": "demo-project",
+  "branch": "demo-review",
+  "locale": "ar",
+  "parameters": {
+    "source_ref": "example.md",
+    "source_revision": "r1",
+    "focus": "الصحة والمحافظة على الأدلة",
+    "depth": "deep",
+    "report_language": "ar",
+    "notes_scope": "تحضير خطة مستقلة",
+    "max_cases": 5,
+    "include_limits": true
+  },
+  "receipts": {}
+}

@@ -1,0 +1,6 @@
+{
+  "description":"Hypothetical engineering study. Costs are declared effort units, not measured time or tokens. Routes are assumed sufficient and jointly feasible only inside one offered panel.",
+  "costs":{"dossier":2,"tech_source":4,"test_source":4,"joint_source":5,"price_source":3,"write_tech":1,"write_test":1,"write_cost":1},
+  "routes":{"technical":[["dossier","tech_source","write_tech"],["dossier","joint_source","write_tech"]],"experiment":[["dossier","test_source","write_test"],["dossier","joint_source","write_test"]],"cost":[["dossier","price_source","write_cost"]]},
+  "panels":[["dossier","tech_source","test_source","joint_source","price_source","write_tech","write_test","write_cost"]]
+}

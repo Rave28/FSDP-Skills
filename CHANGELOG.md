@@ -835,3 +835,9 @@ This receipt-only candidate records observed individual admissions. Its own exac
 
 - Exact PR #75 and main CI 46801430061 observed successful; close three owner receipts and workfront rows. One exact KEEP owner and two model-field repairs; 37 distinct local tests and eight byte-identical CLI outputs. Bayesian exact current source verified; missing seed and earlier historical lineage retained as explicit limitation.
 - 136 active reconciled, 55 pending, 16 special, 48 excluded; 29/48 active batches closed. No protected/excluded or W06D2 changes. Receipt-only closure verification separate.
+
+## 2026-12-11 — Selective AID / Context Engineering reader reconciliation
+
+- AID: admit the observed 112-file V2.18+EDAR.1-KT.R2 closure; preserve all 16 identical repository resources, expanded entrypoint and UI metadata. No new capability or registry import.
+- Context Engineering: v2.5-local combines the 58-file reader with the three repository-only consumer-projection resources, retains the repository icon and all existing tests. 61 files; no implementation edits.
+- Evidence: 236 AID Python tests, 14 local JS tests, workbench parity and examples; 175 Context Engineering Python tests and seven selected PKCA probes. Eight historical AID Studio JS tests retained but not replayed without the original fixture. Full repository CI remains the merge gate. See `provenance/conversation-integrations/SE_VERSION_RECONCILE_AID_CE_20261211.json`. Rollback: revert this PR; no native installation or protected evaluation.

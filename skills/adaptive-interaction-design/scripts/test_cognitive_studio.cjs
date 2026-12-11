@@ -1,0 +1,17 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const api=require('../assets/cognitive-studio-view.js');
+const filename=process.env.AID_STUDIO_DATA;
+if(!filename)throw Error('Set AID_STUDIO_DATA to the Python-generated STUDIO_DATA.json');
+const data=JSON.parse(fs.readFileSync(filename,'utf8'));
+const initial=()=>api.initial(data);
+const go=(id)=>api.change(data,initial(),{caseId:id});
+const x=(id)=>api.view(data,go(id));
+test('source-bound initial common plan and retained operation',()=>{const r=x('main');assert.equal(r.plan.cost,11);assert.equal(r.plan.dedup,14);assert.equal(r.full,true);assert.equal(r.preview.steps.inventory.remaining_cost,0);});
+test('actual consumption is distinct from proposed plan',()=>{const r=x('after');assert.equal(r.case.mode,'actual');assert.equal(r.plan.cost,0);assert.equal(r.radar.find(z=>z.id==='shared-delivery-map').status,'ALREADY_SUPPORTED');assert.equal(r.radar.find(z=>z.id==='ui-assessment').status,'TARGET_PREMISE_MISSING');});
+test('retained witness, source obstruction and post-language revision',()=>{assert.equal(x('post-witness').plan.cost,0);assert.equal(x('post-language').plan.cost,8);const r=x('post-model');assert.equal(r.plan.cost,null);assert.deepEqual(r.maximal,[4]);assert.equal(r.case.plans['4'].cost,0);assert.equal(r.preview,null);});
+test('branch return does not assert admission',()=>{const r=x('language-only');assert.equal(r.case.mode,'scenario');assert.deepEqual(r.case.returns.map(z=>z.status),['ELIGIBLE_FOR_REVIEW','TARGET_SUPPORT_MISSING']);});
+test('state restore rejects stale identity without altering original',()=>{const v=initial(),old=JSON.stringify(v);for(const p of [{bundle:'old'},{workspace:'other'},{budget:99},{mask:8},{claim:'not-a-claim'},{planIndex:99}])assert.throws(()=>api.validate(data,{...v,...p}));assert.equal(JSON.stringify(v),old);assert.deepEqual(api.validate(data,JSON.parse(old)),v);});
+test('explicit preview and no impossible or empty request',()=>{const v=initial();const req=api.request(data,v);assert.equal(req.scope,'LOCAL_REVIEW_ONLY_NO_EFFECTS');assert.equal(req.preview.effect,'PREVIEW_PLAN_ONLY');assert.equal(req.preview.budget,11);assert.throws(()=>api.request(data,api.change(data,v,{budget:10})));assert.throws(()=>api.request(data,api.change(data,v,{mask:0})));});
+test('branch selection resets obsolete plan selection and claim reference',()=>{const v=api.change(data,go('language-only'),{claim:'branch_language_note'});const w=api.change(data,v,{caseId:'main'});assert.notEqual(w.claim,'branch_language_note');assert.equal(w.planIndex,0);assert.equal(w.workspace,data.cases.main.workspace);});
+test('all 1680 finite views match the independent feasible-subset criterion',()=>{let count=0;for(const [id,c] of Object.entries(data.cases))for(let mask=0;mask<8;mask++)for(let budget=0;budget<=20;budget++){const v=api.change(data,go(id),{mask,budget});const r=api.view(data,v);const feasible=[];for(let m=0;m<8;m++){if((m&mask)!==m)continue;const z=c.plans[String(m)].cost;if(z!==null&&z<=budget)feasible.push(m)}const expected=feasible.filter(m=>feasible.every(n=>n===m||(m&n)!==m));assert.deepEqual(r.maximal,expected);assert.equal(r.full,mask!==0&&feasible.includes(mask));if(r.preview){assert.equal(r.preview.cost,c.plans[String(mask)].cost);assert.ok(r.preview.budget<=budget);assert.deepEqual(r.preview.goals,[...r.goals].sort());assert.equal(r.preview.mode,c.mode)}else assert.equal(r.full,false);count++}assert.equal(count,1680)});
