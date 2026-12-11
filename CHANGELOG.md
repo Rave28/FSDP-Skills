@@ -1,5 +1,9 @@
 # Changelog
 
+## SE-KCAP-05 — fault-tolerant affine-drift acquisition (2026-12-11)
+
+Reconcile `fsdp-observability-design` v2.14 to v2.15. Admit E05 only: exact fixed-schedule target radius under shared affine drift, sparse arbitrary corruption and heterogeneous hard errors, with per-subset contrast certificates and attaining common-record witnesses. Preserve 47 non-entrypoint files; add four resources. 127 inherited + 11 new tests; 240 fresh exact direct-elimination comparisons, 10,510 surviving subsets. Other nine source records remain conditional references. Direct exact alternative retained; no matched-output speed, field, model-benefit or native-install claim. See `provenance/conversation-integrations/SE_KCAP_05_20261211.json`. Full unchanged PR and main CI required.
+
 ## SE-KCAP-04 — anchored support and expectation certificates (2026-12-11)
 
 Reconcile `certified-generative-observer` to 1.12-local. Preserve all 46 repository non-entrypoint files and all 54 later local non-entrypoint resources; restore the affine-correction and rank-reduction functions. Add optional finite zero-moment support compilation, composable nonnegative certificates, exact witness verification and constant/variable target certificates. Local and extracted tests 105/105; 184 fresh finite models and 552 target comparisons. Singles exact in 143 cases, pairs in 169, direct dual composition needed in 15; direct LP remains stronger for sharp endpoints. No general speed, continuum lift, native install or model-benefit claim. Source, preservation, scope and rollback: `provenance/conversation-integrations/SE_KCAP_04_20261211.json`. Full unchanged PR and main CI required.

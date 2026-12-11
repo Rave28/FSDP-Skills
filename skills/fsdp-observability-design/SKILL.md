@@ -3,7 +3,7 @@ name: fsdp-observability-design
 description: Design discriminating observations, measurements or interventions for a specified target when current evidence leaves a consequential ambiguity. Use for observational equivalence, partial identification, structural identifiability and target certification, including explicitly requested observability analysis, and fixed/adaptive, jointly feasible designs in finite, linear, nonlinear, noisy, timed or physical models. For ordinary inference from existing observations without a design problem, prefer target-first-inference; for physical measurement and calibration mechanism or uncertainty-budget construction, use metrology-and-measurement-design. Not universal brainstorming or general policy synthesis.
 ---
 
-# FSDP Observability Design v2.14 — centered minimax observation design
+# FSDP Observability Design v2.15 — fault-tolerant affine-drift acquisition (preserves v2.14)
 
 ## Solve for the target, not automatically the whole hidden state
 
@@ -91,3 +91,8 @@ Read [reference and deadline contrasts](references/cumulative-reference-and-dead
 ## Optional centered minimax measurement design
 
 When the admitted current compatible set is compact, convex and centrally symmetric around a known center, a prospective fixed scalar readout with freely jointly attainable bounded additive error has its worst target ambiguity at the center reading. Exploit this to select measurements by the exact worst-case scalar target radius, not reconstruction rank or raw sensor precision. Use [centered minimax observation design](references/centered-minimax-observation.md) for the symmetric two-world proof, attained ambiguity and matching upper certificate, and optimal affine estimator in the rational box-plus-one-prior-band model. The optional `python -B scripts/centered_sensor_design.py --input examples/centered-sensor-design.json` compares fixed offered rows and their actual error bounds; it retains the no-read baseline and all ties. Do not silently center a noncentral observed fiber or assume independently attainable errors when a shared calibration couples them. A physically realizable readout, exact eligibility and a real calibration remain separate obligations. For existing-data inference rather than prospective measurement choice, use direct reasoning or Target First Inference.
+
+
+## Optional sparse-corruption and affine-drift design
+
+When a fixed offered excitation schedule observes one stable scalar target through a shared unknown affine drift and up to s arbitrary corrupt readings, compare target-changing worlds on at least n-2s jointly good rows, not n-s. For each surviving subset, a normalized three-time contrast gives a sharp hard-error radius; the worst subset determines the prospective minimax radius, with an exact common-record witness. Use [fault-tolerant affine design](references/fault-tolerant-affine-design.md) and `python -B scripts/fault_tolerant_design.py --input examples/fault-tolerant-design.json` for the bounded rational fixed-menu model, including heterogeneous or zero hard-error bounds. Preserve direct row-space and centered-convex methods in their own domains. Do not infer robust recovery from clean rank, use a fixed linear estimator after arbitrary corruption, or claim a guarantee from independently chosen fault locations without a shared record. Prefer direct pair-interval elimination or LP when simpler; actual excitation eligibility, drift, corruption budget and error law remain independent obligations. No adaptive, physical or probabilistic guarantee follows.
