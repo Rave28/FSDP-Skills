@@ -3,7 +3,7 @@ name: target-first-inference
 description: "Use when a task asks whether an action ranking, fault, scientific quantity, or other target can be determined from incomplete observations or shared hidden variables, or asks for a measurement that would distinguish compatible alternatives. Preserve shared dependencies and uncertainty; report nonidentifiability when warranted. Do not trigger for routine facts, ordinary forecasting, writing, source chronology, or project-specific authority/readiness decisions."
 ---
 
-# Target-First Inference — v1.4-local HXSK candidate (possible-winner property)
+# Target-First Inference — v1.5-local cumulative HXSK/ARS/SE-KCAP candidate
 
 ## Purpose
 Solve only the decision-relevant inference problem, not necessarily the entire hidden state. Apply selectively across scientific, engineering, diagnostic, and decision tasks. This is an optional method, not a required reasoning recipe or a claim of improved model creativity.
@@ -42,3 +42,10 @@ For additional examples and negative-transfer cases use [boundary examples](refe
 ## Optional property of a possible winner
 
 When identity is unresolved but a known property of the deterministic minimizer is sufficient, use [possible-winner property](references/possible-winner-property.md). A complete admitted menu and sound score intervals give a possible-winner outer cover; it is exact with independently attainable row extrema. Establish nonempty compatible worlds, preserve tie order and report singleton-property identification or scoped ambiguity. Coupled worlds need joint inference for sharpness; do not infer true labels or multiple-query joint answers from marginal intervals.
+
+## Optional outcome-conditioned evidence frontier
+
+When the requested output needs all minimal sufficient partial records, or revalidation across source/target revisions, use [outcome-conditioned certificates](references/outcome-conditioned-certificates.md). Preserve a nonempty admitted universe, the same joint worlds, typed outcomes, actual decision-time eligibility, and the declared target. Distinguish conditional certificate support from a globally sufficient fixed panel or an adaptive policy; retain original deletion witnesses and recheck validity and minimality separately. Prefer direct filtering or the existing finite helper when sufficient. No mandatory extra search.
+
+## Optional common-scalar winner property
+When known affine scores share one scalar, use [shared-scalar winner property](references/shared-scalar-winner-property.md) instead of interpreting the independent marginal outer cover as exact. Keep source, menu, label, tie and domain semantics. For a repeated interval workload consume a separately verified Algorithmic Design & Complexity frontier if available; otherwise solve the exact pairwise inequalities directly. Preserve the direct route and never assume the cross-Skill helper is installed. A singleton known property over a sound nonempty outer cover identifies only the declared property, not a true label, actual feasibility or causal event.
