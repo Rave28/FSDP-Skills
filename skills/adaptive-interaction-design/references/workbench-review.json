@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "workflow_id": "review-and-verify",
+  "library_id": "aid-workbench-starters",
+  "scope": "public",
+  "nodes": [
+    {
+      "id": "scan",
+      "operation": "scan",
+      "inputs": {},
+      "when": {}
+    },
+    {
+      "id": "review",
+      "operation": "review",
+      "inputs": {
+        "facts": "scan"
+      },
+      "when": {
+        "scan": [
+          "complete"
+        ]
+      }
+    },
+    {
+      "id": "verify",
+      "operation": "verify",
+      "inputs": {
+        "review": "review"
+      },
+      "when": {
+        "review": [
+          "complete"
+        ]
+      }
+    },
+    {
+      "id": "report",
+      "operation": "report",
+      "inputs": {
+        "verdict": "verify"
+      },
+      "when": {
+        "verify": [
+          "pass"
+        ]
+      }
+    },
+    {
+      "id": "repair",
+      "operation": "repair",
+      "inputs": {
+        "review": "review",
+        "verdict": "verify"
+      },
+      "when": {
+        "review": [
+          "complete"
+        ],
+        "verify": [
+          "fail"
+        ]
+      }
+    },
+    {
+      "id": "reverify",
+      "operation": "verify",
+      "inputs": {
+        "review": "repair"
+      },
+      "when": {
+        "repair": [
+          "complete"
+        ]
+      }
+    },
+    {
+      "id": "repaired-report",
+      "operation": "report",
+      "inputs": {
+        "verdict": "reverify"
+      },
+      "when": {
+        "reverify": [
+          "pass"
+        ]
+      }
+    },
+    {
+      "id": "limitations",
+      "operation": "limitations",
+      "inputs": {
+        "verdict": "reverify"
+      },
+      "when": {
+        "reverify": [
+          "fail"
+        ]
+      }
+    },
+    {
+      "id": "notes",
+      "operation": "notes",
+      "inputs": {},
+      "when": {}
+    }
+  ]
+}

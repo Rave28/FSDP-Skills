@@ -1,0 +1,13 @@
+{
+  "schema":1,
+  "case_id":"PONTIUS-ACTUAL-HISTORICAL-RECORDS-ONLY",
+  "scope":"Actual prior source exposure: both published groups known before fitting. Available historic records only; no fresh field acquisition menu supplied. This is not proof of impossibility of new acquisition.",
+  "lineage_complete_for_claim":true,
+  "menus_complete_for_model":true,
+  "groups":["history-A","history-B"],
+  "exposed_groups":["history-A","history-B"],
+  "current_goals":["low","high"],
+  "panels":{"A":{"cost":0,"groups":["history-A"],"goals":["low","high"]},"B":{"cost":0,"groups":["history-B"],"goals":["low","high"]}},
+  "current_menu":["A","B"],
+  "worlds":[{"id":"no_additional_records","observation":"none","development_groups":[],"revision_cost":0,"goals":[],"menu":[]}]
+}

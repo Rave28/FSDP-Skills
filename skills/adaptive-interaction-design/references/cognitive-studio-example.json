@@ -1,0 +1,329 @@
+{
+  "branch": "main",
+  "claims": {
+    "done": {
+      "contract": {
+        "contract": "dossier:exact-v1",
+        "inputs": [
+          {
+            "id": "a",
+            "pin": "1e9d0c297732d83472c8fb8dc600de9d4864b513b0976575006d45d9f1322f36",
+            "type": "fact"
+          }
+        ],
+        "operation": "dossier"
+      },
+      "level": "reviewed",
+      "supports": [
+        [
+          {
+            "id": "a",
+            "pin": "1e9d0c297732d83472c8fb8dc600de9d4864b513b0976575006d45d9f1322f36",
+            "type": "fact"
+          }
+        ]
+      ],
+      "value": "completed"
+    },
+    "hyp": {
+      "contract": "hyp",
+      "level": "hypothesis",
+      "supports": [
+        [
+          {
+            "id": "a",
+            "pin": "1e9d0c297732d83472c8fb8dc600de9d4864b513b0976575006d45d9f1322f36",
+            "type": "fact"
+          }
+        ]
+      ],
+      "value": 9
+    },
+    "x": {
+      "contract": "x",
+      "level": "reviewed",
+      "supports": [
+        [
+          {
+            "id": "a",
+            "pin": "1e9d0c297732d83472c8fb8dc600de9d4864b513b0976575006d45d9f1322f36",
+            "type": "fact"
+          },
+          {
+            "id": "b",
+            "pin": "1c69f9dc1c0caa364d98ab47d89eb74cc17952c2443bdefbd0016bf293f0343f",
+            "type": "fact"
+          }
+        ],
+        [
+          {
+            "id": "c",
+            "pin": "1a4e7160fdbba11178bc75aa4344b05dae0165d18be923461fb3b49c773e75ea",
+            "type": "fact"
+          }
+        ]
+      ],
+      "value": 4
+    },
+    "y": {
+      "contract": "y",
+      "level": "reviewed",
+      "supports": [
+        [
+          {
+            "id": "x",
+            "pin": "16162a719021c82c6d60257b170e665d87a1e44bc28a7158eae9a790bdf2e68d",
+            "type": "claim"
+          }
+        ]
+      ],
+      "value": 8
+    },
+    "z": {
+      "contract": "z",
+      "level": "reviewed",
+      "supports": [
+        [
+          {
+            "id": "language",
+            "pin": "88a53af8d248f9f3139a8870fe598ce67bab457899010c58f093c42efa5f92d5",
+            "type": "fact"
+          }
+        ]
+      ],
+      "value": "ar"
+    }
+  },
+  "effects": {
+    "wait": {
+      "identity": "attempt-1",
+      "status": "unknown"
+    }
+  },
+  "facts": {
+    "a": {
+      "kind": "local_observation",
+      "revision": "r1",
+      "source": "fixture-source",
+      "status": "admitted",
+      "value": 1
+    },
+    "b": {
+      "kind": "local_observation",
+      "revision": "r1",
+      "source": "fixture-source",
+      "status": "admitted",
+      "value": 2
+    },
+    "c": {
+      "kind": "local_observation",
+      "revision": "r1",
+      "source": "fixture-source",
+      "status": "admitted",
+      "value": 3
+    },
+    "language": {
+      "kind": "local_observation",
+      "revision": "r1",
+      "source": "fixture-source",
+      "status": "admitted",
+      "value": "ar"
+    },
+    "shared": {
+      "kind": "local_observation",
+      "revision": "r1",
+      "source": "fixture-source",
+      "status": "admitted",
+      "value": true
+    }
+  },
+  "mode": "actual",
+  "parent": null,
+  "planning": {
+    "model": {
+      "costs": {
+        "dossier": 2,
+        "joint": 5,
+        "price": 3,
+        "tech": 4,
+        "test": 4,
+        "wc": 1,
+        "we": 1,
+        "wt": 1
+      },
+      "panels": [
+        [
+          "dossier",
+          "tech",
+          "test",
+          "joint",
+          "price",
+          "wt",
+          "we",
+          "wc"
+        ]
+      ],
+      "routes": {
+        "C": [
+          [
+            "dossier",
+            "price",
+            "wc"
+          ]
+        ],
+        "E": [
+          [
+            "dossier",
+            "test",
+            "we"
+          ],
+          [
+            "dossier",
+            "joint",
+            "we"
+          ]
+        ],
+        "T": [
+          [
+            "dossier",
+            "tech",
+            "wt"
+          ],
+          [
+            "dossier",
+            "joint",
+            "wt"
+          ]
+        ]
+      }
+    },
+    "operations": {
+      "dossier": {
+        "contract": "dossier:exact-v1",
+        "effects": [],
+        "requires": [
+          {
+            "id": "a",
+            "pin": "1e9d0c297732d83472c8fb8dc600de9d4864b513b0976575006d45d9f1322f36",
+            "type": "fact"
+          }
+        ],
+        "retain": {
+          "id": "done",
+          "pin": "12f972a5dd6f58d3d7aae67a35ec44aeaff300fc7a885762b654b638ed8c0f51",
+          "type": "claim"
+        }
+      },
+      "joint": {
+        "contract": "joint:exact-v1",
+        "effects": [],
+        "requires": [
+          {
+            "id": "shared",
+            "pin": "72d2cab874764c96f7d17da38d19e55c635c4785fd561313ca8589b4bc31a86e",
+            "type": "fact"
+          }
+        ]
+      },
+      "price": {
+        "contract": "price:exact-v1",
+        "effects": [],
+        "requires": []
+      },
+      "tech": {
+        "contract": "tech:exact-v1",
+        "effects": [],
+        "requires": []
+      },
+      "test": {
+        "contract": "test:exact-v1",
+        "effects": [],
+        "requires": []
+      },
+      "wc": {
+        "contract": "wc:exact-v1",
+        "effects": [],
+        "requires": []
+      },
+      "we": {
+        "contract": "we:exact-v1",
+        "effects": [],
+        "requires": []
+      },
+      "wt": {
+        "contract": "wt:exact-v1",
+        "effects": [],
+        "requires": []
+      }
+    },
+    "target_contracts": {
+      "C": "C:v1",
+      "E": "E:v1",
+      "T": "T:v1"
+    }
+  },
+  "rules": [
+    {
+      "effects": [],
+      "goal": "E",
+      "id": "transfer-x",
+      "output_claim": "not_yet",
+      "output_contract": "not_yet",
+      "proposal": "use x in E",
+      "source": [
+        {
+          "id": "x",
+          "pin": "16162a719021c82c6d60257b170e665d87a1e44bc28a7158eae9a790bdf2e68d",
+          "type": "claim"
+        }
+      ],
+      "target_requires": [
+        {
+          "id": "b",
+          "pin": "1c69f9dc1c0caa364d98ab47d89eb74cc17952c2443bdefbd0016bf293f0343f",
+          "type": "fact"
+        }
+      ]
+    },
+    {
+      "effects": [],
+      "goal": "E",
+      "id": "transfer-hyp",
+      "output_claim": "new",
+      "output_contract": "new",
+      "proposal": "hypothesis",
+      "source": [
+        {
+          "id": "hyp",
+          "pin": "4b8cdb62110f006ba1620bfce26e7a0312a6f6c342a37e8b538ad30b3c88cf84",
+          "type": "claim"
+        }
+      ],
+      "target_requires": []
+    },
+    {
+      "effects": [
+        "wait"
+      ],
+      "goal": "E",
+      "id": "wait-rule",
+      "output_claim": "pending",
+      "output_contract": "pending",
+      "proposal": "waiting",
+      "source": [
+        {
+          "id": "x",
+          "pin": "16162a719021c82c6d60257b170e665d87a1e44bc28a7158eae9a790bdf2e68d",
+          "type": "claim"
+        }
+      ],
+      "target_requires": []
+    }
+  ],
+  "schema": 1,
+  "scope": {
+    "goal": "G",
+    "project": "P",
+    "workspace": "W"
+  }
+}

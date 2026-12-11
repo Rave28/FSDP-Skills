@@ -1,0 +1,159 @@
+{
+  "basis": "actual",
+  "branch": "local-v216-case",
+  "complete_menu": true,
+  "effects": {},
+  "goals": {
+    "optical_review": {
+      "contract": "Assemble exact source-bound support for optical_review (not a fresh scientific certificate)",
+      "routes": [
+        {
+          "contract": "Complete reviewed conjunction for this support bundle",
+          "cost": 0,
+          "effects": [],
+          "id": "optical_review:files",
+          "items": [
+            {
+              "id": "optical_model_original.json",
+              "pin": "e3e18553ca23d4a170fa879c056d6f850a6b2ca64271431a571c1a4d14e83dac"
+            },
+            {
+              "id": "optical_design_original.json",
+              "pin": "1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6"
+            },
+            {
+              "id": "PROOF_AND_USE.md",
+              "pin": "2bb16605b02c0ec75c4ec92bec50c75c801d110115ed16493cdae918d1b71cc2"
+            },
+            {
+              "id": "CROSS_COMPOSITION.json",
+              "pin": "79ce97c1baf463c83ea2c0dad85eef5ac2be812bb3e7cc8d18b755969fa04145"
+            }
+          ],
+          "lineage_complete": true,
+          "records": []
+        }
+      ]
+    },
+    "portable_both": {
+      "contract": "Assemble exact source-bound support for portable_both (not a fresh scientific certificate)",
+      "routes": [
+        {
+          "contract": "Complete reviewed conjunction for this support bundle",
+          "cost": 0,
+          "effects": [],
+          "id": "portable_both:files",
+          "items": [
+            {
+              "id": "pontius.csv",
+              "pin": "cbd6774c81838c5ee5cbb28041359e1e452183926fd9626d4a3b49b3f55b9718"
+            },
+            {
+              "id": "ROBUST_RESULT.json",
+              "pin": "5f1cf1743886e4f5b909f092c69be4faf54cabba5612b91c96528ce2c2be7e7b"
+            },
+            {
+              "id": "PROOF_AND_USE.md",
+              "pin": "2bb16605b02c0ec75c4ec92bec50c75c801d110115ed16493cdae918d1b71cc2"
+            },
+            {
+              "id": "optical_model_original.json",
+              "pin": "e3e18553ca23d4a170fa879c056d6f850a6b2ca64271431a571c1a4d14e83dac"
+            },
+            {
+              "id": "optical_design_original.json",
+              "pin": "1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6"
+            },
+            {
+              "id": "CROSS_COMPOSITION.json",
+              "pin": "79ce97c1baf463c83ea2c0dad85eef5ac2be812bb3e7cc8d18b755969fa04145"
+            }
+          ],
+          "lineage_complete": true,
+          "records": []
+        }
+      ]
+    },
+    "robust_review": {
+      "contract": "Assemble exact source-bound support for robust_review (not a fresh scientific certificate)",
+      "routes": [
+        {
+          "contract": "Complete reviewed conjunction for this support bundle",
+          "cost": 0,
+          "effects": [],
+          "id": "robust_review:files",
+          "items": [
+            {
+              "id": "pontius.csv",
+              "pin": "cbd6774c81838c5ee5cbb28041359e1e452183926fd9626d4a3b49b3f55b9718"
+            },
+            {
+              "id": "ROBUST_RESULT.json",
+              "pin": "5f1cf1743886e4f5b909f092c69be4faf54cabba5612b91c96528ce2c2be7e7b"
+            },
+            {
+              "id": "PROOF_AND_USE.md",
+              "pin": "2bb16605b02c0ec75c4ec92bec50c75c801d110115ed16493cdae918d1b71cc2"
+            }
+          ],
+          "lineage_complete": true,
+          "records": []
+        }
+      ]
+    }
+  },
+  "items": {
+    "CROSS_COMPOSITION.json": {
+      "cost": 0,
+      "pin": "79ce97c1baf463c83ea2c0dad85eef5ac2be812bb3e7cc8d18b755969fa04145",
+      "source": "return packet NEW_APPLICATION/CROSS_COMPOSITION.json",
+      "state": "verified"
+    },
+    "PROOF_AND_USE.md": {
+      "cost": 1,
+      "pin": "2bb16605b02c0ec75c4ec92bec50c75c801d110115ed16493cdae918d1b71cc2",
+      "source": "return packet NEW_APPLICATION/PROOF_AND_USE.md",
+      "state": "recoverable"
+    },
+    "ROBUST_RESULT.json": {
+      "cost": 0,
+      "pin": "5f1cf1743886e4f5b909f092c69be4faf54cabba5612b91c96528ce2c2be7e7b",
+      "source": "return packet NEW_APPLICATION/ROBUST_RESULT.json",
+      "state": "verified"
+    },
+    "optical_design_original.json": {
+      "cost": 1,
+      "pin": "1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+      "source": "return packet NEW_APPLICATION/optical_design_original.json",
+      "state": "recoverable"
+    },
+    "optical_model_original.json": {
+      "cost": 0,
+      "pin": "e3e18553ca23d4a170fa879c056d6f850a6b2ca64271431a571c1a4d14e83dac",
+      "source": "return packet NEW_APPLICATION/optical_model_original.json",
+      "state": "verified"
+    },
+    "pontius.csv": {
+      "cost": 0,
+      "pin": "cbd6774c81838c5ee5cbb28041359e1e452183926fd9626d4a3b49b3f55b9718",
+      "source": "return packet NEW_APPLICATION/pontius.csv",
+      "state": "verified"
+    }
+  },
+  "joint_panels": [
+    [
+      "optical_review:files",
+      "portable_both:files",
+      "robust_review:files"
+    ]
+  ],
+  "records": {},
+  "schema": 1,
+  "scope": {
+    "goal": "purpose-bound review and joint evidence offers",
+    "project": "AID-XA",
+    "workspace": "selected-return-support"
+  },
+  "separations": [],
+  "unit": "files to restore"
+}

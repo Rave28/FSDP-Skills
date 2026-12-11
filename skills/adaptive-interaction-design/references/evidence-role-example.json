@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "contract_id": "synthetic-study-v1",
+  "as_of": 5,
+  "history_complete": true,
+  "evidence": {
+    "report-A": {"revision": "r1", "roots": ["run-A"], "state": "held", "available_at": 1},
+    "summary-A": {"revision": "r1", "roots": ["run-A"], "state": "held", "available_at": 2},
+    "sealed-B": {"revision": "r1", "roots": ["run-B"], "state": "held", "available_at": 3},
+    "offered-C": {"revision": "r1", "roots": ["run-C"], "state": "offered", "available_at": 6}
+  },
+  "history": [],
+  "roles": {
+    "analysis": {
+      "quota": 1, "eligible": {"report-A": "r1"}, "blocked_tags": [],
+      "emits_tags": ["development"], "phase": "now", "kind": "use", "distinct_roots": true
+    },
+    "reserve": {
+      "quota": 1, "eligible": {"summary-A": "r1", "sealed-B": "r1", "offered-C": "r1"},
+      "blocked_tags": ["development", "opened"], "emits_tags": [],
+      "phase": "future", "kind": "reserve", "distinct_roots": true
+    },
+    "shared-review": {
+      "quota": 1, "eligible": {"report-A": "r1"}, "blocked_tags": [],
+      "emits_tags": ["reviewed"], "phase": "now", "kind": "use", "distinct_roots": true
+    }
+  },
+  "exclusive": [],
+  "locked": {}
+}

@@ -1,9 +1,14 @@
 ---
 name: context-engineering
-description: Select, preserve and correctly utilize task-relevant context in sustained scientific, software, writing or other work. Use at substantial starts/transitions, to prevent or repair context loss/degradation/drift, preserve exact premises, evidence and constraints, recover handoffs, adapt to changed goals, assumptions, permissions or decisions, or learn from consequential corrections. Maintain recoverable history and a dynamic live projection; retain dependencies, revise affected conclusions, preserve independent progress, use concise response-level anchors, and reconsider deferred objectives at meaningful re-entry events. Check decision sufficiency, actual applicability and expected action influence; selectively recover needed evidence or use a reversible exploration view when fixation matters. Do not trigger for routine standalone answers, retrieval alone or indiscriminate memory audits; no hidden capacity, automatic persistence, authority or native context control.
+description: Select, preserve and correctly utilize task-relevant context in sustained scientific, software, writing or other work. Use at substantial starts/transitions, to prevent or repair context loss/degradation/drift, preserve exact premises, evidence and constraints, recover handoffs, adapt to changed goals, assumptions, permissions or decisions, or learn from consequential corrections. Maintain recoverable history and a dynamic live projection; retain dependencies, revise affected conclusions, preserve independent progress, use concise response-level anchors, and reconsider deferred objectives at meaningful re-entry events. Check decision sufficiency, actual applicability and expected action influence; selectively recover needed evidence or use a reversible exploration view when fixation matters. Do not trigger for routine standalone answers, retrieval alone or indiscriminate memory audits; no hidden capacity, automatic persistence, authority or native context control. Multi-checkpoint receiver admission.
 ---
 
-# Context Engineering — v2.4-local consumer-bound recovery candidate
+# Context Engineering — v2.5-local reconciled consumer projection and PKCA continuity (2026-12-11)
+
+## Integrated continuity role (R4-XA candidate): Context selection and live-view owner
+
+At a material continuity event (handoff, resume, goal/premise revision or knowledge admission), use the [integrated continuity workflow](references/continuity-workflow.md). Own the semantic selection and admission of the live view; keep its retained knowledge/source view separate. Consume source/lineage findings from the retrieval and recovery owners; hand the same selected anchors, applicability, gaps and ready obligations to the existing checkpoint owner or PKH assembler. Do not create a second independently edited state, run all Skills, or use a checker as the primary task. If the current context is sufficient, proceed directly. Bind the receiving purpose, requested coverage and transport separately. For knowledge reuse return the exact applicable claim or operation, conditions and negative boundary to the destination task; record whether it was actually used. Never turn reference knowledge into a source-project next action or silently discard the retained corpus. Reuse accepted owner results without duplicate reads when sufficient. On a changed receiving question, distinguish an exact historical view receipt from the property that its admitted contents establish: derive directly when the entire support is already present; retrieve only unresolved or freshness-sensitive dependencies. Keep the old receipt bound to its old query and preserve shared relations and negative boundaries. At material folding or changed criteria, retain a compact re-entry handle for viable nonselected/deferred alternatives (reason, support, criterion and change trigger). Do not equate nonselection or unavailable evidence with refutation; reopen only eligible affected alternatives.
+
 
 Select context for the next useful intellectual operation. Do not equate more context, fewer words, a fresh conversation, or a rules file with improved reasoning. Preserve sufficient information and provenance without forcing a fixed line budget or a new session.
 
@@ -94,10 +99,31 @@ For the v2.0 research basis, tradeoffs and adoption limits, consult [adaptive co
 
 ## Property survival under a changed stochastic input
 
-Retained additive enrichment from FSDP V1.4a, 2026-11-30.
+Local additive enrichment candidate FSDP V1.4a, 2026-11-30; the original base heading and trigger remain unchanged.
 
 When a source or model changes, distinguish a historically valid theorem, a currently sufficient support and an exact instance-bound receipt. Reuse the existing retained-support contract only on reviewed support routes; preserve independent properties while reopening affected ones. See [stochastic retained-support case](references/retained-support-stochastic-case.md). Do not treat a matching projection as proof of hidden assumptions, or a missing receipt as falsity. No duplicate context store.
+
 
 ## Optional consumer-bound projection after recovery
 
 When a partial lineage report feeds a consequential current task, independently bind the receiving question and scope, then select its required current slots and their actual dependency closure. Do not use `last_verified_record` to fill a current gap, inherit parent/sibling changes, or elevate source-reported evidence. An unrelated unresolved slot need not block a sufficient selected operation. For explicit records use [consumer-bound recovery projection](references/consumer-bound-recovery-projection.md) and optional `scripts/project_recovered_context.py`: bind exact source/event identities and separate report identity from the selected packet digest used by the consumer. Preserve property-level retention through the existing retained-support contract, rather than declaring all equal-valued records interchangeable. No new compulsory pipeline, native context delivery or semantic/authority certification.
+
+## Optional COC historical-view reuse (transfer candidate 01)
+
+When the receiving question matches a previously source-checked historical view, avoid re-reading its source chain if the independently admitted request, root and receipt pins still match and no fresh verification is required. Use [optional COC context port](references/coc-transfer-01.md) for exact declared selectors and prepared-view reuse. Recheck current permissions and semantic sufficiency separately; do not replace `retained_support` or the lineage/current-source checks. Direct selection is the default when sufficient; missing shared runtime is not a blocker.
+
+## PKCA/2 continuity interoperability (additive candidate, 2026-12-08)
+
+At a consequential project/branch transition, distinguish origin, governing goals, current state, imports and obligations. Admit only the independently bound receiver snapshot and actually applicable dependency supports. Use `project`, `admit`, `receive` or `workfront` in [PKCA/2 contract](references/pkca-contract.md) where reviewed normalized records make exact checks useful. Preserve old negative/protected/history records and do not copy parent-local later events; revalidate affected current consumers, not unrelated branches. Keep existing retained-support, consumer-bound recovery, and semantic judgment unchanged.
+
+The shared module `scripts/pkca.py` is an optional deterministic checker, not a second state store or an executor. Use direct reasoning when no normalized record is needed. No native access, installed configuration, authority or external mutation follows from this candidate.
+
+
+## Optional PKCA multi-checkpoint re-entry (PKCA-003 candidate)
+
+For a consequential receiving boundary with missing intermediate checkpoints, independently bind the selected branch, exact target and required retained records. Use the optional receiver only for the declared selected view; reconstructing it does not admit raw historical claims or permissions. Reject goal/branch substitutions, and allow work that does not depend on missing sources. See [PKCA re-entry contract](references/pkca-reentry.md) and the optional local helper `scripts/pkca_reentry.py`. Use the existing direct/native route when sufficient; no installation, native retrieval, merge, or authorization follows from the helper.
+
+
+## Optional PKCA source-bound receiver (PKCA-004 candidate)
+
+When a receiving snapshot needs exact source-grounded anchors, establish a separately pinned reviewed JSON selector contract and use the optional source-view compiler. Keep current slots, historical records and missing-source gaps distinct; never derive expected pins from the packet under review. Use [source-bound receiver](references/pkca-source-view.md) and optional `scripts/pkca_source_view.py`. Prefer direct source review if sufficient.

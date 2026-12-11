@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "case_id": "PONTIUS-PROSPECTIVE-DECLARED-MENU",
+  "scope": "Hypothetical offered acquisition panels and costs, not observed availability or field evidence. Required freshness means no declared primitive-group exposure before each new evaluation. No probabilities. Later revisions and observations are exogenous to first decision in this model.",
+  "lineage_complete_for_claim": true,
+  "menus_complete_for_model": true,
+  "groups": ["history-A","history-B","c","d","g","h","k"],
+  "exposed_groups": ["history-A","history-B"],
+  "current_goals": ["low","high"],
+  "panels": {
+    "C0":{"cost":2,"groups":["c"],"goals":["low","high"]},
+    "D":{"cost":3,"groups":["d"],"goals":["low","high"]},
+    "CL":{"cost":2,"groups":["c"],"goals":["low","high"]},
+    "CH":{"cost":2,"groups":["c"],"goals":["low","high"]},
+    "G":{"cost":6,"groups":["g"],"goals":["low","high"]},
+    "H":{"cost":7,"groups":["h"],"goals":["low","high"]},
+    "K":{"cost":8,"groups":["k"],"goals":["low","high"]}
+  },
+  "current_menu": ["C0","D"],
+  "worlds": [
+    {"id":"low","observation":"low","development_groups":["history-A"],"revision_cost":0,"goals":["low","high"],"menu":["CL","G","K"]},
+    {"id":"high","observation":"high","development_groups":["history-B"],"revision_cost":0,"goals":["low","high"],"menu":["CH","H","K"]}
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "task": "SE_VERSION_RECONCILE_AID_CE_20261211",
+  "base_commit": "0e010bd636cd7e8f00aa61321023f7890a3b7f07",
+  "base_tree": "8cc5bfe9a2c882abeb85f822f6f1b446b68ad540",
+  "scope": "Two admitted general skills only. No protected evaluations, personal registry, private archives, new functionality or native installation.",
+  "owners": {
+    "adaptive-interaction-design": {
+      "version": "2.18+EDAR.1-KT.R2",
+      "reader_entry_sha256": "73f1fba2e7ec18b5b125d625744df888268899657998c269078abe7c4723d55d",
+      "source": "Observed mounted reader closure, 112 files; original 306125-byte historical skill archive receipt 31419238e4f1651aab0f4cc759fb80c920c09768987e1e80923fd9e637a65924, raw archive access denied. Do not equate rebuilt archive with original.",
+      "files": 112,
+      "repo_unchanged": 16,
+      "repo_changed": 2,
+      "repo_added": 94,
+      "package_sha256": "2b5fded0adf6a761ce4b93ff51889299e0f24b6a65f121763daa1c632852f23a",
+      "local_python_tests": 236,
+      "local_js_tests": 14,
+      "workbench_parity": {
+        "compile": 384,
+        "recover": 216,
+        "adverse": 324
+      },
+      "historical_studio_tests": "8 retained, not replayed: original STUDIO_DATA fixture unavailable; prior producer receipt reports 22 JS tests, not a current run."
+    },
+    "context-engineering": {
+      "version": "2.5-local",
+      "reader_entry_sha256": "89d30d59121b8a80bc6a161d78930fc7b75ae193e960da99c2497d359534ff58",
+      "source": "Observed mounted 58-file reader closure; PKCA_UNIFY_01_NINE_SKILLS_ONLY_20261208_V1.zip SHA256 e86c57587e919002abadb897c67ce2473ed3042304da4fc03ee858d125332869, nested CE package 4645026b24c285ff38dc85c495b6744e4fbf0552d414c4b92f67de95a46d6ae8; 57/58 match reader, icon differs. Retain repository icon, both prior icons remain recoverable.",
+      "files": 61,
+      "repo_unchanged": 52,
+      "repo_changed": 1,
+      "repo_added": 8,
+      "package_sha256": "e11491519501f0bae5d5fab20bb8914130fc838a154030120128d1b26d9db669",
+      "local_python_tests": 175,
+      "pkca_selected_probes": 7
+    }
+  },
+  "rollback": "Revert the scoped PR or rebuild prior pinned main. Original reader files retained locally; no installed skill mutation.",
+  "limitations": "Local two-owner projection and exact blob verification, not a full local repository checkout. CI must run full repository validation before merge. No live UI or model performance claim."
+}

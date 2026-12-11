@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "scope": {"project":"AID-FDL-04-demo","branch":"local-candidate","goal":"Retain independent evidence and select the next read-only verification request under declared revision uncertainty","model_id":"fdl04-conditional-review-v1"},
+  "basis":"Synthetic finite model. The three worlds are deliberately exhaustive only for this exercise. No actual project state, authority, user identity or live tool permission is inferred.",
+  "complete":true,
+  "targets":["independent","dependent","joint-conflict","blocked"],
+  "actions":[
+    {"id":"retain-notes","target":"independent","kind":"analysis","request":"احفظ نتيجة الملاحظات المستقلة؛ تحقق من سندها الخاص ولا تعِد العمل المكتمل.","inputs":{"notes":"fixture:independent-notes-r1"},"steps":[{"id":"inspect-notes","requires":["notes"],"provides":"support","contract_ref":"fixture:inspect-independent-support-v1"},{"id":"retain","requires":["support"],"provides":"retention-plan","contract_ref":"fixture:retain-if-sufficient-v1"}],"blocked_by":[]},
+    {"id":"refresh-report","target":"dependent","kind":"draft","request":"حدّث التقرير وحده بعد فحص مخرجات المراجعة السابقة؛ لا تعِد التحقق من المصدر دون سبب.","inputs":{"report":"fixture:report-r1"},"steps":[],"blocked_by":[]},
+    {"id":"refresh-source","target":"dependent","kind":"plan","request":"استرجع نسخة المصدر الصحيحة ثم أعد فحص التبعيات المتأثرة فقط؛ لا تسقط الملاحظات المستقلة.","inputs":{"source":"fixture:source-r2"},"steps":[],"blocked_by":[]},
+    {"id":"a","target":"joint-conflict","kind":"analysis","request":"اطلب الفحص A في النطاق التجريبي فقط.","inputs":{},"steps":[],"blocked_by":[]},
+    {"id":"b","target":"joint-conflict","kind":"analysis","request":"اطلب الفحص B في النطاق التجريبي فقط.","inputs":{},"steps":[],"blocked_by":[]},
+    {"id":"c","target":"joint-conflict","kind":"analysis","request":"اطلب الفحص C في النطاق التجريبي فقط.","inputs":{},"steps":[],"blocked_by":[]},
+    {"id":"retry","target":"blocked","kind":"read_check","request":"اطلب فحصًا جديدًا بعد تسوية الأثر السابق (ليس إعادة تنفيذ للأثر).","inputs":{},"steps":[],"blocked_by":["prior-run"]}
+  ],
+  "questions":[
+    {"id":"source_changed","cost":1,"prompt":"هل تغيرت نسخة المصدر وفق السجل المقبول؟"},
+    {"id":"language_changed","cost":1,"prompt":"هل تغيرت لغة التقرير وفق السجل المقبول؟"},
+    {"id":"exact_case","cost":3,"prompt":"ما حالة التغيير الموثقة ضمن الحالات الثلاث؟"},
+    {"id":"irrelevant","cost":0,"prompt":"هل تغيرت سمة عرض لا تؤثر في العقد؟"}
+  ],
+  "worlds":[
+    {"id":"language-only","eligible":["retain-notes","refresh-report","a","b","retry"],"answers":{"source_changed":"no","language_changed":"yes","exact_case":"language-only","irrelevant":"same"}},
+    {"id":"source-only","eligible":["retain-notes","refresh-source","b","c","retry"],"answers":{"source_changed":"yes","language_changed":"no","exact_case":"source-only","irrelevant":"same"}},
+    {"id":"both","eligible":["retain-notes","refresh-source","a","c","retry"],"answers":{"source_changed":"yes","language_changed":"yes","exact_case":"both","irrelevant":"same"}}
+  ],
+  "effects":[{"id":"prior-run","state":"unknown","ref":"fixture:unresolved-earlier-effect"}]
+}

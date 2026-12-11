@@ -1,0 +1,20 @@
+# ESCD11 finite evidence kernel (FEK/1)
+
+A bounded, deterministic local Python candidate; no installation, provider access, or native model memory. The consumer defines a finite nonempty set of stable record IDs, record-content SHA-256 pins, source identity/revision and a trusted evaluator contract. A record may be an object, a candidate world, or a passage; the consumer must specify which. Never equate corpus coverage with world truth.
+
+An atom is an exact identifier under a fixed evaluator contract. Its evidence is a pair of masks L,U with L subset U subset universe. L: proved true; complement U: proved false; U-L: unresolved. A missing atom starts unknown. An expression is an explicit tuple/tree (`atom`, `not`, `and`, `or`), not executable text. Pointwise interval Boolean algebra is sound, not necessarily sharp under correlated unknowns; exact atomic evaluation makes it exact. Empty selection is NO_MATCH, not authorization or vacuous acceptance. Missing evidence never becomes negative evidence.
+
+Operations:
+* `Evidence.evaluate(expr)` returns sound masks; `summary` returns bounds and evidence-state counts, not semantic claims or authority.
+* `Fiber.pullback(parent_evidence, child, evaluator)` only under an independently admitted complete nonempty fiber map and existential atom relation (parent atom iff some child atom). A parent's false proves all its children false; a true singleton proves its child true; other children remain unknown. Does not preserve positive conjunctions across children. Reverse `aggregate` transports child bounds to parent existential bounds.
+* `Evidence.refine(expr, reader, max_rows=None)` requests only root-unresolved rows and their unknown atom IDs; the adapter provides complete exact booleans on those row pins. A batch is admitted atomically; unexpected/missing records, conflicting facts, or bad pin cause rejection. No `eval`, arbitrary source execution, or automatic provider calls. A complete refinement resolves the target, not necessarily every atom. Fixed deterministic row order; not globally acquisition-optimal.
+* `Evidence.rebind(new_domain, new_evaluator)` preserves atom facts only for the same source family, exact stable row ID/content and identical evaluator contract; new/changed rows unknown, deleted rows dropped. Changed evaluator contract clears facts. Completeness and row-content sufficiency must be externally admitted. It is not a proof that two different contracts mean the same thing.
+* `dump/load` serialized evidence bound to schema, domain and evaluator. Receiver supplies an independently trusted expected packet SHA-256 and expected domain/evaluator pins. Hash checks prove byte identity, not semantic truth or producer authentication.
+
+Domain-specific evidence generators remain responsible for their proofs, data completeness, joint variables and access restrictions. No native COC ABI or integration asserted.
+
+## Implemented extensions after measured repeated-read failure
+
+`plan_many(expressions, max_rows)` compiles separate target obligations into one union of unresolved row/atom requests. `refine_many` consumes one batch; a reader can read each requested row once. A budget is a number of requested rows, not an authorization to read the complete source. `resolve_many` chooses bulk on equal/greater projected payload only if the caller supplies a bulk callback and no row budget. Otherwise selective or explicit no-access partial result. This payload rule is not a runtime optimizer. Batch planning can request atoms that would be avoidable under sequential short-circuit refinement; the exact direct route is an admissible alternative.
+
+`fek_port.invoke` is a local JSON-compatible candidate port. It independently binds caller-supplied domain/evaluator/packet pin, validates request shape, and supports `inspect`, `plan`, `resolve`. Reader and cost contracts are injected by trusted caller; request data cannot create access. Returns a structured response and new packet bytes. Native COC ABI was not recovered or tested.

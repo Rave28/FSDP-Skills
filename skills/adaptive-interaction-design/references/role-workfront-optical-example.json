@@ -1,0 +1,857 @@
+{
+  "basis": "scenario",
+  "branch": "local-v216-case",
+  "complete_menu": true,
+  "effects": {},
+  "goals": {
+    "current": {
+      "contract": "Separate record role for both original FDL18 target tolerances: healthy",
+      "routes": [
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "current:400:0,650:0",
+          "items": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "current:400:0,700:0",
+          "items": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "current:400:0,750:0",
+          "items": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "current:450:0,650:0",
+          "items": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "current:450:0,700:0",
+          "items": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "current:450:0,750:0",
+          "items": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "current:500:0,750:0",
+          "items": [
+            {
+              "id": "500:0",
+              "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "500:0",
+              "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ]
+        }
+      ]
+    },
+    "erasure_reserve": {
+      "contract": "Separate record role for both original FDL18 target tolerances: known_erasure",
+      "routes": [
+        {
+          "contract": "Reviewed both-target known_erasure panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "erasure_reserve:400:0,450:0,650:0,700:0",
+          "items": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target known_erasure panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "erasure_reserve:400:0,450:0,650:0,750:0",
+          "items": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target known_erasure panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "erasure_reserve:400:0,450:0,700:0,750:0",
+          "items": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target known_erasure panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "erasure_reserve:400:0,500:0,650:0,750:0",
+          "items": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "500:0",
+              "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "500:0",
+              "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target known_erasure panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "erasure_reserve:400:0,500:0,700:0,750:0",
+          "items": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "500:0",
+              "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "500:0",
+              "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target known_erasure panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "erasure_reserve:450:0,500:0,650:0,750:0",
+          "items": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "500:0",
+              "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "500:0",
+              "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target known_erasure panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "erasure_reserve:450:0,500:0,700:0,750:0",
+          "items": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "500:0",
+              "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "500:0",
+              "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ]
+        }
+      ]
+    },
+    "later_check": {
+      "contract": "Separate record role for both original FDL18 target tolerances: healthy",
+      "routes": [
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "later_check:400:0,650:0",
+          "items": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "later_check:400:0,700:0",
+          "items": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "later_check:400:0,750:0",
+          "items": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "400:0",
+              "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "later_check:450:0,650:0",
+          "items": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "650:0",
+              "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "later_check:450:0,700:0",
+          "items": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "700:0",
+              "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "later_check:450:0,750:0",
+          "items": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "450:0",
+              "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ]
+        },
+        {
+          "contract": "Reviewed both-target healthy panel; exact source 1016986bb540760e69125b52945d37108ac551c816eb7512e99b0786066035e6",
+          "cost": 0,
+          "effects": [],
+          "id": "later_check:500:0,750:0",
+          "items": [
+            {
+              "id": "500:0",
+              "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ],
+          "lineage_complete": true,
+          "records": [
+            {
+              "id": "500:0",
+              "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+            },
+            {
+              "id": "750:0",
+              "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "items": {
+    "400:0": {
+      "cost": 1,
+      "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8",
+      "source": "FDL18 reviewed offered wavelength 400 nm; hypothetical record 400:0",
+      "state": "prospective"
+    },
+    "450:0": {
+      "cost": 1,
+      "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c",
+      "source": "FDL18 reviewed offered wavelength 450 nm; hypothetical record 450:0",
+      "state": "prospective"
+    },
+    "500:0": {
+      "cost": 1,
+      "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6",
+      "source": "FDL18 reviewed offered wavelength 500 nm; hypothetical record 500:0",
+      "state": "prospective"
+    },
+    "550:0": {
+      "cost": 1,
+      "pin": "c69d79bbd0668577e44f17b74820b1022a672d03b3740844d640eb74e339b798",
+      "source": "FDL18 reviewed offered wavelength 550 nm; hypothetical record 550:0",
+      "state": "prospective"
+    },
+    "600:0": {
+      "cost": 1,
+      "pin": "a9227805bbecbe5eba0f90e21cc40faef418cc462588667aae8b13bc91449514",
+      "source": "FDL18 reviewed offered wavelength 600 nm; hypothetical record 600:0",
+      "state": "prospective"
+    },
+    "650:0": {
+      "cost": 1,
+      "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e",
+      "source": "FDL18 reviewed offered wavelength 650 nm; hypothetical record 650:0",
+      "state": "prospective"
+    },
+    "700:0": {
+      "cost": 1,
+      "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de",
+      "source": "FDL18 reviewed offered wavelength 700 nm; hypothetical record 700:0",
+      "state": "prospective"
+    },
+    "750:0": {
+      "cost": 1,
+      "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52",
+      "source": "FDL18 reviewed offered wavelength 750 nm; hypothetical record 750:0",
+      "state": "prospective"
+    }
+  },
+  "joint_panels": [
+    [
+      "current:400:0,650:0",
+      "current:400:0,700:0",
+      "current:400:0,750:0",
+      "current:450:0,650:0",
+      "current:450:0,700:0",
+      "current:450:0,750:0",
+      "current:500:0,750:0",
+      "erasure_reserve:400:0,450:0,650:0,700:0",
+      "erasure_reserve:400:0,450:0,650:0,750:0",
+      "erasure_reserve:400:0,450:0,700:0,750:0",
+      "erasure_reserve:400:0,500:0,650:0,750:0",
+      "erasure_reserve:400:0,500:0,700:0,750:0",
+      "erasure_reserve:450:0,500:0,650:0,750:0",
+      "erasure_reserve:450:0,500:0,700:0,750:0",
+      "later_check:400:0,650:0",
+      "later_check:400:0,700:0",
+      "later_check:400:0,750:0",
+      "later_check:450:0,650:0",
+      "later_check:450:0,700:0",
+      "later_check:450:0,750:0",
+      "later_check:500:0,750:0"
+    ]
+  ],
+  "records": {
+    "400:0": {
+      "groups": [
+        "wavelength:400"
+      ],
+      "pin": "bedd1ad1096227cbabf46d96ab0f61e38e098decfc40fbbae71f9c543fc65fc8"
+    },
+    "450:0": {
+      "groups": [
+        "wavelength:450"
+      ],
+      "pin": "e899ade6e9e09a429631fa78e59823aabd07966e3680cb2264c43cc71df1e32c"
+    },
+    "500:0": {
+      "groups": [
+        "wavelength:500"
+      ],
+      "pin": "56bf7dc1d2c85980d8c85a78b08889c76104c0818471b0b284bd66a975809bc6"
+    },
+    "550:0": {
+      "groups": [
+        "wavelength:550"
+      ],
+      "pin": "c69d79bbd0668577e44f17b74820b1022a672d03b3740844d640eb74e339b798"
+    },
+    "600:0": {
+      "groups": [
+        "wavelength:600"
+      ],
+      "pin": "a9227805bbecbe5eba0f90e21cc40faef418cc462588667aae8b13bc91449514"
+    },
+    "650:0": {
+      "groups": [
+        "wavelength:650"
+      ],
+      "pin": "8147552d4a6743af410d1b92e7bd350d7dc9397259692816e7452df804e13b7e"
+    },
+    "700:0": {
+      "groups": [
+        "wavelength:700"
+      ],
+      "pin": "22ba81bdbc38f7693aca72471157687b5faadabfea1751e0507230de4016b6de"
+    },
+    "750:0": {
+      "groups": [
+        "wavelength:750"
+      ],
+      "pin": "f702fdeb178e4058a139d49eeb25ca5cb74f6aaa43819591bc3933c878da4a52"
+    }
+  },
+  "schema": 1,
+  "scope": {
+    "goal": "purpose-bound review and joint evidence offers",
+    "project": "AID-XA",
+    "workspace": "FDL18-three-roles"
+  },
+  "separations": [
+    {
+      "goals": [
+        "current",
+        "erasure_reserve"
+      ],
+      "mode": "record"
+    },
+    {
+      "goals": [
+        "current",
+        "later_check"
+      ],
+      "mode": "record"
+    },
+    {
+      "goals": [
+        "erasure_reserve",
+        "later_check"
+      ],
+      "mode": "record"
+    }
+  ],
+  "unit": "record opportunities"
+}
