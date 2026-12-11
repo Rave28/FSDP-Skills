@@ -1,5 +1,9 @@
 # Changelog
 
+## SE-KCAP-04 — anchored support and expectation certificates (2026-12-11)
+
+Reconcile `certified-generative-observer` to 1.12-local. Preserve all 46 repository non-entrypoint files and all 54 later local non-entrypoint resources; restore the affine-correction and rank-reduction functions. Add optional finite zero-moment support compilation, composable nonnegative certificates, exact witness verification and constant/variable target certificates. Local and extracted tests 105/105; 184 fresh finite models and 552 target comparisons. Singles exact in 143 cases, pairs in 169, direct dual composition needed in 15; direct LP remains stronger for sharp endpoints. No general speed, continuum lift, native install or model-benefit claim. Source, preservation, scope and rollback: `provenance/conversation-integrations/SE_KCAP_04_20261211.json`. Full unchanged PR and main CI required.
+
 ## SE-KCAP-03 — shared-child conjunction evidence (2026-12-11)
 
 Reconcile `target-first-inference` to 1.6-local. Preserve all 22 prior non-entrypoint resources, frontmatter, and existing HXSK/ARS/shared-scalar functions. Add exact minimum signed-conjunction count, rowwise possibility/certainty, and Hall cut under a complete common child universe with independently admissible cardinality-bounded atom columns. Use a direct formula when observation masks coincide. Local and extracted tests 42/42, 5,120 exact independent flow/attainment checks, five sharper heterogeneous minima including one additional existential certificate; common-mask negative result retained. Source, scope, verification and rollback: `provenance/conversation-integrations/SE_KCAP_03_20261211.json`. No native FEK/COC registration, acquisition or model benefit claim. Full unchanged PR and main CI required.
