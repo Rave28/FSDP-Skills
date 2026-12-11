@@ -2171,12 +2171,13 @@
     },
     {
       "files": {
-        "SKILL.md": "74e358ae4b4ebbc932313aa50764baee3a0841125cfdac5885dfa1b2fec369a2",
+        "SKILL.md": "f4875dcb7661e72ce7c9e24f1f54f775390a5ac362c95009fc1a4afd34afaa19",
         "agents/openai.yaml": "b2e7376290f4fd04f92a63119d5a913fac88d40cd047910e1ee18d3789a8d8f2",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "examples/at-boundary.json": "ca8ddee9bcdbc9091ba0e78c8b112ba32ab466e7139fe16d9a619f0b4f6da319",
         "examples/centered-sensor-design.json": "68b927c67290632768ee5a46527b0cb5ad80f6743533dc1cbb62c6691a6328a7",
         "examples/existing-target.json": "d1cbafa72276ca9f589ae15cdaa7a43c1ca004880df522bf1cffefce5b169da8",
+        "examples/fault-tolerant-design.json": "0f52bc21281358f66e0ce8b2f37910eacb3499f8078b7a87c5d679534e56967f",
         "examples/joint-record-parity.json": "02543878624548382e7377a3c021729a00c18d5a4aa917aab1932ae681218f15",
         "examples/matched-nuisance.json": "6c60330a5de371d2a83d2e8fefdbeac45d59c878ec614caa9c9eb78d94edaba4",
         "examples/path-target-design.json": "c7a616a448e1d6969776b6f79d2ba17767849b105d5dd21919dda4b20adbd5d0",
@@ -2187,6 +2188,7 @@
         "references/centered-minimax-observation.md": "d8944fb4dead8a41ba61403cef88e11b183144221fd1f6c72cc371cbff72f93c",
         "references/control-to-claim.md": "91a66f704b170642984612871c8f17e11e8f15c8ae0893013678727e989f8174",
         "references/cumulative-reference-and-deadline.md": "97d8076d6f656f9d9f47ffaca1bac9ed7cfb6f975d5cd4a341348e00e5b07fce",
+        "references/fault-tolerant-affine-design.md": "c4b9088a6cefa27e811050d5889bbdc0c3fab37c5d720017a1d9d8bd01eff6f3",
         "references/joint-observation-conservation-design.md": "fea803df99528597827a09e0699a578dc86f48268d1a13238a306de8979bae67",
         "references/joint-record-decision-design.md": "a9007bf2dd89ad70afc6d2edcfa8588a644089b4399a4e5bad8f05023ec36284",
         "references/matched-nuisance-inference.md": "62e85a9fa616283e779d758a47307c8ac1be4c4ee515ac9f596af80f53e1a89c",
@@ -2205,6 +2207,7 @@
         "scripts/alias_design.py": "1fa2c7a2dc7bae9ff8533e8f48048568b99273a1d0f28d502b939f0ae038bfab",
         "scripts/centered_sensor_design.py": "bf7ca39fbd4f9ac4c81d6810187d3c2bfa5cb005a05c550d89d42cfa8f6d1984",
         "scripts/decision_frontier.py": "245579d756623acdb5a2a16d2d85fb574125af92a20284ff5e87fee0e34b969a",
+        "scripts/fault_tolerant_design.py": "d18e77323c3700078b0768fd170ae56497c737eebcf9c27f8d37b44d20bc8382",
         "scripts/finite_target_design.py": "2b4c7d3ab8fd314becfb256041f4e0653a4017ad6d39366ac88431a00b067b60",
         "scripts/matched_nuisance.py": "0159771c1624280af68db78a6e8aefb7b90a07ae9db9ece64f3301910ebadb68",
         "scripts/path_observability.py": "29b04d7436b6bda0e59ef3f1544927a02b6eb73d95e35df4f8a1c1b47da9a4dd",
@@ -2214,18 +2217,20 @@
         "scripts/test_alias_design.py": "2d1691c8c5ccf6c232264b70e810806803bc3b70aa95ff527fc633ed4f8e57cb",
         "scripts/test_centered_sensor_design.py": "d5f71adeb590a23a186352dae19125d8ccbd9ff42cc36e72229fd8554b4a5d31",
         "scripts/test_decision_frontier.py": "0495b38bf195dc77e4dfd64aaa47b7f64cc5062c5b464992b49d792f471a7fb3",
+        "scripts/test_fault_tolerant_design.py": "fff60ac36c207aeb1b71639c13c8cf09c4a1d7974c8994b1a14945e2256daa83",
         "scripts/test_finite_target_design.py": "7081000153c7985cac78c47325bb74a91ae8da237d8bc1d076347434918aef43",
         "scripts/test_matched_nuisance.py": "599e08ed46ec7faa19b71738b5a27a3d1ca65277914fd7f72d8ca2b611e849d2",
         "scripts/test_path_observability.py": "73d9da1e9311a382dd1aac6d5f825c6e408858c0ec8d7353933bb331743be9a8",
         "scripts/test_rowspace_target.py": "fb08ca0d4c1d001610c75f97251904ccd68ef81c445e78e236e002e61be6b7b4",
         "scripts/test_shared_calibration.py": "4d781891db4aa5aab5f5166537aa8c1e17ec4502c30fee241d6c4de101306854"
       },
-      "last_change_note": "Reconcile thirteen historical maps; preserve 44 source paths, exclude two compiled caches, add optional exact centered minimax measurement design and optimal affine estimator. 111 baseline and 16 new tests; 3,024 finite oracle cases.",
+      "last_change_note": "SE-KCAP-05: exact fixed-schedule affine drift and sparse corruption radius; 127 inherited + 11 new tests; 240 fresh exact comparator cases; preserve 47 non-entrypoint files.",
       "name": "fsdp-observability-design",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "387d5dc6ac367585e3bedbf7fb4442e660cc83190188a674861b04e873694770",
       "source": "provenance/reconciliation/fsdp-observability-design.json",
       "status": "ADMITTED",
-      "version": "2.14"
+      "version": "2.15"
     },
     {
       "files": {
