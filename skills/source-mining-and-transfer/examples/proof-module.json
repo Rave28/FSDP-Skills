@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "scope": {
+    "project": "example",
+    "branch": "illustrative",
+    "question": "module interface"
+  },
+  "nodes": [
+    {
+      "id": "target",
+      "role": "illustrative-function",
+      "provides": [
+        "p"
+      ],
+      "assumptions": [],
+      "depends": [
+        {
+          "node": "a",
+          "property": "p"
+        }
+      ],
+      "source": {
+        "id": "illustrative-dag",
+        "revision": "v1",
+        "locator": "target",
+        "evidence_unit": "illustrative-case",
+        "access": "derived"
+      }
+    },
+    {
+      "id": "a",
+      "role": "illustrative-function",
+      "provides": [
+        "p"
+      ],
+      "assumptions": [],
+      "depends": [
+        {
+          "node": "b",
+          "property": "p"
+        }
+      ],
+      "source": {
+        "id": "illustrative-dag",
+        "revision": "v1",
+        "locator": "a",
+        "evidence_unit": "illustrative-case",
+        "access": "derived"
+      }
+    },
+    {
+      "id": "b",
+      "role": "illustrative-function",
+      "provides": [
+        "p"
+      ],
+      "assumptions": [],
+      "depends": [
+        {
+          "node": "c",
+          "property": "p"
+        }
+      ],
+      "source": {
+        "id": "illustrative-dag",
+        "revision": "v1",
+        "locator": "b",
+        "evidence_unit": "illustrative-case",
+        "access": "derived"
+      }
+    },
+    {
+      "id": "c",
+      "role": "illustrative-function",
+      "provides": [
+        "p"
+      ],
+      "assumptions": [],
+      "depends": [
+        {
+          "node": "z",
+          "property": "p"
+        }
+      ],
+      "source": {
+        "id": "illustrative-dag",
+        "revision": "v1",
+        "locator": "c",
+        "evidence_unit": "illustrative-case",
+        "access": "derived"
+      }
+    },
+    {
+      "id": "z",
+      "role": "illustrative-function",
+      "provides": [
+        "p"
+      ],
+      "assumptions": [],
+      "depends": [],
+      "source": {
+        "id": "illustrative-dag",
+        "revision": "v1",
+        "locator": "z",
+        "evidence_unit": "illustrative-case",
+        "access": "derived"
+      }
+    },
+    {
+      "id": "other",
+      "role": "illustrative-function",
+      "provides": [
+        "p"
+      ],
+      "assumptions": [],
+      "depends": [
+        {
+          "node": "c",
+          "property": "p"
+        }
+      ],
+      "source": {
+        "id": "illustrative-dag",
+        "revision": "v1",
+        "locator": "other",
+        "evidence_unit": "illustrative-case",
+        "access": "derived"
+      }
+    }
+  ],
+  "seeds": [
+    "a",
+    "c"
+  ],
+  "barriers": [],
+  "target_ports": [
+    {
+      "node": "target",
+      "property": "p"
+    }
+  ],
+  "admitted_assumptions": []
+}
