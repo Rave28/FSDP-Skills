@@ -1286,7 +1286,7 @@
     },
     {
       "files": {
-        "SKILL.md": "628667d1ef3ee70d1493c3f611335e55ea37b3a91261f191b28a19e8257e1e60",
+        "SKILL.md": "980875d10b8f804bea7e7d6691e0e8da9d75736b610b95002e56850452ab3de5",
         "agents/openai.yaml": "aa028d1af040fd31acf4e7bd0f981b7d925260e1476d82ab7fe759a403ac02b8",
         "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
         "examples/recovery-case.json": "5eb3dc575fe4c880d07a751dfff1ed9e586de53480e28a8e075ff3fbf113d37e",
@@ -1299,6 +1299,7 @@
         "examples/recovery-sources/P.txt": "2a988d73e74699d6f631e54ce05a74ebd7709bd27814fc84a919aec967742d1c",
         "examples/recovery-sources/S.txt": "0cabad7a41811a52ea1295399f2ee22853e00ad1fbbf856e2cc374602a83e711",
         "references/active-project-recovery.md": "81848aee00dc04810d6d369354343cafead455358f8ce73621f196dda2be0435",
+        "references/contextual-witness-recovery.md": "3edb522297c58bf7c69157831d54cfe044d506dad708a827499cd7d0da0623f6",
         "references/continuity-workflow.md": "09ae20f296698d12acda9787ab96a0279b97d52fa54e5e50a01f046e4176fbb2",
         "references/declared-lineage-checker.md": "e2a874d021f0f41d82ec185927fea53730548e3199bd439c00ac38a5ef8e1f80",
         "references/gap-aware-recovery.md": "0a197daa0373aa6648af1da0d983e0ec42c780d57b4991980ded2486c49b3a4a",
@@ -1311,6 +1312,7 @@
         "references/recovery-capsule.md": "c6597451862d70252cbc66a2abdc638d8ff16ffa49cc1543d7a59e6a2a772a6b",
         "references/scoped-access-recovery.md": "6dcc1a887322aac088b12b3036d0aa7c7dab2349c83560f7a4bcfd7e408bc1a7",
         "references/selective-consumer-handoff.md": "6feb9d59415d39fa0b8fc37f3ec2fc083a6eb434caff0f1a80bc40e7508e13b1",
+        "scripts/context_witness.py": "14fb339a0d3aef97400bf5530f42aaa6925b1829ed00ef4bd55b1878f27a8152",
         "scripts/inspect_lineage.py": "ae37dcf05fabccd04dcaaffa4e986648daf9b6ba3967cbf0be355df5e776ba71",
         "scripts/pkca.py": "2506dd13bd7369f4931689a7ccf2de5cbf8b50ad887b09dfb652c6094fb762d8",
         "scripts/pkca_reentry.py": "66314428cc09a83df0f9e56875d4d9f11ba8e79979f8beba7ce7e91726785b02",
@@ -1318,18 +1320,19 @@
         "scripts/recover_context.py": "f8fbe5b1418709f795cf0649c77d060eb2e0beaa1367b349614047ba31ddd504",
         "scripts/recover_projection.py": "e39125cee92fcebbeb2f9b0914da70a3e7b9c74b03a458a111804dadad4c271b",
         "scripts/safe_publish.py": "6422cee9ce49e196f2cfadcf60871e7074f940565d64bc34632d1c2ba6dffb4b",
+        "scripts/test_context_witness.py": "5706f476fd4a4e88bc331ed5ef23350ee4cf905e9b52e4ad562716d830f2d550",
         "scripts/test_inspect_lineage.py": "a1f1addc8dbf79c0b46cdc1e51f6c427803393f89e16e1e37c49fdf42287be4e",
         "scripts/test_recover_context_publication.py": "cc0542dbbf9b23372f96cadda300b6927b50ae836539209f778c62d351b6d69e",
         "scripts/test_recover_projection.py": "8742ab365ecaf13e70e6ab44ded95b6a288108510aca9be179764bcf630362bf"
       },
-      "last_change_note": "Reconcile seven exact shared continuity/PKCA resources; add independent omission and post-cutoff discovery for substantial project intake; preserve all 25 non-entrypoint/non-UI repository resources and direct recovery. No new executable implementation or permission expansion.",
-      "last_change_source": "provenance/conversation-integrations/CCR_01_20261212.json",
+      "last_change_note": "Optional source-bound contextual witness assembly: exact finite common-context role coverage, nonpairwise bundle conflicts and minimum shared emitted line bytes. Retain direct route and all 34 prior non-entrypoint files. No additional access or authority.",
+      "last_change_source": "provenance/conversation-integrations/CCR_02_20261212.json",
       "name": "conversation-context-recovery",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "45d5e7771e3951977d22971c0b31c0e118643eca6b15cf86e3f5f2e1b1bfc597",
+      "previous_file_map_sha256": "7199c789ba086b890b4d8c40f7abf662a8e4b97931c6ffed7ea0a88da08e6e49",
       "source": "provenance/reconciliation/conversation-context-recovery.json",
       "status": "ADMITTED",
-      "version": "1.5-local"
+      "version": "1.6-local"
     },
     {
       "files": {

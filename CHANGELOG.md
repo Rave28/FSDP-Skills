@@ -1,5 +1,9 @@
 # Changelog
 
+## CCR-02 — contextual witness recovery (2026-12-12)
+
+Admit `conversation-context-recovery` 1.6-local from the verified complete package. Preserve all 34 prior non-entrypoint files; update the entrypoint and add an optional contextual witness reference, exact finite bundle selector and tests. Select one complete universally applicable support bundle per receiving obligation, reject declared multiway conflicts, and minimize shared emitted UTF-8 line bytes by logical source revision. Retain strong direct reasoning, scoped evidence/identity boundaries, missing-role and search-limit negatives, and conditional prefetch only when needed. Retained local 72/72 tests, 120 direct-menu comparisons, three source-based direct ties and three missing-role negatives; no replay of completed studies, speed, automatic semantic sufficiency, native installation or causal model benefit claim. Evidence, pins and rollback: `provenance/conversation-integrations/CCR_02_20261212.json`. Full existing PR and main CI required.
+
 ## CCR-01 — active project context recovery (2026-12-12)
 
 Reconcile `conversation-context-recovery` to 1.5-local. Preserve 25 repository non-entrypoint/non-UI files, restore seven exact shared continuity/PKCA resources, and add an independent omission/freshness probe for substantive project intake with a decision-sufficient stop rule and current scoped read authority. No new executable implementation; preserve the direct path. Prior local 62/62 regression log retained; 35 package members matched, syntax and root-relative references checked. Historical case review uses equal available evidence and retains direct ties; no independent model-effect or cost advantage claim. See `provenance/conversation-integrations/CCR_01_20261212.json`. Require unchanged PR and main CI. No protected-source replay or automatic installation.
