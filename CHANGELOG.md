@@ -1,5 +1,9 @@
 # Changelog
 
+## CCR-01 — active project context recovery (2026-12-12)
+
+Reconcile `conversation-context-recovery` to 1.5-local. Preserve 25 repository non-entrypoint/non-UI files, restore seven exact shared continuity/PKCA resources, and add an independent omission/freshness probe for substantive project intake with a decision-sufficient stop rule and current scoped read authority. No new executable implementation; preserve the direct path. Prior local 62/62 regression log retained; 35 package members matched, syntax and root-relative references checked. Historical case review uses equal available evidence and retains direct ties; no independent model-effect or cost advantage claim. See `provenance/conversation-integrations/CCR_01_20261212.json`. Require unchanged PR and main CI. No protected-source replay or automatic installation.
+
 ## SE-KCAP-05 — fault-tolerant affine-drift acquisition (2026-12-11)
 
 Reconcile `fsdp-observability-design` v2.14 to v2.15. Admit E05 only: exact fixed-schedule target radius under shared affine drift, sparse arbitrary corruption and heterogeneous hard errors, with per-subset contrast certificates and attaining common-record witnesses. Preserve 47 non-entrypoint files; add four resources. 127 inherited + 11 new tests; 240 fresh exact direct-elimination comparisons, 10,510 surviving subsets. Other nine source records remain conditional references. Direct exact alternative retained; no matched-output speed, field, model-benefit or native-install claim. See `provenance/conversation-integrations/SE_KCAP_05_20261211.json`. Full unchanged PR and main CI required.

@@ -1,0 +1,36 @@
+# PKCA re-entry/1 — independently bound multi-checkpoint receiving
+
+Additive candidate for PKCA/2.0; no changes to `pkca.py` or older interfaces. Use only when a substantial handoff has multiple known checkpoints, alternative delivery paths, a missing base, or inconsistent artifact locators. Prefer a direct verified full view when sufficient. Do not make a fresh conversation dependent on a new universal registry.
+
+## Producer and receiving contract
+
+Select the receiving project/branch and exact desired checkpoint from the actual current owner request and original evidence, independently of the message being checked. `intent` has exactly:
+
+- `schema`: `PKCA-reentry/1`; `coverage`: `SELECTED_REVIEWED_RECORDS`. This contract does not certify a complete historical corpus.
+- `anchors`: ordered, explicitly reviewed single-lineage checkpoints (1–256). Each contains `binding` with the six PKCA/2 identity fields, `sha256` (canonical JSON payload digest), `previous` (previous admitted checkpoint ID, or null at the selected start), `source` (actual provenance reference), and `record_pins` (the **exact** map of stable selected record IDs to their canonical record digests). Retained record inventories are append-only across the declared lineage, even across goal/roadmap changes. The selected start may have older unknown history. No date/title-based ancestry or merge. Explicitly admit cross-project knowledge elsewhere as a separate dependency, not a checkpoint.
+- `required_slots`: current target-required non-null slot IDs. Current target is the final anchor; independently select the entire receiving contract, pin its canonical JSON with `pkca.digest`, and give that pin to the receiver separately. A sender-supplied pin is not independent validation; the fixture is a checked historical projection, not authenticated native authority.
+
+`offers` (at most 1024) are reviewed route records with `id`, `checkpoint`, `base`, `kind` (`FULL`/`DELTA`), `state` (`LOCAL`/`REFERENCE`/`CLOSED`), `source` (actual source locator), and `message` (PKCA/2 message for `LOCAL`, null for `REFERENCE`). A full offer uses `base:null`; a delta must name an earlier checkpoint on the same reviewed spine with the same goal and roadmap binding. Use a cached exact snapshot as a `FULL` local offer. No automatic `REUSE` receipt without the actual cached bytes. A source pointer is not a local payload. Review route access with existing native/FAR tools before assigning `REFERENCE` or `CLOSED`. Preserve actual blocked attempts by canonical object and access epoch, not alias labels. Do not change access or retry a denied operation through this helper.
+
+Call `recover(intent, independent_intent_pin, offers)`. It verifies the selected binding and exact target pin/record inventory; a valid full view may bypass missing earlier messages, because the independent retained-record inventory preserves the specified history. A direct older-base delta is allowed only between admitted ancestor and target anchors; it must satisfy all PKCA/2 delta checks. Malformed delta changes or a contradiction to the known retained-record inventory are rejected before requesting base bytes. A change in goal requires a full independently rebound view. A missing or conflicting independent record inventory requires recovery/reconciliation, not a weaker claim. Never describe unvisited historical checkpoints or missing originals as reconstructed.
+
+Outputs: `RECOVERED_SELECTED_VIEW` with the exact selected snapshot, used offers, bypassed/unreconstructed anchors, rejected/closed routes; `NEEDS_REFERENCES` with `POTENTIAL_UNVERIFIED_ROUTE` plans; `NO_OFFERED_ROUTE` when none in supplied menu. Plans are sorted by missing offered-message count, then path length (not bytes, provider calls, semantic cost or an optimum over unknown routes). One best prefix is retained for each target offer; unselected plans are not exhaustive. Recompute after actual access changes. Independent project/branch contracts can still be processed if another target is held. All recovered output is a checked local declaration, not native authority or execution. Use the current owner/consumer to establish semantic sufficiency and legitimate next action.
+
+CLI in candidate root (examples can be copied from the development package):
+
+```sh
+python -B scripts/pkca_reentry.py recover reviewed_receiver.json --intent-pin INDEPENDENT_CANONICAL_SHA256
+python -B scripts/pkca_reentry.py locate reviewed_locator.json
+```
+
+`reviewed_receiver.json` contains `intent` and `offers`. `reviewed_locator.json` contains `expected`, `observations`, optionally `attempts`, `operation`, `access_epoch`. CLI error exit 2 means invalid declarations, not provider denial. `RECOVERED_SELECTED_VIEW` is a structurally bound candidate for the domain owner; no auto-execution. The actual provider schema and permissions control retrieval.
+
+## Artifact locator and delivery sidecar
+
+`locate(expected, observations, attempts=None, operation=None, access_epoch=None)` matches canonical provider/scope/object identity and observes backing file ID/version separately; never resolves by display name, old sandbox URL, or similar file size. Duplicate same-object metadata with conflicting size/digest is held; a missing value may be enriched by a nonconflicting observed value, still metadata only. A changed backing ID, multiple backing/version candidates or unresolved version needs review. If no record was observed, do not declare the source absent. Keep denial history using `pkca.route_status`. After identifying a current object, use native authorized access and actual local byte/format inspection; exact-object and content-only matches are different (`pkca.assess_reference`). A metadata match is never a receipt or recovered original. The current observed digest should be compared with a pre-existing independent pin if available.
+
+File IDs assigned by the host after creation cannot be reliably encoded in the file before publishing it. Produce an external delivery receipt/sidecar with the actual final archive SHA-256, size, observed canonical object and backing ID, provider version if known, and observation source/time after the host makes the record visible. If no observed locator exists, leave it unknown; do not invent one. The user-facing link can be a current verified sandbox path; the durable retrieval reference is the actual observed native/connector record. The receipt cannot prove future cross-chat access, and changing the archive to insert its own later identifier would invalidate its pin. Keep prior receipts and source scopes; no automatic write, sharing, installation, or memory changes.
+
+## Use and limits
+
+This is an optional finite single-lineage reconstruction helper. Actual branch independence/governance and return obligations stay in `pkca.project_view` and the original continuity owners; exact evidence admission/workfront stays with PKCA/2, domain verification, and current authority. `FULL` fallback means full **selected view**, not a self-contained raw corpus. Reconcile multiple parents/mergers or incompatible branch changes separately. Do not assert complete evidence, actual independent chat behavior, guaranteed access or measured model improvement from local replay. No mandatory new ledger or stack for routine handoffs.
