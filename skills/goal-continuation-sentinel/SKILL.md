@@ -1,10 +1,15 @@
 ---
 name: goal-continuation-sentinel
-description: >-
-  Check consequential next-step recommendations in sustained projects or research before proposing or changing direction, especially when an enabling example or local success risks replacing the parent deliverable, at side-mission entry/exit, nested detours, milestones, repeated deferrals, or when assistant-generated choices may displace the owner goal. Distinguish governing objectives, principal roadmap, temporary missions, enabling work, exploration, repairs and refinements; preserve return obligations and compare the current continuation with a meaningful main-roadmap alternative. Return CONTINUE, SWITCH or HOLD with one justified next action and retained secondary work. Use for material recommendation/return alignment, not every reply, ordinary authorized science, routine execution, proxy-to-impact auditing or selecting a question within an unambiguously authorized research branch.
+description: Check consequential next-step recommendations in sustained projects or research before proposing or changing direction, especially when an enabling example or local success risks replacing the parent deliverable, at side-mission entry/exit, nested detours, milestones, repeated deferrals, or when assistant-generated choices may displace the owner goal. Distinguish governing objectives, principal roadmap, temporary missions, enabling work, exploration, repairs and refinements; preserve return obligations and compare the current continuation with a meaningful main-roadmap alternative. Return CONTINUE, SWITCH or HOLD with one justified next action and retained secondary work. Use for material recommendation/return alignment, not every reply, ordinary authorized science, routine execution, proxy-to-impact auditing or selecting a question within an unambiguously authorized research branch. Project independence and explicit return obligations. Consume enabling results in the parent
+  obligation.
 ---
 
-# Goal Continuation Sentinel - v1.4 Return-Aware Consumer Binding candidate
+# Goal Continuation Sentinel - v1.5-local consumer-bound return and PKCA reconciliation (2026-12-12)
+
+## Integrated continuity role (R2 candidate): Current-goal and return alignment owner
+
+When a material handoff, owner correction, mission return or enabling-result completion creates a real direction choice, use the [integrated continuity workflow](references/continuity-workflow.md). Consume the admitted live goal, branch/governance, actual result and explicit outstanding returns. Send the justified continue/switch/hold decision and current next obligation to the existing checkpoint/execution owner. Preserve independent spinouts and separately agreed returns; do not make historical origin a return obligation. Consume the enabling result in the main mission rather than continually improving its tooling. Skip routine aligned resumes; no new approval gate. For knowledge-only reuse, verification or advice, compare against the actual destination question if a material alignment choice exists; do not infer a source-project return or resume merely from archived next steps. Supply one current obligation, not a duplicate plan.
+
 
 ## Owned transformation
 
@@ -56,3 +61,9 @@ When invoked, return a compact goal-continuation card: `owner_goal_and_source`, 
 ## Failure boundary
 
 Do not force a `SWITCH` simply because research has no immediate practical payoff or because another project objective exists. Conversely, do not allow an attractive series of research results to substitute for a later explicitly requested Skill-development deliverable. Preserve each result at its actual evidence level. No self-initiated background monitoring, no claim of measured creativity gain, and no compulsory activation on straightforward continuations.
+
+## PKCA/2 continuity interoperability (additive candidate, 2026-12-08)
+
+At a material return/continuation decision, establish whether the unit is a dependent mission, parallel branch or independent spin-off using current owner anchors. Historical origin and knowledge dependence cannot create a return obligation. Use the optional `project` projection in [PKCA/2 contract](references/pkca-contract.md) to distinguish open explicit, no-open and unresolved returns; rebind actual parent goal/exit condition only for genuine obligations. Independent research may keep its own roadmap; independence does not cancel a separately scoped obligation. Preserve return-aware enabling conversion and existing checks; do not turn a lineage gap into a global hold.
+
+The shared module `scripts/pkca.py` is an optional deterministic checker, not a second state store or an executor. Use direct reasoning when no normalized record is needed. No native access, installed configuration, authority or external mutation follows from this candidate.

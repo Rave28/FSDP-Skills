@@ -1,9 +1,14 @@
 ---
 name: conversation-continuity-monitor
-description: Monitor observable conversation continuity risk, report actual Skill loading and use, preserve critical context, and trigger checkpoints before long-running work becomes difficult to resume. Use for explicit session-health or Skill-trace requests, conversation-limit concerns, substantive multi-turn projects when requested or configured, consequential milestones, signs of context loss, or impending handoff. Distinguish transcript size, actual platform warnings, and unknown remaining capacity. Coordinate existing context, execution, recovery and Skill-review specialists only when needed. Do not run a full diagnostic for routine standalone questions or claim continuous background monitoring, private reasoning access, or automatic activation on every turn.
+description: Monitor observable conversation continuity risk, report actual Skill loading and use, preserve critical context, and trigger checkpoints before long-running work becomes difficult to resume. Use for explicit session-health or Skill-trace requests, conversation-limit concerns, substantive multi-turn projects when requested or configured, consequential milestones, signs of context loss, or impending handoff. Distinguish transcript size, actual platform warnings, and unknown remaining capacity. Coordinate existing context, execution, recovery and Skill-review specialists only when needed. Do not run a full diagnostic for routine standalone questions or claim continuous background monitoring, private reasoning access, or automatic activation on every turn. Early preservation and checkpoint-to-handoff routing.
 ---
 
-# Conversation Continuity Monitor — v1.0.0 (2026-11-28)
+# Conversation Continuity Monitor — v1.0.1-local reconciled continuity (2026-12-12)
+
+## Integrated continuity role (R2 candidate): Early preservation owner
+
+On a material checkpoint, impending handoff, or observed continuity incident, use the [integrated continuity workflow](references/continuity-workflow.md). Supply observed risk, affected anchors, missing evidence and the preservation need to Context Engineering and the existing checkpoint owner. For an actual portable handoff route the reviewed state to Cross-Account Evidence Transfer (also for same-account new-chat transfers); for lost evidence use Context Continuity and only necessary recovery specialists. Preserve an emergency capsule before expensive dependent work when needed. Reuse the existing checkpoint; do not require a diagnostic, bulk retrieval or all Skills at every turn. No automatic monitoring, capacity estimate or native transfer. Return a preservation request with affected anchor and specific risk to the existing owner, not a new parallel ledger. When prior observations already satisfy the check, reuse them. Distinguish a checkpoint prepared for transfer from observed recovery, admission and actual use.
+
 
 Preserve the user's work while it is still accessible. Track observed Skill activity and continuity risk separately; do not replace productive work with monitoring. Use the smallest check that changes an action.
 
