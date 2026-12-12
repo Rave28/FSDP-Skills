@@ -1340,11 +1340,12 @@
     },
     {
       "files": {
-        "SKILL.md": "6f86c9d2fe5f2989980f6a263c86e3055b564828b81a3262a20eb6fce4075be3",
+        "SKILL.md": "bb2d2dca9848c87f43573a0a9814c1eaa676d95b95db24a021adc8c9f1d37557",
         "agents/openai.yaml": "cefe0fd33b3aaad50f333e34dbb27db91c7edf43d4937685ecc46b3a49467a19",
         "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
         "references/activation.md": "bcf261310b56de9d1dbce74aaf156797a6a0791a393781794b2318c42cdca464",
         "references/checkpoint-handoff.md": "b77471baa43a7f92e9692b995bcee30f726586c76f1375575de40111051577b4",
+        "references/continuity-workflow.md": "09ae20f296698d12acda9787ab96a0279b97d52fa54e5e50a01f046e4176fbb2",
         "references/local-tools.md": "7d7be42edd3be03d006f1741f0e648118f4335873f750ccb8ab793c2e1544ce3",
         "references/skill-trace.md": "efc225236fd04b8b59708ff09c17fdde60a317db9c079dae80d5ce790de8df47",
         "references/specialist-routing.md": "0b2d5c1442a04e418340e2aa30e88a0c0482b04691ba05c4f573445d3693e94d",
@@ -1352,12 +1353,14 @@
         "scripts/monitor.py": "cbdf16046f8c91489841513a4f9de7352b6db3faf1aa109b8eda938412fcf393",
         "scripts/test_monitor.py": "1b80eb68bfabc38ea11840b16b9a53fb05c32cc293d98286831bc1f3755af8ae"
       },
-      "last_change_note": "Keep exact current tree; preserve risk versus unknown capacity, observed trace versus invocation, revision-bound checkpoints and explicit no background claims.",
+      "last_change_note": "Reconcile actual reader and repository continuity branches: retain optional shared PKCA/integrated continuity and existing consumer-bound behavior; preserve all prior repository non-entrypoint bytes. No new algorithm, scope expansion or native installation.",
+      "last_change_source": "provenance/conversation-integrations/PCC_CONTINUITY_RECONCILE_20261212.json",
       "name": "conversation-continuity-monitor",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "d9e2db1c011ed4f8d31b753e4c0bf0a299d624350101ced6b86efcfb4b5bf88a",
       "source": "provenance/reconciliation/conversation-continuity-monitor.json",
       "status": "ADMITTED",
-      "version": "1.0.0"
+      "version": "1.0.1-local"
     },
     {
       "files": {
@@ -2535,26 +2538,31 @@
     },
     {
       "files": {
-        "SKILL.md": "dac2babfb862b5144acaf93ec048d8df7d86a241f0b10c3aed4bfe1ee2202dde",
+        "SKILL.md": "255957f39537980059997459fdbcb74a14bf9524a4141bb7af2626348b021072",
         "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "examples/nested-return.json": "39a39f6a935d463b92eacc13ee846582de28770e0533f93356da1675d9bff74d",
         "references/consumer-bound-return.md": "75ce87ee78a8ed1835d3253562c97982718b3c9a742f0f278be19a0205ec8c24",
+        "references/continuity-workflow.md": "09ae20f296698d12acda9787ab96a0279b97d52fa54e5e50a01f046e4176fbb2",
         "references/drift-and-direct-science-nontriggers.md": "762691d7d7b9158845dc940e56e70d1d5e6cf2e3d89bf85959ff5068db00f832",
         "references/goal-continuation-card.md": "b7d01ea290e94d0a109ed3d679a8a2ad6a5c2dfd560d2ea6d8a2f194a59995cf",
+        "references/pkca-contract.md": "dd5057975a6e6981103fe851c90a5433eee66be61323a1312e8d4d928049e9ca",
         "references/return-aware-recommendations.md": "68a57a1c9ccfa21adee318f4e6e75b3c18bdb70f837d2d863151054cc8a80adc",
         "references/return-behavioral-evaluation.md": "6e924f8964b379adbcb1dd9d08f841c17024819af201689c43783ac4a87a3ac5",
         "references/return-checker-contract.md": "6d70c8d1fc14ab53006f9a33211edc88f1da22a33bc2349ac31848136d7e6eb0",
         "references/trajectory-alignment-gdci.md": "d1be467d35a6b9586e1c41706ae79fef1ff91930b7d0bf6f7a14799f08ece27c",
         "scripts/check_return.py": "0e6fbd6762881882549e5ece206f4c9d601ff06e8fa984e1e24882c8c5969240",
+        "scripts/pkca.py": "2506dd13bd7369f4931689a7ccf2de5cbf8b50ad887b09dfb652c6094fb762d8",
         "scripts/test_check_return.py": "a16d9be89c4e0260a8731d61016a5b7235197092fa8befebc2d240abdb145a8c"
       },
-      "last_change_note": "Retain v1.3 enabling-to-parent conversion and return identity checks; distinguish partial current parent input, declared readiness and actual return applicability.",
+      "last_change_note": "Reconcile actual reader and repository continuity branches: retain optional shared PKCA/integrated continuity and existing consumer-bound behavior; preserve all prior repository non-entrypoint bytes. No new algorithm, scope expansion or native installation.",
+      "last_change_source": "provenance/conversation-integrations/PCC_CONTINUITY_RECONCILE_20261212.json",
       "name": "goal-continuation-sentinel",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "133460bb2a8878ae04b44c95239ff2323596d566aae047b1d1e07932e2f43a7f",
       "source": "provenance/reconciliation/goal-continuation-sentinel.json",
       "status": "ADMITTED",
-      "version": "1.4"
+      "version": "1.5-local"
     },
     {
       "files": {
@@ -2908,7 +2916,7 @@
     },
     {
       "files": {
-        "SKILL.md": "15656aa034ea06daf9af167ff369e5f4b994808d51fba21c5a7a3c1da6b39e15",
+        "SKILL.md": "9f589be3b3cb206085550b04863abfd13d7e3da1a9fee082ffc7581870e46f81",
         "agents/openai.yaml": "5f1beb74038351012f288acd531ab3a3c7e786e363c760089cd782dd712322f2",
         "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
         "examples/captured-result/capture-pin.txt": "ea317ebf4fefe805f4c8f8fae22a35c87fa37830822967049ca94a98c9a9202a",
@@ -2922,14 +2930,17 @@
         "references/checkpoint-format.md": "84c5d71c118813a52aa7c84cdaa002934159428b122d313cf3e33e9b8b3066a6",
         "references/consumer-bound-workfront-handoff.md": "ae11dc931ef78cdcdd78430d39956274c687b3ec9cc4d85e27ec8413384daa5b",
         "references/continuation-evidence-w4e.md": "37557cf3b9d973c514f2c70034e9485bb92c9bb10f012ac04ab056e4836de3ac",
+        "references/continuity-workflow.md": "09ae20f296698d12acda9787ab96a0279b97d52fa54e5e50a01f046e4176fbb2",
         "references/current-workfront.md": "184c8cbf632e859d9ffeebd13b90bc7e15f3b8ecd1f3429877ae38320182c372",
         "references/external-dependency-await-resume.md": "be2f31382b2f42ed4fcdb79c34f667837844fca58d281555c1cb768e6d920e1e",
+        "references/pkca-contract.md": "dd5057975a6e6981103fe851c90a5433eee66be61323a1312e8d4d928049e9ca",
         "references/premise-coverage.md": "3098024aa867050346d944525187ae87a00d4252170165263945a38b6fa07799",
         "references/progress-view.md": "e1d8a5924422970658ff64634fea3cb7d4ead8c484f2fe3d526f1bc4daa55ddc",
         "references/test-cases.md": "09fa0f504f1220efa786f832a130adbc425cba46bcf6610901a9cf717ee2cf70",
         "references/trajectory-recovery-gdci.md": "82a5a52b858361554696fac9b8a4e1bea39d3f413c314c26f72bea7540b8cc72",
         "scripts/edar_resume.py": "75a216f88b7a5c0ce80004aaba05f17e4bb3e29bfb653d9b4a4532f500c97bd2",
         "scripts/inspect_trajectory.py": "ee1aa5eefe66825a21368f442818b4af47ef09fbe42bc7093df142983978b845",
+        "scripts/pkca.py": "2506dd13bd7369f4931689a7ccf2de5cbf8b50ad887b09dfb652c6094fb762d8",
         "scripts/recover_local_publication.py": "b16792b5385d1bcd1334cadbd03dc85fd53ed68b8a6207a941571fd4960d9f0e",
         "scripts/render_progress.py": "f01ac738a9849c9da276e892da87dd490ac67ec488edbc6d14941b3a0d3e16be",
         "scripts/test_checkpoint_boundaries.py": "acaa3cead13f88056762c824cd51a3b144bd63d130f0d3847b542d7eff25a0d1",
@@ -2943,13 +2954,14 @@
         "scripts/validate_checkpoint.py": "de5184879d5709e7a58ae58092f8ae552b79b6e3b0303c1807667c88b4c6c7ca",
         "scripts/workfront.py": "2650925cdd2aace0503fd5283249284c5fe3bc64711446ed486a45d575910bbc"
       },
-      "last_change_note": "Add EDAR bounded external wait, scoped re-entry, no replay; preserve v1.9 consumer-bound handoff and all previous scripts.",
+      "last_change_note": "Reconcile actual reader and repository continuity branches: retain optional shared PKCA/integrated continuity and existing consumer-bound behavior; preserve all prior repository non-entrypoint bytes. No new algorithm, scope expansion or native installation.",
+      "last_change_source": "provenance/conversation-integrations/PCC_CONTINUITY_RECONCILE_20261212.json",
       "name": "long-horizon-executor",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "e80cf7827115d88d0ddea150fe030875a9e4d45b123c3b3dc0fcfaee8d2ad355",
+      "previous_file_map_sha256": "bc1dff6422fd631c20b6169a23e45b7ac68d77ba9aa4dead168f9c927f680ec5",
       "source": "provenance/reconciliation/long-horizon-executor.json",
       "status": "ADMITTED",
-      "version": "1.9+EDAR.1"
+      "version": "1.10+EDAR.1"
     },
     {
       "files": {

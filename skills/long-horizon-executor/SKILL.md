@@ -1,10 +1,14 @@
 ---
 name: long-horizon-executor
-description: >-
-  Execute and resume substantial multi-step work across any project or conversation with dependency-aware tasks, evidence-backed completion, blocker routing, bounded autonomy, and truthful handoffs. Use for long-running development, research, document pipelines, migrations, multi-file changes, cross-session continuations, and requests such as 'carry out all remaining steps', 'continue until complete', 'implement in phases', or 'resume from the last milestone'. Also use for selective workfront repair after changed goals, dependent results, Skill/resource availability or interrupted attempts. Invoke only when execution and continuity materially benefit; skip simple requests, ordinary one-off answers, and unconstrained brainstorming. Also use when a dependent step awaits an external run, CI result, long job or user completion signal; checkpoint and resume without replay.
+description: Execute and resume substantial multi-step work across any project or conversation with dependency-aware tasks, evidence-backed completion, blocker routing, bounded autonomy, and truthful handoffs. Use for long-running development, research, document pipelines, migrations, multi-file changes, cross-session continuations, and requests such as 'carry out all remaining steps', 'continue until complete', 'implement in phases', or 'resume from the last milestone'. Also use for selective workfront repair after changed goals, dependent results, Skill/resource availability or interrupted attempts. Invoke only when execution and continuity materially benefit; skip simple requests, ordinary one-off answers, and unconstrained brainstorming. Project-bound checkpoints and independent continuation. Consume admitted handoffs and return to substantive work. Also use when a dependent step awaits an external run, CI result, long job or user completion signal; checkpoint and resume without replay.
 ---
 
-# Long-Horizon Executor - v1.9-local consumer-bound execution + EDAR.1 candidate
+# Long-Horizon Executor - v1.10-local consumer-bound execution, PKCA and EDAR.1 reconciliation (2026-12-12)
+
+## Integrated continuity role (R2 candidate): Execution and checkpoint consumption owner
+
+At a consequential resume or handoff that requires substantive execution use the [integrated continuity workflow](references/continuity-workflow.md). Consume the independently admitted current view and scope; reuse its completed evidence, protected records, explicit returns, current workfront and effect reconciliation. Execute the next eligible substantive action instead of extending handoff/validation work after sufficiency. Update the same existing checkpoint with observed results, affected dependencies and new artifact references; supply it to the PKH assembler only when a transfer is needed. A blocked recovery holds only its dependent work; do not replay unknown/completed effects. Do not force all specialists, a fresh package, or a test campaign on routine continuation. Before consuming an admitted packet, distinguish its current receiving purpose. Execute only the authorized consuming task, not a source-project run card imported for knowledge or review. Reuse the producer's adequate evidence, record actual use/outcome in existing records, and stop at the real deliverable; an unavailable receiver is not a mandate to develop more tools.
+
 
 Deliver the user's actual result, not a task-management performance. Use available tools; no required vendor, Taskmaster dependency, agent swarm, or new external service. This is a globally reusable execution discipline, not a background worker or a replacement for specialist skills.
 
@@ -84,3 +88,14 @@ If an already completed producer has a compatible captured output but publicatio
 ## Consume an exact selected result
 
 When a recovered context or other producer result unlocks a task, bind the receiving acceptance property independently of the recovered content. If the consumer requires a selected record packet rather than the complete report, retain both the report provenance and the actual selected packet digest; use the latter for exact payload dependencies. A changed irrelevant historical record need not force the producer or consumer to repeat, while an equal-valued but different required event must reopen an identity-sensitive binding. See [consumer-bound workfront handoff](references/consumer-bound-workfront-handoff.md). A local projection check can support only its declared formation contract, not semantic correctness, installation, authorization or the consumer's completion. Continue independent eligible work and reconcile uncertain effects before retrying. No mandatory context tool chain.
+
+## PKCA/2 continuity interoperability (additive candidate, 2026-12-08)
+
+For a substantial cross-chat resume, bind independently the receiving project/branch/goal/roadmap/checkpoint and required payload, and keep exact state and action identity. Use `admit`, `delta`, `receive`, or `workfront` from [PKCA/2 contract](references/pkca-contract.md) for structured checkpoints; the existing checkpoint and EDAR contracts remain authoritative for their particular declared inputs. A full or incremental same-branch checkpoint cannot drop retained evidence; a different branch is not a merge. Keep independent tasks ready when a different dependency is unavailable; do not replay completed or unknown effects. No new approval gate for already authorized work.
+
+The shared module `scripts/pkca.py` is an optional deterministic checker, not a second state store or an executor. Use direct reasoning when no normalized record is needed. No native access, installed configuration, authority or external mutation follows from this candidate.
+
+
+## PKCA-004 effect reconciliation
+
+When consuming a PKCA workfront with EDAR effect records, use the repaired shared helper: explicit unknown or unrecognized effects and task/effect conflicts cannot authorize replay or release dependent tasks. See [PKCA contract](references/pkca-contract.md). Keep legacy records and actual authority separate.
