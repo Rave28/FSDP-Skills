@@ -1,8 +1,8 @@
 interface:
   display_name: Conversation Context Recovery
-  short_description: Recover work from exported chats and handoffs
-  default_prompt: Recover the working context from the supplied transcript or handoff,
-    locate relevant original evidence and files, and continue the next feasible task.
+  short_description: Recover work from project chats and handoffs
+  default_prompt: Recover project context from available authorized sources and handoffs,
+    discover missing or newer evidence, reconcile it, and continue the next feasible task.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

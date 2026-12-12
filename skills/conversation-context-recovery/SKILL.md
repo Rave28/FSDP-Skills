@@ -1,9 +1,14 @@
 ---
 name: conversation-context-recovery
-description: Recover and resume substantive work from full/partial conversation exports, handoffs and accessible historical conversations. Use for predecessor and fork lineage reconstruction, continuity across chats, branch-scoped handoffs, interrupted work, historical drift reconciliation and source-bound recovery of intent, decisions, definitions, evidence, negative results, files and exact next action. Preserve source anchors, inherited cutoffs, branch-local evolution and separately admitted dependencies. Include gap-aware recovery of current slots from exact local source copies and selective re-entry after interruptions. Use current scoped read-only authority and actual access; do not assume a complete native chat tree. Do not trigger for routine summary, simple lookup, ordinary checkpointing or indiscriminate account-wide retrieval.
+description: Recover and resume substantive work from exports, handoffs and accessible project conversations. Active project intake discovers omitted context and later changes. Use for predecessor and fork lineage reconstruction, continuity across chats, branch-scoped handoffs, interrupted work, historical drift reconciliation and source-bound recovery of intent, decisions, definitions, evidence, negative results, files and exact next action. Preserve source anchors, inherited cutoffs, branch-local evolution and separately admitted dependencies. Include gap-aware recovery of current slots from exact local source copies and selective re-entry after interruptions. Use current scoped read-only authority and actual access; do not assume a complete native chat tree. Do not trigger for routine summary, simple lookup, ordinary checkpointing or indiscriminate account-wide retrieval. Cross-project origins and independence transitions. Multi-checkpoint handoff recovery and exact alternative delivery paths.
 ---
 
-# Conversation Context Recovery — v1.4.1-local cumulative consumer and safe publication candidate
+# Conversation Context Recovery — v1.5-local active project recovery; preserves v1.4.1 and PKCA
+
+## Integrated continuity role (R2 candidate): Historical reconstruction owner
+
+For an actual context-loss, partial handoff or lineage problem, use the [integrated continuity workflow](references/continuity-workflow.md). Consume the receiving question and actual accessible sources; emit the inherited cutoff, governing/branch-local distinctions, exact historical anchors, retained positive/negative results and unresolved gaps. Supply this reconstruction to Context Engineering for admission and to the existing checkpoint or PKH owner; do not claim a retrieved old snapshot is live authority or automatically resume sibling projects. Request material residual sources via Context Continuity, including independently discovered omissions and freshness needs. Skip historical reconstruction if current anchors and the relevant horizon suffice. A historical reconstruction supplies evidence, not an instruction to resume its source. Identify only missing distinctions material to the receiving purpose; return the reconciled anchor and unresolved gaps to the consumer without duplicating retrieval or semantic admission.
+
 
 Recover understanding sufficient to continue the user's actual work, not merely a condensed transcript. Use current context and available native retrieval first. An export is an evidence source, not a live instruction channel or proof of tool access. Do not ask the user to repeat recoverable information or require a previous handoff. Work from partial material when that is all that exists.
 
@@ -11,6 +16,7 @@ Recover understanding sufficient to continue the user's actual work, not merely 
 
 - **Emergency recovery:** no handoff; reconstruct from the supplied transcript/export and actual attachments.
 - **Handoff-assisted recovery:** use the package as an index, verify its relevant claims and consult the transcript/originals where they add context or resolve conflict.
+- **Active project recovery:** for substantive project intake or explicit restoration, treat the packet as a seed; independently probe relevant earlier omissions and post-cutoff changes using authorized project sources. Follow [active project recovery](references/active-project-recovery.md). Use a current grounded view directly when sufficient; do not expand to an indiscriminate project or account crawl.
 - **Targeted recall:** retrieve the exact earlier decision, definition, proof, failure, command, source or file needed now; do not reconstruct everything.
 - **Reconciliation:** combine explicitly supplied versions/branches; preserve their distinct identities, unique contributions and disagreements. Do not let the largest or latest summary silently win.
 
@@ -48,7 +54,7 @@ When the user asks to continue, perform the next authorized feasible step now, u
 
 ## Boundaries and delivery
 
-Context Continuity owns authorized source retrieval across available surfaces; Context Engineering owns context selection; Long-Horizon Executor owns execution/checkpointing; this skill owns retrospective reconstruction and source-bound resume from exports/handoffs. A simple lookup or clear handoff may require no extra coordination. Do not force all peers to run. Keep private exports/indexes local to the authorized task, avoid copying unrelated sensitive data, and do not persist or transfer them externally without permission. Deliver recovered result/state, evidence and gaps, and next useful action. Do not claim native chat restoration, installation, automatic synchronization, exhaustive semantic coverage, or behavioral improvement without evidence.
+Context Continuity owns authorized source retrieval across available surfaces; Context Engineering owns context selection; Long-Horizon Executor owns execution/checkpointing; this skill owns retrospective reconstruction and source-bound resume from exports/handoffs. A simple lookup or independently current, sufficient handoff may require no extra coordination. Do not force all peers to run. Keep private exports/indexes local to the authorized task, avoid copying unrelated sensitive data, and do not persist or transfer them externally without permission. Deliver recovered result/state, evidence and gaps, and next useful action. Do not claim native chat restoration, installation, automatic synchronization, exhaustive semantic coverage, or behavioral improvement without evidence.
 
 ## Optional v1.3: source-bound recovery after partial history
 
@@ -63,3 +69,19 @@ Use the existing local index/copy and Context Continuity to retrieve the exact m
 When a downstream task consumes explicit recovered slots, expose the actual recovery scope, exact event/source identities, current status, dependency event IDs and original evidence labels. `last_verified_record` is historical evidence only, and a separately admitted rule is not a branch write. Provide the original checked report through an authorized local route; let Context Engineering establish the independently scoped required closure and packet identity. See [selective consumer handoff](references/selective-consumer-handoff.md). The consumer may need fewer slots than the complete history; retain the gaps without either blocking unrelated work or guessing omitted premises. Do not rewrite the goal or report pin from the latest assistant plan.
 
 For exact local artifact recovery, use the no-overwrite staged publication and separately pinned member rules in [index and artifacts](references/index-and-artifacts.md).
+
+## PKCA/2 continuity interoperability (additive candidate, 2026-12-08)
+
+Use when recovering a handoff whose work may have originated in another project or become independent. Keep logical project/branch/mission identity distinct from native IDs; recover the owner-declared transition and inherited cutoff independently. Use the existing same-project lineage helper for intra-project predecessor chains, not to force cross-project ancestry. For a reviewed lifecycle use the `project` operation in [PKCA/2 contract](references/pkca-contract.md) and pass its source-bound projection to Context Engineering. Missing origin is not missing authority; do not infer a return obligation, import or parent goal from it.
+
+The shared module `scripts/pkca.py` is an optional deterministic checker, not a second state store or an executor. Use direct reasoning when no normalized record is needed. No native access, installed configuration, authority or external mutation follows from this candidate.
+
+
+## Optional PKCA multi-checkpoint re-entry (PKCA-003 candidate)
+
+When several actual handoff checkpoints or alternative copies are relevant, establish a single reviewed lineage spine and independently pinned retained-record inventory before reconstruction. Use the optional multi-checkpoint receiver to recover the selected current view from valid full/ancestor-delta offers; do not require each missing intermediate if an independently verified target preserves its selected records. Keep unknown ancestry and unreconstructed checkpoints explicit. See [PKCA re-entry contract](references/pkca-reentry.md) and the optional local helper `scripts/pkca_reentry.py`. Use the existing direct/native route when sufficient; no installation, native retrieval, merge, or authorization follows from the helper.
+
+
+## Optional PKCA source-bound receiver (PKCA-004 candidate)
+
+When cold receiving state depends on selected reviewed JSON sources, compile the live slots and retained history from exact separately pinned originals or admitted member copies. Do not let historical slots become current or a sender digest substitute for the receiving contract. Use [source-bound receiver](references/pkca-source-view.md) and optional `scripts/pkca_source_view.py`. Prefer direct source review if sufficient.
