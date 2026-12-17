@@ -1,39 +1,95 @@
 # FSDP Skills
 
-**Give your AI agent a method for the problem you’re working on.** Each Skill explains when to use it, what to supply and how to check the result. Start with one question.
+<img src="site/assets/mark.svg" alt="" width="52" height="52" align="left">
 
-[Browse all Skills](#all-skills) · [Run Skill Explorer](#run-skill-explorer) · [Try a worked example](docs/DEMONSTRATIONS.md) · [Install a Skill](#quick-start) · [Get help](docs/INSTALL.md#troubleshooting)
+**Agent Skills for scientific discovery, rigorous reasoning and practical engineering.**
 
-## Start with your problem
+A reusable library of methods that help AI agents develop hypotheses, construct solutions, design experiments, make decisions under uncertainty and verify their results.
 
-| What do you need? | Open this Skill | Ask for |
+[Explore all Skills](#all-skills) · [Interactive Explorer](#run-skill-explorer) · [Scientific demonstrations](#see-what-the-skills-can-do) · [Install a Skill](#quick-start)
+
+---
+
+## Find the right Skill
+
+Start with a question you actually need to answer. The links open the individual Skill guides, including when to use the method, its assumptions and available resources.
+
+| Your objective | Recommended starting point | What to request |
 | --- | --- | --- |
-| Decide from incomplete data | [Target-First Inference](skills/target-first-inference/README.md) | Two compatible states that test the decision |
-| Choose the next measurement | [Observability Design](skills/fsdp-observability-design/README.md) | A measurement that separates competing explanations |
-| Break a research deadlock | [Creativity First](skills/fsdp-creativity-first/README.md) | A new construction and a case where it fails |
-| Prove a polynomial bound | [Algebraic Proof Certificates](skills/algebraic-proof-certificates/README.md) | An identity you can check by expansion |
-| Reconcile conflicting tables | [Data Quality and Integration](skills/data-quality-and-integration/README.md) | A record of discrepancies in units, keys and missing values |
-| Test a confusing interface | [Human Factors and Usability Engineering](skills/human-factors-and-usability-engineering/README.md) | A recovery path and a test that exposes a user error |
+| Make a decision with incomplete evidence | [Target-First Inference](skills/target-first-inference/README.md) | A sharp bound and compatible states that attain it |
+| Design an informative experiment | [Observability Design](skills/fsdp-observability-design/README.md) | Measurements that distinguish competing explanations |
+| Discover a new scientific approach | [Creativity First](skills/fsdp-creativity-first/README.md) | A new representation, construction or counterexample |
+| Establish a mathematical result | [Algebraic Proof Certificates](skills/algebraic-proof-certificates/README.md) | An exact certificate with a checkable identity |
+| Improve a real system | [Energy & Exergy System Design](skills/energy-and-exergy-system-design/README.md) | A feasible design and its physical limits |
+| Make an interface easier to use | [Human Factors & Usability Engineering](skills/human-factors-and-usability-engineering/README.md) | A failure scenario, recovery path and discriminating test |
 
-**Try a question.** Two snapshots show the same people split 60/40 across two categories and later 40/60. How many changed categories? [See why both 20% and 100% are possible](docs/DEMONSTRATIONS.md#3-uncertain-population-transitions).
+[Browse every category](#all-skills) or [search the full-text catalog](catalog/README.md).
+
+## See what the Skills can do
+
+### Featured example · Can you decide without reconstructing the system?
+
+Suppose two unknown quantities x₁ and x₂ each lie between 0 and 4, an unknown nuisance z lies between 0 and 1, and the observed sum x₁ + x₂ + z lies between 7.8 and 8.2.
+
+The decision depends on the sign of x₁ + x₂ − 6.5.
+
+| Approach | What the evidence establishes |
+| --- | --- |
+| Use the individual ranges alone | Decision contrast could be anywhere from −6.5 to 1.5. The sign is unresolved. |
+| Use the shared measurement jointly | Sharp decision contrast lies between **0.3 and 1.5**. Its sign is positive for every compatible state. |
+
+Both bounds have explicit witness states. A positive decision is therefore certified under the stated assumptions, even while the individual quantities remain unknown.
+
+[Read the method and reproduce the calculation](docs/DEMONSTRATIONS.md#1-decision-under-partial-observation) · [Open Target-First Inference](skills/target-first-inference/README.md)
+
+### More worked demonstrations
+
+| Field | Demonstration | Result |
+| --- | --- | --- |
+| Mathematics | [Exact polynomial proof](docs/DEMONSTRATIONS.md#2-exact-polynomial-proof) | Two squares certify a global minimum of zero. |
+| Statistics | [Uncertain population transitions](docs/DEMONSTRATIONS.md#3-uncertain-population-transitions) | Sharp bounds of 20% to 100% movement. |
+| Optimization | [Certified resource allocation](docs/DEMONSTRATIONS.md#4-certified-resource-allocation) | Exact optimum of 10, attained by a feasible allocation. |
+| Engineering | [Heat recovery limit](docs/DEMONSTRATIONS.md#5-heat-recovery-limit) | A feasible plan and temperature cut establish 70 out of 100 energy units. |
+| Experiment design | [Design a better measurement](docs/DEMONSTRATIONS.md#6-design-a-better-measurement) | Signal reversal cancels a stable bias and yields a sharp error bound. |
+
+The examples contain declared assumptions, mathematical reasoning and applicability limits. Five have executable fixtures. The measurement-design example is an analytical illustration.
 
 ## Run Skill Explorer
 
-Browse [directly on GitHub](#all-skills) or use the interactive search on your own computer. After [cloning the repository](docs/INSTALL.md#first-time-setup), run this inside `FSDP-Skills/` with Python 3.
+The Explorer is a local, interactive catalog. Use it to search, compare related methods and prepare selective installation commands.
+
+**1. Clone and launch.** Use a GitHub account with access to this repository. With Python 3 installed, run the following in a terminal.
 
 ```sh
+git clone https://github.com/Rave28/FSDP-Skills.git
+cd FSDP-Skills
 python -m http.server 3000 --bind 127.0.0.1 --directory site
 ```
 
-Open [Skill Explorer on this computer](http://127.0.0.1:3000/). Choose a task or enter keywords, open a title and review the starter prompt. **Selection** prepares commands for your platform. You decide whether to run them. Stop the server with Ctrl+C.
+**2. Explore.** Open [http://127.0.0.1:3000](http://127.0.0.1:3000/) on the same computer.
 
-[Guided walkthrough and keyboard controls](docs/INSTALL.md#skill-explorer) · [Full text catalog](catalog/README.md) · [Scientific demonstrations](docs/DEMONSTRATIONS.md)
+- Choose a task or search with keywords such as `heat recovery`.
+- Open a Skill to review its scope, resources and starter prompt.
+- Add the Skills you need to **Selection**, choose your platform and review the generated commands.
+- Stop the local server with Ctrl+C when finished.
+
+The Explorer does not install or execute Skills automatically. Keep the server local while the repository is private.
+
+[Full walkthrough, keyboard navigation and troubleshooting](docs/INSTALL.md#skill-explorer)
 
 ## Quick start
 
-[Codex](docs/INSTALL.md#codex) · [ChatGPT](docs/INSTALL.md#chatgpt) · [Claude](docs/INSTALL.md#claude) · [Build a ZIP](docs/INSTALL.md#build-a-zip-for-one-skill)
+A Skill consists of a folder with `SKILL.md` and any supporting files. Select only the methods relevant to your task.
 
-Start with [first-time setup](docs/INSTALL.md#first-time-setup) to clone the library and choose a receiving project. Install one Skill from a POSIX-compatible shell. From the receiving project, with `FSDP-Skills` checked out beside it:
+| Where you work | How to use a Skill |
+| --- | --- |
+| [Codex](docs/INSTALL.md#codex) | Copy the Skill folder into the project's `.agents/skills/`. |
+| [Claude Code](docs/INSTALL.md#claude) | Copy the Skill folder into the project's `.claude/skills/`. |
+| [ChatGPT](docs/INSTALL.md#chatgpt) or [Claude with custom Skills](docs/INSTALL.md#claude) | Build and upload a [selective ZIP](docs/INSTALL.md#build-a-zip-for-one-skill) if the host and your workspace support it. |
+
+### Try a Skill in Codex
+
+With your receiving project beside the FSDP-Skills checkout, run these commands **from the receiving project**. They preserve an existing local copy.
 
 ```sh
 mkdir -p .agents/skills
@@ -41,13 +97,22 @@ test ! -e .agents/skills/target-first-inference &&
   cp -R ../FSDP-Skills/skills/target-first-inference .agents/skills/
 ```
 
-In Codex, select `$target-first-inference` and enter “Two schedules share an unknown delay. Under these constraints, can either schedule be certified better for every compatible delay?” Provide your constraints, observations and decision rule. The [installation guide](docs/INSTALL.md) covers ChatGPT and Claude, selective ZIP builds, composition and troubleshooting.
+Select the Skill explicitly and try this prompt with your own inputs:
+
+```text
+$target-first-inference
+Given my observations and constraints, what can I determine
+about the decision contrast? Give its sharp bounds, compatible
+witness states and any missing evidence needed to settle the decision.
+```
+
+[Installation and dependency guide](docs/INSTALL.md) · [Combining Skills](docs/INSTALL.md#customize-and-compose)
 
 ## All Skills
 
-Choose a category and expand **Browse**. Each summary links to a guide and the full agent instructions. Read the complete activation conditions before use. Source status describes provenance. Observe any **source only** restrictions.
+Expand a category below to see its linked Skill guides and short capability descriptions. The accompanying `SKILL.md` contains the complete activation guidance.
 
-[Architecture](docs/ARCHITECTURE.md) · [Contribute](CONTRIBUTING.md) · [Citation](CITATION.cff) · [Evidence](#what-the-evidence-supports) · [Licensing](#project-and-licensing)
+Source status records provenance; it does not rate model performance. Observe all **source only** restrictions before installation or redistribution.
 
 <!-- BEGIN GENERATED SKILL DIRECTORY -->
 **193 Skills across 14 categories.**
@@ -393,6 +458,8 @@ Choose a category and expand **Browse**. Each summary links to a guide and the f
 A mathematical result carries the assumptions and proof of its claim. An executable demonstration checks its declared representation and fixtures. An experimental method or hypothesis needs evidence for the setting where it will be used. The changelog and Skill references record those boundaries, including ties, adverse cases and open questions. Repository CI checks structure and scoped behavior. General AI performance gains require independent measurements against a strong direct baseline.
 
 ## Project and licensing
+
+[Architecture](docs/ARCHITECTURE.md) · [Contribute](CONTRIBUTING.md) · [Citation](CITATION.cff) · [Security](SECURITY.md) · [Release notes](docs/RELEASE.md)
 
 This is the canonical full-library source. The [architecture](docs/ARCHITECTURE.md) explains source admission and Skill anatomy. The [release guide](docs/RELEASE.md) records publication readiness and the settings for the first public release.
 
