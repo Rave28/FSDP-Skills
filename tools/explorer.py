@@ -93,7 +93,7 @@ def directory(entries):
             desc = re.split(r"(?<=[.!?]) (?=[A-Z])", entry["description"], maxsplit=1)[0]
             lines.append(f"- **[{entry['title']}](skills/{name}/README.md)** — {desc} "
                          f"[SKILL.md](skills/{name}/SKILL.md) · {status}")
-        lines += ["", "</details>", "", "[Back to categories](#all-skills)"]
+        lines += ["", "[Back to categories](#all-skills)", "", "</details>"]
     return "\n".join(lines)
 
 

@@ -1,6 +1,4 @@
-# FSDP Skills
-
-<img src="site/assets/mark.svg" alt="" width="52" height="52" align="left">
+# <img src="site/assets/mark.svg" alt="" width="36" height="36"> FSDP Skills
 
 **Agent Skills for scientific discovery, rigorous reasoning and practical engineering.**
 
@@ -126,9 +124,9 @@ Source status records provenance; it does not rate model performance. Observe al
 
 - **[Adaptive Interaction Design](skills/adaptive-interaction-design/README.md)** — Design adaptive conversation interaction for plans, progress, next steps, waits, branching, recovery, decisions, scientific/creative exploration, evidence, revisions, scoped approvals and artifacts. [SKILL.md](skills/adaptive-interaction-design/SKILL.md) · Admitted source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Agent reasoning and execution
 
@@ -148,9 +146,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[skill optimizer](skills/skill-optimizer/README.md)** — Audit and diagnose Agent Skills: missing or excessive activation, conflicting versions, unavailable tools, overlapping capabilities, static quality and observed workflow failures. [SKILL.md](skills/skill-optimizer/SKILL.md) · Reconciled source
 - **[Using Agent Skills](skills/using-agent-skills/README.md)** — Select and apply available Agent Skills by the concrete requested transformation, including explicit named Skill requests and ambiguous cross-domain routing. [SKILL.md](skills/using-agent-skills/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Business and strategy
 
@@ -163,9 +161,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Procurement & Offer Comparison](skills/procurement-and-offer-comparison/README.md)** — Construct a usable acquisition decision when real or supplied product, supplier, service or quotation offers differ in bundle contents, compatibility, all-in costs, quantity, availability, delivery windows, warranty, validity, cancellation or shared charges. [SKILL.md](skills/procurement-and-offer-comparison/SKILL.md) · Reconciled source
 - **[Strategic Communication Judgment](skills/strategic-communication-judgment/README.md)** — Decide whether, when, where and how to communicate a consequential message in research, work, business, professional relationships, public or institutional contexts. [SKILL.md](skills/strategic-communication-judgment/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Culture and creative practice
 
@@ -181,9 +179,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Scientific & Cultural Collection Stewardship](skills/scientific-cultural-collection-stewardship/README.md)** — Construct interpretive exhibits and stewardship architectures for scientific, historical, material, digital and cultural collections when object identity, provenance, uncertain attribution, derivation, community access, preservation or multilingual meaning changes what can be shown and understood. [SKILL.md](skills/scientific-cultural-collection-stewardship/SKILL.md) · Reconciled source
 - **[Soundscape & Spatial Listening Design](skills/soundscape-and-spatial-listening-design/README.md)** — Construct original sound environments when auditory placement, foreground/background relations, timing, rhythm, silence, listener position or intelligibility affect an experience. [SKILL.md](skills/soundscape-and-spatial-listening-design/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Engineering and systems
 
@@ -216,9 +214,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Simulation to Field Admission](skills/simulation-to-field-admission/README.md)** — Translate a mathematical, numerical, synthetic-data, or laboratory simulation result into a bounded real-measurement and field-evidence contract. [SKILL.md](skills/simulation-to-field-admission/SKILL.md) · Reconciled source
 - **[Spectral Graph & Operator Design](skills/spectral-graph-and-operator-design/README.md)** — Construct spectral graph and operator designs when collective modes, diffusion, algebraic connectivity, edge placement or spectral thresholds change a scientific or engineering result. [SKILL.md](skills/spectral-graph-and-operator-design/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Knowledge and continuity
 
@@ -253,9 +251,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Tool Contract Drift Diff](skills/tool-contract-drift-diff/README.md)** — Compare an older and a current tool, connector, MCP, API, Codex, browser, or agent capability contract when a previously expected workflow is failing or must migrate across versions or hosts. [SKILL.md](skills/tool-contract-drift-diff/SKILL.md) · Reconciled source
 - **[Untrusted Source Boundary](skills/untrusted-source-boundary/README.md)** — Analyze the boundary between untrusted retrieved content and instructions when a user wants to incorporate a web page, repository README, retrieved file, log, connector result, or tool-supplied prompt into an agent's operational workflow. [SKILL.md](skills/untrusted-source-boundary/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Learning and communication
 
@@ -268,9 +266,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Multilingual Localization & Terminology](skills/multilingual-localization-terminology/README.md)** — Construct localized multilingual products, interfaces, technical explanations and creative materials when recurring concept identity, operational states, locale-specific language, layout or terminology consistency materially changes meaning. [SKILL.md](skills/multilingual-localization-terminology/SKILL.md) · Reconciled source
 - **[Visual Explanation & Information Design](skills/visual-explanation-and-info-design/README.md)** — Construct a visual representation that makes a scientific, statistical, causal, temporal, spatial or conceptual distinction recoverable by a particular audience. [SKILL.md](skills/visual-explanation-and-info-design/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Mathematics and formal reasoning
 
@@ -292,9 +290,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Model Theoretic Logic Reasoning](skills/model-theoretic-logic-reasoning/README.md)** — Construct model-theoretic witnesses, expressibility limits, interpretations and logical countermodels when signature, quantifier rank, domain size, satisfaction, compactness or elementary equivalence changes a mathematical conclusion. [SKILL.md](skills/model-theoretic-logic-reasoning/SKILL.md) · Reconciled source
 - **[Optimization & Duality Certificates](skills/optimization-duality-certificates/README.md)** — Construct optimization models and globally valid optimality, infeasibility or suboptimality certificates using primal-dual relations, separating inequalities, relaxation, decomposition and exact witnesses. [SKILL.md](skills/optimization-duality-certificates/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Optimization and decisions
 
@@ -313,9 +311,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Queueing & Service System Design](skills/queueing-service-system-design/README.md)** — Construct prospective service-system and queueing models when stochastic arrivals, service-time variation, congestion, waiting, admission, throughput, routing or server capacity change a decision. [SKILL.md](skills/queueing-service-system-design/SKILL.md) · Reconciled source
 - **[Strategic Game & Equilibrium Reasoning](skills/strategic-game-equilibrium-reasoning/README.md)** — Construct strategic equilibria, deviation witnesses, information-dependent strategies and conditional interventions in interacting-agent models. [SKILL.md](skills/strategic-game-equilibrium-reasoning/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Physics and scientific modeling
 
@@ -331,9 +329,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Multiscale Model Reduction](skills/multiscale-model-reduction/README.md)** — Construct and assess reduced dynamical models when hidden states, scale separation, memory, conservation, stability or regime-dependent closure changes scientific predictions. [SKILL.md](skills/multiscale-model-reduction/SKILL.md) · Reconciled source
 - **[Structure-Preserving Scientific Learning](skills/structure-preserving-scientific-learning/README.md)** — Construct data-fitted scientific operators, surrogates and mechanism models when conservation, positivity, equivariance, admissibility or dynamical structure must hold beyond training samples. [SKILL.md](skills/structure-preserving-scientific-learning/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Professional applications
 
@@ -352,9 +350,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Procedural Craft & Pattern Design](skills/procedural-craft-and-pattern-design/README.md)** — Construct original modular craft patterns and generative forms when motif grammar, symmetry, adjacency, seams, material inventory or assembly constraints change the design. [SKILL.md](skills/procedural-craft-and-pattern-design/SKILL.md) · Reconciled source
 - **[Research-to-Application Compiler](skills/research-to-application-compiler/README.md)** — Construct a functional application architecture from a scientific finding, mathematical result, algorithm, physical mechanism or research prototype. [SKILL.md](skills/research-to-application-compiler/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Scientific discovery
 
@@ -392,9 +390,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Skill Supply-Chain Intake](skills/skill-supply-chain-intake/README.md)** — Perform a bounded security and provenance intake of a third-party Agent Skill, repository, ZIP package, update, or cross-client Skill import when the user plans to adopt, install, or materially trust it. [SKILL.md](skills/skill-supply-chain-intake/SKILL.md) · Reconciled source
 - **[Target First Inference](skills/target-first-inference/README.md)** — Use when a task asks whether an action ranking, fault, scientific quantity, or other target can be determined from incomplete observations or shared hidden variables, or asks for a measurement that would distinguish compatible alternatives. [SKILL.md](skills/target-first-inference/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Software engineering
 
@@ -425,9 +423,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Spec Driven Development](skills/spec-driven-development/README.md)** — Specify or audit requirements, acceptance criteria and critical stateful safety, response, fairness and refinement obligations before substantial ambiguous or critical implementation. [SKILL.md](skills/spec-driven-development/SKILL.md) · Reconciled source
 - **[Test Driven Development](skills/test-driven-development/README.md)** — Drives development with tests. [SKILL.md](skills/test-driven-development/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 
 ### Statistics and inference
 
@@ -448,9 +446,9 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Stochastic Thermodynamic Reasoning](skills/stochastic-thermodynamic-reasoning/README.md)** — Construct finite stochastic-process and thermodynamic relations when probability currents, detailed balance, cycle affinities, path reversal, coarse-graining, entropy production or a physical reversal convention changes the result. [SKILL.md](skills/stochastic-thermodynamic-reasoning/SKILL.md) · Reconciled source
 - **[Uncertainty Calibration & Abstention Design](skills/uncertainty-calibration-abstention/README.md)** — Construct and evaluate uncertainty representations, calibrated prediction sets, statistical risk controls and selective answer, abstention or information-acquisition rules. [SKILL.md](skills/uncertainty-calibration-abstention/SKILL.md) · Reconciled source
 
-</details>
-
 [Back to categories](#all-skills)
+
+</details>
 <!-- END GENERATED SKILL DIRECTORY -->
 
 ## What the evidence supports

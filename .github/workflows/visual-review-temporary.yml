@@ -15,6 +15,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          python3 -m venv /tmp/fsdp-image-env
+          /tmp/fsdp-image-env/bin/python -m pip install --quiet Pillow
           python3 -m http.server 8765 --bind 127.0.0.1 --directory site >/tmp/fsdp-http.log 2>&1 &
           server=$!
           trap 'kill "$server"' EXIT
@@ -24,7 +26,7 @@ jobs:
           for spec in 'desktop|1280,900|index.html' 'task|1280,900|index.html?task=decide' 'mobile|500,1000|visual-review.html'; do
             IFS='|' read -r name dims page <<< "$spec"
             "$chrome" --headless --no-sandbox --disable-gpu --hide-scrollbars --force-device-scale-factor=1 --user-data-dir="/tmp/fsdp-profile-$name" --window-size="$dims" --virtual-time-budget=8000 --screenshot="/tmp/$name.png" "http://127.0.0.1:8765/$page" >/tmp/chrome-$name.log 2>&1
-            convert "/tmp/$name.png" -resize '1000x900>' -quality 72 "/tmp/$name.jpg"
+            /tmp/fsdp-image-env/bin/python -c 'from PIL import Image; import sys; im=Image.open(sys.argv[1]).convert("RGB"); im.thumbnail((1000,900)); im.save(sys.argv[2],quality=66)' "/tmp/$name.png" "/tmp/$name.jpg"
             echo "VISUAL_BEGIN_$name"
             base64 -w 1000 "/tmp/$name.jpg"
             echo "VISUAL_END_$name"
