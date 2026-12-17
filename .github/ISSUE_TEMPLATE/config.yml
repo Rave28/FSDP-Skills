@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security or disclosure concern
+    url: https://github.com/Rave28/FSDP-Skills/security/policy
+    about: Use the private reporting channel in the security policy.

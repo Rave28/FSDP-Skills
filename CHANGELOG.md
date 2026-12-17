@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — full library publication preparation
+
+- Add the generated catalog, selective installation guide, contribution paths, citation metadata and launch notes.
+- Validate portable metadata and relative documentation links in CI alongside existing checks.
+- Replace inherited icons with original artwork and repair broken reference links. Scientific scripts, fixtures and recorded results retain their existing bytes.
+- Replace the tracked frozen-study summary with a custody reference. Retain third-party notices and record the open CSV Data Summarizer redistribution hold. See the [release guide](docs/RELEASE.md) for conditions on making Git history public.
+
 ## Source Mining and Transfer 3.16-local (2026-12-12)
 
 Admit the six previously verified Git blobs from the 3.15/3.16 development, preserving all 38 repository non-entrypoint files and 39 unchanged 3.15 resources. Add lawful multi-channel evidence acquisition and an optional finite DAG convex proof-function module extraction with explicit barriers, consumer/provider ports and shared evidence provenance. Preserve latent consumer discovery, proof-role and replacement contracts, direct reasoning, project/branch isolation and all protected boundaries. Research motivation: source-bound ACK/COC functional operations and the public research/repository references in `references/proof-module-extraction.md`; no external code import. Retained local evidence: SMT 130/130, CE 185/185, CCR 72/72, LHE 136/136, 200 finite comparisons and two source-based integration workflows. The direct comparator was faster on both small measured workflows; no end-to-end cost or model-effect claim. Exact package: 44 members, 84,659 bytes, SHA-256 `e1340668cebc4b0b77d91ac136c27cca9363f0e51ef8cf4d44c92b7719c5596a`. Reindex only this owner; unchanged PR and main CI required. No native installation. Rollback: revert this scoped admission against base `8dc35648ece27207601122d14144dae289017100`, preserving unrelated subsequent changes.

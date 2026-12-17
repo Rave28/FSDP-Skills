@@ -1,7 +1,12 @@
-# M1 frozen study contract — do not edit
+# Protected study reference
 
-Study `FSDP-META-001`: `DESIGNED_NOT_RUN` since 2026-10-30; original recorded in V3 package `reference/EXP_001_PREREG_ORIGINAL.json`, SHA-256 declared `27448b15861798b7547b80640c400eb50ebb72f5255beecd7d46a62773ee16` (verify actual bytes when available).
+The original preregistration and its associated evaluation materials are retained
+under the study owner's custody. A maintainer handling an authorized historical
+request must use the exact frozen source through that custody process. Keep the
+study closed to new runs unless separately authorized.
 
-A = strong direct. B = structurally different representations with correctness bridge. C = length-matched direct control. Proposed 6 task families x 8 problems is planning, not observed trials or statistical power. Never redefine endpoints, compare B only to a weak A, or consume v8/historical examples as sealed confirmation. Model/API isolation, snapshot, positive spend approval and metering belong to G-01; checker G-02; split/corpus G-03; parity G-04; all are required before M1-01. Initial G-02 graph checker stress tests only synthetic bounded graph task families. Report experimental cost as UNMEASURED when end-to-end usage data missing.
-
-Scientific outcome and novelty are distinct. Strong performance with no full cost denominator means `QUALITY_ONLY; COST_NORMALIZATION_UNMEASURED`. Any proposed change is an explicitly versioned separate experiment, not a silent rewrite of M1.
+For a new, independent method comparison, use the procedure in the
+[Skill entrypoint](../SKILL.md). Bind the comparison prospectively, give a strong
+direct comparator equal opportunities, preserve negative results and limit the
+conclusion to the observed sample. Cite a separate study identity if the
+question, eligibility rule or outcome changes.

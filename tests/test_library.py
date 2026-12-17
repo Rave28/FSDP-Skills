@@ -61,6 +61,14 @@ class LibraryTests(unittest.TestCase):
             self.assertEqual(z.testzip(),None)
             for fn,digest in library.file_map(self.skill).items():
                 self.assertEqual(hashlib.sha256(z.read('demo-skill/'+fn)).hexdigest(),digest)
+    def test_package_respects_redistribution_hold(self):
+        self.catalog['skills'][0]['redistribution_hold'] = 'Awaiting upstream notice'
+        self.save()
+        destination = self.root / 'dist'
+        with self.assertRaisesRegex(ValueError, 'redistribution hold: Awaiting upstream notice'):
+            library.package(self.root, 'demo-skill', destination)
+        self.assertFalse(destination.exists())
+
     def test_package_obeys_adoption_scope(self):
         records = self.root / 'provenance/reconciliation'
         records.mkdir(parents=True)
