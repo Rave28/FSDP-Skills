@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Agent reasoning and execution** · 1.2-local · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -17,15 +17,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `adaptive-intellectual-effort`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `adaptive-intellectual-effort`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Cross-Project Failure Miner](../cross-project-failure-miner/README.md)
-- [Using Agent Skills](../using-agent-skills/README.md)
-- [Epistemic Debt Tracker](../epistemic-debt-tracker/README.md)
+- [Cross-Project Failure Miner](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-project-failure-miner/README.md)
+- [Using Agent Skills](https://github.com/Rave28/FSDP-Skills/blob/main/skills/using-agent-skills/README.md)
+- [Epistemic Debt Tracker](https://github.com/Rave28/FSDP-Skills/blob/main/skills/epistemic-debt-tracker/README.md)
 <!-- END GENERATED SKILL GUIDE -->

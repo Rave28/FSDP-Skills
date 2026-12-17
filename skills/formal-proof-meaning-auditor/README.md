@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Mathematics and formal reasoning** · unversioned · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `formal-proof-meaning-auditor`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `formal-proof-meaning-auditor`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[References](references) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[References](references) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Model Theoretic Logic Reasoning](../model-theoretic-logic-reasoning/README.md)
-- [Algebraic Proof Certificates](../algebraic-proof-certificates/README.md)
-- [Algebraic Structure And Exactness](../algebraic-structure-and-exactness/README.md)
+- [Model Theoretic Logic Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/model-theoretic-logic-reasoning/README.md)
+- [Algebraic Proof Certificates](https://github.com/Rave28/FSDP-Skills/blob/main/skills/algebraic-proof-certificates/README.md)
+- [Algebraic Structure And Exactness](https://github.com/Rave28/FSDP-Skills/blob/main/skills/algebraic-structure-and-exactness/README.md)
 <!-- END GENERATED SKILL GUIDE -->

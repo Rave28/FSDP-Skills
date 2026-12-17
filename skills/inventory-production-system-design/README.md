@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Optimization and decisions** · 1.1-local · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `inventory-production-system-design`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `inventory-production-system-design`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Queueing & Service System Design](../queueing-service-system-design/README.md)
-- [Financial Statement Reasoning](../financial-statement-reasoning/README.md)
-- [Network Resilience & Design](../network-resilience-and-design/README.md)
+- [Queueing & Service System Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/queueing-service-system-design/README.md)
+- [Financial Statement Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/financial-statement-reasoning/README.md)
+- [Network Resilience & Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/network-resilience-and-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->

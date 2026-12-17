@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Culture and creative practice** · 1.0 · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `historical-contextual-interpretation`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `historical-contextual-interpretation`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[Worked examples](examples) · [References](references) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[Worked examples](examples) · [References](references) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Scientific & Cultural Collection Stewardship](../scientific-cultural-collection-stewardship/README.md)
-- [Literary, Narrative & Aesthetic Reasoning](../literary-narrative-aesthetic-reasoning/README.md)
-- [Linguistic Structure & Meaning](../linguistic-structure-and-meaning/README.md)
+- [Scientific & Cultural Collection Stewardship](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scientific-cultural-collection-stewardship/README.md)
+- [Literary, Narrative & Aesthetic Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/literary-narrative-aesthetic-reasoning/README.md)
+- [Linguistic Structure & Meaning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/linguistic-structure-and-meaning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

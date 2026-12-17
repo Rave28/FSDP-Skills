@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Scientific discovery** · 2.2 · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `idea-refine`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `idea-refine`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[References](references) · [Scripts](scripts) · [Skill license](LICENSE) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[References](references) · [Scripts](scripts) · [Skill license](LICENSE) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Certified Generative Observer](../certified-generative-observer/README.md)
-- [Gap to Innovation](../gap-to-innovation/README.md)
-- [Recursive Scientific Inquiry](../recursive-scientific-inquiry/README.md)
+- [Certified Generative Observer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/certified-generative-observer/README.md)
+- [Gap to Innovation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/gap-to-innovation/README.md)
+- [Recursive Scientific Inquiry](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recursive-scientific-inquiry/README.md)
 <!-- END GENERATED SKILL GUIDE -->

@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Software engineering** · 1.2.1-local · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `doubt-driven-development`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `doubt-driven-development`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[References](references) · [Skill license](LICENSE) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[References](references) · [Skill license](LICENSE) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Source Driven Development](../source-driven-development/README.md)
-- [Test Driven Development](../test-driven-development/README.md)
-- [Premortem](../premortem/README.md)
+- [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
+- [Test Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/test-driven-development/README.md)
+- [Premortem](https://github.com/Rave28/FSDP-Skills/blob/main/skills/premortem/README.md)
 <!-- END GENERATED SKILL GUIDE -->

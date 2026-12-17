@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Professional applications** · 1.2 · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `organizational-learning-and-change`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `organizational-learning-and-change`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Community Mediation & Institutional Dialogue](../community-mediation-and-dialogue/README.md)
-- [Procedural Case Navigation](../procedural-case-navigation/README.md)
-- [Normative & Institutional Reasoning](../normative-institutional-reasoning/README.md)
+- [Community Mediation & Institutional Dialogue](https://github.com/Rave28/FSDP-Skills/blob/main/skills/community-mediation-and-dialogue/README.md)
+- [Procedural Case Navigation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/procedural-case-navigation/README.md)
+- [Normative & Institutional Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/normative-institutional-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Statistics and inference** · 1.2-local · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `scientific-evidence-synthesis`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `scientific-evidence-synthesis`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[References](references) · [Scripts](scripts) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Human & Social Measurement](../human-and-social-measurement/README.md)
-- [Uncertainty Calibration & Abstention Design](../uncertainty-calibration-abstention/README.md)
-- [Causal Effect Identification](../causal-effect-identification/README.md)
+- [Human & Social Measurement](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-and-social-measurement/README.md)
+- [Uncertainty Calibration & Abstention Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/uncertainty-calibration-abstention/README.md)
+- [Causal Effect Identification](https://github.com/Rave28/FSDP-Skills/blob/main/skills/causal-effect-identification/README.md)
 <!-- END GENERATED SKILL GUIDE -->

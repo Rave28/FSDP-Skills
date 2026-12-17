@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Software engineering** · HXSK-D09-r1-local · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `spec-driven-development`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `spec-driven-development`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Skill license](LICENSE) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Skill license](LICENSE) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Planning And Task Breakdown](../planning-and-task-breakdown/README.md)
-- [Source Driven Development](../source-driven-development/README.md)
-- [Doubt Driven Development](../doubt-driven-development/README.md)
+- [Planning And Task Breakdown](https://github.com/Rave28/FSDP-Skills/blob/main/skills/planning-and-task-breakdown/README.md)
+- [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
+- [Doubt Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/doubt-driven-development/README.md)
 <!-- END GENERATED SKILL GUIDE -->

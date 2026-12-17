@@ -106,6 +106,10 @@ function matches() {
 function toggleSelection(name) {
   if (selected.has(name)) selected.delete(name);
   else selected.add(name);
+  refreshSelection();
+}
+
+function refreshSelection() {
   get("basket-count").textContent = selected.size;
   get("results").querySelectorAll("[data-skill-selection]").forEach(control => {
     const active = selected.has(control.dataset.skillSelection);
@@ -178,10 +182,12 @@ function detail() {
   }
   const body = get("detail-body");
   const item = byName.get(state.skill);
-  body.replaceChildren(element("h2", item?.title || "Skill not found", {id: "detail-title"}));
+  const heading = element("h2", item?.title || "Skill not found", {id: "detail-title", tabindex: "-1"});
+  body.replaceChildren(heading);
   if (!item) {
     body.append(element("p", "The link may refer to a renamed or removed Skill."));
     if (!target.open) target.showModal();
+    heading.focus();
     return;
   }
   const actions = element("div", "", {class: "detail-actions"});
@@ -220,6 +226,7 @@ function detail() {
   }
   body.append(actions, element("h3", "Related Skills"), element("p", "Shared category and terms in Skill descriptions."), related);
   if (!target.open) target.showModal();
+  heading.focus();
 }
 
 function basket() {
@@ -257,8 +264,9 @@ function setup() {
   });
   get("select-results").addEventListener("click", () => {
     for (const item of matches()) {
-      if (item.adoption === "Selective install" && !selected.has(item.name)) toggleSelection(item.name);
+      if (item.adoption === "Selective install") selected.add(item.name);
     }
+    refreshSelection();
   });
   get("open-basket").addEventListener("click", () => { basket(); get("basket").showModal(); });
   get("copy-commands").addEventListener("click", () => copy(get("commands").textContent));

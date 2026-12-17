@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Knowledge and continuity** · 3.7-local · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `preserve-first-repair`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `preserve-first-repair`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[References](references) · [Scripts](scripts) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Environment Capability Engineer](../environment-capability-engineer/README.md)
-- [Shared Assumption Challenger](../shared-assumption-challenger/README.md)
-- [Conversation Context Recovery](../conversation-context-recovery/README.md)
+- [Environment Capability Engineer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/environment-capability-engineer/README.md)
+- [Shared Assumption Challenger](https://github.com/Rave28/FSDP-Skills/blob/main/skills/shared-assumption-challenger/README.md)
+- [Conversation Context Recovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/conversation-context-recovery/README.md)
 <!-- END GENERATED SKILL GUIDE -->

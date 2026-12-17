@@ -3,7 +3,7 @@
   "skills": [
     {
       "files": {
-        "README.md": "03d5382a7d2aa766f23bc4dd7c38a0bc2929876cb07448dca55f29656d8519dc",
+        "README.md": "3a44d4b641055ef3ccd5455abb452497c9b8839572e8ef62544ddc915a04c87f",
         "SKILL.md": "f3840b9894b6377afd130f85e2cfa5ab7a39a86cbc10c6f4ac4a9894a321f7ea",
         "agents/openai.yaml": "d4d0d07dca194a875077f8bd7ab450ba1efd3a161ed8ad49407607090206a40d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -19,7 +19,7 @@
     },
     {
       "files": {
-        "README.md": "1ddff1381d5edc5aec99172a16407292c370ad5f9e46730eff8700b11bee5892",
+        "README.md": "37eb03f135d05cac61fbffa5938b165b5447e38d3f670ea3d4f13c5de077f826",
         "SKILL.md": "ff63fb5d1504a0fb82a7fcb00b5452c491e874226939b1af9c720471f07aaea3",
         "agents/openai.yaml": "30e2d2e87950c099a100bf4cd1a8b4c1b8f51f093ebaf0b7b85ab208c1157f14",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -44,7 +44,7 @@
     },
     {
       "files": {
-        "README.md": "0a057504956f6e8e54385b89fe9efefb61a4a366ead113aed83c0bf4812cfce7",
+        "README.md": "8a0757021e4f33f288d958ecf49b684f0ebf246089ba0d3c1929202d66504103",
         "SKILL.md": "d057cb353fc1657ca0b68cfbfe4b3aec8c3e48cd9c9107236fb2ce79989aeb16",
         "agents/openai.yaml": "ab25bb9a35a38a18e002979cf0a9da184849e4281e7e17e542eb8c58e00b6008",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -107,7 +107,7 @@
     },
     {
       "files": {
-        "README.md": "6b329c4ffa6f19b32398f308dc1b8c9a06fee1a3c0ff03a3485583459af8a4fa",
+        "README.md": "74a511b0c46e0560907ea927856a038600ab45b0378d3748c09cbb1151e14c8c",
         "SKILL.md": "43f02f5ab2688903e6cf71f2f92445adcaacd5b0dd21c80fa15f70dfbfa29cfa",
         "agents/openai.yaml": "6c91aafedf5670b8fb6ad4d433cc77ef96502aceb564eca766dd6e78b5025a24",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -133,7 +133,7 @@
     },
     {
       "files": {
-        "README.md": "a1d610820d4f2b946b7bffe428cdb475d306de10cb3a3942f118368db4c479f6",
+        "README.md": "0a8f5d2552258b8f2046670432e2e50901cf642216241824b7e972fa78a53d4b",
         "SKILL.md": "73f1fba2e7ec18b5b125d625744df888268899657998c269078abe7c4723d55d",
         "agents/openai.yaml": "9ccc864886cf4d8adec2d691d01c9377bde7b9bb721d8be10992201aceb1b3c0",
         "assets/cognitive-studio-template.html": "b9d839f0ccdbad358e0802018775fef875ff0629a7081705fdf606356d725162",
@@ -257,7 +257,7 @@
     },
     {
       "files": {
-        "README.md": "5c5cc483304138f5132046cd1519c022200b3d557cc1e9e2f7b280d1e772f75b",
+        "README.md": "dc26ac94b18a9fa42f2477b41d0f00119e84c70d9d9921ffd9ed5c1546a1a781",
         "SKILL.md": "8e72c865eb2e141176910cd870367be802671658b9516f9a4fe3a15855042f64",
         "agents/openai.yaml": "42a188ca28e69535660cd8af53b3ab301b30e76c17dd48d8c82737422fb85138",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -276,7 +276,7 @@
     },
     {
       "files": {
-        "README.md": "9516b13aba22b51cf77254eabfd9a19c810705de09d9b106349e4e708f7acc27",
+        "README.md": "597f35379842f99840b25d91d6251c4678b9de392f5b4c9844b502895eb2357c",
         "SKILL.md": "4b334f3bc4c6d7527b5bd53c2b09ba3d31e4b79c0a22047e285fe4ad5edd5245",
         "agents/openai.yaml": "087e3119a2d31b1fc986358cfa48c69d5c3c04ce284b1910955cbd5127c7e66d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -295,7 +295,7 @@
     },
     {
       "files": {
-        "README.md": "0ac075352e778979d68996cd5e216f9dcf65c4339862366ee69c7cadc5c6d115",
+        "README.md": "e3cd09c4594bac57434a66e497de187fb26be503abb5b43b98b679d830d1f4ed",
         "SKILL.md": "c79bd4402c06942bf40996418e272d190211c3398bee510b2a294500453a2ebb",
         "agents/openai.yaml": "3a728f04d6de79e8d7c1a7b62d973b4f6dc632410089bfc3a043d7bf43a7ceea",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -323,7 +323,7 @@
     },
     {
       "files": {
-        "README.md": "597148b0b7f2803fba6740a37b84dcd1c5f16e7baa4a58cb134ba71ffa803c00",
+        "README.md": "5672f9f22216b82d3313acac03bc31c62702754da0ffee9a73283f03f03a120d",
         "SKILL.md": "d6a1df1cf90a806015dbf1ac1c08897e019d62f81a60db960e272a09a7a74522",
         "agents/openai.yaml": "baafb715e80e0f00a506973a0e6ac84779611edd0802addea5c280dbc2b102c1",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -350,7 +350,7 @@
     },
     {
       "files": {
-        "README.md": "54cb91bb1eb43ba96d0e5e2a8b4ec38fd647c4359168e88ea84429c46cd0649b",
+        "README.md": "4c4e6faae002d0c425c14da48be3680264391d9fc23d54291fb9bcd2de25df9e",
         "SKILL.md": "4ea81e463f418850ded2c364cb6a4afd8d28161608cb506062a948f9761ed072",
         "agents/openai.yaml": "28468ad1a7f6615fe34c631b45681df34a75f439ab542316180a1a41ef5b3f0f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -366,7 +366,7 @@
     },
     {
       "files": {
-        "README.md": "3599066f36c44073a3b35d35b2af5186830fc3a834005c7b63258040bc88d38e",
+        "README.md": "6dfa03e33ebd4f1c096ca1d413ed2b465af65758f41aa541b51524c208cb5c3c",
         "SKILL.md": "085b881556cb5f9ffccffb16691cf68ebeb10d327ff607860a47fa6f65eb240f",
         "agents/openai.yaml": "1703d776b535ca20dc9570a9370c1e882e981215adfd7fe867140e2cac8da174",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -408,7 +408,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "20164b368a15c60600bb19cbb669d0083127953a64d3398ccdd21a5006c57c50",
+        "README.md": "f885763106e2831c61b9052d60ea5e67820ecfeb8a9d1304fc70b0949dfe55de",
         "SKILL.md": "eb4c3cf54f0eb9285a9ffa7ca4383205bb469448be2df4d875e05c2266f3240a",
         "agents/openai.yaml": "29cdea8430826adb41d1045e476ce03c6ff249ebfb5bcfe613d42b6f2701a6ef",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1"
@@ -422,7 +422,7 @@
     },
     {
       "files": {
-        "README.md": "c3f8e9542fefb56afc81a63b59ccdbbe100296be9ae643740d31e32540f9ecdb",
+        "README.md": "d5801aa2e71da30271305961dfd1a8084cdf83b5ea822500a02c504ce33b8100",
         "SKILL.md": "ee63ff19eba8bd5af5990e57e981803cc956eda2d1a63776d4440fe54a53beeb",
         "agents/openai.yaml": "c3d27d4a8c4186e3a5331fd92f2a2a4ed3bec5c31b5dc56f40776e7aea54093f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -447,7 +447,7 @@
     },
     {
       "files": {
-        "README.md": "6d1a97eb60285c665fe1a6b3d7212434f2b2f7f2487c6bc0516bdf0650a676f5",
+        "README.md": "bbca5cab047e1a1ef4f16609c3257d7a480de4b159618ae2ed79be9ccb2f817d",
         "SKILL.md": "53ecbd1413c14240a6a1b92f6d59f57b3690494a20af42ebab6806b4ff7757d7",
         "agents/openai.yaml": "58ca4a6fdcd4ec5f4761fd95925fa6580b46c52ddbbeb1f9ad21a0b3f9d4cd86",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -463,7 +463,7 @@
     },
     {
       "files": {
-        "README.md": "db67aa372d8248ae5937ff1072ab28ad7495b01e42a940fa38a4f8a5e21a2aa3",
+        "README.md": "6c36206f58d6dc98c0555b08f680287f5e17662b95010a7f2a5a0b4cbc24ed0a",
         "SKILL.md": "c6738026d33cd076b5a5471d12c26ceb5b816c0b887be88cc153c98400c38e52",
         "agents/openai.yaml": "22320f61639da8f5df20ceeaef2f924608403955bf2490444512e95a70dc8d30",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -484,7 +484,7 @@
     },
     {
       "files": {
-        "README.md": "ab689171477b5e946184d3ea05816c204d87a809f35ca7a76b7c88c9999a96c1",
+        "README.md": "51e56dd3a6bc0749c9aade3eabc3ab1d19a00088c1bc2704af191f8ee68c6196",
         "SKILL.md": "6008cd31f583df759de161b53306e8870e664541e1a8f7c5482f55124c8792e7",
         "agents/openai.yaml": "caa0c7d02d08233c3af74f81fb4cac4fd7d0e556d4eb7fffef2cd77e6e2f701b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -504,7 +504,7 @@
     },
     {
       "files": {
-        "README.md": "19c8d82f6b32ade2fb408ca5475178cec2cc58a0b2a74786978323f373d099fa",
+        "README.md": "294d7e82b99820a82d88800ca5af3b66ae7b8bbcfa1e76e60447dec3da43092a",
         "SKILL.md": "65d98ce981e7743a66851b8d9688cf43c93de4ccd7e36fec6a4a3063b2a5d1ca",
         "agents/openai.yaml": "b761e4039f84260fd288b0b34a40910b05bc3755f4df6dfa99493ca51385b927",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -520,7 +520,7 @@
     },
     {
       "files": {
-        "README.md": "99219be126e37a02cdb580ddd03abd39484023a16522475c7e8856ddd6957864",
+        "README.md": "4950a91d57269d70aad9e215845a5cb69396d795e9aaf2c8eec8a709c1900c75",
         "SKILL.md": "0a111ddbc28251b7b17c35c4bc0d01dc1b533f071f1ec14a35dc24ae6a8c1c04",
         "agents/openai.yaml": "fede6bc20609dcc401de9b3e90c0b571eda92d675425fec9daf4922845b10133",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -540,7 +540,7 @@
     },
     {
       "files": {
-        "README.md": "89235cd87a54f5a2f928804686e2b19a4061efa1c3aa3886bc30d596919c6720",
+        "README.md": "bcd9cf2c844bf3fbfdc73485eddc3ccef31f7ab74417ce688f9453547af00f34",
         "SKILL.md": "dc602d74a7864730e79eb7b1f56a54b2b68c286ca50d1e322d753d01e94cd7eb",
         "agents/openai.yaml": "547aee2704a75e450570bb421bc8ee0fc4a503c6e5e8b42eddc9d61684d649f3",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -567,7 +567,7 @@
     },
     {
       "files": {
-        "README.md": "a443297a1d1be8d23c08bd52fbbffbd7fc6f588102c326f703a83671b74444b8",
+        "README.md": "e33f0556c63cc5e67d01ce6064fee01a24c49a00aec4d80f2d7b564699bec9dd",
         "SKILL.md": "6ad447b2344b9f902e209cccc4a6b5597a259c2fd75501fd1cd17782e450b728",
         "agents/openai.yaml": "8c4318c8d311e4806ece928448ab8f03ec5c78bae0ad57186507af40c44881a9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -587,7 +587,7 @@
     },
     {
       "files": {
-        "README.md": "d98d2f6f417b52f6ef147d6222277774e0012e47d94f5a1d59d5e77d3563a4a6",
+        "README.md": "32f6d5552198ee6c203ab0f7ac60ee9139d0b30cfd8ea0420f5ff0ec310f6356",
         "SKILL.md": "afccad4c78ee4337ebe283aa439a14011b20fb0081470073d960215653649694",
         "agents/openai.yaml": "33e1a5d4e3e48501e7de0942c4dd1fef9dcf1078dc83f22c57b510f56cfdcd1a",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -609,7 +609,7 @@
     },
     {
       "files": {
-        "README.md": "0aa309b9739823d281941ff34ec8e94de3b5da02ee148adde4cb79bc22934e5e",
+        "README.md": "943f6f2e19b24f9e6be31667e6c5e37e63a84aed9cc051d8f22212bb68cfbfe1",
         "SKILL.md": "277ddb415a758852fd8dd360ba52aac98bdf63753465824548affd348c3c52e0",
         "agents/openai.yaml": "b22944c783e7bdfadd578b6f021ab9dc8742f073da97f862a10aab8c52b565c9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -675,7 +675,7 @@
     },
     {
       "files": {
-        "README.md": "9340fdcf9f191feb04f3f49742310aff6057d6de6b00c71d613419ea94b127b7",
+        "README.md": "67b5a5fa9023dd8336a8918cb24886ac7cf4eeb237d69caa33903304edf1cef6",
         "SKILL.md": "aba5dc0af19e58ab165ef466f5c6a15d5393e6786680cf3550c99a13fef4119a",
         "agents/openai.yaml": "a01207bb2aee45fc6a60ff14a40ac2e4f6f8e92c884d37d44ad440a9f91a3e8e",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -697,7 +697,7 @@
     },
     {
       "files": {
-        "README.md": "f64a4006434d8f56ed7f061b6afa4f339af130cf9d939d40ffe07b4b754fc94c",
+        "README.md": "7de7541124a84608ccbd3fed3bcffbe959c4b0614f64f504392d87690df52ee2",
         "SKILL.md": "b6dbcc45a1c245a0d63684cb5c02a965936cd2f78fb514aec894268a78274f6d",
         "agents/openai.yaml": "ca13eadeaa1bdfb0e7c6a169fb6a7b8949509a4e7779e215097a64ecde475c2d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -721,7 +721,7 @@
     },
     {
       "files": {
-        "README.md": "a2f3dd94ff8b744422b45195c1161cdca03592229fefa97abf3c42041dc3285d",
+        "README.md": "f46b2937064a0149396a1ed55073e0c03b3639e4a4cac5456a033e619b3300b2",
         "SKILL.md": "cf7cf49ddf23b46813301af19b25cb770392e3139e6ed3b8ce625efbd859a480",
         "agents/openai.yaml": "8422fdd671611c2b67ff6f714a43f8c49734a10049a5cf37602ce231990a5d0d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -747,7 +747,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "964fac66021153265e54c8a9430a49eba1d4dc111ff54df3f4e0fb8c2027a78f",
+        "README.md": "612d3bc99c8358df55da43621962d851d3259d6c949f8961166804545b490ee4",
         "SKILL.md": "97ee54434d5de9757b7d7fe7590b25872aa44c647b47a3049604611bd6a074b8",
         "agents/openai.yaml": "dfd65852481a4e5a10670e2f175203dd4a3f7759b02baa12d846a2c34d42609e",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -765,7 +765,7 @@
     },
     {
       "files": {
-        "README.md": "c9740c45a258c2a4a38e7d79dc26bea5e7413f2b4bacbc62f9c188dd9aecceba",
+        "README.md": "8347bf3494f0cc87f0387dac0c064aca3e5edd69d555d5f116d83932af8fe859",
         "SKILL.md": "874d2b0af7b6c66db0b719796463887816eb6e72c5d23de6c51575f7d1cf5cd2",
         "agents/openai.yaml": "23269688cebb8372aea5fb411d4995cbba8db7333ca94db631f9b1de6cc11195",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -792,7 +792,7 @@
     },
     {
       "files": {
-        "README.md": "26e867be2002f8a151b5f8ab5d0f644c803e121cc9a8c81e6cd593dfb6851838",
+        "README.md": "2a5855def5dbd6fa92e646905a4a4f789e6651483224a0ae43b06e884809181d",
         "SKILL.md": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
         "agents/openai.yaml": "b94bc8fbf10008709515f133472130dbcdcfae19917a9d31ea638a70ee2fa073",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -816,7 +816,7 @@
     },
     {
       "files": {
-        "README.md": "1991fcbf3ea57e038bd72684b0f549a70c26604154f401775670a51f372bc0fc",
+        "README.md": "6d8c99308bb3b27f2472484505625672a7487191bffec408a3646606c774d104",
         "SKILL.md": "8221631dae3efda34b9c02338b3338d9a5199f3aa2a93258d88303f831d7665a",
         "agents/openai.yaml": "584fedf33782cfac50a6fc3f383462d4c054fcc48bdd1b9217d885be23372b0c",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -887,7 +887,7 @@
     },
     {
       "files": {
-        "README.md": "e6dec7267bac9ce8d22867929014a33eb5f033b22b7719e6f008733a0c9b0f21",
+        "README.md": "6dfaa3ce09c54a75ca52ff2e2213dd08ecae14b7539b47020ef98bfc92bf4aed",
         "SKILL.md": "c03453fbd362932e2ddd7060270bb9b37875f36915db145ba89ec3fdcf65d19f",
         "agents/openai.yaml": "ab942b3d5964a45a1b00456ae67b1d4ce126172b18620a429a7cf8e24f446c83",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -909,7 +909,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "929af79a5e094ff56fa935d306d555cdf56ba81e912f9623b3fc16f1358d3e55",
+        "README.md": "8315d54bb1bf6a4589652ed5b16077654a899344aa2b0112b08a6d4372ce46ef",
         "SKILL.md": "eef25a8cac90549e1b0a429d2411ab3c938151be7201a3376b4e48529e7ce232",
         "agents/openai.yaml": "7639670cd9c0d1f2be0c034723020c9b61e5a9a2ad21a86a1ea2d1d7bc91e64b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -927,7 +927,7 @@
     },
     {
       "files": {
-        "README.md": "7fda0838141ddec1c83b7121d37fee0724ffcfe5fb26c18f4afde7da86adbdc9",
+        "README.md": "9dfda5fc5346c43bfeb111f44f8df35cd7566f5cc7088f49f5d2fe318b3ade28",
         "SKILL.md": "0b9443cee123439481a82644cfcd3001ebbecf1d85ecd59007642a6c97405494",
         "agents/openai.yaml": "fcd30ba76b0e879d43657e18e7c82431318bee08860c5eaf72ad1a8b3d953bc7",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -965,7 +965,7 @@
     },
     {
       "files": {
-        "README.md": "0c26ef09910123db94b61b4633c3371a192ed48a4a1d6cabd08018e6e09253fb",
+        "README.md": "ee86956f22d2840b8bf8f7bcdbfa5395e90d90bf8f903ff098fac616687388cb",
         "SKILL.md": "90992c738b2afaaf15902f92119f32c589dca670e463e2fa7dbf3825c959dc0c",
         "agents/openai.yaml": "fe51ac981ad8e08269372cb7173432a533808071a2ba01822a8308a815e49fdb",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -991,7 +991,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "ba6a08a3531dce490ab5ea6b7e6128b5e7e485a990a036669d71f4f4d69b96e9",
+        "README.md": "7305278ba99dece6a7bb3acc494c247fcfa2ff5ebd1380b4c2a7d76981195e9a",
         "SKILL.md": "87a8357f0494e1fa1763cf0c9d3c0afc34410495d361f324187978877e8da07f",
         "agents/openai.yaml": "a00f1118ec25807ad62f2457c5d8e7b6f2314ee23c318ae8fb76e4d750c3b30e",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1008,7 +1008,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "9e6bd38e52c3006c97d35accb5d30824e4b8bca53b7b8d85d9c97ae05e43e81c",
+        "README.md": "f0a4607eb27823e722f8854c6091b9ac241321b03dfd293585a7b2732f888f35",
         "SKILL.md": "dd12fb866f7aa03faf71ff0b5c09eddee75cb62210ecb92c591ec233e4752138",
         "agents/openai.yaml": "1a45795b12c973438bdf19c46325980babcc6e019befa97dfe0287a9d2d39bdd",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1"
@@ -1022,7 +1022,7 @@
     },
     {
       "files": {
-        "README.md": "18ed4da53561e0bb14672055ec0ef2f0b1d2f889a23b265c1fdf93495329e662",
+        "README.md": "583f1503cd5254c4642599eb6f83fb4e6b0e5dfa0ead08ba64fa6d68baa38ddc",
         "SKILL.md": "26c19740ffd87fd3697860e860adabc30fd95ca54337fae39c427ef54a67c9e8",
         "agents/openai.yaml": "aab1ed1a268654cff703a719793879597c46845887e138a6714a411c1e522901",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1051,7 +1051,7 @@
     },
     {
       "files": {
-        "README.md": "1dbf4803b1c38f9e066ef4eb84212e33a4a05596549385a438cf69841388a041",
+        "README.md": "bbd7f422f3d70689e347408d17aa31c580ec472c2a47908dc71a60fecd17da80",
         "SKILL.md": "3e266433102a8d61b88fac432e60714b6027fbc14ceb3c5ce0ee9a9343ebaa5f",
         "agents/openai.yaml": "d352983852a64dcc163a2ec71f17a12a015239c30c6d0ba12bcbc2a714da1edd",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1079,7 +1079,7 @@
     },
     {
       "files": {
-        "README.md": "92ab5371deffcd4af61ff47d548e498545f9c8f1890e0cadafbc729d22a63191",
+        "README.md": "97625cdca0589acc1fc4b062001a897194740cbcccb0db431e5356e7ee1f907f",
         "SKILL.md": "ed60ea3bd60d6b75a9fa3ba20bb11851206faf4972327e8df27cd5fb46670ce4",
         "agents/openai.yaml": "7cbe8c52e3245c7f1c796e0d56455950efd8509a2a856c3c518724562587f581",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1102,7 +1102,7 @@
     },
     {
       "files": {
-        "README.md": "3e3354266b8254cf39c54e6f0fe9a401933f97f688d5b433ba403ab16e0f21c3",
+        "README.md": "d1bd09eb01dbe72eebf567f313456204a3a73f90a333f7edc1244086683aa724",
         "SKILL.md": "56901c7ef2e3e3fa8a1d4804a4e464d0d738020828816770480e0fb1c67ebe55",
         "agents/openai.yaml": "ef580d1705e02581b45a7a0a3ebfde46d9150717f77955a915d7dd35e9fee1ac",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1127,7 +1127,7 @@
     },
     {
       "files": {
-        "README.md": "e5c91f0d83788a8bcf8a8281549261c8168db2473bca20503d26faad6022c94d",
+        "README.md": "494a18196001ab484d9d428f96a3e14d6ab601e085815480271779aa2fd41e5a",
         "SKILL.md": "e2d9e6bb95c576b919e39ccb6baf2d25c49c8b609300c21fcaae3b6b50e5a495",
         "agents/openai.yaml": "537d4cab7d009d00712136b00731f086d570405d37d6110db1c433db3a9abd27",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1168,7 +1168,7 @@
     },
     {
       "files": {
-        "README.md": "073752b8b3f546ae9c096f69560a3e52f3d5e19a3b8b0789ed4d376ae3c2fb90",
+        "README.md": "1ebd974196259b60209ae2fbdefc9df4a0961600f992ec80ddf974f57b49a3cc",
         "SKILL.md": "43a3411183f313a785199b405c183168a784574ec7df16b148f4ee3479b92d3f",
         "agents/openai.yaml": "bcb567daa7fbe07bba85d1e901a0a4e93bae38054f951b60390c705f32f5a0e7",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1206,7 +1206,7 @@
     },
     {
       "files": {
-        "README.md": "6a0c4499817c4e6f2b69e4fdb287af7f59855659b66e663342352f3bcb306865",
+        "README.md": "8c7444da7b9c9f15fd725c7a832e299ed5b389992bd153400a757e31f9e26ebf",
         "SKILL.md": "d4e94bdfc0716e6f14657addf0f18d86518778e87a26b73321dcd8fccb3c370e",
         "agents/openai.yaml": "43a7df7d98578dc8f01f2af5ef2ffaef62677ded969c3479cac905a1f484c0fb",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1233,7 +1233,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "271ff0b61d1980cc2de13200bfb1b36eb1737a0f8a4d8f6d10b6c666a82777f1",
+        "README.md": "f6f96181ac12f7df9e721604b760e5609a1c083f564e20eb1992699ac174ebfd",
         "SKILL.md": "1700ab7b6b2ae9589d17661c00810ad66cc46eb1f0012cfbd59564a8c596b7da",
         "agents/openai.yaml": "125493f7c54af1a638356cc00fe53255ee2a3a160c83edc1fa266a3f6683e66d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1309,7 +1309,7 @@
     },
     {
       "files": {
-        "README.md": "d8205318249ee0783e3190ae9f30a43fc63945a7cd8dfee09885304a0b00de9b",
+        "README.md": "066a3ef6c9240515c9e6d8d2e8d502403f58a45004af049eca82472bba35b660",
         "SKILL.md": "d55996ed743395a9610f815931c3c1fef950a03b027456c33f19f2f918062c2c",
         "agents/openai.yaml": "bde5c8b15bb36626dd4a3cec882e0917270849108224c1601301fd753de69076",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1334,7 +1334,7 @@
     },
     {
       "files": {
-        "README.md": "5bccf572c5dd21082d0e731c624f3097d0383c3aa7a0687e2d727e958e745cd2",
+        "README.md": "df24fc080c6c923ec9e3b55f6a5ec4a540c5e323628bd702183ecfec0efea122",
         "SKILL.md": "980875d10b8f804bea7e7d6691e0e8da9d75736b610b95002e56850452ab3de5",
         "agents/openai.yaml": "aa028d1af040fd31acf4e7bd0f981b7d925260e1476d82ab7fe759a403ac02b8",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1385,7 +1385,7 @@
     },
     {
       "files": {
-        "README.md": "38619dab368c62090864306dc8fd5c2cf6fd3679dbbecead89438ab79f7ac44a",
+        "README.md": "6ca2096b0973b13e7fbf7ba2e28f31d691c1d1fc9fd76c05d48463de8cc0918a",
         "SKILL.md": "bb2d2dca9848c87f43573a0a9814c1eaa676d95b95db24a021adc8c9f1d37557",
         "agents/openai.yaml": "cefe0fd33b3aaad50f333e34dbb27db91c7edf43d4937685ecc46b3a49467a19",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1410,7 +1410,7 @@
     },
     {
       "files": {
-        "README.md": "d5a7097fbd1e31fd665c86252c3260b9d1bdca5f43c87010987db15c499e7937",
+        "README.md": "424fcbeaac652035a818fe2be54421e299d16c62be43f5c2edc7d27604d9a1aa",
         "SKILL.md": "e4baf71c7d67f7d425eafd6fd58fb4ad0fa67bd808954aa861675dd2d255a5de",
         "agents/openai.yaml": "b6df7fc360fdc65675eadc3e6d71f69da947592adfb2bd243e5951ef79810393",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1435,7 +1435,7 @@
     },
     {
       "files": {
-        "README.md": "d4d89a749f053e9c31b74cc0611e86ee5fa571c901382a541a63b40cd57e670d",
+        "README.md": "1035136e27da15c48883abf21a96d012e5603d84dcd91d928a3bd92b2024bf70",
         "SKILL.md": "b87474acc8380b0f80a2016b823ac8b62f545767efe96c283442084622e0486a",
         "agents/openai.yaml": "85f63110a1d6d80f235fbeb45043a56921a3168981c6d65b2f641258e87a383f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1465,7 +1465,7 @@
     },
     {
       "files": {
-        "README.md": "4d3148cb14951a266f451329a93fef8474d0e5a8a5387f3b169870c8da67524b",
+        "README.md": "f7ef49414613f85738b123bc3ea9d0e7513adc4bab15146c489a2cfea8bebb1b",
         "SKILL.md": "06e2c9cc0be4630ecea0d9a0834e35cbc9f43e56502cc713f606484012543931",
         "agents/openai.yaml": "e61494c0c2cd72b645079092bf1a47442348b638bc73da14d8fc4c8d608970b1",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1481,7 +1481,7 @@
     },
     {
       "files": {
-        "README.md": "6084ec8b583bd09e5046b924c2538c5c3af37d8cb97ed8f34b0ff6b29586cbe0",
+        "README.md": "cb4a3c87bf6900c2ce8f53264b23f74576c517ed8ab2ed82ebd5c559dc29bb1e",
         "SKILL.md": "fbf7d310f130c8cc165911f4727ec3454d4362e35ea7c8c7d38465f28addd7ba",
         "agents/openai.yaml": "96da56e9efb80e9c0889819e866b7d4c724cbf2a978e9cf4211870e3dbb48470",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1497,7 +1497,7 @@
     },
     {
       "files": {
-        "README.md": "274884c5cb653e0ea3566b25f0a00bc0d70172aefb6b01d028dab01d6fe00c94",
+        "README.md": "a116a838db37099d4b99b26840a1b35f58d8bfeb6aa44c3c3d5e4f503952cbb0",
         "SKILL.md": "83235f5322bd3a71dfe6bcb3a0ebf720dcba3880823912d104ed4eaef2098ea4",
         "agents/openai.yaml": "fd2ed833fdbb55b52c9c50fa687ff09d3cd98ce08b45c3293ecf11d80ed1db9e",
         "analyze.py": "34fc794801737f5612d627caa4a50373b8e7d2a7fb464a050ed7bb2ace09fb60",
@@ -1519,7 +1519,7 @@
     },
     {
       "files": {
-        "README.md": "da08a2e2b4365d3a87b13f06d70affd77e32344f8033180b76b7dd868faef9f9",
+        "README.md": "ceb539d9a87133de434581094fa05b06b820a68e43f375f047ffe63c65359a58",
         "SKILL.md": "8ea1f39afe01de65c232b0e491a2016d816f66d0ec8dd60f8d6b90c124488b87",
         "agents/openai.yaml": "dddd46ff5450993c99e7eca79c5b2455347365bd76502b9e59c2b1fccc057216",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1597,7 +1597,7 @@
     },
     {
       "files": {
-        "README.md": "4889703c0bfa7cbc45cd1de81faba9dc4e9c7e6028ec4ae5ac58d6c9da0c4598",
+        "README.md": "c5524b5674461d2e60a47ec57e525d1b6f744a6f70465d5bd60b3ae24bc4f944",
         "SKILL.md": "f97315f8995b725e8307d2ec37d21a9f332aab63d0ef661ebe9d851d7ca3797d",
         "agents/openai.yaml": "3c978cb869a4bccf86f05dc68ce343381401a77d87a0006640328c6f3765d50d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1623,7 +1623,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "7b108b0dd32407897f26c5bdae4b13cfeccdfbb8346e62f54eea96269e97a45a",
+        "README.md": "9905f005b63c8f3f8a04513afe381620075fef9d23da61f5ead2794a4b4f4d26",
         "SKILL.md": "8f58afc0229f8c593b161d3372024b28bd8d02570cfad7fce6ef2fdc9ee60406",
         "agents/openai.yaml": "c211c191d91726851fa1364ec239168d22ea9b3fc5ade5ef8f7d412826d832a4",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1643,7 +1643,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "297784462f8d5937bdeeefd0d65b60e2178e15493522cc753db4b2443351ed98",
+        "README.md": "3e688cff044ac9ea747721341888a7a1d568bf75d7e8ad90203af3507924a7c4",
         "SKILL.md": "3910fa335267152bf447b5b29bdd574672ba71d89845065941f87fff8116ef6f",
         "agents/openai.yaml": "3e52a541eb98291712560d61e728b68e858c1f38262b53f72f04c7945d955571",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1"
@@ -1657,7 +1657,7 @@
     },
     {
       "files": {
-        "README.md": "46d6158a0f8335f451225de47ef98f77ef67584ad903b3d337edf926748d62ce",
+        "README.md": "0ad67e717e8ac9adab999f51a6fc23346ffe4d7ded9e57a5653487f460bd8195",
         "SKILL.md": "5a4162a0fc4ba21c87592b888b231ce06910abfaf51698cc542d209c430a100c",
         "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1673,7 +1673,7 @@
     },
     {
       "files": {
-        "README.md": "dd73c09f28c30102d6fbff9088f92864a5bc0f73cf675ce5c19fcebde7314f10",
+        "README.md": "329f7086aab51248ec65b61176a2d2f870e1dc0fff3a6616f332b4b16e0c9f36",
         "SKILL.md": "653c025f779252efeaedb50dc5a50c71724fa711374254f68475f71ee64593f5",
         "agents/openai.yaml": "f1d8532601707dad3b372160b8871112da5e8efd2fbfb36561f47153021ecdc9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1705,7 +1705,7 @@
     },
     {
       "files": {
-        "README.md": "ff21d0ddd3148ccab6bb2b4b40b5b272abbfda0c47ff316f390e3eeff4e6a7e9",
+        "README.md": "c620de7a1ab96efc454d2ab0290a7a6c35eb7b7e0009428699498510c277bc19",
         "SKILL.md": "13fc77f30440dca8b34fd0840ae177c90d1d96984af91543dcb3844f49280d98",
         "agents/openai.yaml": "6086928841c66554c5c42252b4bbdff581fa62e0575fedac1f703c3ae56cea95",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1730,7 +1730,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "92be97df34cd50b915350f9b9ffeba891f3ec76adf6618982ea44e592a141599",
+        "README.md": "c44ebe93dcd7a008b5cecf9829e05bfc8a9ff2d90ef9f9851b08feb0a16e4009",
         "SKILL.md": "0c101818c0ec8c2a488f53890e6dd447b0c0ba2d4fc4382a4d6667350074e36c",
         "agents/openai.yaml": "2ec46b2b766edbcc8917b23adca55319ffd33a3d92184dc6bef6a63e25953116",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1746,7 +1746,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "18899be2bc2c720e40742ebde8f95e95362ded0598d8794fb45785a8d943f21d",
+        "README.md": "57087d2dcad68c40f9c0794e70769407a190a061e299fbfea7f258a7a7ff4b83",
         "SKILL.md": "6bb58b356fec2691d2d832184dd1c77b554b86f33bc469b470d281c6586a353c",
         "agents/code-reviewer.md": "24140fdd20a8dc02e88663f1d333ea31e2b0250d668682494da0d10cecc899f4",
         "agents/openai.yaml": "0aa77285d4821de89f4cb0d3173021e6d0f91f8911ad34cc7d13d3a965904132",
@@ -1768,7 +1768,7 @@
     },
     {
       "files": {
-        "README.md": "91fa20be6c9cdadad7d0b54f1fdc03cccfa5646085a8342f79ca523a223301c6",
+        "README.md": "2845419ec3a48b6405474f9e7f84033f098dbf86320a83811e84c7da6834327d",
         "SKILL.md": "3b9c0e40bc275e21d2b56e88c02fe854e35e7bd535b3f95ce114bea7ed79a4bb",
         "agents/openai.yaml": "cb3834a38e5db4e34d1a524c9dd6c3fd47c9a01315ca89d7f21f70537a838d71",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1793,7 +1793,7 @@
     },
     {
       "files": {
-        "README.md": "30269b1c9b38b9ca0db7355a1c31d76438132f1fb302d671219ae3031c93ef7e",
+        "README.md": "ca1689e1cec8517ce51bfc22ec1025919f6de912d89b99eb4759102a0a7c1312",
         "SKILL.md": "f8e1cef65934f3e1893d8eff7808fdfec975ff3aa7fb54a14d6482cc97c03c92",
         "agents/openai.yaml": "f7548320aacb8594ccc6a39a762d5a235e51dda11991b96266ea8458281ecc7e",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1814,7 +1814,7 @@
     },
     {
       "files": {
-        "README.md": "364561e84e6bf623ce8f192c0731aaf501d5cf13e455379b6773bdaec8e19702",
+        "README.md": "ef885e95cec729103bcdf24420fab74366fe32eb1c63ed0bfebc94294349d478",
         "SKILL.md": "462d5f3bca4d7d89522129eef6270dc8dfd5bb796914e26718bfe853d956aed0",
         "agents/openai.yaml": "117db6cc50ffe7ba2d55054272861956d2b0758fb8b7e8992e27b50c4d6e00c3",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1847,7 +1847,7 @@
     },
     {
       "files": {
-        "README.md": "e09d15f105433fbfaacfd7b4d5a712054c54fcff03a43b6e2f23671bf0eca5d5",
+        "README.md": "37e740e061e2359c9786f6a6649f86903f1ea90aec5d238d5fbeeab963bcf3a8",
         "SKILL.md": "bcb39c3111e69116a08756b58fabebd5fc15641970b5b76eb69591bb638b30cc",
         "agents/openai.yaml": "bc8f2e0c6885c76a2c8f5b8285a7645b89112bb03b44829b029f4cdf1ffc6d4a",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1872,7 +1872,7 @@
     },
     {
       "files": {
-        "README.md": "274f95376b39e602bc1385f57ba099f307823587bb14aa8a8cb48544474c1e4e",
+        "README.md": "51eaf34709bd1fd7e36f3c50ed3dbe08ed02307393db0d7c9933734de27d4706",
         "SKILL.md": "d22e192557f1dbed134538e3c711496db84f6c6920ff22c68bf0afe7ca82f719",
         "agents/openai.yaml": "d62e05343e450e5f851644b2b68bcc4139742a7e97a6c95ad6f3758d979f54a4",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1896,7 +1896,7 @@
     },
     {
       "files": {
-        "README.md": "79fb2321ec2902f927335d9cc3517580dbdc0c5f00d75fbe379e2baf07095762",
+        "README.md": "4e7433120dc70c4d2db7d7c1ddb2adf0f93afb0dda5decfe222926393d773645",
         "SKILL.md": "0e2ecb9b78a4c55296f35953ae8d2fa6ac3a88f6ac75854d486ee7d8ed5a6035",
         "agents/openai.yaml": "984c9ddb5a06c70825aa3d78e224bdd8bdb41cb3205145391fa3cd4eb4192eeb",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1921,7 +1921,7 @@
     },
     {
       "files": {
-        "README.md": "84ba4d72799eda7dcd9866a037f6f2325abd88fc3286beccd2935573fe5d6480",
+        "README.md": "e0f2da05f8fa39d92db69784da8e413e4c5d4952919a4e7b355976cd9fe9e594",
         "SKILL.md": "ec686af41a4bd54ea29cf7381a5f1c5467ca0811c09b2473ed7d70d980f40249",
         "agents/openai.yaml": "c004cb982524d09ee9bc34370896a1d42c7e44543c28e0f45f791c7f56c5e60a",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1946,7 +1946,7 @@
     },
     {
       "files": {
-        "README.md": "92897fdf4022599ec074a3c15f4203cc58c07ab833cd1276d23e7a7235891322",
+        "README.md": "523a4b8e70f727b55ca747064b3ba77064210db45255ca1536d839c8c42856b5",
         "SKILL.md": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
         "agents/openai.yaml": "d3db2c9a20940a934a67092fbe827b8e29c826e7da3a31c80ca290edc6541b85",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1972,7 +1972,7 @@
     },
     {
       "files": {
-        "README.md": "8f65b0709e6a7db4501f6a513fe3c657a22ba721234e118bd541c364ea4f84e7",
+        "README.md": "40fd536dfa3b68333bfe8a59a4b60da207253611643237fde17644e2441a4097",
         "SKILL.md": "75d670006373a5c362aa8a490b268f330b6c9738a66bd77daf588664fa753a3d",
         "agents/openai.yaml": "62e2301b5498ac70df4a1d994ced50e0821e09fec24c58009f9c0f087a7b28b5",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2003,7 +2003,7 @@
     },
     {
       "files": {
-        "README.md": "6079d7129ee22d7d9dea40c4708f2aa0acaab7d9fae406ab0945a7d3014c6688",
+        "README.md": "5321e6384fc7c4320b5123c9fcb2cbfc306c4910be6e24cb6d792e67e3d9dc89",
         "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
         "agents/openai.yaml": "89297c79ed4c3be55f7394e14e662bdfd8e72b5fef1561da0ae1633501f63fbc",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2019,7 +2019,7 @@
     },
     {
       "files": {
-        "README.md": "f770ed619d44f65bc096c94a12e516f55033fc38e470d7c1ee5d0ffe3faa77c3",
+        "README.md": "ef74528dc5e59b48bfdd0294ba3adc8a8b59887185d4f7dec8c94f9259e98c26",
         "SKILL.md": "e5a26886dd3a04c05b1e1c4d4093b042ec2de84e1070f90c6f4ff50100067e0f",
         "agents/openai.yaml": "4bfdeb61eb0bf4cb0871b9414749f062a18d9ca6b753d56e24e99571d2944bc9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2038,7 +2038,7 @@
     },
     {
       "files": {
-        "README.md": "8b023a2c3582a07ce5326d0dd7083ba9a0e2c5592c788b901ae6850f4154ac0d",
+        "README.md": "98f57a34c5856b781d39e4c1fe131ee3058c45f1b0d6defa64796249f04c9a67",
         "SKILL.md": "1d0ca1da5e26088d86f2d300c470ae619db4f5cc075dbd532c546d725ce43c2b",
         "agents/openai.yaml": "85ccde1d9205f9a4d58536f8c78dcbe3bdd3b26608f4e43f9b44681169331b1b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2054,7 +2054,7 @@
     },
     {
       "files": {
-        "README.md": "b10ca9b42674cd0a1c94a810c3e845be0bebe0c02963116c6a89bdd020587f0c",
+        "README.md": "1960b2b1631467ef0cc31643d19f11b8b5ba1fb701ebd13ba15fc22d4f35df79",
         "SKILL.md": "62f6b517e5df6c693eef08c28c7436a89b5e17c5fd950d49990daace684f5322",
         "agents/openai.yaml": "67742b4e31986bc9575c62e02688c8f959338adcaccac640c03b6075f9727861",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2069,7 +2069,7 @@
     },
     {
       "files": {
-        "README.md": "f136eecb5c6a875783b0387cfe3333aed54915e73e17d7540b21fcb8c750a078",
+        "README.md": "30856ece28611fb2aa6424bf8e19e0d6ad1c747bcd7e11d415c14ab6f11da54d",
         "SKILL.md": "d57caf22a5ad14e5c62474645a5dac25498982b2963c1a6e90e4820aede1119e",
         "agents/openai.yaml": "ee6389ee63c8e974d4abf1a249cd8ceea765b53c5cb9d9f7998044ff7a92e632",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2085,7 +2085,7 @@
     },
     {
       "files": {
-        "README.md": "051419137d8a3da2a3ce14b0edef8290f32b281b99938e5570a4d2aefc9de6d8",
+        "README.md": "584714c71f5afb92372526f5d3579b69c0192d0fab96b39bf0f4d2b1eee50590",
         "SKILL.md": "a23e4c1d897ba101562bfc6fb849d130ab0d3573a351dc49b64c2392ac40d9d0",
         "agents/openai.yaml": "8804e72895e7e3072e34e35120ba57c396af2022cf6bd102d922e9432bdf2e4d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2106,7 +2106,7 @@
     },
     {
       "files": {
-        "README.md": "b8bf49ca83d43677ab10bd14d7d0766bf5e4ae982ff537e498c101f9976864e6",
+        "README.md": "ca3d595a24ee4ae4fcf2302d1b8dcc0fe3fd376f3d010d7228b6180c7cf99305",
         "SKILL.md": "cba9222db32e426df006288dd500aa0d6f0758e02042ba21d6ae5d807c0dbbec",
         "agents/openai.yaml": "6d8f559d09ae16a2d7926e71e05d4bf7353b5ff25557667d3a0b80c558bd95d6",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2137,7 +2137,7 @@
     },
     {
       "files": {
-        "README.md": "a1e67a45c187a46ba060a33d0d82cdcc755b00e839c017ffc663c08213c039ce",
+        "README.md": "467ffe0716c0b796846e21cc2f390558715faf09afc9133bb234297027dbc65e",
         "SKILL.md": "208c47c7d052ba1f36af458f134d151e8e49b8d59b9256a51bcb9da6f17f301e",
         "agents/openai.yaml": "eef1d31535f80e40e12bfa807d0975a97e75be8d6780a779bc24516e7fd4fbe1",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2175,7 +2175,7 @@
     },
     {
       "files": {
-        "README.md": "8e6c96c153a06ea2556518ec54ea23dea6a397cb6c41b1a15e163a5fd100dd1a",
+        "README.md": "51e86da54be41e2b071a8309cc14432349aa22ccdda536989e6d50d0e5905635",
         "SKILL.md": "b0064b378370fc9448a951627aff5d091e012438a24f984ba0a85e082cab9573",
         "agents/openai.yaml": "07c98c435c8dfea6f38dfe3ea45d8ac38514cc8191ea61d93690c7f058bf5be8",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2201,7 +2201,7 @@
     },
     {
       "files": {
-        "README.md": "e0d028fd5dbd39fea8cfbe58cc2a36dbf247245c7e0325af44bdfeba01352b85",
+        "README.md": "549dbab5e886a696b5360822d89230c649829b3f40ac7da5d6ff8593a2ee23f8",
         "SKILL.md": "77d798ff323d3e8bbf1f3270831108d39dba8058b6661f282264aeed1d63b6c0",
         "agents/openai.yaml": "481024184fd340bbd6bdb889b5a77aa1f499c9ce59967a794a3d494eb96514fa",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2222,7 +2222,7 @@
     },
     {
       "files": {
-        "README.md": "90a0d9d822ff34a1e63dc5ca01888b61683cdbe2c16ccae4c080867a21a6b9a0",
+        "README.md": "14ef58ed08850f0a7c07f6cd2b66a18d27757fc952a61bfca42b5ce6c8891675",
         "SKILL.md": "3a938b392fa5f1ce69e73731c0057ba47fa0c6d3f934e0a830180398b4cbf1aa",
         "agents/openai.yaml": "dc4311a0b58742e09dcdfec63c25f0f8ce0a9e83059a30c782dc6e0759bca4fd",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2240,7 +2240,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "eef72ecf0614cf4331c512a6102be1f3c3c62cbe6b176a0bd45afefc1235298e",
+        "README.md": "19559819e35779207afa6111bf78d9678887fbf7b156c977d8f4f4f5ef6789d5",
         "SKILL.md": "0de263015ca50b94b3723897b3667c1baa328a6c774eea768ddaa927e4d52a2b",
         "agents/openai.yaml": "9540a9624e20906acf663c96a8797659faee22d9ae90c6a08a5704275f572539",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2255,7 +2255,7 @@
     },
     {
       "files": {
-        "README.md": "54c360c4f39a5b76a1b8d6f774348b95f0e3b9bc29caced590f3279f506ea80d",
+        "README.md": "1f1530de3f4ccf9b15880f9a7fba2e79245bae756741d74154422ff63b91eab1",
         "SKILL.md": "d809d12d43d636798aacb3a799338ef7a7f613dc4a393df6ec1deba62ecc77dc",
         "agents/openai.yaml": "24e468b10c74ebce923900f27e0f1fcf37114078d7ab56599e5f2464c61cf0ad",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2286,7 +2286,7 @@
     },
     {
       "files": {
-        "README.md": "c8d4ed2e7374a32e8ca8be93d9d49c7c4e0e2292962fcb2436e5f16565ec4d62",
+        "README.md": "369115d60843a3e34c116c2930a7925df3adf39840af079fe2efc639cd77ba27",
         "SKILL.md": "281420684175193e4428e0015a7fb10aec5f929c8dddb686c1e70e1cb259accc",
         "agents/openai.yaml": "0658c49cbce89849db4e65b3dc85d71bfe74087e7e9742dd5546d54784fee7c8",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2307,7 +2307,7 @@
     },
     {
       "files": {
-        "README.md": "ffc9542a938ccca9345ef8031004d8e4128e3ade030f8327da8d13b41ef6cc7c",
+        "README.md": "84587310fb354a0fa5f82f43883a2d2621e26129964875ad8b226535fb94ce71",
         "SKILL.md": "47fb2a41f69a37f8eb0726b1b665f9f4c83c867951c2e728d8b5f2981f9b3d48",
         "agents/openai.yaml": "bb8e07ef1445e57aef58713ae26180c2ee0681bdc446439eee4f1f3f14306c2f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2354,7 +2354,7 @@
     },
     {
       "files": {
-        "README.md": "c2101473e881a4da81ca6c6701ca303e62e3c4448e4d3ccf9ac91c254ebb140b",
+        "README.md": "ff642a95fb9a200659b80716b94faece85b97641ec85dc0cc7ff4226c1af8fd7",
         "SKILL.md": "44dfe45d32a5faa9f4bbdedd830bda60748ca69386b78dc1330a5426b2faf666",
         "agents/openai.yaml": "5cb776afa136bf531d35dd53e86451bb72806020035198c42990f98cb72bb896",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2378,7 +2378,7 @@
     },
     {
       "files": {
-        "README.md": "e2d24b581aedabe719baabbb58be279c90f598b358e4df9dbd6ce34efd4f5dcc",
+        "README.md": "28088983bf9b332fef9be4d8a5193ef0b3424547b4119ab02999997da6af72e2",
         "SKILL.md": "f4875dcb7661e72ce7c9e24f1f54f775390a5ac362c95009fc1a4afd34afaa19",
         "agents/openai.yaml": "b2e7376290f4fd04f92a63119d5a913fac88d40cd047910e1ee18d3789a8d8f2",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2442,7 +2442,7 @@
     },
     {
       "files": {
-        "README.md": "065a815de7cf9d67bbcca2246276d2fc7a26ffe18f400d7bc66658f1f91afe25",
+        "README.md": "fa08fb8bfbea2e7b8b858d86936bb3bbee07fa8dbcd8dd040a1a10e0e0bca559",
         "SKILL.md": "a6b073a1f3762bfc2681a62f88be482efe6b835bc775f0a2f20ca65813bc4400",
         "agents/openai.yaml": "e2bb917d097955f3f654477165c10f67e65e6d39f1e5d6e34bc8874c74ebd9f0",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2479,7 +2479,7 @@
     },
     {
       "files": {
-        "README.md": "c84edd204f8180f9113b254d8d2eb56da140e329fec930eb5550187b125db9e1",
+        "README.md": "c38540ca41912839d6ed02e514e848a98e959e342f64855112b57f60b9e69115",
         "SKILL.md": "2f25806e451510fc1afdafeb46a248c16a8cc6290d854e685cdaceffc9dabfc8",
         "agents/openai.yaml": "38e4cf207c8f1f35321dc04993b0d7d341152580c26455adcf13e2c7264a6371",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2495,7 +2495,7 @@
     },
     {
       "files": {
-        "README.md": "2ab61aa85d9bf86ae5cf0bb6676d5b66410e1ee1b450258740405922ec5d884a",
+        "README.md": "297e9252eee50791619cbe6c1e7a28c19112b7a77eab73fc5ee3fcb4b0420ca4",
         "SKILL.md": "a8deeac9db4b8cf37853782e7ff6a1729f52e0c2453cfc1afdb5cdafdc39093d",
         "agents/openai.yaml": "456328972c9aaeaf1785d74b7782679783152367ce7353bd177aef2cae612efe",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2522,7 +2522,7 @@
     },
     {
       "files": {
-        "README.md": "3b5b283e39bd764a22e762c2b6ab48231655bda251f6cb91ce1cc65e6c49761c",
+        "README.md": "eb5111de63fc3052bfab534d1d0968ad9c12e07d59734001fe7793d6bb81c51b",
         "SKILL.md": "b9753112814eb6aa1cfbca943820f1fb84d6311be1895fa1c7883be75085b18f",
         "agents/openai.yaml": "5eee1766885cf3a9f8893cfd1e9060b92b4bdd58dad5814874ae50e3d25e6087",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2553,7 +2553,7 @@
     },
     {
       "files": {
-        "README.md": "1265f9b42c387090f6ddfdda2490c55098a42bfc3fc03876a35621c9a3e55085",
+        "README.md": "698a4cf86e647476639225269827a9a60487c93a81f9f6255c81fe5ff6c2d838",
         "SKILL.md": "013ddc9a635e0c5daeba92ef603f3d25701fe05eb5c664544b45c19b36c933e3",
         "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2577,7 +2577,7 @@
     },
     {
       "files": {
-        "README.md": "31e446e984fd84978f8a59e9bcbb996aafc733105b2af76200e1422d0b5917cf",
+        "README.md": "bfd320cbfa7504801ce659a2e25e239f0abed5b8a84bab67a16c146b7a283d15",
         "SKILL.md": "97b9f2f33c3983975d8cb40ac9ffdc525a1869abf9d92e9600561ce6d4b013be",
         "agents/openai.yaml": "5df24ceb2eb84b5cf97c6aea8c580ed89cc9092a9e987857744d59572ccdf2e9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2598,7 +2598,7 @@
     },
     {
       "files": {
-        "README.md": "6498c8b740a0d0a16f0f49be4fad12ba25a2eb5dfa8ebdd8e26f0a8ae305d0c7",
+        "README.md": "0ff0032a341d211a9d34e7e4fee3ddc80ee13df496b10e0107df3c6b90d38b36",
         "SKILL.md": "23f4ef821d1af080b9d47603d817baf19f5d025f954b61455dc93cf563c65204",
         "agents/openai.yaml": "189049d0583695877fee14c1573ca211abe9089ae1733cb236565247a74aba0f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2632,7 +2632,7 @@
     },
     {
       "files": {
-        "README.md": "ff2ea3972cd1fb11676ecc896a40238ee822eaa82878b0327a970480660f04d3",
+        "README.md": "cc4482d87450e8e6e94557756b4e00762e069a5c414eb622089a37f3324157fa",
         "SKILL.md": "255957f39537980059997459fdbcb74a14bf9524a4141bb7af2626348b021072",
         "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2661,7 +2661,7 @@
     },
     {
       "files": {
-        "README.md": "50240909ab81f4c0b616015495dd486f727b289575954f12928ba6ea7fdb7df9",
+        "README.md": "7b62095990738e7d474fede28bcac014afd73d3e1b49386efe93c91e9053b165",
         "SKILL.md": "f01c17f2abc3cc5c4e25cde7bb43f2e41f0aa1ea58ad11f4503ebac01622c6f8",
         "agents/openai.yaml": "ee15b29c03966ba12540206f1455ea6efeee30736c9bdd1ee6d9744c743770df",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2677,7 +2677,7 @@
     },
     {
       "files": {
-        "README.md": "dc157c79aee678328c952cab2df36c73fbe18bccf166d6e0950e18894af82378",
+        "README.md": "453b43f38030c0333b3157e9a3453aa4513cf90be5126d93e33c509005a6ce69",
         "SKILL.md": "09eb6f4a11bd47805879dcfee588d55dd1b25e3ad9ee98afb291788d288951cf",
         "agents/openai.yaml": "db9f7dc3d15533a1522001ec626e99dd026ebe584e7c05a96d3983e50b329845",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2694,7 +2694,7 @@
     },
     {
       "files": {
-        "README.md": "7a5ecda990091638110bc3220dd3796050555333cbf9e6e30548ffb034f9ef49",
+        "README.md": "30178b240e44d7a4998e358515fd8a70eda2277df1ddb9b9b2d7f31c91ea0ddb",
         "SKILL.md": "263a8ad5030e4f915afb6c9c47e803342e204cc13a8cdcb88b024d71897a1560",
         "agents/openai.yaml": "40f04f35be7268367ccf305fad00d850251ba23e62b737b16efe87872d270760",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2715,7 +2715,7 @@
     },
     {
       "files": {
-        "README.md": "7036eb0b26ac9fbf01c4fb75927da15e2dd570e6d419ed602d6b9598c5681923",
+        "README.md": "39d5adca50462887ef62e61330ea4d8b9f7bc3f491a82dc40f0ff98533ebe132",
         "SKILL.md": "1b7bc8b22c3a745095dd30fa8e5a93b54d4347c9374f97544d5fc9b1c2856f57",
         "agents/openai.yaml": "a245dbae47d7337c3a5211d95ac8449c45a8b4452713e4a36624d044c8853c37",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2748,7 +2748,7 @@
     },
     {
       "files": {
-        "README.md": "e2cfec8bce97028506e1fbae5b7892080c071d6c50072e832c974cf6a11f346c",
+        "README.md": "b21c6e455bf6dbd669f9b5b398ae121b4562b7c74fc391c2ee1a4d88d575119a",
         "SKILL.md": "c8012bc028e441a34037a3dcb23d6ea62452eb15dd9c3b019b112a66bbebb203",
         "agents/openai.yaml": "2f691b9c4c7467591f91515059fa677faab09d3ee00c96574b3428c6b1edfa79",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2779,7 +2779,7 @@
     },
     {
       "files": {
-        "README.md": "45a2445eed560e583cbfa8bade8d094bc5accbd221162afe83a4e0395f85b4c6",
+        "README.md": "ad3b991b0cdafc233687c2affe432a13c36228ac485cef557355e699b50511c7",
         "SKILL.md": "9b2a0db5c1cc99c6e56f88276ce77b21d65db6bd2e62c3c0db90481ccc89415c",
         "agents/openai.yaml": "f5034d1a9eb9b879e3cf13e240c7a2c7a291bcd423f0f710c2254a4245e75ea9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2812,7 +2812,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "608ed14c42f42c7ebbb1b7af5844aa8c44ee4e2c2c0df95a133155c15011be4b",
+        "README.md": "0e788e53689d600889650aa85c1fd4c33aed2a3a8486c51109828fb7866a6892",
         "SKILL.md": "d4c9a97e18573314fa9e4da060848996f5be89cd6ad22c9f534f2a21bc648495",
         "agents/openai.yaml": "32fc6258e746827d8ba4cbbefa01279bc4b7dc5481e80e2d45bc0a12150393a9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2836,7 +2836,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "1f01229ace9593328b767d3b59d5acea734e8f7711e9281f9bac488197dd8a12",
+        "README.md": "f9f972a1efd7af31bd004fbc154573d6bcfc1690981892830d38373eb2e9d8ac",
         "SKILL.md": "8fb5fe563519f0d02e527ea24e5474cfaec6c6acdb27ca836c20754e20f9fcf6",
         "agents/openai.yaml": "dd1c2db6691117d2bd6520a2c72b3c1a22ceb2b8864b819cfd1a4fc4760de0d3",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2851,7 +2851,7 @@
     },
     {
       "files": {
-        "README.md": "b6ff48eda9546eeba14e7c928db7ba023bfbebf4144efc64c2a1f130cedcc783",
+        "README.md": "c955889bccef113792386e9704d7992d0511356ce747d24bf09767b744c5c57f",
         "SKILL.md": "96bc8fa176eae81b23435ced5e2d078925a8a3294c753ad4e8c9f7ae980e2094",
         "agents/openai.yaml": "157871fde2e924f8f6ecaf465144c5a57e246c25b85568d8f8c960e40c9d22cc",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2877,7 +2877,7 @@
     },
     {
       "files": {
-        "README.md": "4dbf8167599fcfbad5237728601aee7920d745afb4aa29f63c0432d62f1cb791",
+        "README.md": "48a72e35608f1c672b3d12255bb314e1a7599bfcf62b1153e3e23b6246962509",
         "SKILL.md": "3ce3665728398e3f69f8ec2e99012754ef9d322f4d46aa8b0d6c7476f9632bbb",
         "agents/openai.yaml": "43f60b24bb9285da47d7900be6961ae6330263e0092fb30b21455d685734159b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2902,7 +2902,7 @@
     },
     {
       "files": {
-        "README.md": "dc35b7d7004bb13979fcc8793059124760b2a9aca6a47e7a47dd1e71916ed663",
+        "README.md": "dcd83837f6c39c8ccd88a33b5e518cf65c1322aa8d63d1c8fd5cd96a3566a685",
         "SKILL.md": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
         "agents/openai.yaml": "0d1399cb8e89b04d743c05e637c4757249387e2f1b5fbe1799ed39893e9e2f46",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2929,7 +2929,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "7b939ad09a0a6d9d8ed877917d5566b5ecaa7285d0bd17bf4c62cce410aa7c19",
+        "README.md": "9b0ccd9d23bba3baa618fb00ab9dc50a1ae52ecc82d5ae8c47777f1dc7a67c15",
         "SKILL.md": "ea0259fd1a997e31d695c499dc19093f5deb5b372ad6c68d8e43f7bcf40dd54c",
         "agents/openai.yaml": "b6c4da9d662dfb77c5fd3afe74ca18c7b35a4bffe43d897ac3dc4c94678ce3e1",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2957,7 +2957,7 @@
     },
     {
       "files": {
-        "README.md": "f73caf3bd17ef2a83b3d6ae06aac337160bb74c28d67fb11d7ce433c3dc57795",
+        "README.md": "1897af26800a877250dd8be88f6c641d5f672d6a1b6e815127e886b60fe2bba8",
         "SKILL.md": "85123d441b4e17234242c2b59bdaf8a15008beb4b39ee463956107485fd24e2c",
         "agents/openai.yaml": "8777cc804f645d478f734e4b9ce748535bec350357958a4537e8da8ae3fa5146",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2983,7 +2983,7 @@
     },
     {
       "files": {
-        "README.md": "2b3b908adff06d9d6245894deced67e6e09a859cf2d83531ea8cb24462b9db3a",
+        "README.md": "8ed48b17acbcdf708e1c5bcd57e9352a4e5eb816d3ead671a16a5b0a7ea62b37",
         "SKILL.md": "894b746f09191be6a25db58a7bc5f923760dd094da015b1c7d14e55add688c95",
         "agents/openai.yaml": "7b2cb860ec74fe63b1591b136a03e48f969187e81801f46a69f82481cbfd8e88",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3003,7 +3003,7 @@
     },
     {
       "files": {
-        "README.md": "31f119020d94cba4c2250bbb1dd3467a952d5bd886e8b6a2b4e35487722881fb",
+        "README.md": "bb327bc1a23afa3738bc62d600c61f1df413a291a5933f804f2808f36b9167a8",
         "SKILL.md": "5f22504e1f929ed7f7a69892399695e300382aa54674cbe892babc266df56fbf",
         "agents/openai.yaml": "421dab34e851844c54124e52de691368fd01f3d3acf6697bf74e900a52d640e0",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3025,7 +3025,7 @@
     },
     {
       "files": {
-        "README.md": "4471a99cc617585fd0301d934a38afaf9e0652e70a435b05079d010fdc6c9169",
+        "README.md": "6b4f4a2752ab4f0058980b59fa08bbd9872bd2c2f4b9fa51926b233b13b42601",
         "SKILL.md": "9f589be3b3cb206085550b04863abfd13d7e3da1a9fee082ffc7581870e46f81",
         "agents/openai.yaml": "5f1beb74038351012f288acd531ab3a3c7e786e363c760089cd782dd712322f2",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3075,7 +3075,7 @@
     },
     {
       "files": {
-        "README.md": "bbe1205dcdf6b60ce4f63cbee5043567c28b878cedf5042251833b544ce36e9d",
+        "README.md": "4bc53b517c5b44e9c5f0c3655c13f32fa462055687d752e994a5e1d9f04b2a97",
         "SKILL.md": "313efa070c9ff04bd0fbd1caf691ba66d6454b5fbff25861106d276c13cdbd36",
         "agents/openai.yaml": "38956fb2d1f4ab877e04dcd90f73c73e0df461e5c6f90c4bd19587c88218492a",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3094,7 +3094,7 @@
     },
     {
       "files": {
-        "README.md": "9668f5cd1a0b68cabb6f21c8d0780aa48991b3d946fdfd87017324953ee71ac7",
+        "README.md": "d9ecfb3f740d614c8170dccf9dbacd253c25716b665c030d6acc9891b64c0d5a",
         "SKILL.md": "8d8d555e46b562a850149110dc1045ac2a1f61be46f96eafbf3d706ac8e660d5",
         "agents/openai.yaml": "fdd9a85892f9fbbd74677c7004ebbd9edf6cf36dfa91d512b6469f97f401d678",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3119,7 +3119,7 @@
     },
     {
       "files": {
-        "README.md": "36197e8b1278d983541032ed6a3fc213a77942ba5b2e34490d48e339f096acff",
+        "README.md": "ad1b95f275e714c6a06b1782346ee051c5485c6b39d09945d2214bf46cecdd9e",
         "SKILL.md": "1822c7cf4b35fd109ee2bd186bdc450ff7454d78f735a6df3ebf0288d29286c0",
         "agents/openai.yaml": "80839296a9b5247ae4fe645bb97f3d20311f6f7426ba9bdfd3c14d328fe55c16",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3143,7 +3143,7 @@
     },
     {
       "files": {
-        "README.md": "ac82b74a913edb7a18177dbe778a1e5d61d0d24898dac2d7572576fcf13a43e6",
+        "README.md": "b4ae864c54ffc2d1aa584e77baead1208e84810a1565be619806f2eb5c1fe3d7",
         "SKILL.md": "4b0d8ca0f3b66f521b74e16168cc7b40d3a330f6b4e5ee6f01ea458fe6f2daec",
         "agents/openai.yaml": "41c7567f184861c2e47b71568909ede8bd7545aeb019a1cb07f8ab617d5a25fc",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3200,7 +3200,7 @@
     },
     {
       "files": {
-        "README.md": "b5ca537ea279303cd3cb5f4bd2cf92cff6f0b72214d5953ff309d6464a14156f",
+        "README.md": "b4e646a774e775240c47fb05d4e09f90a7117814715762f24545ff20fbc8b52b",
         "SKILL.md": "408c19f8d7a74de4130214cb0dca495bc7e77c83d13db68e6ffc3e91e93f59b1",
         "agents/openai.yaml": "d242ee1e6d925c3d978ab0d866fc87e198b26d8b5e07dda747b45b6d2753e85a",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3231,7 +3231,7 @@
     },
     {
       "files": {
-        "README.md": "ffd3510913caaf7e8281cfb3b6eeacd24183f7e7ef49b446d87da8b17bd5315e",
+        "README.md": "7b9facf60fb16deeef7a82c530c90a1f69e1a7011ef1354845f7ec574b05e1ec",
         "SKILL.md": "94bd1237357861866c94d440f4274ea5cb521ccac9713dab39c0fd013c9e23e9",
         "agents/openai.yaml": "1258f528966fbc0e61b28aa5b2e06a807bc1bbe788cda50a5b557f8374681fd7",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3247,7 +3247,7 @@
     },
     {
       "files": {
-        "README.md": "3ef40047735c85fb80266c4c6a46a466aeba58f2f1d3ddb997c984cdda0fdc3c",
+        "README.md": "a0475f7bdf44c908ca18e57d692df6f560a8380d7b3b6b9ce91e3f6ddefbf9c8",
         "SKILL.md": "98234a9f69cc68c75458bb7103e0ffdf0b8bccddcc638b116410d4c71f8f8713",
         "agents/openai.yaml": "05bb8756d688c5edcfea05c8863669240b3224df4e66694ffcf98a69ac1d901f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3275,7 +3275,7 @@
     },
     {
       "files": {
-        "README.md": "3fb24a28fa17c1fe295200b453f5c8f98a29de886c856b23974f0143ef5e6f94",
+        "README.md": "67f3733bf84978659304b36c24226824359ff1c1f5cb80d1ea91b0ad13d8095c",
         "SKILL.md": "64f0890ed1f68d3c2af6e6a15f5d3a9481d464da2df855e470c5bfc1c5ddc8c3",
         "agents/openai.yaml": "ceeffd32106bf223fe5228072711b05a4fbacbc532762cacd01c6d01043d31de",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3302,7 +3302,7 @@
     },
     {
       "files": {
-        "README.md": "a064bf97eea5945e91e1777427449e6d72c67fd85ec3e8efd4417dcc269c9d6c",
+        "README.md": "8c912e3fe083f6057c367ccd2e78d59bc2605715f876ece51ed4c87f40e0ceee",
         "SKILL.md": "0e5967871e520fdcf94ae4386bb4ae633d0916c27bfe8236d3c0633c3d0a0994",
         "agents/openai.yaml": "8567c0ed0c4b725d1fcc9dd259217c5f0939f8ee49617856da94dfc4f4758af1",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3324,7 +3324,7 @@
     },
     {
       "files": {
-        "README.md": "96ccaf93adaffdc6ed5e616b72a25d01e9bd4c6c78b0904eba49ad3b91843b96",
+        "README.md": "114cc11183c57572325158a0d9ef79da95682584411c16d450dab262885d5d6a",
         "SKILL.md": "294b9d30082b54a5123ffcb17e87525da6e2c87174943a8a97fedd2a3351e9aa",
         "agents/openai.yaml": "454bfc39fbf397fde2d5ed02a46d6410eecf52ac235e336a62ab8b5e9fff5f02",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3355,7 +3355,7 @@
     },
     {
       "files": {
-        "README.md": "1b99fc26d87ea14931967e47986733b680d999547c89d80dd9d59391ce5664a8",
+        "README.md": "f9f1549d6b59c60aed0115b7b5f984d4d927d6c4e3f5dfcc564a2cef999885dd",
         "SKILL.md": "e99a20d0487db594da39d830a7d97e0089867a629e03a504930effedd4513908",
         "agents/openai.yaml": "28879fb699bba9293002384f07b033a5fa8cf4f2a60e3cbac238132290c77b5e",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3387,7 +3387,7 @@
     },
     {
       "files": {
-        "README.md": "087115b54769ec429004e4b2d239dd279e9be00c73e3da8adad3e3476aa82a42",
+        "README.md": "76f1b327a9205de536fe93a9201045c095e28863dd4564baf23840c1e5390526",
         "SKILL.md": "1d24690ac467139a281f33a417c2bbc3909904388f5f0eb3b3fbf2b7f1ec2a4e",
         "agents/openai.yaml": "e34534b05887fb81728027b4eae025468cde0cb31cf2dcd63d4c3fbd7f63d967",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3413,7 +3413,7 @@
     },
     {
       "files": {
-        "README.md": "8e2157ab9fa72e777472d0abdd281a63c3cf3c6f385f4504327f2575a3a866fb",
+        "README.md": "4f6e4779ea86835e7707e78e0d793d4e4ac33f211d31c749af46d0d628daa707",
         "SKILL.md": "0eec70d785e5fc1d93eab7d2e3cb2de9a365f3a1886e251a1c9479ebd4610a07",
         "agents/openai.yaml": "90ef0b858fe66e236972fbae4d23cd35ba3d8065ce4bf6c65a1e057e1d52fcb9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3438,7 +3438,7 @@
     },
     {
       "files": {
-        "README.md": "2d16f385f1b4705fd4954f80e3c10aed799aba0bfec06178856152cebb9e8545",
+        "README.md": "e20fc2ed174547eee439daa8d2da5e3daa527ad59dede5313ac59a1ef302290c",
         "SKILL.md": "cd2afbeee30c0718f888c16da03f0e66ada375dbcef8e8eaebd01ce33e80a2a1",
         "agents/openai.yaml": "85cb17acbf62d5be59f3fb1a07fb822cc5531d693247cfbb2f22000a22c4fde0",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3469,7 +3469,7 @@
     },
     {
       "files": {
-        "README.md": "8acbe1f163926fa0b9ae772899e3320d6003521048a094bedc13172a95ff15ba",
+        "README.md": "0168901fca5a43d6d6f8ad8c24f213008df985d6166795029fc06f222d2f38e6",
         "SKILL.md": "f80c4ffbc0730b26ca103588e87bb857284b287cfb65857490a3b243406e4aad",
         "agents/openai.yaml": "3cde1a9f7bb1c24b7de670ea55f65b26db7047ba5cf60edddd71b8cb68c14781",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3489,7 +3489,7 @@
     },
     {
       "files": {
-        "README.md": "4b2ab024834562144016ad382a27d45d1db07c39db3286d2bbdc119ab3ae9411",
+        "README.md": "30222b67a573001454a51c314a9f6b0b465537f29fb1dab29a5f007c85c1a016",
         "SKILL.md": "48cb46d24836aec39cb626f3029a820977358a4dc62683d091c2f671a009fb32",
         "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3506,7 +3506,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "583a95c006b4855443af4cfa4dd9846ca57b76df9ea570edc6258ba6ac7b6f64",
+        "README.md": "9486b85533810e5aea696a1c9051022143886f696df1d39e0194f8c346275693",
         "SKILL.md": "2bf5727a0d19c898b425dbcf79fbaa9366096c8e3d63d84eff299607655145fd",
         "agents/openai.yaml": "f92843f6223101e23162ef4b02c06fea36d1b3e7c46e3c4371069f6766bcfe22",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3521,7 +3521,7 @@
     },
     {
       "files": {
-        "README.md": "a77b782315778f36b447bdaa9f90cf792700619ccf5079b7d34abd532a295d3d",
+        "README.md": "46e96a0c1df2ef60724a7e298f389ba476e1d036a64f4993fd0d6a15e35d6df4",
         "SKILL.md": "771a9a92d267e5730315f030aa3c8dd3ca259cfaea0cf72f58a1e0a2239bbbaa",
         "agents/openai.yaml": "d555ab4bc44a32afad72fe30922a86a616d103499aa2f7796b776dbf75984c5b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3541,7 +3541,7 @@
     },
     {
       "files": {
-        "README.md": "1aaf9832be7a6862f3a89021928395d2a0a9bdf59d03a682e75a1989b2b9135b",
+        "README.md": "4d37f0e38e5437be14409b95ea4d882323722403430d1bad9eec3eac0f30a973",
         "SKILL.md": "1f6de2e370acf25dedb005c79a672140676843bc5872d27481990d5c3da9484a",
         "agents/openai.yaml": "b5e450aeabcfd960edfbc7468e55bca336a82fe20aa6b34eb94688074edade02",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3565,7 +3565,7 @@
     },
     {
       "files": {
-        "README.md": "620dcb0a0f93a79e7072cfd424a1ca4054e98f3e2cb80be6462378c0f9899290",
+        "README.md": "2c048a2f8fd7b1bb137acd9aa6ecb1294ac947661d57df9624a744752d1c0823",
         "SKILL.md": "769b45bc73e31460b3440d65ff8148849002794f8040c595708ffb80f7308fe0",
         "agents/openai.yaml": "53267707d4d9286737a4629bb64f37a09965aebde2ee7ce553f99d69f846efe3",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3590,7 +3590,7 @@
     },
     {
       "files": {
-        "README.md": "374c28fe694647486f211dfe46f65332e2f4e4b73874580d01d243fe4ad392d4",
+        "README.md": "25343e21339f872b74dd975f1c5f71e3f406cfc4858f336db304bcf7b7b3821f",
         "SKILL.md": "6e376e548511fd23fd628efdd653bd9ae8ef21b2bfd736b3497314ee61855933",
         "agents/openai.yaml": "27cced27e03507ebd96d270bb1379cf7fba62961b89b221ba24b07d15d3d1250",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3609,7 +3609,7 @@
     },
     {
       "files": {
-        "README.md": "ae124a2856e7acf7f1e161749b262f5d42218c84c884c0f83d822a129e474028",
+        "README.md": "6da78be4b61674bc7f5d01738863eb5252a5a8d649891b1bac462f51227d2fe3",
         "SKILL.md": "e7d0d4a7d89c68ad6f076ce1378264926396e654e32b61ac5ce7374640f685d0",
         "agents/openai.yaml": "7989d79bcac960a776db79f0310210e40f924957e17e9bb9776850681fc01f86",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3633,7 +3633,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "3864ea30aceb164aa1c728e9d8af7c5356af8735e72ff50533fc565438f2974a",
+        "README.md": "97a61831333c0a62b485c56c6f09ca573a01f882d7822f10de8190cbbf9e9ae6",
         "SKILL.md": "17b433ef768596e582d6a7967f4d5fe3bfe44b11c50d7e5bc4ca7ed98dc04308",
         "agents/openai.yaml": "955fa09e8d6f3beb875dfe383f73d84d2176a5364622908f2c1f3fe7bde1ad7f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3656,7 +3656,7 @@
     },
     {
       "files": {
-        "README.md": "3d490cf33652bc3f69534265e74bfcdecb3dc320fa2c7eb3cb35a25a285ae5a0",
+        "README.md": "d4ae4e3b958c10af41b17f7fc6b49666067db64515c12d15d9285709e8d5334d",
         "SKILL.md": "6b3c54b1bab91c43831fda95c0b7b08ebb8d6cdd35f3565f1c1bad566ac74513",
         "agents/openai.yaml": "ccdba01eff15301fbf2c51c3c3c7f81e58717aa1987d874e1ce61eb101e46e40",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3700,7 +3700,7 @@
     },
     {
       "files": {
-        "README.md": "0a3424a5777f19ca3aab292ff51a7e22de7e4feeed050268bec28ed450866f64",
+        "README.md": "a1055fe02fb0719d6b561d47229393019b05eaf4e96cf9b3193cb43b2c76f816",
         "SKILL.md": "253db816ab03965001b80ce93920ecc6ec4ac382be29b771ceed5d810a2a45ca",
         "agents/openai.yaml": "09db53db4de4dbe9483136923a0829270b51066c5a49325bb3d9b32276d3c483",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3735,7 +3735,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "5fbe481cb22c0ad4a8b7a57a9c630869a44b50fc9cff361e5279b290602e3635",
+        "README.md": "35e59df92274064cdcc0de4391eb84235193c7b7d9c7f85681f369131a9d85b3",
         "SKILL.md": "7c46ead880af268f7858d1142ba16e7269ac2f7f5c927bb6496cdd6ea0b8efcc",
         "agents/openai.yaml": "6e32f23a1f9809cb78be977562a6775ab552d65c329b7e0dd0c0ffdfe4b69313",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3751,7 +3751,7 @@
     },
     {
       "files": {
-        "README.md": "91ddd995554bfc2ddd90275a07e0c9000663299f83fd7097a166bb66b6f06cbf",
+        "README.md": "b53a689aacdc3ae11435ced3a4ffe11cce7924f62cafcb21c95eeb2207c524c1",
         "SKILL.md": "07aa50172703d05feaf426889067b25c673724f2f74bd36311a9bc22332ea8cd",
         "agents/openai.yaml": "485394a0f0a02640c23436d6e4ae03de12faf9f831e1abbe9aa012c21c68545c",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3770,7 +3770,7 @@
     },
     {
       "files": {
-        "README.md": "7c00faf83c5dc8501eea8a374fed2077270f11f17e14937c2858403fea116771",
+        "README.md": "f89a68bb2077d5411f2de45e5a7e15bc7e78d99a9339436b796f51926deb69ef",
         "SKILL.md": "47043c152456552a96dee4bf7cec2353008e1d298b4d8dc25952cf444d9ea903",
         "agents/openai.yaml": "b6bbd0f06cb4464d6226189722c4fe7e066273542775d8a57b3f7e21136d577b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3793,7 +3793,7 @@
     },
     {
       "files": {
-        "README.md": "2eaf1e3d43188aa2806050f1108ccf3566d5d27c3646ccd76e246dcd4bc7e830",
+        "README.md": "87b71ba2582434cd118275905fa40e7deb0d02f81ebf9931e7b4d0175a7a614d",
         "SKILL.md": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c",
         "agents/openai.yaml": "99603f28b6763e5db26034987a2d459373e46e671c324f76ad5dc931f6fabe53",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3816,7 +3816,7 @@
     },
     {
       "files": {
-        "README.md": "18cd712730218abfaaa34bfde65f5bb3ee2b554c912089f30ff24545201fc62e",
+        "README.md": "90a545051e258d39e30aaa5bd41635f93fc211b4ef5883de8a855ac885dd2cdb",
         "SKILL.md": "2f9914a3a1a15f476291ecbcd36bcd1f6ce99347af658bdd62501f50bc6cb374",
         "agents/openai.yaml": "41dc282eb8919c9965f8b3a82dbf24b952548851a9311f4e0744c36c1a326443",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3838,7 +3838,7 @@
     },
     {
       "files": {
-        "README.md": "8c66ae37bb685d7dad474145cf7b9abd61008eeeeb71ed7b8c59453a45157fd8",
+        "README.md": "c4ffc5af054d9bef006eae33a4ceaf7d30af7be6cfc0e2f3f5abcf79178a235a",
         "SKILL.md": "e3e676c1f6890b1805af2af9ddfea517c33426fe13870b6d5c229c34c835e436",
         "agents/openai.yaml": "edbba528d41f51fb86b81cdba8713f566b07162d64ef4070b317dbf241219ed3",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3864,7 +3864,7 @@
     },
     {
       "files": {
-        "README.md": "9300d263cd36d771f62fe4e3435417062382d6783733bc935c1755c28be66467",
+        "README.md": "4777b413f5a12a22fc58ab42577b6ab13c114af83e4991cbc87f66a6f8d7b492",
         "SKILL.md": "16767380b42480d3c2224f7835ca1fdd4864b0125fcb79d95e6022f30d7f7159",
         "agents/openai.yaml": "a0ca9a794ac7491c1e23f7d2ede810a3fe5dc76763028796728d949bd67cfd2f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3882,7 +3882,7 @@
     },
     {
       "files": {
-        "README.md": "7ff2e867adefc9f11278cee5c7bd5255967af9f49131ba81e589e7a289700e1c",
+        "README.md": "eb9bac5d178fe18d1e67871ad5a099eb3ae007000234dfe3f8f00bf41d4fb11d",
         "SKILL.md": "bd6a941b37a8effb0996a6f3f0d4ef00acd8e818ec9245c66227254a1de9ef29",
         "agents/openai.yaml": "3a24e8c6e82388a4038fe13d426480be5700baa560b05e429e188a8ff5bb9842",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3907,7 +3907,7 @@
     },
     {
       "files": {
-        "README.md": "24d4190e0d675ce63c2bbb7ac7bb22565c490712d9c8b11fed3ab112a73b052c",
+        "README.md": "02f34b9021ae8522eb6916b4a05029420489d2fb3859b92853569d337d1925ed",
         "SKILL.md": "0bef396aeb67c76667d94cc40c5dea567c1373b3c0749948e708a3f75c8c4cc3",
         "agents/openai.yaml": "e09110da8c8f60482f6a8b30b30f3781b0c59ad1ee7edbd3f38e85531594f896",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3932,7 +3932,7 @@
     },
     {
       "files": {
-        "README.md": "7506a8af30b2039ed667f09ac4bee3a848d794faedb72e0318db85e09ccca1ec",
+        "README.md": "2eb899bfad733f13fb5515089fe19c33e214477785d15e4b31e9c3a033fa558c",
         "SKILL.md": "e3df388b61276c4f7c56f9e2b8483fade5444c0855d6553397f5dba047492b79",
         "agents/openai.yaml": "7624005eefbe77b9ba293d30591950ab75cdf827bf5a6c731b1b6db77b9c2c26",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3963,7 +3963,7 @@
     },
     {
       "files": {
-        "README.md": "cd77893fc089c3faff3f98296c9d7bea9999f19c1fd519463277f7393ead4b33",
+        "README.md": "cb400db9b838794a14fac6e50faa68cac8a7b00de8c167fa892e34c9c291dba0",
         "SKILL.md": "f80aa4a39c0fae0d8815f50430fc0777491f0caaabdac22227aa2c51d2e3d1b9",
         "agents/openai.yaml": "7d35f696d72df6ebfc91aa9990c32be2d73bfe302881c432a664346f282f510f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3997,7 +3997,7 @@
     },
     {
       "files": {
-        "README.md": "c48f68e00847651235c1834d78376809f75cb797344f1edc036e0520c9241f17",
+        "README.md": "39534f5bc7ff4480d0cd4debf172b30fa8c504e3ccd81a15041999a7569b17db",
         "SKILL.md": "5730b12e46d8c4c888018673ff3e3d1f998388fe31e0b8608418134b4f958def",
         "agents/openai.yaml": "7bae559ea37cac03a302430c8eab61aba0c7f38123f8e55887a694e27362b73b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4043,7 +4043,7 @@
     },
     {
       "files": {
-        "README.md": "8ad339220b2ca90089ce74f290713195eb5080a627e1a46cda91035aa1eb0ebf",
+        "README.md": "a29a4a7811ce4385140548cd94f9cd90ee9ae13ec2ab6dc89173f2c540c6954b",
         "SKILL.md": "7acf361a3b0970d7de2cd1d8b288dc3c2fc632908ce80eea7649470a136695fb",
         "agents/openai.yaml": "e614015aee2a19a2aea4a38cccca9be6e55b89148d79d5a5471424f7613a83a6",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4068,7 +4068,7 @@
     },
     {
       "files": {
-        "README.md": "a46cbb8b998b320370fbc777bd93bfc6b1fe694a21107df4eced1d24c3473dd4",
+        "README.md": "a7f3f427b39a6efa834248048d18f240b2b4e80a4778aedf11fdd9015aef2dfe",
         "SKILL.md": "cbfbfd0f88eb31c85d5cf30ac9ea271573ebb1473035089d319c8054524d3968",
         "agents/openai.yaml": "b933802e1a617c3d8eb060465e6a109a00b2b78d931b87fbffe7b2961b0de648",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4092,7 +4092,7 @@
     },
     {
       "files": {
-        "README.md": "4f0be9e7e73e612040d56dd7bb30a07ae3f60c656ad8d49b59dffc8aaa309c11",
+        "README.md": "a5b08277ca38afc7318f4602de6f4bff4cb597fe0ad63401aad07bc024d13b6f",
         "SKILL.md": "62d57b0c159400e5a114ac173388c7dc0d3815b5ef0ccf6b897167fa6793f4e7",
         "agents/openai.yaml": "e8dd537cbf1551071f6892508daf99b5834e127d8afdbf2f355d745c15d16c22",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4109,7 +4109,7 @@
     },
     {
       "files": {
-        "README.md": "82b825066e633ea36de0f24bad1507cead5934bc7cd6e460148bdb1166952433",
+        "README.md": "4596bbc6264a9b6f24352d94b0389bba681343c5947f8d093d136e6d20834383",
         "SKILL.md": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
         "agents/openai.yaml": "0bf4b10a1ae3b2088636a8ecf712d43dbaf71c2b74d58eeedcff31fa4d922114",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4125,7 +4125,7 @@
     },
     {
       "files": {
-        "README.md": "56d8b1a7bb21b06575534c622bf1ff23d296e0222c263d46a422ab5c1fa8f95b",
+        "README.md": "73a7832af67116976e18e41cbc14f23e916bbccbfdfc45959fe669e51170798c",
         "SKILL.md": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
         "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4140,7 +4140,7 @@
     },
     {
       "files": {
-        "README.md": "63448b2a06cdfc58f037715e02e434dfe81e6fc4098ac03e61da9d8185aa5f55",
+        "README.md": "cc06fb79aac416b410e3256ca73a65d5e8efbc0d2714b14ca4cad680a56ebcdc",
         "SKILL.md": "73ea432824eba3b6c618de84042a34bc530bf7d21cd1f6a1b198a610b926c7dc",
         "agents/openai.yaml": "fa1a5805ec6b8b1e3c9cb3e692d43b594d33077cf9c24126f725ef0b9e0ca97a",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4177,7 +4177,7 @@
     },
     {
       "files": {
-        "README.md": "a3e5e2b0e37b9b906075ba3afd01c4e4c9f5481aefe9f0cfe1271405e731f2cf",
+        "README.md": "97d4c0e3de7366980447901aa8fbd8c46aab5823c1bba95b0a42838e07ef8c4a",
         "SKILL.md": "d84ab9c3ec514de2ee30a4c2024ae011b622729d2886240417c0bcf44165062f",
         "agents/openai.yaml": "6000df89a5ff2badec16ce83ab4ab354b03bc2b150724c29a3165ee398b6a74e",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4198,7 +4198,7 @@
     },
     {
       "files": {
-        "README.md": "2bea0782e3214d023a6ebe589dff679462da5dee1fd3b8259c3471074c8f4253",
+        "README.md": "5d3967fcaac1f78d621930e4206d80fdf8f645c8113fc54b7b0651b3a4881837",
         "SKILL.md": "ad3d146086cf0d84630d2074b9f351a9b662cb3376123698c59d218b992ed2bf",
         "agents/openai.yaml": "4fdcbed4a65c3130ff9db98bc73d1fb2f6663e897cc608266594858ec687f389",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4213,7 +4213,7 @@
     },
     {
       "files": {
-        "README.md": "2249c39b3b15603defe60fa2f47ac1f339c41a73e5d1973f1566d8905124d71b",
+        "README.md": "c708e4e604656a23b0067c60f70352a9068a1b971c4a3532d40a383a89c6e5f0",
         "SKILL.md": "e50a06b7cce3a96f96032a6a92a729e3aacc838d4a70b1e980b28a3b5e8cc086",
         "agents/openai.yaml": "f2e3744d0fe341b6b25532c48ead045f2d8c41ea2c9c08e7be6da6229a119902",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4246,7 +4246,7 @@
     },
     {
       "files": {
-        "README.md": "a464203165d219cf7d7019667e833b7ecc905824db109f578b62cff1e0be35cd",
+        "README.md": "e596ecb1176189bbc02ff041dee5cbe878707fad21980ee0813792b046fc8cd5",
         "SKILL.md": "8e0ee905843d86d028507eb847710334ae4067e584755e5fbbc6f9da6af9a4bf",
         "agents/openai.yaml": "0e3b3e93f1eb0f40e29a8050c52c97b2dee054acc5b819e79d7f8895866636c7",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4282,7 +4282,7 @@
     },
     {
       "files": {
-        "README.md": "f34483bfa079880ac2ba4fe5907cb5ab815b3e80d283444d67045a9830848994",
+        "README.md": "6182ef863a00a7a97a115834416dbf1f4d6863fe5be86d00c4c68cbeedac5aad",
         "SKILL.md": "e04b8fff51170c26035943275e509a4811b6e44f69842e233ec1948ccccb3fec",
         "agents/openai.yaml": "8559ac9fce73e4de350b6eef1b87e1da52b61d44ae6c7fbe852dccbc79f4fb4a",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4304,7 +4304,7 @@
     },
     {
       "files": {
-        "README.md": "f798878467633b769cdf734fdc3c7538f781044a1529f698df9cbbcc14354d19",
+        "README.md": "c39735bd3cebb7a4161966b94c7758fe6c98fc4923b1e2130a626be7d7fa20f4",
         "SKILL.md": "89f790a40e98a35a4863794d4454b96e2976f31b880b6128eea020b5fc29bf1c",
         "agents/openai.yaml": "6aadd61a548a0ddd60e46f370394ddb6c4f44dd239c4e25c1d21c04a897115dd",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4338,7 +4338,7 @@
     },
     {
       "files": {
-        "README.md": "5f301b4fbbe80abf6bd3cfceb5eea41830e2a0e0839cdb873f3f0831ad68e5f2",
+        "README.md": "95696fe6b8d1d57b80471123260323e52eb2b6bf55e4181da1c06eb90116f736",
         "SKILL.md": "fa0f4582e0917d063a10852fac45bee15875e7f12173ceecf0b965d0a80b49ca",
         "agents/openai.yaml": "395eaea155127065d207bedcffd56b60b620edb5bdd3192d88e532c7b2143e97",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4374,7 +4374,7 @@
     },
     {
       "files": {
-        "README.md": "3a62f514ce44d957953c8237ec54bb1f82706b500c51e4c2cec4459307bdabe0",
+        "README.md": "d60a8ba967f8d8989538e65835e1685a329e53f36219868c245bda30467a9395",
         "SKILL.md": "e95915014552fbeea30fc395b04607e0b3fe8b18f6a1a5f0ab2703c92471e6dc",
         "agents/openai.yaml": "3e9964f8ca85f3014cc3038e305f764ef24f319541819602de947a06914a08af",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4428,7 +4428,7 @@
     },
     {
       "files": {
-        "README.md": "5ad7febc8af9e701ca824ae4f6f28a0ee375d7d906ab5bd4deacf44ae1819736",
+        "README.md": "40edfe0ae76edd2a7875224c2d6074d6e30338334bc7b589ba5210128dc990c9",
         "SKILL.md": "5dc9e749510a87de9b08bf777da5c856346a2f879b171c3f22fc294ea33810ff",
         "agents/openai.yaml": "fdc91b5be5ba6cf6887a03cbce7ad327460497eedc90087f6b03a1e31c199ec8",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4448,7 +4448,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "1c554b3e7502ae956921a016eb196f51ec1e9c208cc73b788b40a371cf43bdd7",
+        "README.md": "1e981e334998bbdb65daa6069d4d7b4ad9a78f4b793074d52e950ec68d8bc7b7",
         "SKILL.md": "9c4774053fce91b99a9d48480551807b40d29a109fa53f413e0266a131627988",
         "agents/openai.yaml": "0a0918e890d63cb11bcb80c309701e585c3544a2cb16c1c34ccc880f5309d1df",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4464,7 +4464,7 @@
     },
     {
       "files": {
-        "README.md": "1f7cb64248378b2274c7e66a95bc1c26d49e8a2c0bbfa7bc8c0d74fcb41b544e",
+        "README.md": "7aca5df1685f33fd2639c49b8ec502ce5108de070680a220eaf990a8fd7ded41",
         "SKILL.md": "58a1b8ce41c259f08800a90220b8e3796239ca4b7a2388e35628136ceb021815",
         "agents/openai.yaml": "ab56ec37872f4c2a0046b55ae22d37cfdffc5acbde2effe21bde99269a891e1d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4492,7 +4492,7 @@
     },
     {
       "files": {
-        "README.md": "c1198f4634ba914ee21c3d35811ae53c8dfa97383de1e82bbbb39c576a32e6c2",
+        "README.md": "6cd8504f7d47dbfe4c812c7ec2f442b7a421d03c83bf4259070abca446eeeba5",
         "SKILL.md": "a2fc03cd39c46eab5cec21e832f244a724b361a4fc96f239d70c310353f35c05",
         "agents/openai.yaml": "64d83b5650e1a4dd9d4a655f5653efaad2fbd4a1f5c723028a1d7f5bc2ec8ae9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4513,7 +4513,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "9f8c98d54f8e58d8987ec1ea64d6b934d9108d31861e7a65cc59dc0f2e535837",
+        "README.md": "16fb847f74b44c6708fa3422264df4750d12f4b3a1d0269f86adc3396b5559f7",
         "SKILL.md": "7bdc21c1d28d7222215fbef07228e1038c3fdffbb7e4a8429ff56d9afb45b67c",
         "agents/openai.yaml": "4891b7d61f3c10ee977b8ac95ddc8774b0ad25d6cfb794645ef0a1b5385454c3",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4531,7 +4531,7 @@
     },
     {
       "files": {
-        "README.md": "ef729787b66288fde13ee419407019a57166bcfbc4279f23270aca6aecaa5609",
+        "README.md": "5091ed0cebadbb1e1ee505165852d732e496a7f610e6a21a475d64785f4af24b",
         "SKILL.md": "f8cb31f9d190dc22c8ab6a89c09fe7cf717cb3f8297938e651831603694900c3",
         "agents/openai.yaml": "6f965304cb5cce9b52d0eeb041fe377ea9c37e0542e6964e010805f0c48597eb",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4556,7 +4556,7 @@
     },
     {
       "files": {
-        "README.md": "acde22108daf96bb0eaae1b888326bf78d3b6df4ca306efff7abe38492ff35f8",
+        "README.md": "e2799969bd74a91adb6bc7e3ea00ff432aeb0bd2cf2a90be54590160d2664f1a",
         "SKILL.md": "f51de26e6cad9fe606a7bbc2d7e51df795d3ff74e5101a4b4254ae475cae8724",
         "agents/openai.yaml": "edc1c5da8af58c01e5a8aca0a06a894ea8abfc0d68bc0d24c2417c41339d7e96",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4577,7 +4577,7 @@
     },
     {
       "files": {
-        "README.md": "5f014b1c6c4a435edd7ed14112d16fc5c585559ebf8e070300ce34dcdf69c49c",
+        "README.md": "a046bfa30675755f0d7b2344c7e2b41afe7738fc23d71a8268314044330dda0b",
         "SKILL.md": "fef3cc3efcc6b309ca3993623c99d18e5ea34251cf5e1ffd536a8dc7b507b202",
         "agents/openai.yaml": "e04547587f1c259e32b20c0dbc0ec39ecfdb2bdf5733c9c698e6e24409a863ab",
         "assets/example_capabilities.json": "ce78671316d6517d860649ce5d5f91f983a3104405b48652550e8fce22478e2b",
@@ -4609,7 +4609,7 @@
     {
       "files": {
         "LICENSE": "293158ad6d8a2b3fefd8483d3b5ec7229529971638c7082a70232aedaf6c7f5f",
-        "README.md": "6b4695b20743885d6e8f42697a94815dc63beedff0d19e8caa005618f86c3c9b",
+        "README.md": "99a77bbd8388e048219ff8d90ee0a4c034ce2d54b9137ba990c2041d153174db",
         "SKILL.md": "3ec851690c8757f4284910611da2973761e62c98cd31a597808d51d1ffc8fa60",
         "agents/openai.yaml": "4d21993d3035b819bd8f38c4cec88ede05cfcd5ed7dc20638baa8eff4a55eee9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4625,7 +4625,7 @@
     },
     {
       "files": {
-        "README.md": "2c3734b67794618032edeff2a1751df9229f51ee1b0e4d64606be022d2e9d3f6",
+        "README.md": "c222bed4faf8e5b21ca151c44a6594bd7220739f259f376b4a87c853b8a5b291",
         "SKILL.md": "3a5b005d5706710c4b94436242d3afd48c1d45cff02d1b4105c3bbb19da7cb5c",
         "agents/openai.yaml": "9e1018563e8577e5b2cc8d675ba2345bb6a6600d18289cda7672939acadc78d2",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4645,7 +4645,7 @@
     },
     {
       "files": {
-        "README.md": "1d8c3684a6393d1411b3153137a5053dc08e1ccf0e55e51871b6e5cf1c6f7fdc",
+        "README.md": "ccdc0e7cf090403149ce5f1d1f94b2dd0022c0759a1707b4ff1086cf812ddeed",
         "SKILL.md": "7397f16177ee73b0e31dd6b099beed8bc9942f0f2e69ed43cb3234860151e71d",
         "agents/openai.yaml": "21b703878b7d65f457356f2a14a92d4f600359f87c84fb70a00d1dd2b0e91eff",
         "assets/demo_bad_trace.json": "ea75201a59e82b14ee0c717ae64e2f227a70aaa70f8e13df49c462fb978e2729",
@@ -4673,7 +4673,7 @@
     },
     {
       "files": {
-        "README.md": "c8aefb2bb34fb2160c4a8d56737760c415e5b4c4c49fe870934d8a2585115a4d",
+        "README.md": "89ae43917fdda2a6cdcc0a785d9bfba064ce9ba5c85e4b6dfefd7e1c4447e3aa",
         "SKILL.md": "ac5b4436db47f62927b8b406e1d843f4e68598ccc0741d54beff86a369edc228",
         "agents/openai.yaml": "e9630b73b811d28035a47619ac4d0b9b284e412b16109aeb4c611c8273c12137",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4697,7 +4697,7 @@
     },
     {
       "files": {
-        "README.md": "60b13e831aad6f3e1926c9fda94c3f7c6353fcca3b7c27308c9d7bfdf3513763",
+        "README.md": "2805cb0a4ea6c4bec3370bb3f1351b15a89883083de9400fceed27abf993af42",
         "SKILL.md": "1e8cbbcfa2aa26e33c38fe829f382db2eb1bcd4118b4ec599682cda31e2fecfa",
         "agents/openai.yaml": "c7c85ec0f9bced3d0f421baab3244a0964b91db516fa5eb4fa3d9061a8bf7a1a",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4718,7 +4718,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "f61a7bd02d2100fb6d5337febff79892e44e08b8316c1e8e5ddbe44ba4eae45b",
+        "README.md": "316890e3b40d6e7006975b0c763ceee2cbe853904d0c4673c0d77659b73d601a",
         "SKILL.md": "86d9ea550b8bd310e6db8dede2255928db0c6519c1e466200aa57d996ca1d0ae",
         "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4750,7 +4750,7 @@
     },
     {
       "files": {
-        "README.md": "d9725b56cb74f983c6db2280650fe4f688b9385aa156f3d569bc919e85ed7d83",
+        "README.md": "2afb1f82d75c013c685ea04128b67dd52c2e164fabb2f375abac1654c6e276c3",
         "SKILL.md": "b68f542ccdf259123cfdad295405e57254b783dbb9e6fa3f88bab0cea504437d",
         "agents/openai.yaml": "d5d6c3881f0e93877e6d736b190308a2b7eaea18c122d9ba20a168bea7dcf842",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4807,7 +4807,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "23d7032b0b9043864953871a68f7ff1560b4c09bd057655eaee2231b5b2b26ca",
+        "README.md": "a41e7d7aa31528526c93289510d3d3912a896ce989d7d316c7a111fcfc505361",
         "SKILL.md": "a3c961b92a20976d0c6af4d4c5c59dcb24fa95d97ad6607d2547e5aec11f3dae",
         "agents/openai.yaml": "202707e9189bb7542771b352946d262c5b0bf4a3a7d1682a6f8c877a2ce0da45",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4834,7 +4834,7 @@
     },
     {
       "files": {
-        "README.md": "93ea2f995f821523ffb34e7312603e29c829ac5cd35d9822911005ce019de9a2",
+        "README.md": "cd6d7931c311f5c6c7918b4d7777f959f8c732da404fa1d067526f5900a723cf",
         "SKILL.md": "1b059248a747c672670278a25809de0447f7165de9973f76c22244c329be4050",
         "agents/openai.yaml": "fcfc162e75fb8240ec22b115994e3b109a9083a981f826e1a985eed2ef8e896c",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4859,7 +4859,7 @@
     },
     {
       "files": {
-        "README.md": "f140fc9a7d1f39041428012b0f603ea0e163e76a6b19a839743c371f226e6d71",
+        "README.md": "9470178d7cc294318b530beb94f844c46d3546bd9501564a89d1a91b1f8b4174",
         "SKILL.md": "7e3bb9ae322c0a2c8dddd5c99ee5ddc9aebe6da930a46ea09314d31a3385be2f",
         "agents/openai.yaml": "158959a6a7c7cbc5a6e62d06d0aac1770bf41f9232a15539b91f1889ebeacc9b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4883,7 +4883,7 @@
     },
     {
       "files": {
-        "README.md": "7ea18ad31fbc29774b1a747f5f2e0469ca8fda2dd85ca269ab44b48930660e44",
+        "README.md": "3b3fd5e6745677841aa740c83b384507ffb5c45ec3cbdc2448838615cd1cfa96",
         "SKILL.md": "94bbb82b3cdd1c9ab0880f412b9810e62e70d61eb15429517efee90cbe7975f0",
         "agents/openai.yaml": "ee20b67fb9bfc6b6333c20b89128b74116d978f6dfed41d42936553558780153",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4914,7 +4914,7 @@
     },
     {
       "files": {
-        "README.md": "314d42482a8e4ea618cb90d124066da280a46df09b2a3bcce23bbb231ca3cd72",
+        "README.md": "c774b2f3807ff2a1006328b4c624a02f095e5f8fd44384287e6255d8f6d556e6",
         "SKILL.md": "34393754797b256c1ec856a44d488d660e3401cd31d98a7c6576d6cfc9c1d0bb",
         "agents/openai.yaml": "465abd80283015bc45ac881c9fc00e64d6847f0d785355a51a6cdc75d7835330",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4939,7 +4939,7 @@
     },
     {
       "files": {
-        "README.md": "04e7587341e800668fda8f7050d136c878d9e848ae9139d86d95aaa424f748f8",
+        "README.md": "33cb5a247ea6fc38691d48a13959eb6522be58440c572f2f070292d32c62ac41",
         "SKILL.md": "52760c9b2081693a484688410e185fe8b7ba04a3ab7db7aeb8a1c741b51dc419",
         "agents/openai.yaml": "6fe53111b687ebc0e8b1e9173e0c592df4d5ea0df304b292096ac86acac8c744",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4955,7 +4955,7 @@
     },
     {
       "files": {
-        "README.md": "e4ba30729dbba2ee9b3b89adc15c382ce849d3deaac3de10d9fc170fc4416374",
+        "README.md": "98518b6474fb2ec0c85617a12c34fab65a68a45ca48f63ebb5aeb4684788722d",
         "SKILL.md": "da07d13f2dbe884eb56bd753312c8f4daae1891f867c4be16538608a64c3d7cf",
         "agents/openai.yaml": "b933fe35dc68b19caac318ce33f5d886ef24c40dae60ed333ccf07f27d5a6a5d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4980,7 +4980,7 @@
     },
     {
       "files": {
-        "README.md": "12d9b2ba0b47494ac00d90c7392ae0c0cc3d5b6b95b80f89e1142047859f71e6",
+        "README.md": "c920196969ab473aa77a923cce97060ec241a088cc6edf98dbe5ea2d938214b8",
         "SKILL.md": "7b6badef53cb5111621beeb459705323218c1cbc3223e21022c12b42977ae1b3",
         "agents/openai.yaml": "0c5bac2f41b311e5a7acd12d1dae0b1894ef473dbf6cd2a5c0558cf25af58df8",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5004,7 +5004,7 @@
     },
     {
       "files": {
-        "README.md": "3acc8731ef01194739d59a4890f39ee060f369dc7ff83b123a8f04c193c157e1",
+        "README.md": "9a02b16b24542221a1365f79892ac9d39d905b1003b85e8a5762f38e2e3bf473",
         "SKILL.md": "bdf3855fd96806e03313b10330f66f5676ca848ae5b614e12cd4bcb4682bf2bd",
         "agents/openai.yaml": "7a15d6dffb73fdba7df6a38caf274cd6bbe398723d79fca89a2b1c53e7cb37da",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5042,7 +5042,7 @@
     },
     {
       "files": {
-        "README.md": "c4f23b0de6d3d7983b219634a1afadf489dd8a2ed2c31a992c4629d976eabca9",
+        "README.md": "d3b5b5cc13a62424b2a4332ac657d13f158fcdd70402fcdbbb0393c29e0c2848",
         "SKILL.md": "13b34808e2080f5ec7290470e7d7208fda84fde0467008fc2202f64cc3fa3972",
         "agents/openai.yaml": "7bbd1b9b3491ef980d96e4ed7f6d1f8ab27a00dfcc832c8199810aa4667132b1",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5063,7 +5063,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "cfbff145996e6078cf697204cda73a644c4672506493e1b99b959e6390e7ffa7",
+        "README.md": "4e911acb7cb804d5c05031206f739b97cd7b278155de3627c2f3d3580886d7bc",
         "SKILL.md": "86ac53f88cf60ae704feebf7149efd2b94cdf0889e07d283bd83766c85dbb347",
         "agents/openai.yaml": "c3c151a879158c39e1248a964090610e2932bf2914cafb7785cb95ad6ff03d06",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5079,7 +5079,7 @@
     },
     {
       "files": {
-        "README.md": "69de7e24ae18e0be26e0f7be3ce4f182ecb212a5138530b1bfc7b0ef833db9ad",
+        "README.md": "9e0469c367a9952f50fd8957131235974e4d81b77a90e00d18ce3c75e7a8f99c",
         "SKILL.md": "135aadfb8e85c7c4bcfa4a1ff7edad449b15d1198c6fc8737d64397430ffd3cb",
         "agents/openai.yaml": "dcf29b91a797b0accec49a5d7a47aa9fab57c22b87c08887b269b123e6aa07e7",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5099,7 +5099,7 @@
     },
     {
       "files": {
-        "README.md": "25b5908cec701d8bf6f621eaf31785f578ede0748af1c23ee9303d11b848a877",
+        "README.md": "e39efff942f11b6893e38281209b1d8efbaf24a37d103283ecdd8c30f24c5e8a",
         "SKILL.md": "b2de883ee87408db75386a3c9f4938c517067ab10de5944925ebc5ea837e4fe0",
         "agents/openai.yaml": "c7f31586a8714c214ad292e23650dcb164d32cddcbca52890f203f145deaa408",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5125,7 +5125,7 @@
     },
     {
       "files": {
-        "README.md": "4f757f55385ed8b53aea97eea2d378f20b5877d8f67974e69e144327db0baf87",
+        "README.md": "cf8bd4d3bb6e1a2e1fc621ef072ccd2987cd3eb4f84c7fecdfe0fb148c52e0f4",
         "SKILL.md": "67d00eab311deff8f740435431941f8ab3f42a36f44da8e33d052f044f13fb6c",
         "agents/openai.yaml": "44caf61ee7ae2dce3f4878d28f6622d450e17e0cf75341c6956f3dac3711ae7e",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5150,7 +5150,7 @@
     },
     {
       "files": {
-        "README.md": "38298f72b06f9462cd7668e1497e36ec905198be9ca97d61b46be2715200c129",
+        "README.md": "b18bef957bfdc6821b100a75cdd2a4f27a3c973d96397f0f9ceb95ce38c9d39a",
         "SKILL.md": "9b1094c9e3fb21d5f2df587231c7ad57bef1adb9ee14062c05feeb1fd9e12c55",
         "agents/openai.yaml": "e5d4fc5bc9a0c58b0d7e02e3744915aada0d0fab53696d4be7b757822c584b30",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5171,7 +5171,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "0b871ad669b404933aaa125d98b8b9d71efd5b368d4d0ef27697ea2a02978940",
+        "README.md": "24bf8e6fd05593ed64e7e0802f49a6000d2f4f84e41867d8b61b74df4dca58e7",
         "SKILL.md": "4bf6db7008887c6e097cbcedc7907e334ae48a52daea49fdc9770637fe014c02",
         "agents/openai.yaml": "4d0dab97649ab3c13a085d1e0d9644674468e3ff35015ff6940dd3761f920f41",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5199,7 +5199,7 @@
     },
     {
       "files": {
-        "README.md": "ae1179ba19ce0351546dcde94f40dc8a3280d1c70542ce206012de899086af5b",
+        "README.md": "7dc5c5bfc28f0ef3925cceaf9e41c80380cd25f50775c88960b822e5a2e7c98a",
         "SKILL.md": "b83721a8817f696afde33134657e4b1c2ed1838d88c8cef12700e67c2df45542",
         "agents/openai.yaml": "431adebf38fe5aff75da5541defba285124fa9c233852abc9d9ca03e607263fc",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",

@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Scientific discovery** · 1.1 · Admitted source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -17,11 +17,11 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[Scripts](scripts) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Independent Scientific Advisor & Reviewer](../independent-scientific-advisor-reviewer/README.md)
-- [As-Of Evidence Eligibility](../as-of-evidence-eligibility/README.md)
-- [Frontier Scientific Discovery Protocol](../frontier-scientific-discovery-protocol/README.md)
+- [Independent Scientific Advisor & Reviewer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/independent-scientific-advisor-reviewer/README.md)
+- [As-Of Evidence Eligibility](https://github.com/Rave28/FSDP-Skills/blob/main/skills/as-of-evidence-eligibility/README.md)
+- [Frontier Scientific Discovery Protocol](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontier-scientific-discovery-protocol/README.md)
 <!-- END GENERATED SKILL GUIDE -->

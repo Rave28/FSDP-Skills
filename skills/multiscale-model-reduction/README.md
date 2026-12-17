@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Physics and scientific modeling** · 1.2-local · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `multiscale-model-reduction`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `multiscale-model-reduction`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Structure-Preserving Scientific Learning](../structure-preserving-scientific-learning/README.md)
-- [Active Behavior Model Learning](../active-behavior-model-learning/README.md)
-- [Scientific Dataset & Ground Truth Engineering](../scientific-dataset-engineering/README.md)
+- [Structure-Preserving Scientific Learning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/structure-preserving-scientific-learning/README.md)
+- [Active Behavior Model Learning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/active-behavior-model-learning/README.md)
+- [Scientific Dataset & Ground Truth Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scientific-dataset-engineering/README.md)
 <!-- END GENERATED SKILL GUIDE -->

@@ -32,6 +32,8 @@ START = "<!-- BEGIN GENERATED SKILL DIRECTORY -->"
 END = "<!-- END GENERATED SKILL DIRECTORY -->"
 GUIDE = "<!-- BEGIN GENERATED SKILL GUIDE -->"
 GUIDE_END = "<!-- END GENERATED SKILL GUIDE -->"
+REPO = "https://github.com/Rave28/FSDP-Skills"
+MAIN = f"{REPO}/blob/main"
 STOP = set("about across actual also and are based before between case can check could data does each for from have how into its may method must not only outcome other output over should skill some task than that the their them then these they this through under use using when where which while will with work would your".split())
 
 
@@ -96,7 +98,7 @@ def directory(entries):
 def guide(entry, by_name):
     status = "Reconciled source" if entry["reconciliation"] else "Admitted source"
     lines = [f"**{entry['category']}** · {entry['version']} · {status}", "",
-             "[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)", "",
+             f"[Read the Skill instructions](SKILL.md) · [Browse all Skills]({MAIN}/README.md#all-skills)", "",
              "## Use and scope", "", entry["description"], "",
              "Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability,"
              " expected deliverables and limitations.", ""]
@@ -104,7 +106,7 @@ def guide(entry, by_name):
         lines += ["## Example prompt", "", "> " + " ".join(entry["prompt"].split()), ""]
     lines += ["## Installation and evidence", ""]
     if entry["adoption"] == "Selective install":
-        lines += [f"Follow the [installation guide](../../docs/INSTALL.md) for `{entry['name']}`."
+        lines += [f"Follow the [installation guide]({MAIN}/docs/INSTALL.md) for `{entry['name']}`."
                   " Use explicit selection for the first trial.", ""]
     else:
         lines += [f"**{entry['adoption']}.**", ""]
@@ -115,9 +117,9 @@ def guide(entry, by_name):
                         ("resources", "Supporting resources"), ("LICENSE", "Skill license")):
         if path in entry["directories"]:
             resources.append(f"[{label}]({path})")
-    resources.append("[Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)")
+    resources.append(f"[Repository licensing]({MAIN}/docs/RELEASE.md#licensing-and-disclosure)")
     lines += [" · ".join(resources), "", "## Related Skills", ""]
-    lines += [f"- [{by_name[name]['title']}](../{name}/README.md)" for name in entry["related"]]
+    lines += [f"- [{by_name[name]['title']}]({MAIN}/skills/{name}/README.md)" for name in entry["related"]]
     return "\n".join(lines)
 
 
@@ -128,7 +130,7 @@ def static_directory(entries):
         for entry in entries:
             if entry["category"] != group:
                 continue
-            url = f"https://github.com/Rave28/FSDP-Skills/tree/main/skills/{entry['name']}"
+            url = f"{REPO}/tree/main/skills/{entry['name']}"
             items.append(f'<li><a href="{url}">{escape(entry["title"])}</a> — {escape(entry["description"])}</li>')
         sections.append(f'<section id="{anchor(group)}"><h2>{escape(group)}</h2><ul>{"".join(items)}</ul></section>')
     return (

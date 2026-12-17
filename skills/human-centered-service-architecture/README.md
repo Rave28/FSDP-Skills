@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Professional applications** · 1.5-local · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `human-centered-service-architecture`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `human-centered-service-architecture`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Research-to-Application Compiler](../research-to-application-compiler/README.md)
-- [Community Mediation & Institutional Dialogue](../community-mediation-and-dialogue/README.md)
-- [Commitment-Aware Logistics](../commitment-aware-logistics/README.md)
+- [Research-to-Application Compiler](https://github.com/Rave28/FSDP-Skills/blob/main/skills/research-to-application-compiler/README.md)
+- [Community Mediation & Institutional Dialogue](https://github.com/Rave28/FSDP-Skills/blob/main/skills/community-mediation-and-dialogue/README.md)
+- [Commitment-Aware Logistics](https://github.com/Rave28/FSDP-Skills/blob/main/skills/commitment-aware-logistics/README.md)
 <!-- END GENERATED SKILL GUIDE -->

@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Knowledge and continuity** · 1.1 · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `operational-state-reconciler`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `operational-state-reconciler`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Authorization Scope Ledger](../authorization-scope-ledger/README.md)
-- [Cross-Artifact Consistency Auditor](../cross-artifact-consistency-auditor/README.md)
-- [Temporal Attribution Auditor](../temporal-attribution-auditor/README.md)
+- [Authorization Scope Ledger](https://github.com/Rave28/FSDP-Skills/blob/main/skills/authorization-scope-ledger/README.md)
+- [Cross-Artifact Consistency Auditor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-artifact-consistency-auditor/README.md)
+- [Temporal Attribution Auditor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/temporal-attribution-auditor/README.md)
 <!-- END GENERATED SKILL GUIDE -->

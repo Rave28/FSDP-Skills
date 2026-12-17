@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Knowledge and continuity** · 1.1 · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `artifact-delivery-integrity`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `artifact-delivery-integrity`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Multi-Format Deliverable Production](../multi-format-deliverable-production/README.md)
-- [Cross-Artifact Consistency Auditor](../cross-artifact-consistency-auditor/README.md)
-- [Context Continuity](../context-continuity/README.md)
+- [Multi-Format Deliverable Production](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multi-format-deliverable-production/README.md)
+- [Cross-Artifact Consistency Auditor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-artifact-consistency-auditor/README.md)
+- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
 <!-- END GENERATED SKILL GUIDE -->

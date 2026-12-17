@@ -3,7 +3,7 @@
 <!-- BEGIN GENERATED SKILL GUIDE -->
 **Knowledge and continuity** · unversioned · Reconciled source
 
-[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
 ## Use and scope
 
@@ -13,15 +13,15 @@ Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicab
 
 ## Installation and evidence
 
-Follow the [installation guide](../../docs/INSTALL.md) for `assumption-change-impact`. Use explicit selection for the first trial.
+Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `assumption-change-impact`. Use explicit selection for the first trial.
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[References](references) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+[References](references) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
-- [Shared Assumption Challenger](../shared-assumption-challenger/README.md)
-- [Preserve First Repair](../preserve-first-repair/README.md)
-- [Tool Contract Drift Diff](../tool-contract-drift-diff/README.md)
+- [Shared Assumption Challenger](https://github.com/Rave28/FSDP-Skills/blob/main/skills/shared-assumption-challenger/README.md)
+- [Preserve First Repair](https://github.com/Rave28/FSDP-Skills/blob/main/skills/preserve-first-repair/README.md)
+- [Tool Contract Drift Diff](https://github.com/Rave28/FSDP-Skills/blob/main/skills/tool-contract-drift-diff/README.md)
 <!-- END GENERATED SKILL GUIDE -->
