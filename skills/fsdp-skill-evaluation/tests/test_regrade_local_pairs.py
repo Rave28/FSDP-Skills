@@ -12,8 +12,17 @@ def fixture():
     rows=[seal({'case':x['id'],'arm':a,'input_sha256':x['input_sha256'],'revision':rev,'opportunity':x['opportunity'],'regime':c['regime'],'output':copy.deepcopy(x['expected']),'declared_grade':1}) for x in c['cases'] for a,rev in c['arms'].items()]
     return c,rows
 class Regrade(unittest.TestCase):
-    def test_actual_exposed_regrade(self):
-        c=json.loads((BASE/'examples/ev03-development-contract.json').read_text());r=json.loads((BASE/'examples/ev03-development-rows.json').read_text());pin=(BASE/'examples/ev03-development-pin.txt').read_text().strip();out=assess(c,r,pin);self.assertEqual((out['status'],out['complete_pairs'],out['direct_total_complete'],out['candidate_total_complete']),('NO_OBSERVED_GAIN',33,33,33));self.assertFalse(out['causal_claim'])
+    def test_bundled_synthetic_regrade(self):
+        example = BASE / 'examples'
+        contract = json.loads((example / 'synthetic-regrade-contract.json').read_text())
+        rows = json.loads((example / 'synthetic-regrade-rows.json').read_text())
+        pin = (example / 'synthetic-regrade-pin.txt').read_text().strip()
+        result = assess(contract, rows, pin)
+        self.assertEqual(
+            (result['status'], result['complete_pairs'], result['direct_total_complete'], result['candidate_total_complete']),
+            ('NO_OBSERVED_GAIN', 2, 2, 2),
+        )
+        self.assertFalse(result['causal_claim'])
     def test_equal(self):
         c,r=fixture();self.assertEqual(assess(c,r,digest(c))['status'],'NO_OBSERVED_GAIN')
     def test_rehashed_forged_grade(self):

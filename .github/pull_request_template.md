@@ -1,8 +1,11 @@
-## Functional result
-What useful operation changes, and why? Link the source and prior revision when applicable.
+## Change
 
-## Preservation and verification
-Which existing functions/negative cases remain valid? List actual checks, outputs, and limits. Distinguish source reports from rerun results.
+Describe the affected Skill, method, example, evidence or documentation and why it matters.
+
+## Verification
+
+List the checks and results. State assumptions, adverse cases and behavior that existing callers depend on. Link sources and distinguish observations from historical reports.
 
 ## Scope and rollback
-Affected owners and resources; held or unchanged items; how to revert. Confirm no protected evaluation, raw private data, or secret is included. Native installation and measured model benefit are separate statuses.
+
+Give the revert or rollback path. Confirm the submission contains no protected evaluation or private information. Identify third-party files and applicable notices. Record native installation or measured model results only if actually verified.

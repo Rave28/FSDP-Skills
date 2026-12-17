@@ -71,6 +71,9 @@ def check(root):
         if r.get('status')=='HOLD':
             need(not p.exists() and not r.get('files') and r.get('reason'),'held skill must not be active: '+n); held+=1; continue
         need(r.get('status')=='ADMITTED','unsupported status: '+n)
+        if 'redistribution_hold' in r:
+            reason = r['redistribution_hold']
+            need(isinstance(reason, str) and reason.strip(), 'invalid redistribution hold: ' + n)
         actual=file_map(p); need(actual==r.get('files'),'file closure mismatch: '+n)
         modes.add(frontmatter(p,n)); admitted.add(n); files+=len(actual)
         for rel in actual:
@@ -107,6 +110,7 @@ def package(root,name,out):
     check_adoption_scope(root, name)
     check(root); r=next((x for x in load_catalog(root)['skills'] if x['name']==name),None)
     need(r is not None and r['status']=='ADMITTED','skill not admitted')
+    need('redistribution_hold' not in r, 'redistribution hold: ' + str(r.get('redistribution_hold')))
     p=Path(out)/name/'skill.zip'; p.parent.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(p,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
         for rel in sorted(r['files']):

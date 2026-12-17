@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use FSDP Skills, cite this repository and name the Skill and exact Git revision used."
+title: "FSDP Skills"
+type: software
+authors:
+  - name: "FSDP Skills contributors"
+repository-code: "https://github.com/Rave28/FSDP-Skills"
+url: "https://github.com/Rave28/FSDP-Skills"
+abstract: "A library of Agent Skills for scientific discovery, mathematics, engineering, and professional problem-solving."
+keywords:
+  - agent skills
+  - scientific discovery
+  - reproducibility

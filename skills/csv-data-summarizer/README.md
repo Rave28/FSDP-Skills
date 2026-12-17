@@ -1,7 +1,18 @@
-# CSV Data Summarizer — v2.3 local candidate
+# CSV Data Summarizer
 
-Adaptation of the mounted v2.1.0 CSV Data Summarizer originally attributed in its README to https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill. The original local source and documentation are retained separately in the cycle's baseline archive. The original README described the project as MIT; a license file was not present in the inspected local skill folder. No upstream redistribution/license conclusion is asserted; this is a local development candidate for the user's library.
+This Skill preserves the FSDP lexical profiler, exact declared numeric summaries,
+row-unit checks and optional charts. The historical local adaptation was
+inspired by [CSV Data Summarizer v2.1.0](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill/tree/9b3affd270f85aaf1c8a7a457f510034d5736cde).
+This tree uses the FSDP implementation and a synthetic sample in place of the
+upstream data and requirements. See the [repository release notes](../../docs/RELEASE.md#licensing-and-disclosure) for the historical licensing boundary.
 
-`python analyze.py resources/sample.csv` prints a lexical profile. `--schema FILE --json` returns declared-semantic statistics. `--chart COLUMN --outdir NEW_DIR` creates an explicitly requested plot for a declared numeric or category field. Read `references/lexical-and-grain-contract.md`. No automatic full analysis or chart generation on mere attachment. No installation or host activation is implied.
+From this Skill directory, compare the lexical profile with the declared-schema profile.
 
-Optional per-measure `unit_column` enforces the declared literal unit label for every observed value before aggregation; it does not convert units or authenticate measurements.
+```sh
+python analyze.py resources/sample.csv
+python analyze.py resources/sample.csv --schema examples/sample-schema.json --json
+```
+
+`--chart COLUMN --outdir NEW_DIR` creates an explicitly requested plot and
+requires matplotlib. See the [lexical and grain contract](references/lexical-and-grain-contract.md)
+for missingness, exact arithmetic and declared-unit behavior.

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "regime": "LOCAL_DEVELOPMENT",
+  "arms": {
+    "direct": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "candidate": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "cases": [
+    {
+      "id": "one",
+      "family": "family",
+      "input_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "opportunity": "same",
+      "grade": "REFERENCE_SET",
+      "expected": [
+        "x",
+        "y"
+      ],
+      "protected": true
+    },
+    {
+      "id": "two",
+      "family": "other",
+      "input_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "opportunity": "same",
+      "grade": "EXACT_JSON",
+      "expected": true,
+      "protected": false
+    }
+  ]
+}

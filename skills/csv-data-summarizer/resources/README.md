@@ -1,3 +1,6 @@
 # Example data
 
-The original `sample.csv` and `../examples/showcase_financial_pl_data.csv` are unchanged. They are illustrative data, not externally validated business records. The default lexical profile preserves all field strings. Supply a task-specific schema before numeric interpretation, and do not sum incompatible P&L measures or average margin ratios without checking their denominators. The sample's one trailing blank record is counted and skipped.
+The [synthetic sample](sample.csv) illustrates distinct lexical IDs (`001` and
+`1`), an observed zero, a missing numeric observation, and a trailing blank
+record. The [sample schema](../examples/sample-schema.json) supplies a declared
+key, category and numeric measure with literal unit labels.

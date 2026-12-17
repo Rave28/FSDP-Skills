@@ -5,7 +5,7 @@
       "files": {
         "SKILL.md": "f3840b9894b6377afd130f85e2cfa5ab7a39a86cbc10c6f4ac4a9894a321f7ea",
         "agents/openai.yaml": "d4d0d07dca194a875077f8bd7ab450ba1efd3a161ed8ad49407607090206a40d",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/acceptance-matrix-example.md": "bfd21c31eca3460bea4c9ed5debe51ba323cb7b526b1e93a27721b88a32bd655",
         "references/routing-cases.md": "8b4cde8f384c09e183c5ab6ea5fc0ebf90e87d8ce5ca7011b357dbcf18216772"
       },
@@ -20,7 +20,7 @@
       "files": {
         "SKILL.md": "ff63fb5d1504a0fb82a7fcb00b5452c491e874226939b1af9c720471f07aaea3",
         "agents/openai.yaml": "30e2d2e87950c099a100bf4cd1a8b4c1b8f51f093ebaf0b7b85ab208c1157f14",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/hidden_memory_demo.json": "a2ac7e009422fcbfd7a84727e4276cf2b395a265986539172c979b27f4de2f5f",
         "examples/history_contrast.json": "3677dc285b8b513d76d401d8144a06de6cdfad084f0ad03cc53793c9219f77a9",
         "examples/trace_plan.json": "a1629f87c0b7abf583f58a53193a2982c45b0883a60fb0612c4d14001dd9cfa8",
@@ -44,7 +44,7 @@
       "files": {
         "SKILL.md": "d057cb353fc1657ca0b68cfbfe4b3aec8c3e48cd9c9107236fb2ce79989aeb16",
         "agents/openai.yaml": "ab25bb9a35a38a18e002979cf0a9da184849e4281e7e17e542eb8c58e00b6008",
-        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/action_relevant.json": "c43a354f3dbec36b906fc74635f1851968ddecb1ecf915a5ca3a635b0b4cefae",
         "examples/assessment-reserve.json": "66171ae952193b1745300b0fcefdaee14ab40cf35b6a7a68117815fb328b7168",
         "examples/chain-transfer.json": "b1990aabe6ded2197624f22a75d330f0ab860131fdb019b33f079cde3ae8df12",
@@ -106,7 +106,7 @@
       "files": {
         "SKILL.md": "43f02f5ab2688903e6cf71f2f92445adcaacd5b0dd21c80fa15f70dfbfa29cfa",
         "agents/openai.yaml": "6c91aafedf5670b8fb6ad4d433cc77ef96502aceb564eca766dd6e78b5025a24",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/adaptive-repair.json": "02b03bf3bb31f9c55880353b1560033ea72191f09198140b33f7d8aaeeb914d7",
         "examples/complementary-operations.json": "85e847f2811e8022f471e0da4bedb83bc5d5685d49ca848c4e9c926488c4280a",
         "examples/observed-L.json": "ba61b9de9c616fbb2df2c06e3aec480503de91b4e687481dfb72172671d54f26",
@@ -123,7 +123,7 @@
       "name": "adaptive-intellectual-effort",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "0f21fa6bd619df6453a249cf04c21aaafbf61f3fab30ddfd2255a7cb34868380",
-      "source": "provenance/conversation-integrations/ACK_COGNITIVE_SKILLS_EVOLUTION_20261205.json",
+      "source": "provenance/conversation-integrations/ACK-PUBLIC-SUMMARY.md",
       "status": "ADMITTED",
       "version": "1.2-local"
     },
@@ -136,7 +136,7 @@
         "assets/consumer-receipt-workbench-template.html": "3b14dc585cab0d61d8d2299b35491c4060956e80ba5aad22c12f73f36a5985cd",
         "assets/context-palette-template.html": "c5f7bc88e76313751562141d08a20dc680ec7ea5a7dbc312b558751c31d6339d",
         "assets/context-palette.js": "6a240e203a8083b9712aedeee65bbb7810fd7640d5f9b1d805d29ee4c46e131d",
-        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "assets/r2-reference-workbench.html": "5a27e428710bfba07db8e9b8c4dd60d9a7563ad54c8762583f26ad4374725707",
         "assets/r2-reference-workbench.js": "7ed137c1c4531a080710ca25beb0e2c408308590fec4af49da0c4e09352ebd37",
         "assets/workbench-core.js": "6d42605d3c203d3a96e60641a0c1dcfffb85e67bc5065469cc303b4c7397e1f0",
@@ -254,7 +254,7 @@
       "files": {
         "SKILL.md": "8e72c865eb2e141176910cd870367be802671658b9516f9a4fe3a15855042f64",
         "agents/openai.yaml": "42a188ca28e69535660cd8af53b3ab301b30e76c17dd48d8c82737422fb85138",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/encoding-patterns.md": "d53cbe01fd1048c90b43cb54861879e46433a640dcf95fb4a687b61ca91a6217",
         "references/semantic-encoding-contract.md": "f83c2c3c6d7ce38d55a69c9d7841692758a7e04bf1e077e6f92036de2694ed08",
         "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
@@ -272,7 +272,7 @@
       "files": {
         "SKILL.md": "4b334f3bc4c6d7527b5bd53c2b09ba3d31e4b79c0a22047e285fe4ad5edd5245",
         "agents/openai.yaml": "087e3119a2d31b1fc986358cfa48c69d5c3c04ce284b1910955cbd5127c7e66d",
-        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/revised-task-unknown-effect.json": "7b04df2122ba8d07b2e6bef5fb7ff8b6f34dee4148380aa0c4601b7d000484f8",
         "references/attempt-effect-and-result-binding.md": "f657cc469767c638412fb41ae26f46ab2268c0889ac3e4996533beff7c86a5a4",
         "references/exchange-and-refusal-contract.md": "91be07f006316c2ea59e15bc823beaf204b7df25142c1e524d58425d55dd6653",
@@ -290,7 +290,7 @@
       "files": {
         "SKILL.md": "c79bd4402c06942bf40996418e272d190211c3398bee510b2a294500453a2ebb",
         "agents/openai.yaml": "3a728f04d6de79e8d7c1a7b62d973b4f6dc632410089bfc3a043d7bf43a7ceea",
-        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/calibration-shared.json": "7daa3b109331e2dfd0a11b6647f8ca818284e3700e3375f30837c90e4f4e0f1a",
         "examples/calibration-sign.json": "bc1fbabe561a8beec8af8a0e5aa4c87c471b2fce1dcf1f4858d4f61d3f75833b",
         "examples/cusp.json": "f0c8765c7abb6a1ea732fe34e5ad2ef09bb4f1d7161f0261b3a2376173772b8e",
@@ -317,7 +317,7 @@
       "files": {
         "SKILL.md": "d6a1df1cf90a806015dbf1ac1c08897e019d62f81a60db960e272a09a7a74522",
         "agents/openai.yaml": "baafb715e80e0f00a506973a0e6ac84779611edd0802addea5c280dbc2b102c1",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/bernstein-negative.json": "3ee7597c78f95abd05f548e2503e59d27564eeeb6e47c7827b51bd793590805e",
         "examples/bernstein-square.json": "7f99e1eb4970bbb57e7f3dae210529865f330f1ac2cf347a9d4823f2480918ed",
         "examples/bernstein-unresolved.json": "6964d8041dfa04766ea2ed07bf35cea4cbf19a5d653290fbef2fff7210c566e6",
@@ -343,7 +343,7 @@
       "files": {
         "SKILL.md": "4ea81e463f418850ded2c364cb6a4afd8d28161608cb506062a948f9761ed072",
         "agents/openai.yaml": "28468ad1a7f6615fe34c631b45681df34a75f439ab542316180a1a41ef5b3f0f",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/structural-witnesses.md": "f7dc028721d7cd3cc0ef61ba6efe94466c2f01c06838e9d46a7dcb664cb2f059",
         "scripts/exactness_witnesses.py": "ad0f594caf0eb995e72fe206566f736f038d81f97e55dfc0f4a717b1e858d2ce"
       },
@@ -358,7 +358,7 @@
       "files": {
         "SKILL.md": "085b881556cb5f9ffccffb16691cf68ebeb10d327ff607860a47fa6f65eb240f",
         "agents/openai.yaml": "1703d776b535ca20dc9570a9370c1e882e981215adfd7fe867140e2cac8da174",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/cnf.json": "7ed6c3fb9370ac48c530444fdc8fe0fec45a9332641c17fb9b0fdabcd97deba3",
         "examples/comparison.json": "4f2b4377349376f6bdaffa024f923349436d0473255e70f21bdb05aff7c4c5ad",
         "examples/divisible-widths.json": "2ab8920ac05db5b0b1c7bfdc3c9539130a4ed76459365d6caac4812dc659ca07",
@@ -399,7 +399,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "eb4c3cf54f0eb9285a9ffa7ca4383205bb469448be2df4d875e05c2266f3240a",
         "agents/openai.yaml": "29cdea8430826adb41d1045e476ce03c6ff249ebfb5bcfe613d42b6f2701a6ef",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1"
       },
       "last_change_note": "Declare response and state/effect semantics separately; preserve omission and existing response contract, distinguish rejection from unknown outcome. Exact nested backup entrypoint and current reader matched; no standalone historical maps indexed.",
       "name": "api-and-interface-design",
@@ -412,7 +412,7 @@
       "files": {
         "SKILL.md": "ee63ff19eba8bd5af5990e57e981803cc956eda2d1a63776d4440fe54a53beeb",
         "agents/openai.yaml": "c3d27d4a8c4186e3a5331fd92f2a2a4ed3bec5c31b5dc56f40776e7aea54093f",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/additive-defense.json": "e6eb0a27a95c58346fa3471fb21a90fe7edfae2310a1ad7ccc5dd13c4bfb4f19",
         "examples/competing-claims.json": "2c872cf757f6bfda549f212925e11ab207f342d48ceba980ae5f8052ad777c6c",
         "examples/no-stable-extension.json": "8ec64157e7c5c006bc072e2c1afc22fd2e1499a617df791c31084b2767b84676",
@@ -436,7 +436,7 @@
       "files": {
         "SKILL.md": "53ecbd1413c14240a6a1b92f6d59f57b3690494a20af42ebab6806b4ff7757d7",
         "agents/openai.yaml": "58ca4a6fdcd4ec5f4761fd95925fa6580b46c52ddbbeb1f9ad21a0b3f9d4cd86",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/arithmetic-witnesses.md": "8912b010a1f8cbb6e0ef648c181e802554bf9b32510258d8b57a8db45cdf3228",
         "scripts/arithmetic_witnesses.py": "319468423c30576042b5768aa97bb1a61c80339d8320f3c3d6ebf7f4d1e1a859"
       },
@@ -451,7 +451,7 @@
       "files": {
         "SKILL.md": "c6738026d33cd076b5a5471d12c26ceb5b816c0b887be88cc153c98400c38e52",
         "agents/openai.yaml": "22320f61639da8f5df20ceeaef2f924608403955bf2490444512e95a70dc8d30",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/local/export.txt": "887af87b41e83a1b89410853f976e536f5272b7d18832591ab2e3e01f7c17e48",
         "examples/local/master.txt": "b8616fc1dc05cfcc53008868d8ff29b00ec8aa513a0d245c75d2c06529ccd7a9",
         "examples/manifest.json": "97e1b93913a1e27b104641ce2c4f902909687fcbc6e158f0e596055d27a64aaf",
@@ -471,7 +471,7 @@
       "files": {
         "SKILL.md": "6008cd31f583df759de161b53306e8870e664541e1a8f7c5482f55124c8792e7",
         "agents/openai.yaml": "caa0c7d02d08233c3af74f81fb4cac4fd7d0e556d4eb7fffef2cd77e6e2f701b",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/shared-clock.json": "6fb61f79ae901e79cac57710d374038684c6a3bca17835227e03b1f41d50071b",
         "references/clock-actionability-w4h.md": "c41d57efe787609efd1d0122624845cd72ec2c3b0fa8ff6f52a0cf961bf7c98b",
         "references/historical-information-card.md": "e35ea90529c5bcab711334b3ffa751285fbed55e199ab87e9b35b17c65892b59",
@@ -490,7 +490,7 @@
       "files": {
         "SKILL.md": "65d98ce981e7743a66851b8d9688cf43c93de4ccd7e36fec6a4a3063b2a5d1ca",
         "agents/openai.yaml": "b761e4039f84260fd288b0b34a40910b05bc3755f4df6dfa99493ca51385b927",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/premise-change-example.md": "ce789f4576810abdd58ed8c6e82d294319251b04b0c79ae685f63a597a486791",
         "references/routing-cases.md": "a5dcaed7c6acaad32f0405548142381cc9a3605f03440a555c63c6c88bc2568f"
       },
@@ -505,7 +505,7 @@
       "files": {
         "SKILL.md": "0a111ddbc28251b7b17c35c4bc0d01dc1b533f071f1ec14a35dc24ae6a8c1c04",
         "agents/openai.yaml": "fede6bc20609dcc401de9b3e90c0b571eda92d675425fec9daf4922845b10133",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/period-alias.json": "ca12db0308c8a1aa3c238cbe456b36209101421814d21174c9244f2f15e551dd",
         "references/observation-contract.md": "b85a167cc8e6b82fb989b2c91e01b74f52d20b74ce407a85ab42bc246db27241",
         "scripts/input_util.py": "b360932b9405dc479d5491d146c4f4210181496164711c971247c9a242e0aa0c",
@@ -524,7 +524,7 @@
       "files": {
         "SKILL.md": "dc602d74a7864730e79eb7b1f56a54b2b68c286ca50d1e322d753d01e94cd7eb",
         "agents/openai.yaml": "547aee2704a75e450570bb421bc8ee0fc4a503c6e5e8b42eddc9d61684d649f3",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/balance.json": "3882bd7d461c86dcf754ea0b136837f6c698dad6bfcfda4e9a6fb77c7ae28a2a",
         "examples/boundary.json": "7fbae86fb0a33f896a8fd95521c75b52e0ecb0b3758ed1318f78d266a38c9a34",
         "examples/branch.json": "595a047e4f934ee1de16aa6dafe6e3e9b7c8b76a8e4a23a86d572bce58b60719",
@@ -550,7 +550,7 @@
       "files": {
         "SKILL.md": "6ad447b2344b9f902e209cccc4a6b5597a259c2fd75501fd1cd17782e450b728",
         "agents/openai.yaml": "8c4318c8d311e4806ece928448ab8f03ec5c78bae0ad57186507af40c44881a9",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/partial-revocation.json": "3d682a5aa0886809b2a705216f07733634ff3e566726cf28405e4d0328e766a7",
         "references/ledger-format.md": "a82026379141a218087307b083cd4b34991a4c0930f57c43681bee786fa87cbf",
         "references/partial-scope-projection.md": "89399c83754cce63d12d3cf3e7c19f6f0f78deade70ee54295aaf8eec7ea9479",
@@ -569,7 +569,7 @@
       "files": {
         "SKILL.md": "afccad4c78ee4337ebe283aa439a14011b20fb0081470073d960215653649694",
         "agents/openai.yaml": "33e1a5d4e3e48501e7de0942c4dd1fef9dcf1078dc83f22c57b510f56cfdcd1a",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/bridge.json": "4584c62671e0f99a7ac1987d17881cff7cfed230f6450ac2897fac01ec495f7d",
         "examples/contrast.json": "bbdb9cf0b5855a957fe84a950017f0edbc2ce27864e320d2d7ff0b904f76193b",
         "examples/fiber.json": "3e7869e334607d075b82cffd062bc6e3c06a7d0c371e4fa44119dc8905402cfc",
@@ -590,7 +590,7 @@
       "files": {
         "SKILL.md": "277ddb415a758852fd8dd360ba52aac98bdf63753465824548affd348c3c52e0",
         "agents/openai.yaml": "b22944c783e7bdfadd578b6f021ab9dc8742f073da97f862a10aab8c52b565c9",
-        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/CHANGELOG-BC4.1.md": "e18713f6b4b75fcc14560f904e82af7545d6a036b52ad6963cb2d92b462083cd",
         "references/adaptive-creative-operations.md": "4f08f2e8e88f7460c5beeb07414b40f852a51e11161167fcfc1fb3dc92ce07ff",
         "references/adaptive-research-and-feedback.md": "6d62c80ddd55e674e625cbf04c4ca2b5bf51936db59504ab049b37f747ed7cf1",
@@ -631,7 +631,7 @@
         "references/research-evidence-2026.md": "99b36d6a44a22fce4866dea7b1378460225a249be43afe27a3c7f90ddd5be8a1",
         "references/research-foundation.md": "3dc9d04467ecd988c23bd87c53db2ed2260002757f7aa702f240c722b8ad8628",
         "references/selected-evidence.md": "a4718222bea0e6c683445aa46c5364d7b3cfc82d2d03f688d93b0aef619b7b6f",
-        "references/shared-base.md": "cf0a202322c22c95427d37859c877adf59fbc17f9cf99db2c0d684d49354a386",
+        "references/shared-base.md": "34c179ebfb7afdd898ea9ef85bd68dee9028f767bbf2221577285ee2cf1b93e4",
         "references/templates.md": "64bf823894d3fe4d0e6d8d2d026d9a98346c3fbe13b48276529f2344e335d1dc",
         "references/workflows.md": "4510ec1f4776023da5bc72f927e7bd1a179f46c295ffeb93a9b7318fe154b609",
         "scripts/choice_interface.py": "b11317e353adbada63cf896aa443d43019ec57e177b08a5117912f1215369634",
@@ -655,7 +655,7 @@
       "files": {
         "SKILL.md": "aba5dc0af19e58ab165ef466f5c6a15d5393e6786680cf3550c99a13fef4119a",
         "agents/openai.yaml": "a01207bb2aee45fc6a60ff14a40ac2e4f6f8e92c884d37d44ad440a9f91a3e8e",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/joint-completions.json": "56077be928fbb8e46b642a13bd837f735e923a7b4d466279c5fc3c499a3439d4",
         "references/causal-robustness-lenses.md": "e81f0bb60336e9c39d7f31d526fe483c9a99964192d898c1d9354d7af938bf06",
         "references/diagnostic-patterns.md": "2bf20b9d2b495c8f7f825590962333c985868b77109b5388357e1a08236d266d",
@@ -676,7 +676,7 @@
       "files": {
         "SKILL.md": "b6dbcc45a1c245a0d63684cb5c02a965936cd2f78fb514aec894268a78274f6d",
         "agents/openai.yaml": "ca13eadeaa1bdfb0e7c6a169fb6a7b8949509a4e7779e215097a64ecde475c2d",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/coupled-paint-proxies.json": "12755719f83df0b7f62ec7def4ced3a31939cbf2c8536e18eaed57cd29376623",
         "examples/midpoint-contrast.json": "00976757d33349b4528499ba4558aa908425272f18c6e9fffd671f75d1de9f91",
         "examples/paint-proxies.json": "36dfd1f220271cd9504adcdbb430b83d99b7169f206db51e5876b79d82678bcd",
@@ -699,7 +699,7 @@
       "files": {
         "SKILL.md": "cf7cf49ddf23b46813301af19b25cb770392e3139e6ed3b8ce625efbd859a480",
         "agents/openai.yaml": "8422fdd671611c2b67ff6f714a43f8c49734a10049a5cf37602ce231990a5d0d",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/cohort-ambiguity.json": "687e4f9870099c9803063c5dafb8b34e88d917217a8285c2929ff574df5b4a81",
         "examples/cohort-resolved.json": "3bda09de34b6c82c12c35f7b1802cdf42f573ea4dc81356afe9569125cad4020",
         "examples/plant-competition.json": "a7025a315dc0eb63c708a9e24053561ca01c4e46f58859a34ddc60aa17363b2d",
@@ -724,7 +724,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "97ee54434d5de9757b7d7fe7590b25872aa44c647b47a3049604611bd6a074b8",
         "agents/openai.yaml": "dfd65852481a4e5a10670e2f175203dd4a3f7759b02baa12d846a2c34d42609e",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/isolated-response/contract.js": "b7ee414582c488bef33814e923e048ecf8111ca2ffe6f7a5283e8aa06a022462",
         "examples/isolated-response/fixture.html": "b4fc9757e506ad91ede3b247391cc3f4e35c76990d6753de422fb732372af09a",
         "examples/isolated-response/run_browser.py": "cfa23432ea928ee1ef6ac2f000ace8376ca6cd4400ae065048f0d0f38ab8162f",
@@ -741,7 +741,7 @@
       "files": {
         "SKILL.md": "874d2b0af7b6c66db0b719796463887816eb6e72c5d23de6c51575f7d1cf5cd2",
         "agents/openai.yaml": "23269688cebb8372aea5fb411d4995cbba8db7333ca94db631f9b1de6cc11195",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/causal-bridge.md": "e3775dd46268a383e94fb8d116e851dcb9f0984ef2566c06cf5fa17a0b56f665",
         "references/examples/bridge.json": "addc1c4b4b09411c40137ffc3faaf97e844eea8a42ec38bc1807b670459f9cf5",
         "references/examples/finite_binary.json": "308f20d8ba45b45fed65598b52cdbdc898947cc64fa30f0e63d9e07b1d2bd0f7",
@@ -767,7 +767,7 @@
       "files": {
         "SKILL.md": "419033c9dd3f175dcc8463c97b117af7aa359e7d945353448f9ce3e8ee5d10ca",
         "agents/openai.yaml": "b94bc8fbf10008709515f133472130dbcdcfae19917a9d31ea638a70ee2fa073",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/conditional-deletion-reopening.md": "d6718e673f4fb3f21a94dbb88bf7677daa1d231e6b7609720866371f3e073417",
         "references/evidence-and-boundaries.md": "8b67cc397d9eaa31f767978b17e2d611307c97120ecb6b8fa5be93919e4f21d1",
         "references/examples/chain.json": "7732f9583ae73f2e674de36fdfa97d8073a95ada316080d8afdcee691513427f",
@@ -790,7 +790,7 @@
       "files": {
         "SKILL.md": "8221631dae3efda34b9c02338b3338d9a5199f3aa2a93258d88303f831d7665a",
         "agents/openai.yaml": "584fedf33782cfac50a6fc3f383462d4c054fcc48bdd1b9217d885be23372b0c",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/affine-error-moment.json": "fbd32c40ffa0bd8c69273e6c05cfd91dd2b4506de4515cfc7b1cc95a1f37966b",
         "examples/anchored-support.json": "001da35744ea72616015d161956fbf97d3956f251d6c4383a6d81c0c4191f2b0",
         "examples/common-reading-envelope.json": "7caaf0d8a253904cc39f38db59fb0854f2bba22e71d2151c593a127eb7f4f839",
@@ -852,7 +852,7 @@
       "name": "certified-generative-observer",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "435fd3f568d6ba8173460586ad3a15f79acd73c3efb735c81ca26d873689c0a4",
-      "source": "provenance/conversation-integrations/ACK_CYCLE01_POSITIVE_MOMENT_RECONCILIATION_20261205.json",
+      "source": "provenance/conversation-integrations/ACK-PUBLIC-SUMMARY.md",
       "status": "ADMITTED",
       "version": "1.12-local"
     },
@@ -860,7 +860,7 @@
       "files": {
         "SKILL.md": "c03453fbd362932e2ddd7060270bb9b37875f36915db145ba89ec3fdcf65d19f",
         "agents/openai.yaml": "ab942b3d5964a45a1b00456ae67b1d4ce126172b18620a429a7cf8e24f446c83",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/scaled-box.json": "08bf3512a87a66da85bfd8acdf2261084c2d00f19536ac9704cbc7851194a187",
         "examples/target-dual.json": "5dabbc2c756b3fe34d9b5a31c3ea936c2cf4c523fdeb97698d8cb9172431c2a6",
         "examples/uncertified.json": "5c85bd73026e39f6f6421be39b48b845c64d36e2be2334f3ed6555a88532881c",
@@ -881,7 +881,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "eef25a8cac90549e1b0a429d2411ab3c938151be7201a3376b4e48529e7ce232",
         "agents/openai.yaml": "7639670cd9c0d1f2be0c034723020c9b61e5a9a2ad21a86a1ea2d1d7bc91e64b",
-        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/github-actions-edar.md": "76a3232398c0da59171f5acb308a1c3104123e66ef05ad56449a12b0bda2084c",
         "scripts/check_ci_evidence.py": "a5472d48c9a61596b25d479e459647ae36d780a6151c45fdd1056510790b0036",
         "scripts/test_check_ci_evidence.py": "d865257389d4218aae39610f16b2262f752f9df01f791e5a5335698be255b14c"
@@ -898,7 +898,7 @@
       "files": {
         "SKILL.md": "0b9443cee123439481a82644cfcd3001ebbecf1d85ecd59007642a6c97405494",
         "agents/openai.yaml": "fcd30ba76b0e879d43657e18e7c82431318bee08860c5eaf72ad1a8b3d953bc7",
-        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "assets/seasonal-model-input.json": "e2dac8e139295af9eebad26477168a862562b956e2ae4413ac65343a03119d4f",
         "assets/seasonal-model-report.json": "a3654468c684c45145194154a6cb291c1c83d3f2c2705e6b1e227607b65a98b0",
         "examples/branch-media.json": "292ff50f493111dfb475e0730dfc0b370b62659e8bc3bcc7a0cb773d9026ef0f",
@@ -935,7 +935,7 @@
       "files": {
         "SKILL.md": "90992c738b2afaaf15902f92119f32c589dca670e463e2fa7dbf3825c959dc0c",
         "agents/openai.yaml": "fe51ac981ad8e08269372cb7173432a533808071a2ba01822a8308a815e49fdb",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/capacity.json": "306fd1359933da56b2c90b6b9f6ef3ceb68f57624469d708fc43d365d76371ba",
         "examples/decode.json": "7f1065d1f1b11025845e2f4dbd1fed88c9097487a420d7baea0f1a7bde0bf92d",
         "examples/side-information.json": "66b428f81d50197fc1bfb3096fcbb1af02ed3e038a66a928ae45d06e0db310eb",
@@ -960,7 +960,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "87a8357f0494e1fa1763cf0c9d3c0afc34410495d361f324187978877e8da07f",
         "agents/openai.yaml": "a00f1118ec25807ad62f2457c5d8e7b6f2314ee23c318ae8fb76e4d750c3b30e",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/performance-checklist.md": "628539583b7f515f84d0b8e4f4210ccdc0449afd31901149a078209f0769e654",
         "references/security-checklist.md": "56ffac21ef2226d41a47753ff691633451e313b068ce6020e07a1c9617c421ab"
       },
@@ -976,7 +976,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "dd12fb866f7aa03faf71ff0b5c09eddee75cb62210ecb92c591ec233e4752138",
         "agents/openai.yaml": "1a45795b12c973438bdf19c46325980babcc6e019befa97dfe0287a9d2d39bdd",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d"
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1"
       },
       "last_change_note": "Preserve observable transitions, rejection, error precedence and valid continuation under simplification; compare explicit baseline against bounded candidate traces.",
       "name": "code-simplification",
@@ -989,7 +989,7 @@
       "files": {
         "SKILL.md": "26c19740ffd87fd3697860e860adabc30fd95ca54337fae39c427ef54a67c9e8",
         "agents/openai.yaml": "aab1ed1a268654cff703a719793879597c46845887e138a6714a411c1e522901",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/chain-forbidden.json": "07a1f58ec1e815d3138b30b784c198081001608af00283cc9e445717f3d69718",
         "examples/chain.json": "5b6220ee1742cfc61dc86f775d88f9085109e94add946f28c3f450556711b470",
         "examples/joint-resources.json": "c2b4fb9eceb5807d0942b22982e37aa8c895eaa15034aefe4680e7df37368e0d",
@@ -1017,7 +1017,7 @@
       "files": {
         "SKILL.md": "3e266433102a8d61b88fac432e60714b6027fbc14ceb3c5ce0ee9a9343ebaa5f",
         "agents/openai.yaml": "d352983852a64dcc163a2ec71f17a12a015239c30c6d0ba12bcbc2a714da1edd",
-        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/checkpoint-menu.json": "04de0d9d560d98114270c810a049b12a84f10c685395cc84f03e84a977ef7281",
         "examples/checkpoint-menu.sha256": "fb11ffb9f8c284b85d732aac6008ffb01817ce1f84d662c2ee7c5f14386b9c36",
         "examples/day.json": "05233a6b067583ff848cf27ad4d6105b9a34d14c1d1512c83cd6404fdeb2960d",
@@ -1044,7 +1044,7 @@
       "files": {
         "SKILL.md": "ed60ea3bd60d6b75a9fa3ba20bb11851206faf4972327e8df27cd5fb46670ce4",
         "agents/openai.yaml": "7cbe8c52e3245c7f1c796e0d56455950efd8509a2a856c3c518724562587f581",
-        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/revisioned-dialogue.json": "883d1a454beb7a113162fdcc10f0650bd038fdcef13f02ff9b01014ed2b6bb94",
         "examples/shared-room.json": "8227ea43262e1d8d4dc5c3d9f6291c34f89fc1d604a2186d58b348289de9149d",
         "references/dialogue-contract.md": "174f039c6cdd733929563602c396353d467d6ba8a103d57d33491b15dc6804a6",
@@ -1066,7 +1066,7 @@
       "files": {
         "SKILL.md": "56901c7ef2e3e3fa8a1d4804a4e464d0d738020828816770480e0fb1c67ebe55",
         "agents/openai.yaml": "ef580d1705e02581b45a7a0a3ebfde46d9150717f77955a915d7dd35e9fee1ac",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/crossing-launch.json": "e5dd1de18e22ae0df8bf388b1695866429cb0852fb4edce6427dac6ba97ebfe5",
         "examples/intersection.json": "b2aaf2233c8ad6ecbcebd872bcd846c911fcd8e17a9738a712135d093f863f18",
         "examples/separated.json": "e08ade9d1f0b07a7878aea5fe9e5c8b2923ba3d2d53cee0cccb700a8e1e12f21",
@@ -1090,7 +1090,7 @@
       "files": {
         "SKILL.md": "e2d9e6bb95c576b919e39ccb6baf2d25c49c8b609300c21fcaae3b6b50e5a495",
         "agents/openai.yaml": "537d4cab7d009d00712136b00731f086d570405d37d6110db1c433db3a9abd27",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/drag-after-contrast.json": "680def4f88c0de025c64087e8367741467fa1130f56ee7f8200ad218abb5dd23",
         "examples/drag-contrast-plan.json": "7cc2a4e00941b7ebd593a6af1debdf062017eaabdacdaf158b1c560318a420ca",
         "examples/drag-monomial-conflict.json": "365bf5d748e801d4873a9004b711cbf8fbc5973b4f25f063519c635a97d6a0b0",
@@ -1130,7 +1130,7 @@
       "files": {
         "SKILL.md": "43a3411183f313a785199b405c183168a784574ec7df16b148f4ee3479b92d3f",
         "agents/openai.yaml": "bcb567daa7fbe07bba85d1e901a0a4e93bae38054f951b60390c705f32f5a0e7",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/constant-coordinates.json": "8955c5fbef386bd39f0e830212834acb3156cc41dea74bdc7cb83ff1238c72f3",
         "examples/cyclic_pairs.json": "a2c894a6a805c19b75365f872ff281158616b94ffabcbe359de83fc63b396758",
         "examples/hidden-coordinates.json": "fa332642cefb826b9505d27ed1254ea02f549e519c9a508ecfc4e2d73a1e060b",
@@ -1167,7 +1167,7 @@
       "files": {
         "SKILL.md": "d4e94bdfc0716e6f14657addf0f18d86518778e87a26b73321dcd8fccb3c370e",
         "agents/openai.yaml": "43a7df7d98578dc8f01f2af5ef2ffaef62677ded969c3479cac905a1f484c0fb",
-        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "assets/project-index-templates/CURRENT_STATE.md": "ba46f2019b1397cbe5d0016282f6dcb19c6c311ebe28980c99afa380fdf7b78f",
         "assets/project-index-templates/DECISION_REGISTER.json": "6ff8c0f13c748df6e180456b2c34fa784ddc9a33ae1a27861766f8dbbf455b61",
         "assets/project-index-templates/KNOWLEDGE_INDEX.json": "91929c07ec9792d3a2de823836a5575cdc64de729f442b7229365d96b0c8de29",
@@ -1193,7 +1193,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "1700ab7b6b2ae9589d17661c00810ad66cc46eb1f0012cfbd59564a8c596b7da",
         "agents/openai.yaml": "125493f7c54af1a638356cc00fe53255ee2a3a160c83edc1fa266a3f6683e66d",
-        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/decision-model.json": "466f82037d2cc96cc3276653a5046fa8e2d4f992dd8f75c3c51ec0a1ada024a7",
         "examples/decision-packet.json": "dfc1e5244f6a264a117b29aa829841cd1de90deba47296fcb46c2421fe4cfd9c",
         "examples/frontier.json": "4f0937ddbfdbf58398bcd17ac0946e1a780deca683b1df8a87c6bba940947369",
@@ -1268,7 +1268,7 @@
       "files": {
         "SKILL.md": "d55996ed743395a9610f815931c3c1fef950a03b027456c33f19f2f918062c2c",
         "agents/openai.yaml": "bde5c8b15bb36626dd4a3cec882e0917270849108224c1601301fd753de69076",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/contact.json": "13cdd43804426715dabce5b666dd3e9bf705e3c4d8e699592eb51d1b903dd8ba",
         "examples/field.json": "03f589df4cd11ed50ed206a5f65fbfbfb379614e70af53f5de3263ab5ba61e45",
         "examples/neumann.json": "3dbb1020870795d99c4e4af7dbadbea733e7b649388f30259346bef07795b867",
@@ -1292,7 +1292,7 @@
       "files": {
         "SKILL.md": "980875d10b8f804bea7e7d6691e0e8da9d75736b610b95002e56850452ab3de5",
         "agents/openai.yaml": "aa028d1af040fd31acf4e7bd0f981b7d925260e1476d82ab7fe759a403ac02b8",
-        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/recovery-case.json": "5eb3dc575fe4c880d07a751dfff1ed9e586de53480e28a8e075ff3fbf113d37e",
         "examples/recovery-expected.json": "9b344cff44d0704a9f4b9d04f4db5875db36b25049628f6209c136317f0794dd",
         "examples/recovery-intent.json": "bbc094a986b139c4d08beb5f5d6ecf521f36d250ad9321e74e1df4671ece0102",
@@ -1342,7 +1342,7 @@
       "files": {
         "SKILL.md": "bb2d2dca9848c87f43573a0a9814c1eaa676d95b95db24a021adc8c9f1d37557",
         "agents/openai.yaml": "cefe0fd33b3aaad50f333e34dbb27db91c7edf43d4937685ecc46b3a49467a19",
-        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/activation.md": "bcf261310b56de9d1dbce74aaf156797a6a0791a393781794b2318c42cdca464",
         "references/checkpoint-handoff.md": "b77471baa43a7f92e9692b995bcee30f726586c76f1375575de40111051577b4",
         "references/continuity-workflow.md": "09ae20f296698d12acda9787ab96a0279b97d52fa54e5e50a01f046e4176fbb2",
@@ -1366,7 +1366,7 @@
       "files": {
         "SKILL.md": "e4baf71c7d67f7d425eafd6fd58fb4ad0fa67bd808954aa861675dd2d255a5de",
         "agents/openai.yaml": "b6df7fc360fdc65675eadc3e6d71f69da947592adfb2bd243e5951ef79810393",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/empty-core.json": "721b05069b4f225bc70f54d65262fa565d3c1756ecbcfd6371b915756b9a4f7f",
         "examples/outside-options.json": "c2d4aad23b7858843b639ed13bf10f03727f5b59749dbc48acb9e52cb564a22d",
         "examples/shared-allocation.json": "1e51cd5c48464d44863ae1ee9ed2e6b794e57f5615bcffda615a31fe7721bb67",
@@ -1390,7 +1390,7 @@
       "files": {
         "SKILL.md": "b87474acc8380b0f80a2016b823ac8b62f545767efe96c283442084622e0486a",
         "agents/openai.yaml": "85f63110a1d6d80f235fbeb45043a56921a3168981c6d65b2f641258e87a383f",
-        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/receiver-closure.json": "ed1831cd0fa8dcfd7364a16bcadb91b7de52d3471557f4cffc334a67fe24f961",
         "references/pkh-local-tools.md": "85ed694a965b4dd08593706f319ac483ccbe090fe93f095d67f8587a48c3d4fd",
         "references/pkh-platform-and-sources.md": "1cfb8551f0c725bbcc45a6201180805547c69dce8e2eef2ce654c6d6927fd39e",
@@ -1419,7 +1419,7 @@
       "files": {
         "SKILL.md": "06e2c9cc0be4630ecea0d9a0834e35cbc9f43e56502cc713f606484012543931",
         "agents/openai.yaml": "e61494c0c2cd72b645079092bf1a47442348b638bc73da14d8fc4c8d608970b1",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/anchor-matrix.md": "c44e83ac1d263f6dc434ca2992dc49075565e34a6dda7b354cd2d3054ce7ab6f",
         "references/routing-cases.md": "9b3a2bf29631fcab3cc767a1b11801839c9e13526995d73058429005ff451816"
       },
@@ -1434,7 +1434,7 @@
       "files": {
         "SKILL.md": "fbf7d310f130c8cc165911f4727ec3454d4362e35ea7c8c7d38465f28addd7ba",
         "agents/openai.yaml": "96da56e9efb80e9c0889819e866b7d4c724cbf2a978e9cf4211870e3dbb48470",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/pattern-cards.md": "31aae752d66a0f2a69debd51506328b1ae7779981e75a41e2e5db69866235ef1",
         "references/routing-cases.md": "13fa7cc13a826319bc86b643ba1e5becaf35c03e4fe385dbefae0ea76b2f8cab"
       },
@@ -1447,21 +1447,22 @@
     },
     {
       "files": {
-        "README.md": "18b94ecff49f0fb68498e26f02f2c0a5d12a9719b8e429b224246393edae9a99",
+        "README.md": "9a549d2240aaca61ccd68aeacfb9885f8da0ed8ff9d10bba6ca03d58fb716d6c",
         "SKILL.md": "83235f5322bd3a71dfe6bcb3a0ebf720dcba3880823912d104ed4eaef2098ea4",
         "agents/openai.yaml": "fd2ed833fdbb55b52c9c50fa687ff09d3cd98ce08b45c3293ecf11d80ed1db9e",
         "analyze.py": "34fc794801737f5612d627caa4a50373b8e7d2a7fb464a050ed7bb2ace09fb60",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
-        "examples/showcase_financial_pl_data.csv": "9f66564f5554040c48d21e5da4a2883cdf131a4754668162bf5ec07944e89fdd",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
+        "examples/sample-schema.json": "56de79ed977d52889f51250d63d04420dd41fff3124cbaa929c138cf60940884",
         "references/lexical-and-grain-contract.md": "8773634817f572622a0fba6ee91b1f6ad4c2e788fa8a502067290fcc088750a3",
-        "requirements.txt": "3787888dbf39eb94483edf69a8009040a4dfd4222a0d57ec01faff8934bacdb9",
-        "resources/README.md": "0265bb0898ae89ec48701fb246d465e8ae28a97e7272ef9314b7d579a2632db5",
-        "resources/sample.csv": "933c90569ff586255b639b0b1caee9bcbf9ecd7ca088d60a2e6be1383c6b6ab3",
+        "requirements.txt": "c18f80a07027694115fe25e603fbf81cc296242b9f537e799869f9bc828ba382",
+        "resources/README.md": "dd94459d67f25d0dd3f509db3490f517429ff0f705ea41eb6999a1871c175100",
+        "resources/sample.csv": "ed39cfdb0e76e71fd0820392bec0c725c6d65c3e69abf68c1b96ba76f7b3b631",
         "tests/test_declared_units.py": "ea3acd95cfa272e1609063afc294c4bbd563342f0a42740b26c5e38ee6acab01"
       },
-      "last_change_note": "Preserve explicit schema and lexical profiling; add optional numeric unit_column to reject missing or incompatible unit labels for observed values before aggregation. Preserve missingness and raw identifiers. Older implicit numeric/chart behavior superseded; justified on-demand analysis remains available. Retain attribution and private-library license limitation.",
+      "last_change_note": "Original synthetic sample and chart-only dependency declaration; preserve parser, CLI and upstream credit.",
       "name": "csv-data-summarizer",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "e696c64a7992fa1e3246053d80fcc9e33aa8bc7e8fafbfda30bb7c82a8e46746",
       "source": "provenance/reconciliation/csv-data-summarizer.json",
       "status": "ADMITTED",
       "version": "2.3"
@@ -1470,7 +1471,7 @@
       "files": {
         "SKILL.md": "8ea1f39afe01de65c232b0e491a2016d816f66d0ec8dd60f8d6b90c124488b87",
         "agents/openai.yaml": "dddd46ff5450993c99e7eca79c5b2455347365bd76502b9e59c2b1fccc057216",
-        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/course.json": "6ed918718d7b5da2e6b0ec5eb6b78e7388f43731ccd59e7cb06b687dd9d1b7d9",
         "examples/revision-contrast/README.md": "3e05643cbf656500692ccc5be45db883e8b88d98e826fe2e9647094e7bec29c1",
         "examples/revision-contrast/assessment/REV-A-ar.md": "cc12875d2d22a621636c694d90e8dc67da35ae92bb3285413d9b0812feedf5ff",
@@ -1547,7 +1548,7 @@
       "files": {
         "SKILL.md": "f97315f8995b725e8307d2ec37d21a9f332aab63d0ef661ebe9d851d7ca3797d",
         "agents/openai.yaml": "3c978cb869a4bccf86f05dc68ce343381401a77d87a0006640328c6f3765d50d",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/invoices.json": "f08710aab1f849edad8d00ab778d7b7fe0c686d43869675be132ddd48420fbca",
         "examples/revised-service-records.json": "3d5efb8ddf2af47f1910964308124fe24830b224cfcd1e36c341831137f6defa",
         "references/exact-enrichment.md": "da2efc3cf7de10031e3a2cc92d635e116e056c80c518adbed3eff3324a3cc442",
@@ -1572,7 +1573,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "8f58afc0229f8c593b161d3372024b28bd8d02570cfad7fce6ef2fdc9ee60406",
         "agents/openai.yaml": "c211c191d91726851fa1364ec239168d22ea9b3fc5ade5ef8f7d412826d832a4",
-        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/failure-trace-reduction.md": "f9d50fda3efd32c2ffccc8652da3cbbffb8ae744177c1ea9a87851a95eb41774",
         "scripts/trace_reduction.py": "86f610340573dd252f5636708fff009c812c087aadd15ef58dbd26775a10bdcd",
         "tests/range_fixture.py": "473b833597140c6f65ae3708f01d078bb042cbb1e696ce8f6651ea1a6d8bae70",
@@ -1591,7 +1592,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "3910fa335267152bf447b5b29bdd574672ba71d89845065941f87fff8116ef6f",
         "agents/openai.yaml": "3e52a541eb98291712560d61e728b68e858c1f38262b53f72f04c7945d955571",
-        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26"
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1"
       },
       "last_change_note": "Verify mixed-version writes, null versus omission, preservation of newer fields and later writes; retirement requires inventory and observed coverage, not absent logs.",
       "name": "deprecation-and-migration",
@@ -1604,7 +1605,7 @@
       "files": {
         "SKILL.md": "5a4162a0fc4ba21c87592b888b231ce06910abfaf51698cc542d209c430a100c",
         "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
-        "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/discovery-moves.md": "0602bd7dab6b2a37c726ffdf742caee2ce9a4cf78006ae36c1b89f8a26e1a0f6",
         "references/latent-opportunity-mining-w4b.md": "836f968feae2d3780d030d98c0eaa15070a4242eaa76c92575b250993208af3e"
       },
@@ -1619,7 +1620,7 @@
       "files": {
         "SKILL.md": "653c025f779252efeaedb50dc5a50c71724fa711374254f68475f71ee64593f5",
         "agents/openai.yaml": "f1d8532601707dad3b372160b8871112da5e8efd2fbfb36561f47153021ecdc9",
-        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/hybrid-adversary.json": "ffc075f24180576d1f7682e11bfb17802dee12ac7da02d4c1f7f068b91f1bf5c",
         "examples/hybrid-flow-jump.json": "a3c082feb1482cd131071c700d805788ed15bc7e804e0ed2f816430741e24472",
         "examples/nonblocking.json": "7f105fbaa7990d596169afe488fb0b9f9251c26bf6b53152ee577e286b54872f",
@@ -1650,7 +1651,7 @@
       "files": {
         "SKILL.md": "13fc77f30440dca8b34fd0840ae177c90d1d96984af91543dcb3844f49280d98",
         "agents/openai.yaml": "6086928841c66554c5c42252b4bbdff581fa62e0575fedac1f703c3ae56cea95",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/agreement-obstruction.json": "ce812e2265b205d3cde7ef4a82b0e916e939c8830fc8a15a959bf8b78a608048",
         "examples/summary-menu.json": "a089f0bfa19e0ef402027bae81acbe3091ed6cf19de51da998a2083e7d25c859",
         "examples/xor-chain.json": "dbc2ef478421363b1def68909a2f41f8e02d72dbfd676a71db3969799ae6b80a",
@@ -1674,7 +1675,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "0c101818c0ec8c2a488f53890e6dd447b0c0ba2d4fc4382a4d6667350074e36c",
         "agents/openai.yaml": "2ec46b2b766edbcc8917b23adca55319ffd33a3d92184dc6bef6a63e25953116",
-        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/scoped-decision-records-w4g.md": "eb89e8bb9b43019b7443381a8a90a6e9b00cbd8b170f283ed17a4c4d7617a374"
       },
       "last_change_note": "Select exact historical/reader v1.1 over older nested converted mount; retain revision-bound decision and rollback reference; no fabricated implementation or authority.",
@@ -1688,12 +1689,12 @@
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "6bb58b356fec2691d2d832184dd1c77b554b86f33bc469b470d281c6586a353c",
-        "agents/code-reviewer.md": "74667b052cb6a75079791cee8f6e465a248e28fd82178505aaaec8db95c40ccf",
+        "agents/code-reviewer.md": "24140fdd20a8dc02e88663f1d333ea31e2b0250d668682494da0d10cecc899f4",
         "agents/openai.yaml": "0aa77285d4821de89f4cb0d3173021e6d0f91f8911ad34cc7d13d3a965904132",
-        "agents/security-auditor.md": "66a3f68f1c691b600ddb44e88afb138e239d0572df37be84e1f9a427c887dd0a",
-        "agents/test-engineer.md": "c4acde91d6307d88515387344a129a2d0679134e587596c3517d73faffcd5aa6",
-        "agents/web-performance-auditor.md": "0928b1cf8103262a364bce0c1fc689a918852e2275441f1b2e687adfa1e607e9",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "agents/security-auditor.md": "a7a19c6213497b6b72324ebf2b6ee4e2fb7b1d851d614c6c0316f08074d99fb8",
+        "agents/test-engineer.md": "ce810bbc8e8e2c301ec6b21068e2cc4ecce6166fdc39c0619efec9cb117d3839",
+        "agents/web-performance-auditor.md": "7f2262322957ed062b7d6639c6d918f6cd2db7cb416f1e5a0fc84341a10b703a",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/consequential-doubt-w4d.md": "cee40774d80f936b63a855374307b49c09c3941578784ef480acfcd1a67ba7a9",
         "references/orchestration-patterns.md": "61e543d86f19f86b83074f8c1c769455c7085a2c72dd47b1da21a8c63785be4a",
         "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69"
@@ -1710,7 +1711,7 @@
       "files": {
         "SKILL.md": "3b9c0e40bc275e21d2b56e88c02fe854e35e7bd535b3f95ce114bea7ed79a4bb",
         "agents/openai.yaml": "cb3834a38e5db4e34d1a524c9dd6c3fd47c9a01315ca89d7f21f70537a838d71",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/acceptance-cases.md": "da7e41d0514a7298abef731ef064c2f650357d0b59ae627a2b03a6fe59f5d9ca",
         "references/agent-commercial-validation.md": "a6a66bd817a9fc409c52bd97e640ba95576a03d1d55f95768bcd319605e02b47",
         "references/application-and-evidence-w4c.md": "83d1ef8b42eedbdfbebd07f9184d2925080d3b87d84fa0ba413a314e9033a7b5",
@@ -1734,7 +1735,7 @@
       "files": {
         "SKILL.md": "f8e1cef65934f3e1893d8eff7808fdfec975ff3aa7fb54a14d6482cc97c03c92",
         "agents/openai.yaml": "f7548320aacb8594ccc6a39a762d5a235e51dda11991b96266ea8458281ecc7e",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/common.json": "7073a1b8ff915ab1f0b4455212a29dbc865d27e3b961d04b4fa5fa0551e9f656",
         "examples/reach.json": "4c3c76a0012db42305e4896857b2c904a7cac70080bede84c95d0ebd28f2ad84",
         "examples/switching.json": "004c5f3e43b4a8ff43e2e51cccc5258f854ba4522b03fa000b6dbbe2cd46c5a3",
@@ -1754,7 +1755,7 @@
       "files": {
         "SKILL.md": "462d5f3bca4d7d89522129eef6270dc8dfd5bb796914e26718bfe853d956aed0",
         "agents/openai.yaml": "117db6cc50ffe7ba2d55054272861956d2b0758fb8b7e8992e27b50c4d6e00c3",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/monitor-review.json": "f6d1ee24e33dc7291918675c1f6037f521e9fc2a7eb0432803456cbaca5151dd",
         "examples/monitoring-alternatives.json": "8b612df799b6cf4ebe14e0616a90d980d0e865415edbcb72f334f49e8f8bbfac",
         "examples/one-season-tradeoff.json": "8b1fc3d848e4b1069a9015ab48e9c3c48f350f2439536959aea410f2e07a6c67",
@@ -1786,7 +1787,7 @@
       "files": {
         "SKILL.md": "bcb39c3111e69116a08756b58fabebd5fc15641970b5b76eb69591bb638b30cc",
         "agents/openai.yaml": "bc8f2e0c6885c76a2c8f5b8285a7645b89112bb03b44829b029f4cdf1ffc6d4a",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/consistent.json": "b7118624a7916f0b0d3c6be9599cf2d112fed230fe0b922df174bc1b9f41ee09",
         "examples/joint-offers.json": "4c1e88abde2a788f741aa11bad44a76c015001c50b0c3eaa7be7776748912fc6",
         "examples/ties.json": "05fe50bfcd55132335fc794488fbe36b4e92a02d3576908a8113bde8852b8ae3",
@@ -1810,7 +1811,7 @@
       "files": {
         "SKILL.md": "d22e192557f1dbed134538e3c711496db84f6c6920ff22c68bf0afe7ca82f719",
         "agents/openai.yaml": "d62e05343e450e5f851644b2b68bcc4139742a7e97a6c95ad6f3758d979f54a4",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/ac-match.json": "db8ca7732d41152b0f40d22b2fd9b6ff4d12a1804524507b39e41680cba57f0b",
         "examples/current-source.json": "405765b928ced00330f3b72d2a4d62f947baa8c88382000420b147b77cb1ba01",
         "examples/dc-divider.json": "84ec80bc0076bc1d1b21e422ea526313dba0013e0acb7235cdfbd7d05601fd60",
@@ -1833,7 +1834,7 @@
       "files": {
         "SKILL.md": "0e2ecb9b78a4c55296f35953ae8d2fa6ac3a88f6ac75854d486ee7d8ed5a6035",
         "agents/openai.yaml": "984c9ddb5a06c70825aa3d78e224bdd8bdb41cb3205145391fa3cd4eb4192eeb",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/cycle.json": "60120163b0aab76b1d7ae8e9202356b45168916121fe8f6bdee3ebc14a6a3cbc",
         "examples/recovery.json": "4c5ff854c363c34e44f04c32637b6447857be3cad17f5e75c347d69ca64c1772",
         "examples/reversible.json": "f3003041d3302d1f8b7d5ec70e172c8278404c0609ac1e14660268bb7d06f915",
@@ -1857,7 +1858,7 @@
       "files": {
         "SKILL.md": "ec686af41a4bd54ea29cf7381a5f1c5467ca0811c09b2473ed7d70d980f40249",
         "agents/openai.yaml": "c004cb982524d09ee9bc34370896a1d42c7e44543c28e0f45f791c7f56c5e60a",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/centering.json": "ca5fd1a2a33e30b67cb0dba9e7edd84b2110eed7c5dbac7f60fa9430cdd92a50",
         "examples/infeasible.json": "64b5d0cea1ddc155e71aca99a137872b96d1fb3c6f021a0f33bdca2b14021a2c",
         "examples/observed-adjustment.json": "93d31d4ae3740eaa15e6ab4650d92ccc0369fd47f75832e74e71c451a8be3aeb",
@@ -1881,7 +1882,7 @@
       "files": {
         "SKILL.md": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
         "agents/openai.yaml": "d3db2c9a20940a934a67092fbe827b8e29c826e7da3a31c80ca290edc6541b85",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/accepted-orders.json": "55d9fde8d0f53134c00f079fea6f2d0934475596dfdb5d72d5ccb729a80eccdc",
         "examples/synthetic-offers.json": "b589408ecfc99e0dcb9ec6379c6e1f612bf954fc2e796324f15215155be4d6a5",
         "references/acceptance-projection-contract.md": "12c2ef1cf1aa5dcc6ecfd286fcf23af168ac801dff5f1fca964f87c79cdb37bc",
@@ -1906,7 +1907,7 @@
       "files": {
         "SKILL.md": "75d670006373a5c362aa8a490b268f330b6c9738a66bd77daf588664fa753a3d",
         "agents/openai.yaml": "62e2301b5498ac70df4a1d994ced50e0821e09fec24c58009f9c0f087a7b28b5",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/actual-resource-rebinding-case.md": "afe01ec4bf054725f6a21f753ff7d2c29370de44cf2f781667ad90ea615b18be",
         "references/browser-runtime-substitution.md": "4c613eb16ed98005b1ed55f2d502c801fa274d49e99ceb4fb7194973aa867e84",
         "references/environment-mapping.md": "5afd0888cad791e3a192f7017bf99ff8e1ed4f3acf3ba80b1aa0c7a76050d134",
@@ -1936,7 +1937,7 @@
       "files": {
         "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
         "agents/openai.yaml": "89297c79ed4c3be55f7394e14e662bdfd8e72b5fef1561da0ae1633501f63fbc",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/routing-cases.md": "d4724502bcadbdfe70ec747ee867b69eab0c4c0889329d74cb8212d0f3d5f85c",
         "references/unknown-register-contract.md": "794ad8d35590ebc870a57c69c7bb72b1ac0cb322e791229e99a7707cce435d7e"
       },
@@ -1951,7 +1952,7 @@
       "files": {
         "SKILL.md": "e5a26886dd3a04c05b1e1c4d4093b042ec2de84e1070f90c6f4ff50100067e0f",
         "agents/openai.yaml": "4bfdeb61eb0bf4cb0871b9414749f062a18d9ca6b753d56e24e99571d2944bc9",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/lineage-case.json": "329b1cbfc0b8d94d4387d49c1f6182a5b280e8415040d84097c57cfaa7b4926d",
         "references/dependency-lineage.md": "2a85a0f012b23f43eddc316e8619724b53a21dbc82e065e73a79eae4b4e48821",
         "references/trigger-cases.md": "78124e2a8315ab7d6d4378a12e9a6a612e36cba1225f641b87cc9cdeff95e40f",
@@ -1969,7 +1970,7 @@
       "files": {
         "SKILL.md": "1d0ca1da5e26088d86f2d300c470ae619db4f5cc075dbd532c546d725ce43c2b",
         "agents/openai.yaml": "85ccde1d9205f9a4d58536f8c78dcbe3bdd3b26608f4e43f9b44681169331b1b",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/finding-to-decision-cases.md": "9486376b700deaa913da871d1967ee672a1585d2f15f9be75e127348dff65add",
         "references/institutional-action-bridge.md": "b6125dc78130422fa5f64f2df4e36a8a7ff5a65d519076ecceb9bbcfc253aa6d"
       },
@@ -1984,7 +1985,7 @@
       "files": {
         "SKILL.md": "62f6b517e5df6c693eef08c28c7436a89b5e17c5fd950d49990daace684f5322",
         "agents/openai.yaml": "67742b4e31986bc9575c62e02688c8f959338adcaccac640c03b6075f9727861",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/comparison-fields.md": "b1090679e2a3c419083b97f71c09020b236893460cfae38e1306ead1c0b995d5"
       },
       "last_change_note": "Preserve evaluator frame and information schedule guidance from candidate 004. Add prospective planned denominator, missing outcome interval, and complete-case versus fixed-cohort estimand distinction.",
@@ -1998,7 +1999,7 @@
       "files": {
         "SKILL.md": "d57caf22a5ad14e5c62474645a5dac25498982b2963c1a6e90e4820aede1119e",
         "agents/openai.yaml": "ee6389ee63c8e974d4abf1a249cd8ceea765b53c5cb9d9f7998044ff7a92e632",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/extremal-witnesses.md": "55d44ba6f52ed64134d07bae6a0be544f0da11edbb69baa6d33899cdcabec641",
         "scripts/extremal_witnesses.py": "d0b2b798fbe26f2d61f0dcccd55b90012f7da5c52b0cd20f42c2d37b24bdc9f9"
       },
@@ -2013,7 +2014,7 @@
       "files": {
         "SKILL.md": "a23e4c1d897ba101562bfc6fb849d130ab0d3573a351dc49b64c2392ac40d9d0",
         "agents/openai.yaml": "8804e72895e7e3072e34e35120ba57c396af2022cf6bd102d922e9432bdf2e4d",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/saturation-unresolved.json": "243375b005d5111dfcd665ddbc2f31d8bf0a742413b905fe4174a8d08285ab1c",
         "examples/servo.json": "8ae64d35e0c907454526f0b92aace32caf15ba27e68ae984ec9ea2489a4b6277",
         "examples/tube.json": "20c566819328acfb47be8c7a413a685e13d1da002de2aac1a07c4295edb4c26f",
@@ -2033,7 +2034,7 @@
       "files": {
         "SKILL.md": "cba9222db32e426df006288dd500aa0d6f0758e02042ba21d6ae5d807c0dbbec",
         "agents/openai.yaml": "6d8f559d09ae16a2d7926e71e05d4bf7353b5ff25557667d3a0b80c558bd95d6",
-        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/cue-context.json": "57c8ea1a01304f3d05907d687e0dc36828232d5ec3b3f5cfeb9a1b9d1cdb7a9b",
         "examples/cues.json": "b25bef8116793f87ac62204216ae05d284696d976b9ac0ad0ab42d79eb4ba0ba",
         "examples/evidence-bound/context-pin.txt": "182c488561ca1945ca73d38c604b4036227c3d0e667ba07f9c5f96d0d31596b1",
@@ -2063,7 +2064,7 @@
       "files": {
         "SKILL.md": "208c47c7d052ba1f36af458f134d151e8e49b8d59b9256a51bcb9da6f17f301e",
         "agents/openai.yaml": "eef1d31535f80e40e12bfa807d0975a97e75be8d6780a779bc24516e7fd4fbe1",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/capital-and-debt.json": "550b73a14758cfd68abac58c8cdc272be0e478619c634ea3ebf794bd3e1ab46f",
         "examples/funding-gap.json": "51f231b51b2b7fd4c96f264245ff37dc1413d4208c651d918d744487eab0c5f4",
         "examples/hidden-future-availability.json": "0d76d9bab54ea3666232c6c51bd2866647ecbfddf786cd2c1b4ece9257f0f550",
@@ -2100,7 +2101,7 @@
       "files": {
         "SKILL.md": "b0064b378370fc9448a951627aff5d091e012438a24f984ba0a85e082cab9573",
         "agents/openai.yaml": "07c98c435c8dfea6f38dfe3ea45d8ac38514cc8191ea61d93690c7f058bf5be8",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/ambiguous.json": "1578fe6f3b530166a082f2fb6082f1e38737a6f77834d5b9a84204d31b6d57b8",
         "examples/contrast.json": "1c214d9608307aeeea4ff9acb42c820fcf98a023d601d648d456b64885a36527",
         "examples/delayed-labels.json": "469573f9c1c89187c69005a314896459b56bd6b5b60d98c8ee59bb6c34738cf1",
@@ -2125,7 +2126,7 @@
       "files": {
         "SKILL.md": "77d798ff323d3e8bbf1f3270831108d39dba8058b6661f282264aeed1d63b6c0",
         "agents/openai.yaml": "481024184fd340bbd6bdb889b5a77aa1f499c9ce59967a794a3d494eb96514fa",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/guarded.json": "f961024d60838c8caddd5c8c0a37b4a7f5cb6ccd44941796d81a6d0a3cb4f553",
         "examples/simplify.json": "1f6d5e85092e9129aee8980773e704cacf2994526d8ad8ec5287fdb942979b5c",
         "examples/undefined.json": "e4c78503e6b770928f7749aac7f0b215992169868e501e7d76845dd94caf663b",
@@ -2145,7 +2146,7 @@
       "files": {
         "SKILL.md": "3a938b392fa5f1ce69e73731c0057ba47fa0c6d3f934e0a830180398b4cbf1aa",
         "agents/openai.yaml": "dc4311a0b58742e09dcdfec63c25f0f8ce0a9e83059a30c782dc6e0759bca4fd",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/contrast-cases.md": "f4072b9869bcfc153cd3828a0d51870bd74018d89a451a4cffb6e71850bdd8ef",
         "references/routing-cases.md": "20459f5657a119afd2007df77b9d3d38fc54c0a2ecbfb3a69cc738625606853f",
         "references/statement-bridge-contract.md": "418d82e7c40a5f5e5673d89f4b64bc1912128e25b4cba33640b6c83f5a2aadb0"
@@ -2162,7 +2163,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "0de263015ca50b94b3723897b3667c1baa328a6c774eea768ddaa927e4d52a2b",
         "agents/openai.yaml": "9540a9624e20906acf663c96a8797659faee22d9ae90c6a08a5704275f572539",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/accessibility-checklist.md": "61c759d94d52296231f5f310b92b401f56c44e4430dc3cc95ebac5d7b1d5ffac"
       },
       "last_change_note": "Bind asynchronous publication to actual selection, revision, build and generation; preserve known zero and later optimistic writes. Correct misleading nonmodal dialog and whole-cache rollback illustrations.",
@@ -2176,7 +2177,7 @@
       "files": {
         "SKILL.md": "d809d12d43d636798aacb3a799338ef7a7f613dc4a393df6ec1deba62ecc77dc",
         "agents/openai.yaml": "24e468b10c74ebce923900f27e0f1fcf37114078d7ab56599e5f2464c61cf0ad",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/adversarial-lessons.md": "c7adbf010ddb875da7b42aa3113af6de4e551089e60e03cef1469c4fcffa42e9",
         "references/construction-patterns.md": "230c06a782f4881318876946b010719500e024d113bb408040c48a9b1c441a70",
         "references/constructive-moves.md": "902f721ed29fd67734724f1d3d20b974bd02fc76ba07f0ae41dba9a5694a1aa5",
@@ -2206,10 +2207,10 @@
       "files": {
         "SKILL.md": "281420684175193e4428e0015a7fb10aec5f929c8dddb686c1e70e1cb259accc",
         "agents/openai.yaml": "0658c49cbce89849db4e65b3dc85d71bfe74087e7e9742dd5546d54784fee7c8",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/adversarial-review.md": "327c360fc6efbc50ed7b84b3c6ff8e79268525b8b6e569b487fc8f94f89d80a3",
         "references/checker-audit-card.md": "05e9e317d081f884f92cd9c8ae049086041d065df1e8c0e7056b90460ad4f6b9",
-        "references/m1-contract.md": "7d43ff6b99c878f54098d678045baa5547ce969dee2a5cfe3ce9676939fbf73a",
+        "references/m1-contract.md": "27c699b5e2340a2cac947677449582c77719c42f1139407b19ca50d3bdf736f8",
         "references/mechanism-divergence.md": "2c17249dc6734327a1bec8ad5f8c66355da82ea86aed1e787d68e77a125bc92a",
         "references/project-authority.md": "dece4c4865756b77afd6ff4890ccdf85c7866f3113bbf621d16002985b8344aa",
         "references/result-first-causal-addendum-v12.md": "f6ee6f94f60f29cea4f50f92033b56c25c10c0ac5c50f2953b938ebd0d439eb5",
@@ -2226,7 +2227,7 @@
       "files": {
         "SKILL.md": "47fb2a41f69a37f8eb0726b1b665f9f4c83c867951c2e728d8b5f2981f9b3d48",
         "agents/openai.yaml": "bb8e07ef1445e57aef58713ae26180c2ee0681bdc446439eee4f1f3f14306c2f",
-        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/adaptive-reference-calibration-v15.md": "ca7eacf03f60cfd327fa028e3c0ff02a1f2b40d8babe5eedf9c3967c63faa138",
         "references/assessed-operations-20261115.md": "bb36610b9b8ac5eff4335375c99031818f5a3f4abfb1b8e0e8e6466018608ef6",
         "references/assessment-notes.md": "026676f985c9e01f892bf07eba7a9c191bb77bbe78cc8a42e717b109f49f2ba5",
@@ -2272,7 +2273,7 @@
       "files": {
         "SKILL.md": "44dfe45d32a5faa9f4bbdedd830bda60748ca69386b78dc1330a5426b2faf666",
         "agents/openai.yaml": "5cb776afa136bf531d35dd53e86451bb72806020035198c42990f98cb72bb896",
-        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/active-state-20261114.md": "ab7faaeb822a49540242f320da0900cda0e85146c5c972e19da02b360ed7b40b",
         "references/capability-conditioned-reentry.md": "d5306a73be7f69b3f8e793238ca36e20ff083a78b556fc74dc3dcf388b171a71",
         "references/consumer-bound-composition.md": "a1a57d3f01d156a7de9be31974227e248aea7a8fef3d608e8e0f52b51bc34b63",
@@ -2295,7 +2296,7 @@
       "files": {
         "SKILL.md": "f4875dcb7661e72ce7c9e24f1f54f775390a5ac362c95009fc1a4afd34afaa19",
         "agents/openai.yaml": "b2e7376290f4fd04f92a63119d5a913fac88d40cd047910e1ee18d3789a8d8f2",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/at-boundary.json": "ca8ddee9bcdbc9091ba0e78c8b112ba32ab466e7139fe16d9a619f0b4f6da319",
         "examples/centered-sensor-design.json": "68b927c67290632768ee5a46527b0cb5ad80f6743533dc1cbb62c6691a6328a7",
         "examples/existing-target.json": "d1cbafa72276ca9f589ae15cdaa7a43c1ca004880df522bf1cffefce5b169da8",
@@ -2358,10 +2359,10 @@
       "files": {
         "SKILL.md": "a6b073a1f3762bfc2681a62f88be482efe6b835bc775f0a2f20ca65813bc4400",
         "agents/openai.yaml": "e2bb917d097955f3f654477165c10f67e65e6d39f1e5d6e34bc8874c74ebd9f0",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
-        "examples/ev03-development-contract.json": "2caf69b74a7e0e539e68a0d3bc049337b7bbd18336c92dde409f022a39a2594e",
-        "examples/ev03-development-pin.txt": "f5f7967654c8e28e3066527e6a85cebf204f8105ddca5c2f2f288915e772b174",
-        "examples/ev03-development-rows.json": "c5a42f9949d760d9b401210d45673efa415a9212febdd261e4a6a967a8039fbf",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
+        "examples/synthetic-regrade-contract.json": "b012440a54df010f0205f2757e0bd026f516ccbe19e08e8c109722e3ac0b13fb",
+        "examples/synthetic-regrade-pin.txt": "e429fe82fd97b01845e8c1a45e76320484b6416564938c5eabc7535275569e96",
+        "examples/synthetic-regrade-rows.json": "335b21ded2041e6b9b70d27e410b4427c9610a1dd1bc3bfac7d4519ae4b8de5d",
         "references/causal-effect-and-nontrigger-v12.md": "1d673a5844aef3eb609f62e9049eb618b28531e74831fa34952a62891e794f46",
         "references/combined-lab-protocol.md": "646a57507d4d613c67c33743a2ab8ea88e9134b3e3070b9f71c2c6c27eb2cf9d",
         "references/cumulative-discovery-evaluation.md": "8206f6604254c23d3b508067e84b19e8f302ed37b1776793573f3504fbc18575",
@@ -2374,17 +2375,18 @@
         "references/legacy-v3-candidates.md": "1d6c88c9f5027f67ffb0cc72a543f6781fe019675ad4700ea344d10fb6909240",
         "references/planned-cohort-bounds.md": "cd9fb927c5e01ae407d8d921c5c1c69ccb61700961629f44df9d18eb409bb53f",
         "references/prompt-scaffolding-study-v22.md": "f6a05143ea9ba896044d821b9175b73d773d9499d5595001fb9b786d21b5c3a3",
-        "references/raw-receipt-regrading.md": "040a76aa6d12303b00cc49484196a63c1508de5e8732e83bc719c87e75ec439c",
+        "references/raw-receipt-regrading.md": "90a585179ddb5873fb622d3892b403a9f686ff508cd2c1a8039858496e090e82",
         "references/scoped-promotion-and-regression-v21.md": "0b85ef233551590d411ccc4b8b922fa7a65efc467e6b38a7129873e96aa65f88",
         "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
         "references/upgrade-regression-v13.md": "9efb12c7927ba4b3b684c0b8e69330a374ff68dc2ac1720fb99b922d2e532ed7",
         "scripts/regrade_local_pairs.py": "6e7d4039261ec25f19e7d2a82c34f4d8f12e962b9285d09bf3c6ce5d3b2458a5",
         "tests/test_planned_contrast_bounds.py": "10138a01473dc2b83ee0b51e9cc655d17ea8566f1ae2dd833b376138ee028961",
-        "tests/test_regrade_local_pairs.py": "ad591ddf959e633d4619ac421a103a5d74577ce29afa9f6baf8f70ce76bf0339"
+        "tests/test_regrade_local_pairs.py": "6530c613152e41e68fafd3c38a3e9f5ecbb2f5740c708833d12559eca5aa7265"
       },
-      "last_change_note": "Preserve cumulative v3.4 and all earlier resource bytes except entrypoint and additive regrader change. Add optional exact full planned cohort bounds, unknown-arm counts and possible unresolved protected losses, with eight public synthetic tests. Existing statuses, raw receipt checks and ten original tests preserved.",
+      "last_change_note": "Replace archived EV03 inputs with a synthetic paired regrade fixture; preserve grader and archived result statement.",
       "name": "fsdp-skill-evaluation",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "ded20c3f93dc1a6108ea97babd8c11e378c1ca794f6e2129877b6b32f7189cae",
       "source": "provenance/reconciliation/fsdp-skill-evaluation.json",
       "status": "ADMITTED",
       "version": "3.5"
@@ -2393,7 +2395,7 @@
       "files": {
         "SKILL.md": "2f25806e451510fc1afdafeb46a248c16a8cc6290d854e685cdaceffc9dabfc8",
         "agents/openai.yaml": "38e4cf207c8f1f35321dc04993b0d7d341152580c26455adcf13e2c7264a6371",
-        "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/project-authority.md": "dece4c4865756b77afd6ff4890ccdf85c7866f3113bbf621d16002985b8344aa",
         "references/source-protocol.md": "15fa1e18b938c83e0a863cd539da6e6eba0a26b9680a531387dcf3c9d364c5b1"
       },
@@ -2408,7 +2410,7 @@
       "files": {
         "SKILL.md": "a8deeac9db4b8cf37853782e7ff6a1729f52e0c2453cfc1afdb5cdafdc39093d",
         "agents/openai.yaml": "456328972c9aaeaf1785d74b7782679783152367ce7353bd177aef2cae612efe",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/multi-target-reference.json": "664607f71eec70c343f9303f192ec89cb4d2a60d574b422d2daee8daa6fbf398",
         "examples/two-target-reference.json": "cfd380a034de4db3888b2284435fb2cf6b4575acc2a87533514f18cf1af42bb3",
         "references/bounded-state-recovery.md": "5c0d3b54eb49905a63fc50c268a9c04f3c2fc5406727986f7caf560dfa7cabb0",
@@ -2434,7 +2436,7 @@
       "files": {
         "SKILL.md": "b9753112814eb6aa1cfbca943820f1fb84d6311be1895fa1c7883be75085b18f",
         "agents/openai.yaml": "5eee1766885cf3a9f8893cfd1e9060b92b4bdd58dad5814874ae50e3d25e6087",
-        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/ambiguous-junctions.json": "e24fabf59066e44150a52bf75ea4192866a6e537f2ddb706837d11ab3a8a61f5",
         "examples/passing-bay.json": "fd1f33e6850beb8a6d6d266f96de0cbe420c62f4b9dcba7c9cf06918236720a1",
         "examples/recoverable-gallery-route.json": "5c5993af0c7f2f07f49d9ed42639e4c943b6ee95dd0b06174a99fc6813b8af06",
@@ -2464,7 +2466,7 @@
       "files": {
         "SKILL.md": "013ddc9a635e0c5daeba92ef603f3d25701fe05eb5c664544b45c19b36c933e3",
         "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
-        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/continuous-readiness.json": "827c3ec68af0e726b7fb4609757fc3fecf2b6c6980df9c1f00fecb8f632259c5",
         "examples/expensive-start.json": "6177631e828549d317ae5341108506417ace19f69c51ff464907eef7ff939210",
         "examples/limited-peak.json": "546859c21dc812e4f3eaa2684693216ae22c4e8909be28a0b1051c9e7b2dcc19",
@@ -2487,7 +2489,7 @@
       "files": {
         "SKILL.md": "97b9f2f33c3983975d8cb40ac9ffdc525a1869abf9d92e9600561ce6d4b013be",
         "agents/openai.yaml": "5df24ceb2eb84b5cf97c6aea8c580ed89cc9092a9e987857744d59572ccdf2e9",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/affine.json": "144aa2cce75276a4cc33d694dfa3c825f2180e7fa65bacc0515bb5d2bcec8394",
         "examples/filled-cycle.json": "c3a432834a2bff5115107e6c4702811550ef2017c9114d2f4cdf43a40a5404bf",
         "examples/tetrahedron-surface.json": "3dc6928fc9b4f092b429c55b0ff4922958514b963e2d7d0d17cd60e3d3e92b85",
@@ -2507,7 +2509,7 @@
       "files": {
         "SKILL.md": "23f4ef821d1af080b9d47603d817baf19f5d025f954b61455dc93cf563c65204",
         "agents/openai.yaml": "189049d0583695877fee14c1573ca211abe9089ae1733cb236565247a74aba0f",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/compartment-ambiguity.json": "c26399549ecf20f6e6264436bf46ee745090115dd94228183d7f42d07986b8aa",
         "examples/compartment-ledger.json": "4744ad31d63d21c9ab1634579569995a80b4bc62539ea2db37454c4b6749acd4",
         "examples/compartment-resolved.json": "6d043204178ec1318f004cea1e49031c5fc4dd519c5ba0647ff2f761ed649468",
@@ -2540,7 +2542,7 @@
       "files": {
         "SKILL.md": "255957f39537980059997459fdbcb74a14bf9524a4141bb7af2626348b021072",
         "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/nested-return.json": "39a39f6a935d463b92eacc13ee846582de28770e0533f93356da1675d9bff74d",
         "references/consumer-bound-return.md": "75ce87ee78a8ed1835d3253562c97982718b3c9a742f0f278be19a0205ec8c24",
         "references/continuity-workflow.md": "09ae20f296698d12acda9787ab96a0279b97d52fa54e5e50a01f046e4176fbb2",
@@ -2568,7 +2570,7 @@
       "files": {
         "SKILL.md": "f01c17f2abc3cc5c4e25cde7bb43f2e41f0aa1ea58ad11f4503ebac01622c6f8",
         "agents/openai.yaml": "ee15b29c03966ba12540206f1455ea6efeee30736c9bdd1ee6d9744c743770df",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/goal-proxy-map.md": "d41da6bf9042f0b5d8c8d6947dd6193d4f5193c5dde8550256e5c3cd6e567c2a",
         "references/routing-cases.md": "0e6f4e9b38a9f11cb5a12b408e9f04e2df8e1536e55d7ce39e3e0acb6d9c0554"
       },
@@ -2583,7 +2585,7 @@
       "files": {
         "SKILL.md": "09eb6f4a11bd47805879dcfee588d55dd1b25e3ad9ee98afb291788d288951cf",
         "agents/openai.yaml": "db9f7dc3d15533a1522001ec626e99dd026ebe584e7c05a96d3983e50b329845",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/README.md": "59988640051283398dd7a255c7f8fe2f2d67f5929571bc487d20cdc80ccd4cf2",
         "references/interpretation-patterns.md": "bdc70a517a3f9fa33fa220561e88bda9845de1c59d3ef217317b240873d2cbbd",
         "references/worked-interpretations.md": "de10a3f6ca9e1f14823dacac9ec4f003cb08805bd57716b3fa042f81b0f71c88"
@@ -2599,7 +2601,7 @@
       "files": {
         "SKILL.md": "263a8ad5030e4f915afb6c9c47e803342e204cc13a8cdcb88b024d71897a1560",
         "agents/openai.yaml": "40f04f35be7268367ccf305fad00d850251ba23e62b737b16efe87872d270760",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/anchors.json": "626d75446569475494d9fdb50bc068dd12669fdf44ee560280859eb9e093e703",
         "examples/separate.json": "eb27e9bdfc6a6a04c9413d0a2bb4955b01bef97482776a2d6288a3640cc1fb30",
         "examples/shared.json": "9ac6399e2a8cbc2edd99921deda4837481679b0a2d298d6d4e18313369dc238d",
@@ -2619,7 +2621,7 @@
       "files": {
         "SKILL.md": "1b7bc8b22c3a745095dd30fa8e5a93b54d4347c9374f97544d5fc9b1c2856f57",
         "agents/openai.yaml": "a245dbae47d7337c3a5211d95ac8449c45a8b4452713e4a36624d044c8853c37",
-        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/codesign-shared.json": "633f702bac861caf03175a0f2ee877c26c17bc1414e84ff7efc05ff4d88f25c9",
         "examples/continuation.json": "eb7c3c639bb09e8cad3acb4960c28f91980a38848ebec2af062345e10edeebc4",
         "examples/library-pickup.json": "944a8bf5ac75ac6a2ede4808086690d16e2b645b67e8e17a27ef3aac1494cad5",
@@ -2651,7 +2653,7 @@
       "files": {
         "SKILL.md": "c8012bc028e441a34037a3dcb23d6ea62452eb15dd9c3b019b112a66bbebb203",
         "agents/openai.yaml": "2f691b9c4c7467591f91515059fa677faab09d3ee00c96574b3428c6b1edfa79",
-        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/color-only.json": "b8a9c101c1b9c1e89194c0354672bcd88674a072f8c6a17c7310185c98b90e72",
         "examples/missing-token.json": "d915d69368a0bc683e6c648f64606320f8d5aafcdf890d228f13fa82e08c1268",
         "examples/required-benign-commit.json": "efe5568ddb62b0bb66afab7292d48f610756a69523ccc96a799fffcac50ce6cd",
@@ -2682,7 +2684,7 @@
         "README.md": "1becad8fe2a8f051b8e92b18a7e5fca01965ff951ede0484d2edd4d42458d396",
         "SKILL.md": "9b2a0db5c1cc99c6e56f88276ce77b21d65db6bd2e62c3c0db90481ccc89415c",
         "agents/openai.yaml": "f5034d1a9eb9b879e3cf13e240c7a2c7a291bcd423f0f710c2254a4245e75ea9",
-        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "evals/README.md": "da5ea01e97032f07228a89cb249c17c6a8f4e95c4f00e6bbcf82fcc2456f87e4",
         "evals/regression_cases.json": "46854e6b60cdf32452b0381f824f0efacb8dfffb52797d9a285083454a77d09b",
         "references/arabic-examples.md": "99e0be6bf6371d5f9f06bfe60effb45cbf7c2fb2efb8572d508c87d029309ea4",
@@ -2714,7 +2716,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "d4c9a97e18573314fa9e4da060848996f5be89cd6ad22c9f534f2a21bc648495",
         "agents/openai.yaml": "32fc6258e746827d8ba4cbbefa01279bc4b7dc5481e80e2d45bc0a12150393a9",
-        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples.md": "563204bfbf2f80a444151695205af4cb759e722b3d1e5460e08f278a69c89ba1",
         "frameworks.md": "161ebc18fdf2d996bc62a87a2d747cf1bf53548354f8925de25c732c27f00309",
         "references/constructive-refinement-w4d.md": "6cbb47bce5c955052e367c9e609fd1646a410444aa54288014c66666297c2f11",
@@ -2737,7 +2739,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "8fb5fe563519f0d02e527ea24e5474cfaec6c6acdb27ca836c20754e20f9fcf6",
         "agents/openai.yaml": "dd1c2db6691117d2bd6520a2c72b3c1a22ceb2b8864b819cfd1a4fc4760de0d3",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/definition-of-done.md": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee"
       },
       "last_change_note": "Distinguish compilation from externally valid publication; bind coupled changes, feature-flag isolation and actual rollback boundary. Exact nested backup entrypoint and current reader matched; no standalone historical maps indexed.",
@@ -2751,7 +2753,7 @@
       "files": {
         "SKILL.md": "96bc8fa176eae81b23435ced5e2d078925a8a3294c753ad4e8c9f7ae980e2094",
         "agents/openai.yaml": "157871fde2e924f8f6ecaf465144c5a57e246c25b85568d8f8c960e40c9d22cc",
-        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/constructive-review-w4c.md": "3318a267a74e758ed11f1056b01190fd0839e0fdb99d940894791d1c2d79f1bb",
         "references/domain-audit-checklists.md": "ae4427edd5612e5280f9b530be7771afcdd9c82f5715d764b9c78d421af14eb7",
         "references/experience-lessons.md": "f2448ae4b95f8196af022d29e48dade6981e5a071f359d4aaf30e8c413f46a7b",
@@ -2776,7 +2778,7 @@
       "files": {
         "SKILL.md": "3ce3665728398e3f69f8ec2e99012754ef9d322f4d46aa8b0d6c7476f9632bbb",
         "agents/openai.yaml": "43f60b24bb9285da47d7900be6961ae6330263e0092fb30b21455d685734159b",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/approximate-response.json": "1f7415837eacc1e7295d48bc01658dc16414f0d7049d71c46f5969f6c33e95ea",
         "examples/correlated-transcript.json": "d3f158314c0234a47a18923642e156d0381a3f3f52c69e84248acdae4d68202d",
         "examples/graph-release.json": "bc8bd0edcdc4c8bd1dc63b7951003918e7d6056399a51503c6331009b1ad97a9",
@@ -2800,7 +2802,7 @@
       "files": {
         "SKILL.md": "2121416f0ff36679f717426d6a8e74883e3d9dffdadb55f41a2b0d08feb4621f",
         "agents/openai.yaml": "0d1399cb8e89b04d743c05e637c4757249387e2f1b5fbe1799ed39893e9e2f46",
-        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/convergent-knowledge.json": "692adcc77bfb07a30db34b80edd50f2fb4dae7280ecec42db30fd055339b1d32",
         "examples/listening-station.json": "28d9f8e960623a28d145bec4a2e0a21678a6ad246354e5bc3648d21e1952652d",
         "references/checkpoint-migration.md": "24d33fcf6afe36f3616764ba8dadef706a6d287a233a3c7b205774771f6506ca",
@@ -2826,7 +2828,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "ea0259fd1a997e31d695c499dc19093f5deb5b372ad6c68d8e43f7bcf40dd54c",
         "agents/openai.yaml": "b6c4da9d662dfb77c5fd3afe74ca18c7b35a4bffe43d897ac3dc4c94678ce3e1",
-        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/adaptive-questions-observations.json": "514c77dc62e90fbab06c238ba57283945b4462d803a520657edaec351eebfa83",
         "examples/adaptive-questions-pin.txt": "bbf46ff6af062f3b1b457747433ccd56b1043720d60de0f2e9b6ecb68c9997d4",
         "examples/adaptive-questions.json": "4ea6a07e94bc27bec9856d2c8e9961ea50dfb13316892bc13aef18724ca7c4b2",
@@ -2853,7 +2855,7 @@
       "files": {
         "SKILL.md": "85123d441b4e17234242c2b59bdaf8a15008beb4b39ee463956107485fd24e2c",
         "agents/openai.yaml": "8777cc804f645d478f734e4b9ce748535bec350357958a4537e8da8ae3fa5146",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/adaptive-stock.json": "2413cd61e8ab6b81dea4a1d668f7e85ab86cc061dc6994a5d5c795f3cef99353",
         "examples/correlated-regimes.json": "6bffbc3cfb2be32ed334dd9701f5b5a5c8cca57b1ad21d89beb99005eea3c383",
         "examples/joint-supply.json": "d0199b1bf045c3e6e145fd72e56856bb14f485818897406020a2c08dc7420c0a",
@@ -2878,7 +2880,7 @@
       "files": {
         "SKILL.md": "894b746f09191be6a25db58a7bc5f923760dd094da015b1c7d14e55add688c95",
         "agents/openai.yaml": "7b2cb860ec74fe63b1591b136a03e48f969187e81801f46a69f82481cbfd8e88",
-        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/attachment.json": "1c0842c1e095f7e97e09b9497ae87dd353fa158e2c6232d00afcc0f1f465220a",
         "examples/scope-search.json": "220d57edf07fec3ad88e294e0579d23e8230ee88362661842ae29de07bc595e9",
         "examples/scope.json": "9f92e06958f59b3aff5d923ac535c20bb56184cafcf8886c2219b0853222b907",
@@ -2897,7 +2899,7 @@
       "files": {
         "SKILL.md": "5f22504e1f929ed7f7a69892399695e300382aa54674cbe892babc266df56fbf",
         "agents/openai.yaml": "421dab34e851844c54124e52de691368fd01f3d3acf6697bf74e900a52d640e0",
-        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/knowledge-leak.json": "4b6d2b10154238b0d9baaf10637a8ed44f1f0ad03dcd38afeae90f1093870645",
         "examples/reader-leak.json": "1edf5b2035dca0b26d6970f68a5f254dc97b3dc612823d8802227d53a6d09c67",
         "examples/reordered-scene.json": "c406ca3f258ef302483ed4b1ef6062bb939026f9c2a16f498bfd313fbe38e723",
@@ -2918,7 +2920,7 @@
       "files": {
         "SKILL.md": "9f589be3b3cb206085550b04863abfd13d7e3da1a9fee082ffc7581870e46f81",
         "agents/openai.yaml": "5f1beb74038351012f288acd531ab3a3c7e786e363c760089cd782dd712322f2",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/captured-result/capture-pin.txt": "ea317ebf4fefe805f4c8f8fae22a35c87fa37830822967049ca94a98c9a9202a",
         "examples/captured-result/capture.json": "a33d179805c1c2a3832cf57852b0635d660ea30fe2c442bddee1afb5ca100e91",
         "examples/captured-result/intent-pin.txt": "a222f20f86fca74a0593d316034e4c4aac1751a842ae693351648246f0cbf8e2",
@@ -2967,7 +2969,7 @@
       "files": {
         "SKILL.md": "313efa070c9ff04bd0fbd1caf691ba66d6454b5fbff25861106d276c13cdbd36",
         "agents/openai.yaml": "38956fb2d1f4ab877e04dcd90f73c73e0df461e5c6f90c4bd19587c88218492a",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/mechanism-construction.md": "afaca8abb5d459d28440e4b3ebd44078cd8f3a234ec2fbfd264a0634bc95f768",
         "references/mechanism-patterns.md": "2ee1ea972e6a30214ae5da31412db46e607081fde1e6cdca6571a686a93cbf56",
         "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
@@ -2985,7 +2987,7 @@
       "files": {
         "SKILL.md": "8d8d555e46b562a850149110dc1045ac2a1f61be46f96eafbf3d706ac8e660d5",
         "agents/openai.yaml": "fdd9a85892f9fbbd74677c7004ebbd9edf6cf36dfa91d512b6469f97f401d678",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/anisotropic-laminate.json": "05f46966c3e4a3dc8b253052704abd8de917fbeefaceebd22558545ce20558f2",
         "examples/parallel-cell.json": "43d2177d788cc8e635c0b336c1f375f4598b828853b90393c4cf011d0c831cc5",
         "examples/periodic-cell.json": "b403ee69067feede5d2f7efaddfaaf0ab1f8535f27437798a771e77066e3a555",
@@ -3009,7 +3011,7 @@
       "files": {
         "SKILL.md": "1822c7cf4b35fd109ee2bd186bdc450ff7454d78f735a6df3ebf0288d29286c0",
         "agents/openai.yaml": "80839296a9b5247ae4fe645bb97f3d20311f6f7426ba9bdfd3c14d328fe55c16",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/bridge-common-lift.json": "840d55812648367b37766f930133d1c33016ff2c70e57223fe3fc3101657dbe6",
         "examples/bridge-missing-lift.json": "cdddc94b6fec6310484e81ae5ed476b2eac5811c3a1e07cae6b4832d18a9cf20",
         "references/bridge-directions.md": "a4d34ba9c7634cd7e15374bd885c896f518d6d0a4fc6937343559658be5348d4",
@@ -3032,7 +3034,7 @@
       "files": {
         "SKILL.md": "4b0d8ca0f3b66f521b74e16168cc7b40d3a330f6b4e5ee6f01ea458fe6f2daec",
         "agents/openai.yaml": "41c7567f184861c2e47b71568909ede8bd7545aeb019a1cb07f8ab617d5a25fc",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/abba.json": "1536399c88c820d844ba3e0bbb73075cc758693859186403dc708bc9aa2a45b0",
         "examples/coded-coefficient-offset.json": "db1fa1766aff8c8aee5cbc22ffb995e1abdd1cf4423043c44af35dd328091741",
         "examples/coded-coefficient.json": "218f2ad535ffddec99428cb5620fe8f8658107800bc52a8a23c8057ae9b7f46a",
@@ -3088,7 +3090,7 @@
       "files": {
         "SKILL.md": "408c19f8d7a74de4130214cb0dca495bc7e77c83d13db68e6ffc3e91e93f59b1",
         "agents/openai.yaml": "d242ee1e6d925c3d978ab0d866fc87e198b26d8b5e07dda747b45b6d2753e85a",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/chain.json": "28d2abd4dfe65cfd489a39224a20ec6a94981ac92b9e859fbccca32b0182cecd",
         "examples/coupled-production.json": "a54428901660a807185e74c14b16657e3eb30f554de8e39ce912c066702dca76",
         "examples/feedback.json": "bc76051bc9dfc1cab0c927b74b6b3781f4e175e08fc90974aeafd4f74a404dd9",
@@ -3118,7 +3120,7 @@
       "files": {
         "SKILL.md": "94bd1237357861866c94d440f4274ea5cb521ccac9713dab39c0fd013c9e23e9",
         "agents/openai.yaml": "1258f528966fbc0e61b28aa5b2e06a807bc1bbe788cda50a5b557f8374681fd7",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/logic-witnesses.md": "423149d1849c51d995628921aa791e1f03f82c5929821165b86b6c4c7dd0bfd0",
         "scripts/finite_ef.py": "3a17e489de26de58077ddcff962afadc22118c617b2895e36737b43b28563df2"
       },
@@ -3133,7 +3135,7 @@
       "files": {
         "SKILL.md": "98234a9f69cc68c75458bb7103e0ffdf0b8bccddcc638b116410d4c71f8f8713",
         "agents/openai.yaml": "05bb8756d688c5edcfea05c8863669240b3224df4e66694ffcf98a69ac1d901f",
-        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/audience-contract.json": "77de37266c1e9e16f0034cd3b8ab5e5e2e5d41cb8b040ad826923447fdabcbd0",
         "examples/audience-source/assessment.txt": "b343c456f35f80cb156f4ebdb935691c1f5ddab7a34a4806095c7691c327cf16",
         "examples/audience-source/delayed.txt": "7ff7600550e029b20bd59b1e6779de8383a5fcf8f2ae68d26d82cb73814cba67",
@@ -3160,7 +3162,7 @@
       "files": {
         "SKILL.md": "64f0890ed1f68d3c2af6e6a15f5d3a9481d464da2df855e470c5bfc1c5ddc8c3",
         "agents/openai.yaml": "ceeffd32106bf223fe5228072711b05a4fbacbc532762cacd01c6d01043d31de",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/bilateral_cost_cycle.json": "cd62f37b51585a39d1784a052b391c545c8a0d07f27f24660f93e83a86c1d18a",
         "examples/bilateral_subsidy.json": "0b10ab23e6eb80bfaaf2e1aaa122c3d04c164e003363a4667241a162caef1a39",
         "examples/cash_and_anticipation.json": "9db2158b0e7ef92ca7e78a78e25b5a7713d07e98d523bd0fb96ff680df8cd2ea",
@@ -3186,7 +3188,7 @@
       "files": {
         "SKILL.md": "0e5967871e520fdcf94ae4386bb4ae633d0916c27bfe8236d3c0633c3d0a0994",
         "agents/openai.yaml": "8567c0ed0c4b725d1fcc9dd259217c5f0939f8ee49617856da94dfc4f4758af1",
-        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/educational-termbank.json": "f3ec4c4bcf19ef10389841ce324496bbc7fe33cb41c802e5bea1f06c718f7f35",
         "examples/reservation.json": "18e8f0f1590776b3dd04e8c6e200d242893fead858dcbd2903ac588f46209065",
         "references/cross-medium-locale.md": "2236d75b8eefef61b521518d8aeb4b413fe2d93ff387139f6db3890aabfbd4b8",
@@ -3207,7 +3209,7 @@
       "files": {
         "SKILL.md": "294b9d30082b54a5123ffcb17e87525da6e2c87174943a8a97fedd2a3351e9aa",
         "agents/openai.yaml": "454bfc39fbf397fde2d5ed02a46d6410eecf52ac235e336a62ab8b5e9fff5f02",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/evidence-admission.md": "05f21230e326a1dda150f2482895da5b04dd259811f0cce1dd57996dfb71ef32",
         "references/evidence-atom-template.json": "e08c1729773d4d6b96fb9e9164830c4c9f99ba950eff0e41fce0f0777558285a",
         "references/examples/camera_audio.json": "7a6849ee3a261c778d6f66da55825cfe0c587193cd15332b8e2820b0afe5e60d",
@@ -3237,7 +3239,7 @@
       "files": {
         "SKILL.md": "e99a20d0487db594da39d830a7d97e0089867a629e03a504930effedd4513908",
         "agents/openai.yaml": "28879fb699bba9293002384f07b033a5fa8cf4f2a60e3cbac238132290c77b5e",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/conservative.json": "9d38cd809dd5efa8d76bf01d31cd983d43bc11c027c73d2dfbfdd303e9aa0ed6",
         "examples/lumpable-not-equivariant.json": "9d9090050f385b4fcd078dc067691beb6b0a0086fea5d94ed0e0c55f7eb3ca6e",
         "examples/orbit-obstruction.json": "af9c13aadd213d0e741e22696b17b10dfcb999218c1e6fae56bd6e40665832ae",
@@ -3268,7 +3270,7 @@
       "files": {
         "SKILL.md": "1d24690ac467139a281f33a417c2bbc3909904388f5f0eb3b3fbf2b7f1ec2a4e",
         "agents/openai.yaml": "e34534b05887fb81728027b4eae025468cde0cb31cf2dcd63d4c3fbd7f63d967",
-        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/lantern.json": "1e18becb97d58905789316eb703a55748ac4cf33a12cf5c486264344d113bbba",
         "examples/shadow.json": "d74c72707fadbc3c7b99ff150b80d540ec4e926ff3204a99efe4d97b9ea2fd1a",
         "examples/theme.json": "f69c90e0dcf4e506c8e091f88483ba4a45a9d3d929c1e048aa83ab9362b055ef",
@@ -3293,7 +3295,7 @@
       "files": {
         "SKILL.md": "0eec70d785e5fc1d93eab7d2e3cb2de9a365f3a1886e251a1c9479ebd4610a07",
         "agents/openai.yaml": "90ef0b858fe66e236972fbae4d23cd35ba3d8065ce4bf6c65a1e057e1d52fcb9",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/insufficient-budget.json": "f527706ae13feb3d80ae11f9598e0fd671cd7f0668e4611df0b6b6f97276ec4e",
         "examples/outage-observation.json": "111733fb7935b72d7231bede06518a5b22675ac1b606912d2d57cd7a41e95de4",
         "examples/shared-bottleneck.json": "de6ae4e231e952de130b347e2570e4aed4ad8c509268b5483ee4564e0964740a",
@@ -3317,7 +3319,7 @@
       "files": {
         "SKILL.md": "cd2afbeee30c0718f888c16da03f0e66ada375dbcef8e8eaebd01ce33e80a2a1",
         "agents/openai.yaml": "85cb17acbf62d5be59f3fb1a07fb822cc5531d693247cfbb2f22000a22c4fde0",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/elastic-reversal.json": "87c7347d4f38b69b93c49aebe1674758a912ff2465f20857b7099e1ea2dd046c",
         "examples/hysteresis-cycle.json": "ea0e492361cc2fa188b64bd269c4c6b9b4b70c22cc463151ce0d3b5cee43e345",
         "examples/hysteresis-parallel.json": "526cd7838c83b77ccf261fe256b69fe5c436df5576ec1e6f958afda27e618009",
@@ -3347,7 +3349,7 @@
       "files": {
         "SKILL.md": "f80c4ffbc0730b26ca103588e87bb857284b287cfb65857490a3b243406e4aad",
         "agents/openai.yaml": "3cde1a9f7bb1c24b7de670ea55f65b26db7047ba5cf60edddd71b8cb68c14781",
-        "assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/closed.json": "3ad89eedf29f9b6eb4a76e2a1135b54af6b673173dd5950c1753258ecbc0ba68",
         "examples/exception.json": "7517e123860c40a807d5fe1fdf3cc6f33f3400984445e24c24a4250f4e19fa75",
         "examples/records.json": "292b6b3df6cdd85d2941336931a66abb27078911f7b9d9fcc4bd9dd9bc734c08",
@@ -3366,7 +3368,7 @@
       "files": {
         "SKILL.md": "48cb46d24836aec39cb626f3029a820977358a4dc62683d091c2f671a009fb32",
         "agents/openai.yaml": "49a896d187b6e498a6254162e8195a6fa13959552e22f5a1c4ff11c886005d3a",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/joint-obligations-w4h.md": "33cbd4c96ee8d5729a6ef5c16663545fa2480f1fb8de4796d980ff9285344620",
         "references/obligation-contrasts.md": "e02171515913cdf0fa8454cbeace86baa94df4b0ed4257289e98f358830411b4"
       },
@@ -3382,7 +3384,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "2bf5727a0d19c898b425dbcf79fbaa9366096c8e3d63d84eff299607655145fd",
         "agents/openai.yaml": "f92843f6223101e23162ef4b02c06fea36d1b3e7c46e3c4371069f6766bcfe22",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/observability-checklist.md": "d7fd5be88399951f9ca552edf7c4916f615ca17c466c3dae37a9d65c213331c6"
       },
       "last_change_note": "Bind telemetry to actual artifact/environment/attempt/cohort, separate no observation from zero failures, validate untrusted correlation labels and preserve matched coverage.",
@@ -3396,7 +3398,7 @@
       "files": {
         "SKILL.md": "771a9a92d267e5730315f030aa3c8dd3ca259cfaea0cf72f58a1e0a2239bbbaa",
         "agents/openai.yaml": "d555ab4bc44a32afad72fe30922a86a616d103499aa2f7796b776dbf75984c5b",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/state-case.json": "1f9580342394d58cbb1bbb4a09dbae2a292b6b995bbac54a38834d013d3b6619",
         "references/revision-bound-state-projection.md": "a49b452d3875bae3617f7ad1eeb7c93e63a806e5a103ab70c37083a47124e490",
         "references/routing-cases.md": "dea7d19b94558e7c80eccce0a2b0633880dc7ca810775c0770bb3ebb391cef88",
@@ -3415,7 +3417,7 @@
       "files": {
         "SKILL.md": "1f6de2e370acf25dedb005c79a672140676843bc5872d27481990d5c3da9484a",
         "agents/openai.yaml": "b5e450aeabcfd960edfbc7468e55bca336a82fe20aa6b34eb94688074edade02",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/clipped-image.json": "eab2245b8eb1d645c0c647151a933752bf8312d9e05509b35612cc592e6e4828",
         "examples/interface.json": "b68284c76f3b6040a49914878d73d55a95138c77d6bffd53dcfb8ae8cc973b33",
         "examples/relay.json": "fd9d2764e70211055fffeeeece6e85c0a59bd17dc33b334abbf3154c60142741",
@@ -3438,7 +3440,7 @@
       "files": {
         "SKILL.md": "769b45bc73e31460b3440d65ff8148849002794f8040c595708ffb80f7308fe0",
         "agents/openai.yaml": "53267707d4d9286737a4629bb64f37a09965aebde2ee7ce553f99d69f846efe3",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/assignment.json": "c0c26fa125fc21a75d054703d074f76722afd23e1d473a76104d680b7769b046",
         "examples/coupling-range.json": "f1cb29a56add99c546bf1b7fe3d22d59c7d277ecd193ca8782be58ea90c9dbcb",
         "examples/moment-conditioned.json": "b2d0ee28400a132f234b9bfa6c6ad3a24d81db8fee05dfeb1c42b5e601badb03",
@@ -3462,7 +3464,7 @@
       "files": {
         "SKILL.md": "6e376e548511fd23fd628efdd653bd9ae8ef21b2bfd736b3497314ee61855933",
         "agents/openai.yaml": "27cced27e03507ebd96d270bb1379cf7fba62961b89b221ba24b07d15d3d1250",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/allocation.json": "9e6079598a9b215aa1fbba3972fbecb7cd6bdf4428c39f7f6eda5e77485785c1",
         "examples/infeasible.json": "b55f057b8e50466c326c06c973a474655cd96f197e1a4e20f7a562783268367e",
         "references/certificate-contract.md": "2aaea4d1c45e7a67f752b65996dd462865c2e7aa8150a16bda92192c95e21c02",
@@ -3480,7 +3482,7 @@
       "files": {
         "SKILL.md": "e7d0d4a7d89c68ad6f076ce1378264926396e654e32b61ac5ce7374640f685d0",
         "agents/openai.yaml": "7989d79bcac960a776db79f0310210e40f924957e17e9bb9776850681fc01f86",
-        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/pickup-learning-loop.json": "da2f4dfc66e2e91e4ee2a7c2d9846ea914ac38397f56c6fb1d06e2a12305234a",
         "examples/protected-review.json": "82aca44a91aa3bb4a781ad2d6b30ec2b4b1238e6342de4b8960e2f9b1f739865",
         "references/learning-loop-case.md": "4121fc1b265d6fae717bd7f562d04ebafc2709ec55c5ef71a62e5c08a3ff848f",
@@ -3503,7 +3505,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "17b433ef768596e582d6a7967f4d5fe3bfe44b11c50d7e5bc4ca7ed98dc04308",
         "agents/openai.yaml": "955fa09e8d6f3beb875dfe383f73d84d2176a5364622908f2c1f3fe7bde1ad7f",
-        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/benchmark_certificate.py": "f2f0d5eec414e329c944126ac5780f7f2720d7f29aa8416deb00d42b147e66fc",
         "examples/certified_contrast.json": "cb249a16dd0e34c2897ac541b74544a69e3857bad3142bf0efde7417323eeef0",
         "examples/exact_fallback.json": "e15c9b09c35a853578dbc2668227b3d624f1f087d2a2761e052b9e830b427b12",
@@ -3525,7 +3527,7 @@
       "files": {
         "SKILL.md": "6b3c54b1bab91c43831fda95c0b7b08ebb8d6cdd35f3565f1c1bad566ac74513",
         "agents/openai.yaml": "ccdba01eff15301fbf2c51c3c3c7f81e58717aa1987d874e1ce61eb101e46e40",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/discrete_thermal_network.json": "a4c8a3e29bd1718715f159dc6710acd3468a4b2bb14194ee7d17d8598b4b6f7b",
         "examples/fault_tolerant_paths.json": "f0f91a7e90a86ee031f2a61fbaf2eb684913187b0e76eac5dd47a3de01afba59",
         "examples/joint_thermal_order.json": "6877f61517aa45b0c956c892f797f4cee754f41c01c2b5264ef42c8405599af6",
@@ -3568,7 +3570,7 @@
       "files": {
         "SKILL.md": "253db816ab03965001b80ce93920ecc6ec4ac382be29b771ceed5d810a2a45ca",
         "agents/openai.yaml": "09db53db4de4dbe9483136923a0829270b51066c5a49325bb3d9b32276d3c483",
-        "assets/icon.svg": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/card-stand.json": "13f883dd162a508eac1958d08e71e592936840301fb39089abb837f7c2217e6b",
         "examples/paper-kit-r2.json": "288b974f89d6f7d6940aef4f58362b74c7de28512069ae6f54647ff109fd2917",
         "examples/paper-kit.json": "491bd21bd75ee9f0d4395b0fc43eed292facd79c545f52e6eeaad9d627dd8a94",
@@ -3602,7 +3604,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "7c46ead880af268f7858d1142ba16e7269ac2f7f5c927bb6496cdd6ea0b8efcc",
         "agents/openai.yaml": "6e32f23a1f9809cb78be977562a6775ab552d65c329b7e0dd0c0ffdfe4b69313",
-        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/coupled-slices-and-acceptance.md": "825d5dd50984c28790f2067ec3f13541d6fb808442d89100030a2e355147ac71",
         "references/definition-of-done.md": "e0ebc80bd145b2b6ff814ed2166d7543e13a1c8869410297d81c4a4834dbb3d8"
       },
@@ -3617,7 +3619,7 @@
       "files": {
         "SKILL.md": "07aa50172703d05feaf426889067b25c673724f2f74bd36311a9bc22332ea8cd",
         "agents/openai.yaml": "485394a0f0a02640c23436d6e4ae03de12faf9f831e1abbe9aa012c21c68545c",
-        "assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/coupled-failure-redesign-w4d.md": "56188400886d15c94583a4878942740d3f7e3c24ce23c0fa8cbdeb361a008dd7",
         "references/report-json-schema.md": "8d20cdcf27ecf173b9120799a0a96d2c456c02b1a1bbf8ad310ae934a1193a59",
         "references/semantic-interoperability.md": "c4541d30c330418541cf1209cf0c650e08b62c996885bbfc87cacb3c6be78c69",
@@ -3635,7 +3637,7 @@
       "files": {
         "SKILL.md": "47043c152456552a96dee4bf7cec2353008e1d298b4d8dc25952cf444d9ea903",
         "agents/openai.yaml": "b6bbd0f06cb4464d6226189722c4fe7e066273542775d8a57b3f7e21136d577b",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/effect-relative-revalidation.md": "aeaecde568a8d01a7a5569909c06dd9d81b81c1b714dcbb2831e15f73c37e285",
         "references/projected-union-repair.md": "861f688db9fa8f55f343370e6a48c998ac7e1773d203baf7cc4f292af7230238",
         "references/repair-patterns.md": "c234559e83ce6281ada215437abf33989a2b6e675775e7dac8525d3d45744301",
@@ -3657,7 +3659,7 @@
       "files": {
         "SKILL.md": "a38a263ef88e89def35c23571331e03e05be1672140bb5a831ea5f33b03ce79c",
         "agents/openai.yaml": "99603f28b6763e5db26034987a2d459373e46e671c324f76ad5dc931f6fabe53",
-        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/timed-training-reimbursement.json": "6d321e4e0010debc8652dbbefc5126db458da1212342025e4a1d38a60ebd0b31",
         "examples/training-reimbursement.json": "844f231c2e80d405e030c46ed7ef1aafe1709f14348d518cdb053b437311c648",
         "references/case-navigation.md": "5332c8fb304a1fb8ecf37ac5b02db238ca70155e952692d2c2672493e6a18826",
@@ -3679,7 +3681,7 @@
       "files": {
         "SKILL.md": "2f9914a3a1a15f476291ecbcd36bcd1f6ce99347af658bdd62501f50bc6cb374",
         "agents/openai.yaml": "41dc282eb8919c9965f8b3a82dbf24b952548851a9311f4e0744c36c1a326443",
-        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/blank-contrast.json": "220ffead24a46f528ccb4ce386512a41ec9af9a252c3a3670d9fd6e303f3fc10",
         "examples/ribbon-variants.json": "899419a4ebc4912bc28de6526bd4efef2dd69d76e2347ef64689ecd424e642a1",
         "references/ribbon-contract.md": "7f946629e18ce5e72890b62609eadeac13fc799be4a64196e6e62904d44d67fd",
@@ -3700,7 +3702,7 @@
       "files": {
         "SKILL.md": "e3e676c1f6890b1805af2af9ddfea517c33426fe13870b6d5c229c34c835e436",
         "agents/openai.yaml": "edbba528d41f51fb86b81cdba8713f566b07162d64ef4070b317dbf241219ed3",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/ambiguous-fcfs.json": "35a088ff5c301ae9b1034eaa4686ba840510ebcd88e59a3884abb62a152c28c0",
         "examples/gate_envelope.json": "4814e72f865e4cec55ddfacf585188013166d47ee51481ec0e97cc643d6f4221",
         "examples/near_critical.json": "113ec0443d42f27b6c3e3163e8859b3187803eda21344061a4a614ee7f817911",
@@ -3725,7 +3727,7 @@
       "files": {
         "SKILL.md": "16767380b42480d3c2224f7835ca1fdd4864b0125fcb79d95e6022f30d7f7159",
         "agents/openai.yaml": "a0ca9a794ac7491c1e23f7d2ede810a3fe5dc76763028796728d949bd67cfd2f",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/clinic.json": "0fbb8e787c5e09d27c557cf40b605df80d88782c18da797302abe0e5a9225182",
         "references/quote-bundle-contract.md": "691895aab31d6198394eeabd21fb970677912471fd73557b10a7f51825b776fb",
         "scripts/offers.py": "942811083c9b0badab91ff7540cfbe8ee088f833f858cf1bbbb2703490f98d01",
@@ -3742,7 +3744,7 @@
       "files": {
         "SKILL.md": "bd6a941b37a8effb0996a6f3f0d4ef00acd8e818ec9245c66227254a1de9ef29",
         "agents/openai.yaml": "3a24e8c6e82388a4038fe13d426480be5700baa560b05e429e188a8ff5bb9842",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/paired-support.json": "a39e131a8bda538012307cb41620a0fa2f2e4346bb33125afd296dc48c794563",
         "examples/pattern.json": "b878190061138a60cec4793f3745a425bfc9fea6705f42469189dbd9cacaf019",
         "examples/shared-code.json": "08a2a5cd741a92caa8d5e4d1c367c9310fd485c804e4b3e4472652329f808c9e",
@@ -3766,7 +3768,7 @@
       "files": {
         "SKILL.md": "0bef396aeb67c76667d94cc40c5dea567c1373b3c0749948e708a3f75c8c4cc3",
         "agents/openai.yaml": "e09110da8c8f60482f6a8b30b30f3781b0c59ad1ee7edbd3f38e85531594f896",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/channel.json": "9e16883a886df75bdaa2da28c225eff478c3bb3cb7506863c51bfcd9d867cb84",
         "examples/exact-recovery.json": "78bd00046d410915c992ba2a7d59906f4bd8639a61e2be15d93782e7235cb958",
         "examples/helstrom.json": "74842b68e7a3a73ee9f321bd4a8b9ec66954aec2ea1428e9cf71da22ee358f92",
@@ -3790,7 +3792,7 @@
       "files": {
         "SKILL.md": "e3df388b61276c4f7c56f9e2b8483fade5444c0855d6553397f5dba047492b79",
         "agents/openai.yaml": "7624005eefbe77b9ba293d30591950ab75cdf827bf5a6c731b1b6db77b9c2c26",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/adoption-rework.json": "0074452e80576993b1f6914eee87db87a6adaef180e62623cb2b2d0614632eeb",
         "examples/burst.json": "0b0c18bbfde90484f756f954f02dbba016c428f5cb34534f97ffd81683c69cd3",
         "examples/capacity.json": "a57aa5146dbcc7f81aab8c3f2e97202fc22288b4ca7b04c390508b74b045cfaf",
@@ -3820,7 +3822,7 @@
       "files": {
         "SKILL.md": "f80aa4a39c0fae0d8815f50430fc0777491f0caaabdac22227aa2c51d2e3d1b9",
         "agents/openai.yaml": "7d35f696d72df6ebfc91aa9990c32be2d73bfe302881c432a664346f282f510f",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/hitting-deadline.json": "6f6f0901659f8d7c4789693394b05e298eedd517c2c828dcd9a2cc3201646452",
         "examples/inspection-crew.json": "f5863ef6c74c5a6dc183a21cdb0e9bf1b98332baf1828627dd0e33d801d3dbf2",
         "examples/markov-edge-tilt.json": "32887b737f38375424ff1b79e40aa1d67152af5687316edde7a99d4e77d4734b",
@@ -3853,7 +3855,7 @@
       "files": {
         "SKILL.md": "5730b12e46d8c4c888018673ff3e3d1f998388fe31e0b8608418134b4f958def",
         "agents/openai.yaml": "7bae559ea37cac03a302430c8eab61aba0c7f38123f8e55887a694e27362b73b",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/cycle.json": "795832a64d8b7304c4a139ed557cb41e5167c91257ac260eced35a249a6dbf3d",
         "examples/grouped-grid.json": "7589a9068d9ae745fca5964ea271dc73c61fc546ce1eecbb5742daa49cb2ae03",
         "examples/grouped-minimum.json": "a6c6551fdffc723f7a9837714d76d0559a309c472ab1e9d45deb03ec7698bf0f",
@@ -3898,7 +3900,7 @@
       "files": {
         "SKILL.md": "7acf361a3b0970d7de2cd1d8b288dc3c2fc632908ce80eea7649470a136695fb",
         "agents/openai.yaml": "e614015aee2a19a2aea4a38cccca9be6e55b89148d79d5a5471424f7613a83a6",
-        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/batch-revision.json": "1bf171d4eacc22056fa589d940bd9cfca8f6ecaad477805657277851b8391eff",
         "examples/weekly-report.json": "7b8f5ad8a0df0bcaabd6bd3f204a2863529a2b0511eb8b6f6936875ec8f47e10",
         "references/attempt-recovery-contract.md": "4bd142d5f5271abc838f33dd10011b96e3d83a1764e264f52f91d2dd5f1b4f7d",
@@ -3922,7 +3924,7 @@
       "files": {
         "SKILL.md": "cbfbfd0f88eb31c85d5cf30ac9ea271573ebb1473035089d319c8054524d3968",
         "agents/openai.yaml": "b933802e1a617c3d8eb060465e6a109a00b2b78d931b87fbffe7b2961b0de648",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/adversarial-gates.md": "2c8004f32c8c74eed636f8bc0841819763cb6e5796d39354104a063be1cacfad",
         "references/cumulative-discovery.md": "de22deaaa8f6b10ffe9e0eb2e29c79244844bccdd5373e7c7497f1bbb5e28abc",
         "references/cumulative-frontier-w4b.md": "eb196cf17436b52b330f8dbe3b146df99330713b8bdc8a0563994366545c9586",
@@ -3937,7 +3939,7 @@
       "name": "recursive-scientific-inquiry",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "bcf51cae386100df656db716588f8a016563053760c8b39d887ca54fec6931ac",
-      "source": "provenance/conversation-integrations/ACK_COGNITIVE_SKILLS_EVOLUTION_20261205.json",
+      "source": "provenance/conversation-integrations/ACK-PUBLIC-SUMMARY.md",
       "status": "ADMITTED",
       "version": "1.7-local"
     },
@@ -3945,7 +3947,7 @@
       "files": {
         "SKILL.md": "62d57b0c159400e5a114ac173388c7dc0d3815b5ef0ccf6b897167fa6793f4e7",
         "agents/openai.yaml": "e8dd537cbf1551071f6892508daf99b5834e127d8afdbf2f355d745c15d16c22",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/finite-boolean-example.md": "7732c8620f556db200adba232ad101d002ec825a4f41a119c97553b9ebb4a359",
         "references/transfer-and-evidence.md": "3110c15952262425bafae384717cc9ce46331a334c2097a57d5ba24f12219569",
         "scripts/boolean_closure.py": "b5b3e1b71bbf4538e272faaa54d7b17371dcb0818bca7ba2cd6a4f94a07a6840"
@@ -3961,7 +3963,7 @@
       "files": {
         "SKILL.md": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
         "agents/openai.yaml": "0bf4b10a1ae3b2088636a8ecf712d43dbaf71c2b74d58eeedcff31fa4d922114",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/capsule-contract.md": "b2bb587d82744c5365907475eb43322c06fbb78f76e8334e65a1d469aa8f60e2",
         "references/routing-cases.md": "9a300d06d6c46487653f3e85e3368dcaacb89f560ed2ce68a191f4737f14286c"
       },
@@ -3976,7 +3978,7 @@
       "files": {
         "SKILL.md": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
         "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/frontier-contrasts.md": "f7ae8ed079e5cf782e487e066a760b0f1355047f9139d587f29f1ce2879bc196"
       },
       "last_change_note": "Exact mount/backup/cumulative match. Retain answer-conditioned downstream consequence comparison, complementary branches and distinction between validity, novelty, scientific and practical value.",
@@ -3990,7 +3992,7 @@
       "files": {
         "SKILL.md": "73ea432824eba3b6c618de84042a34bc530bf7d21cd1f6a1b198a610b926c7dc",
         "agents/openai.yaml": "fa1a5805ec6b8b1e3c9cb3e692d43b594d33077cf9c24126f725ef0b9e0ca97a",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/fiducial-narrow-band.json": "0435d8cc3404cc90502296589c5c44f645f50617ad5773786861763852b64ae4",
         "examples/fiducial-stale-reference.json": "c37fe9a5bd52bfe41263c2b3af36b99ef58f4907bcb419ea3f71e9254692778a",
         "examples/fiducial-wide-band.json": "090e55ac1799266dcb89dfd4e421757e5696a18e7970d60a9a7d546766942964",
@@ -4026,7 +4028,7 @@
       "files": {
         "SKILL.md": "d84ab9c3ec514de2ee30a4c2024ae011b622729d2886240417c0bcf44165062f",
         "agents/openai.yaml": "6000df89a5ff2badec16ce83ab4ab354b03bc2b150724c29a3165ee398b6a74e",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/late-separation.json": "3fd125929d886a70a1a7ad2931bb4a6a7a1b073af0077019f7af1675f6b77ea8",
         "references/backward-construction.md": "817298a00fab9ea4785e6945052e6be6c10e44550e535f46fa3ac67716915f61",
         "references/precursor-frontier.md": "36e96d1f22026822711b084a703ba9a7d205b0994b0e58b55183aff8139502d2",
@@ -4046,7 +4048,7 @@
       "files": {
         "SKILL.md": "ad3d146086cf0d84630d2074b9f351a9b662cb3376123698c59d218b992ed2bf",
         "agents/openai.yaml": "4fdcbed4a65c3130ff9db98bc73d1fb2f6663e897cc608266594858ec687f389",
-        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/checkpoint-capsule.md": "e5ba54f1c2beec97a39922a1398833a6b41653b180673cb3d31b80ebf20caa57"
       },
       "last_change_note": "Exact backup, mount and cumulative package match. Retain baseline identities, actual revision and rollback limits, protected exclusions, independent checkpoints and observed post-state distinction. No transaction or authority claim.",
@@ -4060,7 +4062,7 @@
       "files": {
         "SKILL.md": "e50a06b7cce3a96f96032a6a92a729e3aacc838d4a70b1e980b28a3b5e8cc086",
         "agents/openai.yaml": "f2e3744d0fe341b6b25532c48ead045f2d8c41ea2c9c08e7be6da6229a119902",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/accrued-offsets.json": "c361ff46e46b10dc96e187cb0afe6c78342e42e3f35ee63cd715a6660d766a74",
         "examples/catalytic_allocation.json": "9b8cb11d153d723749f3a7bdab50111abf979d8588442f981c0d1281b47be86a",
         "examples/recourse-infeasible.json": "945a3d34aa77dd2d03605cbe1f680081609dd27ed9d3a9cac602946dedc9695b",
@@ -4092,7 +4094,7 @@
       "files": {
         "SKILL.md": "8e0ee905843d86d028507eb847710334ae4067e584755e5fbbc6f9da6af9a4bf",
         "agents/openai.yaml": "0e3b3e93f1eb0f40e29a8050c52c97b2dee054acc5b819e79d7f8895866636c7",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/canceling-corrections.json": "e4a4ba69027f96b8493f508bc59b3dcb3824da25a27b12b5a4a0aa9e114eca13",
         "examples/constrained-interactions.json": "ad528b3cb16823a1332c13750411eb0b9aa613c11f441713404a5382542bc136",
         "examples/fault-diagnosis.json": "42744a88e46deb819b82b4dc1656fe1d58f1d04b6ea9825b45984c48751ab8d9",
@@ -4127,7 +4129,7 @@
       "files": {
         "SKILL.md": "e04b8fff51170c26035943275e509a4811b6e44f69842e233ec1948ccccb3fec",
         "agents/openai.yaml": "8559ac9fce73e4de350b6eef1b87e1da52b61d44ae6c7fbe852dccbc79f4fb4a",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/rain-gauge-catalog.json": "6f990dd20a4dbbda2feebe8c25d445c5af415aafeec99fd4ed7f575e01ffea16",
         "references/collection-contract.md": "45f5ded7ee3ef8bf1d6a957327a2c65daf4f6aee83c8bbb96d27e40d5d062b3a",
         "references/display-handoff.md": "8a3c069859de30a6618ddf57ee36cb8085c2c73c2f86bac7540884b05d25960b",
@@ -4148,7 +4150,7 @@
       "files": {
         "SKILL.md": "89f790a40e98a35a4863794d4454b96e2976f31b880b6128eea020b5fc29bf1c",
         "agents/openai.yaml": "6aadd61a548a0ddd60e46f370394ddb6c4f44dd239c4e25c1d21c04a897115dd",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/anchored-quarantine.json": "26a5258aca1407d24c24ee781c21335dc1052f78bcc95c11ba866ce85f1153f8",
         "examples/coverage-triangle.json": "d33fbe9649eab23167e8ab12b66784c92b97cb509042348ef23d2566f9319606",
         "examples/independent-contrasts.json": "0b7ef3db71897549a6989bf49bdb075e59a7699f939603a855a56eeb167990e0",
@@ -4181,7 +4183,7 @@
       "files": {
         "SKILL.md": "fa0f4582e0917d063a10852fac45bee15875e7f12173ceecf0b965d0a80b49ca",
         "agents/openai.yaml": "395eaea155127065d207bedcffd56b60b620edb5bdd3192d88e532c7b2143e97",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/constructive-synthesis.md": "664eff6a677db138cbbe28bdc813af2b069ece7bcce9821cfe83a28d83b45e4c",
         "references/examples/finite_joint_region.json": "84469e3699b77662d9e1844c7cdae77418be866a0ca434e3c392034367f32cc1",
         "references/examples/indirect_conflict.json": "b6b5ae6525b2af3caee2cdd3d99437eb2f5260683a6538db545a7f1826be1cd2",
@@ -4216,7 +4218,7 @@
       "files": {
         "SKILL.md": "e95915014552fbeea30fc395b04607e0b3fe8b18f6a1a5f0ab2703c92471e6dc",
         "agents/openai.yaml": "3e9964f8ca85f3014cc3038e305f764ef24f319541819602de947a06914a08af",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/adaptive-routing.json": "f49bc2cd01877ffa1cc5e7cce9b0eeeb5c16bb27962166a313ca436c499e3bd4",
         "examples/curtail-majority.json": "139baeaeaa679f6851519a010243fcc173090c7db9588b5abf40c8f45d96e2ca",
         "examples/decision-noisy-routing.json": "457c31273e67a620c80951439c328d6774c681c27dfe0743a8a188268e12ed70",
@@ -4269,7 +4271,7 @@
       "files": {
         "SKILL.md": "5dc9e749510a87de9b08bf777da5c856346a2f879b171c3f22fc294ea33810ff",
         "agents/openai.yaml": "fdc91b5be5ba6cf6887a03cbce7ad327460497eedc90087f6b03a1e31c199ec8",
-        "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "scripts/linkage_guard.py": "29a43bbe2e3cdbf151425969983ec529ea0280333acf724cbbb59d292219e327",
         "tests/test_linkage_guard.py": "cd9fdb819b6e56e8fde270542c332486c5560046bdf7cb7fb78e5c258d445a1c",
         "tests/test_revision_binding.py": "f72e2b61c68db37efe3763fcd7bdedc0855afa09e50eb728e7ac7fd27b73311a"
@@ -4288,7 +4290,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "9c4774053fce91b99a9d48480551807b40d29a109fa53f413e0266a131627988",
         "agents/openai.yaml": "0a0918e890d63cb11bcb80c309701e585c3544a2cb16c1c34ccc880f5309d1df",
-        "assets/icon.svg": "7fbf187a9d38a8a699f93d3f220438d8097ef6000994e414444636828b0880a0",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/authority-action-enforcement-w4g.md": "66ed934c12c02adf3db719fa11673aa6e59ba2491b55f1e72dbd32fe76ee8ff7",
         "references/security-checklist.md": "245d90c26eabc65d4a6858a20085f152954e45f9742904193ef849b745a42757"
       },
@@ -4303,7 +4305,7 @@
       "files": {
         "SKILL.md": "58a1b8ce41c259f08800a90220b8e3796239ca4b7a2388e35628136ceb021815",
         "agents/openai.yaml": "ab56ec37872f4c2a0046b55ae22d37cfdffc5acbde2effe21bde99269a891e1d",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/gdpr_scoped_lossy.json": "41fc2dceace677a4485114caa394e46b35fca88a2980fe15cc9ef9b62f6de0ab",
         "examples/gdpr_scoped_preserved.json": "12fc494f4cc870b5f9ff4c31dc042a96f56a295c8099224719fc7a2990532a3c",
         "examples/interpretation_collision.json": "a11c5fd867fe725a1807fc40d3e2ef65723b920e79aaad04fa16fdaee41a1089",
@@ -4330,7 +4332,7 @@
       "files": {
         "SKILL.md": "a2fc03cd39c46eab5cec21e832f244a724b361a4fc96f239d70c310353f35c05",
         "agents/openai.yaml": "64d83b5650e1a4dd9d4a655f5653efaad2fbd4a1f5c723028a1d7f5bc2ec8ae9",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/calibration-worlds.json": "794e71b7664e114f3ed5587f0d0090f06011ffd6e3468f2d7fdd8e98b6564a60",
         "references/finite-challenger.md": "e2ccc53ceba00e1072c9d51545c0e39d71cdc55fbe6caf91455e41bd4508e246",
         "references/premise-map.md": "a7c94bdb379f0163cc52b0a4f5c6fbe1edfac932679cc104cd9a680ef8796084",
@@ -4350,7 +4352,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "7bdc21c1d28d7222215fbef07228e1038c3fdffbb7e4a8429ff56d9afb45b67c",
         "agents/openai.yaml": "4891b7d61f3c10ee977b8ac95ddc8774b0ad25d6cfb794645ef0a1b5385454c3",
-        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/accessibility-checklist.md": "61c759d94d52296231f5f310b92b401f56c44e4430dc3cc95ebac5d7b1d5ffac",
         "references/definition-of-done.md": "58b645e9c4f47b4b6d52aac99c596df78162accfe0b8d4d065a4fddc85852be9",
         "references/performance-checklist.md": "628539583b7f515f84d0b8e4f4210ccdc0449afd31901149a078209f0769e654",
@@ -4367,7 +4369,7 @@
       "files": {
         "SKILL.md": "f8cb31f9d190dc22c8ab6a89c09fe7cf717cb3f8297938e651831603694900c3",
         "agents/openai.yaml": "6f965304cb5cce9b52d0eeb041fe377ea9c37e0542e6964e010805f0c48597eb",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/aliased.json": "fcadd745e287b6307985b50f908f4d1bb2cfdab630bd9c2ae9c23ca155c605d3",
         "examples/deconvolution.json": "2d1f2949d80e586ee56894e96d55dcfe09adad50d215de0178ccf4c52fbaa62e",
         "examples/fir.json": "a048e476417832a279a27440b2a9da3a0f59a454f7988763312c101a3ef1d627",
@@ -4391,7 +4393,7 @@
       "files": {
         "SKILL.md": "f51de26e6cad9fe606a7bbc2d7e51df795d3ff74e5101a4b4254ae475cae8724",
         "agents/openai.yaml": "edc1c5da8af58c01e5a8aca0a06a894ea8abfc0d68bc0d24c2417c41339d7e96",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/bound-result-claim.json": "965d733c4b0387eabc6cdc950f46ef1e0bb877c49246d43ba2b4a01f55d79854",
         "references/bound-result-claim.md": "db4233c2243f3fe6bbbc59c9ba77424543661fd79e8e84711da0e0707733171c",
         "references/contrast-cases.md": "8b4e64abdfce7fcaee2014c1c59c96ec014e3052f4cc98d306ebcd870f93eb8c",
@@ -4414,7 +4416,7 @@
         "assets/example_capabilities.json": "ce78671316d6517d860649ce5d5f91f983a3104405b48652550e8fce22478e2b",
         "assets/example_event.json": "f40e6af071e43641d5e4bd878f6f1add3d34ba966a1fbbb32825aee7282ada65",
         "assets/example_snapshot.json": "3e3fbc73f901d2dff3a3fc1809ac1fe9a32a465d0820866080c8be10587c5825",
-        "assets/icon.svg": "51a6923974188748638a424aa59b42b6afad2d910f910a1d43bb13ee10f3ce26",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/convergence.json": "e65a48b34ad512371fbda1f53db37466ba6f9271baecb4f53553ba2a3fdc0393",
         "references/convergence-review.md": "867cbf9d91770aaccee6acb4d2cbc7c3e8fc6f14b8120624b9b08d46e1934f54",
         "references/cross-surface-functional-convergence.md": "e77e7e26e2ab6594060e790802c04fefa075ad6b32ebd3cc6736bf0d650d7a72",
@@ -4442,7 +4444,7 @@
         "LICENSE": "293158ad6d8a2b3fefd8483d3b5ec7229529971638c7082a70232aedaf6c7f5f",
         "SKILL.md": "3ec851690c8757f4284910611da2973761e62c98cd31a597808d51d1ffc8fa60",
         "agents/openai.yaml": "4d21993d3035b819bd8f38c4cec88ede05cfcd5ed7dc20638baa8eff4a55eee9",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/diagnostic-evidence-w4f.md": "cfdd3e774ae016577a5aad826b3dc77a1c295d371c602c480eee6f0bf6e2ed28",
         "references/diagnostic-methods.md": "2188d3a64e5bd206c152c8dbe2ea8871ee895ebf0c66f3410bf96082f7fb7581"
       },
@@ -4457,7 +4459,7 @@
       "files": {
         "SKILL.md": "3a5b005d5706710c4b94436242d3afd48c1d45cff02d1b4105c3bbb19da7cb5c",
         "agents/openai.yaml": "9e1018563e8577e5b2cc8d675ba2345bb6a6600d18289cda7672939acadc78d2",
-        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/changed-dependency.json": "78b99b8fc28a5eec365dc27c3ea3075e87c1cb147e6098f951db323c58efea04",
         "references/intake-matrix.md": "087817658e979ca73773ad0f9a57a85aea207d98a9a7496fe79da8f75db6dc48",
         "references/revision-review-closure.md": "c98381d0c84bc3c020036e979868779af62c94119c8122bb46f3253597e4d4da",
@@ -4483,7 +4485,7 @@
         "assets/demo_trace.json": "65b199387755d938221b482227a597c57d49e600f34b69db5e4f4146539553a3",
         "assets/demo_validation.json": "ca8b287bfda05848170e26d490ca41a4c9bd23c023f35bbd9de09cbabd009942",
         "assets/demo_verifier.json": "a1bc26ff11e0701c44696dfe0947d11506c66c7518f16249e903689646a9fa6d",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "assets/source_versions.json": "ccdf56c83366bf6c27290481ebe38bd7002dd0bcec8c41fe299d805b4449f8a1",
         "references/data-contract.md": "57fdc053b264c4b605001b796e445aee689954f8e5be1012a5367401885ac690",
         "references/research-and-protocol.md": "4c2013ceec503c26f8a7c0d7958ba316b7a50a8991415b95a67c6392d1911e4f",
@@ -4503,7 +4505,7 @@
       "files": {
         "SKILL.md": "ac5b4436db47f62927b8b406e1d843f4e68598ccc0741d54beff86a369edc228",
         "agents/openai.yaml": "e9630b73b811d28035a47619ac4d0b9b284e412b16109aeb4c611c8273c12137",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/panning-alone.json": "0a398acff43f6511ae68e359269a550f7f03dd59bafeb2a9256759005a7eebfd",
         "examples/ribbon-listening.json": "dd5175c7a4f3960ef64b63fa18329b727387a9a0f2f9954268851cd2f16d9014",
         "references/interactive-cue-continuity.md": "95fd9e584e804e1975e0819b48be97948200710eff22ea70a13eff1c8bec7342",
@@ -4526,7 +4528,7 @@
       "files": {
         "SKILL.md": "1e8cbbcfa2aa26e33c38fe829f382db2eb1bcd4118b4ec599682cda31e2fecfa",
         "agents/openai.yaml": "c7c85ec0f9bced3d0f421baab3244a0964b91db516fa5eb4fa3d9061a8bf7a1a",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/coverage-snapshot.json": "e9044c29e3f950b66b8cfd4651b98a639ba9802d1e1bc4953bb99ff38f40d42a",
         "references/revision-bound-coverage.md": "7068ddac34c652edca5ee090ba7ada1ebba3d4007c9504d351fc637c9f967f41",
         "references/trigger-cases.md": "02bad00e3d0dc37fd6b108daaa7da8e96e3161c8fe4d260a9e8c977081ae3e1f",
@@ -4546,7 +4548,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "86d9ea550b8bd310e6db8dede2255928db0c6519c1e466200aa57d996ca1d0ae",
         "agents/openai.yaml": "b1527e456cd24b76f9c9508bbcc7e85d18acfa4d816cab02245e5535a9991b68",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/coupled-team-swap.json": "f1252797eb7ed71e7c9549a616dee9277806c077ce6d219f813ba39f54b52090",
         "examples/mixed-version-record.json": "9b529795c148421a73cc27db25a5acfe7aaad0596f08ef50f8beb630de0a1bda",
         "examples/stock-path-contract.json": "43267ba6eeb828a56132db213f7482d43302b1d371cc95ed0ae263999e7f0f7d",
@@ -4577,7 +4579,7 @@
       "files": {
         "SKILL.md": "b68f542ccdf259123cfdad295405e57254b783dbb9e6fa3f88bab0cea504437d",
         "agents/openai.yaml": "d5d6c3881f0e93877e6d736b190308a2b7eaea18c122d9ba20a168bea7dcf842",
-        "assets/icon.svg": "0cdb7990dea3ad89ead04743eeac2dc58c119fb0b8b4a01499a21237f155bc1a",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/aggregate-compatibility.json": "8c7fc88d211fa9759558bafe846516141e38c58e943eba3ff07bf4dcb42659eb",
         "examples/bound-comparison.json": "83119555bdf5c81c91a3879e7639dbc174c62612fdbd1b3f07e8f189f21f3554",
         "examples/dispatch-route.json": "60989032f8e3170e9a78220650bbd233f131dfcb48ab558aab69a3bce34ba9b9",
@@ -4624,7 +4626,7 @@
       "name": "source-mining-and-transfer",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "87bc5078f88da1684e0d4abc0bef95aad46e647cfdf790fdd4fbc4646e0be2eb",
-      "source": "provenance/conversation-integrations/ACK_COGNITIVE_SKILLS_EVOLUTION_20261205.json",
+      "source": "provenance/conversation-integrations/ACK-PUBLIC-SUMMARY.md",
       "status": "ADMITTED",
       "version": "3.16-local"
     },
@@ -4633,7 +4635,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "a3c961b92a20976d0c6af4d4c5c59dcb24fa95d97ad6607d2547e5aec11f3dae",
         "agents/openai.yaml": "202707e9189bb7542771b352946d262c5b0bf4a3a7d1682a6f8c877a2ce0da45",
-        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/aggregate-response.json": "1367de765b13f302453e15267573dfae3b1856ae7157f1e308b3ee9b5a9a495c",
         "examples/bounded-progress.json": "5f363e939f9d125fca25184e6687a2bc924db941e7ba4502f3c23650c90977bf",
         "examples/hidden-stutter.json": "321529629c67443b45c54ed79f33a338071ef94149a2a5a69d0264f11c5af4f3",
@@ -4659,7 +4661,7 @@
       "files": {
         "SKILL.md": "1b059248a747c672670278a25809de0447f7165de9973f76c22244c329be4050",
         "agents/openai.yaml": "fcfc162e75fb8240ec22b115994e3b109a9083a981f826e1a985eed2ef8e896c",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/cycle-augmentation.json": "a6f2adfba98b4f3ef9b8b3f7f75289acde426f5fe69e5e2419831dc40a03ed22",
         "examples/disconnected.json": "441641c980a4e0471c1069661b17871e74daf95a5d91524cc4d145994afde371",
         "examples/mass-robust.json": "5dc624b40080f0a5ae9e009fea1e72b184326202c8f354dd91fe4084975c6a81",
@@ -4683,7 +4685,7 @@
       "files": {
         "SKILL.md": "7e3bb9ae322c0a2c8dddd5c99ee5ddc9aebe6da930a46ea09314d31a3385be2f",
         "agents/openai.yaml": "158959a6a7c7cbc5a6e62d06d0aac1770bf41f9232a15539b91f1889ebeacc9b",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/binary-schedules.json": "242e187944dffc17b46caf4fee00a4edf5bc267151d2ec2fb6647c998fef89f0",
         "examples/blocked.json": "af73e3496dd8070c5f6615b589493c572f353e671a38627f24a43020d0c2e8bc",
         "examples/invert.json": "fa34ed8fc7b9414a8a086855f420975cb04174e904eb2a7edf1934d74f41601b",
@@ -4706,7 +4708,7 @@
       "files": {
         "SKILL.md": "94bbb82b3cdd1c9ab0880f412b9810e62e70d61eb15429517efee90cbe7975f0",
         "agents/openai.yaml": "ee20b67fb9bfc6b6333c20b89128b74116d978f6dfed41d42936553558780153",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/belief-noisy-probe.json": "56d00aa2e39ed64baa3ddb43fda731a15bd43024426347fd71e08f4b97e55eb5",
         "examples/belief-perfect-probe.json": "a4b328ac841526c388721a3a6bf466f57aaa00cdf8efc0de34295a5b6762b334",
         "examples/belief-uninformative-probe.json": "763681aba477c585e34938589d53b8cc51bffd119d44c412036dba917583bb10",
@@ -4736,7 +4738,7 @@
       "files": {
         "SKILL.md": "34393754797b256c1ec856a44d488d660e3401cd31d98a7c6576d6cfc9c1d0bb",
         "agents/openai.yaml": "465abd80283015bc45ac881c9fc00e64d6847f0d785355a51a6cdc75d7835330",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/continuous.json": "ab44b6f10b56c59b2cb3823aac05933303a9c54e81df78d7522b782074df8cbc",
         "examples/hidden-cycle-word.json": "4c789c450e28e97fe330ecb944af36c0f309df0be0221afd8f0238090a107e83",
         "examples/reversed-protocol.json": "0ecd6ae771b39ceb412f93c841a5950d09ed4feede176aa587347ebc9385e256",
@@ -4760,7 +4762,7 @@
       "files": {
         "SKILL.md": "52760c9b2081693a484688410e185fe8b7ba04a3ab7db7aeb8a1c741b51dc419",
         "agents/openai.yaml": "6fe53111b687ebc0e8b1e9173e0c592df4d5ea0df304b292096ac86acac8c744",
-        "assets/icon.svg": "d80a4c3e0fd2efa7af88433a53b25a92c78a644175c6669dd78fee50fb53acf6",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/channel-and-disclosure.md": "3e30206d1688a03b528c7f2e6888ec0927bac4d95170870bd46cc3381404e28f",
         "references/pragmatic-operations.md": "641995cc746a8f7d49dc15f558010a9b251b4f3f9760401d0a460b818fcc4e86"
       },
@@ -4775,7 +4777,7 @@
       "files": {
         "SKILL.md": "da07d13f2dbe884eb56bd753312c8f4daae1891f867c4be16538608a64c3d7cf",
         "agents/openai.yaml": "b933fe35dc68b19caac318ce33f5d886ef24c40dae60ed333ccf07f27d5a6a5d",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/chicken-correlated.json": "3210417a6f509aecb437cbb416dfff4c0be8971751fc973f2ada9dbb62fa1d4e",
         "examples/chicken-nash.json": "5b71b1bb6f6e4d3e7b3f1e574917c30eddf55e1646db7cb9a4ef081ad5718149",
         "examples/common-recommendation.json": "84b31b365318210429ef5d64883df98d6bbec5cb7e00ee37c04e6f0f1046a60e",
@@ -4799,7 +4801,7 @@
       "files": {
         "SKILL.md": "7b6badef53cb5111621beeb459705323218c1cbc3223e21022c12b42977ae1b3",
         "agents/openai.yaml": "0c5bac2f41b311e5a7acd12d1dae0b1894ef473dbf6cd2a5c0558cf25af58df8",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/noisy-fit.json": "7f0b302830ac0d34acc6f2b96aff96f99053b1c288c1d1d153172be6fb687da3",
         "examples/rank-deficient.json": "861219320dabb2238ad8a057eef365a63257e817e882ade223307fc38878e746",
         "examples/rollout.json": "253c0b0f6dbfc5e1acf080733c42abca4b9ed9f36391e4bdbaf2bdaabf1358d5",
@@ -4822,7 +4824,7 @@
       "files": {
         "SKILL.md": "bdf3855fd96806e03313b10330f66f5676ca848ae5b614e12cd4bcb4682bf2bd",
         "agents/openai.yaml": "7a15d6dffb73fdba7df6a38caf274cd6bbe398723d79fca89a2b1c53e7cb37da",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/aggregate-target.json": "b435a7c0cfedb58a3e910b33bc0496b4d58b662bc7c9e4b95b3a30a831f08297",
         "references/affine-contract.md": "544949d10ec7f98ee74a6bff28595979635c0b95e375d93aacc5966707365568",
         "references/aggregate-target-certificates.md": "2c5ae5ad361843946fac21a4b009774c2f0ad017753578545e1e2023b8ebfb70",
@@ -4859,7 +4861,7 @@
       "files": {
         "SKILL.md": "13b34808e2080f5ec7290470e7d7208fda84fde0467008fc2202f64cc3fa3972",
         "agents/openai.yaml": "7bbd1b9b3491ef980d96e4ed7f6d1f8ab27a00dfcc832c8199810aa4667132b1",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/temporal-case.json": "fd377dda7eb637665669ad3ef48cc2383c87a4496ecf633b90a1f80057f0c203",
         "references/attribution-timeline.md": "99514861674bb37fff7bdbdd0796d4f7da1ea1a2bf6c043eb1cd4016dc4bac50",
         "references/joint-temporal-feasibility.md": "10befee9590981ffdff1bc720ce90b2f7174f79083b38b7eedc03a39a6bb0a84",
@@ -4879,7 +4881,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "86ac53f88cf60ae704feebf7149efd2b94cdf0889e07d283bd83766c85dbb347",
         "agents/openai.yaml": "c3c151a879158c39e1248a964090610e2932bf2914cafb7785cb95ad6ff03d06",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/stateful-regression-witness.md": "1f2be978b0d4ad20b6badab9be1c01b80840ac7ab020174a563e70a7552002df",
         "references/testing-patterns.md": "2502c02eee60a9e97f4256b318cdf2f1e22b045b78c6d9713fcb926b9dfc025e"
       },
@@ -4894,7 +4896,7 @@
       "files": {
         "SKILL.md": "135aadfb8e85c7c4bcfa4a1ff7edad449b15d1198c6fc8737d64397430ffd3cb",
         "agents/openai.yaml": "dcf29b91a797b0accec49a5d7a47aa9fab57c22b87c08887b269b123e6aa07e7",
-        "assets/icon.svg": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/pending-action.json": "225bed475cd6662b0148b361250b5810eb40a8e56fbc02547b07d28723a1e768",
         "references/action-feasibility-cases.md": "b165897efb7c3a28fa92c537e48c1926bd362c4a271455b9cbe43ac803471023",
         "references/revision-bound-action.md": "6c0b0429d6e5deac214ca5c81c0f0e6d098c7071863abac8290604b7eb16ef8e",
@@ -4913,7 +4915,7 @@
       "files": {
         "SKILL.md": "b2de883ee87408db75386a3c9f4938c517067ab10de5944925ebc5ea837e4fe0",
         "agents/openai.yaml": "c7f31586a8714c214ad292e23650dcb164d32cddcbca52890f203f145deaa408",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/discovery-binding.json": "01564783050cdfbe019a06b1cfc831d2ed71788098e3a39493111bf18df42343",
         "examples/stock-request.json": "f34a1a2d9a442c8ddd65543a36f5cf89388b0b5b6a1bcb405e46e42d47bc3cb6",
         "examples/stock-response.json": "283af8fb577adcf384575977dbb06eb06a1fda772a635b147320e710a5b14bf6",
@@ -4938,7 +4940,7 @@
       "files": {
         "SKILL.md": "67d00eab311deff8f740435431941f8ab3f42a36f44da8e33d052f044f13fb6c",
         "agents/openai.yaml": "44caf61ee7ae2dce3f4878d28f6622d450e17e0cf75341c6956f3dac3711ae7e",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/sequential_confidence.json": "1d2244a5668cc5f7ea3d001943fbedd3efbe195a1a42f7a8952595f4637bc8f9",
         "examples/sequential_test.json": "cc0a10c4d1e2b0dfa20ec8f6311bce45d27bed3d9e4d3f211be2fb071001fcd3",
         "references/calibration-contract.md": "fd1e620e510bd1601634670641ce935d5ce98b577f914a15f0b50c83cfdde505",
@@ -4962,7 +4964,7 @@
       "files": {
         "SKILL.md": "9b1094c9e3fb21d5f2df587231c7ad57bef1adb9ee14062c05feeb1fd9e12c55",
         "agents/openai.yaml": "e5d4fc5bc9a0c58b0d7e02e3744915aada0d0fab53696d4be7b757822c584b30",
-        "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/mixed-source.json": "0748fa6f539e108f9f81b9984d020616d3264d5b2c4f07b98a2c67f7bfa82044",
         "references/routing-cases.md": "995ef9350c8554783a5789a4f08c58c24b64b25cb56c62e004c2adf47ebb99fc",
         "references/source-boundary-example.md": "4c02cfda095dc61a461da5747a1952d129fd1be65aaf0407d015ded85f20da7d",
@@ -4982,7 +4984,7 @@
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "SKILL.md": "4bf6db7008887c6e097cbcedc7907e334ae48a52daea49fdc9770637fe014c02",
         "agents/openai.yaml": "4d0dab97649ab3c13a085d1e0d9644674468e3ff35015ff6940dd3761f920f41",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/composition-expected.json": "ffcf339a2816c7c327b3b70cdaadfc09c6b5d805ded67e9e2aae926826dd0269",
         "examples/composition-observations.json": "a4f2079e83fe3fa084911e7a4c6d711d088d88c11aa89595475e6519abc45fb7",
         "examples/composition-pin.txt": "69c7fc9f169e22693d946eff0bef6fe3d44cd5592cf34c4d7a5cc0c4ae38add1",
@@ -5009,7 +5011,7 @@
       "files": {
         "SKILL.md": "b83721a8817f696afde33134657e4b1c2ed1838d88c8cef12700e67c2df45542",
         "agents/openai.yaml": "431adebf38fe5aff75da5541defba285124fa9c233852abc9d9ca03e607263fc",
-        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/counts.json": "88a5af4a9c15300400533bae7abd8ca70b558fe89ecfbf843813a2cf649f817a",
         "references/paired-count-case.md": "ed2e0b90470d6aa8d34afa14ee5ba27b808a3fe78a6100287cf7e3c4d6683fcb",
         "references/portable-visual.md": "f0bc43c2a1b55f9e341a3e8fa5c4a297fc07aa6900af516cd9bd68f9c8cfca61",

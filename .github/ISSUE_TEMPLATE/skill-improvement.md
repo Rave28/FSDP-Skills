@@ -1,14 +1,14 @@
 ---
-name: Skill improvement
-about: Recover or develop a useful cognitive operation
+name: Skill or scientific method proposal
+about: Propose a capability, method, worked example or evaluation
 ---
 
-**Target function and current problem**
+**Target Skill and task**
 
-**Existing owner and source revision**
+**What should the method produce, and when should it be used?**
 
-**Historical evidence, useful result or hypothesis**
+**Worked example, assumptions and an adverse case**
 
-**Proposed operation and nontrigger/failure boundary**
+**Evidence and reproducibility**
 
-**Meaningful validation and preservation checks**
+Link a public source or synthetic fixture. Distinguish proof, executable demonstration, experiment and hypothesis. For a claimed improvement, describe the comparator and evidence.
