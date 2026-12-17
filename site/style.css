@@ -67,3 +67,6 @@ pre {white-space:pre-wrap;overflow-wrap:anywhere}
   .search span {display:none}
   .cards {grid-template-columns:1fr}
 }
+@media(forced-colors:active){
+  button[aria-pressed=true] {border:3px double ButtonText;text-decoration:underline}
+}

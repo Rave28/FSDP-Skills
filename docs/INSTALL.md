@@ -111,7 +111,7 @@ Open [http://127.0.0.1:3000](http://127.0.0.1:3000) on the same machine. Stop th
 
 ### Try one complete task
 
-1. Choose **Decide with incomplete data**. Compare the two suggestions. If the existing evidence might settle your decision, open **Target-First Inference**. If you can collect new evidence, try **FSDP Observability Design**.
+1. Choose **Decide with incomplete data**. Compare the two suggestions. If the existing evidence might settle your decision, open **Target First Inference**. If you can collect new evidence, try **FSDP Observability Design**.
 2. Read the activation guidance. Copy the starter prompt, replace the brackets with your own inputs and review the assumptions. A copied prompt does not activate a Skill.
 3. Choose **Add to selection**, close the dialog, then open **Selection**. Check the names and remove anything you do not need. Filtering preserves your selection. Reloading clears it.
 4. Choose **Codex** or **Claude Code** for copy commands to run in your receiving project. Choose **ChatGPT / Claude upload ZIP** for packaging commands to run in the library checkout. Review the paths before running commands. Nothing runs automatically.

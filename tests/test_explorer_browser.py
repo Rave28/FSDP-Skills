@@ -11,18 +11,27 @@ import unittest
 CHROME = shutil.which("google-chrome") or shutil.which("chromium")
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 HARNESS = """<!doctype html><meta charset="utf-8"><output>WAIT</output>
-<iframe src="index.html" height="820"></iframe>
+<div id="frames"></div>
 <script>
-const frame = document.querySelector("iframe");
+function loadFrame(width) {
+  return new Promise(resolve => {
+    const frame = document.createElement("iframe");
+    frame.width = width;
+    frame.height = 820;
+    frame.onload = () => resolve(frame.contentDocument);
+    frame.src = "index.html";
+    document.querySelector("#frames").append(frame);
+  });
+}
 function check(ok, label) { if (!ok) throw Error(label); }
-frame.onload = async () => {
-  const doc = frame.contentDocument;
+(async () => {
+  let doc;
   const el = selector => doc.querySelector(selector);
   const output = document.querySelector("output");
   try {
     for (const width of [320,375,768,1280]) {
-      frame.width = width;
-      await new Promise(resolve => setTimeout(resolve, 150));
+      doc = await loadFrame(width);
+      check(doc.defaultView.innerWidth === width, "viewport " + width);
       check(el("#results h3 a"), "catalog");
       check(doc.documentElement.scrollWidth <= width, "overflow at " + width);
       check(el("#filters").open === (width > 760), "filters at " + width);
@@ -43,7 +52,7 @@ frame.onload = async () => {
     search("target-first-inference");
     check(doc.activeElement === el("#results h3 a"), "focus first result");
     doc.activeElement.click();
-    check(el("#detail").open && el("#detail-title").textContent === "Target-First Inference", "detail");
+    check(el("#detail").open && el("#detail-title").textContent === "Target First Inference", "detail");
     el("#detail").close();
     await new Promise(resolve => setTimeout(resolve, 50));
     el("[data-skill-selection]").click();
@@ -57,7 +66,7 @@ frame.onload = async () => {
     check(el("#copy-commands").disabled && !el("#commands").textContent, "remove");
     output.textContent = "PASS";
   } catch (error) { output.textContent = String(error); }
-};
+})();
 </script>"""
 
 
