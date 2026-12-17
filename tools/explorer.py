@@ -83,15 +83,17 @@ def directory(entries):
              " · ".join(f"[{group}](#{anchor(group)})" for group in groups)]
     for group in groups:
         members = [entry for entry in entries if entry["category"] == group]
-        lines += ["", f"### {group}", "", f"{len(members)} Skills", "",
-                  "| Skill | Capability and activation guidance | Evidence status |", "| --- | --- | --- |"]
+        label = "Skill" if len(members) == 1 else "Skills"
+        lines += ["", f"### {group}", "", "<details>", f"<summary>Browse {len(members)} {label}</summary>", ""]
         for entry in members:
             name = entry["name"]
             status = "Reconciled source" if entry["reconciliation"] else "Admitted source"
             if entry["adoption"] != "Selective install":
-                status += " · " + entry["adoption"]
-            desc = entry["description"].replace("|", r"\|")
-            lines.append(f"| [{entry['title']}](skills/{name}/README.md) · [SKILL.md](skills/{name}/SKILL.md) | {desc} | {status} |")
+                status += " · **" + entry["adoption"] + "**"
+            desc = re.split(r"(?<=[.!?]) (?=[A-Z])", entry["description"], maxsplit=1)[0]
+            lines.append(f"- **[{entry['title']}](skills/{name}/README.md)** — {desc} "
+                         f"[SKILL.md](skills/{name}/SKILL.md) · {status}")
+        lines += ["", "</details>", "", "[Back to categories](#all-skills)"]
     return "\n".join(lines)
 
 

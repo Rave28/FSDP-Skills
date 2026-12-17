@@ -17,25 +17,27 @@
   <button id="theme" class="control" type="button" hidden aria-label="Toggle light or dark theme">Theme</button>
 </div></header>
 <main id="main">
-  <section class="hero"><div class="frame hero-grid">
-    <div>
-      <div class="kicker"><span></span> FSDP / Agent Skills library</div>
-      <h1>Find a method<br>for the problem.</h1>
-      <p>Reusable Agent Skills for scientific discovery, mathematics, engineering and professional work.</p>
-      <div class="hero-actions"><a class="button primary" href="#explorer">Browse Skills ↓</a><a class="button ghost" href="https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md">Quick start</a></div>
-    </div>
-    <div class="figure"><img src="assets/discovery.svg" width="600" height="310" alt="A projected mathematical surface with six sampled points"><div><span>FIG. 01</span> Projected surface · sampled observations</div></div>
-  </div></section>
-  <div class="frame stats" aria-label="Catalog statistics"><div><strong id="total">—</strong><span>Admitted Skills</span></div><div><strong id="category-total">—</strong><span>Capability categories</span></div><div><strong id="reconciled-total">—</strong><span>Reconciled sources</span></div></div>
   <section id="explorer" class="frame explorer" aria-labelledby="explorer-title">
-    <div class="section-title"><div><h2 id="explorer-title">Skill Explorer</h2><p>Search by name, capability, or a few words describing your problem.</p></div><button type="button" class="control" id="open-basket" hidden>Selection <span id="basket-count">0</span></button></div>
+    <div class="section-title">
+      <div><h1 id="explorer-title">Skill Explorer</h1>
+      <p><strong id="total">…</strong> Skills in <strong id="category-total">…</strong> categories · <a href="directory.html">Text directory</a></p></div>
+      <button type="button" class="control" id="open-basket" hidden>Selection <span id="basket-count" aria-live="polite">0</span></button>
+    </div>
+    <details class="help"><summary>How to use the Explorer</summary>
+      <ol><li>Choose a task or search by keyword. Press Enter in search to reach the first match.</li>
+      <li>Open a title to check its scope and copy a starter prompt. Press Esc to return.</li>
+      <li>Select the Skills you need. Open Selection to review commands for your platform. Reloading clears your selection.</li></ol>
+      <a href="https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md#skill-explorer">Read the walkthrough</a>
+    </details>
     <noscript><style>#load{display:none}</style><p>The <a href="directory.html">static directory</a> includes every Skill and its activation guidance.</p></noscript>
     <p id="load" role="status">Loading Skill catalog…</p>
     <div id="workspace" hidden>
-      <form id="filter-form" role="search"><label for="query">Search Skills</label><div class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="e.g. uncertainty, causal inference, validation" autocomplete="off"></div></form>
+      <form id="filter-form" role="search"><label for="query">Search Skills</label><div class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="Try heat recovery or inference" enterkeyhint="search" autocomplete="off"></div></form>
+      <div id="tasks" role="group" aria-label="Start with a task"></div>
+      <p id="task-note" role="status" hidden></p>
       <div class="workspace">
-        <aside aria-label="Search filters"><div class="side-head"><h3>Categories</h3><button id="clear" type="button" class="text-button">Clear filters</button></div><div id="categories"></div><details><summary>Filter by tags</summary><label for="tags">Tag</label><select id="tags"></select><div id="active-tags"></div></details></aside>
-        <div class="results-wrap"><div class="toolbar"><p id="result-count" aria-live="polite"></p><div><label class="short" for="sort">Sort</label><select id="sort"><option value="name">A–Z</option><option value="category">Category</option><option value="relevance">Relevance</option></select><button class="control" id="select-results" type="button">Select results</button><button class="control" id="grid" type="button" aria-pressed="true">Grid</button><button class="control" id="list" type="button" aria-pressed="false">List</button></div></div><div id="results" class="cards"></div></div>
+        <aside aria-label="Search filters"><details id="filters" open><summary>Filters</summary><div class="side-head"><h3>Categories</h3><button id="clear" type="button" class="text-button">Clear filters</button></div><div id="categories"></div><details><summary>Filter by tags</summary><label for="tags">Tag</label><select id="tags"></select><div id="active-tags"></div></details></details></aside>
+        <div class="results-wrap"><div id="applied"></div><div class="toolbar"><p id="result-count" aria-live="polite"></p><div><label class="short" for="sort">Sort</label><select id="sort"><option value="name">A–Z</option><option value="category">Category</option><option value="relevance">Relevance</option></select><button class="control" id="select-results" type="button">Select results</button><button class="control" id="grid" type="button" aria-pressed="true">Grid</button><button class="control" id="list" type="button" aria-pressed="false">List</button></div></div><div id="results" class="cards"></div><button type="button" class="control" id="more" hidden>Show more</button></div>
       </div>
     </div>
   </section>
