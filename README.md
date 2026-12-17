@@ -10,7 +10,7 @@ FSDP Skills gives researchers, engineers, developers and other practitioners con
 [![Agent Skills format](https://img.shields.io/badge/format-Agent%20Skills-157a75)](https://agentskills.io/specification)
 [![MIT terms for original work](https://img.shields.io/badge/original%20work-MIT-24496b)](LICENSE)
 
-[All Skills](#all-skills) · [Quick start](#quick-start) · [Skill Explorer (local preview)](docs/INSTALL.md#skill-explorer) · [Examples](#start-with-your-problem) · [Documentation](docs/ARCHITECTURE.md) · [Contribute](CONTRIBUTING.md) · [Citation](CITATION.cff)
+[All Skills](#all-skills) · [Quick start](#quick-start) · [Skill Explorer (local preview)](docs/INSTALL.md#skill-explorer) · [Scientific demonstrations](docs/DEMONSTRATIONS.md) · [Documentation](docs/ARCHITECTURE.md) · [Contribute](CONTRIBUTING.md) · [Citation](CITATION.cff)
 
 ## Start with your problem
 
@@ -21,6 +21,8 @@ FSDP Skills gives researchers, engineers, developers and other practitioners con
 | Which measurement could change an engineering decision? | [FSDP Observability Design](skills/fsdp-observability-design/SKILL.md) | Compare feasible measurement designs on a decision-relevant quantity, including noise and nuisance effects. |
 | How can I advance a stalled research question? | [FSDP Creativity First](skills/fsdp-creativity-first/SKILL.md) | Try a construction, adversarial example or change of representation. Show what each candidate establishes and where it fails. |
 | Do these two tables describe the same operational facts? | [Data Quality and Integration](skills/data-quality-and-integration/SKILL.md) | Reconcile units, keys and missing values while retaining unresolved disagreements and source lineage. |
+
+**See the methods in action:** [Six scientific demonstrations and practical use cases](docs/DEMONSTRATIONS.md) cover sharp decision bounds, exact polynomial proofs, uncertain population transitions, certified optimal allocations, heat recovery and measurement design. Each includes a result, a checkable witness or derivation, and its applicability limits.
 
 ## Quick start
 
