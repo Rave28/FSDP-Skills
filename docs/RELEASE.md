@@ -17,9 +17,9 @@ declaration replace the upstream samples and copied dependency manifest.
 
 Preserve existing commits and branches. The owner has approved disclosure of their
 historical research and development records. Keep original protected evaluation
-inputs and answers under private custody. Before changing visibility, obtain
-redistribution clearance for the upstream CSV resources still reachable in history
-and establish rights for legacy icons with unverified provenance.
+inputs and answers under private custody. The historical CSV resources retain their
+[upstream MIT terms and attribution](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill/blob/9b3affd270f85aaf1c8a7a457f510034d5736cde/README.md#-license).
+Before changing visibility, establish rights for the legacy icons still in history.
 
 ## GitHub settings
 
