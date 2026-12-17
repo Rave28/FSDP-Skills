@@ -1,0 +1,27 @@
+# Simulation to Field Admission
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Engineering and systems** · 1.1-local · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Translate a mathematical, numerical, synthetic-data, or laboratory simulation result into a bounded real-measurement and field-evidence contract. Use when the user wants to know what field observations, instruments, calibration, ground truth, controls, disturbance models, sampling plan, or feasibility evidence would be required before claiming real-world predictive, sensing, or operational performance. Distinguish model identifiability from stable noisy estimation and field validity, including revision-bound conditional target decisions from admitted measurement packets. Do not trigger for simulation coding alone, generic experimental brainstorming, unrelated scientific proofs, or field certification/production authorization.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `simulation-to-field-admission`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Metrology & Measurement Design](../metrology-and-measurement-design/README.md)
+- [Geospatial & Spatiotemporal Reasoning](../geospatial-spatiotemporal-reasoning/README.md)
+- [Signal & Inverse Operator Design](../signal-inverse-operator-design/README.md)
+<!-- END GENERATED SKILL GUIDE -->

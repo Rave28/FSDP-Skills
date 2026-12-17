@@ -1,0 +1,27 @@
+# API And Interface Design
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Software engineering** · 1.1-local · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `api-and-interface-design`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[Skill license](LICENSE) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Source Driven Development](../source-driven-development/README.md)
+- [Debugging And Error Recovery](../debugging-and-error-recovery/README.md)
+- [Frontend UI Engineering](../frontend-ui-engineering/README.md)
+<!-- END GENERATED SKILL GUIDE -->

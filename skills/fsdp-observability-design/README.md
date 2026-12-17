@@ -1,0 +1,31 @@
+# FSDP Observability Design
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Scientific discovery** · 2.15 · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Design discriminating observations, measurements or interventions for a specified target when current evidence leaves a consequential ambiguity. Use for observational equivalence, partial identification, structural identifiability and target certification, including explicitly requested observability analysis, and fixed/adaptive, jointly feasible designs in finite, linear, nonlinear, noisy, timed or physical models. For ordinary inference from existing observations without a design problem, prefer target-first-inference; for physical measurement and calibration mechanism or uncertainty-budget construction, use metrology-and-measurement-design. Not universal brainstorming or general policy synthesis.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Example prompt
+
+> Use $fsdp-observability-design to determine what the observations identify and design a justified additional measurement only if needed.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `fsdp-observability-design`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Mechanism Bridge Validator](../mechanism-bridge-validator/README.md)
+- [Constraint-Guided Constructive Synthesis](../constraint-guided-constructive-synthesis/README.md)
+- [Certified Generative Observer](../certified-generative-observer/README.md)
+<!-- END GENERATED SKILL GUIDE -->

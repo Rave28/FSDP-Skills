@@ -1,0 +1,27 @@
+# Stochastic Sequential Decision Design
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Statistics and inference** · 1.2-local · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Construct attainable stochastic policies when choices must adapt to observations, rewards and failure probabilities over time. Use for finite-horizon risk-constrained Markov decisions, exact nondominated risk-reward frontiers, contingent history policies, and initial randomization between feasible policy witnesses. Distinguish pathwise feasibility, probability budgets, expected reward, information timing, known model law and actual performance. Not generic forecasting, Bayesian model fitting, robust worst-case control without probabilities, single-action ranking or authorization to deploy a policy. Also use for finite partial-observation belief/history policies with hidden absorbing failure and joint state/observation laws. Also use for conditional risk caps at declared observation-history checkpoints.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `stochastic-sequential-decision-design`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Robust Intervention Designer](../robust-intervention-designer/README.md)
+- [Stochastic Thermodynamic Reasoning](../stochastic-thermodynamic-reasoning/README.md)
+- [Rare Event & Reliability Engineering](../rare-event-and-reliability-engineering/README.md)
+<!-- END GENERATED SKILL GUIDE -->

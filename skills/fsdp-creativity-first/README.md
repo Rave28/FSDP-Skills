@@ -1,0 +1,31 @@
+# FSDP Creativity First
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Scientific discovery** · 3.7 · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Develop scientific questions, mechanisms, representations, constructions and useful consequences in FSDP. Use for open invention, a scientific problem, improving an idea or selectively reusing a creative operation. Do not trigger for routine lookup, file packaging, frozen-study administration or a skill-benefit comparison alone.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Example prompt
+
+> Use $fsdp-creativity-first to develop this question using any useful strategy and check its consequential claims.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `fsdp-creativity-first`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Frontier Scientific Discovery Protocol](../frontier-scientific-discovery-protocol/README.md)
+- [BeCreative](../be-creative/README.md)
+- [FSDP Skill Evaluation](../fsdp-skill-evaluation/README.md)
+<!-- END GENERATED SKILL GUIDE -->

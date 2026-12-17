@@ -41,3 +41,9 @@ metadata, tracked resources and the existing reconciliation schedule. It does
 not replace the exact-file catalog. After changing any inputs, regenerate it
 with `python -B tools/catalog.py generate`. CI rejects a stale index and checks
 portable metadata and relative file links alongside the existing structural checks.
+
+The generator also updates the README directory, each Skill guide's marked
+section, and the Explorer's JSON indexes. Keep original prose outside the
+generated markers. Related Skills use category membership and shared terms
+from source descriptions. `tools/build_site.py` stages only the Explorer's
+HTML, scripts, indexes and original assets.

@@ -12,6 +12,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
 import library
+import explorer
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = "catalog/README.md"
@@ -71,6 +72,9 @@ def rows(root, yaml):
             adoption = "Source only (redistribution hold)"
         entries.append({
             "name": name,
+            "title": " ".join(str(interface.get("display_name") or name.replace("-", " ").title()).split()),
+            "batch": batch,
+            "directories": sorted({path.split("/")[0] for path in files}),
             "description": description,
             "version": record.get("version") or "Unspecified",
             "group": GROUPS.get(batch[:3], "Additional library Skills"),
@@ -88,7 +92,7 @@ def rows(root, yaml):
             "tools": [tool["value"] for tool in tools],
             "implicit": info.get("policy", {}).get("allow_implicit_invocation", True),
         })
-    return entries
+    return explorer.enrich(entries)
 
 
 def external_imports(skill, files):
@@ -129,7 +133,7 @@ def render(entries):
     ]
     groups = defaultdict(lambda: defaultdict(list))
     for entry in entries:
-        groups[entry["group"]][entry["topic"]].append(entry)
+        groups[entry["category"]][entry["topic"]].append(entry)
     lines.extend(f"- [{group}](#{re.sub(r'[^a-z0-9 -]', '', group.lower()).replace(' ', '-')})"
                  for group in sorted(groups))
     for group, topics in sorted(groups.items()):
@@ -160,7 +164,7 @@ def render(entries):
                                  for path in entry["dependencies"])
                 resources.extend(f"`{name}`" for name in entry["tools"] + entry["observed_imports"])
                 lines.append("| " + " | ".join(map(cell, (
-                    f"[`{name}`]({base}/SKILL.md)", entry["description"], " · ".join(status),
+                    f"[{entry['title']}]({base}/README.md) · [SKILL.md]({base}/SKILL.md)", entry["description"], " · ".join(status),
                     ", ".join(resources) or "See Skill instructions",
                 ))) + " |")
     return "\n".join(lines) + "\n"
@@ -206,8 +210,10 @@ def main():
         entries = rows(ROOT, yaml)
         index = ROOT / INDEX
         if args.command == "generate":
+            explorer.synchronize(ROOT, entries, write=True)
             index.write_text(render(entries), encoding="utf-8", newline="\n")
         elif args.command == "check":
+            explorer.synchronize(ROOT, entries, write=False)
             library.need(index.read_text(encoding="utf-8") == render(entries),
                          "catalog is stale; run python -B tools/catalog.py generate")
             count = check_links(ROOT, entries)

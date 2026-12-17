@@ -15,3 +15,29 @@ General-purpose, research-informed ChatGPT writing skill. The original six refer
 The skill contains **no imported implementation** from external repositories and no copyrighted standard text. Links point to upstream sources. It does not enable tools or connectors automatically. It is not an AI-authorship detector, standards-certification checker, legal adviser, or proof that the user/organization is ready for an external claim. It does not publish or send messages.
 
 The package can be structurally valid before any user-facing quality advantage has been established. See `references/evaluation-protocol.md` for the proposed independent comparison against strong unrestricted direct GPT-6 writing.
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Learning and communication** · 1.3 · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Use when drafting, rewriting, editing, reviewing, or coaching natural, precise, audience-aware prose in Arabic, English, French, and other supported languages. Covers articles, scientific and technical writing, arguments, literary prose, formal correspondence, reports, posts, and RaSeen communications. Choose between finished writing, targeted editing, and author-led feedback; preserve evidence, qualifications, original voice, and idiomatic register. Not an AI-authorship detector, a legal certifier, or permission to publish confidential content.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `human-writing-craft`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Multilingual Localization & Terminology](../multilingual-localization-terminology/README.md)
+- [Visual Explanation & Information Design](../visual-explanation-and-info-design/README.md)
+- [Adaptive Diagnostic Learning](../adaptive-diagnostic-learning/README.md)
+<!-- END GENERATED SKILL GUIDE -->

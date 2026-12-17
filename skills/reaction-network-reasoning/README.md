@@ -1,0 +1,27 @@
+# Reaction Network Reasoning
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Engineering and systems** · 1.5-local · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Derive conservation relations, compatible reaction fluxes and discriminating measurements from stoichiometric, kinetic or tracer constraints. Use when hidden pathway, cycle, exchange or forward/reverse flux ambiguity changes a chemical, biochemical or abstract reaction-network question; when designing harmless isotope-tracer contrasts or testing whether concentration or labeling trajectories identify the required mechanism. Distinguish exact stoichiometric feasibility, kinetic and thermodynamic realizability, structural identifiability, noise-sensitive estimation and measured evidence. Not routine equation balancing, ordinary simulation alone, unsafe synthesis, pathogen engineering, medical decisions or operational safety certification.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `reaction-network-reasoning`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Biological Population Mechanisms](../biological-population-mechanisms/README.md)
+- [Stochastic Thermodynamic Reasoning](../stochastic-thermodynamic-reasoning/README.md)
+- [Physical Inverse Design](../physical-inverse-design/README.md)
+<!-- END GENERATED SKILL GUIDE -->

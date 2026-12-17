@@ -1,0 +1,27 @@
+# Skill Supply-Chain Intake
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Scientific discovery** · 1.1-local · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Perform a bounded security and provenance intake of a third-party Agent Skill, repository, ZIP package, update, or cross-client Skill import when the user plans to adopt, install, or materially trust it. Inspect origin and version, package structure, executable resources, network and secret access, instruction injection, dependencies, licenses, and unresolved risks; return a pre-adoption decision record. Do not trigger for ordinary trusted use of an installed Skill, writing a new Skill from scratch, a general code security audit, or automatic installation.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `skill-supply-chain-intake`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Untrusted Source Boundary](../untrusted-source-boundary/README.md)
+- [Security And Hardening](../security-and-hardening/README.md)
+- [Benchmark Integrity Diagnosis](../benchmark-integrity-diagnosis/README.md)
+<!-- END GENERATED SKILL GUIDE -->

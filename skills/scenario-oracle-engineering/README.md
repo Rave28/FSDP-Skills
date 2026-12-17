@@ -1,0 +1,27 @@
+# Scenario & Oracle Engineering
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Scientific discovery** · 1.3-local · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Construct scientifically discriminating test scenarios and scoped correctness oracles when full expected answers are unavailable, costly, or insufficient. Use for property-based or metamorphic tests, constrained interaction coverage, counterexample families, fault-model discrimination, oracle adequacy, and generating tests that expose hidden failure mechanisms in theories, algorithms, simulations, or systems. Distinguish a failed property, accepted outputs, sufficient checks for a specified target, fault diagnosis, and actual execution. Do not trigger for routine regression tests alone, dataset labeling alone, comparison protocol design alone, or auditing a completed benchmark without a requested new case or oracle construction.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `scenario-oracle-engineering`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Constraint-Guided Constructive Synthesis](../constraint-guided-constructive-synthesis/README.md)
+- [Benchmark Integrity Diagnosis](../benchmark-integrity-diagnosis/README.md)
+- [Scientific Experiment Architect](../scientific-experiment-architect/README.md)
+<!-- END GENERATED SKILL GUIDE -->

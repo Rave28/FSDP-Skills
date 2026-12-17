@@ -1,0 +1,27 @@
+# Cross-Project Failure Miner
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Agent reasoning and execution** · unversioned · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Analyze two or more distinct workflow failures, corrections, or stalled episodes across projects, teams, sessions, or versions, or conduct an explicitly requested historical failure-pattern survey. Recover grounded failure mechanisms, effective or unresolved corrections, recurrence conditions, and safe transfer boundaries in provenance-linked pattern cards. Use when the question is what repeated operational experience teaches across contexts. Do not trigger for debugging one current bug, grading one agent's Skill use, reviewing a single assertion, or merely summarizing history.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `cross-project-failure-miner`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[References](references) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Evidence to Action Translation](../evidence-to-action-translation/README.md)
+- [Adaptive Intellectual Effort](../adaptive-intellectual-effort/README.md)
+- [skill optimizer](../skill-optimizer/README.md)
+<!-- END GENERATED SKILL GUIDE -->

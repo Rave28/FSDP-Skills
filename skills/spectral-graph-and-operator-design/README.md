@@ -1,0 +1,27 @@
+# Spectral Graph & Operator Design
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Engineering and systems** · 1.1-local · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Construct spectral graph and operator designs when collective modes, diffusion, algebraic connectivity, edge placement or spectral thresholds change a scientific or engineering result. Use for positive weighted undirected graph Laplacians, exact mean-zero Rayleigh certificates, diffusion-rate guarantees, eigenmode counterexamples and minimum-cardinality offered edge augmentations. Also use for robust common edge augmentation for finite positive-mass diffusion scenarios. Distinguish spectral mixing from single-commodity capacity, connectivity, directed dynamics and physical performance. Not ordinary graph plotting, routine eigensolver calls, general nonsymmetric spectral control, network attack optimization or physical safety certification.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `spectral-graph-and-operator-design`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Network Resilience & Design](../network-resilience-and-design/README.md)
+- [Geospatial & Spatiotemporal Reasoning](../geospatial-spatiotemporal-reasoning/README.md)
+- [Material Microstructure And Homogenization](../material-microstructure-and-homogenization/README.md)
+<!-- END GENERATED SKILL GUIDE -->

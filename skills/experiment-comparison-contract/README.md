@@ -1,0 +1,27 @@
+# Experiment Comparison Contract
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Scientific discovery** · 1.1 · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Specify a defensible prospective comparison of methods, agents, prompts, tools, products or workflows when a user wants to determine whether an intervention made a difference. Separate opportunity and information exposure, task selection, treatment, raw outcomes, missing runs, negative transfer and uncertainty in a source-linked comparison contract. Use for general cross-domain comparative study design, not routine product recommendation, a single valid scientific proof, ordinary data quality work, or FSDP-specific causal claims already owned by fsdp-skill-evaluation. This Skill does not run the experiment.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `experiment-comparison-contract`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[References](references) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Benchmark Integrity Diagnosis](../benchmark-integrity-diagnosis/README.md)
+- [Scientific Experiment Architect](../scientific-experiment-architect/README.md)
+- [FSDP Skill Evaluation](../fsdp-skill-evaluation/README.md)
+<!-- END GENERATED SKILL GUIDE -->

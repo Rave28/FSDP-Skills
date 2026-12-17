@@ -1,0 +1,27 @@
+# Untrusted Source Boundary
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Knowledge and continuity** · 1.1 · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Analyze the boundary between untrusted retrieved content and instructions when a user wants to incorporate a web page, repository README, retrieved file, log, connector result, or tool-supplied prompt into an agent's operational workflow. Produce a source-versus-instruction authority map and a bounded plan for using legitimate data without obeying embedded commands. Do not trigger for ordinary reading or summarization, third-party Skill package intake, or general web-app security hardening.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `untrusted-source-boundary`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Skill Supply-Chain Intake](../skill-supply-chain-intake/README.md)
+- [Security And Hardening](../security-and-hardening/README.md)
+- [Tool Action Preflight](../tool-action-preflight/README.md)
+<!-- END GENERATED SKILL GUIDE -->

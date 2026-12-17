@@ -1,0 +1,27 @@
+# Agent Collaboration Boundary
+
+<!-- BEGIN GENERATED SKILL GUIDE -->
+**Knowledge and continuity** · 1.1 · Reconciled source
+
+[Read the Skill instructions](SKILL.md) · [Browse all Skills](../../README.md#all-skills)
+
+## Use and scope
+
+Design a bounded exchange protocol when a user coordinates two or more actual agent sessions, ChatGPT accounts, Codex runs, or connected services that send tasks, instructions, results or acknowledgments to each other. Specify message identity, origin authentication assumptions, permissions, data scope, replay/deduplication, cycle/loop controls and acceptance or refusal semantics. Use for proposed live inter-agent delegation and transport contracts; not for one assistant playing several roles, a static cross-account evidence archive, routine plugin calls, or granting external authorization.
+
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
+
+## Installation and evidence
+
+Follow the [installation guide](../../docs/INSTALL.md) for `agent-collaboration-boundary`. Use explicit selection for the first trial.
+
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
+
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](../../docs/RELEASE.md#licensing-and-disclosure)
+
+## Related Skills
+
+- [Context Continuity](../context-continuity/README.md)
+- [Tool Action Preflight](../tool-action-preflight/README.md)
+- [Cross-Account Evidence Transfer](../cross-account-evidence-transfer/README.md)
+<!-- END GENERATED SKILL GUIDE -->

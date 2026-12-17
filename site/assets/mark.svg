@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">FSDP Skills</title>
+  <rect width="64" height="64" rx="13" fill="#10243A"/>
+  <path d="M16 45 30 19l18 13M16 45l32-13M30 19l7 25" fill="none" stroke="#65D5CB" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#F3FAFF">
+    <circle cx="16" cy="45" r="4"/><circle cx="30" cy="19" r="4"/>
+    <circle cx="48" cy="32" r="4"/><circle cx="37" cy="44" r="4"/>
+  </g>
+</svg>

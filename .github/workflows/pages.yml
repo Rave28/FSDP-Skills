@@ -1,0 +1,49 @@
+name: Deploy Skill Explorer
+
+on:
+  workflow_dispatch:
+    inputs:
+      publication_approved:
+        description: "Confirm the repository is public and the Explorer content is cleared for publication"
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fsdp-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false && inputs.publication_approved
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate the catalog and site
+        run: |
+          python3 -m venv "$RUNNER_TEMP/fsdp-pages"
+          "$RUNNER_TEMP/fsdp-pages/bin/python" -m pip install -r tools/requirements.txt
+          "$RUNNER_TEMP/fsdp-pages/bin/python" -B tools/catalog.py check
+          node --check site/app.js
+          python3 -B tools/build_site.py dist/pages
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: dist/pages
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
