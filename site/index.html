@@ -24,7 +24,7 @@
       <button type="button" class="control" id="open-basket" hidden>Selection <span id="basket-count" aria-live="polite">0</span></button>
     </div>
     <details class="help"><summary>How to use the Explorer</summary>
-      <ol><li>Choose a task or search by keyword. Press Enter in search to reach the first match.</li>
+      <ol><li>Choose a task to compare the questions each Skill answers, or search by keyword. Typing a search leaves the task. Press Enter in search to reach the first match.</li>
       <li>Open a title to check its scope and copy a starter prompt. Press Esc to return.</li>
       <li>Select the Skills you need. Open Selection to review commands for your platform. Reloading clears your selection.</li></ol>
       <a href="https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md#skill-explorer">Read the walkthrough</a>
@@ -34,7 +34,6 @@
     <div id="workspace" hidden>
       <form id="filter-form" role="search"><label for="query">Search Skills</label><div class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="Try heat recovery or inference" enterkeyhint="search" autocomplete="off"></div></form>
       <div id="tasks" role="group" aria-label="Start with a task"></div>
-      <p id="task-note" role="status" hidden></p>
       <div class="workspace">
         <aside aria-label="Search filters"><details id="filters" open><summary>Filters</summary><div class="side-head"><h3>Categories</h3><button id="clear" type="button" class="text-button">Clear filters</button></div><div id="categories"></div><details><summary>Filter by tags</summary><label for="tags">Tag</label><select id="tags"></select><div id="active-tags"></div></details></details></aside>
         <div class="results-wrap"><div id="applied"></div><div class="toolbar"><p id="result-count" aria-live="polite"></p><div><label class="short" for="sort">Sort</label><select id="sort"><option value="name">A–Z</option><option value="category">Category</option><option value="relevance">Relevance</option></select><button class="control" id="select-results" type="button">Select results</button><button class="control" id="grid" type="button" aria-pressed="true">Grid</button><button class="control" id="list" type="button" aria-pressed="false">List</button></div></div><div id="results" class="cards"></div><button type="button" class="control" id="more" hidden>Show more</button></div>

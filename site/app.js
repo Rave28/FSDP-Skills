@@ -171,14 +171,14 @@ function render() {
   const result = get("results");
   result.classList.toggle("list", state.view === "list");
   const found = matches();
-  get("select-results").disabled = !(state.query || state.category || state.tags.length) || !found.some(item => item.adoption === "Selective install");
+  const filtered = Boolean(state.query || state.category || state.tags.length || state.task);
+  get("select-results").hidden = !filtered;
+  get("select-results").disabled = !filtered || !found.some(item => item.adoption === "Selective install");
   get("result-count").textContent = `${found.length} of ${skills.length} Skills`;
   const active = tasks[state.task];
   for (const control of get("tasks").children) {
     control.setAttribute("aria-pressed", String(control.dataset.task === state.task));
   }
-  get("task-note").hidden = !active;
-  get("task-note").textContent = active ? "Choose by the question each Skill answers. Search to leave this task." : "";
   const applied = get("applied");
   applied.replaceChildren();
   if (state.category || state.tags.length || state.task) {

@@ -40,12 +40,21 @@ function check(ok, label) { if (!ok) throw Error(label); }
       check(el("#filters").open === (width > 760), "filters at " + width);
     }
     check(doc.querySelectorAll("#results article").length === 12, "initial page");
+    check(el("#select-results").hidden, "unfiltered bulk hidden");
     el("#more").click();
     check(doc.querySelectorAll("#results article").length === 24, "next page");
     for (const [key, size] of Object.entries({decide:2, discover:2, prove:2, design:3})) {
       el('[data-task="' + key + '"]').click();
       check(doc.querySelectorAll("#results article").length === size, key);
     }
+    el('[data-task="decide"]').click();
+    check(!el("#select-results").hidden && !el("#select-results").disabled, "task bulk enabled");
+    el("#select-results").click();
+    check(el("#basket").open && el("#basket-count").textContent === "2", "task bulk selection");
+    check(el("#commands").textContent.includes("target-first-inference") && el("#commands").textContent.includes("fsdp-observability-design"), "task commands");
+    while (el("#basket-list button")) el("#basket-list button").click();
+    el("#basket").close();
+    await new Promise(resolve => setTimeout(resolve, 50));
     const input = el("#query");
     function search(q) {
       input.value = q;
