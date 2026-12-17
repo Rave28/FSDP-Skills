@@ -30,7 +30,7 @@ FENCE = re.compile(r"(?ms)^ {0,3}(`{3,}|~{3,})[^\n]*\n.*?^ {0,3}\1[ \t]*$")
 PUBLIC_DOCS = (
     "README.md", "CONTRIBUTING.md", "SECURITY.md", "CODE_OF_CONDUCT.md",
     "docs/ARCHITECTURE.md", "docs/INSTALL.md", "docs/WORKFLOW.md",
-    "docs/SECURITY.md", "docs/RELEASE.md", INDEX,
+    "docs/SECURITY.md", "docs/RELEASE.md", "docs/DEMONSTRATIONS.md", INDEX,
 )
 
 

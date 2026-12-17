@@ -109,10 +109,19 @@ python -m http.server 3000 --bind 127.0.0.1 --directory site
 
 Open [http://127.0.0.1:3000](http://127.0.0.1:3000) on the same machine. Stop the server with Ctrl+C when finished. If port 3000 is busy, choose another unused local port and open the matching URL.
 
-1. Search for a capability (for example, `uncertainty measurement`) or filter by category and tags.
-2. Open a Skill to inspect its activation guidance, resources and evidence status.
-3. Select one or more eligible Skills, open **Selection**, choose your platform and copy the installation commands.
-4. Review the commands before running them. For an upload ZIP, run them from the library checkout; for Codex or Claude Code, run them from the receiving project.
+### Try one complete task
+
+1. Choose **Decide with incomplete data**. Compare the two suggestions. If the existing evidence might settle your decision, open **Target First Inference**. If you can collect new evidence, try **FSDP Observability Design**.
+2. Read the activation guidance. Copy the starter prompt, replace the brackets with your own inputs and review the assumptions. A copied prompt does not activate a Skill.
+3. Choose **Add to selection**, close the dialog, then open **Selection**. Check the names and remove anything you do not need. Filtering preserves your selection. Reloading clears it.
+4. Choose **Codex** or **Claude Code** for copy commands to run in your receiving project. Choose **ChatGPT / Claude upload ZIP** for packaging commands to run in the library checkout. Review the paths before running commands. Nothing runs automatically.
+
+### Navigate and recover
+
+- Search uses keywords across names, descriptions, categories and tags. Try `heat recovery`. Press **Enter** in search to focus the first result, then **Enter** again to inspect it. **Esc** closes a dialog. **Tab** and **Shift+Tab** move between controls.
+- On narrow screens expand **Filters**. Categories narrow the results and each selected tag must match. **Clear filters** resets the search and task. Use **Show more** for the next group of results.
+- A task shows curated starting points. Typing a new search leaves that task. The URL includes the search and filters, so leave confidential details out of it.
+- If the catalog fails to load, check that the terminal is still running and that you opened the HTTP address. Opening index.html directly can prevent data loading. If copying is unavailable, select the displayed text manually.
 
 Source-only Skills can be inspected but are not selectable for installation through the Explorer. The [Markdown catalog](../catalog/README.md) and [static directory](../site/directory.html) provide alternative browsing paths.
 
