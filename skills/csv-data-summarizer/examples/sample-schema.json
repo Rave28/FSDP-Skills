@@ -1,0 +1,8 @@
+{
+  "key": ["record_id"],
+  "columns": {
+    "record_id": {"kind": "identifier"},
+    "region": {"kind": "category"},
+    "amount": {"kind": "number", "unit": "kWh", "unit_column": "unit"}
+  }
+}

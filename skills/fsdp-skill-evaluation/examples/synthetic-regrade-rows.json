@@ -1,0 +1,52 @@
+[
+  {
+    "case": "one",
+    "arm": "direct",
+    "input_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "opportunity": "same",
+    "regime": "LOCAL_DEVELOPMENT",
+    "output": [
+      "x",
+      "y"
+    ],
+    "declared_grade": 1,
+    "receipt_sha256": "eed7ef0fc88a685143e58254faa0c710f91a02854712ed18e9d9a474f403d993"
+  },
+  {
+    "case": "one",
+    "arm": "candidate",
+    "input_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "opportunity": "same",
+    "regime": "LOCAL_DEVELOPMENT",
+    "output": [
+      "x",
+      "y"
+    ],
+    "declared_grade": 1,
+    "receipt_sha256": "c0ce529e4e3d713c84badee7822bd288363c05de332fcf88e9f6681828310ccc"
+  },
+  {
+    "case": "two",
+    "arm": "direct",
+    "input_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+    "revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "opportunity": "same",
+    "regime": "LOCAL_DEVELOPMENT",
+    "output": true,
+    "declared_grade": 1,
+    "receipt_sha256": "889473e52f03338070d5b0c8867f5fb025541e797844adf57e219c9fa83f2ecc"
+  },
+  {
+    "case": "two",
+    "arm": "candidate",
+    "input_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+    "revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "opportunity": "same",
+    "regime": "LOCAL_DEVELOPMENT",
+    "output": true,
+    "declared_grade": 1,
+    "receipt_sha256": "5c6e9caf74668d03e1461aeb4087c758d775945beaf087bb6730c60f53cb6197"
+  }
+]
