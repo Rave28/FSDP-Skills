@@ -1,4 +1,6 @@
-# <img src="site/assets/mark.svg" alt="" width="36" height="36"> FSDP Skills
+# FSDP Skills
+
+[![FSDP Skills — scientific discovery and practical reasoning](site/assets/banner.svg)](#all-skills)
 
 **Agent Skills for scientific discovery, rigorous reasoning and practical engineering.**
 
@@ -55,6 +57,10 @@ The examples contain declared assumptions, mathematical reasoning and applicabil
 ## Run Skill Explorer
 
 The Explorer is a local, interactive catalog. Use it to search, compare related methods and prepare selective installation commands.
+
+![Skill Explorer desktop screenshot showing two methods for deciding with incomplete data: Observability Design and Target First Inference](docs/assets/skill-explorer-preview.jpg)
+
+*The guided task view from the verified Explorer build. Selecting a method opens its scope, resources and starter prompt.*
 
 **1. Clone and launch.** Use a GitHub account with access to this repository. With Python 3 installed, run the following in a terminal.
 
