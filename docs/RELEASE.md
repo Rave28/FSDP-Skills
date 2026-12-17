@@ -15,15 +15,11 @@ Summarizer](../skills/csv-data-summarizer/README.md) retains the FSDP parser and
 upstream attribution. Original synthetic inputs and a chart-only dependency
 declaration replace the upstream samples and copied dependency manifest.
 
-**Publication is blocked by Git history.** The protected study material, private
-integration records and upstream CSV files remain reachable in historical commits.
-Legacy icon bytes with unresolved rights also remain. The earlier disclosure audit
-confirmed no credentials or sensitive personal data. Preserve the original Git
-objects under private custody before any authorized rewrite. A branch rewrite alone
-leaves GitHub's read-only pull-request refs and cached commit or diff views to be
-resolved with GitHub. Keep the repository private until those references and any
-other GitHub copies that would become visible are cleared or verified absent.
-[GitHub guidance on historical data removal](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
+Preserve existing commits and branches. The owner has approved disclosure of their
+historical research and development records. Keep original protected evaluation
+inputs and answers under private custody. Before changing visibility, obtain
+redistribution clearance for the upstream CSV resources still reachable in history
+and establish rights for legacy icons with unverified provenance.
 
 ## GitHub settings
 
