@@ -21,6 +21,12 @@ inputs and answers under private custody. The historical CSV resources retain th
 [upstream MIT terms and attribution](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill/blob/9b3affd270f85aaf1c8a7a457f510034d5736cde/README.md#-license).
 Before changing visibility, establish rights for the legacy icons still in history.
 
+If a targeted history rewrite has been approved subject to a verified private backup
+and GitHub confirmation of affected pull-request refs and cached views, both conditions
+must be satisfied before rewriting. A closed or unanswered support ticket does not
+establish cleanup capability. Keep the repository private and continue reversible
+local development and review until the owner authorizes the next publication action.
+
 ## GitHub settings
 
 Suggested description: **Agent Skills for scientific discovery, mathematics, engineering, and practical AI-assisted work.**
