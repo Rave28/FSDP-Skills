@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the FSDP library of reusable Agent Skills for scientific and professional work.">
+<title>FSDP Skills · Skill Explorer</title>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="frame top-inner">
+  <a class="brand" href="./"><img src="assets/mark.svg" width="34" height="34" alt="">FSDP<span> / </span>Skills</a>
+  <nav aria-label="Main"><a href="#explorer">Explorer</a><a href="#examples">Examples</a><a href="https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md">Docs</a></nav>
+  <button id="theme" class="control" type="button" hidden aria-label="Toggle light or dark theme">Theme</button>
+</div></header>
+<main id="main">
+  <section class="hero"><div class="frame hero-grid">
+    <div>
+      <div class="kicker"><span></span> FSDP / Agent Skills library</div>
+      <h1>Find a method<br>for the problem.</h1>
+      <p>Reusable Agent Skills for scientific discovery, mathematics, engineering and professional work.</p>
+      <div class="hero-actions"><a class="button primary" href="#explorer">Browse Skills ↓</a><a class="button ghost" href="https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md">Quick start</a></div>
+    </div>
+    <div class="figure"><img src="assets/discovery.svg" width="600" height="310" alt="A projected mathematical surface with six sampled points"><div><span>FIG. 01</span> Projected surface · sampled observations</div></div>
+  </div></section>
+  <div class="frame stats" aria-label="Catalog statistics"><div><strong id="total">—</strong><span>Admitted Skills</span></div><div><strong id="category-total">—</strong><span>Capability categories</span></div><div><strong id="reconciled-total">—</strong><span>Reconciled sources</span></div></div>
+  <section id="explorer" class="frame explorer" aria-labelledby="explorer-title">
+    <div class="section-title"><div><h2 id="explorer-title">Skill Explorer</h2><p>Search by name, capability, or a few words describing your problem.</p></div><button type="button" class="control" id="open-basket" hidden>Selection <span id="basket-count">0</span></button></div>
+    <noscript><style>#load{display:none}</style><p>The <a href="directory.html">static directory</a> includes every Skill and its activation guidance.</p></noscript>
+    <p id="load" role="status">Loading Skill catalog…</p>
+    <div id="workspace" hidden>
+      <form id="filter-form" role="search"><label for="query">Search Skills</label><div class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="e.g. uncertainty, causal inference, validation" autocomplete="off"></div></form>
+      <div class="workspace">
+        <aside aria-label="Search filters"><div class="side-head"><h3>Categories</h3><button id="clear" type="button" class="text-button">Clear filters</button></div><div id="categories"></div><details><summary>Filter by tags</summary><label for="tags">Tag</label><select id="tags"></select><div id="active-tags"></div></details></aside>
+        <div class="results-wrap"><div class="toolbar"><p id="result-count" aria-live="polite"></p><div><label class="short" for="sort">Sort</label><select id="sort"><option value="name">A–Z</option><option value="category">Category</option><option value="relevance">Relevance</option></select><button class="control" id="select-results" type="button">Select results</button><button class="control" id="grid" type="button" aria-pressed="true">Grid</button><button class="control" id="list" type="button" aria-pressed="false">List</button></div></div><div id="results" class="cards"></div></div>
+      </div>
+    </div>
+  </section>
+  <section id="examples" class="frame examples"><h2>Methods in practice</h2><p>Use a worked example to inspect the assumptions, inputs and result.</p>
+    <div class="cards">
+      <article class="card example"><span class="eyebrow">INFERENCE · EXACT DEMONSTRATION</span><h3><a href="?skill=target-first-inference#explorer">Bound a decision under partial observation</a></h3><p>Use a shared measurement to bound an action contrast and inspect the witness states.</p><a href="https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md#try-an-executable-example">Run the example</a></article>
+      <article class="card example"><span class="eyebrow">MATHEMATICS · COMPUTATIONAL CERTIFICATE</span><h3><a href="?skill=certified-numerical-linear-algebra#explorer">Check a numerical claim</a></h3><p>Inspect an example input for a target-bound certificate and the conditions under which the check is useful.</p><a href="https://github.com/Rave28/FSDP-Skills/tree/main/skills/certified-numerical-linear-algebra/examples">Browse fixtures</a></article>
+      <article class="card example"><span class="eyebrow">DATA · REPRODUCIBLE EXAMPLE</span><h3><a href="?skill=csv-data-summarizer#explorer">Check units and missing records</a></h3><p>Profile synthetic CSV data while keeping lexical identifiers, missing values and observed zeroes distinct.</p><a href="https://github.com/Rave28/FSDP-Skills/tree/main/skills/csv-data-summarizer">Read the Skill guide</a></article>
+    </div>
+    <h3>Suggested combinations</h3><p>These pairings are starting points. Pass assumptions, outputs and limitations explicitly between Skills.</p><ul class="pairs" id="pairs"></ul>
+  </section>
+</main>
+<footer class="frame footer"><strong>FSDP Skills</strong><p>Source admission and executable checks describe their recorded scope. Comparative model improvement requires separate evidence.</p><a href="https://github.com/Rave28/FSDP-Skills">Source repository</a></footer>
+<dialog id="detail" aria-labelledby="detail-title"><div class="dialog-bar"><form method="dialog"><button type="submit" class="control">Close</button></form></div><div id="detail-body"></div></dialog>
+<dialog id="basket" aria-labelledby="basket-title"><div class="dialog-bar"><form method="dialog"><button type="submit" class="control">Close</button></form></div><h2 id="basket-title">Selected Skills</h2><div id="basket-list"></div><label for="platform">Platform</label><select id="platform"><option value="codex">Codex</option><option value="claude">Claude Code</option><option value="zip">ChatGPT / Claude upload ZIP</option></select><p id="install-note"></p><pre><code id="commands"></code></pre><button type="button" class="control" id="copy-commands">Copy commands</button><a class="install-link" href="https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md">Platform instructions</a></dialog>
+<div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+</body></html>

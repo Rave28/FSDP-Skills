@@ -80,3 +80,10 @@ For local changes, use a separate copy under a distinct folder and frontmatter n
 | An upload fails | Check that the ZIP has exactly one top-level Skill folder and contains `SKILL.md`. Check host file limits, upload policy and scan status. |
 | The Skill loads but a tool fails | Read its script or reference contract and check dependency versions and host tool availability. Use the manual method if the Skill describes one. |
 | The agent chooses a different method | Select the Skill explicitly and give it an input that matches its description. Compare its actual output with a direct answer. |
+
+## Skill Explorer
+
+From the repository root, serve the static site with `python -m http.server 3000 --directory site`.
+Open `http://localhost:3000` to search, compare and select Skills. The install panel
+provides commands for a checked-out copy of the library. The [Markdown catalog](../catalog/README.md)
+works without JavaScript. See the [release guide](RELEASE.md) for Pages deployment.

@@ -30,6 +30,10 @@ jobs:
       - name: Validate generated catalog and relative documentation links
         run: |
           "$RUNNER_TEMP/fsdp-catalog/bin/python" -B tools/catalog.py check
+      - name: Stage the Skill Explorer
+        run: |
+          node --check site/app.js
+          python3 -B tools/build_site.py "$RUNNER_TEMP/fsdp-explorer"
       - name: W01 admitted Skill contract regressions
         run: |
           python3 -B -m unittest discover -s skills/feedback-to-method-memory/tests -v

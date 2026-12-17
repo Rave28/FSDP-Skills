@@ -39,3 +39,12 @@ Keep Issues and private vulnerability reporting enabled. Require pull requests a
 ## Final publication action
 
 After the release PR is merged and the disclosure and licensing conditions above are closed for the content GitHub will expose, open [Repository Settings](https://github.com/Rave28/FSDP-Skills/settings). Under **General → Danger Zone → Change repository visibility**, choose **Make public** and confirm the repository name. Tag the reviewed commit and publish the release notes against it. [Release workflow and rollback](WORKFLOW.md)
+
+## Skill Explorer on GitHub Pages
+
+After the visibility and disclosure conditions above are satisfied and publication
+is authorized, select **Settings → Pages → GitHub Actions**, then run **Deploy Skill
+Explorer** from **Actions** on `main` with the publication confirmation selected.
+The workflow publishes the static `site/` directory. Use
+[`site/assets/social-preview.png`](../site/assets/social-preview.png) for the
+GitHub social preview and the description and topics above for the repository profile.
