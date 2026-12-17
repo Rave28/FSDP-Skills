@@ -10,7 +10,7 @@ FSDP Skills gives researchers, engineers, developers and other practitioners con
 [![Agent Skills format](https://img.shields.io/badge/format-Agent%20Skills-157a75)](https://agentskills.io/specification)
 [![MIT terms for original work](https://img.shields.io/badge/original%20work-MIT-24496b)](LICENSE)
 
-[Quick start](#quick-start) · [All Skills](#all-skills) · [Examples](#start-with-your-problem) · [Skill Explorer](docs/INSTALL.md#skill-explorer) · [Documentation](docs/ARCHITECTURE.md) · [Contribute](CONTRIBUTING.md)
+[All Skills](#all-skills) · [Quick start](#quick-start) · [Skill Explorer (local preview)](docs/INSTALL.md#skill-explorer) · [Examples](#start-with-your-problem) · [Documentation](docs/ARCHITECTURE.md) · [Contribute](CONTRIBUTING.md) · [Citation](CITATION.cff)
 
 ## Start with your problem
 
@@ -24,7 +24,7 @@ FSDP Skills gives researchers, engineers, developers and other practitioners con
 
 ## Quick start
 
-Clone the repository when you have access and install a single Skill into a project. From the project root, with the library checked out next to the project:
+Start with [first-time setup](docs/INSTALL.md#first-time-setup) to clone the library and choose a receiving project. Install one Skill from a POSIX-compatible shell. From the receiving project, with `FSDP-Skills` checked out beside it:
 
 ```sh
 mkdir -p .agents/skills
@@ -35,6 +35,8 @@ test ! -e .agents/skills/target-first-inference &&
 In Codex, select `$target-first-inference` and enter “Two schedules share an unknown delay. Under these constraints, can either schedule be certified better for every compatible delay?” Provide your constraints, observations and decision rule. The [installation guide](docs/INSTALL.md) covers ChatGPT and Claude, selective ZIP builds, composition and troubleshooting.
 
 ## All Skills
+
+Find a Skill by capability, browse the categories below, or use the [interactive local Explorer](docs/INSTALL.md#skill-explorer). Each row provides a human-facing guide and the agent-facing `SKILL.md`. Admission and reconciliation describe source status, not an efficacy rating. Follow any source-only restriction before installation.
 
 <!-- BEGIN GENERATED SKILL DIRECTORY -->
 **193 Skills across 14 categories.**

@@ -2,6 +2,24 @@
 
 Choose one Skill from the [catalog](../catalog/README.md). Read its activation guidance, resources and evidence limits. Copy the whole Skill folder so relative paths still work. The catalog shows any owner-scope or redistribution hold. Only distribute a Skill whose rights are clear.
 
+## First-time setup
+
+While the repository is private, use a GitHub account with repository access. Clone it into your intended workspace using your existing Git authentication:
+
+```sh
+git clone https://github.com/Rave28/FSDP-Skills.git
+```
+
+For example, if you have a receiving project beside the checkout, your workspace looks like this:
+
+```text
+workspace/
+├── FSDP-Skills/
+└── my-project/
+```
+
+Run catalog searches, packaging and the Explorer server from `FSDP-Skills/`. Run the Codex and Claude Code copy commands from `my-project/`. Commands below use a POSIX-compatible shell (for example Bash or Git Bash).
+
 ## Find a Skill
 
 Use your browser's find function in the [catalog](../catalog/README.md), or search the source index with Python 3.10+ and PyYAML:
@@ -83,7 +101,19 @@ For local changes, use a separate copy under a distinct folder and frontmatter n
 
 ## Skill Explorer
 
-From the repository root, serve the static site with `python -m http.server 3000 --directory site`.
-Open `http://localhost:3000` to search, compare and select Skills. The install panel
-provides commands for a checked-out copy of the library. The [Markdown catalog](../catalog/README.md)
-works without JavaScript. See the [release guide](RELEASE.md) for Pages deployment.
+From the repository root, start a local-only preview:
+
+```sh
+python -m http.server 3000 --bind 127.0.0.1 --directory site
+```
+
+Open [http://127.0.0.1:3000](http://127.0.0.1:3000) on the same machine. Stop the server with Ctrl+C when finished. If port 3000 is busy, choose another unused local port and open the matching URL.
+
+1. Search for a capability (for example, `uncertainty measurement`) or filter by category and tags.
+2. Open a Skill to inspect its activation guidance, resources and evidence status.
+3. Select one or more eligible Skills, open **Selection**, choose your platform and copy the installation commands.
+4. Review the commands before running them. For an upload ZIP, run them from the library checkout; for Codex or Claude Code, run them from the receiving project.
+
+Source-only Skills can be inspected but are not selectable for installation through the Explorer. The [Markdown catalog](../catalog/README.md) and [static directory](../site/directory.html) provide alternative browsing paths.
+
+Keep the preview local while the repository is private. Do not expose the server through a public tunnel, shared preview or Pages deployment without publication authorization. See the [release guide](RELEASE.md) for the deployment procedure.
