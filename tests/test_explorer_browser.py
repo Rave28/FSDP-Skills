@@ -32,7 +32,10 @@ function check(ok, label) { if (!ok) throw Error(label); }
     for (const width of [320,375,768,1280]) {
       doc = await loadFrame(width);
       check(doc.defaultView.innerWidth === width, "viewport " + width);
-      check(el("#results h3 a"), "catalog");
+      for (let tries = 0; tries < 100 && !el("#results h3 a"); tries++) {
+        await new Promise(resolve => setTimeout(resolve, 10));
+      }
+      check(el("#results h3 a"), "catalog at " + width);
       check(doc.documentElement.scrollWidth <= width, "overflow at " + width);
       check(el("#filters").open === (width > 760), "filters at " + width);
     }
@@ -49,6 +52,8 @@ function check(ok, label) { if (!ok) throw Error(label); }
       input.dispatchEvent(new Event("input", {bubbles:true}));
       el("#filter-form").requestSubmit();
     }
+    search("heat recovery");
+    check(el("#results h3 a").href.includes("energy-and-exergy-system-design"), "multiword ranking");
     search("target-first-inference");
     check(doc.activeElement === el("#results h3 a"), "focus first result");
     doc.activeElement.click();

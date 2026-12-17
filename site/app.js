@@ -118,10 +118,13 @@ function matches() {
       const score = (query && title.includes(query) ? 25 : 0) + terms.reduce((sum, term) =>
         sum + (tokens(title).includes(term) ? 7 : facets.includes(term) ? 4 : description.includes(term) ? 2 :
           description.some(word => term.length > 4 && word.startsWith(term)) ? 1 : 0), 0);
-      return {item, score};
+      // A match for both "heat" and "recovery" outranks a title matching only "recovery".
+      const vocabulary = new Set([...tokens(title), ...facets, ...description]);
+      const coverage = terms.filter(term => vocabulary.has(term)).length;
+      return {item, score, coverage};
     })
     .filter(value => !query || value.score > 0)
-    .sort((a, b) => (state.sort === "relevance" ? b.score - a.score :
+    .sort((a, b) => (state.sort === "relevance" ? b.coverage - a.coverage || b.score - a.score :
       state.sort === "category" ? a.item.category.localeCompare(b.item.category) : 0) ||
       a.item.title.localeCompare(b.item.title) || a.item.name.localeCompare(b.item.name))
     .map(value => value.item);
