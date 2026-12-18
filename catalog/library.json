@@ -107,7 +107,7 @@
     },
     {
       "files": {
-        "README.md": "5f41f1fb0596dea4fccf46286ce4a63a1b52188ae44d27db1ae96a863720fd49",
+        "README.md": "060b4f1f46b78508817ca50041482464cf6fcfde03eaf7129a5f428202e9ca32",
         "SKILL.md": "ea667093eec53bac9a51aee8d9f1e910b010e65165645e3e738436a76796170d",
         "agents/openai.yaml": "6a7b49ff8fe036641675fda7e1137a48e765e657cf091fdc063dcfd7e8f49972",
         "references/acceptance.md": "3f53c5504fa170528715a5991721208ab527a17e2bcaf1775719453751a6b6d3",
@@ -122,7 +122,7 @@
     },
     {
       "files": {
-        "README.md": "612bc705cde7f58db37491a28f1de889fb6216edb28acb76e7dc4239668750c9",
+        "README.md": "2e04e5fac939bf02e1970184497dc4b230df9d5a152bba413d6e5f24ecdcc802",
         "SKILL.md": "0d85a99b78ddbb21b26a1f246babaaee70d60ce302a89a896f4606fa42c00a29",
         "agents/openai.yaml": "e333e24864c23edf689153ee387a96a151a11a7b79f4736ba655f50b95a954fa",
         "references/semantic-composition.md": "932f7d1d5765b815b8a1ebb782037561695074b35e940ec4e09fcd8f328f0e23",
