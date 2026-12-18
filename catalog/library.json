@@ -257,7 +257,7 @@
     },
     {
       "files": {
-        "README.md": "f41c4d14f1c80be3a01bfeed364747a850f3507e54eb9e3bbe99c8c2ae33bc32",
+        "README.md": "f3def282e93465d4c5a1f39bfcb98cb28d58c71072a7566613970c3cfe7fb25a",
         "SKILL.md": "1566e4a737fc305c91b98c206621cba7ba80ec08599370040beadae1b16d22ba",
         "agents/openai.yaml": "5cc5d6cc54a52591b1dd02121a95f6db86465a39c36cd5943ae8c36721111173",
         "references/examples-and-tests.md": "ca4e78692214750d354729721e3be62a470851de4ba31ba4f75ee0fd5ade5851",

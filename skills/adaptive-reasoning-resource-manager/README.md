@@ -9,15 +9,13 @@
 
 Adapt reasoning workflow, retrieval, context fidelity, available tools, checkpoints and verification while completing substantial tasks. Use for multi-step research or engineering, lengthy or interrupted work, competing execution routes, repeated tool/context overhead, and cases where compression or simplification may lose critical evidence or current constraints. Use when asked to improve reasoning-resource use without changing the task goal. Do not invoke for routine direct answers, straightforward one-off work, or a specialist's already sufficient workflow. Do not assume control of hidden thinking, token meters, cache settings or account-wide behavior.
 
-Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability,
- expected deliverables and limitations.
+Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
 ## Installation and evidence
 
 Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `adaptive-reasoning-resource-manager`. Use explicit selection for the first trial.
 
-Source status describes repository admission. Consult the Skill and its references
- for assumptions, validation and result scope.
+Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
 [References](references) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
