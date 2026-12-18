@@ -1,7 +1,7 @@
 # Discrete Event Supervisory Synthesis
 
 <!-- BEGIN GENERATED SKILL GUIDE -->
-**Physics and scientific modeling** · 1.2 · Reconciled source
+**Physics and scientific modeling** · 1.3 · Reconciled source
 
 [Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 

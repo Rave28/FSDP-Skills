@@ -1720,8 +1720,8 @@
     },
     {
       "files": {
-        "README.md": "329f7086aab51248ec65b61176a2d2f870e1dc0fff3a6616f332b4b16e0c9f36",
-        "SKILL.md": "653c025f779252efeaedb50dc5a50c71724fa711374254f68475f71ee64593f5",
+        "README.md": "572e94c3af8a215d401fa3d31c698a486a9f79913f7e63ac267aa5a589b41703",
+        "SKILL.md": "b38858faa015392f8993d104edff5b7e7b13a3e2a697c1e5a7909d813f811703",
         "agents/openai.yaml": "f1d8532601707dad3b372160b8871112da5e8efd2fbfb36561f47153021ecdc9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/hybrid-adversary.json": "ffc075f24180576d1f7682e11bfb17802dee12ac7da02d4c1f7f068b91f1bf5c",
@@ -1731,24 +1731,28 @@
         "examples/ordering-impossible.json": "5b77eb3351c2711c36747cb1f7f3f8d4a61464e4e1031113b358768cb947cb30",
         "examples/ordering-protected.json": "67d6f9460eb99313c6a8d0e2eba3c709eae730620ac1e8a021f5a226e98b703f",
         "examples/ordering-repair.json": "ec46b21bac330cb4cafba5937e1e5e41d088dea3e524fa617da482d032ca0349",
+        "examples/recovery-ambiguous-effect.json": "8d33558556b104a751da76df0f86ad0d696e5b1606858133e86163af1d1c19fd",
         "examples/termination.json": "a865e6062aba47853dabe835ea76ddf70dca133c36632627e851ca0e3b234e41",
+        "references/belief-reach-avoid-contract.md": "851c9f4cc60e283e5299b4b5ae954754710266d579367bd4a5d1c3edcbac3839",
         "references/hybrid-interval-contract.md": "9415abb3daa63fceca0c3af2aeb3ea56f9f8152754dd60b7e52895e03cf94a3f",
         "references/partial-order-contract.md": "e68ca47b112e42777b0198e4667964a260c56703b9ee5a041be0b71a33e04e8d",
         "references/supervisory-contract.md": "b12de6ab80b81e4816c51f5a06f6c42cb35dc1add654027c0347dcd7780ce1b6",
+        "scripts/belief_reach_avoid.py": "e10cb6908d021c6ad5553be7cd53e46cc14760d89db1c0c4ba929fdd6b234c22",
         "scripts/exact_io.py": "4394b08d1b3d73f0762b47f014f049f41b52ed5983aecfc02f06e667b3446f6d",
         "scripts/hybrid_supervisor.py": "1aa0478e0e8d0b2c41b6f55baae32d7ed8840c40f57722f56541efbd59b3b693",
         "scripts/partial_order.py": "1c97e208fc0eb3d4965ab45a47c8283496635626df9aeb38876f923e89562215",
         "scripts/supervisor.py": "0f466cf19845cd141fe7626d909a4451e14fa5725a6e75bc2c2d029087c19cf3",
+        "tests/test_belief_reach_avoid.py": "c42524e0debe09636086f6b680dcc487af9c43cfde7b454e3a3d2da626b53ce7",
         "tests/test_hybrid_supervisor.py": "3ce20a0e3b8b2d6f27fc7a4e03776e95d73e566129404d2c111a83c0c66a77b9",
         "tests/test_partial_order.py": "f6e645c0d9871c7052fe746a5dee67ec3a1898564bc86bc7851799489c701f92",
         "tests/test_supervisor.py": "a0d5b409d87255366d9046b85c9e0c8bc9a88f2b2ac05713b56b355789ead616"
       },
-      "last_change_note": "Keep complete current v1.2 exactly: retains full-observation nonblocking and termination, observation audit, scalar hybrid reach-avoid and partial-order concurrency repair. Two complete historical trees and three ZIPs verified; icon-only delta from backup and v1.2 historical tree. All 29 original methods and eight CLI outputs preserved; cross-owner changed-action and uncontrollable-retry witnesses.",
+      "last_change_note": "Add bounded action-selected nondeterministic belief reach-avoid with exact observation-history policy and all-action obstruction, preserving all 22 baseline paths and 29 inherited tests. Six new tests include 512 direct concrete-trace comparisons and path/obstruction replay. Finite declared model only; no real authority, deployment or model-uplift claim.",
       "name": "discrete-event-supervisory-synthesis",
       "native_installation": "NOT_VERIFIED",
       "source": "provenance/reconciliation/discrete-event-supervisory-synthesis.json",
       "status": "ADMITTED",
-      "version": "1.2"
+      "version": "1.3"
     },
     {
       "files": {
