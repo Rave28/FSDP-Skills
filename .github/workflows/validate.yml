@@ -507,4 +507,5 @@ jobs:
           echo "$RUNNER_TEMP/tdap-browser" >> "$GITHUB_PATH"
       - name: TDAP original rendering and package contracts
         working-directory: skills/technical-diagram-and-arabic-publishing
-        run: "$RUNNER_TEMP/tdap/bin/python" -B -m unittest discover -s tests -v
+        run: |
+          "$RUNNER_TEMP/tdap/bin/python" -B -m unittest discover -s tests -v
