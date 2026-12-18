@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
+- [Analyse de veille stratégique](https://github.com/Rave28/FSDP-Skills/blob/main/skills/analyse-veille-strategique/README.md)
 - [Market Mechanism Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/market-mechanism-discovery/README.md)
 - [Multi-Objective Decision Lens](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multi-objective-decision-lens/README.md)
-- [Community Mediation & Institutional Dialogue](https://github.com/Rave28/FSDP-Skills/blob/main/skills/community-mediation-and-dialogue/README.md)
 <!-- END GENERATED SKILL GUIDE -->

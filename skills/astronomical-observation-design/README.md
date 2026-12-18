@@ -27,5 +27,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Geospatial & Spatiotemporal Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/geospatial-spatiotemporal-reasoning/README.md)
 - [Signal & Inverse Operator Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/signal-inverse-operator-design/README.md)
-- [Continuum Field & Variational Mechanics](https://github.com/Rave28/FSDP-Skills/blob/main/skills/continuum-field-variational-mechanics/README.md)
+- [Material Microstructure And Homogenization](https://github.com/Rave28/FSDP-Skills/blob/main/skills/material-microstructure-and-homogenization/README.md)
 <!-- END GENERATED SKILL GUIDE -->

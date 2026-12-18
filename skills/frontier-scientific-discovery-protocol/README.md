@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Certified Generative Observer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/certified-generative-observer/README.md)
 - [Constraint-Guided Constructive Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/constraint-guided-constructive-synthesis/README.md)
+- [Certified Generative Observer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/certified-generative-observer/README.md)
 - [FSDP Creativity First](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-creativity-first/README.md)
 <!-- END GENERATED SKILL GUIDE -->

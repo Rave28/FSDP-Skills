@@ -1,0 +1,150 @@
+{
+  "current_documentary_gate": {
+    "adaptive": 0,
+    "fixed": 0,
+    "model": {
+      "capacity": 0,
+      "deadline": 1,
+      "initial": [
+        "no_admitted_G0_receipt"
+      ],
+      "operations": {},
+      "states": {
+        "no_admitted_G0_receipt": {
+          "observe": {},
+          "terminal": [
+            "HOLD_FIELD_PREPARE_LOCAL"
+          ]
+        }
+      },
+      "terminals": {
+        "HOLD_FIELD_PREPARE_LOCAL": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        },
+        "REFER_FOR_TRIAL_A_SCOPE_REVIEW": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        }
+      }
+    }
+  },
+  "hypothetical_receipt_routing": {
+    "adaptive": 2,
+    "fixed": 2,
+    "model": {
+      "capacity": 2,
+      "deadline": 3,
+      "initial": [
+        "qualified|qualified",
+        "qualified|missing_or_not_qualified",
+        "missing_or_not_qualified|qualified",
+        "missing_or_not_qualified|missing_or_not_qualified"
+      ],
+      "operations": {
+        "G0_receipt": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "scope_receipt": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "missing_or_not_qualified|missing_or_not_qualified": {
+          "observe": {
+            "G0_receipt": [
+              [
+                "missing_or_not_qualified",
+                "missing_or_not_qualified|missing_or_not_qualified"
+              ]
+            ],
+            "scope_receipt": [
+              [
+                "missing_or_not_qualified",
+                "missing_or_not_qualified|missing_or_not_qualified"
+              ]
+            ]
+          },
+          "terminal": [
+            "HOLD_FIELD_PREPARE_LOCAL"
+          ]
+        },
+        "missing_or_not_qualified|qualified": {
+          "observe": {
+            "G0_receipt": [
+              [
+                "qualified",
+                "missing_or_not_qualified|qualified"
+              ]
+            ],
+            "scope_receipt": [
+              [
+                "missing_or_not_qualified",
+                "missing_or_not_qualified|qualified"
+              ]
+            ]
+          },
+          "terminal": [
+            "HOLD_FIELD_PREPARE_LOCAL"
+          ]
+        },
+        "qualified|missing_or_not_qualified": {
+          "observe": {
+            "G0_receipt": [
+              [
+                "missing_or_not_qualified",
+                "qualified|missing_or_not_qualified"
+              ]
+            ],
+            "scope_receipt": [
+              [
+                "qualified",
+                "qualified|missing_or_not_qualified"
+              ]
+            ]
+          },
+          "terminal": [
+            "HOLD_FIELD_PREPARE_LOCAL"
+          ]
+        },
+        "qualified|qualified": {
+          "observe": {
+            "G0_receipt": [
+              [
+                "qualified",
+                "qualified|qualified"
+              ]
+            ],
+            "scope_receipt": [
+              [
+                "qualified",
+                "qualified|qualified"
+              ]
+            ]
+          },
+          "terminal": [
+            "REFER_FOR_TRIAL_A_SCOPE_REVIEW"
+          ]
+        }
+      },
+      "terminals": {
+        "HOLD_FIELD_PREPARE_LOCAL": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        },
+        "REFER_FOR_TRIAL_A_SCOPE_REVIEW": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "analyse-veille-strategique",
+  "version": "V1.5",
+  "source_snapshot": "5eac008510d65a42513235f34099dfb3fb469468",
+  "source_tree": "cefc6fcc3d4531fe5345398237bdf4ce4651baab",
+  "base_main": "5cf24eb74c67c4a38f6c2fc98f8f2dd5254ce2a9",
+  "status": "source_admission_candidate",
+  "original_icon_replaced": true,
+  "native_installation": "NOT_VERIFIED",
+  "notes": "Recovered complete source; original tree pinned; repository icon substituted; scoped safety and dependency changes documented."
+}

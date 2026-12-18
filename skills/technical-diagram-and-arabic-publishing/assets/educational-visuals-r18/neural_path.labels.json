@@ -1,0 +1,57 @@
+[
+  {
+    "box": [
+      27,
+      164,
+      213,
+      32
+    ],
+    "text": "عضلة اليد",
+    "font_size": 24,
+    "direction": "rtl"
+  },
+  {
+    "box": [
+      405,
+      164,
+      200,
+      32
+    ],
+    "text": "المخ",
+    "font_size": 24,
+    "direction": "rtl"
+  },
+  {
+    "box": [
+      795,
+      164,
+      200,
+      32
+    ],
+    "text": "العين",
+    "font_size": 24,
+    "direction": "rtl"
+  },
+  {
+    "box": [
+      250,
+      46,
+      150,
+      38
+    ],
+    "text": "المسار 2",
+    "font_size": 22,
+    "direction": "rtl"
+  },
+  {
+    "box": [
+      612,
+      46,
+      180,
+      38
+    ],
+    "text": "المسار 1",
+    "font_size": 22,
+    "direction": "rtl"
+  }
+]

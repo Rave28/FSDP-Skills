@@ -1,0 +1,150 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Synthetic example: vendor feature announcement",
+      "locator": "synthetic fixture, no external evidence",
+      "access": "synthetic",
+      "published": null,
+      "retrieved": null,
+      "origin": "fixture-1",
+      "revision_id": "synthetic-r1"
+    }
+  ],
+  "signals": [
+    {
+      "id": "FV1",
+      "axis": "Technologique",
+      "claim": "Hypothetical offline capability merits a feasibility check",
+      "sources": [
+        "S1"
+      ],
+      "status": "hypothetical",
+      "evidence": "weak",
+      "impact": 4,
+      "urgency": 4,
+      "priority": 16,
+      "rationale": "Illustrative major effect and near-term decision",
+      "limits": "Synthetic example; no field or market evidence"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D1",
+      "signals": [
+        "FV1"
+      ],
+      "action": "verify",
+      "owner": "Technology analyst (proposed)",
+      "review": "Before selecting product scope",
+      "criterion": "Document comparable actual offline capabilities and user needs",
+      "rationale": "Do not infer adoption from capability",
+      "authorization": "proposed",
+      "status": "proposed"
+    }
+  ],
+  "strategic_intelligence": {
+    "version": "1.1",
+    "decision_context": [
+      {
+        "decision_id": "D1",
+        "decision_cutoff": "2026-12-02T10:00:00Z",
+        "completion_deadline": "2026-12-03T12:00:00Z",
+        "alternatives": [
+          "hold",
+          "test"
+        ],
+        "objectives": [
+          "Check the hypothetical functionality without claiming demand"
+        ],
+        "constraints": [
+          "No real commitments; synthetic example"
+        ]
+      }
+    ],
+    "evidence_trace": [
+      {
+        "id": "E1",
+        "decision_id": "D1",
+        "signal_id": "FV1",
+        "source_id": "S1",
+        "source_revision_id": "synthetic-r1",
+        "passage": "Synthetic example, no original observation",
+        "scope": "Toy scenario only",
+        "relation": "context",
+        "use": "context",
+        "published_at": null,
+        "known_by": null,
+        "verified_at": null,
+        "provenance_group": "fixture-1",
+        "semantic_review": "pending"
+      }
+    ],
+    "actionability": [
+      {
+        "decision_id": "D1",
+        "worlds_scope": "examples_only",
+        "assumptions": "Fictional serial clock worlds only; no actual authorization or evidence validation.",
+        "fallback": "Keep the hypothesis for later investigation.",
+        "worlds": [
+          {
+            "id": "W1",
+            "published_at": "2026-12-01T08:00:00Z",
+            "known_by": "2026-12-01T09:00:00Z",
+            "verified_at": "2026-12-01T10:00:00Z",
+            "decision_at": "2026-12-01T11:00:00Z",
+            "remaining_duration_seconds": 7200
+          },
+          {
+            "id": "W2",
+            "published_at": "2026-12-01T08:00:00Z",
+            "known_by": "2026-12-02T09:00:00Z",
+            "verified_at": "2026-12-02T11:00:00Z",
+            "decision_at": "2026-12-02T12:00:00Z",
+            "remaining_duration_seconds": 7200
+          }
+        ]
+      }
+    ],
+    "decision_discriminators": [
+      {
+        "decision_id": "D1",
+        "worlds_scope": "examples_only",
+        "worlds": [
+          {
+            "id": "W1",
+            "interpretation": "Unmet user need may exist",
+            "acceptable_actions": [
+              "hold",
+              "test"
+            ]
+          },
+          {
+            "id": "W2",
+            "interpretation": "Existing alternatives may already suffice",
+            "acceptable_actions": [
+              "hold"
+            ]
+          }
+        ],
+        "observation": "Compare the same task on the current alternatives and identify user need; no test performed"
+      }
+    ],
+    "outcomes": [
+      {
+        "id": "K1",
+        "decision_id": "D1",
+        "denominator_definition": "Ten fictional eligible observations",
+        "measurement_scope": "Synthetic fixed-cohort arithmetic, not test outcomes",
+        "source_ids": [
+          "S1"
+        ],
+        "eligible_count": 10,
+        "observed_count": 5,
+        "verified_success_count": 4,
+        "failure_count": 1,
+        "unknown_count": 5
+      }
+    ]
+  }
+}

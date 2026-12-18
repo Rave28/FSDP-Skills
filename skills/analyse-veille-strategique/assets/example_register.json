@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {"id":"S1","title":"Synthetic example: vendor feature announcement","locator":"synthetic fixture, no external evidence","access":"synthetic","published":null,"retrieved":null,"origin":"fixture-1"}
+  ],
+  "signals": [
+    {"id":"FV1","axis":"Technologique","claim":"Hypothetical offline capability merits a feasibility check","sources":["S1"],"status":"hypothetical","evidence":"weak","impact":4,"urgency":4,"priority":16,"rationale":"Illustrative major effect and near-term decision","limits":"Synthetic example; no field or market evidence"}
+  ],
+  "decisions": [
+    {"id":"D1","signals":["FV1"],"action":"verify","owner":"Technology analyst (proposed)","review":"Before selecting product scope","criterion":"Document comparable actual offline capabilities and user needs","rationale":"Do not infer adoption from capability","authorization":"proposed","status":"proposed"}
+  ]
+}

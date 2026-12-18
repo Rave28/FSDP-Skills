@@ -119,7 +119,7 @@ Expand a category below to see its linked Skill guides and short capability desc
 Source status records provenance; it does not rate model performance. Observe all **source only** restrictions before installation or redistribution.
 
 <!-- BEGIN GENERATED SKILL DIRECTORY -->
-**197 Skills across 14 categories.**
+**201 Skills across 14 categories.**
 
 [Additional library Skills](#additional-library-skills) · [Agent reasoning and execution](#agent-reasoning-and-execution) · [Business and strategy](#business-and-strategy) · [Culture and creative practice](#culture-and-creative-practice) · [Engineering and systems](#engineering-and-systems) · [Knowledge and continuity](#knowledge-and-continuity) · [Learning and communication](#learning-and-communication) · [Mathematics and formal reasoning](#mathematics-and-formal-reasoning) · [Optimization and decisions](#optimization-and-decisions) · [Physics and scientific modeling](#physics-and-scientific-modeling) · [Professional applications](#professional-applications) · [Scientific discovery](#scientific-discovery) · [Software engineering](#software-engineering) · [Statistics and inference](#statistics-and-inference)
 
@@ -161,8 +161,9 @@ Source status records provenance; it does not rate model performance. Observe al
 ### Business and strategy
 
 <details>
-<summary>Browse 5 Skills</summary>
+<summary>Browse 6 Skills</summary>
 
+- **[Analyse de veille stratégique](skills/analyse-veille-strategique/README.md)** — Professional strategic intelligence (analyse de veille strategique, intelligence economique, اليقظة الاستراتيجية والذكاء الاقتصادي) for any authorized project, organization, market, product or public service. [SKILL.md](skills/analyse-veille-strategique/SKILL.md) · Admitted source
 - **[Evidence-Led Entrepreneurial Product Discovery](skills/entrepreneurial-product-discovery/README.md)** — Construct and discriminate business offerings from a concrete customer problem when demand, willingness to commit, alternatives, deliverability and evidence quality change investment decisions. [SKILL.md](skills/entrepreneurial-product-discovery/SKILL.md) · Reconciled source
 - **[Market Mechanism Discovery](skills/market-mechanism-discovery/README.md)** — Construct market or exchange mechanisms that change how participants allocate scarce resources, reveal information, coordinate commitments, pay, settle or share risk. [SKILL.md](skills/market-mechanism-discovery/SKILL.md) · Reconciled source
 - **[Multi-Objective Decision Lens](skills/multi-objective-decision-lens/README.md)** — Analyze several feasible options when they advance different consequential objectives, trade off noncommensurable outcomes, or offer complementary secondary capabilities that one score or winner would hide. [SKILL.md](skills/multi-objective-decision-lens/SKILL.md) · Reconciled source
@@ -194,7 +195,7 @@ Source status records provenance; it does not rate model performance. Observe al
 ### Engineering and systems
 
 <details>
-<summary>Browse 25 Skills</summary>
+<summary>Browse 26 Skills</summary>
 
 - **[Astronomical Observation Design](skills/astronomical-observation-design/README.md)** — Construct astronomical observing and inference strategies when exposure integration, temporal phase coverage, geometry, instrument zero points, visibility or competing physical signal hypotheses change what observations can distinguish. [SKILL.md](skills/astronomical-observation-design/SKILL.md) · Reconciled source
 - **[Benign Formulation Design](skills/benign-formulation-design/README.md)** — Construct benign material and mixture formulations when composition, ingredient interactions, process conditions, competing functional properties or uncertain blending response change the attainable design. [SKILL.md](skills/benign-formulation-design/SKILL.md) · Reconciled source
@@ -221,6 +222,7 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Signal & Inverse Operator Design](skills/signal-inverse-operator-design/README.md)** — Construct discrete signal-processing and inverse measurement operators when sampling, convolution, aliasing, frequency response, nuisance rejection or correlated noise changes target recoverability. [SKILL.md](skills/signal-inverse-operator-design/SKILL.md) · Reconciled source
 - **[Simulation to Field Admission](skills/simulation-to-field-admission/README.md)** — Translate a mathematical, numerical, synthetic-data, or laboratory simulation result into a bounded real-measurement and field-evidence contract. [SKILL.md](skills/simulation-to-field-admission/SKILL.md) · Reconciled source
 - **[Spectral Graph & Operator Design](skills/spectral-graph-and-operator-design/README.md)** — Construct spectral graph and operator designs when collective modes, diffusion, algebraic connectivity, edge placement or spectral thresholds change a scientific or engineering result. [SKILL.md](skills/spectral-graph-and-operator-design/SKILL.md) · Reconciled source
+- **[Water Network Sensor Research](skills/water-network-sensor-research/README.md)** — Develop mathematically and operationally scoped sensing questions and prototype designs for intermittent water-distribution networks, early leak or event detection, and hydraulic observability. [SKILL.md](skills/water-network-sensor-research/SKILL.md) · Admitted source · **Source only (owner scope)**
 
 [Back to categories](#all-skills)
 
@@ -267,12 +269,13 @@ Source status records provenance; it does not rate model performance. Observe al
 ### Learning and communication
 
 <details>
-<summary>Browse 5 Skills</summary>
+<summary>Browse 6 Skills</summary>
 
 - **[Adaptive Diagnostic Learning](skills/adaptive-diagnostic-learning/README.md)** — Develop understanding through adaptive questions, rival error explanations, targeted instruction and fresh transfer. [SKILL.md](skills/adaptive-diagnostic-learning/SKILL.md) · Reconciled source
 - **[Curriculum and Training Design](skills/curriculum-and-training-design/README.md)** — Construct usable courses, workshops and training packets when several learning objectives, session limits, available resources, differentiated entry routes, localized materials and independent assessment need to fit one delivery plan. [SKILL.md](skills/curriculum-and-training-design/SKILL.md) · Reconciled source
 - **[Human Writing Craft](skills/human-writing-craft/README.md)** — Use when drafting, rewriting, editing, reviewing, or coaching natural, precise, audience-aware prose in Arabic, English, French, and other supported languages. [SKILL.md](skills/human-writing-craft/SKILL.md) · Reconciled source
 - **[Multilingual Localization & Terminology](skills/multilingual-localization-terminology/README.md)** — Construct localized multilingual products, interfaces, technical explanations and creative materials when recurring concept identity, operational states, locale-specific language, layout or terminology consistency materially changes meaning. [SKILL.md](skills/multilingual-localization-terminology/SKILL.md) · Reconciled source
+- **[الرسم التقني والإخراج العربي الاحترافي](skills/technical-diagram-and-arabic-publishing/README.md)** — Produce and repair educational and technical illustrations, scientific cutaways, reusable clip art, and source-bound image integration. [SKILL.md](skills/technical-diagram-and-arabic-publishing/SKILL.md) · Admitted source
 - **[Visual Explanation & Information Design](skills/visual-explanation-and-info-design/README.md)** — Construct a visual representation that makes a scientific, statistical, causal, temporal, spatial or conceptual distinction recoverable by a particular audience. [SKILL.md](skills/visual-explanation-and-info-design/SKILL.md) · Reconciled source
 
 [Back to categories](#all-skills)
@@ -407,7 +410,7 @@ Source status records provenance; it does not rate model performance. Observe al
 ### Software engineering
 
 <details>
-<summary>Browse 23 Skills</summary>
+<summary>Browse 24 Skills</summary>
 
 - **[API And Interface Design](skills/api-and-interface-design/README.md)** — Guides stable API and interface design. [SKILL.md](skills/api-and-interface-design/SKILL.md) · Reconciled source
 - **[Browser Testing With Devtools](skills/browser-testing-with-devtools/README.md)** — Test browser-facing behavior using an actually available, authorized browser inspection or automation interface. [SKILL.md](skills/browser-testing-with-devtools/SKILL.md) · Reconciled source
@@ -420,6 +423,7 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Documentation And ADRS](skills/documentation-and-adrs/README.md)** — Record consequential architecture, interface, implementation and research/project decisions with source identity, rationale, alternatives, scope and change history. [SKILL.md](skills/documentation-and-adrs/SKILL.md) · Reconciled source
 - **[Doubt Driven Development](skills/doubt-driven-development/README.md)** — Challenge consequential assumptions, hidden incompatibilities and failure modes during development before relying on a decision, design, or correctness claim. [SKILL.md](skills/doubt-driven-development/SKILL.md) · Reconciled source
 - **[Frontend UI Engineering](skills/frontend-ui-engineering/README.md)** — Builds production-quality UIs. [SKILL.md](skills/frontend-ui-engineering/SKILL.md) · Reconciled source
+- **[Git Workflow And Versioning](skills/git-workflow-and-versioning/README.md)** — Structures git workflow practices. [SKILL.md](skills/git-workflow-and-versioning/SKILL.md) · Admitted source
 - **[Human Factors & Usability Engineering](skills/human-factors-and-usability-engineering/README.md)** — Construct and assess interaction designs when users can misperceive system state, confuse actions or modes, lose context after interruption, or be unable to correct consequential errors. [SKILL.md](skills/human-factors-and-usability-engineering/SKILL.md) · Reconciled source
 - **[Incremental Implementation](skills/incremental-implementation/README.md)** — Delivers changes incrementally. [SKILL.md](skills/incremental-implementation/SKILL.md) · Reconciled source
 - **[Observability And Instrumentation](skills/observability-and-instrumentation/README.md)** — Instruments code so production behavior is visible and diagnosable. [SKILL.md](skills/observability-and-instrumentation/SKILL.md) · Reconciled source

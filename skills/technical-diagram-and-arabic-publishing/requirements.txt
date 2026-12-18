@@ -1,0 +1,8 @@
+# Optional TDAP rendering/CAD/test lanes; install in an isolated environment.
+Pillow
+PyMuPDF
+defusedxml
+CairoSVG
+WeasyPrint
+playwright
+cadquery

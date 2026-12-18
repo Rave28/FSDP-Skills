@@ -163,7 +163,7 @@
     },
     {
       "files": {
-        "README.md": "0a8f5d2552258b8f2046670432e2e50901cf642216241824b7e972fa78a53d4b",
+        "README.md": "49c7a8a5dd0a5f9cf67c08b24c67c5c55f370401fc909546a9948f9ad661281a",
         "SKILL.md": "73f1fba2e7ec18b5b125d625744df888268899657998c269078abe7c4723d55d",
         "agents/openai.yaml": "9ccc864886cf4d8adec2d691d01c9377bde7b9bb721d8be10992201aceb1b3c0",
         "assets/cognitive-studio-template.html": "b9d839f0ccdbad358e0802018775fef875ff0629a7081705fdf606356d725162",
@@ -453,6 +453,121 @@
     },
     {
       "files": {
+        "README.md": "19d80904ebde7613f714bde9cdf7c0e125149818b4bf6617e0e7caa614d7a062",
+        "SKILL.md": "18bd3c3d601973f4de3dda9a5565da3ddaf3d5026d7bbb75c00575202ec61111",
+        "agents/openai.yaml": "9fc6fef07b8607cee93def2810dea0ed91384ba9272b52db7954f08a6aa2637b",
+        "assets/discovery-examples/adaptive-evidence.json": "658ec46f78fc5dbd8d96882c1ea15e5e8d504bf2615f79544b533a491ebfc5e2",
+        "assets/discovery-examples/economics.json": "def143084b26cebbc3f08c7f404ca67ef07962b1973518ed09851996fc058858",
+        "assets/discovery-examples/gate.json": "74ca7892e73a878e8081ffaf0317f9bd8a8ac3affd7600d65dc671bda47abfeb",
+        "assets/discovery-examples/joint-needs.json": "deece2cc6f8ecc5501738e8deba0c36dbdd4e0c8fb7f5e82f4f7158c683c1d5c",
+        "assets/discovery-examples/offer-portfolio.json": "1fbcff5ccec66eb0da2830099f06cacda80df8e889c191816c61d53032a8d278",
+        "assets/discovery-examples/paired-value.json": "6f54528877e5d22560f9f52e9bdb9dbd2c1b5311c07027b76c2ff2bfaa29ce7a",
+        "assets/discovery-examples/policy-claim.json": "91f8458afd68af45797029f26006b71a9d705ab77623a29738d909eaa6fd52aa",
+        "assets/discovery-examples/technical.json": "04abf12ed16a6a4466babc267ecf6cc18ee65cb4136fc741bc41c2677530c841",
+        "assets/example_register.json": "d2589369b93293189ec3e788e5c3bbc9a518d1348f51ecda64a84bc11b4430f0",
+        "assets/example_register_v1_1.json": "366dc7bfebe55c0141c17d60ced13c8ec758ab80957f7b5b1fb92a3230342013",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
+        "assets/membrane360-examples/apparent_loss.json": "28354c8d9a271ace234d45ed6469b449c47b26b7de58512501d75b4ef7b1399e",
+        "assets/membrane360-examples/expected-results.json": "50f93c7483b97cd4d73685cb49edc27c9b323084bdd5426409d3a45fe83c45c3",
+        "assets/membrane360-examples/field-input-template.csv": "0f65e3355aa895e4a4b594a2648cc6ba0d4a886f3a4b9384d367e3f23ae17142",
+        "assets/membrane360-examples/joint_balance_conflict.json": "fe7555e53c2fe4e1ec2218548f5767e3f3994fe7e0f5fc6e7b1356864f2ae7c8",
+        "assets/membrane360-examples/meter_gain_shift.json": "27cf23f9c5c69599c4400b1926feb7872de921b7aad6a64e0df012599d8e375e",
+        "assets/membrane360-examples/panel.json": "7e89295ca2b55ffbabc24688aa021b94397d1cd16bb4decd80e908f453d701d2",
+        "assets/membrane360-examples/panel_bundle.json": "83069e55e2e442723cae9ac004230d5cec16e99950271f71a7a3f99f988225ae",
+        "assets/membrane360-examples/pressure_only.json": "06093998d046fc9fa0d675cd61375872a40ef4be2813f65b4d422a9f532f35a3",
+        "assets/membrane360-examples/pump_A.json": "699be785f4240c006a669605253d2e15836c78d72092141e47535b0c3d122d88",
+        "assets/membrane360-examples/pump_B.json": "c63f4226fc03f87ab3bb48435a99bbf6f521d51904b269c07cd8cb5f1bafec82",
+        "assets/membrane360-examples/quality_exceeds.json": "d3f681b99053c1e5a45bea7f03e41fb5b79bb8c9207b8f9f1e604e63fac5fe6c",
+        "assets/membrane360-examples/quality_uncertain.json": "23cfa20bd45ef5ac4571da89d9b040b3d7a35da065ae68abbfe5d5e3f264ac63",
+        "assets/membrane360-examples/reference.json": "0b083fb04a471cbd5842c530d6f5da3f505825016c56044ce646addacf3417db",
+        "assets/membrane360-examples/revision_mismatch.json": "eca727377db1ca076dc3166fb8cedf8c7cb4562887051d51086cb791a88af647",
+        "assets/membrane360-examples/temperature_only.json": "554cec38168b99c1170d9d2091307e24b3cc8e666f252964bb4b9351b8c9480e",
+        "assets/membrane360-examples/uncertain_threshold.json": "fe3c59f32bd558d1f436f7f671e8eccfdcef1a3c5436d0949ae85b20dad8bb4c",
+        "assets/opportunity-record.json": "b117e3c0ad1de388985b5607cb33f53bdcf9f23a47824f4db6e992b1e7b9ec3c",
+        "assets/register-template.json": "227d82afa23e2bd37d5ae43df1c01f309389419b7e2a115b9b0a4c7443608b4f",
+        "assets/source-regressions/ack-dynamic.json": "e875b3965f2f662a452cd53648a1da94886411070c19aaa385ab33c704c4f5e9",
+        "assets/source-regressions/bml01-overlap.json": "6f29feb68c311bff612efbcb9db4abeecb2f7de3797aafda2854723a0f658b9f",
+        "assets/source-regressions/bml02-recourse.json": "4f898c56eac21f7c3ff8ba58d7d001583d22f762ba38ec34acfdad33813b5dcd",
+        "assets/source-regressions/bml03-capacity.json": "04ad37a3b07f7166ffd17d6665801e4d6b3ef1b510fe42e48ebb9f015c9fdf82",
+        "assets/source-regressions/bml04-offers.json": "88ef208f268449271eaa221dbf02cba9457073e4ea04096fcf6a6930f11b4618",
+        "assets/source-regressions/bml05-dynamic.json": "af7d7536fc21df750b2d5aa1e2329db27d102b74a6adcbf4349320c00298a9fc",
+        "assets/source-regressions/bml06-economics.json": "f3fbeff0c81adea557c87fb8bc6bafdb3f3ffbe408ef51c5e3867797a0635f71",
+        "assets/source-regressions/bml06-gates.json": "498e471f0b01421d05be77edfed7b02cd9a5a076c3fb68f1a92ae789edc9c773",
+        "references/academic-mode.md": "7cd69817b58af99a3e2342212200c7af98ea4320de30d3509f5f9aca1ed9e19f",
+        "references/ack-information-design.md": "87906d95ba9325a94b3a3bd7654729b7c1953a5e73fb9e81d27cf6412bf5b4cb",
+        "references/ack-verification.md": "94f7e7ae3bdbeb3fe3b01502cbde05347240a559d905c86e6af51da380a54879",
+        "references/adaptive-discovery.md": "9b91caa2d9c21acd5e7d0aaeb93c95ad9891ea11065e72ec9bab81bd5a37fa3a",
+        "references/advanced-usage.md": "8e58bd58541c7a8834802c51def5ca028c33b42422ec427dcdc540bf09d7d0f9",
+        "references/candidate-evaluation.md": "02a6ddf55a92d80406dbb4b4eaca1699269fdaf8ef9d9fdc7974fa42503270ed",
+        "references/claim-and-transfer.md": "7b314e4fe3ad552d67fa67a87d6ab24bbbde5a15ddb33eed2651dd07732e2f57",
+        "references/claim-witness.md": "92d8b37133d0b14399b69a3595fb20ea6f46ae20d0b6bce487d787926e0e76ba",
+        "references/competition-and-demand.md": "99a15f0f88ee4606c9e844e0dd1f0d2b12f67bea295252796b5a1bbc7e183e4c",
+        "references/decision-intelligence.md": "8aa13605024a590889b073d59f6a93186fd14350fdbfcc889a2c5ddd3d9f773e",
+        "references/dynamic-acquisition.md": "efa96f40fa57e5aedb1aa3b6241e3a3607dc58124fab01ea15dd88a2c7564edc",
+        "references/dynamic-evidence.md": "5c46b6d79f038d1b4af58ebdd538f10efaa5b4457a017a89b2993fc535e1b489",
+        "references/evidence-and-ethics.md": "e3b82dbf4be69fae4c5436e129bb5b658895912e914bbd01f71fc6744f771ad1",
+        "references/foresight-and-discovery.md": "dff2f3403526f6f0ccc0eb71db51ac6e1eff5a6008c1035f4392fe5b3357680b",
+        "references/legacy-v1-2-entrypoint.md": "4481b725f485e11332e8dc26591d0f6b69cc8a6c3f456a754bb9173a0630dd19",
+        "references/membrane360-field.md": "21d891a614e77cb9799f98a2cdaa831bb2dc01e2df576eca8adeb6d468f4909f",
+        "references/membrane360-sources.md": "4a5616d567fc0be13ed4c080e5b263c34b4a1c6a22f794388a95b29f79a9a91a",
+        "references/membrane360.md": "7ad0d0b60c85090a9712033189235d306d6ac7a142c3de0f0030e7bdbe5cd775",
+        "references/methods.md": "b8cb958d358ea551a4215b9424611956cdd8c29f341055125f4b90f78467c693",
+        "references/offer-architecture.md": "5c37412375ad305cdfcd73bf8972bbd8f0bef1746435a7ce0fabaa1f28e035c5",
+        "references/operating-model.md": "929699de362a59bc8d81849b74a235353bb2864b50610167921f6471f656c8a3",
+        "references/operational-capital.md": "88f8b19cb4f6c1bac6e4ec706e7bbdc42831a8bda8ad2ddff84092797bf0671d",
+        "references/professional-workflow.md": "cfa0ba7f765967e7b376ce26f1d118c84e93d5a28447a57070087c6b7b79636d",
+        "references/register-schema-v1-1.md": "2fb882b122c8b8fad936832dffbb4c7a79d8dd8b6ca701fca7d948fade65adcb",
+        "references/register-schema.md": "f3f5d2980814ef2213e101aa49a81efcef038c914e7b2f15f3dab99ab170bc65",
+        "references/revision-and-learning.md": "daf9511bdc375f0f6f151b602abdb5b82a4d17b04d90ee9ce1ba59daa7ad0a9f",
+        "references/source-guide.md": "04e47498e42966c8c02e4e078f19774d9bed8ac120fc8c1ae4362b4fcd924f70",
+        "references/sustainable-value.md": "a7e33cb5fd51a272c22cd9898f92c47bac0ecb81d9593929505f468eb516449d",
+        "references/templates.md": "59ca3b9c1810ef08449b33b8e0b9f09dfb3f24a45906e718e73b2ab5ed07fd06",
+        "references/transfer-validation.md": "c62d6c29bd92cb1dd20b1d4a77d0636e8b6a67514f5853dfab966383c08da4e7",
+        "references/usage-prompts.md": "b487296c9338d8d15d0078b63ee5135ed11f50bc66fa0ee9a91ac5293a1ebcee",
+        "references/worked-cases.md": "e41f9cfdc3c12c8f88b34015e760b2e163affb5052088e226964b50727ce9f47",
+        "scripts/ack_math.py": "9ab32fb4775acef6e619145bac28792d1f15eeff6dcf4e37e9ff7a7c4f8a09e0",
+        "scripts/check_intelligence.py": "c0eec823d1e6d33f132df521e46b5fac8e776d0bf74c4d3483214151c8a43ca1",
+        "scripts/check_register.py": "18450a265a832fc6110772e63276f9bdcb205541b5973142771d52a00f5b566c",
+        "scripts/claim_witness.py": "c8101c826f4d0ea4e87bf3f8799c8df2d0b0dfc59fa0e89e91a83a52f707771a",
+        "scripts/claim_witness_e4.py": "4f09500cb0c02e8e76927825799c990226032e6c50c6ba754631551ccaa18b02",
+        "scripts/decision_math.py": "dbd80a0ea655fa1366135430c513b685372f6c8a845e57a4f65358f55ea94660",
+        "scripts/dynamic_policy.py": "60c7d2cbfec1869f421748aee94bdfad802f50bbb0802184bd5975137aeddcd8",
+        "scripts/dynamic_policy_e4.py": "05c555c49feb48df667b03ebe8c0ac4d22c31d97a51cd57306ca63117c283ab3",
+        "scripts/economic_value.py": "c853902b63f8f01045bfbb09a0db2c9f85d2752099baa8fbbafc8f41e75ad9ee",
+        "scripts/mechanism_qualification.py": "9e1375f8c3ce4e65268c30a8db9bf092fbf0d9d07361c8371781ae159442d94c",
+        "scripts/membrane360.py": "35cfb3415b917035e7e8fe810540bda251fce27a11075827133a764892ac80fc",
+        "scripts/offer_architecture.py": "cba7eb6202fce019f554a8ca1ef04eae74c865a63a82725fab1fa35a17783e82",
+        "scripts/opportunity_math.py": "13b72f8fdcd6e79b90fa2c3bb7d5c167c4052dee1bbb0c72f8600994900eccea",
+        "scripts/run_discovery.py": "0485290bbdf5a4c7cc2b59a93df862eda09096c6e397c4bf39f06f9e10cb2a2d",
+        "scripts/test_ack_math.py": "df3d5ba50df8c823b8d24128fe50f0f9cbe267d8c42206fcbc87d31b67b68aaf",
+        "scripts/test_advanced_oracles.py": "9aeab8d49c105bed5937ed13f7fe7ca29d3fc0e52fdc627b28977cd2b4f773c4",
+        "scripts/test_check_register.py": "f3fc1a6662d4d54ec207b8ba1aa71bc60dd1d917280ab42f7b44a94b59cfaf8d",
+        "scripts/test_claim_witness.py": "7cb5dec7aeaf791a3770958564fc731bb99ce757e1a53ccc77fe330645b7e62f",
+        "scripts/test_claim_witness_e4.py": "5b294b7f284bda05366eb2fee75400f58fc1b7a44090c10073d6bdc4361e56f3",
+        "scripts/test_decision_math.py": "aa53ded3e980b957afda041a50b147608f5ad45a2e13a57f6bf08fb7c309003a",
+        "scripts/test_discovery_cli.py": "f7e638571a3dbe76339c60cab5e29683dea8a778c6084ae8c2bf2db3a82881ad",
+        "scripts/test_dynamic_policy.py": "001aa84e803839b85c3d2f16329069e6c1e348b73b95ca03b6ebebbdddbae76d",
+        "scripts/test_dynamic_policy_e4.py": "b9df0af24121457f1bded8974db3691605f5ee5ec941645c92b179ef36a13e4c",
+        "scripts/test_economic_value.py": "1452b1b1852deb660bf6808718dfa330b475de9ea64015b693a07f6178e330d8",
+        "scripts/test_intelligence.py": "42277d45d1e1356ec55c4b3daf16390e4b1f9d2977e96e7301597f17d71ed0b1",
+        "scripts/test_mechanism_qualification.py": "99b5b52043d4dce3816fd015bf525542f6e2190195b931528efd3632a4e1f78e",
+        "scripts/test_membrane360_grid.py": "de00953ccc60cb4fcddedaae10742bfe1ad689c7eef65e452d115463f81d79e7",
+        "scripts/test_membrane360_mvp.py": "9b8e04d1ab1851bbb189fad8b72c82d9964bf48001078a7db0f0894c397d69d6",
+        "scripts/test_membrane360_replay.py": "715a52e76bc584fa345a0bb0ef48dcacd5cb198fb0514de37e33f2d5c6d39fec",
+        "scripts/test_offer_architecture.py": "f46a58695b5d89d943dc9e55cf40e4b4c33ab962c0523bc56cdfa58e0d1aa36f",
+        "scripts/test_opportunity_math.py": "413137f2f913a6e3151836e3a391e1630261b962a53adc8cbc6ac6f6ecc52683",
+        "scripts/test_reconciliation.py": "630f7e292e0562ac6b123aa19f0d4f56763af519b5cac2261d4aac17b9e3734b",
+        "scripts/test_source_regressions.py": "2af608464cf71bff9350205a57d57969f89c8d3e1ad19f7a17dfd578cb80fd06"
+      },
+      "last_change_note": "Recovered complete source; original tree pinned; repository icon substituted; scoped safety and dependency changes documented.",
+      "name": "analyse-veille-strategique",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/analyse-veille-strategique.json",
+      "status": "ADMITTED",
+      "version": "V1.5"
+    },
+    {
+      "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "README.md": "f885763106e2831c61b9052d60ea5e67820ecfeb8a9d1304fc70b0949dfe55de",
         "SKILL.md": "eb4c3cf54f0eb9285a9ffa7ca4383205bb469448be2df4d875e05c2266f3240a",
@@ -530,7 +645,7 @@
     },
     {
       "files": {
-        "README.md": "51e56dd3a6bc0749c9aade3eabc3ab1d19a00088c1bc2704af191f8ee68c6196",
+        "README.md": "faa5408fe67c86160999bfa22de59963d68e80d64f8879b3e392615f0aba613e",
         "SKILL.md": "6008cd31f583df759de161b53306e8870e664541e1a8f7c5482f55124c8792e7",
         "agents/openai.yaml": "caa0c7d02d08233c3af74f81fb4cac4fd7d0e556d4eb7fffef2cd77e6e2f701b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -566,7 +681,7 @@
     },
     {
       "files": {
-        "README.md": "4950a91d57269d70aad9e215845a5cb69396d795e9aaf2c8eec8a709c1900c75",
+        "README.md": "bce577129dbe92facfe9bc91e572a9c0a30f6f360ca560afe176674dbaae5933",
         "SKILL.md": "0a111ddbc28251b7b17c35c4bc0d01dc1b533f071f1ec14a35dc24ae6a8c1c04",
         "agents/openai.yaml": "fede6bc20609dcc401de9b3e90c0b571eda92d675425fec9daf4922845b10133",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1566,7 +1681,7 @@
     },
     {
       "files": {
-        "README.md": "ceb539d9a87133de434581094fa05b06b820a68e43f375f047ffe63c65359a58",
+        "README.md": "9c1c8823c9b9693fc97b49b29dbf92c5cca6bd3f8649edef691d5fe06926bd49",
         "SKILL.md": "8ea1f39afe01de65c232b0e491a2016d816f66d0ec8dd60f8d6b90c124488b87",
         "agents/openai.yaml": "dddd46ff5450993c99e7eca79c5b2455347365bd76502b9e59c2b1fccc057216",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1819,7 +1934,7 @@
     },
     {
       "files": {
-        "README.md": "2845419ec3a48b6405474f9e7f84033f098dbf86320a83811e84c7da6834327d",
+        "README.md": "33204aadeba3ad8805230514ff689d4295058b10b9fc9475f5df1fc1a7377071",
         "SKILL.md": "3b9c0e40bc275e21d2b56e88c02fe854e35e7bd535b3f95ce114bea7ed79a4bb",
         "agents/openai.yaml": "cb3834a38e5db4e34d1a524c9dd6c3fd47c9a01315ca89d7f21f70537a838d71",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1972,7 +2087,7 @@
     },
     {
       "files": {
-        "README.md": "a4c6c049a7f2fa73bb38492155377611fc538155350eb168d3c0b95a010d765b",
+        "README.md": "e0f2da05f8fa39d92db69784da8e413e4c5d4952919a4e7b355976cd9fe9e594",
         "SKILL.md": "ec686af41a4bd54ea29cf7381a5f1c5467ca0811c09b2473ed7d70d980f40249",
         "agents/openai.yaml": "c004cb982524d09ee9bc34370896a1d42c7e44543c28e0f45f791c7f56c5e60a",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1997,7 +2112,7 @@
     },
     {
       "files": {
-        "README.md": "523a4b8e70f727b55ca747064b3ba77064210db45255ca1536d839c8c42856b5",
+        "README.md": "fda2962ddb03a464822d46900ad30eff60f1ae66fd797cfedf6430d60d50bde4",
         "SKILL.md": "0de40eb954acd34b9a2a80dc1e777a19d17a8e08a474e90c74d7e362c82c8404",
         "agents/openai.yaml": "d3db2c9a20940a934a67092fbe827b8e29c826e7da3a31c80ca290edc6541b85",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2307,7 +2422,7 @@
     },
     {
       "files": {
-        "README.md": "1f1530de3f4ccf9b15880f9a7fba2e79245bae756741d74154422ff63b91eab1",
+        "README.md": "1eab04b5a1cb98d89adbc3a027cac335f3e76cdc74cc308957bdc89cd43c3589",
         "SKILL.md": "d809d12d43d636798aacb3a799338ef7a7f613dc4a393df6ec1deba62ecc77dc",
         "agents/openai.yaml": "24e468b10c74ebce923900f27e0f1fcf37114078d7ab56599e5f2464c61cf0ad",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2653,7 +2768,7 @@
     },
     {
       "files": {
-        "README.md": "0ff0032a341d211a9d34e7e4fee3ddc80ee13df496b10e0107df3c6b90d38b36",
+        "README.md": "45d26b002ccc469c654f2baa6ded96a13abc6abe6eae2547b88421cab30cf393",
         "SKILL.md": "23f4ef821d1af080b9d47603d817baf19f5d025f954b61455dc93cf563c65204",
         "agents/openai.yaml": "189049d0583695877fee14c1573ca211abe9089ae1733cb236565247a74aba0f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2684,6 +2799,21 @@
       "source": "provenance/reconciliation/geospatial-spatiotemporal-reasoning.json",
       "status": "ADMITTED",
       "version": "1.3-local"
+    },
+    {
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "README.md": "fef91c0a1bc5c287399fdb00e0ed3767b67fc1d480eb85c73171b688e8e85de5",
+        "SKILL.md": "0796a79eec7fc8234366573a166d843c59aa54eb644c54459667b1a6c30a1eef",
+        "agents/openai.yaml": "b266be4b79940de5046a8f72473b65872f6362c3cb5108c99789da1d0dafbcb7",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1"
+      },
+      "last_change_note": "Recovered complete source; original tree pinned; repository icon substituted; scoped safety and dependency changes documented.",
+      "name": "git-workflow-and-versioning",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/git-workflow-and-versioning.json",
+      "status": "ADMITTED",
+      "version": "unversioned"
     },
     {
       "files": {
@@ -2834,7 +2964,7 @@
     },
     {
       "files": {
-        "README.md": "ad3b991b0cdafc233687c2affe432a13c36228ac485cef557355e699b50511c7",
+        "README.md": "430d2e3c7f658238c940cb08a377d4d04e1fc7fa95d7c7cd56a23528f9b9437e",
         "SKILL.md": "9b2a0db5c1cc99c6e56f88276ce77b21d65db6bd2e62c3c0db90481ccc89415c",
         "agents/openai.yaml": "f5034d1a9eb9b879e3cf13e240c7a2c7a291bcd423f0f710c2254a4245e75ea9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2932,7 +3062,7 @@
     },
     {
       "files": {
-        "README.md": "48a72e35608f1c672b3d12255bb314e1a7599bfcf62b1153e3e23b6246962509",
+        "README.md": "92f7fc359988f373f33efc3a67938ee7ed5b784bff0713c9764cefc0e87680a1",
         "SKILL.md": "3ce3665728398e3f69f8ec2e99012754ef9d322f4d46aa8b0d6c7476f9632bbb",
         "agents/openai.yaml": "43f60b24bb9285da47d7900be6961ae6330263e0092fb30b21455d685734159b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3130,7 +3260,7 @@
     },
     {
       "files": {
-        "README.md": "4bc53b517c5b44e9c5f0c3655c13f32fa462055687d752e994a5e1d9f04b2a97",
+        "README.md": "d58463a9a06985e799a083895feda74f403909559cf36c3abf5045f650b1ec1e",
         "SKILL.md": "313efa070c9ff04bd0fbd1caf691ba66d6454b5fbff25861106d276c13cdbd36",
         "agents/openai.yaml": "38956fb2d1f4ab877e04dcd90f73c73e0df461e5c6f90c4bd19587c88218492a",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3302,7 +3432,7 @@
     },
     {
       "files": {
-        "README.md": "a0475f7bdf44c908ca18e57d692df6f560a8380d7b3b6b9ce91e3f6ddefbf9c8",
+        "README.md": "cd15abf63b6c72bb0a05087b975d4cce2ff99de9844122902f9b34774424e376",
         "SKILL.md": "98234a9f69cc68c75458bb7103e0ffdf0b8bccddcc638b116410d4c71f8f8713",
         "agents/openai.yaml": "05bb8756d688c5edcfea05c8863669240b3224df4e66694ffcf98a69ac1d901f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3357,7 +3487,7 @@
     },
     {
       "files": {
-        "README.md": "8c912e3fe083f6057c367ccd2e78d59bc2605715f876ece51ed4c87f40e0ceee",
+        "README.md": "ff4d8ee8c463380311bb8c2ad1ea3875d8a98540e10c39e540e7b0ba46381c8a",
         "SKILL.md": "0e5967871e520fdcf94ae4386bb4ae633d0916c27bfe8236d3c0633c3d0a0994",
         "agents/openai.yaml": "8567c0ed0c4b725d1fcc9dd259217c5f0939f8ee49617856da94dfc4f4758af1",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3379,7 +3509,7 @@
     },
     {
       "files": {
-        "README.md": "114cc11183c57572325158a0d9ef79da95682584411c16d450dab262885d5d6a",
+        "README.md": "1e99fc6db47c37b5eca256cf0b88ba50f551ff2f7732955dedec6be1b42fafff",
         "SKILL.md": "294b9d30082b54a5123ffcb17e87525da6e2c87174943a8a97fedd2a3351e9aa",
         "agents/openai.yaml": "454bfc39fbf397fde2d5ed02a46d6410eecf52ac235e336a62ab8b5e9fff5f02",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3576,7 +3706,7 @@
     },
     {
       "files": {
-        "README.md": "46e96a0c1df2ef60724a7e298f389ba476e1d036a64f4993fd0d6a15e35d6df4",
+        "README.md": "eb66cd926037c774c62505ef6d26a5ae4b4703b56392632eda11b05c7670a4ef",
         "SKILL.md": "771a9a92d267e5730315f030aa3c8dd3ca259cfaea0cf72f58a1e0a2239bbbaa",
         "agents/openai.yaml": "d555ab4bc44a32afad72fe30922a86a616d103499aa2f7796b776dbf75984c5b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3712,7 +3842,7 @@
     },
     {
       "files": {
-        "README.md": "d4ae4e3b958c10af41b17f7fc6b49666067db64515c12d15d9285709e8d5334d",
+        "README.md": "9e1ec819a94d257d9e46b7705983b73766d3f9576def9b9e8a7fd517f38f18fd",
         "SKILL.md": "6b3c54b1bab91c43831fda95c0b7b08ebb8d6cdd35f3565f1c1bad566ac74513",
         "agents/openai.yaml": "ccdba01eff15301fbf2c51c3c3c7f81e58717aa1987d874e1ce61eb101e46e40",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3791,7 +3921,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "35e59df92274064cdcc0de4391eb84235193c7b7d9c7f85681f369131a9d85b3",
+        "README.md": "d68e503ba6cbf5468320b3ca4c3b3eb5af166de7fef655169f9b2f9825ff2e8d",
         "SKILL.md": "7c46ead880af268f7858d1142ba16e7269ac2f7f5c927bb6496cdd6ea0b8efcc",
         "agents/openai.yaml": "6e32f23a1f9809cb78be977562a6775ab552d65c329b7e0dd0c0ffdfe4b69313",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3920,7 +4050,7 @@
     },
     {
       "files": {
-        "README.md": "4777b413f5a12a22fc58ab42577b6ab13c114af83e4991cbc87f66a6f8d7b492",
+        "README.md": "d62f854b82b378aab7c8aecabb09e5d133bba5788bb636ff983b0ee988b4446a",
         "SKILL.md": "16767380b42480d3c2224f7835ca1fdd4864b0125fcb79d95e6022f30d7f7159",
         "agents/openai.yaml": "a0ca9a794ac7491c1e23f7d2ede810a3fe5dc76763028796728d949bd67cfd2f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3938,7 +4068,7 @@
     },
     {
       "files": {
-        "README.md": "eb9bac5d178fe18d1e67871ad5a099eb3ae007000234dfe3f8f00bf41d4fb11d",
+        "README.md": "023daafb60659bd4167fbfdb9bb07970f42e3b3345ac2f8878d71f6770df7dc2",
         "SKILL.md": "bd6a941b37a8effb0996a6f3f0d4ef00acd8e818ec9245c66227254a1de9ef29",
         "agents/openai.yaml": "3a24e8c6e82388a4038fe13d426480be5700baa560b05e429e188a8ff5bb9842",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4053,7 +4183,7 @@
     },
     {
       "files": {
-        "README.md": "39534f5bc7ff4480d0cd4debf172b30fa8c504e3ccd81a15041999a7569b17db",
+        "README.md": "f38b7415c1461ddc889d0c3eecdc8a8a42481f11d031d4393a05b8d4035e0c26",
         "SKILL.md": "5730b12e46d8c4c888018673ff3e3d1f998388fe31e0b8608418134b4f958def",
         "agents/openai.yaml": "7bae559ea37cac03a302430c8eab61aba0c7f38123f8e55887a694e27362b73b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4168,7 +4298,7 @@
     },
     {
       "files": {
-        "README.md": "16a161b265d7452219b8a502ca8521318433477f155ee1137cf61c512af4c2c6",
+        "README.md": "4596bbc6264a9b6f24352d94b0389bba681343c5947f8d093d136e6d20834383",
         "SKILL.md": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
         "agents/openai.yaml": "0bf4b10a1ae3b2088636a8ecf712d43dbaf71c2b74d58eeedcff31fa4d922114",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4433,7 +4563,7 @@
     },
     {
       "files": {
-        "README.md": "d60a8ba967f8d8989538e65835e1685a329e53f36219868c245bda30467a9395",
+        "README.md": "2698bafb1b2ebe0e7647435520af8c7c94977f1cf7ae9d25627c9d895633d777",
         "SKILL.md": "e95915014552fbeea30fc395b04607e0b3fe8b18f6a1a5f0ab2703c92471e6dc",
         "agents/openai.yaml": "3e9964f8ca85f3014cc3038e305f764ef24f319541819602de947a06914a08af",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5000,7 +5130,7 @@
     },
     {
       "files": {
-        "README.md": "33cb5a247ea6fc38691d48a13959eb6522be58440c572f2f070292d32c62ac41",
+        "README.md": "9c408957c1a82e87a4dac81356a5fc88f76215dbade3e70782177ba35505304e",
         "SKILL.md": "f43035901930106552be279448728588d8971bc23c6bb3ae02d1fd1efb8ea016",
         "agents/openai.yaml": "6fe53111b687ebc0e8b1e9173e0c592df4d5ea0df304b292096ac86acac8c744",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5066,7 +5196,7 @@
     },
     {
       "files": {
-        "README.md": "4c5761dbc6f5c41b96a461f61d84cb60b2c810f4d1d6a6ebca61a0aad9d57c02",
+        "README.md": "a125993ac325adac3aa5db374f8b636059c4d1c8cacd56cd8f50fa653160fa80",
         "SKILL.md": "b64d78188e02537350713d8222522207e371dbb75ff641f0ad0eba18ef691fbd",
         "agents/openai.yaml": "7a15d6dffb73fdba7df6a38caf274cd6bbe398723d79fca89a2b1c53e7cb37da",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5110,7 +5240,138 @@
     },
     {
       "files": {
-        "README.md": "d3b5b5cc13a62424b2a4332ac657d13f158fcdd70402fcdbbb0393c29e0c2848",
+        "README.md": "763dc9539394db20043e0c6a73df9e383ed89e85fb8927a6f1beeee12b15c8dd",
+        "SKILL.md": "c8ab2c623a698ea8cd75a363b8e391c0b3068c56f32b9b50fecc4aa88c7ce528",
+        "agents/openai.yaml": "946b1a3b1498275942494f6f1bedad3c4b3480b10f8ca70becd3e2dcab359051",
+        "assets/educational-visuals-r18/ASSETS.json": "cfe9c868813d21cdde98b21feb9d7450cb96d0c95486d76a76bce13e0b401d76",
+        "assets/educational-visuals-r18/beaker.labels.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "assets/educational-visuals-r18/beaker.svg": "ec56ed07d4d9c7efe296df841dac3049811f3f1e369a3bfdedb6da4b7918afed",
+        "assets/educational-visuals-r18/books.labels.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "assets/educational-visuals-r18/books.svg": "0df11382d8faf38b0cc6092ea2f5fd31d6c3e97082f58e044f126654bd3da02f",
+        "assets/educational-visuals-r18/bookshelf.labels.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "assets/educational-visuals-r18/bookshelf.svg": "bb8826250f351a3eb0043b093500d9b53eada269d1ea7bdd4eb8518b037ae988",
+        "assets/educational-visuals-r18/cardboard_box.labels.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "assets/educational-visuals-r18/cardboard_box.svg": "f4c6cff37088d810b5b13034c23d3577d40d553e1bbcc307c70a24cac41fef89",
+        "assets/educational-visuals-r18/collection_bin.labels.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "assets/educational-visuals-r18/collection_bin.svg": "3b8933c90bb525a8f357aa5547c4a7b61163b84c8b118f70fff7097a14ec26b7",
+        "assets/educational-visuals-r18/geometry_tools.labels.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "assets/educational-visuals-r18/geometry_tools.svg": "8dc3e74d46cf145ca61cd5b91fff3ce61bf08277c70f96aa5c8008b1c5832756",
+        "assets/educational-visuals-r18/library_scene.labels.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "assets/educational-visuals-r18/library_scene.svg": "50cf3579e758ef83138fd435bf412a13f7c24a766e527f6cd86ed293c7519754",
+        "assets/educational-visuals-r18/neural_path.labels.json": "cc984f50e71860295893f8d10097eb4fe619f301c9d439e8873278923bc7d410",
+        "assets/educational-visuals-r18/neural_path.svg": "c429d99ba93c329ef0ad83032220aa444de6fcb06a667fd0684431d4890da0bb",
+        "assets/educational-visuals-r18/open_book.labels.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "assets/educational-visuals-r18/open_book.svg": "8f67e957269667a7cfcaad481dcc94ccdd728fd3a07d3a18536be31a1e2efd12",
+        "assets/educational-visuals-r18/phago_sequence.labels.json": "6af7529dbb241983c65633d74ec20ae279f6dbe440f5ac5efe3f6ef7c64ddfc5",
+        "assets/educational-visuals-r18/phago_sequence.svg": "1a8b385bed722d96438411f49bfc3323b0f38608a88aea510f238b7c8b1f85eb",
+        "assets/educational-visuals-r18/seedling.labels.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "assets/educational-visuals-r18/seedling.svg": "0663f6c83a79705a4e50c1e6bdb56af86d0fe67dc15f4bc1af1e304f58e999ee",
+        "assets/educational-visuals-r18/skin_wound.labels.json": "8e2fb01e7087068dd3df0bc032bf140a9c6f82a7116b658038173092585ceed2",
+        "assets/educational-visuals-r18/skin_wound.svg": "1a763ca5ad5cc3bf456a79554791367df805e1825ce57bdc7997b769f4c7c6ab",
+        "assets/educational-visuals-r18/villus_cutaway.labels.json": "df7abc62a0aa9b382a50805af566e734bd31b2587cf3909c2b467c7665fab49b",
+        "assets/educational-visuals-r18/villus_cutaway.svg": "843cd6aec0a046bb100b247eeb5f4c80845a09c02a9d66f3c1a7c29fec72b8cd",
+        "assets/educational-visuals-r19/ASSETS_R19.json": "fbc6185ce5b3373962bafde43e3e8aef15aef095a0bdae395f447f2b60793d47",
+        "assets/educational-visuals-r19/bag.png": "07f1d8d99714cc505256bbca5d903281aad1ad31a227301e5e74e8145cd7ad24",
+        "assets/educational-visuals-r19/bag.svg": "1f93249cbc45cb89795b05321d45ea880854ca3750cff7f5452f4703a404d37f",
+        "assets/educational-visuals-r19/bag_mono.png": "57795005db45f8686b378bd3eb2dbfe6ad5751824abf9f91003784edbe5de1f5",
+        "assets/educational-visuals-r19/book.png": "f3456a67937c3e25d47ba2dc6d4768bf9f92cdd393613f1ab63d0f33fd612e35",
+        "assets/educational-visuals-r19/book.svg": "79682755ac9ec68103c311158770c4ff07b3ee376e56829363a926d7925dd0d5",
+        "assets/educational-visuals-r19/book_mono.png": "aa7ef934eaec1d0c4244210acfca00cadf2313e66020d78f0c7de677740ef0f1",
+        "assets/educational-visuals-r19/cell_observed.png": "8d23a7fb81f7cc877cd09f330357fc7f595651306e84e17252f6e0a1b3f61515",
+        "assets/educational-visuals-r19/cell_observed_mono.png": "86e0c42631c6d29071f08ad9cea5543f7a78677f388477f4fd1016b27e058ec8",
+        "assets/educational-visuals-r19/classroom_generated.png": "a29e477b22d6764216cdce5d9569507e21a0c6f560cc679dbd44935eeb2d06ca",
+        "assets/educational-visuals-r19/classroom_generated_mono.png": "e5998435b9c5344b575b6948a819886921af1bf453a585f4f04d56c1a5855040",
+        "assets/educational-visuals-r19/growth_model.png": "118609de67549da3f6669f75ce0d65292aa067be3be2524524fc1e9ca555b9f4",
+        "assets/educational-visuals-r19/growth_model.svg": "66d8fd922413ea058738892267c98c188138fa307f58ea2762a18448fd09e68a",
+        "assets/educational-visuals-r19/growth_model_mono.png": "45fe179304d80d15f03e6b089a82d2e73f0326d21f28e52219cb9fa3c922b6c6",
+        "assets/educational-visuals-r19/pencil.png": "0fa279e370dfb36a607d3fcf93085268f467a94ff1c72ea40b82bd4b75355094",
+        "assets/educational-visuals-r19/pencil.svg": "398d2100bc1120892400c73161124ae8799bddfc9df719d353a5dc3d5855b855",
+        "assets/educational-visuals-r19/pencil_mono.png": "08171e970ad7a9b68ecd1935cc5f00cac7194804b87aa898c180f81d3ab55f23",
+        "assets/educational-visuals-r19/ramp_exact.png": "9c2877cb9ae036f04c6ddb8e219162f324113be6dcf8320e5da8e84d9eccc572",
+        "assets/educational-visuals-r19/ramp_exact.svg": "1f936c89a8a983578ad7bf2dbfbe739e6fa150b05444e0f1aa6fee0fff6c01b5",
+        "assets/educational-visuals-r19/ramp_exact_contract.json": "3c8519d1b60f0b2db283d733e07f2e68e913a5ad1f0b266ec913eec359d48d3f",
+        "assets/educational-visuals-r19/ramp_exact_mono.png": "1b177ff7ec19082b559e8f0d38d849055b0e551fca740ee25874204506d66f4d",
+        "assets/educational-visuals-r19/ruler.png": "ca7008f5cac7394cd0fef40e5d1e1dd72feecb433f6fa706e402dbd91264471a",
+        "assets/educational-visuals-r19/ruler.svg": "1069f6216a613bfe3eb919cdd63597d90c9d575abed743dbd9b9c3802c143dff",
+        "assets/educational-visuals-r19/ruler_mono.png": "5ff0a6be67698ae78ee31e10af09f8f708fec100809cdb22a3752c1cba7ee458",
+        "assets/educational-visuals-r19/station.glb": "9591eec928f9bcda0919c135d126c0b27cb0dadafe2bb643657ef9a3cd720386",
+        "assets/educational-visuals-r19/station_geometry.json": "98135810b18a5e1eca234c073762b71a0da629d9bf6579200a65744b4bc5c533",
+        "assets/educational-visuals-r19/station_iso.png": "d524e5880b58bf68db7fa1e505e8a91b65c396d2477b331a9e219807739987c4",
+        "assets/educational-visuals-r19/station_iso_mono.png": "97c6b13ba478eda169c63563c0dba9bf5cf8dfd207ea4e7ab1f8355a7e64790f",
+        "assets/educational-visuals-r19/station_iso_projection.json": "d36f91b7ea91f392a973a8ab67c92046f7ecd8aaac5db3493b8764ad012e2334",
+        "assets/educational-visuals-r19/station_logic.png": "84c51a09e4bbaf3005048b9ddab139da03b1278952f403054c3d30a48cfa3939",
+        "assets/educational-visuals-r19/station_logic.svg": "aa15022b57a858b0fb32eb966e2955209e34683511fd7b5ed922c5d348d4185a",
+        "assets/educational-visuals-r19/station_logic_contract.json": "02500db4b2196914d7a6ea5181a27d0b66588efadd6349b68567ea0401edc558",
+        "assets/educational-visuals-r19/station_logic_mono.png": "85998124b7eb80d9d17baa495e2306ecbb16e24f830da5d665da960709ae8214",
+        "assets/educational-visuals-r19/station_reverse.png": "4f1d18797c76bba1f87a8cb3c20c258b69e6301baf23dfe1669965009f8a0afb",
+        "assets/educational-visuals-r19/station_reverse_mono.png": "140f67ebdf58742b4959bbae444a43606a622999b759b5b196e9fab5c4e188ef",
+        "assets/educational-visuals-r19/station_reverse_projection.json": "1dbc9324a616a3c6bda30fa252d910ea283a99a3dd0ffbb090ff90d37738505d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
+        "assets/r08-filling-model.json": "45b54316b506b24a2d70a0f18ce44d99c767e75e7c5eb77b5b5da8b2314c0b45",
+        "references/CHANGELOG-R28.md": "78f1f740d2d47dfd10e027969c84b554b94fbc19b80b9fff2fc67f593e98d762",
+        "references/CHANGELOG-R281.md": "60f259a716e0d85e807c925cec9b18a2de09eccb3bd54af181e8e04246cb6b04",
+        "references/arabic-rendering.md": "b6d8d813f8c1bcd5896604a4cfff07e7385bb18e7bd52abdaf69c0c55dfcf061",
+        "references/document-production.md": "8bb07bb31b11a15791ad869370cca8bc4d35ca07c93fd0cc23c0d05a6d3593f1",
+        "references/runtime-dependencies.md": "b1d9b463c887c340b275cf0933b5166175d4553d9d32386810a007d5cf79d36d",
+        "references/school-diagram-conventions-v22.md": "cc2864275b01b67087d4c48cfe4ce83218e55524eabf4ce51c7671cffe97193e",
+        "references/structural-exam-illustration-v21.md": "05f9450fbb1fa3883b04aa6904b5b432175442cf35722797c76cdfafb112c448",
+        "references/tdap-exam-integration-v2.md": "32df5a0d0dfe3fe755eebdd1897ba50da3b60cd1bc466956825d1bf6cf342406",
+        "references/tdap-r28.md": "ab49bbfaee25c37655c48440fb3b380ffb788dfeee9bacb8de5ccbc0b0c74c41",
+        "references/tdap-r281.md": "930a923dae65ffc21c79b11abfcbfea62d395f0d3a92be13743d9bb2a8184afc",
+        "references/tdap-v2-engine.md": "765f6038f7251b8964ab9056c8fc9e0ea5173a8766768dafdf195ece917fe345",
+        "references/tdap-v2-evidence.md": "8f0bd06d9b8df71f0b3209c8131a5ed6e1c3268d18d51531f5d2ddd5747a5b7b",
+        "references/technical-representation.md": "e8d100c27a065e2bad30019dd5f09b78ebb3ea77e8c2d2b01d4a3c7de65c5a55",
+        "references/validation-and-scope.md": "b0e638c3e96d343b8d7443983298a0b0f6aebb6e542bd323b8283cd11d32aed4",
+        "references/visual-authoring-r18.md": "74461337cd24c07bd0e4fa28a99bfa055515401bb16f39a558150b9edf90e8c5",
+        "references/visual-authoring-r19.md": "be8c1f1d8d24778bf1c8abea44054bb806f37684190e250c74d435f580e72d0d",
+        "requirements.txt": "1daa2fbfee1b798d4fbcae7b737f78af74d8ba97d217d9bf651642edcfe764e3",
+        "scripts/axonometric.py": "deb7d080e73a7657b5ebda9fb8687f357c55a380cfe3abe79b7fd56bc2b642f3",
+        "scripts/cad_components.py": "f5827aabaf1d3716e901aa6c4eaaacff2a72e873c09a783200f6aa56a2734dc7",
+        "scripts/compose_figure.py": "705373d20d163950a7d2e9408d3a9e3b81aa80825b80fa80f0b4f25e32c391b6",
+        "scripts/connected_logic.py": "4f4b85596b856f2e795826ef89f6a4b6728ac9be5a84cf86b33e47f73508d61b",
+        "scripts/contact_ladder.py": "735edf440a0de60dd6a9edb418271154cdee3198a36318148aa94f6caa3cd30c",
+        "scripts/drawing_ir.py": "fdd11a1bc8a01a8277484748afd7b32ba3f5fb8711894b7abce9737f05c4d13f",
+        "scripts/exam_demo.py": "f856f5cfc86c229ea3b37f2a989ad7c28952761dcfde6e96b3e8545ac627bd8a",
+        "scripts/exam_symbols.py": "0c95710a438f3890e318d402ba0a0f174e3f01cfceb7f38d9b7c7f2d0e6c35fe",
+        "scripts/functional_diagrams.py": "4f770dd92a3d0c82fb00df7f219d2cbac7b17ba5f21231ac6439b526a8c7851d",
+        "scripts/industrial_cad.py": "9cb3f79e9a831424408c0550a30226d75ff965dcdd5551fd2f885209c3f62079",
+        "scripts/logic_engine.py": "7d8331d6d72fc8617d7ec7f5aa7af80caa89e79875ab49e4d7a542ee97bd9b48",
+        "scripts/publishing.py": "60fc783890a0bf38c69acdb10b4b3478773c0edbd1d996e87ae8734655bc4309",
+        "scripts/render_example.py": "56c96fcb4b3472552ade76dcfaee2d70ea69cabc7bae5a122a8a2f5e75c85ec8",
+        "scripts/revise_school_exam.py": "c1ec3bc32032e583799aa08686a19893769c8303ba76176fe3a23912eb656f4c",
+        "scripts/scene_workbench19.py": "5fbc438401691cb9fe48c4d4f9d3c0b85bec188608440e966dd951107ffc100e",
+        "scripts/seed_station.py": "5c50798ef2d62769a420b0d165e97d8e03f603d844e79633dc84d9fd0334b8e2",
+        "scripts/shaded_structure.py": "00d6d749338e8faa5c956002c8a3b5e432ad482b3dc8720bc2d44e7c30cb9c60",
+        "scripts/structural_panel.py": "97884134dd02044c6f75b001019715d5c84cf35fd47e95b956599053083a8be6",
+        "scripts/tdap_r28.py": "c72cf26a7edd6312d4fb554c4efb6e5450ff2731e14a35c916b003c9cd836a08",
+        "scripts/tdap_r281.py": "a6514bcc94e2016328ea431031ceb7edcb13b6e066779a2a7a9894428bedb6d6",
+        "scripts/text_fit.py": "76eabf4dd750f20199a79332bcb2edcacad3cca3ee022db42e5f33d78e5023ee",
+        "scripts/visual_assets18.py": "c8d170e325ae912f1c1ca17f63b9d1a111b3e7a249fd74ccc16382b24bb24e31",
+        "scripts/visual_workbench19.py": "bf99867638ba4115592c22e66f25e3cfc3393925c4eaa82f55c8fd129d9b3dc2",
+        "tests/test_compositor.py": "75dd11ca162c601d79722f65bdd4392b2f18e0695300b4b63727b8dd548b59ce",
+        "tests/test_direct_r281.py": "795289e91e97718eae2f8e7c36e45fc65721d95e96acde3e805681821c7949a4",
+        "tests/test_engine_v2.py": "dbdf8e2aee0d7e61e7e3ca3041aedbb21bf0a5803d28257e1a1a0109fd0fbbf5",
+        "tests/test_exam_symbols.py": "3e1b4abe0cf652510c6a95c367654f99839eff0949aac6ac04c6392b096fc9f2",
+        "tests/test_examples.py": "eb714b219969ab5d1bdf3049dbdb8139a01ac3e1d41732b0aba208050c0180d5",
+        "tests/test_school_rtl.py": "73e130c513530f7159f8497612f63c6b9e04e5bbf4d383fcdea07858eb2d10f2",
+        "tests/test_shaded_structure.py": "471d2179b6d1a066f9e7f406bb10e995cc8863845242e8ea2851db134282a835",
+        "tests/test_structural_panel.py": "ff80c8cf5752816ea3032fbb0053d8b1e9d2bf9f060cd07ccfcb1580f3c8d32d",
+        "tests/test_tdap_r28.py": "92e864da2ce8de9c5462524072efed3fecfccea58da21455227c93e66ae9d915",
+        "tests/test_tdap_r281.py": "e20cee3d5d8a9c51e1a58310852b4a042f8ff58cefbd3c0e4bd08b417da6c4f1",
+        "tests/test_typed_views.py": "a668f79283e2bab4fefd14be5d790daeca739a190af09b75e16edaa78f64831c",
+        "tests/test_visual_assets18.py": "d40b0efba0728c50601eaafed6089418e355911d4a8575c8b11f68752c4139f0",
+        "tests/test_visual_workbench19.py": "5e2885a9212f113051f9f5fc8b74d2da4740212c2f0e5602c5c1eca74d73de36"
+      },
+      "last_change_note": "Recovered complete source; original tree pinned; repository icon substituted; scoped safety and dependency changes documented.",
+      "name": "technical-diagram-and-arabic-publishing",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/technical-diagram-and-arabic-publishing.json",
+      "status": "ADMITTED",
+      "version": "V2.5.1/R28.1"
+    },
+    {
+      "files": {
+        "README.md": "38ad3cbadf4d49e3a8536b7d402746236c4631371dbbcb9d6a760106c6c87971",
         "SKILL.md": "13b34808e2080f5ec7290470e7d7208fda84fde0467008fc2202f64cc3fa3972",
         "agents/openai.yaml": "7bbd1b9b3491ef980d96e4ed7f6d1f8ab27a00dfcc832c8199810aa4667132b1",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5206,7 +5467,7 @@
     },
     {
       "files": {
-        "README.md": "ac2f855347db0319509ee36853c07bb2824e71ae527b1f83beff54ba83f17279",
+        "README.md": "cf8bd4d3bb6e1a2e1fc621ef072ccd2987cd3eb4f84c7fecdfe0fb148c52e0f4",
         "SKILL.md": "67d00eab311deff8f740435431941f8ab3f42a36f44da8e33d052f044f13fb6c",
         "agents/openai.yaml": "44caf61ee7ae2dce3f4878d28f6622d450e17e0cf75341c6956f3dac3711ae7e",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5280,7 +5541,7 @@
     },
     {
       "files": {
-        "README.md": "7dc5c5bfc28f0ef3925cceaf9e41c80380cd25f50775c88960b822e5a2e7c98a",
+        "README.md": "302f88446735e23eaa937a6ce623048029cbe1d6f945d10881973dfd2b9e2f1e",
         "SKILL.md": "b83721a8817f696afde33134657e4b1c2ed1838d88c8cef12700e67c2df45542",
         "agents/openai.yaml": "431adebf38fe5aff75da5541defba285124fa9c233852abc9d9ca03e607263fc",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5296,6 +5557,22 @@
       "source": "provenance/reconciliation/visual-explanation-and-info-design.json",
       "status": "ADMITTED",
       "version": "1.1"
+    },
+    {
+      "files": {
+        "README.md": "f5b31d5fcc2e696d07d5a8c31aa9e58a00eb3cb2a2e610bea4cede9e2f183d27",
+        "SKILL.md": "77dd1ca1c2eeae97c55326f39912a613cd641c7ccdb74575b3beed9f9b165155",
+        "agents/openai.yaml": "5ae6c2e9b7093eb48f77ba199248a4f739d72b64bd2089e1b4a82dc7e270bd5d",
+        "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
+        "references/demand-reference-coverage-and-admission.md": "b3928fc0ed88964c227ae5ec3bb4ef07c9a8917f58f374345b2f0eeb88f14530",
+        "references/intermittent-network-boundaries.md": "c096112ac3d7a02cb88113dbe5ea18914d32c2a7d9d8fbd41d599e8362d848f9"
+      },
+      "last_change_note": "Recovered complete source; original tree pinned; repository icon substituted; scoped safety and dependency changes documented. Source-only admission; WTD adoption exclusion retained.",
+      "name": "water-network-sensor-research",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/reconciliation/water-network-sensor-research.json",
+      "status": "ADMITTED",
+      "version": "V1.1"
     }
   ],
   "state": "IMPORTED"

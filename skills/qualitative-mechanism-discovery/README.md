@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [FSDP Lab Router](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-lab-router/README.md)
 - [Recursive Scientific Inquiry](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recursive-scientific-inquiry/README.md)
-- [Experiment Comparison Contract](https://github.com/Rave28/FSDP-Skills/blob/main/skills/experiment-comparison-contract/README.md)
+- [FSDP Lab Router](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-lab-router/README.md)
+- [Scientific Dataset & Ground Truth Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scientific-dataset-engineering/README.md)
 <!-- END GENERATED SKILL GUIDE -->

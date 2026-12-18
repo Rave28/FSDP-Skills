@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180"><title>collection_bin</title><defs>
+<linearGradient id="tissue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f7e2c9"/><stop offset="1" stop-color="#e6c8b2"/></linearGradient>
+<linearGradient id="cell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0f7f7"/><stop offset="1" stop-color="#bed6db"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ebca94"/><stop offset="1" stop-color="#b98550"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ddeff0"/><stop offset="0.35" stop-color="#ffffff"/><stop offset="1" stop-color="#bddadf"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#b9c8cc"/><stop offset="0.45" stop-color="#f5f6f4"/><stop offset="1" stop-color="#8e9fa5"/></linearGradient>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#253746"/></marker>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M-2 2 L2 -2 M0 7 L7 0 M5 9 L9 5" stroke="#86675a" stroke-width="0.8" opacity=".6"/></pattern>
+</defs><g stroke="#253746" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"><ellipse cx="120" cy="162" rx="71" ry="8" fill="#dce0db" stroke="none" stroke-width="2" /><path d="M61 52 L176 52 L163 151 Q120 164 74 151 Z" fill="#7ca3a1" stroke="#253746" stroke-width="2.6" /><path d="M147 53 L176 52 L163 151 L144 156 Z" fill="#588681" stroke="#253746" stroke-width="1.7" /><rect x="51" y="42" width="133" height="20" rx="4" fill="#507d79" stroke="#253746" stroke-width="2.3" /><rect x="99" y="32" width="38" height="9" rx="3" fill="#426768" stroke="#253746" stroke-width="2" /><path d="M74 71 L84 143 M94 72 L100 144 M145 72 L139 144" fill="none" stroke="#b7cebf" stroke-width="2.3" /></g></svg>

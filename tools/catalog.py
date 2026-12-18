@@ -60,7 +60,11 @@ def rows(root, yaml):
                 icon = library.safe_path(interface[key].removeprefix("./"))
                 library.need((skill / icon).is_file(), f"missing {key}: {name}/{icon}")
         row = workfront.get(name, {})
-        batch = row.get("batch_id", "")
+        batch = row.get("batch_id", "") or {
+            "technical-diagram-and-arabic-publishing": "W05A",
+            "analyse-veille-strategique": "W05C",
+            "git-workflow-and-versioning": "W04",
+        }.get(name, "")
         files = sorted(record["files"])
         examples = [path for path in files if path.startswith("examples/")]
         examples += [path for path in files if path.endswith(("/examples.md", "/worked-examples.md"))]

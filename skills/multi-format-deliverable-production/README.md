@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Artifact Delivery Integrity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/artifact-delivery-integrity/README.md)
 - [Physical Prototyping & Fabrication](https://github.com/Rave28/FSDP-Skills/blob/main/skills/physical-prototyping-fabrication/README.md)
+- [Artifact Delivery Integrity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/artifact-delivery-integrity/README.md)
 - [Organizational Learning & Change](https://github.com/Rave28/FSDP-Skills/blob/main/skills/organizational-learning-and-change/README.md)
 <!-- END GENERATED SKILL GUIDE -->

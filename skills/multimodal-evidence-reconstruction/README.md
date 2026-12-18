@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Signal & Inverse Operator Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/signal-inverse-operator-design/README.md)
+- [Water Network Sensor Research](https://github.com/Rave28/FSDP-Skills/blob/main/skills/water-network-sensor-research/README.md)
 - [Functional Spatial Layout Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/functional-spatial-layout-synthesis/README.md)
-- [Reaction Network Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/reaction-network-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

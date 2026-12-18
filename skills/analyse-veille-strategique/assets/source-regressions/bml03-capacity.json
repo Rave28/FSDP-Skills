@@ -1,0 +1,124 @@
+[
+  {
+    "D_range": [
+      14,
+      14
+    ],
+    "T_range": [
+      15,
+      15
+    ],
+    "capacity": 2,
+    "payoffs": [
+      [
+        14,
+        15
+      ]
+    ],
+    "regret_D_T": [
+      1,
+      0
+    ],
+    "robust_T_strict": true
+  },
+  {
+    "D_range": [
+      16,
+      16
+    ],
+    "T_range": [
+      17,
+      17
+    ],
+    "capacity": 3,
+    "payoffs": [
+      [
+        16,
+        17
+      ]
+    ],
+    "regret_D_T": [
+      1,
+      0
+    ],
+    "robust_T_strict": true
+  },
+  {
+    "D_range": [
+      18,
+      18
+    ],
+    "T_range": [
+      17,
+      21
+    ],
+    "capacity": 4,
+    "payoffs": [
+      [
+        18,
+        17
+      ],
+      [
+        18,
+        21
+      ]
+    ],
+    "regret_D_T": [
+      3,
+      1
+    ],
+    "robust_T_strict": false
+  },
+  {
+    "D_range": [
+      20,
+      20
+    ],
+    "T_range": [
+      17,
+      23
+    ],
+    "capacity": 5,
+    "payoffs": [
+      [
+        20,
+        17
+      ],
+      [
+        20,
+        23
+      ]
+    ],
+    "regret_D_T": [
+      3,
+      3
+    ],
+    "robust_T_strict": false
+  },
+  {
+    "D_range": [
+      20,
+      20
+    ],
+    "T_range": [
+      17,
+      23
+    ],
+    "capacity": 6,
+    "payoffs": [
+      [
+        20,
+        17
+      ],
+      [
+        20,
+        23
+      ]
+    ],
+    "regret_D_T": [
+      3,
+      3
+    ],
+    "robust_T_strict": false
+  }
+]

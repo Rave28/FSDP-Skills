@@ -1,0 +1,50 @@
+{
+  "objectives": {
+    "net_result": {
+      "sense": "max",
+      "unit": "currency units"
+    },
+    "independent_tasks": {
+      "sense": "max",
+      "unit": "qualified tasks"
+    },
+    "human_work": {
+      "sense": "min",
+      "unit": "minutes"
+    }
+  },
+  "worlds": [
+    {
+      "id": "no_later_job",
+      "comparable": true,
+      "baseline_quality": "PASS",
+      "candidate_quality": "PASS",
+      "baseline": {
+        "net_result": 12,
+        "independent_tasks": 1,
+        "human_work": 40
+      },
+      "candidate": {
+        "net_result": 9,
+        "independent_tasks": 2,
+        "human_work": 25
+      }
+    },
+    {
+      "id": "new_later_job",
+      "comparable": true,
+      "baseline_quality": "PASS",
+      "candidate_quality": "PASS",
+      "baseline": {
+        "net_result": 12,
+        "independent_tasks": 1,
+        "human_work": 40
+      },
+      "candidate": {
+        "net_result": 16,
+        "independent_tasks": 2,
+        "human_work": 30
+      }
+    }
+  ]
+}

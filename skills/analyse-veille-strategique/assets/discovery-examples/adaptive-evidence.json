@@ -1,0 +1,65 @@
+{
+  "scope": "synthetic research document intake",
+  "objective": "minimum admissible processing cost",
+  "unit": "abstract cost units",
+  "states": {
+    "open": {
+      "terminal": [
+        "manual_review",
+        "open_route"
+      ],
+      "observe": {
+        "document_check": [
+          [
+            "open",
+            "open"
+          ]
+        ]
+      }
+    },
+    "restricted": {
+      "terminal": [
+        "manual_review",
+        "restricted_route"
+      ],
+      "observe": {
+        "document_check": [
+          [
+            "restricted",
+            "restricted"
+          ]
+        ]
+      }
+    }
+  },
+  "initial": [
+    "open",
+    "restricted"
+  ],
+  "operations": {
+    "document_check": {
+      "cost": 1,
+      "time": 1,
+      "load": 1
+    }
+  },
+  "terminals": {
+    "manual_review": {
+      "cost": 6,
+      "time": 1,
+      "load": 0
+    },
+    "open_route": {
+      "cost": 2,
+      "time": 1,
+      "load": 0
+    },
+    "restricted_route": {
+      "cost": 3,
+      "time": 1,
+      "load": 0
+    }
+  },
+  "deadline": 2,
+  "capacity": 1
+}

@@ -1,0 +1,60 @@
+{
+  "constraints": [
+    {
+      "max": 4,
+      "min": 4,
+      "pattern": {
+        "T": 1
+      }
+    },
+    {
+      "max": 4,
+      "min": 4,
+      "pattern": {
+        "L": 1
+      }
+    },
+    {
+      "max": 4,
+      "min": 4,
+      "pattern": {
+        "P": 1
+      }
+    },
+    {
+      "max": 2,
+      "min": 2,
+      "pattern": {
+        "L": 1,
+        "T": 1
+      }
+    },
+    {
+      "max": 2,
+      "min": 2,
+      "pattern": {
+        "P": 1,
+        "T": 1
+      }
+    },
+    {
+      "max": 2,
+      "min": 2,
+      "pattern": {
+        "L": 1,
+        "P": 1
+      }
+    }
+  ],
+  "features": [
+    "T",
+    "L",
+    "P"
+  ],
+  "target": {
+    "L": 1,
+    "P": 1,
+    "T": 1
+  },
+  "total": 8
+}

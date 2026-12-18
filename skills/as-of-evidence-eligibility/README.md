@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Temporal Attribution Auditor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/temporal-attribution-auditor/README.md)
-- [FSDP Source Provenance](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-source-provenance/README.md)
 - [Target First Inference](https://github.com/Rave28/FSDP-Skills/blob/main/skills/target-first-inference/README.md)
+- [FSDP Source Provenance](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-source-provenance/README.md)
 <!-- END GENERATED SKILL GUIDE -->

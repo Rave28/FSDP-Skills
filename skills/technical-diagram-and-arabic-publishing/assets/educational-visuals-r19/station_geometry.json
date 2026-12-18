@@ -1,0 +1,465 @@
+{
+  "units": "mm",
+  "parts": [
+    {
+      "id": "base",
+      "shape": "box",
+      "position": [
+        0,
+        0,
+        12
+      ],
+      "size": [
+        340,
+        210,
+        24
+      ],
+      "color": "#687784"
+    },
+    {
+      "id": "leg_-145_-77",
+      "shape": "box",
+      "position": [
+        -145,
+        -77,
+        75
+      ],
+      "size": [
+        18,
+        18,
+        126
+      ],
+      "color": "#b0bec7"
+    },
+    {
+      "id": "leg_-145_77",
+      "shape": "box",
+      "position": [
+        -145,
+        77,
+        75
+      ],
+      "size": [
+        18,
+        18,
+        126
+      ],
+      "color": "#b0bec7"
+    },
+    {
+      "id": "leg_145_-77",
+      "shape": "box",
+      "position": [
+        145,
+        -77,
+        75
+      ],
+      "size": [
+        18,
+        18,
+        126
+      ],
+      "color": "#b0bec7"
+    },
+    {
+      "id": "leg_145_77",
+      "shape": "box",
+      "position": [
+        145,
+        77,
+        75
+      ],
+      "size": [
+        18,
+        18,
+        126
+      ],
+      "color": "#b0bec7"
+    },
+    {
+      "id": "bed",
+      "shape": "box",
+      "position": [
+        0,
+        0,
+        146
+      ],
+      "size": [
+        320,
+        170,
+        16
+      ],
+      "color": "#718693"
+    },
+    {
+      "id": "roller0",
+      "shape": "cylinder",
+      "position": [
+        -142,
+        0,
+        164
+      ],
+      "radius": 9,
+      "height": 142,
+      "color": "#b5c3cd",
+      "axis": "y"
+    },
+    {
+      "id": "roller1",
+      "shape": "cylinder",
+      "position": [
+        -118,
+        0,
+        164
+      ],
+      "radius": 9,
+      "height": 142,
+      "color": "#b5c3cd",
+      "axis": "y"
+    },
+    {
+      "id": "roller2",
+      "shape": "cylinder",
+      "position": [
+        -94,
+        0,
+        164
+      ],
+      "radius": 9,
+      "height": 142,
+      "color": "#b5c3cd",
+      "axis": "y"
+    },
+    {
+      "id": "roller3",
+      "shape": "cylinder",
+      "position": [
+        -70,
+        0,
+        164
+      ],
+      "radius": 9,
+      "height": 142,
+      "color": "#b5c3cd",
+      "axis": "y"
+    },
+    {
+      "id": "roller4",
+      "shape": "cylinder",
+      "position": [
+        -46,
+        0,
+        164
+      ],
+      "radius": 9,
+      "height": 142,
+      "color": "#b5c3cd",
+      "axis": "y"
+    },
+    {
+      "id": "roller5",
+      "shape": "cylinder",
+      "position": [
+        -22,
+        0,
+        164
+      ],
+      "radius": 9,
+      "height": 142,
+      "color": "#b5c3cd",
+      "axis": "y"
+    },
+    {
+      "id": "roller6",
+      "shape": "cylinder",
+      "position": [
+        2,
+        0,
+        164
+      ],
+      "radius": 9,
+      "height": 142,
+      "color": "#b5c3cd",
+      "axis": "y"
+    },
+    {
+      "id": "roller7",
+      "shape": "cylinder",
+      "position": [
+        26,
+        0,
+        164
+      ],
+      "radius": 9,
+      "height": 142,
+      "color": "#b5c3cd",
+      "axis": "y"
+    },
+    {
+      "id": "roller8",
+      "shape": "cylinder",
+      "position": [
+        50,
+        0,
+        164
+      ],
+      "radius": 9,
+      "height": 142,
+      "color": "#b5c3cd",
+      "axis": "y"
+    },
+    {
+      "id": "roller9",
+      "shape": "cylinder",
+      "position": [
+        74,
+        0,
+        164
+      ],
+      "radius": 9,
+      "height": 142,
+      "color": "#b5c3cd",
+      "axis": "y"
+    },
+    {
+      "id": "roller10",
+      "shape": "cylinder",
+      "position": [
+        98,
+        0,
+        164
+      ],
+      "radius": 9,
+      "height": 142,
+      "color": "#b5c3cd",
+      "axis": "y"
+    },
+    {
+      "id": "roller11",
+      "shape": "cylinder",
+      "position": [
+        122,
+        0,
+        164
+      ],
+      "radius": 9,
+      "height": 142,
+      "color": "#b5c3cd",
+      "axis": "y"
+    },
+    {
+      "id": "rail-85",
+      "shape": "box",
+      "position": [
+        0,
+        -85,
+        174
+      ],
+      "size": [
+        320,
+        12,
+        27
+      ],
+      "color": "#516d7a"
+    },
+    {
+      "id": "rail85",
+      "shape": "box",
+      "position": [
+        0,
+        85,
+        174
+      ],
+      "size": [
+        320,
+        12,
+        27
+      ],
+      "color": "#516d7a"
+    },
+    {
+      "id": "part",
+      "shape": "box",
+      "position": [
+        15,
+        0,
+        192
+      ],
+      "size": [
+        58,
+        66,
+        38
+      ],
+      "color": "#d3a55c"
+    },
+    {
+      "id": "post-91",
+      "shape": "box",
+      "position": [
+        38,
+        -91,
+        194
+      ],
+      "size": [
+        13,
+        14,
+        38
+      ],
+      "color": "#677e91"
+    },
+    {
+      "id": "sensor-91",
+      "shape": "box",
+      "position": [
+        38,
+        -91,
+        205
+      ],
+      "size": [
+        29,
+        23,
+        24
+      ],
+      "color": "#2e4454"
+    },
+    {
+      "id": "lens-91",
+      "shape": "cylinder",
+      "position": [
+        38,
+        -78,
+        205
+      ],
+      "radius": 7,
+      "height": 5,
+      "color": "#75c2cb",
+      "axis": "y"
+    },
+    {
+      "id": "post91",
+      "shape": "box",
+      "position": [
+        38,
+        91,
+        194
+      ],
+      "size": [
+        13,
+        14,
+        38
+      ],
+      "color": "#677e91"
+    },
+    {
+      "id": "sensor91",
+      "shape": "box",
+      "position": [
+        38,
+        91,
+        205
+      ],
+      "size": [
+        29,
+        23,
+        24
+      ],
+      "color": "#2e4454"
+    },
+    {
+      "id": "lens91",
+      "shape": "cylinder",
+      "position": [
+        38,
+        78,
+        205
+      ],
+      "radius": 7,
+      "height": 5,
+      "color": "#75c2cb",
+      "axis": "y"
+    },
+    {
+      "id": "panel",
+      "shape": "box",
+      "position": [
+        -123,
+        -108,
+        215
+      ],
+      "size": [
+        83,
+        17,
+        92
+      ],
+      "color": "#d7e0e5"
+    },
+    {
+      "id": "enable",
+      "shape": "cylinder",
+      "position": [
+        -143,
+        -119,
+        235
+      ],
+      "radius": 11,
+      "height": 11,
+      "color": "#4b9382",
+      "axis": "y"
+    },
+    {
+      "id": "fault",
+      "shape": "cylinder",
+      "position": [
+        -108,
+        -119,
+        235
+      ],
+      "radius": 11,
+      "height": 11,
+      "color": "#c28064",
+      "axis": "y"
+    },
+    {
+      "id": "lamp_stem",
+      "shape": "box",
+      "position": [
+        -123,
+        -108,
+        274
+      ],
+      "size": [
+        12,
+        12,
+        27
+      ],
+      "color": "#516b7e"
+    },
+    {
+      "id": "lamp",
+      "shape": "cylinder",
+      "position": [
+        -123,
+        -108,
+        299
+      ],
+      "radius": 15,
+      "height": 22,
+      "color": "#dec260",
+      "axis": "z"
+    },
+    {
+      "id": "lamp_cap",
+      "shape": "cylinder",
+      "position": [
+        -123,
+        -108,
+        313
+      ],
+      "radius": 16,
+      "height": 6,
+      "color": "#526c80",
+      "axis": "z"
+    }
+  ],
+  "meaning": "schematic physical layout, no manufacturing/safety claim"
+}

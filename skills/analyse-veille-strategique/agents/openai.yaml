@@ -1,0 +1,13 @@
+interface:
+  display_name: Analyse de veille stratégique
+  short_description: Evidence-led strategic intelligence, timely decisions, foresight
+    and opportunity discovery
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

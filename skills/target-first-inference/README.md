@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Benchmark Integrity Diagnosis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/benchmark-integrity-diagnosis/README.md)
 - [As-Of Evidence Eligibility](https://github.com/Rave28/FSDP-Skills/blob/main/skills/as-of-evidence-eligibility/README.md)
-- [Frontier Scientific Discovery Protocol](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontier-scientific-discovery-protocol/README.md)
+- [Scenario & Oracle Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scenario-oracle-engineering/README.md)
 <!-- END GENERATED SKILL GUIDE -->

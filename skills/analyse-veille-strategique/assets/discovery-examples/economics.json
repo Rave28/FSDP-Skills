@@ -1,0 +1,12 @@
+{
+  "evidence_class": "scenario",
+  "quantity": 20,
+  "capacity": 20,
+  "repeat_orders": 8,
+  "net_per_order": "120",
+  "delivery_cost_per_order": "65",
+  "extra_cost_per_order": "5",
+  "fixed_cost": "600",
+  "acquisition_cost_per_new_order": "25",
+  "target_margin": "2/5"
+}

@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Biological Population Mechanisms](https://github.com/Rave28/FSDP-Skills/blob/main/skills/biological-population-mechanisms/README.md)
 - [Stochastic Thermodynamic Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/stochastic-thermodynamic-reasoning/README.md)
-- [Physical Inverse Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/physical-inverse-design/README.md)
+- [Signal & Inverse Operator Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/signal-inverse-operator-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->
