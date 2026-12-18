@@ -1,7 +1,7 @@
 # Representation Escape
 
 <!-- BEGIN GENERATED SKILL GUIDE -->
-**Scientific discovery** · 1.1 · Reconciled source
+**Scientific discovery** · 1.2 · Reconciled source
 
 [Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 

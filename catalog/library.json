@@ -4144,20 +4144,23 @@
     },
     {
       "files": {
-        "README.md": "a5b08277ca38afc7318f4602de6f4bff4cb597fe0ad63401aad07bc024d13b6f",
-        "SKILL.md": "62d57b0c159400e5a114ac173388c7dc0d3815b5ef0ccf6b897167fa6793f4e7",
+        "README.md": "75ad9466380679f1f8908613b6ff3037e71cccd38c0f21320ebfde7fc0e375e8",
+        "SKILL.md": "9e61ffa0c8c4d8c774199352c83f6f1e23ca07745ff3514813902a58c5e2bf96",
         "agents/openai.yaml": "e8dd537cbf1551071f6892508daf99b5834e127d8afdbf2f355d745c15d16c22",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/finite-boolean-example.md": "7732c8620f556db200adba232ad101d002ec825a4f41a119c97553b9ebb4a359",
+        "references/invariant-readout-synthesis.md": "deb4b911c0fde23e9cce271b80647eeab3d44b12dfd09776adb79d4bbd46d767",
         "references/transfer-and-evidence.md": "3110c15952262425bafae384717cc9ce46331a334c2097a57d5ba24f12219569",
-        "scripts/boolean_closure.py": "b5b3e1b71bbf4538e272faaa54d7b17371dcb0818bca7ba2cd6a4f94a07a6840"
+        "scripts/boolean_closure.py": "b5b3e1b71bbf4538e272faaa54d7b17371dcb0818bca7ba2cd6a4f94a07a6840",
+        "scripts/invariant_readout.py": "d9a235caacc940508df445dc7f05f6cbd546bf35e981628679d8c75e63698ff4",
+        "scripts/test_invariant_readout.py": "5b86f3016a3e15291b533be51e1c6b6d2c8121b06bf25ce123f68ebaa4b81b09"
       },
-      "last_change_note": "Retain exact six-file owner backup; cumulative package agrees byte-for-byte. Preserve invariant proof versus exact grammar exhaustion versus speculative bottleneck, admissible primitive, finite Boolean helper, and conditioned nonproduct feasible-family construction. Direct adequate grammar is a nontrigger.",
+      "last_change_note": "Exact finite class-invariant linear readout construction or obstruction using nullspace and polynomial avoidance; six local tests, 256 determinant-minor rank comparisons, witness replay; no physical or behavioral claim.",
       "name": "representation-escape",
       "native_installation": "NOT_VERIFIED",
       "source": "provenance/reconciliation/representation-escape.json",
       "status": "ADMITTED",
-      "version": "1.1"
+      "version": "1.2"
     },
     {
       "files": {
