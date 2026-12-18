@@ -163,7 +163,7 @@
     },
     {
       "files": {
-        "README.md": "cc0f8be4b26a2ce6c9e410e1f0960eaaaa3f61b9f827ffd847c5c01bcb10ff76",
+        "README.md": "0a8f5d2552258b8f2046670432e2e50901cf642216241824b7e972fa78a53d4b",
         "SKILL.md": "73f1fba2e7ec18b5b125d625744df888268899657998c269078abe7c4723d55d",
         "agents/openai.yaml": "9ccc864886cf4d8adec2d691d01c9377bde7b9bb721d8be10992201aceb1b3c0",
         "assets/cognitive-studio-template.html": "b9d839f0ccdbad358e0802018775fef875ff0629a7081705fdf606356d725162",
@@ -1380,7 +1380,7 @@
     },
     {
       "files": {
-        "README.md": "884f714c1a18fae0a6cd01d22fdb0b3439abff1348497f6c16fbb7655a77771b",
+        "README.md": "df24fc080c6c923ec9e3b55f6a5ec4a540c5e323628bd702183ecfec0efea122",
         "SKILL.md": "980875d10b8f804bea7e7d6691e0e8da9d75736b610b95002e56850452ab3de5",
         "agents/openai.yaml": "aa028d1af040fd31acf4e7bd0f981b7d925260e1476d82ab7fe759a403ac02b8",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1643,7 +1643,7 @@
     },
     {
       "files": {
-        "README.md": "740f0f0fe9c09af39e8199c25b7338041afa484fe31c7a6f61d976c36aa507ff",
+        "README.md": "91bf4d6048acc174ba81a41de1422999031322906ff30ea07c39db546f2e4ab6",
         "SKILL.md": "f97315f8995b725e8307d2ec37d21a9f332aab63d0ef661ebe9d851d7ca3797d",
         "agents/openai.yaml": "3c978cb869a4bccf86f05dc68ce343381401a77d87a0006640328c6f3765d50d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2678,7 +2678,7 @@
     },
     {
       "files": {
-        "README.md": "1265561bd4c4e20bffb8e51943003f1eedae0a26471784bd2d5038eb1f58d233",
+        "README.md": "ef4c991c6f6a30881dffdfb46d789f441622e01e57f2ae7619040c9eafc4b8fa",
         "SKILL.md": "255957f39537980059997459fdbcb74a14bf9524a4141bb7af2626348b021072",
         "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4089,7 +4089,7 @@
     },
     {
       "files": {
-        "README.md": "481833a86c7c096e99bb8860e0ba422372f2e3a15b80f56f2512eba4514dbef9",
+        "README.md": "779b72a6b69eb0dfc690b43548b8d2a8921a8d83ac9a244e8ec324fd0a571bff",
         "SKILL.md": "7acf361a3b0970d7de2cd1d8b288dc3c2fc632908ce80eea7649470a136695fb",
         "agents/openai.yaml": "e614015aee2a19a2aea4a38cccca9be6e55b89148d79d5a5471424f7613a83a6",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4623,7 +4623,7 @@
     },
     {
       "files": {
-        "README.md": "ca90d71ccd0b71673f1ddaa7fd7ad49a32b99ab957f909b3dc52a76aeef2ce95",
+        "README.md": "e2141f1ea580d8cfb84ecbe97e4aa0b43cb612a4af33c7524a0e83858c1eba5b",
         "SKILL.md": "fef3cc3efcc6b309ca3993623c99d18e5ea34251cf5e1ffd536a8dc7b507b202",
         "agents/openai.yaml": "e04547587f1c259e32b20c0dbc0ec39ecfdb2bdf5733c9c698e6e24409a863ab",
         "assets/example_capabilities.json": "ce78671316d6517d860649ce5d5f91f983a3104405b48652550e8fce22478e2b",
