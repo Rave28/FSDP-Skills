@@ -11,10 +11,6 @@ Construct decision-ready integration of existing operational, business, administ
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
-## Example prompt
-
-> Reconcile these sources, preserve exceptions, and verify the requested integrated output.
-
 ## Installation and evidence
 
 Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `data-quality-and-integration`. Use explicit selection for the first trial.
@@ -25,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Recurring Workflow Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recurring-workflow-design/README.md)
 - [csv data summarizer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/csv-data-summarizer/README.md)
+- [Recurring Workflow Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recurring-workflow-design/README.md)
 - [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
 <!-- END GENERATED SKILL GUIDE -->
