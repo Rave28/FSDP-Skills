@@ -151,3 +151,49 @@ onINP(({ value, attribution }) => {
 | Large bundles | Slow Time to Interactive | Code split, tree shake, audit deps |
 | Blocking main thread | Poor INP, unresponsive UI | Chunk long tasks with `scheduler.yield()` / `yieldToMain`, offload to Web Workers |
 | Memory leaks | Growing memory, eventual crash | Clean up listeners, intervals, refs |
+
+
+## Crossed diagnostic and candidate validation
+
+A targeted diagnostic can isolate a scheduling mechanism without establishing a speedup. Freeze the observable and distinguish two factors: execution placement (on the event loop vs offloaded) and work performed (controlled stand-in vs actual target workload). A neutral yielding control helps verify that the progress observer itself works. Compare all meaningful cells, not merely the diagonal; if a cell is infeasible, qualify the inference. If the offloaded stand-in restores progress but the actual-work contrast does not, the stand-in is not sufficient evidence for the target mechanism. If both restore progress, test output and failure equivalence, remaining serialized stages and other rival explanations before promoting a candidate. No fixed workload, threshold or technology applies universally.
+
+**Synthetic reproducible mechanism witness (standard library only).** Here the two payload functions are both synthetic; the experiment cannot stand in for actual target work. A scheduled event-loop callback signals a thread-safe event. The same blocking collection function waits on the event in each arm, with a bounded timeout. When it runs on the loop, the callback cannot progress during that wait; in a worker the loop may signal while collection is pending. The limit is for liveness of the fixture, not a latency benchmark. A timeout in the worker arm leaves the expected witness unestablished; diagnose scheduling instead of classifying a product defect.
+
+```python
+import asyncio
+import threading
+from concurrent.futures import ThreadPoolExecutor
+
+async def trial(offload, payload):
+    gate = threading.Event()
+    asyncio.get_running_loop().call_soon(gate.set)
+    def collect():
+        signaled = gate.wait(1)
+        return payload(), signaled
+    if offload:
+        with ThreadPoolExecutor(max_workers=1) as pool:
+            result = await asyncio.get_running_loop().run_in_executor(pool, collect)
+    else:
+        result = collect()
+    await asyncio.sleep(0)
+    return result
+
+async def main():
+    # Positive control: an explicit yield permits a scheduled callback.
+    control = threading.Event()
+    asyncio.get_running_loop().call_soon(control.set)
+    await asyncio.sleep(0)
+    assert control.is_set()
+    standin = lambda: ("ok",)
+    synthetic_records = lambda: tuple((i, i*i) for i in range(4))
+    for payload in (standin, synthetic_records):
+        sync, off = await trial(False, payload), await trial(True, payload)
+        assert sync[0] == off[0]  # projected payload, not source identity
+        assert sync[1] is False and off[1] is True
+    print("Both synthetic workloads: callback progresses during offload only; payloads equal.")
+asyncio.run(main())
+```
+
+**Evidence ladder, not an automatic gate:** a mechanism probe may replace target work; a bounded implementation candidate performs the actual authorized work; a small matched check establishes only its tested behavioral invariants and stage effect; a representative matched comparison is needed for a broader gain. Confirm bounded admission/queueing, worker lifetime, thread safety, source order and provenance, error propagation, timeouts and cancellation (cancelling an await need not stop its worker), resource peaks, and workload fairness where they matter. Measure both offload wait and execution time, not just the moved stage. A faster timer with reduced work, altered acceptance, or degraded fairness is not a like-for-like gain. A synthetic concurrency witness is not a throughput, tail-latency, field, or readiness result.
+
+**Knowledge transfer:** the crossed contrast applies the portable COC-XREF operation (separate changes and interactions); preserving projected payload while independently checking identity, scope and required behavior applies COC-RET. These operations are documented in Adaptive Reasoning Resource Manager's portable knowledge reference. Reuse their established scope without importing source-project state or requiring an additional Skill. Direct profiling and matched tests remain the default when sufficient.

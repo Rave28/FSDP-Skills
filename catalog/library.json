@@ -3683,22 +3683,23 @@
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "README.md": "97a61831333c0a62b485c56c6f09ca573a01f882d7822f10de8190cbbf9e9ae6",
-        "SKILL.md": "17b433ef768596e582d6a7967f4d5fe3bfe44b11c50d7e5bc4ca7ed98dc04308",
+        "SKILL.md": "4dc56101f54d9d673d55d9a16f3d9c4ab3f18b42a2bb3667fbb2a534eaffe9c1",
         "agents/openai.yaml": "955fa09e8d6f3beb875dfe383f73d84d2176a5364622908f2c1f3fe7bde1ad7f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/benchmark_certificate.py": "f2f0d5eec414e329c944126ac5780f7f2720d7f29aa8416deb00d42b147e66fc",
         "examples/certified_contrast.json": "cb249a16dd0e34c2897ac541b74544a69e3857bad3142bf0efde7417323eeef0",
         "examples/exact_fallback.json": "e15c9b09c35a853578dbc2668227b3d624f1f087d2a2761e052b9e830b427b12",
         "examples/unresolved.json": "c430da35f9367fd63026da11375cce81698c970ef8da671108a4832beeba2a7b",
-        "references/performance-checklist.md": "628539583b7f515f84d0b8e4f4210ccdc0449afd31901149a078209f0769e654",
+        "references/performance-checklist.md": "3ec718be1dbff3bd2cc3006ccb8f408e1414cea9a22a4a2f951f3cac063d3e44",
         "references/scientific-solver-certificates.md": "bf671b2709ed11736630846f44afb1b41bd2163c1274c82724290c104dc83d24",
         "scripts/goal_certificate.py": "077bdddfffe5429e746fbed1be97d5f3a0f5a572e0c08055fe640b04267ef7c4",
         "tests/test_fast_certificate.py": "5ee30968e3f83be76b75bd04928edeacc698aec88479f90f15d908d5334d4ea4",
         "tests/test_goal_certificate.py": "51affea94e0ceacb90be7b58552a45fc78d970b9cd4f347546230e2dfd7bc545"
       },
-      "last_change_note": "Matched outcome/workload timing with adverse regime, exact certificate preservation and reproducible warm paired benchmark of existing integer/vectorized paths; retain unchanged scientific solver, tests and fallback.",
+      "last_change_note": "Transfer crossed mechanism diagnostics and candidate-validation ladder with portable COC-XREF and COC-RET; verified synthetic event-loop witness, separate projected output and identity, bounded resource and failure equivalence.",
       "name": "performance-optimization",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "33df1436f96ba5a68a3c9d9ddf35e051a7a3dac2f1a80819688a0349d835050a",
       "source": "provenance/reconciliation/performance-optimization.json",
       "status": "ADMITTED",
       "version": "1.2-local"
@@ -4660,15 +4661,16 @@
       "files": {
         "LICENSE": "293158ad6d8a2b3fefd8483d3b5ec7229529971638c7082a70232aedaf6c7f5f",
         "README.md": "99a77bbd8388e048219ff8d90ee0a4c034ce2d54b9137ba990c2041d153174db",
-        "SKILL.md": "3ec851690c8757f4284910611da2973761e62c98cd31a597808d51d1ffc8fa60",
+        "SKILL.md": "4233e3bd1d69ba867623ebe079600473e3054f40a44af9d90aa2670c464d2f80",
         "agents/openai.yaml": "4d21993d3035b819bd8f38c4cec88ede05cfcd5ed7dc20638baa8eff4a55eee9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/diagnostic-evidence-w4f.md": "cfdd3e774ae016577a5aad826b3dc77a1c295d371c602c480eee6f0bf6e2ed28",
-        "references/diagnostic-methods.md": "2188d3a64e5bd206c152c8dbe2ea8871ee895ebf0c66f3410bf96082f7fb7581"
+        "references/diagnostic-methods.md": "9461c1eb2a6b021bb2f5a91bb405b4d6576c1ba632d786b5b761bb08a693405e"
       },
-      "last_change_note": "Retain current unnumbered eight-dimension diagnostic owner, LICENSE, metadata and diagnostic-methods. Restore exact historical W4f diagnostic-evidence reference as optional companion and scope discriminator. No automatic edit, score or duplicate audit.",
+      "last_change_note": "Transfer procedural freshness, actual version/trace distinction and corrective-action ladder with portable COC-COM and COC-RET; finite common-action contrasts, no automatic Skill mutation.",
       "name": "skill-optimizer",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "35b70cfcf068d11d3394ae950eb2ac8a0c2c1c95949b6afbf1f3ff1303bdef8e",
       "source": "provenance/reconciliation/skill-optimizer.json",
       "status": "ADMITTED",
       "version": "1.2"
