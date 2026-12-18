@@ -11,6 +11,10 @@ Design reliable recurring or event-triggered operational workflows across actual
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
+## Example prompt
+
+> Design a recurring workflow with source cutoffs, change tracking, safe retries and observed completion.
+
 ## Installation and evidence
 
 Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `recurring-workflow-design`. Use explicit selection for the first trial.

@@ -11,6 +11,10 @@ Check consequential next-step recommendations in sustained projects or research 
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
+## Example prompt
+
+> Use $goal-continuation-sentinel to resolve the next consequential action against the governing goal.
+
 ## Installation and evidence
 
 Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `goal-continuation-sentinel`. Use explicit selection for the first trial.
