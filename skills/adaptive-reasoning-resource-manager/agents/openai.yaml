@@ -1,0 +1,3 @@
+interface:
+  display_name: "Adaptive Reasoning Resource Manager"
+  short_description: "Adapt context, reasoning workflow, tools and verification while protecting evidence"

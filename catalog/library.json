@@ -257,6 +257,22 @@
     },
     {
       "files": {
+        "README.md": "f41c4d14f1c80be3a01bfeed364747a850f3507e54eb9e3bbe99c8c2ae33bc32",
+        "SKILL.md": "1566e4a737fc305c91b98c206621cba7ba80ec08599370040beadae1b16d22ba",
+        "agents/openai.yaml": "5cc5d6cc54a52591b1dd02121a95f6db86465a39c36cd5943ae8c36721111173",
+        "references/examples-and-tests.md": "ca4e78692214750d354729721e3be62a470851de4ba31ba4f75ee0fd5ade5851",
+        "references/knowledge-transfer-operations.md": "d6290c545cd70423feed140d3b5c07cfe2d04e9bfa6cb2585c18d91d82a95760",
+        "references/research-and-repository-findings.md": "7e0f0528f6b8fb380153e982fa3c468a65378d6c8901d1986aa91aa6917a3361"
+      },
+      "last_change_note": "Source-admit general adaptive workflow/context/verification Skill; exact five-file archive plus generated README; no claims of model advantage or native installation.",
+      "name": "adaptive-reasoning-resource-manager",
+      "native_installation": "NOT_VERIFIED",
+      "source": "Owner-authorized 2026-12-18 local skill.zip sha256:2359c99c10ad2ef4c085c2dffc2aed388af235546273a5609d5fed4eb7790d2f",
+      "status": "ADMITTED",
+      "version": "1.0.0"
+    },
+    {
+      "files": {
         "README.md": "dc26ac94b18a9fa42f2477b41d0f00119e84c70d9d9921ffd9ed5c1546a1a781",
         "SKILL.md": "8e72c865eb2e141176910cd870367be802671658b9516f9a4fe3a15855042f64",
         "agents/openai.yaml": "42a188ca28e69535660cd8af53b3ab301b30e76c17dd48d8c82737422fb85138",
