@@ -3,7 +3,7 @@ name: fsdp-observability-design
 description: Design discriminating observations, measurements or interventions for a specified target when current evidence leaves a consequential ambiguity. Use for observational equivalence, partial identification, structural identifiability and target certification, including explicitly requested observability analysis, and fixed/adaptive, jointly feasible designs in finite, linear, nonlinear, noisy, timed or physical models. For ordinary inference from existing observations without a design problem, prefer target-first-inference; for physical measurement and calibration mechanism or uncertainty-budget construction, use metrology-and-measurement-design. Not universal brainstorming or general policy synthesis.
 ---
 
-# FSDP Observability Design v2.16 — visible-erasure adaptive common-action design (preserves v2.15)
+# FSDP Observability Design v2.17 — finite precision frontier (preserves v2.16)
 
 ## Solve for the target, not automatically the whole hidden state
 
@@ -100,3 +100,7 @@ When a fixed offered excitation schedule observes one stable scalar target throu
 ## Optional bounded visible-erasure decision design
 
 If an otherwise eligible passive reading can visibly fail to return any value, and at most a declared number of attempts can fail by the decision deadline, use the existing timed common-action helper with optional `erasure_budget`. A failed read consumes its time and one-use opportunity, reduces the remaining erasure budget, and leaves the compatible world set unchanged. Every feasible successful and erased branch must admit a common action; no hidden inference from an erased reading and no substitution of an ineligible operation. This extends the existing exact static finite model, not the arbitrary corrupted-value model. See [timed common-action frontier](references/timed-common-action-frontier.md#bounded-visible-erasures). Prefer the original direct design if failures are excluded or an immediate common action exists. Do not assume an actual reliable erasure bound, independence, or informative failure mechanism.
+
+## Optional finite precision frontier for complementary knowledge
+
+When a scalar target need not be recovered exactly, and a complete finite list of compatible worlds and deterministic jointly eligible passive measurements is admitted, compute the best guaranteed residual target width at every fixed panel size. For each world pair retain its target gap and the mask of readings that distinguish it; the maximum gap over pairs not split by a selected panel is the exact worst width. Use an all-subset maximum transform and retain an attaining pair. See [finite precision frontier](references/target-design-contract.md#finite-precision-frontier) and `python -B scripts/finite_precision_frontier.py --input input.json`. The optional integer width tolerance can certify a useful partial result even when every offered reading together leaves ambiguity; report the irreducible width and a witness. A plateau at one reading does not rule out a complementary panel. Keep direct target readings eligible and distinguish width from absolute-error radius. No adaptive, stochastic, jointly incompatible or physically unrealized design guarantee; use the matching existing solver if the target or observation law differs.
