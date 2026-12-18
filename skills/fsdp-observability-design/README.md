@@ -1,7 +1,7 @@
 # FSDP Observability Design
 
 <!-- BEGIN GENERATED SKILL GUIDE -->
-**Scientific discovery** · 2.16 · Reconciled source
+**Scientific discovery** · 2.17 · Reconciled source
 
 [Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
