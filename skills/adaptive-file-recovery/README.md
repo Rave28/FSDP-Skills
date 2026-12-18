@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Adaptive Interaction Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-interaction-design/README.md)
-- [Adaptive Frontier Orchestrator](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-frontier-orchestrator/README.md)
 - [Adaptive Reasoning Resource Manager](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-reasoning-resource-manager/README.md)
+- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
 <!-- END GENERATED SKILL GUIDE -->

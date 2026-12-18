@@ -1,7 +1,7 @@
 # Adaptive Frontier Orchestrator
 
 <!-- BEGIN GENERATED SKILL GUIDE -->
-**Additional library Skills** · 1.7-core-port · Admitted source
+**Knowledge and continuity** · 1.7-core-port · Admitted source
 
 [Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Adaptive Reasoning Resource Manager](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-reasoning-resource-manager/README.md)
-- [Adaptive Interaction Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-interaction-design/README.md)
-- [Adaptive File Recovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-file-recovery/README.md)
+- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
+- [Long-Horizon Executor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/long-horizon-executor/README.md)
+- [Context Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-engineering/README.md)
 <!-- END GENERATED SKILL GUIDE -->
