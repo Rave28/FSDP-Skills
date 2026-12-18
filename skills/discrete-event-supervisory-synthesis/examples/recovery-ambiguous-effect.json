@@ -1,0 +1,13 @@
+{
+  "states": {
+    "unknown_absent": {"observation": "unknown", "actions": {"reconcile": ["confirmed_absent"], "retry": ["done"]}},
+    "unknown_applied": {"observation": "unknown", "actions": {"reconcile": ["confirmed_applied"]}},
+    "confirmed_absent": {"observation": "quiescent_absence", "actions": {"retry": ["done"]}},
+    "confirmed_applied": {"observation": "verified_applied", "actions": {"accept": ["done"]}},
+    "done": {"observation": "done", "actions": {}}
+  },
+  "initial": ["unknown_absent", "unknown_applied"],
+  "safe": ["unknown_absent", "unknown_applied", "confirmed_absent", "confirmed_applied", "done"],
+  "goal": ["done"],
+  "horizon": 2
+}
