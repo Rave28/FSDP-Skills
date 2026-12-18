@@ -3,7 +3,7 @@ name: fsdp-observability-design
 description: Design discriminating observations, measurements or interventions for a specified target when current evidence leaves a consequential ambiguity. Use for observational equivalence, partial identification, structural identifiability and target certification, including explicitly requested observability analysis, and fixed/adaptive, jointly feasible designs in finite, linear, nonlinear, noisy, timed or physical models. For ordinary inference from existing observations without a design problem, prefer target-first-inference; for physical measurement and calibration mechanism or uncertainty-budget construction, use metrology-and-measurement-design. Not universal brainstorming or general policy synthesis.
 ---
 
-# FSDP Observability Design v2.15 — fault-tolerant affine-drift acquisition (preserves v2.14)
+# FSDP Observability Design v2.16 — visible-erasure adaptive common-action design (preserves v2.15)
 
 ## Solve for the target, not automatically the whole hidden state
 
@@ -96,3 +96,7 @@ When the admitted current compatible set is compact, convex and centrally symmet
 ## Optional sparse-corruption and affine-drift design
 
 When a fixed offered excitation schedule observes one stable scalar target through a shared unknown affine drift and up to s arbitrary corrupt readings, compare target-changing worlds on at least n-2s jointly good rows, not n-s. For each surviving subset, a normalized three-time contrast gives a sharp hard-error radius; the worst subset determines the prospective minimax radius, with an exact common-record witness. Use [fault-tolerant affine design](references/fault-tolerant-affine-design.md) and `python -B scripts/fault_tolerant_design.py --input examples/fault-tolerant-design.json` for the bounded rational fixed-menu model, including heterogeneous or zero hard-error bounds. Preserve direct row-space and centered-convex methods in their own domains. Do not infer robust recovery from clean rank, use a fixed linear estimator after arbitrary corruption, or claim a guarantee from independently chosen fault locations without a shared record. Prefer direct pair-interval elimination or LP when simpler; actual excitation eligibility, drift, corruption budget and error law remain independent obligations. No adaptive, physical or probabilistic guarantee follows.
+
+## Optional bounded visible-erasure decision design
+
+If an otherwise eligible passive reading can visibly fail to return any value, and at most a declared number of attempts can fail by the decision deadline, use the existing timed common-action helper with optional `erasure_budget`. A failed read consumes its time and one-use opportunity, reduces the remaining erasure budget, and leaves the compatible world set unchanged. Every feasible successful and erased branch must admit a common action; no hidden inference from an erased reading and no substitution of an ineligible operation. This extends the existing exact static finite model, not the arbitrary corrupted-value model. See [timed common-action frontier](references/timed-common-action-frontier.md#bounded-visible-erasures). Prefer the original direct design if failures are excluded or an immediate common action exists. Do not assume an actual reliable erasure bound, independence, or informative failure mechanism.

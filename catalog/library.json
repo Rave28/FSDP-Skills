@@ -2426,8 +2426,8 @@
     },
     {
       "files": {
-        "README.md": "28088983bf9b332fef9be4d8a5193ef0b3424547b4119ab02999997da6af72e2",
-        "SKILL.md": "f4875dcb7661e72ce7c9e24f1f54f775390a5ac362c95009fc1a4afd34afaa19",
+        "README.md": "f86655254a0e17ed1426ae0de2c74d07a7d7a920db4e6739299db21e3a2e1eb9",
+        "SKILL.md": "0a7c01ccb5e9dc2ba124dee420c76caa461e188646dccd5936cf3bf703c2653f",
         "agents/openai.yaml": "b2e7376290f4fd04f92a63119d5a913fac88d40cd047910e1ee18d3789a8d8f2",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/at-boundary.json": "ca8ddee9bcdbc9091ba0e78c8b112ba32ab466e7139fe16d9a619f0b4f6da319",
@@ -2458,11 +2458,11 @@
         "references/shared-calibration-design.md": "052e2b1fa53a70236f4b0176eaec8df8f59ab4f942eb60a9d58bcdf9305de8b5",
         "references/shared-history-decision-design.md": "556d05f5b4846f047acbcc96a362c0969ce108204827937770c0baa7453f128a",
         "references/target-design-contract.md": "c52842fe5ff7d50fc691211bedff62ecebe94e5a9a3b69a056826362f6f64229",
-        "references/timed-common-action-frontier.md": "a0984ed551351b5f6c0d1de7cb4f225efe9ec8bbd2c01de89d3f32554abbcdb4",
+        "references/timed-common-action-frontier.md": "46dd5ab66a6e72f76412bc7509b3adf1fa5cc8b9f56ba0d985aeaa7787db50b1",
         "scripts/adaptive_target_design.py": "6f8e341525e3f9c774e6de82386d9af9acc7efa5f65ca33225820eed38bc01c9",
         "scripts/alias_design.py": "1fa2c7a2dc7bae9ff8533e8f48048568b99273a1d0f28d502b939f0ae038bfab",
         "scripts/centered_sensor_design.py": "bf7ca39fbd4f9ac4c81d6810187d3c2bfa5cb005a05c550d89d42cfa8f6d1984",
-        "scripts/decision_frontier.py": "245579d756623acdb5a2a16d2d85fb574125af92a20284ff5e87fee0e34b969a",
+        "scripts/decision_frontier.py": "b27c363c1c4e2c77a165c3be58766725f791e8be2fa722e082e3dc2693bf3f0c",
         "scripts/fault_tolerant_design.py": "d18e77323c3700078b0768fd170ae56497c737eebcf9c27f8d37b44d20bc8382",
         "scripts/finite_target_design.py": "2b4c7d3ab8fd314becfb256041f4e0653a4017ad6d39366ac88431a00b067b60",
         "scripts/matched_nuisance.py": "0159771c1624280af68db78a6e8aefb7b90a07ae9db9ece64f3301910ebadb68",
@@ -2472,7 +2472,7 @@
         "scripts/test_adaptive_target_design.py": "63fbea824ebef823a2038290d1990521cfe90e7bcc80ee6f56edb9fd92695d2c",
         "scripts/test_alias_design.py": "2d1691c8c5ccf6c232264b70e810806803bc3b70aa95ff527fc633ed4f8e57cb",
         "scripts/test_centered_sensor_design.py": "d5f71adeb590a23a186352dae19125d8ccbd9ff42cc36e72229fd8554b4a5d31",
-        "scripts/test_decision_frontier.py": "0495b38bf195dc77e4dfd64aaa47b7f64cc5062c5b464992b49d792f471a7fb3",
+        "scripts/test_decision_frontier.py": "cb7aaf5e28db570a8f9ba916b67612af4f7cc630c35ab5933575d91e755f72f0",
         "scripts/test_fault_tolerant_design.py": "fff60ac36c207aeb1b71639c13c8cf09c4a1d7974c8994b1a14945e2256daa83",
         "scripts/test_finite_target_design.py": "7081000153c7985cac78c47325bb74a91ae8da237d8bc1d076347434918aef43",
         "scripts/test_matched_nuisance.py": "599e08ed46ec7faa19b71738b5a27a3d1ca65277914fd7f72d8ca2b611e849d2",
@@ -2480,13 +2480,13 @@
         "scripts/test_rowspace_target.py": "fb08ca0d4c1d001610c75f97251904ccd68ef81c445e78e236e002e61be6b7b4",
         "scripts/test_shared_calibration.py": "4d781891db4aa5aab5f5166537aa8c1e17ec4502c30fee241d6c4de101306854"
       },
-      "last_change_note": "SE-KCAP-05: exact fixed-schedule affine drift and sparse corruption radius; 127 inherited + 11 new tests; 240 fresh exact comparator cases; preserve 47 non-entrypoint files.",
+      "last_change_note": "Bounded visible-erasure extension of existing timed common-action solver; 15 inherited and 6 new tests, 256 direct-expansion comparisons and replay; no new skill or real-world evidence.",
       "name": "fsdp-observability-design",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "387d5dc6ac367585e3bedbf7fb4442e660cc83190188a674861b04e873694770",
       "source": "provenance/reconciliation/fsdp-observability-design.json",
       "status": "ADMITTED",
-      "version": "2.15"
+      "version": "2.16"
     },
     {
       "files": {
