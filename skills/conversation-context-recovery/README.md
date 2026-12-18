@@ -11,6 +11,10 @@ Recover substantive work from exports, handoffs and accessible project conversat
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
+## Example prompt
+
+> Recover project context from available authorized sources and handoffs, discover missing or newer evidence, reconcile it, and continue the next feasible task.
+
 ## Installation and evidence
 
 Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `conversation-context-recovery`. Use explicit selection for the first trial.

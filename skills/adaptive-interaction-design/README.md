@@ -11,6 +11,10 @@ Design adaptive conversation interaction for plans, progress, next steps, waits,
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
+## Example prompt
+
+> Execute authorized work first, then deliver a real native next-step card when a genuine continuation remains and the host supports it. Check the final presentation; do not substitute card descriptions or inert controls. Apply the same policy in English, Arabic, French and mixed-language conversations, with an equivalent text fallback. For external-result waits, show the bound status and a verify-and-continue action; do not treat the completion signal as verification. Open a saved-prompt menu on /prompts or an equivalent explicit request, preview the exact selected prompt, and submit only on Execute. On explicit composer or workflow/workbench requests, use typed inputs, evidence-bound conditional stages and selective recovery; never turn a preview into execution. On /actions, show a current task-bound palette; retain unresolved effects, and distinguish a common request from a question that resolves material uncertainty. On /studio, show task-bound outcomes, retained support, opportunities and what-if branches; preview and recheck selected requests without granting execution authority.
+
 ## Installation and evidence
 
 Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/docs/INSTALL.md) for `adaptive-interaction-design`. Use explicit selection for the first trial.
