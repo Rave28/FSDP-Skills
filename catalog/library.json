@@ -3075,7 +3075,7 @@
     {
       "files": {
         "README.md": "6b4f4a2752ab4f0058980b59fa08bbd9872bd2c2f4b9fa51926b233b13b42601",
-        "SKILL.md": "9f589be3b3cb206085550b04863abfd13d7e3da1a9fee082ffc7581870e46f81",
+        "SKILL.md": "4b500f9c9c3cbcf50cc5fa1e49afeb04535eca4e521628abc1b35e337218f3e8",
         "agents/openai.yaml": "5f1beb74038351012f288acd531ab3a3c7e786e363c760089cd782dd712322f2",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/captured-result/capture-pin.txt": "ea317ebf4fefe805f4c8f8fae22a35c87fa37830822967049ca94a98c9a9202a",
@@ -3095,7 +3095,7 @@
         "references/pkca-contract.md": "dd5057975a6e6981103fe851c90a5433eee66be61323a1312e8d4d928049e9ca",
         "references/premise-coverage.md": "3098024aa867050346d944525187ae87a00d4252170165263945a38b6fa07799",
         "references/progress-view.md": "e1d8a5924422970658ff64634fea3cb7d4ead8c484f2fe3d526f1bc4daa55ddc",
-        "references/test-cases.md": "09fa0f504f1220efa786f832a130adbc425cba46bcf6610901a9cf717ee2cf70",
+        "references/test-cases.md": "d432470ac1406605fcbe38091322a7d8568d84aa34984c3fa7dd0e56eeafc94f",
         "references/trajectory-recovery-gdci.md": "82a5a52b858361554696fac9b8a4e1bea39d3f413c314c26f72bea7540b8cc72",
         "scripts/edar_resume.py": "75a216f88b7a5c0ce80004aaba05f17e4bb3e29bfb653d9b4a4532f500c97bd2",
         "scripts/inspect_trajectory.py": "ee1aa5eefe66825a21368f442818b4af47ef09fbe42bc7093df142983978b845",
@@ -3113,11 +3113,11 @@
         "scripts/validate_checkpoint.py": "de5184879d5709e7a58ae58092f8ae552b79b6e3b0303c1807667c88b4c6c7ca",
         "scripts/workfront.py": "2650925cdd2aace0503fd5283249284c5fe3bc64711446ed486a45d575910bbc"
       },
-      "last_change_note": "Reconcile actual reader and repository continuity branches: retain optional shared PKCA/integrated continuity and existing consumer-bound behavior; preserve all prior repository non-entrypoint bytes. No new algorithm, scope expansion or native installation.",
+      "last_change_note": "Generalize scoped mechanical batches, dynamic prefix admission and post-effect coherence; retain verified no-op and explicit work-mode/effect boundaries. Existing 136 tests pass; designed adverse contrasts, no native behavioral claim.",
       "last_change_source": "provenance/conversation-integrations/PCC_CONTINUITY_RECONCILE_20261212.json",
       "name": "long-horizon-executor",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "bc1dff6422fd631c20b6169a23e45b7ac68d77ba9aa4dead168f9c927f680ec5",
+      "previous_file_map_sha256": "a3e8e11bc0d247ff10a985aa2af5f8131dd6c45e915a2b712ac060b1dc87bfd9",
       "source": "provenance/reconciliation/long-horizon-executor.json",
       "status": "ADMITTED",
       "version": "1.10+EDAR.1"
