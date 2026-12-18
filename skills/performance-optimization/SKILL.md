@@ -17,6 +17,10 @@ For an optimization with a material tradeoff, freeze the target output, accepted
 
 For the existing scientific certificate paths, `python -B examples/benchmark_certificate.py --output /path/to/result.json` is an optional matched warm local contrast (no installs; optional numerical packages use the existing fallback). The command preserves the original solver and compares exact certificate/query results on small and larger synthetic graphs. Timing values depend on the host. Do not require this numerical experiment for web or ordinary performance work.
 
+## Conditional mechanism isolation and candidate promotion
+
+When a suspected blocking operation, substitution or optimization has multiple changing factors, separate the causal probe (which may replace work) from an actual implementation candidate. Compare the baseline and intervention on both a controlled stand-in and representative actual work where admissible, with a neutral progress control when useful. Inspect the changed stage, offered/completed work and preserved outputs together; a positive stand-in or local concurrency witness alone cannot establish the actual application's bottleneck or throughput gain. Progress from the supported mechanism to a bounded candidate, matched small behavioral check, then representative matched comparison when required by the claim. Preserve output meaning, identity/provenance where required, ordering, error/timeout/cancellation behavior, fairness and actual work; bound asynchronous queues and workers and measure downstream contention where relevant. Use [crossed diagnostic and candidate validation](references/performance-checklist.md#crossed-diagnostic-and-candidate-validation) for a portable example. If a direct matched comparison already answers the question, do not require these stages.
+
 ## Overview
 
 Measure before optimizing. Performance work without measurement is guessing — and guessing leads to premature optimization that adds complexity without improving what matters. Profile first, identify the actual bottleneck, fix it, measure again. Optimize only what measurements prove matters.
