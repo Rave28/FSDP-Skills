@@ -129,7 +129,6 @@ Source status records provenance; it does not rate model performance. Observe al
 <summary>Browse 2 Skills</summary>
 
 - **[Adaptive Interaction Design](skills/adaptive-interaction-design/README.md)** — Design adaptive conversation interaction for plans, progress, next steps, waits, branching, recovery, decisions, scientific/creative exploration, evidence, revisions, scoped approvals and artifacts. [SKILL.md](skills/adaptive-interaction-design/SKILL.md) · Admitted source
-
 - **[Adaptive Reasoning Resource Manager](skills/adaptive-reasoning-resource-manager/README.md)** — Adapt reasoning workflow, retrieval, context fidelity, available tools, checkpoints and verification while completing substantial tasks. [SKILL.md](skills/adaptive-reasoning-resource-manager/SKILL.md) · Admitted source
 
 [Back to categories](#all-skills)
