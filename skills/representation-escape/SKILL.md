@@ -3,7 +3,7 @@ name: representation-escape
 description: "Develop a genuinely new admissible representation, primitive, observable or operation when an existing scientific, mathematical or engineering language cannot express a consequential goal. Use for expressivity limits, impossible-with-current-operators constructions, invariant-breaking design, and representation escape (كسر حدود التمثيل / ابتكار عملية جديدة). Check a real obstruction, construct a witness under changed assumptions, and preserve validity boundaries. Do not trigger for routine factual lookup, an already adequate direct solution, or a merely cosmetic renaming of known operations."
 ---
 
-# Representation Escape — v1.1 feasible-family construction candidate
+# Representation Escape — v1.2 invariant readout synthesis (preserves v1.1)
 
 ## Intended contribution
 
@@ -35,3 +35,7 @@ Read [finite Boolean example and counterexamples](references/finite-boolean-exam
 - Do not confuse candidate novelty with semantic novelty, formal expressivity with epistemic identifiability, or a changed target with a solved original target.
 - Preserve project-specific access, safety, scientific-source and release-authority rules. Do not import private project internals into this general skill.
 - Local symbolic/finite checks validate only their declared model, not an independently demonstrated improvement in the model using this Skill.
+
+## Optional exact class-invariant readout synthesis
+
+When a finite admitted world list supplies jointly defined primitive readings and a target category, and the desired new readout must be constant within each category while separating different categories, search the unrestricted linear coefficient grammar. Annihilate every within-category difference; if a cross-category difference lies in that span, no such linear readout exists. Otherwise combine nullspace basis directions to avoid all pairwise collisions at once, rather than testing basis vectors alone. Use [class-invariant readout synthesis](references/invariant-readout-synthesis.md) and `python -B scripts/invariant_readout.py --input input.json`. Distinguish a raw primitive alias (no deterministic postprocessing of those primitives can distinguish the pair) from a failure of the stricter linear-invariant requirement (a nonlinear or nuisance-varying representation may still work). A direct decoder remains eligible; a computed combination is not an independently available physical measurement or a noise guarantee. Do not impose invariance when ordinary target identification is sufficient.
