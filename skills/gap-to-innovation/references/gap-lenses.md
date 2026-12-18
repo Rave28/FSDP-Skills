@@ -32,3 +32,20 @@ Hirtz et al. (2002), functional basis, https://www.nist.gov/publications/functio
 ## Recovered missing-evidence contrast
 
 An educational scheduling tool claims it can assign every class but publishes only independent per-teacher checks. The absence of a joint feasibility demonstration is a **missing-evidence gap**, not proof of infeasibility. Construct a shared-room counterexample to the proposed checking logic if its premises are accessible. A candidate improvement is a joint assignment witness or resource-capacity diagnostic. Verify that the proposed mechanism handles simultaneous demand; do not label the existing product broken without actual evidence of its behavior.
+
+
+## Assurance-gap inversion
+
+| Gap hypothesis | Diagnostic question | Candidate only if needed |
+|---|---|---|
+| Authority/evidence timing | Can a required premise change between review and effect? | Renew the necessary premise, narrow the action, or preserve a legitimately still-valid grant |
+| Refusal/recovery | What useful outcome is possible when a required condition is absent? | Defined refusal, conditional continuation, recovery or appeal with evidence |
+| Evidence without consequence | Does the record support prevention, later explanation, or both? | A decision-relevant observation at the last feasible intervention point; post-event response if prevention is not required or feasible |
+| Claim without demonstration | Is capability absent, or merely not evidenced in inspected scope? | Discriminating verification or narrower claim, not a duplicate feature |
+| Adoption/legibility | Can the reviewer distinguish valid scope, refusal and residual uncertainty? | Evidence-linked explanation without a second authority |
+
+Record the source-bound trigger, missing condition, proposed relation, consequence, evidence required, strongest direct alternative, preserved constraints and failure/stop condition. Separate scoped current candidate, later investigation and rejection. Do not mistake a promising concept for permission or demand. Use target constraints, not external architecture, proof or authority.
+
+**Synthetic contrast.** A service checks consent when scheduling a data export; its stated rule requires consent at export. Consent is present at t0, withdrawn at t1, export due at t2. A post-export report would reveal but not prevent the disclosure. A pre-effect scoped check with valid denial would prevent the modeled unauthorized export, if the check and effect are actually bound. If the service already enforces current consent, the candidate is evidence/legibility, not another control. A legitimately irrevocable bounded grant would change the premise; a valid-consent case must retain the authorized export. This is a conditional witness, not deployment evidence.
+
+Security and Hardening owns actual enforcement verification; Cross-Artifact Consistency Auditor owns related authority/evidence records; Evidence to Action Translation owns disposition of an established finding. No compulsory stack.

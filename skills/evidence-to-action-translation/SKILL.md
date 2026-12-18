@@ -23,6 +23,10 @@ Accept named finding, original version/time and actual source access; observed e
 5. **Select an actionable next step.** If evidence is sufficient for a bounded, authorized action, name it exactly. Otherwise propose a read-only recovery, source inspection, calculation or specific owner decision. Do not execute as part of translation alone. `HOLD_NO_AUTHORITY` is a legitimate output.
 6. **State forbidden promotion.** Explicitly identify the stronger claim/action the finding does *not* support. Preserve negative results, rejected interpretations, and superseded instructions as source-linked context.
 
+## Conditional finding-use disposition
+
+When a finding is useful for different receiving lanes, distinguish eligibility for each specific use from truth and authorization. A concept may inform an internal hypothesis, conditional explanation or proof question while implementation, publication, disclosure or operational change remains inadmissible. Use [finding-use disposition](references/finding-to-decision-cases.md#finding-use-disposition) to preserve a safe transferable lesson without copying restricted machinery or promoting unsupported claims. Record a concrete revisit condition for a deferred candidate; retain independent useful uses and end repeated discussion when no new evidence or decision changes its disposition. Strategic Communication Judgment owns audience/wording/disclosure decisions when distinct; a proposed draft is not permission to publish.
+
 ## Output
 
 Provide one compact **finding-to-decision card**: `finding_and_source`, `evidence_status`, `owner_goal`, `possible_value`, `strongest_rival`, `missing_bridge`, `destination_lane`, `proposed_action`, `required_permission`, `forbidden_inference`, `next_exact_step`. Use [translation examples](references/finding-to-decision-cases.md) only when routing is ambiguous.
