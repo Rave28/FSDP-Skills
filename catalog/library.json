@@ -2086,16 +2086,16 @@
     {
       "files": {
         "README.md": "98f57a34c5856b781d39e4c1fe131ee3058c45f1b0d6defa64796249f04c9a67",
-        "SKILL.md": "1f9e85034fbdd25571a0c857ff8436d1584e7d4b11e5fc80f1ce2c12551b5a89",
+        "SKILL.md": "ab46299badacf7430d400601e9439a7fb1263cecf90f6016442e68eb45ee50d4",
         "agents/openai.yaml": "85ccde1d9205f9a4d58536f8c78dcbe3bdd3b26608f4e43f9b44681169331b1b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
-        "references/finding-to-decision-cases.md": "c09e53d49481434561a0189074897ec1f8463c4531bdfd1ce9d3854d9a14bb21",
+        "references/finding-to-decision-cases.md": "069aeca9edaf843416e4b138087157e2a28e239c60ee8a2b2f6d12b49367fc05",
         "references/institutional-action-bridge.md": "b6125dc78130422fa5f64f2df4e36a8a7ff5a65d519076ecceb9bbcfc253aa6d"
       },
-      "last_change_note": "Transfer independent destination/use disposition, lawful abstraction without import, explicit defer/re-entry conditions, qualification and disclosure.",
+      "last_change_note": "Transfer contradiction-to-target decision questions: premise alignment, discriminating target evidence, conditional correction or repair, independent research value and no unnecessary quarantine.",
       "name": "evidence-to-action-translation",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "d2beba37271a01869c3a36b202a0a266d081376a7e7021433ad9dd099d7152bd",
+      "previous_file_map_sha256": "ec19ab28a1dfeef7f2569b2bab20c782958ae06165f21ea16da2fddf28e5d88d",
       "source": "provenance/reconciliation/evidence-to-action-translation.json",
       "status": "ADMITTED",
       "version": "1.1"
@@ -4990,15 +4990,16 @@
     {
       "files": {
         "README.md": "33cb5a247ea6fc38691d48a13959eb6522be58440c572f2f070292d32c62ac41",
-        "SKILL.md": "52760c9b2081693a484688410e185fe8b7ba04a3ab7db7aeb8a1c741b51dc419",
+        "SKILL.md": "f43035901930106552be279448728588d8971bc23c6bb3ae02d1fd1efb8ea016",
         "agents/openai.yaml": "6fe53111b687ebc0e8b1e9173e0c592df4d5ea0df304b292096ac86acac8c744",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
-        "references/channel-and-disclosure.md": "3e30206d1688a03b528c7f2e6888ec0927bac4d95170870bd46cc3381404e28f",
+        "references/channel-and-disclosure.md": "be98f172d1d35670235cec26ad763d8386cc64a8425b1b4406f249e1aaa6363b",
         "references/pragmatic-operations.md": "641995cc746a8f7d49dc15f558010a9b251b4f3f9760401d0a460b818fcc4e86"
       },
-      "last_change_note": "Keep exact current v3.1 body and complete mounted resources; preserve audience decision, material implication, threshold, correction, and disclosure scope; evaluated with explicit fictional internal vs external message desk contrast, not actual recipient behavior.",
+      "last_change_note": "Transfer cumulative disclosure and evolving positioning as a conditional audience-visible composition check; distinguish category vocabulary, protected implementation, material disclosure and exact synthetic ambiguity witness.",
       "name": "strategic-communication-judgment",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "7d29a63618b692ffebc26faefc514dd9e8c3145208ede4b9a3526ec90d6c4af1",
       "source": "provenance/reconciliation/strategic-communication-judgment.json",
       "status": "ADMITTED",
       "version": "3.1"
