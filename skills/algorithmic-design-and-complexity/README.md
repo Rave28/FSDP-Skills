@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Formal Program Transformation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/formal-program-transformation/README.md)
 - [Optimization & Duality Certificates](https://github.com/Rave28/FSDP-Skills/blob/main/skills/optimization-duality-certificates/README.md)
+- [Formal Program Transformation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/formal-program-transformation/README.md)
 - [Functional Analytic Operator Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/functional-analytic-operator-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

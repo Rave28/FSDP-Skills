@@ -119,16 +119,17 @@ Expand a category below to see its linked Skill guides and short capability desc
 Source status records provenance; it does not rate model performance. Observe all **source only** restrictions before installation or redistribution.
 
 <!-- BEGIN GENERATED SKILL DIRECTORY -->
-**193 Skills across 14 categories.**
+**194 Skills across 14 categories.**
 
 [Additional library Skills](#additional-library-skills) · [Agent reasoning and execution](#agent-reasoning-and-execution) · [Business and strategy](#business-and-strategy) · [Culture and creative practice](#culture-and-creative-practice) · [Engineering and systems](#engineering-and-systems) · [Knowledge and continuity](#knowledge-and-continuity) · [Learning and communication](#learning-and-communication) · [Mathematics and formal reasoning](#mathematics-and-formal-reasoning) · [Optimization and decisions](#optimization-and-decisions) · [Physics and scientific modeling](#physics-and-scientific-modeling) · [Professional applications](#professional-applications) · [Scientific discovery](#scientific-discovery) · [Software engineering](#software-engineering) · [Statistics and inference](#statistics-and-inference)
 
 ### Additional library Skills
 
 <details>
-<summary>Browse 1 Skill</summary>
+<summary>Browse 2 Skills</summary>
 
 - **[Adaptive Interaction Design](skills/adaptive-interaction-design/README.md)** — Design adaptive conversation interaction for plans, progress, next steps, waits, branching, recovery, decisions, scientific/creative exploration, evidence, revisions, scoped approvals and artifacts. [SKILL.md](skills/adaptive-interaction-design/SKILL.md) · Admitted source
+- **[Adaptive Reasoning Resource Manager](skills/adaptive-reasoning-resource-manager/README.md)** — Adapt reasoning workflow, retrieval, context fidelity, available tools, checkpoints and verification while completing substantial tasks. [SKILL.md](skills/adaptive-reasoning-resource-manager/SKILL.md) · Admitted source
 
 [Back to categories](#all-skills)
 
