@@ -956,17 +956,17 @@
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "README.md": "8315d54bb1bf6a4589652ed5b16077654a899344aa2b0112b08a6d4372ce46ef",
-        "SKILL.md": "eef25a8cac90549e1b0a429d2411ab3c938151be7201a3376b4e48529e7ce232",
+        "SKILL.md": "f5d7fb1735e42c0a70992592cf641ef66330b8214fbad1304952f15fec136f06",
         "agents/openai.yaml": "7639670cd9c0d1f2be0c034723020c9b61e5a9a2ad21a86a1ea2d1d7bc91e64b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
-        "references/github-actions-edar.md": "76a3232398c0da59171f5acb308a1c3104123e66ef05ad56449a12b0bda2084c",
+        "references/github-actions-edar.md": "1b820528cecc110cb7a86a68dc902d602636ae3b2bb0b04e22d75f29fd4f1e1e",
         "scripts/check_ci_evidence.py": "a5472d48c9a61596b25d479e459647ae36d780a6151c45fdd1056510790b0036",
         "scripts/test_check_ci_evidence.py": "d865257389d4218aae39610f16b2262f752f9df01f791e5a5335698be255b14c"
       },
-      "last_change_note": "Add exact run/attempt/step/artifact consistency checks and EDAR admission; preserve v1.1-local least-privilege PR and safe rollback boundaries.",
+      "last_change_note": "Transfer immutable event change-set semantics, rename scope, ordered dependent gate repair and bounded exception lifecycle; local Git witness.",
       "name": "ci-cd-and-automation",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "6e15932c56aac4604f38f66e778b3697bbfbc86116cf4d1629046b52ec80098f",
+      "previous_file_map_sha256": "f182da4a471115a830feb2337bf7b92863d9ca748d66977affe292e356b73298",
       "source": "provenance/reconciliation/ci-cd-and-automation.json",
       "status": "ADMITTED",
       "version": "1.1-local+EDAR.1"
@@ -2086,15 +2086,16 @@
     {
       "files": {
         "README.md": "98f57a34c5856b781d39e4c1fe131ee3058c45f1b0d6defa64796249f04c9a67",
-        "SKILL.md": "1d0ca1da5e26088d86f2d300c470ae619db4f5cc075dbd532c546d725ce43c2b",
+        "SKILL.md": "1f9e85034fbdd25571a0c857ff8436d1584e7d4b11e5fc80f1ce2c12551b5a89",
         "agents/openai.yaml": "85ccde1d9205f9a4d58536f8c78dcbe3bdd3b26608f4e43f9b44681169331b1b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
-        "references/finding-to-decision-cases.md": "9486376b700deaa913da871d1967ee672a1585d2f15f9be75e127348dff65add",
+        "references/finding-to-decision-cases.md": "c09e53d49481434561a0189074897ec1f8463c4531bdfd1ce9d3854d9a14bb21",
         "references/institutional-action-bridge.md": "b6125dc78130422fa5f64f2df4e36a8a7ff5a65d519076ecceb9bbcfc253aa6d"
       },
-      "last_change_note": "KEEP_NEWER exact mounted/cumulative v1.1 with institutional-action-bridge; preserve bounded proposals, not execution authority. Older backup/reader does not override it.",
+      "last_change_note": "Transfer independent destination/use disposition, lawful abstraction without import, explicit defer/re-entry conditions, qualification and disclosure.",
       "name": "evidence-to-action-translation",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "d2beba37271a01869c3a36b202a0a266d081376a7e7021433ad9dd099d7152bd",
       "source": "provenance/reconciliation/evidence-to-action-translation.json",
       "status": "ADMITTED",
       "version": "1.1"
@@ -2601,7 +2602,7 @@
     {
       "files": {
         "README.md": "698a4cf86e647476639225269827a9a60487c93a81f9f6255c81fe5ff6c2d838",
-        "SKILL.md": "013ddc9a635e0c5daeba92ef603f3d25701fe05eb5c664544b45c19b36c933e3",
+        "SKILL.md": "5184db7f0f8b74d7289c7dedc3d5a3344085bc939cf091d5ca125bbe9a09ca16",
         "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/continuous-readiness.json": "827c3ec68af0e726b7fb4609757fc3fecf2b6c6980df9c1f00fecb8f632259c5",
@@ -2610,14 +2611,15 @@
         "examples/sampled-readiness.json": "cc8b200866334899bbc13bce29963b15a6a5f73d139e2c8b8991460b1dd6f990",
         "references/functional-design-sources.md": "bbc0a5546787c1c1afcddc4e32c4fa7d0f32641583aa1fd1ae5e9e33da02e91d",
         "references/functional-separation.md": "e6c365c85a292536d351906e8ef5ce51fa71d062918e3b7013dd8701d1acb12c",
-        "references/gap-lenses.md": "ab7f5af592391486e80b1d5cf9f409eb15e42db7d10a6236e0eea97720777574",
+        "references/gap-lenses.md": "3ea3e979ecfef2d1e16e6f23ce8ef1b2d0ac287758bf75bcecad1829603c995d",
         "references/inventive-operators.md": "4e62c46c436b1ca5136a19917ecde683b67adc5436c51c7faef8d2ea2d66516e",
         "references/morphological-composition.md": "c861c336cd50add1f2be413836951ae46d8275199fa9ed0025144d7694f4dbf8",
         "scripts/functional_split.py": "f8ab6501043512f1774d8b9f5aa8f12be940e6bb957e14f50b795b4c27c62b33"
       },
-      "last_change_note": "Retain v3.5 mount/backup; append recovered historical scheduling missing-evidence contrast to gap-lenses and advance heading. Preserve temporal separation, structural design, real failure domains and selective guarantees.",
+      "last_change_note": "Transfer scoped assurance-gap inversion: timing, refusal/recovery, existing-control versus proof gap, evidence-linked candidates and adverse contrasts.",
       "name": "gap-to-innovation",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "2a4e44865396cadf3c2a6f76c5f9a8bf985e3d54360f7f8aacf9f88b522da63f",
       "source": "provenance/reconciliation/gap-to-innovation.json",
       "status": "ADMITTED",
       "version": "3.6"
