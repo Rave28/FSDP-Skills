@@ -133,7 +133,7 @@
     },
     {
       "files": {
-        "README.md": "0a8f5d2552258b8f2046670432e2e50901cf642216241824b7e972fa78a53d4b",
+        "README.md": "49c7a8a5dd0a5f9cf67c08b24c67c5c55f370401fc909546a9948f9ad661281a",
         "SKILL.md": "73f1fba2e7ec18b5b125d625744df888268899657998c269078abe7c4723d55d",
         "agents/openai.yaml": "9ccc864886cf4d8adec2d691d01c9377bde7b9bb721d8be10992201aceb1b3c0",
         "assets/cognitive-studio-template.html": "b9d839f0ccdbad358e0802018775fef875ff0629a7081705fdf606356d725162",
@@ -382,7 +382,7 @@
     },
     {
       "files": {
-        "README.md": "6dfa03e33ebd4f1c096ca1d413ed2b465af65758f41aa541b51524c208cb5c3c",
+        "README.md": "2d29cde1b995b3179de5a506977b01778a322e15ab33f878e759223b42cf54f1",
         "SKILL.md": "085b881556cb5f9ffccffb16691cf68ebeb10d327ff607860a47fa6f65eb240f",
         "agents/openai.yaml": "1703d776b535ca20dc9570a9370c1e882e981215adfd7fe867140e2cac8da174",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2019,7 +2019,7 @@
     },
     {
       "files": {
-        "README.md": "5321e6384fc7c4320b5123c9fcb2cbfc306c4910be6e24cb6d792e67e3d9dc89",
+        "README.md": "a06b0caa5a5e4451054daf10d36e92cf0c11811f8650116fa106e02ca5a379ee",
         "SKILL.md": "a94daa8869e41dabbe59a66aa7fea8e520dff410679fa3de7c4b982ea86dc37b",
         "agents/openai.yaml": "89297c79ed4c3be55f7394e14e662bdfd8e72b5fef1561da0ae1633501f63fbc",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5141,7 +5141,7 @@
     },
     {
       "files": {
-        "README.md": "cf8bd4d3bb6e1a2e1fc621ef072ccd2987cd3eb4f84c7fecdfe0fb148c52e0f4",
+        "README.md": "ac2f855347db0319509ee36853c07bb2824e71ae527b1f83beff54ba83f17279",
         "SKILL.md": "67d00eab311deff8f740435431941f8ab3f42a36f44da8e33d052f044f13fb6c",
         "agents/openai.yaml": "44caf61ee7ae2dce3f4878d28f6622d450e17e0cf75341c6956f3dac3711ae7e",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",

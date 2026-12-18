@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Goal Proxy Drift Auditor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/goal-proxy-drift-auditor/README.md)
 - [Evidence to Action Translation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/evidence-to-action-translation/README.md)
-- [Adaptive Intellectual Effort](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-intellectual-effort/README.md)
+- [Cross-Project Failure Miner](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-project-failure-miner/README.md)
 <!-- END GENERATED SKILL GUIDE -->
