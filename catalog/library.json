@@ -5057,8 +5057,8 @@
     },
     {
       "files": {
-        "README.md": "9a02b16b24542221a1365f79892ac9d39d905b1003b85e8a5762f38e2e3bf473",
-        "SKILL.md": "bdf3855fd96806e03313b10330f66f5676ca848ae5b614e12cd4bcb4682bf2bd",
+        "README.md": "375c508076dff40c759150f9b6d5d0bfad63d54a7aed87d07b5b148d28f6f489",
+        "SKILL.md": "69c13574a95a1d9d7e28de935e08b7f4e2f28296d706d68ba042a161df850c77",
         "agents/openai.yaml": "7a15d6dffb73fdba7df6a38caf274cd6bbe398723d79fca89a2b1c53e7cb37da",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/aggregate-target.json": "b435a7c0cfedb58a3e910b33bc0496b4d58b662bc7c9e4b95b3a30a831f08297",
@@ -5068,7 +5068,7 @@
         "references/decision-time-sufficiency-w4h.md": "ea6508b940c559929fd36b50b439332f6a9ba74bae4db0d2787ca4b485372428",
         "references/fiber-conjunction.md": "512fb395c6b94d7c4144257c4585c7dc871edf4b7481fbaf524bf1dc54727d07",
         "references/finite-contract.md": "05f2214a8826fa11756dddb7ad06dbcbe9ad2b56da0b0e0a7175af5dabe3f01d",
-        "references/joint-history-invariants.md": "e83fb994b5cb2df402c1cb0af1695c4631622e9c08bcb5862a13dac0dc3cdb17",
+        "references/joint-history-invariants.md": "ce371c0b2f619f7c74025f1274054de5d617b4358295e0f9871888a20b107d9b",
         "references/linear-contract.md": "489826af051b3f5504833e5bd1a4941c87782887fd2a1066f54b0ac94358b105",
         "references/outcome-conditioned-certificates.md": "f0ec0da29ed655a4e426405a86192bfc7ada119056ae8b2b4fe46747f841b1bc",
         "references/possible-winner-property.md": "86caa122b3a05e8c1ba6f8fa2956c759cb82a0af8b842e583a6d7f194cb2fa9f",
@@ -5078,20 +5078,22 @@
         "scripts/aggregate_target.py": "7ce4cd2339b64a985027e4955253f0a56d47bc1e330e87483cd4f4fcd5310a50",
         "scripts/fiber_conjunction.py": "a89886d58f50765e4f3d366dfe7b0602bd54f239b321b3644a0b98b842cb5b47",
         "scripts/finite_target.py": "c2fa0fde0a03067842dae7edd4a3fcec875c98d0b67f84f14831988ff5e37600",
+        "scripts/join_tree_target.py": "c92c4de72e8d9add74832fd02b9b71c852cac8d5dc6f923dd56ce7135b782962",
         "scripts/linear_target.py": "f4102c1f9bbb170f69bde9cfca5d8d9b498cab4fe4696946c2a849f0c3c8ae91",
         "scripts/winner_property.py": "712f14d5fc24fd6df13951d767a1aeaea9a11f555849a900c49d80dd39abde4f",
         "tests/test_aggregate_target.py": "ca5c63dd2d9188dc8d3b382f8a8e107bbe8d5099f0771064af6899ee79a63b0a",
         "tests/test_fiber_conjunction.py": "76a2ea45954f2246f6e4bd8f9a39c20bb87a525091bbb47bc3bcb2bc3be9d093",
         "tests/test_hxsk_winner_property.py": "f621295cd545140bbec8cf2f8562a52469c0b084098b3fdea0e7ca62c99c8308",
+        "tests/test_join_tree_target.py": "9023c03adce6102a0ee1104dfadcf07e7aa73b251afdf76cdef213d43988291c",
         "tests/test_outcome_conditioned_reference.py": "5789aa160d2e31216e787d0aa54817e271216b31c37d1f08b5c78b66ab7bcc7e"
       },
-      "last_change_note": "Preserve v1.5; add sharp shared-child conjunction minimum and rowwise masks under admitted count bands, uniform direct route and heterogeneous Hall cut. See provenance/conversation-integrations/SE_KCAP_03_20261211.json.",
+      "last_change_note": "Exact separator-preserving relational composition with join-tree validation, sharp additive bounds and completion counts; nine tests, 512 direct Cartesian oracle cases; general model only.",
       "name": "target-first-inference",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "83aa2c848298280b668071a1e672069aa7c5ed7cc853b3aca63bb40fa49241c9",
       "source": "provenance/reconciliation/target-first-inference.json",
       "status": "ADMITTED",
-      "version": "1.6-local"
+      "version": "1.7-local"
     },
     {
       "files": {
