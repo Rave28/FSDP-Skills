@@ -107,6 +107,34 @@
     },
     {
       "files": {
+        "SKILL.md": "ea667093eec53bac9a51aee8d9f1e910b010e65165645e3e738436a76796170d",
+        "agents/openai.yaml": "6a7b49ff8fe036641675fda7e1137a48e765e657cf091fdc063dcfd7e8f49972",
+        "references/acceptance.md": "3f53c5504fa170528715a5991721208ab527a17e2bcaf1775719453751a6b6d3",
+        "references/route-playbook.md": "c94c3db7c6893d6ce4806e52096f3d243509ed33eb5070605efbc03420e733b4"
+      },
+      "last_change_note": "Curated source-derived general core only; protected fixtures, unpublished cases and advanced source scripts excluded; no exact source equivalence or runtime benefit claim.",
+      "name": "adaptive-file-recovery",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/conversation-integrations/THREE_SKILLS_SELECTIVE_ADMISSION_20261218.md",
+      "status": "ADMITTED",
+      "version": "1.7.0-core-port"
+    },
+    {
+      "files": {
+        "SKILL.md": "0d85a99b78ddbb21b26a1f246babaaee70d60ce302a89a896f4606fa42c00a29",
+        "agents/openai.yaml": "e333e24864c23edf689153ee387a96a151a11a7b79f4736ba655f50b95a954fa",
+        "references/semantic-composition.md": "932f7d1d5765b815b8a1ebb782037561695074b35e940ec4e09fcd8f328f0e23",
+        "references/tool-result-integration.md": "2191121e59b2f480949d0042b036065d6c230eb87129466273a282fa4cf85c23"
+      },
+      "last_change_note": "Curated source-derived general core only; protected fixtures, unpublished cases and advanced source scripts excluded; no exact source equivalence or runtime benefit claim.",
+      "name": "adaptive-frontier-orchestrator",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/conversation-integrations/THREE_SKILLS_SELECTIVE_ADMISSION_20261218.md",
+      "status": "ADMITTED",
+      "version": "1.7-core-port"
+    },
+    {
+      "files": {
         "README.md": "74a511b0c46e0560907ea927856a038600ab45b0378d3748c09cbb1151e14c8c",
         "SKILL.md": "43f02f5ab2688903e6cf71f2f92445adcaacd5b0dd21c80fa15f70dfbfa29cfa",
         "agents/openai.yaml": "6c91aafedf5670b8fb6ad4d433cc77ef96502aceb564eca766dd6e78b5025a24",
@@ -5092,6 +5120,18 @@
       "source": "provenance/reconciliation/test-driven-development.json",
       "status": "ADMITTED",
       "version": "1.1-local"
+    },
+    {
+      "files": {
+        "SKILL.md": "29f950cb18759dfe0fd2fb7d428de5e21e2a1ae5b31838b88c6eabdb5349efcd",
+        "agents/openai.yaml": "7e389bfda903573476bca667b1db348ff879a706ed312c92f8257b1fabe78927"
+      },
+      "last_change_note": "Curated source-derived general core only; protected fixtures, unpublished cases and advanced source scripts excluded; no exact source equivalence or runtime benefit claim.",
+      "name": "three-layer-semantic-learnability",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/conversation-integrations/THREE_SKILLS_SELECTIVE_ADMISSION_20261218.md",
+      "status": "ADMITTED",
+      "version": "unversioned-core-port"
     },
     {
       "files": {
