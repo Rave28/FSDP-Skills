@@ -177,8 +177,11 @@ def synchronize(root, entries, write):
             if not path.exists() or path.read_bytes() != data:
                 path.write_bytes(data)
         else:
-            library.need(path.exists() and path.read_bytes() == data,
-                         f"stale {path.relative_to(root)}; run python -B tools/catalog.py generate")
+            if not path.exists() or path.read_bytes() != data:
+                import difflib
+                actual = path.read_text(encoding="utf-8") if path.exists() else ""
+                diff = "".join(list(difflib.unified_diff(actual.splitlines(True), expected.splitlines(True), fromfile="actual", tofile="expected"))[:45])
+                raise ValueError(f"stale {path.relative_to(root)}; generator diff:\\n{diff}")
         if path.parent.parent == root / "skills":
             old = records[path.parent.name]["files"]
             if write:
