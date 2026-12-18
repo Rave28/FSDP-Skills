@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Astronomical Observation Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/astronomical-observation-design/README.md)
 - [Spectral Graph & Operator Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/spectral-graph-and-operator-design/README.md)
-- [Simulation to Field Admission](https://github.com/Rave28/FSDP-Skills/blob/main/skills/simulation-to-field-admission/README.md)
+- [Ecological Intervention Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/ecological-intervention-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->

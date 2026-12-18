@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Research-to-Application Compiler](https://github.com/Rave28/FSDP-Skills/blob/main/skills/research-to-application-compiler/README.md)
 - [Community Mediation & Institutional Dialogue](https://github.com/Rave28/FSDP-Skills/blob/main/skills/community-mediation-and-dialogue/README.md)
+- [Research-to-Application Compiler](https://github.com/Rave28/FSDP-Skills/blob/main/skills/research-to-application-compiler/README.md)
 - [Commitment-Aware Logistics](https://github.com/Rave28/FSDP-Skills/blob/main/skills/commitment-aware-logistics/README.md)
 <!-- END GENERATED SKILL GUIDE -->

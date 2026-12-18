@@ -1,0 +1,4 @@
+interface:
+  display_name: "Water Network Sensor Research"
+  short_description: "Design conditional sensing and leak inference for intermittent water networks"
+  default_prompt: "Use Water Network Sensor Research to model the available measurements, competing explanations and a discriminating observation."

@@ -1,0 +1,7 @@
+# Water Network Sensor Research — selective core admission
+
+The accessible account Skill `water-network-sensor-research` (v1.1 candidate, 25 November 2026) and its two supporting references were inspected. This edition is an independently authored subset, not an exact package copy. It retains the domain-specific hydraulic sensing procedure: intermittent supply and storage, target-specific observability, legitimate-demand coverage, common measurement dependencies, field admission boundaries, and flood/leak distinction.
+
+A newly authored two-sector residual model and standard-library exact helper demonstrate how to preserve shared measurement error when computing attainable target intervals. The separate synthetic example and direct finite enumeration tests are not original project data, frozen fixtures, or field validation. Generic Target-First Inference, FSDP Observability Design and Simulation-to-Field Admission remain separate owners. The new package does not import private archive names, unpublished research case parameters, source-project authority, operational data or claims.
+
+Four local tests (including a direct enumeration of 512 integer input contracts) passed. The exact derivation also covers rational parameters under the stated unrestricted box model. This is repository source admission only, not native installation, global novelty, a measured method benefit, or public-release approval. The original Skill remains unchanged.

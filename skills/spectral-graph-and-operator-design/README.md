@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Network Resilience & Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/network-resilience-and-design/README.md)
 - [Geospatial & Spatiotemporal Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/geospatial-spatiotemporal-reasoning/README.md)
-- [Material Microstructure And Homogenization](https://github.com/Rave28/FSDP-Skills/blob/main/skills/material-microstructure-and-homogenization/README.md)
+- [Classical Information & Coding Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/classical-information-and-coding-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->

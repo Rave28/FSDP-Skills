@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Adaptive Diagnostic Learning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-diagnostic-learning/README.md)
 - [Multilingual Localization & Terminology](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multilingual-localization-terminology/README.md)
-- [Visual Explanation & Information Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/visual-explanation-and-info-design/README.md)
+- [Multi-Format Deliverable Production](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multi-format-deliverable-production/README.md)
 <!-- END GENERATED SKILL GUIDE -->

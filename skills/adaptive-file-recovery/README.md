@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Adaptive Interaction Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-interaction-design/README.md)
 - [Adaptive Reasoning Resource Manager](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-reasoning-resource-manager/README.md)
-- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
+- [Water Network Sensor Research](https://github.com/Rave28/FSDP-Skills/blob/main/skills/water-network-sensor-research/README.md)
 <!-- END GENERATED SKILL GUIDE -->

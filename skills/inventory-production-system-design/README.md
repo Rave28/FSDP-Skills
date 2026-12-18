@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Queueing & Service System Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/queueing-service-system-design/README.md)
-- [Financial Statement Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/financial-statement-reasoning/README.md)
 - [Network Resilience & Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/network-resilience-and-design/README.md)
+- [Financial Statement Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/financial-statement-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->
