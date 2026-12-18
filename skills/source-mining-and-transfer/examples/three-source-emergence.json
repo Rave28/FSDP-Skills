@@ -1,0 +1,15 @@
+{
+  "features": ["x", "y"],
+  "worlds": [
+    {"id": "a", "values": [0, 0]},
+    {"id": "b", "values": [1, 0]},
+    {"id": "c", "values": [0, 1]},
+    {"id": "d", "values": [1, 1]},
+    {"id": "e", "values": [2, 1]}
+  ],
+  "sources": [
+    {"id": "A", "allows": ["a", "b", "d", "e"]},
+    {"id": "B", "allows": ["a", "b", "c", "e"]},
+    {"id": "C", "allows": ["a", "b", "c", "d"]}
+  ]
+}
