@@ -174,6 +174,9 @@ def synchronize(root, entries, write):
     for path, expected in outputs(root, entries):
         data = expected.encode()
         if write:
+            if not path.exists() or path.read_bytes() != data:
+                path.write_bytes(data)
+        else:
             library.need(path.exists() and path.read_bytes() == data,
                          f"stale {path.relative_to(root)}; run python -B tools/catalog.py generate")
         if path.parent.parent == root / "skills":
