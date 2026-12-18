@@ -17,7 +17,7 @@ Follow the [installation guide](https://github.com/Rave28/FSDP-Skills/blob/main/
 
 Source status describes repository admission. Consult the Skill and its references for assumptions, validation and result scope.
 
-[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
+[Worked examples](examples) · [References](references) · [Scripts](scripts) · [Skill license](LICENSE) · [Repository licensing](https://github.com/Rave28/FSDP-Skills/blob/main/docs/RELEASE.md#licensing-and-disclosure)
 
 ## Related Skills
 
