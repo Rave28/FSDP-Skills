@@ -1,0 +1,3 @@
+interface:
+  display_name: "Adaptive File Recovery"
+  short_description: "Recover missing authorized files by adaptive source discovery, exact identity checks, verified "

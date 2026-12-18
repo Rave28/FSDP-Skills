@@ -26,6 +26,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Feedback to Method Memory](https://github.com/Rave28/FSDP-Skills/blob/main/skills/feedback-to-method-memory/README.md)
-- [Source Coverage Cartographer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-coverage-cartographer/README.md)
 - [Goal Continuation Sentinel](https://github.com/Rave28/FSDP-Skills/blob/main/skills/goal-continuation-sentinel/README.md)
+- [Authorization Scope Ledger](https://github.com/Rave28/FSDP-Skills/blob/main/skills/authorization-scope-ledger/README.md)
 <!-- END GENERATED SKILL GUIDE -->

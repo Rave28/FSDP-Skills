@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Data Quality and Integration](https://github.com/Rave28/FSDP-Skills/blob/main/skills/data-quality-and-integration/README.md)
 - [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
+- [Data Quality and Integration](https://github.com/Rave28/FSDP-Skills/blob/main/skills/data-quality-and-integration/README.md)
 - [Human Factors & Usability Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-factors-and-usability-engineering/README.md)
 <!-- END GENERATED SKILL GUIDE -->

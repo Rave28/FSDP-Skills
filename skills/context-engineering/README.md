@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Conversation Context Recovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/conversation-context-recovery/README.md)
-- [Long-Horizon Executor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/long-horizon-executor/README.md)
 - [Goal Continuation Sentinel](https://github.com/Rave28/FSDP-Skills/blob/main/skills/goal-continuation-sentinel/README.md)
+- [Long-Horizon Executor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/long-horizon-executor/README.md)
 <!-- END GENERATED SKILL GUIDE -->

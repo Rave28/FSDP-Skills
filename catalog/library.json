@@ -107,6 +107,36 @@
     },
     {
       "files": {
+        "README.md": "060b4f1f46b78508817ca50041482464cf6fcfde03eaf7129a5f428202e9ca32",
+        "SKILL.md": "ea667093eec53bac9a51aee8d9f1e910b010e65165645e3e738436a76796170d",
+        "agents/openai.yaml": "6a7b49ff8fe036641675fda7e1137a48e765e657cf091fdc063dcfd7e8f49972",
+        "references/acceptance.md": "3f53c5504fa170528715a5991721208ab527a17e2bcaf1775719453751a6b6d3",
+        "references/route-playbook.md": "c94c3db7c6893d6ce4806e52096f3d243509ed33eb5070605efbc03420e733b4"
+      },
+      "last_change_note": "Curated source-derived general core only; protected fixtures, unpublished cases and advanced source scripts excluded; no exact source equivalence or runtime benefit claim.",
+      "name": "adaptive-file-recovery",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/conversation-integrations/THREE_SKILLS_SELECTIVE_ADMISSION_20261218.md",
+      "status": "ADMITTED",
+      "version": "1.7.0-core-port"
+    },
+    {
+      "files": {
+        "README.md": "2e04e5fac939bf02e1970184497dc4b230df9d5a152bba413d6e5f24ecdcc802",
+        "SKILL.md": "0d85a99b78ddbb21b26a1f246babaaee70d60ce302a89a896f4606fa42c00a29",
+        "agents/openai.yaml": "e333e24864c23edf689153ee387a96a151a11a7b79f4736ba655f50b95a954fa",
+        "references/semantic-composition.md": "932f7d1d5765b815b8a1ebb782037561695074b35e940ec4e09fcd8f328f0e23",
+        "references/tool-result-integration.md": "2191121e59b2f480949d0042b036065d6c230eb87129466273a282fa4cf85c23"
+      },
+      "last_change_note": "Curated source-derived general core only; protected fixtures, unpublished cases and advanced source scripts excluded; no exact source equivalence or runtime benefit claim.",
+      "name": "adaptive-frontier-orchestrator",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/conversation-integrations/THREE_SKILLS_SELECTIVE_ADMISSION_20261218.md",
+      "status": "ADMITTED",
+      "version": "1.7-core-port"
+    },
+    {
+      "files": {
         "README.md": "74a511b0c46e0560907ea927856a038600ab45b0378d3748c09cbb1151e14c8c",
         "SKILL.md": "43f02f5ab2688903e6cf71f2f92445adcaacd5b0dd21c80fa15f70dfbfa29cfa",
         "agents/openai.yaml": "6c91aafedf5670b8fb6ad4d433cc77ef96502aceb564eca766dd6e78b5025a24",
@@ -133,7 +163,7 @@
     },
     {
       "files": {
-        "README.md": "49c7a8a5dd0a5f9cf67c08b24c67c5c55f370401fc909546a9948f9ad661281a",
+        "README.md": "0a8f5d2552258b8f2046670432e2e50901cf642216241824b7e972fa78a53d4b",
         "SKILL.md": "73f1fba2e7ec18b5b125d625744df888268899657998c269078abe7c4723d55d",
         "agents/openai.yaml": "9ccc864886cf4d8adec2d691d01c9377bde7b9bb721d8be10992201aceb1b3c0",
         "assets/cognitive-studio-template.html": "b9d839f0ccdbad358e0802018775fef875ff0629a7081705fdf606356d725162",
@@ -1249,7 +1279,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "f6f96181ac12f7df9e721604b760e5609a1c083f564e20eb1992699ac174ebfd",
+        "README.md": "d56a48880af0e66bda5bcc9d81e0b5776c98d3fafd533c97b4546ea0d60cb57f",
         "SKILL.md": "1700ab7b6b2ae9589d17661c00810ad66cc46eb1f0012cfbd59564a8c596b7da",
         "agents/openai.yaml": "125493f7c54af1a638356cc00fe53255ee2a3a160c83edc1fa266a3f6683e66d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1613,7 +1643,7 @@
     },
     {
       "files": {
-        "README.md": "c5524b5674461d2e60a47ec57e525d1b6f744a6f70465d5bd60b3ae24bc4f944",
+        "README.md": "91bf4d6048acc174ba81a41de1422999031322906ff30ea07c39db546f2e4ab6",
         "SKILL.md": "f97315f8995b725e8307d2ec37d21a9f332aab63d0ef661ebe9d851d7ca3797d",
         "agents/openai.yaml": "3c978cb869a4bccf86f05dc68ce343381401a77d87a0006640328c6f3765d50d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1937,7 +1967,7 @@
     },
     {
       "files": {
-        "README.md": "e0f2da05f8fa39d92db69784da8e413e4c5d4952919a4e7b355976cd9fe9e594",
+        "README.md": "a4c6c049a7f2fa73bb38492155377611fc538155350eb168d3c0b95a010d765b",
         "SKILL.md": "ec686af41a4bd54ea29cf7381a5f1c5467ca0811c09b2473ed7d70d980f40249",
         "agents/openai.yaml": "c004cb982524d09ee9bc34370896a1d42c7e44543c28e0f45f791c7f56c5e60a",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2648,7 +2678,7 @@
     },
     {
       "files": {
-        "README.md": "cc4482d87450e8e6e94557756b4e00762e069a5c414eb622089a37f3324157fa",
+        "README.md": "ef4c991c6f6a30881dffdfb46d789f441622e01e57f2ae7619040c9eafc4b8fa",
         "SKILL.md": "255957f39537980059997459fdbcb74a14bf9524a4141bb7af2626348b021072",
         "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4059,7 +4089,7 @@
     },
     {
       "files": {
-        "README.md": "a29a4a7811ce4385140548cd94f9cd90ee9ae13ec2ab6dc89173f2c540c6954b",
+        "README.md": "779b72a6b69eb0dfc690b43548b8d2a8921a8d83ac9a244e8ec324fd0a571bff",
         "SKILL.md": "7acf361a3b0970d7de2cd1d8b288dc3c2fc632908ce80eea7649470a136695fb",
         "agents/openai.yaml": "e614015aee2a19a2aea4a38cccca9be6e55b89148d79d5a5471424f7613a83a6",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4125,7 +4155,7 @@
     },
     {
       "files": {
-        "README.md": "4596bbc6264a9b6f24352d94b0389bba681343c5947f8d093d136e6d20834383",
+        "README.md": "16a161b265d7452219b8a502ca8521318433477f155ee1137cf61c512af4c2c6",
         "SKILL.md": "3ce043899be0d58cb5e5a2cda383d9d522d5328388db019e7b7ff3fdbe616c17",
         "agents/openai.yaml": "0bf4b10a1ae3b2088636a8ecf712d43dbaf71c2b74d58eeedcff31fa4d922114",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4141,7 +4171,7 @@
     },
     {
       "files": {
-        "README.md": "73a7832af67116976e18e41cbc14f23e916bbccbfdfc45959fe669e51170798c",
+        "README.md": "a8858d589ad4fc8d23833a302c5ca6f84e2b0060c53140f858562cb05f6bad18",
         "SKILL.md": "7bd12304a6762cf20f0ddc906aab583d7b478b53430cb60f1d5b8e587bdc99d0",
         "agents/openai.yaml": "8c328b05c49a0020c9c010ddbbc61b322ff327d8a2c235f8aab5e0a6bbe50045",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4214,7 +4244,7 @@
     },
     {
       "files": {
-        "README.md": "5d3967fcaac1f78d621930e4206d80fdf8f645c8113fc54b7b0651b3a4881837",
+        "README.md": "4a714a900b4085c7e26d5432ac0249ee8289e5e6c7d9b3c1a0b235751f7772c2",
         "SKILL.md": "ad3d146086cf0d84630d2074b9f351a9b662cb3376123698c59d218b992ed2bf",
         "agents/openai.yaml": "4fdcbed4a65c3130ff9db98bc73d1fb2f6663e897cc608266594858ec687f389",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4593,7 +4623,7 @@
     },
     {
       "files": {
-        "README.md": "a046bfa30675755f0d7b2344c7e2b41afe7738fc23d71a8268314044330dda0b",
+        "README.md": "e2141f1ea580d8cfb84ecbe97e4aa0b43cb612a4af33c7524a0e83858c1eba5b",
         "SKILL.md": "fef3cc3efcc6b309ca3993623c99d18e5ea34251cf5e1ffd536a8dc7b507b202",
         "agents/openai.yaml": "e04547587f1c259e32b20c0dbc0ec39ecfdb2bdf5733c9c698e6e24409a863ab",
         "assets/example_capabilities.json": "ce78671316d6517d860649ce5d5f91f983a3104405b48652550e8fce22478e2b",
@@ -5092,6 +5122,19 @@
       "source": "provenance/reconciliation/test-driven-development.json",
       "status": "ADMITTED",
       "version": "1.1-local"
+    },
+    {
+      "files": {
+        "README.md": "a21c72f3359df724a0ebe589eb2e1dfe961d5d76322856e3be5fe272042fbe9e",
+        "SKILL.md": "29f950cb18759dfe0fd2fb7d428de5e21e2a1ae5b31838b88c6eabdb5349efcd",
+        "agents/openai.yaml": "7e389bfda903573476bca667b1db348ff879a706ed312c92f8257b1fabe78927"
+      },
+      "last_change_note": "Curated source-derived general core only; protected fixtures, unpublished cases and advanced source scripts excluded; no exact source equivalence or runtime benefit claim.",
+      "name": "three-layer-semantic-learnability",
+      "native_installation": "NOT_VERIFIED",
+      "source": "provenance/conversation-integrations/THREE_SKILLS_SELECTIVE_ADMISSION_20261218.md",
+      "status": "ADMITTED",
+      "version": "unversioned-core-port"
     },
     {
       "files": {

@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Computational Geometry Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/computational-geometry-synthesis/README.md)
-- [Physical Inverse Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/physical-inverse-design/README.md)
 - [Functional Spatial Layout Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/functional-spatial-layout-synthesis/README.md)
+- [Benign Formulation Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/benign-formulation-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->

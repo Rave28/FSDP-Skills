@@ -119,15 +119,16 @@ Expand a category below to see its linked Skill guides and short capability desc
 Source status records provenance; it does not rate model performance. Observe all **source only** restrictions before installation or redistribution.
 
 <!-- BEGIN GENERATED SKILL DIRECTORY -->
-**194 Skills across 14 categories.**
+**197 Skills across 14 categories.**
 
 [Additional library Skills](#additional-library-skills) · [Agent reasoning and execution](#agent-reasoning-and-execution) · [Business and strategy](#business-and-strategy) · [Culture and creative practice](#culture-and-creative-practice) · [Engineering and systems](#engineering-and-systems) · [Knowledge and continuity](#knowledge-and-continuity) · [Learning and communication](#learning-and-communication) · [Mathematics and formal reasoning](#mathematics-and-formal-reasoning) · [Optimization and decisions](#optimization-and-decisions) · [Physics and scientific modeling](#physics-and-scientific-modeling) · [Professional applications](#professional-applications) · [Scientific discovery](#scientific-discovery) · [Software engineering](#software-engineering) · [Statistics and inference](#statistics-and-inference)
 
 ### Additional library Skills
 
 <details>
-<summary>Browse 2 Skills</summary>
+<summary>Browse 3 Skills</summary>
 
+- **[Adaptive File Recovery](skills/adaptive-file-recovery/README.md)** — Recover missing authorized files by adaptive source discovery, exact identity checks, verified bytes and format-aware acceptance. [SKILL.md](skills/adaptive-file-recovery/SKILL.md) · Admitted source
 - **[Adaptive Interaction Design](skills/adaptive-interaction-design/README.md)** — Design adaptive conversation interaction for plans, progress, next steps, waits, branching, recovery, decisions, scientific/creative exploration, evidence, revisions, scoped approvals and artifacts. [SKILL.md](skills/adaptive-interaction-design/SKILL.md) · Admitted source
 - **[Adaptive Reasoning Resource Manager](skills/adaptive-reasoning-resource-manager/README.md)** — Adapt reasoning workflow, retrieval, context fidelity, available tools, checkpoints and verification while completing substantial tasks. [SKILL.md](skills/adaptive-reasoning-resource-manager/SKILL.md) · Admitted source
 
@@ -228,9 +229,10 @@ Source status records provenance; it does not rate model performance. Observe al
 ### Knowledge and continuity
 
 <details>
-<summary>Browse 27 Skills</summary>
+<summary>Browse 28 Skills</summary>
 
 - **[Acceptance Evidence Trace](skills/acceptance-evidence-trace/README.md)** — Audit whether a substantial completed or in-progress multi-step deliverable, migration, research milestone, integration, or deployment preparation satisfies explicitly declared acceptance criteria. [SKILL.md](skills/acceptance-evidence-trace/SKILL.md) · Reconciled source
+- **[Adaptive Frontier Orchestrator](skills/adaptive-frontier-orchestrator/README.md)** — Coordinate complementary scientific and engineering capabilities when a substantive research task has distinct dependencies. [SKILL.md](skills/adaptive-frontier-orchestrator/SKILL.md) · Admitted source
 - **[Agent Collaboration Boundary](skills/agent-collaboration-boundary/README.md)** — Design a bounded exchange protocol when a user coordinates two or more actual agent sessions, ChatGPT accounts, Codex runs, or connected services that send tasks, instructions, results or acknowledgments to each other. [SKILL.md](skills/agent-collaboration-boundary/SKILL.md) · Reconciled source
 - **[Artifact Delivery Integrity](skills/artifact-delivery-integrity/README.md)** — Verify an actual multi-file, multi-format, versioned or packaged deliverable, or investigate a disputed final file/link, after artifact creation. [SKILL.md](skills/artifact-delivery-integrity/SKILL.md) · Reconciled source
 - **[Assumption Change Impact](skills/assumption-change-impact/README.md)** — Analyze a material change to a premise, mathematical assumption, model definition, data schema, measurement convention, or technical constraint after dependent conclusions or artifacts have already been produced. [SKILL.md](skills/assumption-change-impact/SKILL.md) · Reconciled source
@@ -364,7 +366,7 @@ Source status records provenance; it does not rate model performance. Observe al
 ### Scientific discovery
 
 <details>
-<summary>Browse 30 Skills</summary>
+<summary>Browse 31 Skills</summary>
 
 - **[As-Of Evidence Eligibility](skills/as-of-evidence-eligibility/README.md)** — Assess whether a particular source claim, dataset value, document revision or observed fact was actually available and semantically usable at a specified historical decision time, outside any one domain's proprietary vintage rules. [SKILL.md](skills/as-of-evidence-eligibility/SKILL.md) · Reconciled source
 - **[BeCreative](skills/be-creative/README.md)** — Generate and develop creative concepts, scientific hypotheses, technical mechanisms, writing ideas and useful alternatives. [SKILL.md](skills/be-creative/SKILL.md) · Reconciled source
@@ -396,6 +398,7 @@ Source status records provenance; it does not rate model performance. Observe al
 - **[Scientific Reference Guard (Experimental)](skills/scientific-reference-guard/README.md)** — Experimental opt-in tool for verifying whether a candidate cited work is linked to the raw bibliography of a specific historical manuscript version. [SKILL.md](skills/scientific-reference-guard/SKILL.md) · Admitted source · **Source only (owner scope)**
 - **[Skill Supply-Chain Intake](skills/skill-supply-chain-intake/README.md)** — Perform a bounded security and provenance intake of a third-party Agent Skill, repository, ZIP package, update, or cross-client Skill import when the user plans to adopt, install, or materially trust it. [SKILL.md](skills/skill-supply-chain-intake/SKILL.md) · Reconciled source
 - **[Target First Inference](skills/target-first-inference/README.md)** — Use when a task asks whether an action ranking, fault, scientific quantity, or other target can be determined from incomplete observations or shared hidden variables, or asks for a measurement that would distinguish compatible alternatives. [SKILL.md](skills/target-first-inference/SKILL.md) · Reconciled source
+- **[Three Layer Semantic Learnability](skills/three-layer-semantic-learnability/README.md)** — Separate law or structural identifiability, query-answer identifiability and observed receiver learnability in heterogeneous semantic transfer. [SKILL.md](skills/three-layer-semantic-learnability/SKILL.md) · Admitted source · **Source only (owner scope)**
 
 [Back to categories](#all-skills)
 

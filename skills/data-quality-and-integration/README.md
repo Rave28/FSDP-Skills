@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Recurring Workflow Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recurring-workflow-design/README.md)
 - [csv data summarizer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/csv-data-summarizer/README.md)
+- [Recurring Workflow Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recurring-workflow-design/README.md)
 - [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
 <!-- END GENERATED SKILL GUIDE -->
