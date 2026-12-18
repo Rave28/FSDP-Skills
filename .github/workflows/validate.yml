@@ -496,7 +496,7 @@ jobs:
       - name: Prepare isolated rendering runtime
         run: |
           sudo apt-get update
-          sudo apt-get install -y inkscape fontconfig fonts-noto-core fonts-dejavu-core libcairo2 libpango-1.0-0 libpangoft2-1.0-0
+          sudo apt-get install -y inkscape fontconfig fonts-noto-core fonts-dejavu-core libcairo2 libpango-1.0-0 libpangoft2-1.0-0 xvfb xauth libgl1 libegl1 libgl1-mesa-dri
           python3 -m venv "$RUNNER_TEMP/tdap"
           "$RUNNER_TEMP/tdap/bin/python" -m pip install -r skills/technical-diagram-and-arabic-publishing/requirements.txt
           "$RUNNER_TEMP/tdap/bin/python" -m playwright install --with-deps chromium
@@ -508,4 +508,4 @@ jobs:
       - name: TDAP original rendering and package contracts
         working-directory: skills/technical-diagram-and-arabic-publishing
         run: |
-          "$RUNNER_TEMP/tdap/bin/python" -B -m unittest discover -s tests -v
+          xvfb-run -a "$RUNNER_TEMP/tdap/bin/python" -B -m unittest discover -s tests -v

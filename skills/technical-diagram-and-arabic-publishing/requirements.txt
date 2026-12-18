@@ -6,3 +6,8 @@ CairoSVG
 WeasyPrint
 playwright
 cadquery
+# Optional mesh and offscreen 3D rendering lanes (included in full CI)
+numpy
+scipy
+trimesh
+vtk
