@@ -481,3 +481,30 @@ jobs:
           python3 -B skills/source-mining-and-transfer/examples/hxsk-acquisition-cost.py
       - name: HXSK-05 report-bound acceptance predicate regressions
         run: python3 -B -m unittest discover -s skills/spec-driven-development/tests -p 'test_quality_report.py' -v
+  imported-contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Strategic intelligence source regressions
+        working-directory: skills/analyse-veille-strategique
+        run: python3 -B -m unittest discover -s scripts -v
+      - name: Prepare isolated rendering runtime
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y inkscape fontconfig fonts-noto-core fonts-dejavu-core libcairo2 libpango-1.0-0 libpangoft2-1.0-0
+          python3 -m venv "$RUNNER_TEMP/tdap"
+          "$RUNNER_TEMP/tdap/bin/python" -m pip install -r skills/technical-diagram-and-arabic-publishing/requirements.txt
+          "$RUNNER_TEMP/tdap/bin/python" -m playwright install --with-deps chromium
+          mkdir -p "$RUNNER_TEMP/tdap-browser"
+          browser="$("$RUNNER_TEMP/tdap/bin/python" -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          test -x "$browser"
+          ln -s "$browser" "$RUNNER_TEMP/tdap-browser/chromium"
+          echo "$RUNNER_TEMP/tdap-browser" >> "$GITHUB_PATH"
+      - name: TDAP original rendering and package contracts
+        working-directory: skills/technical-diagram-and-arabic-publishing
+        run: "$RUNNER_TEMP/tdap/bin/python" -B -m unittest discover -s tests -v
