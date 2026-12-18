@@ -1,7 +1,7 @@
 # Source Mining and Transfer
 
 <!-- BEGIN GENERATED SKILL GUIDE -->
-**Knowledge and continuity** · 3.16-local · Reconciled source
+**Knowledge and continuity** · 3.17-local · Reconciled source
 
 [Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 

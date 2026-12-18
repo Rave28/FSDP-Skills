@@ -4941,8 +4941,8 @@
     },
     {
       "files": {
-        "README.md": "2afb1f82d75c013c685ea04128b67dd52c2e164fabb2f375abac1654c6e276c3",
-        "SKILL.md": "b68f542ccdf259123cfdad295405e57254b783dbb9e6fa3f88bab0cea504437d",
+        "README.md": "36a4cee5048d95f8a189f2fb02eee665411a005872b63f9ff8b5561c34373a29",
+        "SKILL.md": "834286af5505794bd175c26053beb678581e6e9a8da345a6e221b5503321d86e",
         "agents/openai.yaml": "d5d6c3881f0e93877e6d736b190308a2b7eaea18c122d9ba20a168bea7dcf842",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/aggregate-compatibility.json": "8c7fc88d211fa9759558bafe846516141e38c58e943eba3ff07bf4dcb42659eb",
@@ -4954,9 +4954,11 @@
         "examples/joint-replacement-repair.json": "354333f7a754e1a7ece080d145bbdfb6253f9e9470eef37df8e8d093731f2583",
         "examples/proof-module.json": "0238032f9991fc9bea4648703c84b497842839c0c672c1b1d5b1e632f7e8ed86",
         "examples/proof-trace-intake.json": "8d2321d6c960c237b5905898f2fe95ea8f7cc67927e15d6bf58702fe18cb1f6a",
+        "examples/three-source-emergence.json": "3ba6c8b61094aa939b93b8c9d22eec109b57e4df009e4131e8f430f6c88e8a33",
         "references/aggregate-compatibility.md": "20bde08b4a41c311891fc7b62a0d553a131244535c59c238a66d20e5d5d826a7",
         "references/composition-moves.md": "0a3740a3df6618501b05ad19865d5fe3439d8e223ebc85071f9dfd2bbabfe426",
         "references/consumer-exponent-budget.md": "6b127d49c25df861d05e99af23d4b7ce54c8e8ae9dabaf51ddaad189e2dd9bf7",
+        "references/emergent-affine-consequences.md": "dee03106fdbd1301d732adec152dbdb8a464c4a8322fd783f009e26c18bb15ae",
         "references/evidence-channel-cost.md": "687c1e6b81ff4026250cee7f68e5509eac7b3a8fce923c052b56b0ce536e4ca1",
         "references/evidence-dependency-preservation.md": "c6a536930a35a871e7b0ad2c7930dbceb77b9ecb99e43dd21964288d9b6cc329",
         "references/functional-proof-roles.md": "879c38760e7782df8a5bb4ec15c8d9ac2b27a870baf9c07c89654483b602e5b0",
@@ -4969,6 +4971,7 @@
         "references/proof-trace-intake-contract.md": "85e655f74c5035d88c1ba9800b6cb80fc46bd4855d54113744acdedeb0405e1f",
         "references/source-lenses.md": "0dd909116c580141cc9f5069c06d0507290309f2319732e7d1c82317f44e196b",
         "scripts/aggregate_compatibility.py": "a60a6faa45743a496e860eb45ecb3a1365f906b8c273d27a8a8bbe8ed1b2717e",
+        "scripts/emergent_affine_consequences.py": "6991b97df85278b0f2f00e1e5fc5fc5fa76658688218702579f93596fc6b7c05",
         "scripts/interpolation_budget.py": "77139ec254d2b25379fe62d5b7bd0dfca8a93efba9a0cfb12d684a2ca8a119bb",
         "scripts/joint_replacement.py": "f9071434ef1e5bdb6b95e77bd6918878666c07bbf13aa2142039cc3a4457bc32",
         "scripts/merge_diagnostics.py": "0201678296e399a5c67a328ce11e85a7512210e934addba7c50811f210386337",
@@ -4977,6 +4980,7 @@
         "scripts/proof_trace_intake.py": "8ad62c87b932bb5e1e326fc6008f5f2584c14e4d7a55fd4bb5debb62cc3ad787",
         "scripts/route_projection.py": "79a729293455ed44fd0c9c3277405589b85e640b56ae520b50c8ea026adfde00",
         "tests/test_aggregate_compatibility.py": "59e1978877716d5245c17713ab68a5170a920d77fbff90e034da937f8030aebd",
+        "tests/test_emergent_affine_consequences.py": "9371e7ac8d90238d58467d309f6da31cfc913f90851605b04bd02cf6cb493b4f",
         "tests/test_evidence_dependency_preservation.py": "9e0c4edca61c1caba4c6bdbcc3609cdf15f2bf0985c4793a9430b67b984675ee",
         "tests/test_interpolation_budget.py": "32ab30cfe871171bc53bc1dacf43c5a20b4b248c7074a6e142e2936954703690",
         "tests/test_joint_replacement.py": "2656403f6d7795459891626eab4400b6170c12e5c2465ad17f9f693249d66b95",
@@ -4987,13 +4991,13 @@
         "tests/test_rewrite_modes.py": "55251fccdb541a0ddca984f86e83414a34e16ef50428d2a39c9b4ec3306ae15f",
         "tests/test_route_projection.py": "f6ff6978848a0f5f6707da23cde13c367d09cb80401a418768072eb265356402"
       },
-      "last_change_note": "Admit verified v3.15 multi-channel evidence and v3.16 optional convex proof-function modules; preserve 38 repository non-entrypoint files, 39 prior v3.15 resources, existing direct routes and protected scope. Retained local 130/130 SMT and 393/393 CE/CCR/LHE tests; no native installation or measured model benefit.",
+      "last_change_note": "Add exact finite higher-order affine consequence discovery: quotient of coalition-invariant spaces by proper-subcoalition equality spans; independent dual and original-world omission witnesses. Retain all 45 baseline paths and 130 prior tests. Six new tests include 256 exact row-space oracle checks, identity and inconsistency contrasts. No unrestricted novelty, source authority or model-effect claim.",
       "name": "source-mining-and-transfer",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "87bc5078f88da1684e0d4abc0bef95aad46e647cfdf790fdd4fbc4646e0be2eb",
       "source": "provenance/conversation-integrations/ACK-PUBLIC-SUMMARY.md",
       "status": "ADMITTED",
-      "version": "3.16-local"
+      "version": "3.17-local"
     },
     {
       "files": {
