@@ -3,7 +3,7 @@ name: target-first-inference
 description: "Use when a task asks whether an action ranking, fault, scientific quantity, or other target can be determined from incomplete observations or shared hidden variables, or asks for a measurement that would distinguish compatible alternatives. Preserve shared dependencies and uncertainty; report nonidentifiability when warranted. Do not trigger for routine facts, ordinary forecasting, writing, source chronology, or project-specific authority/readiness decisions."
 ---
 
-# Target-First Inference — v1.6-local cumulative fiber-conjunction evidence (preserves v1.5)
+# Target-First Inference — v1.7-local exact relational composition (preserves v1.6)
 
 ## Purpose
 Solve only the decision-relevant inference problem, not necessarily the entire hidden state. Apply selectively across scientific, engineering, diagnostic, and decision tasks. This is an optional method, not a required reasoning recipe or a claim of improved model creativity.
@@ -52,3 +52,7 @@ When known affine scores share one scalar, use [shared-scalar winner property](r
 
 ## Optional aggregate-conditioned shared-child conjunction
 When complete child identities share a fiber and the target is a signed conjunction on the same child, use [fiber conjunction evidence](references/fiber-conjunction.md) if exact parent existential/count bands and partial atom masks are admitted. Under independent column completions, exact Hall deficiency bounds the minimum match count, even when no named child is guaranteed. Use the common-mask direct formula or ordinary postings when sufficient; the helper caps subset enumeration at 12 literals. Preserve joint constraints, row/evaluator binding and distinction between rowwise possible witnesses and simultaneous matches. No generic FEK/COC replacement, acquisition, or semantic proof claim.
+
+## Optional separator-preserving relational composition
+
+When several admitted finite evidence tables constrain overlapping variables and the target is an additive integer score, join the constraints on the actual shared identities before projecting onto the target. If the source bags admit a tree in which every variable occurs on a connected subtree, summarize each subtree **conditional on its entire shared separator**, retaining extremal witnesses and feasible completion counts. Use [join-tree target composition](references/joint-history-invariants.md#separator-preserving-relational-composition) and `python -B scripts/join_tree_target.py --input input.json`. The helper validates the supplied tree and computes sharp endpoints and exact assignment counts for the declared complete relations; it does not search for a decomposition, infer missing rows, validate source semantics, or establish statistical independence or frequencies. A cyclic/nonconforming arrangement requires a different exact solver or a justified larger bag decomposition. Direct joint filtering remains preferable for small cases. Use Source Mining & Transfer for extraction and review of the actual cross-source bridge, not to repeat this numerical inference.
