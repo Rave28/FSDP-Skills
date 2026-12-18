@@ -1,7 +1,7 @@
 # Target First Inference
 
 <!-- BEGIN GENERATED SKILL GUIDE -->
-**Scientific discovery** · 1.7-local · Reconciled source
+**Scientific discovery** · 1.8-local · Reconciled source
 
 [Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 

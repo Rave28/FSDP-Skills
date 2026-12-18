@@ -5066,14 +5066,16 @@
     },
     {
       "files": {
-        "README.md": "375c508076dff40c759150f9b6d5d0bfad63d54a7aed87d07b5b148d28f6f489",
-        "SKILL.md": "69c13574a95a1d9d7e28de935e08b7f4e2f28296d706d68ba042a161df850c77",
+        "README.md": "4c5761dbc6f5c41b96a461f61d84cb60b2c810f4d1d6a6ebca61a0aad9d57c02",
+        "SKILL.md": "b64d78188e02537350713d8222522207e371dbb75ff641f0ad0eba18ef691fbd",
         "agents/openai.yaml": "7a15d6dffb73fdba7df6a38caf274cd6bbe398723d79fca89a2b1c53e7cb37da",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/aggregate-target.json": "b435a7c0cfedb58a3e910b33bc0496b4d58b662bc7c9e4b95b3a30a831f08297",
+        "examples/cyclic-target-support.json": "0ba47946a227b10cab34d4dac15bb0ec1104cf249e1e8873614c1c4a009c111b",
         "references/affine-contract.md": "544949d10ec7f98ee74a6bff28595979635c0b95e375d93aacc5966707365568",
         "references/aggregate-target-certificates.md": "2c5ae5ad361843946fac21a4b009774c2f0ad017753578545e1e2023b8ebfb70",
         "references/boundaries-and-examples.md": "2ae2bed2bcd952c810827bea8b3279a63f548a7138e4d60e0068bc11b78c817d",
+        "references/cyclic-target-support.md": "2906e7fbaa6e25bb00197b8dc9d3b4979c1cbf60ed48d226fbbb6e69f992a699",
         "references/decision-time-sufficiency-w4h.md": "ea6508b940c559929fd36b50b439332f6a9ba74bae4db0d2787ca4b485372428",
         "references/fiber-conjunction.md": "512fb395c6b94d7c4144257c4585c7dc871edf4b7481fbaf524bf1dc54727d07",
         "references/finite-contract.md": "05f2214a8826fa11756dddb7ad06dbcbe9ad2b56da0b0e0a7175af5dabe3f01d",
@@ -5085,24 +5087,26 @@
         "references/shared-scalar-winner-property.md": "120f2c8fe6b1e321ac69e8a78c93d4775dc20775b76d40f038415fe1643baa8b",
         "scripts/affine_decision.py": "78a3b7a7152a8ce7e7a5ce48cefc267966fa19c2ca2ec93f6c9508a8691ff6cb",
         "scripts/aggregate_target.py": "7ce4cd2339b64a985027e4955253f0a56d47bc1e330e87483cd4f4fcd5310a50",
+        "scripts/cyclic_target_support.py": "34a0d67401e3d243c5e0454b81750cd0f7449b2bb58365d67f8c44165c1ed492",
         "scripts/fiber_conjunction.py": "a89886d58f50765e4f3d366dfe7b0602bd54f239b321b3644a0b98b842cb5b47",
         "scripts/finite_target.py": "c2fa0fde0a03067842dae7edd4a3fcec875c98d0b67f84f14831988ff5e37600",
         "scripts/join_tree_target.py": "c92c4de72e8d9add74832fd02b9b71c852cac8d5dc6f923dd56ce7135b782962",
         "scripts/linear_target.py": "f4102c1f9bbb170f69bde9cfca5d8d9b498cab4fe4696946c2a849f0c3c8ae91",
         "scripts/winner_property.py": "712f14d5fc24fd6df13951d767a1aeaea9a11f555849a900c49d80dd39abde4f",
         "tests/test_aggregate_target.py": "ca5c63dd2d9188dc8d3b382f8a8e107bbe8d5099f0771064af6899ee79a63b0a",
+        "tests/test_cyclic_target_support.py": "a270c08343b0fc611c8d8fb7545a9796bad1a8dc016aeab03fcf986dd781052a",
         "tests/test_fiber_conjunction.py": "76a2ea45954f2246f6e4bd8f9a39c20bb87a525091bbb47bc3bcb2bc3be9d093",
         "tests/test_hxsk_winner_property.py": "f621295cd545140bbec8cf2f8562a52469c0b084098b3fdea0e7ca62c99c8308",
         "tests/test_join_tree_target.py": "9023c03adce6102a0ee1104dfadcf07e7aa73b251afdf76cdef213d43988291c",
         "tests/test_outcome_conditioned_reference.py": "5789aa160d2e31216e787d0aa54817e271216b31c37d1f08b5c78b66ab7bcc7e"
       },
-      "last_change_note": "Exact separator-preserving relational composition with join-tree validation, sharp additive bounds and completion counts; nine tests, 512 direct Cartesian oracle cases; general model only.",
+      "last_change_note": "Add cyclic finite relational target support with exact sparse elimination, score counts and attaining witness per score. Preserve all prior 29 file paths and 51 inherited tests. Six new tests include 512 direct Cartesian cases with two elimination orders and a 40-variable ring checked against 21 closed-form counts. Finite declared constraints only; no probability or model-uplift claim.",
       "name": "target-first-inference",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "83aa2c848298280b668071a1e672069aa7c5ed7cc853b3aca63bb40fa49241c9",
       "source": "provenance/reconciliation/target-first-inference.json",
       "status": "ADMITTED",
-      "version": "1.7-local"
+      "version": "1.8-local"
     },
     {
       "files": {
