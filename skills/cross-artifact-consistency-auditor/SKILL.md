@@ -24,6 +24,10 @@ Require the target artifact set, their roles and versions, the common topic/syst
 
 Read [anchor schema and worked examples](references/anchor-matrix.md) if the comparison involves mixed versions, units, or status language. Read [routing contrasts](references/routing-cases.md) only if this operation might be owned by another Skill.
 
+## Conditional authority-chain consistency
+
+When related artifacts make a shared readiness, release, certification, approval or operational claim, semantic agreement alone is insufficient. Discover the applicable current authority rule from the project, bind the claim to its exact subject/version/environment and classify artifacts as designated decision records, eligible evidence, derived summaries, non-authoritative copies, historical records, simulations or unresolved. A record may be authoritative for one claim but not another. Trace each material dashboard/scorecard field and outward packet claim to the designated evidence and decision record, including dependency revisions and qualifications; a green value copied from an ineligible source is not supported even if all copies agree. Identify stale dependencies, circular support, split authority and verified refresh versus manual or unexplained edits. Preserve the difference between evidence, authorized human decision and actual deployment/use. Use the [authority-chain examples](references/anchor-matrix.md#authority-chain-consistency) when these distinctions can alter the verdict. If no governing authority rule is accessible, report unresolved authority rather than creating one or certifying readiness. Use acceptance evidence trace for the distinct question of whether requirements were met.
+
 ## Output contract
 
 Return an anchor table with `anchor_id`, `expected_relation`, `artifact_and_locator`, `observed_value_or_claim`, `normalized_value_and_rule`, `version_or_time_scope`, `source_role_or_authority`, `classification`, `decision_impact`, and `repair_owner_or_missing_source`. Conclude with a discrepancy list ordered by consequence, an explicit covered/uncovered scope, and one smallest actionable next step.

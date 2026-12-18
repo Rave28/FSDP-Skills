@@ -35,3 +35,27 @@ A 2026 Q1 report uses source vintage V1, while a later retrospective report expl
 ## Handling absence
 
 `NOT_INSPECTED`: the artifact was referenced but not opened. `UNRESOLVED`: compared content was inspected but equivalence, authority or required context is insufficient. Never turn missingness into a fabricated value or blanket PASS.
+
+## Authority-chain consistency
+
+For a consequential claim tied to a designated decision/evidence chain, add these columns to the existing anchor matrix only where needed:
+
+| Field | Meaning |
+|---|---|
+| Claim and subject | Exact claim, version, environment, cutoff and scope |
+| Governing rule | Source locator specifying who or what can establish that claim; missing rule stays unresolved |
+| Source role | Decision record, eligible witness, derived representation, non-authoritative copy, history, simulation, unknown |
+| Dependency binding | Actual prerequisite IDs/revisions, transformations, exclusions, and required qualifications |
+| Divergence | Conflict, stale input, copy mistaken for authority, circular support, ambiguous precedence, or no material divergence |
+| Change provenance | Observed manual edit, evidenced verifier refresh, non-authoritative output refresh, unchanged bytes, or unknown |
+
+Discover authorities from the current applicable policy/contract and original records, not a fixed folder convention or a source claiming to be authoritative. Test whether each derivative remains both semantically faithful and eligible under that rule. Missing provenance is not proof of fabrication. Identify precisely which dependent claims must be reconsidered when a source changes; a verified refresh is a change, not untouched evidence. Preserve the original record and propose the smallest authorized correction at the appropriate owner. Do not make an outward packet a new authority; do not demand a separate sign-off if the actual contract requires none.
+
+### Worked routing and adverse cases (illustrative, not project evidence)
+
+- **Agreement without authority:** A validation report for version B is green. A release summary and exported dashboard both say "approved", copying a simulation for version A. The governing rule requires a designated decision record for B. The artifacts agree with each other but their approval claim has unresolved or contradicted support (depending on whether the required record is missing or explicitly refuses approval). A successful B validation remains a valid scoped observation.
+- **Legitimate different scopes:** The research report clearly labels an A simulation; the B decision record and outward summary explicitly bind B. The different result is not a conflict unless a shared invariant is violated.
+- **Changed evidence:** A verifier regenerates an eligible report with a new digest but identical displayed score. Record the refresh and recheck dependent claims governed by that revision; do not presume the scoring change, authorization or human decision has changed. An unobserved change mechanism stays unknown.
+- **Alternative legitimate authorities:** If the contract assigns distinct authorities to technical verification and commercial approval, retain both with their independent scope. Do not force a single winner or derive one grant from another.
+
+For a single unsupported scientific proposition use evidence-claim-lineage; for a criterion-by-criterion readiness assessment use acceptance-evidence-trace. This lens owns cross-artifact authority and dependency consistency, not certification or decision rights.

@@ -2,6 +2,7 @@
 
 ## Unreleased — full library publication preparation
 
+- Generalize two existing owners from earlier project-specific governance patterns: `cross-artifact-consistency-auditor` gains conditional authority-chain consistency and `security-and-hardening` gains governed-path verification. Preserve source/evidence/decision boundaries, eligible versus shadow artifacts, explicit revision dependencies, refusal and recovery semantics, and equivalent enforcement paths. Four existing files extended; no new Skill, raw project content, or project policy imported. Scope-level structural checks and illustrative adverse cases only; full library CI required. Rollback: revert this scoped PR, including its two catalog-row changes.
 - Admit `adaptive-reasoning-resource-manager` from the owner-authorized 2026-12-18 ZIP (SHA-256 `2359c99c10ad2ef4c085c2dffc2aed388af235546273a5609d5fed4eb7790d2f`). Add adaptive decision-relevant context retrieval, source-fidelity and authority guards, controlled tool-output inspection, selective verification and portable ACK–COC knowledge operations. Keep research rationale and adverse tests optional; preserve all existing Skill trees. Static checks do not establish runtime activation, token savings or model improvement. No native installation. Rollback: revert the scoped admission commit or PR merge without rewriting other owners.
 - Add the generated catalog, selective installation guide, contribution paths, citation metadata and launch notes.
 - Validate portable metadata and relative documentation links in CI alongside existing checks.
