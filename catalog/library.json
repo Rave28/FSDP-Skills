@@ -1512,15 +1512,16 @@
     {
       "files": {
         "README.md": "f7ef49414613f85738b123bc3ea9d0e7513adc4bab15146c489a2cfea8bebb1b",
-        "SKILL.md": "06e2c9cc0be4630ecea0d9a0834e35cbc9f43e56502cc713f606484012543931",
+        "SKILL.md": "058658e0591f7c66f630721f0927ecc3ffe08334555f04c08be209ee34ce4c94",
         "agents/openai.yaml": "e61494c0c2cd72b645079092bf1a47442348b638bc73da14d8fc4c8d608970b1",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
-        "references/anchor-matrix.md": "c44e83ac1d263f6dc434ca2992dc49075565e34a6dda7b354cd2d3054ce7ab6f",
+        "references/anchor-matrix.md": "096c215948f836f5a50c09f92aca5fb251b189eeaafd94cd7f52488b9b9d2c2f",
         "references/routing-cases.md": "9b3a2bf29631fcab3cc767a1b11801839c9e13526995d73058429005ff451816"
       },
-      "last_change_note": "Exact backup, mount and cumulative package match. Preserve authoritative anchors, units, provenance, intended variation versus conflict, and selective revalidation. Do not conflate semantic agreement with byte integrity or acceptance.",
+      "last_change_note": "Generalize authority-chain consistency: current scoped decision rules, evidence eligibility, explicit dependency bindings, copied/simulated shadows, refresh provenance and adverse examples; no new owner.",
       "name": "cross-artifact-consistency-auditor",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "b38aae2483dfbcdab1c3c2fd9d2acf5f28e4e01742b8a911640a9e4f3a4d1457",
       "source": "provenance/reconciliation/cross-artifact-consistency-auditor.json",
       "status": "ADMITTED",
       "version": "unversioned"
@@ -4495,15 +4496,16 @@
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "README.md": "1e981e334998bbdb65daa6069d4d7b4ad9a78f4b793074d52e950ec68d8bc7b7",
-        "SKILL.md": "9c4774053fce91b99a9d48480551807b40d29a109fa53f413e0266a131627988",
+        "SKILL.md": "d91694627dbc3065a9caef063996a4f4ec0e68c394ef806f7aba0849703fddf5",
         "agents/openai.yaml": "0a0918e890d63cb11bcb80c309701e585c3544a2cb16c1c34ccc880f5309d1df",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
-        "references/authority-action-enforcement-w4g.md": "66ed934c12c02adf3db719fa11673aa6e59ba2491b55f1e72dbd32fe76ee8ff7",
+        "references/authority-action-enforcement-w4g.md": "01a592b9faddcd8140a7f8f84c5a3fb371e00e1324d842bd431c8403db6eb392",
         "references/security-checklist.md": "245d90c26eabc65d4a6858a20085f152954e45f9742904193ef849b745a42757"
       },
-      "last_change_note": "Restore authority-action enforcement and safer historical backup; retain seed's reviewed executable binding, strengthen effect-bound denial and uncertain outcome reconciliation.",
+      "last_change_note": "Generalize governed-path verification: alternate effect routes, commit-time authorization semantics, refusal/recovery and receipt consumer checks with bounded defensive examples; preserve existing controls.",
       "name": "security-and-hardening",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "a062c5249348089b49fcc6648baba58678f85f1509aec27f9fe3f9f8bee00684",
       "source": "provenance/reconciliation/security-and-hardening.json",
       "status": "ADMITTED",
       "version": "1.2-local"
