@@ -1,0 +1,57 @@
+[
+  {
+    "box": [
+      300,
+      0,
+      180,
+      32
+    ],
+    "text": "خدش",
+    "font_size": 22,
+    "direction": "rtl"
+  },
+  {
+    "box": [
+      709,
+      46,
+      250,
+      35
+    ],
+    "text": "الجلد",
+    "font_size": 23,
+    "direction": "rtl"
+  },
+  {
+    "box": [
+      709,
+      95,
+      250,
+      36
+    ],
+    "text": "جراثيم",
+    "font_size": 23,
+    "direction": "rtl"
+  },
+  {
+    "box": [
+      709,
+      140,
+      250,
+      36
+    ],
+    "text": "كريات بيضاء",
+    "font_size": 23,
+    "direction": "rtl"
+  },
+  {
+    "box": [
+      709,
+      210,
+      250,
+      36
+    ],
+    "text": "وعاء دموي",
+    "font_size": 23,
+    "direction": "rtl"
+  }
+]

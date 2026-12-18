@@ -1,0 +1,23 @@
+{
+  "scope": "synthetic technical pilot admission",
+  "requirements": [
+    {
+      "id": "source_rights",
+      "allow_na": false
+    },
+    {
+      "id": "review_capacity",
+      "allow_na": false
+    }
+  ],
+  "records": [
+    {
+      "id": "source_rights",
+      "status": "ADMITTED",
+      "scope": "synthetic technical pilot admission",
+      "source_id": "fictional rights note",
+      "revision": "1",
+      "justification": "synthetic example only"
+    }
+  ]
+}

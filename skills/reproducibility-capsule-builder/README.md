@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Goal Proxy Drift Auditor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/goal-proxy-drift-auditor/README.md)
-- [Semantic Transformation Integrity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/semantic-transformation-integrity/README.md)
 - [Evidence to Action Translation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/evidence-to-action-translation/README.md)
+- [Semantic Transformation Integrity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/semantic-transformation-integrity/README.md)
 <!-- END GENERATED SKILL GUIDE -->

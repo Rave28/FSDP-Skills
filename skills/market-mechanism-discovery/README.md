@@ -26,6 +26,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Evidence-Led Entrepreneurial Product Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/entrepreneurial-product-discovery/README.md)
+- [Analyse de veille stratégique](https://github.com/Rave28/FSDP-Skills/blob/main/skills/analyse-veille-strategique/README.md)
 - [Procurement & Offer Comparison](https://github.com/Rave28/FSDP-Skills/blob/main/skills/procurement-and-offer-comparison/README.md)
-- [Strategic Communication Judgment](https://github.com/Rave28/FSDP-Skills/blob/main/skills/strategic-communication-judgment/README.md)
 <!-- END GENERATED SKILL GUIDE -->

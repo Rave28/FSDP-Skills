@@ -1,0 +1,123 @@
+{
+  "variables": [
+    "feed",
+    "a",
+    "b",
+    "feed_c",
+    "a_c",
+    "b_c",
+    "gain",
+    "displayed_feed"
+  ],
+  "worlds": [
+    {
+      "id": "nominal",
+      "values": {
+        "feed": 12,
+        "a": 4,
+        "b": 8,
+        "feed_c": 2,
+        "a_c": 0,
+        "b_c": 3,
+        "gain": 1,
+        "displayed_feed": 12
+      }
+    },
+    {
+      "id": "shared_scale",
+      "values": {
+        "feed": 6,
+        "a": 2,
+        "b": 4,
+        "feed_c": 2,
+        "a_c": 0,
+        "b_c": 3,
+        "gain": 2,
+        "displayed_feed": 12
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "id": "flow",
+      "terms": [
+        {
+          "coefficient": 1,
+          "factors": [
+            "feed"
+          ]
+        },
+        {
+          "coefficient": -1,
+          "factors": [
+            "a"
+          ]
+        },
+        {
+          "coefficient": -1,
+          "factors": [
+            "b"
+          ]
+        }
+      ],
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "constituent",
+      "terms": [
+        {
+          "coefficient": 1,
+          "factors": [
+            "feed",
+            "feed_c"
+          ]
+        },
+        {
+          "coefficient": -1,
+          "factors": [
+            "a",
+            "a_c"
+          ]
+        },
+        {
+          "coefficient": -1,
+          "factors": [
+            "b",
+            "b_c"
+          ]
+        }
+      ],
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "id": "meter",
+      "terms": [
+        {
+          "coefficient": 1,
+          "factors": [
+            "feed",
+            "gain"
+          ]
+        },
+        {
+          "coefficient": -1,
+          "factors": [
+            "displayed_feed"
+          ]
+        }
+      ],
+      "lower": 0,
+      "upper": 0
+    }
+  ],
+  "target": [
+    {
+      "coefficient": 1,
+      "factors": [
+        "feed"
+      ]
+    }
+  ]
+}

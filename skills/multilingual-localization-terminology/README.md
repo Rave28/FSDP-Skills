@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Human Writing Craft](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-writing-craft/README.md)
 - [Adaptive Diagnostic Learning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-diagnostic-learning/README.md)
-- [Curriculum and Training Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/curriculum-and-training-design/README.md)
+- [Human Writing Craft](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-writing-craft/README.md)
+- [الرسم التقني والإخراج العربي الاحترافي](https://github.com/Rave28/FSDP-Skills/blob/main/skills/technical-diagram-and-arabic-publishing/README.md)
 <!-- END GENERATED SKILL GUIDE -->

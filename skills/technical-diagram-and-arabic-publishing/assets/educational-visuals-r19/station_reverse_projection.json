@@ -1,0 +1,13 @@
+{
+  "camera": [
+    -1,
+    2,
+    1.25
+  ],
+  "size": [
+    1800,
+    1120
+  ],
+  "anchors": {},
+  "renderer": "VTK depth-buffered orthographic"
+}

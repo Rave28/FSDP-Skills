@@ -1,0 +1,11 @@
+{
+  "name": "git-workflow-and-versioning",
+  "version": "unversioned",
+  "source_snapshot": "5eac008510d65a42513235f34099dfb3fb469468",
+  "source_tree": "9e0d873f5706400e02dfc30c7f07734fc49053a5",
+  "base_main": "5cf24eb74c67c4a38f6c2fc98f8f2dd5254ce2a9",
+  "status": "source_admission_candidate",
+  "original_icon_replaced": true,
+  "native_installation": "NOT_VERIFIED",
+  "notes": "Recovered complete source; original tree pinned; repository icon substituted; scoped safety and dependency changes documented."
+}

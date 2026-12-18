@@ -1,0 +1,15 @@
+{
+  "figure_width_mm": 144,
+  "arrow_start_mm": [
+    77,
+    41.826
+  ],
+  "arrow_tip_mm": [
+    77,
+    71.826
+  ],
+  "scale": "10 mm per N",
+  "expected_N": 3,
+  "physical_print": "actual size 100%, no fit to page",
+  "vector_source": "ramp_exact.svg"
+}

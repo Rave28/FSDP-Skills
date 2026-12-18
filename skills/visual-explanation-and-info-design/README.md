@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
+- [الرسم التقني والإخراج العربي الاحترافي](https://github.com/Rave28/FSDP-Skills/blob/main/skills/technical-diagram-and-arabic-publishing/README.md)
 - [Adaptive Diagnostic Learning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-diagnostic-learning/README.md)
 - [Curriculum and Training Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/curriculum-and-training-design/README.md)
-- [Multilingual Localization & Terminology](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multilingual-localization-terminology/README.md)
 <!-- END GENERATED SKILL GUIDE -->

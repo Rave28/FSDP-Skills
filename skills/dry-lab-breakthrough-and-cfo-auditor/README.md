@@ -27,5 +27,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Independent Scientific Advisor & Reviewer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/independent-scientific-advisor-reviewer/README.md)
 - [Scenario & Oracle Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scenario-oracle-engineering/README.md)
-- [Research Frontier Selector](https://github.com/Rave28/FSDP-Skills/blob/main/skills/research-frontier-selector/README.md)
+- [Recursive Scientific Inquiry](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recursive-scientific-inquiry/README.md)
 <!-- END GENERATED SKILL GUIDE -->

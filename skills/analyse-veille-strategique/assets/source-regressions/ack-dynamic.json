@@ -1,0 +1,576 @@
+{
+  "V01_protect_then_learn": {
+    "cost": 3,
+    "model": {
+      "horizon": 2,
+      "initial": [
+        "startL",
+        "startH"
+      ],
+      "states": {
+        "expiredH": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {}
+        },
+        "expiredL": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {}
+        },
+        "knownH": {
+          "actions": {
+            "fallback": 12,
+            "special_H": 0
+          },
+          "queries": {}
+        },
+        "knownL": {
+          "actions": {
+            "fallback": 12,
+            "special_L": 0
+          },
+          "queries": {}
+        },
+        "preparedH": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "test": [
+              1,
+              "H",
+              "knownH"
+            ]
+          }
+        },
+        "preparedL": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "test": [
+              1,
+              "L",
+              "knownL"
+            ]
+          }
+        },
+        "startH": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "fast_report": [
+              1,
+              "H",
+              "expiredH"
+            ],
+            "prepare": [
+              2,
+              "ready",
+              "preparedH"
+            ]
+          }
+        },
+        "startL": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "fast_report": [
+              1,
+              "L",
+              "expiredL"
+            ],
+            "prepare": [
+              2,
+              "ready",
+              "preparedL"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "V02_shared_budget": {
+    "cost": 5,
+    "model": {
+      "horizon": 1,
+      "initial": [
+        "startL",
+        "startH"
+      ],
+      "states": {
+        "afterH": {
+          "actions": {},
+          "queries": {}
+        },
+        "afterL": {
+          "actions": {},
+          "queries": {}
+        },
+        "startH": {
+          "actions": {
+            "robust": 5
+          },
+          "queries": {
+            "read": [
+              2,
+              "H",
+              "afterH"
+            ]
+          }
+        },
+        "startL": {
+          "actions": {
+            "robust": 5
+          },
+          "queries": {
+            "read": [
+              2,
+              "L",
+              "afterL"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "V03_direct_sufficient": {
+    "cost": 2,
+    "model": {
+      "horizon": 2,
+      "initial": [
+        "startL",
+        "startH"
+      ],
+      "states": {
+        "expiredH": {
+          "actions": {
+            "fallback": 2
+          },
+          "queries": {}
+        },
+        "expiredL": {
+          "actions": {
+            "fallback": 2
+          },
+          "queries": {}
+        },
+        "knownH": {
+          "actions": {
+            "fallback": 2,
+            "special_H": 0
+          },
+          "queries": {}
+        },
+        "knownL": {
+          "actions": {
+            "fallback": 2,
+            "special_L": 0
+          },
+          "queries": {}
+        },
+        "preparedH": {
+          "actions": {
+            "fallback": 2
+          },
+          "queries": {
+            "test": [
+              1,
+              "H",
+              "knownH"
+            ]
+          }
+        },
+        "preparedL": {
+          "actions": {
+            "fallback": 2
+          },
+          "queries": {
+            "test": [
+              1,
+              "L",
+              "knownL"
+            ]
+          }
+        },
+        "startH": {
+          "actions": {
+            "fallback": 2
+          },
+          "queries": {
+            "fast_report": [
+              1,
+              "H",
+              "expiredH"
+            ],
+            "prepare": [
+              2,
+              "ready",
+              "preparedH"
+            ]
+          }
+        },
+        "startL": {
+          "actions": {
+            "fallback": 2
+          },
+          "queries": {
+            "fast_report": [
+              1,
+              "L",
+              "expiredL"
+            ],
+            "prepare": [
+              2,
+              "ready",
+              "preparedL"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "V04_hidden_future_access": {
+    "cost": 12,
+    "model": {
+      "horizon": 2,
+      "initial": [
+        "startL",
+        "startH"
+      ],
+      "states": {
+        "expiredH": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {}
+        },
+        "expiredL": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {}
+        },
+        "knownH": {
+          "actions": {
+            "fallback": 12,
+            "special_H": 0
+          },
+          "queries": {}
+        },
+        "knownL": {
+          "actions": {
+            "fallback": 12,
+            "special_L": 0
+          },
+          "queries": {}
+        },
+        "preparedH": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "test": [
+              1,
+              "same",
+              "knownH"
+            ]
+          }
+        },
+        "preparedL": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "test": [
+              1,
+              "same",
+              "knownL"
+            ]
+          }
+        },
+        "startH": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "fast_report": [
+              1,
+              "H",
+              "expiredH"
+            ],
+            "prepare": [
+              2,
+              "ready",
+              "preparedH"
+            ]
+          }
+        },
+        "startL": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "fast_report": [
+              1,
+              "L",
+              "expiredL"
+            ],
+            "prepare": [
+              2,
+              "ready",
+              "preparedL"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "V05_deadline_horizon": {
+    "cost": 12,
+    "model": {
+      "horizon": 1,
+      "initial": [
+        "startL",
+        "startH"
+      ],
+      "states": {
+        "expiredH": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {}
+        },
+        "expiredL": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {}
+        },
+        "knownH": {
+          "actions": {
+            "fallback": 12,
+            "special_H": 0
+          },
+          "queries": {}
+        },
+        "knownL": {
+          "actions": {
+            "fallback": 12,
+            "special_L": 0
+          },
+          "queries": {}
+        },
+        "preparedH": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "test": [
+              1,
+              "H",
+              "knownH"
+            ]
+          }
+        },
+        "preparedL": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "test": [
+              1,
+              "L",
+              "knownL"
+            ]
+          }
+        },
+        "startH": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "fast_report": [
+              1,
+              "H",
+              "expiredH"
+            ],
+            "prepare": [
+              2,
+              "ready",
+              "preparedH"
+            ]
+          }
+        },
+        "startL": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "fast_report": [
+              1,
+              "L",
+              "expiredL"
+            ],
+            "prepare": [
+              2,
+              "ready",
+              "preparedL"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "V06_non_destructive_direct": {
+    "cost": 1,
+    "model": {
+      "horizon": 2,
+      "initial": [
+        "startL",
+        "startH"
+      ],
+      "states": {
+        "expiredH": {
+          "actions": {
+            "fallback": 12,
+            "special_H": 0
+          },
+          "queries": {}
+        },
+        "expiredL": {
+          "actions": {
+            "fallback": 12,
+            "special_L": 0
+          },
+          "queries": {}
+        },
+        "knownH": {
+          "actions": {
+            "fallback": 12,
+            "special_H": 0
+          },
+          "queries": {}
+        },
+        "knownL": {
+          "actions": {
+            "fallback": 12,
+            "special_L": 0
+          },
+          "queries": {}
+        },
+        "preparedH": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "test": [
+              1,
+              "H",
+              "knownH"
+            ]
+          }
+        },
+        "preparedL": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "test": [
+              1,
+              "L",
+              "knownL"
+            ]
+          }
+        },
+        "startH": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "fast_report": [
+              1,
+              "H",
+              "expiredH"
+            ],
+            "prepare": [
+              2,
+              "ready",
+              "preparedH"
+            ]
+          }
+        },
+        "startL": {
+          "actions": {
+            "fallback": 12
+          },
+          "queries": {
+            "fast_report": [
+              1,
+              "L",
+              "expiredL"
+            ],
+            "prepare": [
+              2,
+              "ready",
+              "preparedL"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "V07_budget_allows_learning": {
+    "cost": 6,
+    "model": {
+      "horizon": 1,
+      "initial": [
+        "startL",
+        "startH"
+      ],
+      "states": {
+        "afterH": {
+          "actions": {
+            "special_H": 4
+          },
+          "queries": {}
+        },
+        "afterL": {
+          "actions": {
+            "special_L": 4
+          },
+          "queries": {}
+        },
+        "startH": {
+          "actions": {
+            "robust": 7
+          },
+          "queries": {
+            "read": [
+              2,
+              "H",
+              "afterH"
+            ]
+          }
+        },
+        "startL": {
+          "actions": {
+            "robust": 7
+          },
+          "queries": {
+            "read": [
+              2,
+              "L",
+              "afterL"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

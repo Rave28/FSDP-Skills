@@ -1,0 +1,35 @@
+[
+  {
+    "box": [
+      749,
+      154,
+      160,
+      39
+    ],
+    "text": "1  قبل",
+    "font_size": 23,
+    "direction": "rtl"
+  },
+  {
+    "box": [
+      450,
+      154,
+      100,
+      39
+    ],
+    "text": "2",
+    "font_size": 23,
+    "direction": "ltr"
+  },
+  {
+    "box": [
+      91,
+      154,
+      160,
+      39
+    ],
+    "text": "3  بعد",
+    "font_size": 23,
+    "direction": "rtl"
+  }
+]

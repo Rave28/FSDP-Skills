@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
+- [Water Network Sensor Research](https://github.com/Rave28/FSDP-Skills/blob/main/skills/water-network-sensor-research/README.md)
 - [Classical Information & Coding Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/classical-information-and-coding-design/README.md)
 - [Ecological Intervention Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/ecological-intervention-design/README.md)
-- [Biological Population Mechanisms](https://github.com/Rave28/FSDP-Skills/blob/main/skills/biological-population-mechanisms/README.md)
 <!-- END GENERATED SKILL GUIDE -->

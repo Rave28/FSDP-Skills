@@ -1,0 +1,52 @@
+{
+  "mode": "panel",
+  "worlds": [
+    {
+      "id": "M",
+      "actions": [
+        "meter_review"
+      ],
+      "obs": {
+        "flow": "low",
+        "coupon": "normal"
+      }
+    },
+    {
+      "id": "R",
+      "actions": [
+        "lab_review"
+      ],
+      "obs": {
+        "flow": "normal",
+        "coupon": "low"
+      }
+    },
+    {
+      "id": "D",
+      "actions": [
+        "integrity_review"
+      ],
+      "obs": {
+        "flow": "normal",
+        "coupon": "normal"
+      }
+    }
+  ],
+  "menu": [
+    [],
+    [
+      "flow"
+    ],
+    [
+      "coupon"
+    ],
+    [
+      "flow",
+      "coupon"
+    ]
+  ],
+  "costs": {
+    "flow": 2,
+    "coupon": 3
+  }
+}

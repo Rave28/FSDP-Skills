@@ -1,0 +1,20 @@
+{
+  "expected": {
+    "contribution": "424.745",
+    "headroom": "25.745",
+    "minimum_repeat": 81,
+    "result": "111.750"
+  },
+  "scenario": {
+    "acquisition_cost_per_new_order": 400,
+    "capacity": 150,
+    "delivery_cost_per_order": "572.755",
+    "evidence_class": "scenario",
+    "extra_cost_per_order": 0,
+    "fixed_cost": 36000,
+    "net_per_order": "997.50",
+    "quantity": 150,
+    "repeat_orders": 81,
+    "target_margin": "2/5"
+  }
+}

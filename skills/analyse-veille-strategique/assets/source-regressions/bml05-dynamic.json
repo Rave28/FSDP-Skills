@@ -1,0 +1,6441 @@
+{
+  "base": {
+    "adaptive": 5,
+    "fixed": 8,
+    "model": {
+      "capacity": 5,
+      "deadline": 3,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "full_ref": {
+          "cost": 4,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "ref_Y": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  },
+  "cheap_full": {
+    "adaptive": 4,
+    "fixed": 4,
+    "model": {
+      "capacity": 5,
+      "deadline": 3,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "full_ref": {
+          "cost": 0,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "ref_Y": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  },
+  "costly_routed": {
+    "adaptive": 8,
+    "fixed": 8,
+    "model": {
+      "capacity": 5,
+      "deadline": 3,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "full_ref": {
+          "cost": 4,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 5,
+          "load": 1,
+          "time": 1
+        },
+        "ref_Y": {
+          "cost": 5,
+          "load": 1,
+          "time": 1
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  },
+  "deadline_tight": {
+    "adaptive": 8,
+    "fixed": 8,
+    "model": {
+      "capacity": 5,
+      "deadline": 2,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "full_ref": {
+          "cost": 4,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "ref_Y": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  },
+  "emerging_direct_specialist": {
+    "adaptive": 2,
+    "fixed": 2,
+    "model": {
+      "capacity": 3,
+      "deadline": 4,
+      "initial": [
+        "K0_I0_before",
+        "K0_I1_before",
+        "K1_I0_before",
+        "K1_I1_before"
+      ],
+      "operations": {
+        "capability": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "demo": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "joint_reference": {
+          "cost": 3,
+          "load": 2,
+          "time": 1
+        },
+        "opportunity": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "K0_I0_after": {
+          "observe": {
+            "capability": [
+              [
+                "0",
+                "K0_I0_after"
+              ]
+            ],
+            "joint_reference": [
+              [
+                "00",
+                "K0_I0_after"
+              ]
+            ],
+            "opportunity": [
+              [
+                "0",
+                "K0_I0_after"
+              ]
+            ]
+          },
+          "terminal": [
+            "no_qualified_offer"
+          ]
+        },
+        "K0_I0_before": {
+          "observe": {
+            "demo": [
+              [
+                "apparent_interest",
+                "K0_I0_after"
+              ]
+            ]
+          },
+          "terminal": []
+        },
+        "K0_I1_after": {
+          "observe": {
+            "capability": [
+              [
+                "0",
+                "K0_I1_after"
+              ]
+            ],
+            "joint_reference": [
+              [
+                "01",
+                "K0_I1_after"
+              ]
+            ],
+            "opportunity": [
+              [
+                "1",
+                "K0_I1_after"
+              ]
+            ]
+          },
+          "terminal": [
+            "eligible_for_optional_offer"
+          ]
+        },
+        "K0_I1_before": {
+          "observe": {
+            "demo": [
+              [
+                "apparent_interest",
+                "K0_I1_after"
+              ]
+            ]
+          },
+          "terminal": []
+        },
+        "K1_I0_after": {
+          "observe": {
+            "capability": [
+              [
+                "1",
+                "K1_I0_after"
+              ]
+            ],
+            "joint_reference": [
+              [
+                "10",
+                "K1_I0_after"
+              ]
+            ],
+            "opportunity": [
+              [
+                "0",
+                "K1_I0_after"
+              ]
+            ]
+          },
+          "terminal": [
+            "no_qualified_offer"
+          ]
+        },
+        "K1_I0_before": {
+          "observe": {
+            "demo": [
+              [
+                "apparent_interest",
+                "K1_I0_after"
+              ]
+            ]
+          },
+          "terminal": []
+        },
+        "K1_I1_after": {
+          "observe": {
+            "capability": [
+              [
+                "1",
+                "K1_I1_after"
+              ]
+            ],
+            "joint_reference": [
+              [
+                "11",
+                "K1_I1_after"
+              ]
+            ],
+            "opportunity": [
+              [
+                "1",
+                "K1_I1_after"
+              ]
+            ]
+          },
+          "terminal": [
+            "eligible_for_optional_offer"
+          ]
+        },
+        "K1_I1_before": {
+          "observe": {
+            "demo": [
+              [
+                "apparent_interest",
+                "K1_I1_after"
+              ]
+            ]
+          },
+          "terminal": []
+        }
+      },
+      "terminals": {
+        "eligible_for_optional_offer": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        },
+        "no_qualified_offer": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        }
+      }
+    }
+  },
+  "emerging_joint": {
+    "adaptive": 3,
+    "fixed": 3,
+    "model": {
+      "capacity": 3,
+      "deadline": 4,
+      "initial": [
+        "K0_I0_before",
+        "K0_I1_before",
+        "K1_I0_before",
+        "K1_I1_before"
+      ],
+      "operations": {
+        "capability": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "demo": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "joint_reference": {
+          "cost": 3,
+          "load": 2,
+          "time": 1
+        },
+        "opportunity": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "K0_I0_after": {
+          "observe": {
+            "capability": [
+              [
+                "0",
+                "K0_I0_after"
+              ]
+            ],
+            "joint_reference": [
+              [
+                "00",
+                "K0_I0_after"
+              ]
+            ],
+            "opportunity": [
+              [
+                "0",
+                "K0_I0_after"
+              ]
+            ]
+          },
+          "terminal": [
+            "no_qualified_offer"
+          ]
+        },
+        "K0_I0_before": {
+          "observe": {
+            "demo": [
+              [
+                "apparent_interest",
+                "K0_I0_after"
+              ]
+            ]
+          },
+          "terminal": []
+        },
+        "K0_I1_after": {
+          "observe": {
+            "capability": [
+              [
+                "0",
+                "K0_I1_after"
+              ]
+            ],
+            "joint_reference": [
+              [
+                "01",
+                "K0_I1_after"
+              ]
+            ],
+            "opportunity": [
+              [
+                "1",
+                "K0_I1_after"
+              ]
+            ]
+          },
+          "terminal": [
+            "no_qualified_offer"
+          ]
+        },
+        "K0_I1_before": {
+          "observe": {
+            "demo": [
+              [
+                "apparent_interest",
+                "K0_I1_after"
+              ]
+            ]
+          },
+          "terminal": []
+        },
+        "K1_I0_after": {
+          "observe": {
+            "capability": [
+              [
+                "1",
+                "K1_I0_after"
+              ]
+            ],
+            "joint_reference": [
+              [
+                "10",
+                "K1_I0_after"
+              ]
+            ],
+            "opportunity": [
+              [
+                "0",
+                "K1_I0_after"
+              ]
+            ]
+          },
+          "terminal": [
+            "no_qualified_offer"
+          ]
+        },
+        "K1_I0_before": {
+          "observe": {
+            "demo": [
+              [
+                "apparent_interest",
+                "K1_I0_after"
+              ]
+            ]
+          },
+          "terminal": []
+        },
+        "K1_I1_after": {
+          "observe": {
+            "capability": [
+              [
+                "1",
+                "K1_I1_after"
+              ]
+            ],
+            "joint_reference": [
+              [
+                "11",
+                "K1_I1_after"
+              ]
+            ],
+            "opportunity": [
+              [
+                "1",
+                "K1_I1_after"
+              ]
+            ]
+          },
+          "terminal": [
+            "eligible_for_optional_offer"
+          ]
+        },
+        "K1_I1_before": {
+          "observe": {
+            "demo": [
+              [
+                "apparent_interest",
+                "K1_I1_after"
+              ]
+            ]
+          },
+          "terminal": []
+        }
+      },
+      "terminals": {
+        "eligible_for_optional_offer": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        },
+        "no_qualified_offer": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        }
+      }
+    }
+  },
+  "emerging_missing": {
+    "adaptive": 4,
+    "fixed": 4,
+    "model": {
+      "capacity": 3,
+      "deadline": 4,
+      "initial": [
+        "K0_I0_before",
+        "K0_I1_before",
+        "K1_I0_before",
+        "K1_I1_before"
+      ],
+      "operations": {
+        "capability": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "demo": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "joint_reference": {
+          "cost": 3,
+          "load": 2,
+          "time": 1
+        },
+        "opportunity": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "K0_I0_after": {
+          "observe": {
+            "capability": [
+              [
+                "0",
+                "K0_I0_after"
+              ]
+            ],
+            "joint_reference": [
+              [
+                "00",
+                "K0_I0_after"
+              ]
+            ],
+            "opportunity": [
+              [
+                "0",
+                "K0_I0_after"
+              ],
+              [
+                "missing",
+                "K0_I0_after"
+              ]
+            ]
+          },
+          "terminal": [
+            "no_qualified_offer"
+          ]
+        },
+        "K0_I0_before": {
+          "observe": {
+            "demo": [
+              [
+                "apparent_interest",
+                "K0_I0_after"
+              ]
+            ]
+          },
+          "terminal": []
+        },
+        "K0_I1_after": {
+          "observe": {
+            "capability": [
+              [
+                "0",
+                "K0_I1_after"
+              ]
+            ],
+            "joint_reference": [
+              [
+                "01",
+                "K0_I1_after"
+              ]
+            ],
+            "opportunity": [
+              [
+                "1",
+                "K0_I1_after"
+              ],
+              [
+                "missing",
+                "K0_I1_after"
+              ]
+            ]
+          },
+          "terminal": [
+            "no_qualified_offer"
+          ]
+        },
+        "K0_I1_before": {
+          "observe": {
+            "demo": [
+              [
+                "apparent_interest",
+                "K0_I1_after"
+              ]
+            ]
+          },
+          "terminal": []
+        },
+        "K1_I0_after": {
+          "observe": {
+            "capability": [
+              [
+                "1",
+                "K1_I0_after"
+              ]
+            ],
+            "joint_reference": [
+              [
+                "10",
+                "K1_I0_after"
+              ]
+            ],
+            "opportunity": [
+              [
+                "0",
+                "K1_I0_after"
+              ],
+              [
+                "missing",
+                "K1_I0_after"
+              ]
+            ]
+          },
+          "terminal": [
+            "no_qualified_offer"
+          ]
+        },
+        "K1_I0_before": {
+          "observe": {
+            "demo": [
+              [
+                "apparent_interest",
+                "K1_I0_after"
+              ]
+            ]
+          },
+          "terminal": []
+        },
+        "K1_I1_after": {
+          "observe": {
+            "capability": [
+              [
+                "1",
+                "K1_I1_after"
+              ]
+            ],
+            "joint_reference": [
+              [
+                "11",
+                "K1_I1_after"
+              ]
+            ],
+            "opportunity": [
+              [
+                "1",
+                "K1_I1_after"
+              ],
+              [
+                "missing",
+                "K1_I1_after"
+              ]
+            ]
+          },
+          "terminal": [
+            "eligible_for_optional_offer"
+          ]
+        },
+        "K1_I1_before": {
+          "observe": {
+            "demo": [
+              [
+                "apparent_interest",
+                "K1_I1_after"
+              ]
+            ]
+          },
+          "terminal": []
+        }
+      },
+      "terminals": {
+        "eligible_for_optional_offer": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        },
+        "no_qualified_offer": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        }
+      }
+    }
+  },
+  "extra_time_capacity": {
+    "adaptive": 5,
+    "fixed": 6,
+    "model": {
+      "capacity": 6,
+      "deadline": 4,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "full_ref": {
+          "cost": 4,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "ref_Y": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  },
+  "false_positive": {
+    "adaptive": 5,
+    "fixed": 8,
+    "model": {
+      "capacity": 5,
+      "deadline": 3,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "full_ref": {
+          "cost": 4,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "ref_Y": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ],
+              [
+                "X:pass",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ],
+              [
+                "X:pass",
+                "C_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ],
+              [
+                "Y:pass",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ],
+              [
+                "Y:pass",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  },
+  "formative_known_response": {
+    "adaptive": 2,
+    "fixed": 2,
+    "model": {
+      "capacity": 5,
+      "deadline": 3,
+      "initial": [
+        "R_baseline"
+      ],
+      "operations": {
+        "delayed_fresh": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "practice": {
+          "cost": 2,
+          "load": 1,
+          "time": 1
+        },
+        "repeat_rehearsed": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "R_baseline": {
+          "observe": {
+            "practice": [
+              [
+                "assisted_pass",
+                "R_durable_new_interest"
+              ]
+            ]
+          },
+          "terminal": [
+            "direct_specialist_training"
+          ]
+        },
+        "R_durable_new_interest": {
+          "observe": {
+            "delayed_fresh": [
+              [
+                "pass",
+                "R_durable_new_interest"
+              ]
+            ],
+            "repeat_rehearsed": [
+              [
+                "pass",
+                "R_durable_new_interest"
+              ]
+            ]
+          },
+          "terminal": [
+            "direct_specialist_training",
+            "graduate"
+          ]
+        }
+      },
+      "terminals": {
+        "direct_specialist_training": {
+          "cost": 6,
+          "load": 3,
+          "time": 1
+        },
+        "graduate": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        }
+      }
+    }
+  },
+  "formative_missing": {
+    "adaptive": 6,
+    "fixed": 6,
+    "model": {
+      "capacity": 5,
+      "deadline": 3,
+      "initial": [
+        "R_baseline",
+        "N_baseline"
+      ],
+      "operations": {
+        "delayed_fresh": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "practice": {
+          "cost": 2,
+          "load": 1,
+          "time": 1
+        },
+        "repeat_rehearsed": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "N_baseline": {
+          "observe": {
+            "practice": [
+              [
+                "assisted_pass",
+                "N_rehearsed_only"
+              ]
+            ]
+          },
+          "terminal": [
+            "direct_specialist_training"
+          ]
+        },
+        "N_rehearsed_only": {
+          "observe": {
+            "delayed_fresh": [
+              [
+                "not_pass",
+                "N_rehearsed_only"
+              ],
+              [
+                "missing",
+                "N_rehearsed_only"
+              ]
+            ],
+            "repeat_rehearsed": [
+              [
+                "pass",
+                "N_rehearsed_only"
+              ]
+            ]
+          },
+          "terminal": [
+            "direct_specialist_training"
+          ]
+        },
+        "R_baseline": {
+          "observe": {
+            "practice": [
+              [
+                "assisted_pass",
+                "R_durable_new_interest"
+              ]
+            ]
+          },
+          "terminal": [
+            "direct_specialist_training"
+          ]
+        },
+        "R_durable_new_interest": {
+          "observe": {
+            "delayed_fresh": [
+              [
+                "pass",
+                "R_durable_new_interest"
+              ],
+              [
+                "missing",
+                "R_durable_new_interest"
+              ]
+            ],
+            "repeat_rehearsed": [
+              [
+                "pass",
+                "R_durable_new_interest"
+              ]
+            ]
+          },
+          "terminal": [
+            "direct_specialist_training",
+            "graduate"
+          ]
+        }
+      },
+      "terminals": {
+        "direct_specialist_training": {
+          "cost": 6,
+          "load": 3,
+          "time": 1
+        },
+        "graduate": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        }
+      }
+    }
+  },
+  "formative_unknown": {
+    "adaptive": 6,
+    "fixed": 6,
+    "model": {
+      "capacity": 5,
+      "deadline": 3,
+      "initial": [
+        "R_baseline",
+        "N_baseline"
+      ],
+      "operations": {
+        "delayed_fresh": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "practice": {
+          "cost": 2,
+          "load": 1,
+          "time": 1
+        },
+        "repeat_rehearsed": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "N_baseline": {
+          "observe": {
+            "practice": [
+              [
+                "assisted_pass",
+                "N_rehearsed_only"
+              ]
+            ]
+          },
+          "terminal": [
+            "direct_specialist_training"
+          ]
+        },
+        "N_rehearsed_only": {
+          "observe": {
+            "delayed_fresh": [
+              [
+                "not_pass",
+                "N_rehearsed_only"
+              ]
+            ],
+            "repeat_rehearsed": [
+              [
+                "pass",
+                "N_rehearsed_only"
+              ]
+            ]
+          },
+          "terminal": [
+            "direct_specialist_training"
+          ]
+        },
+        "R_baseline": {
+          "observe": {
+            "practice": [
+              [
+                "assisted_pass",
+                "R_durable_new_interest"
+              ]
+            ]
+          },
+          "terminal": [
+            "direct_specialist_training"
+          ]
+        },
+        "R_durable_new_interest": {
+          "observe": {
+            "delayed_fresh": [
+              [
+                "pass",
+                "R_durable_new_interest"
+              ]
+            ],
+            "repeat_rehearsed": [
+              [
+                "pass",
+                "R_durable_new_interest"
+              ]
+            ]
+          },
+          "terminal": [
+            "direct_specialist_training",
+            "graduate"
+          ]
+        }
+      },
+      "terminals": {
+        "direct_specialist_training": {
+          "cost": 6,
+          "load": 3,
+          "time": 1
+        },
+        "graduate": {
+          "cost": 0,
+          "load": 0,
+          "time": 1
+        }
+      }
+    }
+  },
+  "joint_capacity_tight": {
+    "adaptive": null,
+    "fixed": null,
+    "model": {
+      "capacity": 4,
+      "deadline": 3,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "full_ref": {
+          "cost": 4,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "ref_Y": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  },
+  "late_readout": {
+    "adaptive": 8,
+    "fixed": 8,
+    "model": {
+      "capacity": 5,
+      "deadline": 3,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "full_ref": {
+          "cost": 4,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 1,
+          "load": 1,
+          "time": 2
+        },
+        "ref_Y": {
+          "cost": 1,
+          "load": 1,
+          "time": 2
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  },
+  "late_readout_allowed": {
+    "adaptive": 5,
+    "fixed": 8,
+    "model": {
+      "capacity": 5,
+      "deadline": 4,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "full_ref": {
+          "cost": 4,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 1,
+          "load": 1,
+          "time": 2
+        },
+        "ref_Y": {
+          "cost": 1,
+          "load": 1,
+          "time": 2
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  },
+  "quality_only_objective_loss4": {
+    "adaptive": 4,
+    "fixed": 4,
+    "model": {
+      "capacity": 5,
+      "deadline": 3,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "full_ref": {
+          "cost": 4,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "ref_Y": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E",
+            "direct_quality_only"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "direct_quality_only": {
+          "cost": 4,
+          "load": 0,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  },
+  "quality_only_objective_loss6": {
+    "adaptive": 5,
+    "fixed": 6,
+    "model": {
+      "capacity": 5,
+      "deadline": 3,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "full_ref": {
+          "cost": 4,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "ref_Y": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C",
+            "direct_quality_only"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E",
+            "direct_quality_only"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E",
+            "direct_quality_only"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "direct_quality_only": {
+          "cost": 6,
+          "load": 0,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  },
+  "ref_can_fail": {
+    "adaptive": 8,
+    "fixed": 8,
+    "model": {
+      "capacity": 5,
+      "deadline": 3,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "full_ref": {
+          "cost": 4,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "ref_Y": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ],
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ],
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ],
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "C",
+                "C_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ],
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ],
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_X_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ],
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_bad_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ],
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "full_ref": [
+              [
+                "E",
+                "E_Y_good_0"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ],
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  },
+  "ref_can_fail_no_full": {
+    "adaptive": null,
+    "fixed": null,
+    "model": {
+      "capacity": 5,
+      "deadline": 3,
+      "initial": [
+        "E_X_good_0",
+        "E_X_bad_0",
+        "E_Y_good_0",
+        "E_Y_bad_0",
+        "C_X_good_0",
+        "C_X_bad_0",
+        "C_Y_good_0",
+        "C_Y_bad_0"
+      ],
+      "operations": {
+        "E_A": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "ref_X": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "ref_Y": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        },
+        "repeat": {
+          "cost": 1,
+          "load": 1,
+          "time": 1
+        }
+      },
+      "states": {
+        "C_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_bad_prepared"
+              ],
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "C",
+                "C_X_good_prepared"
+              ],
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "C_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_bad_prepared"
+              ],
+              [
+                "missing",
+                "C_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "C_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_C"
+          ]
+        },
+        "C_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "C",
+                "C_Y_good_prepared"
+              ],
+              [
+                "missing",
+                "C_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "C_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_C"
+          ]
+        },
+        "E_X_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_bad_prepared"
+              ],
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_X_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_X_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "X:pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_X_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "E",
+                "E_X_good_prepared"
+              ],
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "missing",
+                "E_X_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_X_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_bad_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_bad_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_bad_prepared"
+              ],
+              [
+                "missing",
+                "E_Y_bad_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "not_pass",
+                "E_Y_bad_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        },
+        "E_Y_good_0": {
+          "observe": {
+            "E_A": [
+              [
+                "Y:pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "allocate_A_E"
+          ]
+        },
+        "E_Y_good_prepared": {
+          "observe": {
+            "ref_X": [
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "ref_Y": [
+              [
+                "E",
+                "E_Y_good_prepared"
+              ],
+              [
+                "missing",
+                "E_Y_good_prepared"
+              ]
+            ],
+            "repeat": [
+              [
+                "pass",
+                "E_Y_good_prepared"
+              ]
+            ]
+          },
+          "terminal": [
+            "finish_A_E"
+          ]
+        }
+      },
+      "terminals": {
+        "allocate_A_C": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "allocate_A_E": {
+          "cost": 4,
+          "load": 4,
+          "time": 1
+        },
+        "finish_A_C": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        },
+        "finish_A_E": {
+          "cost": 3,
+          "load": 3,
+          "time": 1
+        }
+      }
+    }
+  }
+}

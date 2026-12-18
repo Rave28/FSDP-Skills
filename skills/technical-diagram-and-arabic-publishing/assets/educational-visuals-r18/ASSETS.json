@@ -1,0 +1,304 @@
+{
+  "version": "18.1",
+  "assets": [
+    {
+      "id": "villus_cutaway",
+      "file": "villus_cutaway.svg",
+      "sha256": "843cd6aec0a046bb100b247eeb5f4c80845a09c02a9d66f3c1a7c29fec72b8cd",
+      "label_file": "villus_cutaway.labels.json",
+      "label_sha256": "df7abc62a0aa9b382a50805af566e734bd31b2587cf3909c2b467c7665fab49b",
+      "canvas": [
+        1000,
+        280
+      ],
+      "class": "schematic",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "زغابة معوية مكبرة ضمن جدار المعي الدقيق؛ رسم تعليمي مبسط غير مقياسي.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "R17 document 1b: lumen, thin wall, capillary, nutrients and transfer arrows; repeated folds are context, not measured scale. No identification of specific molecular mechanisms.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    },
+    {
+      "id": "neural_path",
+      "file": "neural_path.svg",
+      "sha256": "c429d99ba93c329ef0ad83032220aa444de6fcb06a667fd0684431d4890da0bb",
+      "label_file": "neural_path.labels.json",
+      "label_sha256": "cc984f50e71860295893f8d10097eb4fe619f301c9d439e8873278923bc7d410",
+      "canvas": [
+        1000,
+        204
+      ],
+      "class": "schematic",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "اتصال عصبي وظيفي مبسط: العين ثم المخ ثم عضلة اليد. الأسهم تمثل مسارين في النموذج لا مسارا تشريحيا دقيقا.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "Same direction and endpoint identity as R17 document 2; no sensory/motor labels supplied, no new path.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    },
+    {
+      "id": "skin_wound",
+      "file": "skin_wound.svg",
+      "sha256": "1a763ca5ad5cc3bf456a79554791367df805e1825ce57bdc7997b769f4c7c6ab",
+      "label_file": "skin_wound.labels.json",
+      "label_sha256": "8e2fb01e7087068dd3df0bc032bf140a9c6f82a7116b658038173092585ceed2",
+      "canvas": [
+        1000,
+        270
+      ],
+      "class": "schematic",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "رسم مقطعي مبسط لموضع خدش سطحي، جراثيم وكريات بيضاء ووعاء دموي. الأشكال لا تمثل خلايا مرصودة ولا أعدادا حقيقية.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "R17 document 4: breach, germs outside and inside, white cells in vessel and tissue, movement arrows. No diagnosis or observed histology.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    },
+    {
+      "id": "phago_sequence",
+      "file": "phago_sequence.svg",
+      "sha256": "1a8b385bed722d96438411f49bfc3323b0f38608a88aea510f238b7c8b1f85eb",
+      "label_file": "phago_sequence.labels.json",
+      "label_sha256": "6af7529dbb241983c65633d74ec20ae279f6dbe440f5ac5efe3f6ef7c64ddfc5",
+      "canvas": [
+        1000,
+        216
+      ],
+      "class": "schematic",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "ثلاث مشاهدات تعليمية متعاقبة لكرية بيضاء وجرثومة: خارج الخلية، داخل حويصلة، ثم بقايا مجزأة.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "R17 document 6, same 3 states and RTL sequence; no process name or explanatory caption inside student figure.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    },
+    {
+      "id": "books",
+      "file": "books.svg",
+      "sha256": "0df11382d8faf38b0cc6092ea2f5fd31d6c3e97082f58e044f126654bd3da02f",
+      "label_file": "books.labels.json",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "canvas": [
+        240,
+        180
+      ],
+      "class": "clipart",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "كومة كتب مرسومة؛ لا تدل على عدد الكتب أو أحجامها في مسألة.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "Context-only; illustrative count must not substitute for stated quantities.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    },
+    {
+      "id": "open_book",
+      "file": "open_book.svg",
+      "sha256": "8f67e957269667a7cfcaad481dcc94ccdd728fd3a07d3a18536be31a1e2efd12",
+      "label_file": "open_book.labels.json",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "canvas": [
+        240,
+        180
+      ],
+      "class": "clipart",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "كتاب مفتوح بلا نص قابل للقراءة.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "Context-only; no answer or actual text encoded.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    },
+    {
+      "id": "bookshelf",
+      "file": "bookshelf.svg",
+      "sha256": "bb8826250f351a3eb0043b093500d9b53eada269d1ea7bdd4eb8518b037ae988",
+      "label_file": "bookshelf.labels.json",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "canvas": [
+        240,
+        180
+      ],
+      "class": "clipart",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "رف مكتبة مدرسية توضيحي.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "Context-only; shelf quantities not evidence for numerical tasks.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    },
+    {
+      "id": "cardboard_box",
+      "file": "cardboard_box.svg",
+      "sha256": "f4c6cff37088d810b5b13034c23d3577d40d553e1bbcc307c70a24cac41fef89",
+      "label_file": "cardboard_box.labels.json",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "canvas": [
+        240,
+        180
+      ],
+      "class": "clipart",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "صندوق ورقي مفتوح، لا يمثل محتواه العددي.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "صندوق ورقي مفتوح، لا يمثل محتواه العددي.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    },
+    {
+      "id": "geometry_tools",
+      "file": "geometry_tools.svg",
+      "sha256": "8dc3e74d46cf145ca61cd5b91fff3ce61bf08277c70f96aa5c8008b1c5832756",
+      "label_file": "geometry_tools.labels.json",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "canvas": [
+        240,
+        180
+      ],
+      "class": "clipart",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "مسطرة وكوس وقلم، للتمثيل لا للقياس.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "Not calibrated, not an exact construction instrument.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    },
+    {
+      "id": "beaker",
+      "file": "beaker.svg",
+      "sha256": "ec56ed07d4d9c7efe296df841dac3049811f3f1e369a3bfdedb6da4b7918afed",
+      "label_file": "beaker.labels.json",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "canvas": [
+        240,
+        180
+      ],
+      "class": "clipart",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "كأس مخبري وسائل توضيحي، بلا قراءة حجم رقمية.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "Context-only, not a quantitative measurement or lab result.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    },
+    {
+      "id": "seedling",
+      "file": "seedling.svg",
+      "sha256": "0663f6c83a79705a4e50c1e6bdb56af86d0fe67dc15f4bc1af1e304f58e999ee",
+      "label_file": "seedling.labels.json",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "canvas": [
+        240,
+        180
+      ],
+      "class": "clipart",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "نبتة في أصيص توضيحي؛ ليست نتيجة تجربة إنبات.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "نبتة في أصيص توضيحي؛ ليست نتيجة تجربة إنبات.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    },
+    {
+      "id": "collection_bin",
+      "file": "collection_bin.svg",
+      "sha256": "3b8933c90bb525a8f357aa5547c4a7b61163b84c8b118f70fff7097a14ec26b7",
+      "label_file": "collection_bin.labels.json",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "canvas": [
+        240,
+        180
+      ],
+      "class": "clipart",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "حاوية جمع نفايات غير معنونة؛ لا تكشف نوع النفايات أو الاختيار الصحيح.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "حاوية جمع نفايات غير معنونة؛ لا تكشف نوع النفايات أو الاختيار الصحيح.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    },
+    {
+      "id": "library_scene",
+      "file": "library_scene.svg",
+      "sha256": "50cf3579e758ef83138fd435bf412a13f7c24a766e527f6cd86ed293c7519754",
+      "label_file": "library_scene.labels.json",
+      "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "canvas": [
+        440,
+        180
+      ],
+      "class": "clipart",
+      "source": "EDU-ECK-18 authored original",
+      "license": "Original authored illustration for this project; no third-party media used",
+      "description_ar": "مشهد معرض كتب مدرسي: رف وكتب وصندوق، للتوضيح فقط لا لتمثيل الكميات.",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "semantic_scope": "مشهد معرض كتب مدرسي: رف وكتب وصندوق، للتوضيح فقط لا لتمثيل الكميات.",
+      "not_documentary": true,
+      "source_locator": "authoring geometry in create_assets.py"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "water-network-sensor-research",
+  "version": "V1.1",
+  "source_snapshot": "5eac008510d65a42513235f34099dfb3fb469468",
+  "source_tree": "4ee23c274d95d9888ce1ac2fe59804adab469e2f",
+  "base_main": "5cf24eb74c67c4a38f6c2fc98f8f2dd5254ce2a9",
+  "status": "source_admission_candidate",
+  "original_icon_replaced": true,
+  "native_installation": "NOT_VERIFIED",
+  "notes": "Recovered complete source; original tree pinned; repository icon substituted; scoped safety and dependency changes documented. Source-only admission; WTD adoption exclusion retained."
+}

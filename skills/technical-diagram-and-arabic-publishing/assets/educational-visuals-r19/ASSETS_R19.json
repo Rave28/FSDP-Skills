@@ -1,0 +1,211 @@
+{
+  "assets": [
+    {
+      "id": "classroom",
+      "file": "classroom_generated.png",
+      "sha256": "a29e477b22d6764216cdce5d9569507e21a0c6f560cc679dbd44935eeb2d06ca",
+      "canvas": [
+        1536,
+        1024
+      ],
+      "kind": "generated",
+      "source": "ChatGPT ImageGen gen_id 0b1325f7-fcc2-40f7-805c-ce36122bfb74",
+      "license": "Original generated for this project; no external source claimed",
+      "semantic_scope": "Illustrated classroom; pencil offered, ruler, school bag, closed book. Not documentary; no counting, flag identification or measurement.",
+      "description_ar": "مشهد تعليمي مولد للقسم، لا يمثل أشخاصًا حقيقيين",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "source_locator": "local generated original",
+      "not_documentary": true
+    },
+    {
+      "id": "cell",
+      "file": "cell_observed.png",
+      "sha256": "8d23a7fb81f7cc877cd09f330357fc7f595651306e84e17252f6e0a1b3f61515",
+      "canvas": [
+        550,
+        660
+      ],
+      "kind": "documentary",
+      "source": "Muller et al. Optics Express 26(8), 2018; scikit-image bundled cell.png",
+      "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "semantic_scope": "Quantitative phase image of a cell in saline; banding artifact; not conventional brightfield or a cell-division sequence.",
+      "description_ar": "صورة طور كمية حقيقية لخلية مفردة، لا تثبت الانقسام",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "source_locator": "https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.cell",
+      "not_documentary": false,
+      "doi": "10.1364/OE.26.010729"
+    },
+    {
+      "id": "pencil",
+      "file": "pencil.png",
+      "sha256": "0fa279e370dfb36a607d3fcf93085268f467a94ff1c72ea40b82bd4b75355094",
+      "canvas": [
+        600,
+        525
+      ],
+      "kind": "clipart",
+      "source": "R19 original SVG pencil.svg",
+      "license": "Original project artwork",
+      "semantic_scope": "Contextual representation of pencil; not calibrated or numerically counted.",
+      "description_ar": "قلم رصاص",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "not_documentary": true,
+      "master": "pencil.svg",
+      "master_sha256": "398d2100bc1120892400c73161124ae8799bddfc9df719d353a5dc3d5855b855"
+    },
+    {
+      "id": "ruler",
+      "file": "ruler.png",
+      "sha256": "ca7008f5cac7394cd0fef40e5d1e1dd72feecb433f6fa706e402dbd91264471a",
+      "canvas": [
+        600,
+        525
+      ],
+      "kind": "clipart",
+      "source": "R19 original SVG ruler.svg",
+      "license": "Original project artwork",
+      "semantic_scope": "Contextual representation of ruler; not calibrated or numerically counted.",
+      "description_ar": "مسطرة توضيحية غير مقياسية",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "not_documentary": true,
+      "master": "ruler.svg",
+      "master_sha256": "1069f6216a613bfe3eb919cdd63597d90c9d575abed743dbd9b9c3802c143dff"
+    },
+    {
+      "id": "bag",
+      "file": "bag.png",
+      "sha256": "07f1d8d99714cc505256bbca5d903281aad1ad31a227301e5e74e8145cd7ad24",
+      "canvas": [
+        600,
+        525
+      ],
+      "kind": "clipart",
+      "source": "R19 original SVG bag.svg",
+      "license": "Original project artwork",
+      "semantic_scope": "Contextual representation of bag; not calibrated or numerically counted.",
+      "description_ar": "محفظة مدرسية",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "not_documentary": true,
+      "master": "bag.svg",
+      "master_sha256": "1f93249cbc45cb89795b05321d45ea880854ca3750cff7f5452f4703a404d37f"
+    },
+    {
+      "id": "book",
+      "file": "book.png",
+      "sha256": "f3456a67937c3e25d47ba2dc6d4768bf9f92cdd393613f1ab63d0f33fd612e35",
+      "canvas": [
+        600,
+        525
+      ],
+      "kind": "clipart",
+      "source": "R19 original SVG book.svg",
+      "license": "Original project artwork",
+      "semantic_scope": "Contextual representation of book; not calibrated or numerically counted.",
+      "description_ar": "كتاب مغلق",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "not_documentary": true,
+      "master": "book.svg",
+      "master_sha256": "79682755ac9ec68103c311158770c4ff07b3ee376e56829363a926d7925dd0d5"
+    },
+    {
+      "id": "growth",
+      "file": "growth_model.png",
+      "sha256": "118609de67549da3f6669f75ce0d65292aa067be3be2524524fc1e9ca555b9f4",
+      "canvas": [
+        1400,
+        607
+      ],
+      "kind": "schematic",
+      "source": "R19 original schematic",
+      "license": "Original project artwork",
+      "semantic_scope": "Two explicitly modeled cellular histories X and Y; schematic, not actual temporal images or scale.",
+      "description_ar": "نموذجان تخطيطيان للنمو وزيادة العدد",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "not_documentary": true,
+      "master": "growth_model.svg",
+      "master_sha256": "66d8fd922413ea058738892267c98c188138fa307f58ea2762a18448fd09e68a"
+    },
+    {
+      "id": "station_iso",
+      "file": "station_iso.png",
+      "sha256": "d524e5880b58bf68db7fa1e505e8a91b65c396d2477b331a9e219807739987c4",
+      "canvas": [
+        1800,
+        1120
+      ],
+      "kind": "model3d",
+      "source": "R19 actual GLB projection",
+      "license": "Original project geometry",
+      "semantic_scope": "Non-dimensional educational 3D layout projection, labels tied to component centers; no wires inferred.",
+      "description_ar": "منظر لنموذج ثلاثي الأبعاد لمحطة كشف العبوات",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "not_documentary": true,
+      "master": "station.glb",
+      "master_sha256": "9591eec928f9bcda0919c135d126c0b27cb0dadafe2bb643657ef9a3cd720386"
+    },
+    {
+      "id": "ramp_exact",
+      "file": "ramp_exact.svg",
+      "sha256": "1f936c89a8a983578ad7bf2dbfbe739e6fa150b05444e0f1aa6fee0fff6c01b5",
+      "kind": "exact",
+      "source": "R19 geometry",
+      "license": "Original project artwork",
+      "semantic_scope": "144 mm vector figure, 30 mm arrow; 10 mm/N",
+      "allowed_roles": [
+        "learner",
+        "teacher",
+        "lesson"
+      ],
+      "not_documentary": true,
+      "master": "ramp_exact_contract.json",
+      "master_sha256": "3c8519d1b60f0b2db283d733e07f2e68e913a5ad1f0b266ec913eec359d48d3f"
+    },
+    {
+      "id": "station_logic",
+      "file": "station_logic.svg",
+      "sha256": "aa15022b57a858b0fb32eb966e2955209e34683511fd7b5ed922c5d348d4185a",
+      "kind": "exact",
+      "source": "Native TDAP logic_engine and exam_symbols",
+      "license": "Original project artwork",
+      "semantic_scope": "Solution diagram for E AND P AND NOT F",
+      "allowed_roles": [
+        "teacher"
+      ],
+      "not_documentary": true,
+      "master": "station_logic_contract.json",
+      "master_sha256": "02500db4b2196914d7a6ea5181a27d0b66588efadd6349b68567ea0401edc558"
+    }
+  ]
+}

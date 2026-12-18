@@ -1,0 +1,1 @@
+record_id,configuration_revision,boundary_id,window_start_iso,window_end_iso,steady_confirmed,quantity,unit,reading,corrected_low,corrected_high,instrument_id,calibration_id,calibration_valid_until,method_revision,hard_bound_basis,source_ref,admission_status

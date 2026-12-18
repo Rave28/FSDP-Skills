@@ -1,0 +1,42 @@
+{
+  "mode": "screen",
+  "reference": {
+    "configuration": "train-A/rev1",
+    "boundary": "ro-A",
+    "coefficient_basis": "synthetic-reference",
+    "steady": true,
+    "qf": 200,
+    "qp": 90,
+    "qc": 110,
+    "cf": 35000,
+    "cp": 200,
+    "cc": "698200/11",
+    "pf": 60,
+    "pc": 58,
+    "pp": 1,
+    "delta_pi": 38,
+    "tcf": 1,
+    "power": 315,
+    "quality_limit": 300
+  },
+  "current": {
+    "configuration": "train-A/rev1",
+    "boundary": "ro-A",
+    "coefficient_basis": "synthetic-reference",
+    "steady": true,
+    "qf": 200,
+    "qp": 72,
+    "qc": 128,
+    "cf": 35000,
+    "cp": 200,
+    "cc": 54575,
+    "pf": 60,
+    "pc": 58,
+    "pp": 1,
+    "delta_pi": 38,
+    "tcf": 0.8,
+    "power": 252,
+    "quality_limit": 300
+  },
+  "threshold": "0.9"
+}

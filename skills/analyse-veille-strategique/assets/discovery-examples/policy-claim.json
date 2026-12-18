@@ -1,0 +1,96 @@
+{
+  "model": {
+    "scope": "synthetic research document intake",
+    "objective": "minimum admissible processing cost",
+    "unit": "abstract cost units",
+    "states": {
+      "open": {
+        "terminal": [
+          "manual_review",
+          "open_route"
+        ],
+        "observe": {
+          "document_check": [
+            [
+              "open",
+              "open"
+            ]
+          ]
+        }
+      },
+      "restricted": {
+        "terminal": [
+          "manual_review",
+          "restricted_route"
+        ],
+        "observe": {
+          "document_check": [
+            [
+              "restricted",
+              "restricted"
+            ]
+          ]
+        }
+      }
+    },
+    "initial": [
+      "open",
+      "restricted"
+    ],
+    "operations": {
+      "document_check": {
+        "cost": 1,
+        "time": 1,
+        "load": 1
+      }
+    },
+    "terminals": {
+      "manual_review": {
+        "cost": 6,
+        "time": 1,
+        "load": 0
+      },
+      "open_route": {
+        "cost": 2,
+        "time": 1,
+        "load": 0
+      },
+      "restricted_route": {
+        "cost": 3,
+        "time": 1,
+        "load": 0
+      }
+    },
+    "deadline": 2,
+    "capacity": 1
+  },
+  "expected": {
+    "model_sha256": "41433aecd9022d67dc5fc432cc476e5b5f5b9cc1fd4e8cf2b7a07349c256d8fb",
+    "target": "minimum admissible processing cost",
+    "unit": "abstract cost units",
+    "kind": "optimum",
+    "policy_class": "adaptive"
+  },
+  "claim": {
+    "contract": {
+      "model_sha256": "41433aecd9022d67dc5fc432cc476e5b5f5b9cc1fd4e8cf2b7a07349c256d8fb",
+      "target": "minimum admissible processing cost",
+      "unit": "abstract cost units",
+      "kind": "optimum",
+      "policy_class": "adaptive"
+    },
+    "value": 4,
+    "policy": {
+      "operation": "document_check",
+      "branches": {
+        "open": {
+          "terminal": "open_route"
+        },
+        "restricted": {
+          "terminal": "restricted_route"
+        }
+      }
+    },
+    "witness_order": null
+  }
+}

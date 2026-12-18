@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [As-Of Evidence Eligibility](https://github.com/Rave28/FSDP-Skills/blob/main/skills/as-of-evidence-eligibility/README.md)
-- [Operational State Reconciler](https://github.com/Rave28/FSDP-Skills/blob/main/skills/operational-state-reconciler/README.md)
 - [Evidence Claim Lineage](https://github.com/Rave28/FSDP-Skills/blob/main/skills/evidence-claim-lineage/README.md)
+- [Operational State Reconciler](https://github.com/Rave28/FSDP-Skills/blob/main/skills/operational-state-reconciler/README.md)
 <!-- END GENERATED SKILL GUIDE -->

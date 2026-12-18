@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Spec Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/spec-driven-development/README.md)
 - [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
-- [Incremental Implementation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/incremental-implementation/README.md)
+- [Git Workflow And Versioning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/git-workflow-and-versioning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

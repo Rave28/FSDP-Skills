@@ -1,0 +1,12 @@
+interface:
+  display_name: Water Network Sensor Research
+  short_description: Develop observability-aware intermittent water sensing
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

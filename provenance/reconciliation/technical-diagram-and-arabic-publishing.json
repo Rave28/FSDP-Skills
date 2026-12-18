@@ -1,0 +1,11 @@
+{
+  "name": "technical-diagram-and-arabic-publishing",
+  "version": "V2.5.1/R28.1",
+  "source_snapshot": "5eac008510d65a42513235f34099dfb3fb469468",
+  "source_tree": "3719fe4f40cb700a655a104cd8916000e231cf83",
+  "base_main": "5cf24eb74c67c4a38f6c2fc98f8f2dd5254ce2a9",
+  "status": "source_admission_candidate",
+  "original_icon_replaced": true,
+  "native_installation": "NOT_VERIFIED",
+  "notes": "Recovered complete source; original tree pinned; repository icon substituted; scoped safety and dependency changes documented."
+}

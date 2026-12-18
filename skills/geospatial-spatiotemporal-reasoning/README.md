@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Astronomical Observation Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/astronomical-observation-design/README.md)
 - [Spectral Graph & Operator Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/spectral-graph-and-operator-design/README.md)
-- [Simulation to Field Admission](https://github.com/Rave28/FSDP-Skills/blob/main/skills/simulation-to-field-admission/README.md)
+- [Water Network Sensor Research](https://github.com/Rave28/FSDP-Skills/blob/main/skills/water-network-sensor-research/README.md)
 <!-- END GENERATED SKILL GUIDE -->

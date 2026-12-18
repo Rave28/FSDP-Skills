@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Multi-Objective Decision Lens](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multi-objective-decision-lens/README.md)
 - [Evidence-Led Entrepreneurial Product Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/entrepreneurial-product-discovery/README.md)
-- [Market Mechanism Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/market-mechanism-discovery/README.md)
+- [Analyse de veille stratégique](https://github.com/Rave28/FSDP-Skills/blob/main/skills/analyse-veille-strategique/README.md)
 <!-- END GENERATED SKILL GUIDE -->

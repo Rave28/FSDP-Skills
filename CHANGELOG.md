@@ -877,3 +877,17 @@ This receipt-only candidate records observed individual admissions. Its own exac
 - AID: admit the observed 112-file V2.18+EDAR.1-KT.R2 closure; preserve all 16 identical repository resources, expanded entrypoint and UI metadata. No new capability or registry import.
 - Context Engineering: v2.5-local combines the 58-file reader with the three repository-only consumer-projection resources, retains the repository icon and all existing tests. 61 files; no implementation edits.
 - Evidence: 236 AID Python tests, 14 local JS tests, workbench parity and examples; 175 Context Engineering Python tests and seven selected PKCA probes. Eight historical AID Studio JS tests retained but not replayed without the original fixture. Full repository CI remains the merge gate. See `provenance/conversation-integrations/SE_VERSION_RECONCILE_AID_CE_20261211.json`. Rollback: revert this PR; no native installation or protected evaluation.
+
+## Four-Skill reconciliation candidate (2026-12-18)
+
+- Add the original TDAP V2.5.1/R28.1, Analyse de veille stratégique V1.5,
+  Water Network Sensor Research V1.1 and Git Workflow and Versioning source trees.
+- Preserve the earlier WTD adoption boundary: water source is discoverable but not packaged for adoption.
+  V1.2 remains separate and is not silently substituted for the requested V1.1.
+- Replace host icons of unclear redistribution status with the original FSDP mark.
+  Retain Git's upstream MIT notice; TDAP's asset manifests retain original artwork and CC0 cell attribution.
+- Repair Veille's internal reference paths; qualify Git cleanup, destructive rollback, tags and pushes.
+  Declare TDAP optional runtime dependencies. No native installation or measured model gain is claimed.
+- Veille: 257 tests passed locally; TDAP: 81 passing tests and six errors from missing rendering
+  runtime dependencies and broken Chromium. Full TDAP runtime validation remains required before merge.
+- Rollback: revert this scoped PR; original personal source snapshots remain unchanged.

@@ -1,0 +1,1382 @@
+{
+  "reference": {
+    "status": "SCREENED",
+    "performance_flag": "NOT_BELOW_SCREEN",
+    "quality_flag": "NOT_ABOVE_DECLARED_LIMIT",
+    "balance_scope": "NECESSARY_ONLY",
+    "joint_balance_scope": "EXACT_FOR_DECLARED_BOX_BALANCES_ONLY",
+    "evidence_scope": "DECLARED_INPUTS_NOT_AUTHENTICATED",
+    "model_scope": "steady_volume_balance_lumped_proxy_outer_box",
+    "ndp": [
+      20.0,
+      20.0
+    ],
+    "dp": [
+      2.0,
+      2.0
+    ],
+    "water_residual": [
+      0.0,
+      0.0
+    ],
+    "salt_residual": [
+      0.0,
+      0.0
+    ],
+    "recovery": [
+      0.45,
+      0.45
+    ],
+    "raw_salt_passage": [
+      0.005714285714285714,
+      0.005714285714285714
+    ],
+    "sec_kwh_m3": [
+      3.5,
+      3.5
+    ],
+    "relative_performance": [
+      1.0,
+      1.0
+    ],
+    "joint_salt_residual_given_water": [
+      0.0,
+      0.0
+    ],
+    "sec_ratio": [
+      1.0,
+      1.0
+    ],
+    "exact_outer_intervals": {
+      "ndp": [
+        "20",
+        "20"
+      ],
+      "dp": [
+        "2",
+        "2"
+      ],
+      "water_residual": [
+        "0",
+        "0"
+      ],
+      "salt_residual": [
+        "0",
+        "0"
+      ],
+      "recovery": [
+        "9/20",
+        "9/20"
+      ],
+      "raw_salt_passage": [
+        "1/175",
+        "1/175"
+      ],
+      "sec_kwh_m3": [
+        "7/2",
+        "7/2"
+      ],
+      "relative_performance": [
+        "1",
+        "1"
+      ],
+      "joint_salt_residual_given_water": [
+        "0",
+        "0"
+      ],
+      "sec_ratio": [
+        "1",
+        "1"
+      ]
+    }
+  },
+  "temperature_only": {
+    "status": "SCREENED",
+    "performance_flag": "NOT_BELOW_SCREEN",
+    "quality_flag": "NOT_ABOVE_DECLARED_LIMIT",
+    "balance_scope": "NECESSARY_ONLY",
+    "joint_balance_scope": "EXACT_FOR_DECLARED_BOX_BALANCES_ONLY",
+    "evidence_scope": "DECLARED_INPUTS_NOT_AUTHENTICATED",
+    "model_scope": "steady_volume_balance_lumped_proxy_outer_box",
+    "ndp": [
+      20.0,
+      20.0
+    ],
+    "dp": [
+      2.0,
+      2.0
+    ],
+    "water_residual": [
+      0.0,
+      0.0
+    ],
+    "salt_residual": [
+      0.0,
+      0.0
+    ],
+    "recovery": [
+      0.36,
+      0.36
+    ],
+    "raw_salt_passage": [
+      0.005714285714285714,
+      0.005714285714285714
+    ],
+    "sec_kwh_m3": [
+      3.5,
+      3.5
+    ],
+    "relative_performance": [
+      1.0,
+      1.0
+    ],
+    "joint_salt_residual_given_water": [
+      0.0,
+      0.0
+    ],
+    "sec_ratio": [
+      1.0,
+      1.0
+    ],
+    "exact_outer_intervals": {
+      "ndp": [
+        "20",
+        "20"
+      ],
+      "dp": [
+        "2",
+        "2"
+      ],
+      "water_residual": [
+        "0",
+        "0"
+      ],
+      "salt_residual": [
+        "0",
+        "0"
+      ],
+      "recovery": [
+        "9/25",
+        "9/25"
+      ],
+      "raw_salt_passage": [
+        "1/175",
+        "1/175"
+      ],
+      "sec_kwh_m3": [
+        "7/2",
+        "7/2"
+      ],
+      "relative_performance": [
+        "1",
+        "1"
+      ],
+      "joint_salt_residual_given_water": [
+        "0",
+        "0"
+      ],
+      "sec_ratio": [
+        "1",
+        "1"
+      ]
+    }
+  },
+  "pressure_only": {
+    "status": "SCREENED",
+    "performance_flag": "NOT_BELOW_SCREEN",
+    "quality_flag": "NOT_ABOVE_DECLARED_LIMIT",
+    "balance_scope": "NECESSARY_ONLY",
+    "joint_balance_scope": "EXACT_FOR_DECLARED_BOX_BALANCES_ONLY",
+    "evidence_scope": "DECLARED_INPUTS_NOT_AUTHENTICATED",
+    "model_scope": "steady_volume_balance_lumped_proxy_outer_box",
+    "ndp": [
+      16.0,
+      16.0
+    ],
+    "dp": [
+      2.0,
+      2.0
+    ],
+    "water_residual": [
+      0.0,
+      0.0
+    ],
+    "salt_residual": [
+      0.0,
+      0.0
+    ],
+    "recovery": [
+      0.36,
+      0.36
+    ],
+    "raw_salt_passage": [
+      0.005714285714285714,
+      0.005714285714285714
+    ],
+    "sec_kwh_m3": [
+      3.5,
+      3.5
+    ],
+    "relative_performance": [
+      1.0,
+      1.0
+    ],
+    "joint_salt_residual_given_water": [
+      0.0,
+      0.0
+    ],
+    "sec_ratio": [
+      1.0,
+      1.0
+    ],
+    "exact_outer_intervals": {
+      "ndp": [
+        "16",
+        "16"
+      ],
+      "dp": [
+        "2",
+        "2"
+      ],
+      "water_residual": [
+        "0",
+        "0"
+      ],
+      "salt_residual": [
+        "0",
+        "0"
+      ],
+      "recovery": [
+        "9/25",
+        "9/25"
+      ],
+      "raw_salt_passage": [
+        "1/175",
+        "1/175"
+      ],
+      "sec_kwh_m3": [
+        "7/2",
+        "7/2"
+      ],
+      "relative_performance": [
+        "1",
+        "1"
+      ],
+      "joint_salt_residual_given_water": [
+        "0",
+        "0"
+      ],
+      "sec_ratio": [
+        "1",
+        "1"
+      ]
+    }
+  },
+  "apparent_loss": {
+    "status": "SCREENED",
+    "performance_flag": "BELOW_SCREEN",
+    "quality_flag": "NOT_ABOVE_DECLARED_LIMIT",
+    "balance_scope": "NECESSARY_ONLY",
+    "joint_balance_scope": "EXACT_FOR_DECLARED_BOX_BALANCES_ONLY",
+    "evidence_scope": "DECLARED_INPUTS_NOT_AUTHENTICATED",
+    "model_scope": "steady_volume_balance_lumped_proxy_outer_box",
+    "ndp": [
+      20.0,
+      20.0
+    ],
+    "dp": [
+      2.0,
+      2.0
+    ],
+    "water_residual": [
+      0.0,
+      0.0
+    ],
+    "salt_residual": [
+      0.0,
+      0.0
+    ],
+    "recovery": [
+      0.36,
+      0.36
+    ],
+    "raw_salt_passage": [
+      0.005714285714285714,
+      0.005714285714285714
+    ],
+    "sec_kwh_m3": [
+      4.375,
+      4.375
+    ],
+    "relative_performance": [
+      0.8,
+      0.8
+    ],
+    "joint_salt_residual_given_water": [
+      0.0,
+      0.0
+    ],
+    "sec_ratio": [
+      1.25,
+      1.25
+    ],
+    "exact_outer_intervals": {
+      "ndp": [
+        "20",
+        "20"
+      ],
+      "dp": [
+        "2",
+        "2"
+      ],
+      "water_residual": [
+        "0",
+        "0"
+      ],
+      "salt_residual": [
+        "0",
+        "0"
+      ],
+      "recovery": [
+        "9/25",
+        "9/25"
+      ],
+      "raw_salt_passage": [
+        "1/175",
+        "1/175"
+      ],
+      "sec_kwh_m3": [
+        "35/8",
+        "35/8"
+      ],
+      "relative_performance": [
+        "4/5",
+        "4/5"
+      ],
+      "joint_salt_residual_given_water": [
+        "0",
+        "0"
+      ],
+      "sec_ratio": [
+        "5/4",
+        "5/4"
+      ]
+    }
+  },
+  "meter_gain_shift": {
+    "status": "SCREENED",
+    "performance_flag": "NOT_BELOW_SCREEN",
+    "quality_flag": "NOT_ABOVE_DECLARED_LIMIT",
+    "balance_scope": "NECESSARY_ONLY",
+    "joint_balance_scope": "EXACT_FOR_DECLARED_BOX_BALANCES_ONLY",
+    "evidence_scope": "DECLARED_INPUTS_NOT_AUTHENTICATED",
+    "model_scope": "steady_volume_balance_lumped_proxy_outer_box",
+    "ndp": [
+      20.0,
+      20.0
+    ],
+    "dp": [
+      2.0,
+      2.0
+    ],
+    "water_residual": [
+      0.0,
+      0.0
+    ],
+    "salt_residual": [
+      0.0,
+      0.0
+    ],
+    "recovery": [
+      0.45,
+      0.45
+    ],
+    "raw_salt_passage": [
+      0.005714285714285714,
+      0.005714285714285714
+    ],
+    "sec_kwh_m3": [
+      3.888888888888889,
+      3.888888888888889
+    ],
+    "relative_performance": [
+      0.9,
+      0.9
+    ],
+    "joint_salt_residual_given_water": [
+      0.0,
+      0.0
+    ],
+    "sec_ratio": [
+      1.1111111111111112,
+      1.1111111111111112
+    ],
+    "exact_outer_intervals": {
+      "ndp": [
+        "20",
+        "20"
+      ],
+      "dp": [
+        "2",
+        "2"
+      ],
+      "water_residual": [
+        "0",
+        "0"
+      ],
+      "salt_residual": [
+        "0",
+        "0"
+      ],
+      "recovery": [
+        "9/20",
+        "9/20"
+      ],
+      "raw_salt_passage": [
+        "1/175",
+        "1/175"
+      ],
+      "sec_kwh_m3": [
+        "35/9",
+        "35/9"
+      ],
+      "relative_performance": [
+        "9/10",
+        "9/10"
+      ],
+      "joint_salt_residual_given_water": [
+        "0",
+        "0"
+      ],
+      "sec_ratio": [
+        "10/9",
+        "10/9"
+      ]
+    }
+  },
+  "uncertain_threshold": {
+    "status": "SCREENED",
+    "performance_flag": "UNRESOLVED",
+    "quality_flag": "NOT_ABOVE_DECLARED_LIMIT",
+    "balance_scope": "NECESSARY_ONLY",
+    "joint_balance_scope": "EXACT_FOR_DECLARED_BOX_BALANCES_ONLY",
+    "evidence_scope": "DECLARED_INPUTS_NOT_AUTHENTICATED",
+    "model_scope": "steady_volume_balance_lumped_proxy_outer_box",
+    "ndp": [
+      20.0,
+      20.0
+    ],
+    "dp": [
+      2.0,
+      2.0
+    ],
+    "water_residual": [
+      -5.0,
+      5.0
+    ],
+    "salt_residual": [
+      -337300.0,
+      279400.0
+    ],
+    "recovery": [
+      0.395,
+      0.42
+    ],
+    "raw_salt_passage": [
+      0.005714285714285714,
+      0.005714285714285714
+    ],
+    "sec_kwh_m3": [
+      3.75,
+      3.9873417721518987
+    ],
+    "relative_performance": [
+      0.8777777777777778,
+      0.9333333333333333
+    ],
+    "joint_salt_residual_given_water": [
+      -336300.0,
+      278400.0
+    ],
+    "sec_ratio": [
+      1.0714285714285714,
+      1.139240506329114
+    ],
+    "exact_outer_intervals": {
+      "ndp": [
+        "20",
+        "20"
+      ],
+      "dp": [
+        "2",
+        "2"
+      ],
+      "water_residual": [
+        "-5",
+        "5"
+      ],
+      "salt_residual": [
+        "-337300",
+        "279400"
+      ],
+      "recovery": [
+        "79/200",
+        "21/50"
+      ],
+      "raw_salt_passage": [
+        "1/175",
+        "1/175"
+      ],
+      "sec_kwh_m3": [
+        "15/4",
+        "315/79"
+      ],
+      "relative_performance": [
+        "79/90",
+        "14/15"
+      ],
+      "joint_salt_residual_given_water": [
+        "-336300",
+        "278400"
+      ],
+      "sec_ratio": [
+        "15/14",
+        "90/79"
+      ]
+    }
+  },
+  "joint_balance_conflict": {
+    "status": "BALANCE_INCONSISTENT",
+    "reference_residuals": {
+      "water_residual": [
+        "0",
+        "0"
+      ],
+      "salt_residual": [
+        "0",
+        "0"
+      ]
+    },
+    "current_residuals": {
+      "water_residual": [
+        "0",
+        "20"
+      ],
+      "salt_residual": [
+        "-4000",
+        "0"
+      ]
+    },
+    "joint_salt_reference": [
+      "0",
+      "0"
+    ],
+    "joint_salt_current": [
+      "-4000",
+      "-4000"
+    ]
+  },
+  "pump_A": {
+    "status": "SCREENED",
+    "performance_flag": "NOT_BELOW_SCREEN",
+    "quality_flag": "NOT_ABOVE_DECLARED_LIMIT",
+    "balance_scope": "NECESSARY_ONLY",
+    "joint_balance_scope": "EXACT_FOR_DECLARED_BOX_BALANCES_ONLY",
+    "evidence_scope": "DECLARED_INPUTS_NOT_AUTHENTICATED",
+    "model_scope": "steady_volume_balance_lumped_proxy_outer_box",
+    "ndp": [
+      20.0,
+      20.0
+    ],
+    "dp": [
+      2.0,
+      2.0
+    ],
+    "water_residual": [
+      0.0,
+      0.0
+    ],
+    "salt_residual": [
+      0.0,
+      0.0
+    ],
+    "recovery": [
+      0.45,
+      0.45
+    ],
+    "raw_salt_passage": [
+      0.005714285714285714,
+      0.005714285714285714
+    ],
+    "sec_kwh_m3": [
+      3.5,
+      3.5
+    ],
+    "pump_efficiency": [
+      0.8,
+      0.8
+    ],
+    "remaining_power_kw": [
+      90.0,
+      90.0
+    ],
+    "relative_performance": [
+      1.0,
+      1.0
+    ],
+    "joint_salt_residual_given_water": [
+      0.0,
+      0.0
+    ],
+    "sec_ratio": [
+      1.0,
+      1.0
+    ],
+    "exact_outer_intervals": {
+      "ndp": [
+        "20",
+        "20"
+      ],
+      "dp": [
+        "2",
+        "2"
+      ],
+      "water_residual": [
+        "0",
+        "0"
+      ],
+      "salt_residual": [
+        "0",
+        "0"
+      ],
+      "recovery": [
+        "9/20",
+        "9/20"
+      ],
+      "raw_salt_passage": [
+        "1/175",
+        "1/175"
+      ],
+      "sec_kwh_m3": [
+        "7/2",
+        "7/2"
+      ],
+      "pump_efficiency": [
+        "4/5",
+        "4/5"
+      ],
+      "remaining_power_kw": [
+        "90",
+        "90"
+      ],
+      "relative_performance": [
+        "1",
+        "1"
+      ],
+      "joint_salt_residual_given_water": [
+        "0",
+        "0"
+      ],
+      "sec_ratio": [
+        "1",
+        "1"
+      ]
+    }
+  },
+  "pump_B": {
+    "status": "SCREENED",
+    "performance_flag": "NOT_BELOW_SCREEN",
+    "quality_flag": "NOT_ABOVE_DECLARED_LIMIT",
+    "balance_scope": "NECESSARY_ONLY",
+    "joint_balance_scope": "EXACT_FOR_DECLARED_BOX_BALANCES_ONLY",
+    "evidence_scope": "DECLARED_INPUTS_NOT_AUTHENTICATED",
+    "model_scope": "steady_volume_balance_lumped_proxy_outer_box",
+    "ndp": [
+      20.0,
+      20.0
+    ],
+    "dp": [
+      2.0,
+      2.0
+    ],
+    "water_residual": [
+      0.0,
+      0.0
+    ],
+    "salt_residual": [
+      0.0,
+      0.0
+    ],
+    "recovery": [
+      0.45,
+      0.45
+    ],
+    "raw_salt_passage": [
+      0.005714285714285714,
+      0.005714285714285714
+    ],
+    "sec_kwh_m3": [
+      3.5,
+      3.5
+    ],
+    "pump_efficiency": [
+      0.6,
+      0.6
+    ],
+    "remaining_power_kw": [
+      15.0,
+      15.0
+    ],
+    "relative_performance": [
+      1.0,
+      1.0
+    ],
+    "joint_salt_residual_given_water": [
+      0.0,
+      0.0
+    ],
+    "sec_ratio": [
+      1.0,
+      1.0
+    ],
+    "exact_outer_intervals": {
+      "ndp": [
+        "20",
+        "20"
+      ],
+      "dp": [
+        "2",
+        "2"
+      ],
+      "water_residual": [
+        "0",
+        "0"
+      ],
+      "salt_residual": [
+        "0",
+        "0"
+      ],
+      "recovery": [
+        "9/20",
+        "9/20"
+      ],
+      "raw_salt_passage": [
+        "1/175",
+        "1/175"
+      ],
+      "sec_kwh_m3": [
+        "7/2",
+        "7/2"
+      ],
+      "pump_efficiency": [
+        "3/5",
+        "3/5"
+      ],
+      "remaining_power_kw": [
+        "15",
+        "15"
+      ],
+      "relative_performance": [
+        "1",
+        "1"
+      ],
+      "joint_salt_residual_given_water": [
+        "0",
+        "0"
+      ],
+      "sec_ratio": [
+        "1",
+        "1"
+      ]
+    }
+  },
+  "revision_mismatch": {
+    "status": "NOT_COMPARABLE",
+    "reason": "declared configuration, boundary, coefficient basis or steady condition mismatch"
+  },
+  "quality_exceeds": {
+    "status": "SCREENED",
+    "performance_flag": "NOT_BELOW_SCREEN",
+    "quality_flag": "ABOVE_DECLARED_LIMIT",
+    "balance_scope": "NECESSARY_ONLY",
+    "joint_balance_scope": "EXACT_FOR_DECLARED_BOX_BALANCES_ONLY",
+    "evidence_scope": "DECLARED_INPUTS_NOT_AUTHENTICATED",
+    "model_scope": "steady_volume_balance_lumped_proxy_outer_box",
+    "ndp": [
+      20.0,
+      20.0
+    ],
+    "dp": [
+      2.0,
+      2.0
+    ],
+    "water_residual": [
+      0.0,
+      0.0
+    ],
+    "salt_residual": [
+      0.0,
+      0.0
+    ],
+    "recovery": [
+      0.45,
+      0.45
+    ],
+    "raw_salt_passage": [
+      0.011428571428571429,
+      0.011428571428571429
+    ],
+    "sec_kwh_m3": [
+      3.5,
+      3.5
+    ],
+    "relative_performance": [
+      1.0,
+      1.0
+    ],
+    "joint_salt_residual_given_water": [
+      0.0,
+      0.0
+    ],
+    "sec_ratio": [
+      1.0,
+      1.0
+    ],
+    "exact_outer_intervals": {
+      "ndp": [
+        "20",
+        "20"
+      ],
+      "dp": [
+        "2",
+        "2"
+      ],
+      "water_residual": [
+        "0",
+        "0"
+      ],
+      "salt_residual": [
+        "0",
+        "0"
+      ],
+      "recovery": [
+        "9/20",
+        "9/20"
+      ],
+      "raw_salt_passage": [
+        "2/175",
+        "2/175"
+      ],
+      "sec_kwh_m3": [
+        "7/2",
+        "7/2"
+      ],
+      "relative_performance": [
+        "1",
+        "1"
+      ],
+      "joint_salt_residual_given_water": [
+        "0",
+        "0"
+      ],
+      "sec_ratio": [
+        "1",
+        "1"
+      ]
+    }
+  },
+  "quality_uncertain": {
+    "status": "SCREENED",
+    "performance_flag": "NOT_BELOW_SCREEN",
+    "quality_flag": "UNRESOLVED",
+    "balance_scope": "NECESSARY_ONLY",
+    "joint_balance_scope": "EXACT_FOR_DECLARED_BOX_BALANCES_ONLY",
+    "evidence_scope": "DECLARED_INPUTS_NOT_AUTHENTICATED",
+    "model_scope": "steady_volume_balance_lumped_proxy_outer_box",
+    "ndp": [
+      20.0,
+      20.0
+    ],
+    "dp": [
+      2.0,
+      2.0
+    ],
+    "water_residual": [
+      0.0,
+      0.0
+    ],
+    "salt_residual": [
+      -16500.0,
+      14500.0
+    ],
+    "recovery": [
+      0.45,
+      0.45
+    ],
+    "raw_salt_passage": [
+      0.007142857142857143,
+      0.01
+    ],
+    "sec_kwh_m3": [
+      3.5,
+      3.5
+    ],
+    "relative_performance": [
+      1.0,
+      1.0
+    ],
+    "joint_salt_residual_given_water": [
+      -16500.0,
+      14500.0
+    ],
+    "sec_ratio": [
+      1.0,
+      1.0
+    ],
+    "exact_outer_intervals": {
+      "ndp": [
+        "20",
+        "20"
+      ],
+      "dp": [
+        "2",
+        "2"
+      ],
+      "water_residual": [
+        "0",
+        "0"
+      ],
+      "salt_residual": [
+        "-16500",
+        "14500"
+      ],
+      "recovery": [
+        "9/20",
+        "9/20"
+      ],
+      "raw_salt_passage": [
+        "1/140",
+        "1/100"
+      ],
+      "sec_kwh_m3": [
+        "7/2",
+        "7/2"
+      ],
+      "relative_performance": [
+        "1",
+        "1"
+      ],
+      "joint_salt_residual_given_water": [
+        "-16500",
+        "14500"
+      ],
+      "sec_ratio": [
+        "1",
+        "1"
+      ]
+    }
+  },
+  "panel": {
+    "status": "CONDITIONAL_OPTIMUM",
+    "cost": 5.0,
+    "exact_cost": "5",
+    "optimal_panels": [
+      {
+        "panel": [
+          "flow",
+          "coupon"
+        ],
+        "cost": 5.0,
+        "exact_cost": "5",
+        "sufficient": true,
+        "cells": [
+          {
+            "outcome": [
+              "low",
+              "normal"
+            ],
+            "worlds": [
+              "M"
+            ],
+            "common_actions": [
+              "meter_review"
+            ]
+          },
+          {
+            "outcome": [
+              "normal",
+              "low"
+            ],
+            "worlds": [
+              "R"
+            ],
+            "common_actions": [
+              "lab_review"
+            ]
+          },
+          {
+            "outcome": [
+              "normal",
+              "normal"
+            ],
+            "worlds": [
+              "D"
+            ],
+            "common_actions": [
+              "integrity_review"
+            ]
+          }
+        ]
+      }
+    ],
+    "evaluated": [
+      {
+        "panel": [],
+        "cost": 0.0,
+        "exact_cost": "0",
+        "sufficient": false,
+        "cells": [
+          {
+            "outcome": [],
+            "worlds": [
+              "M",
+              "R",
+              "D"
+            ],
+            "common_actions": []
+          }
+        ]
+      },
+      {
+        "panel": [
+          "flow"
+        ],
+        "cost": 2.0,
+        "exact_cost": "2",
+        "sufficient": false,
+        "cells": [
+          {
+            "outcome": [
+              "low"
+            ],
+            "worlds": [
+              "M"
+            ],
+            "common_actions": [
+              "meter_review"
+            ]
+          },
+          {
+            "outcome": [
+              "normal"
+            ],
+            "worlds": [
+              "R",
+              "D"
+            ],
+            "common_actions": []
+          }
+        ]
+      },
+      {
+        "panel": [
+          "coupon"
+        ],
+        "cost": 3.0,
+        "exact_cost": "3",
+        "sufficient": false,
+        "cells": [
+          {
+            "outcome": [
+              "normal"
+            ],
+            "worlds": [
+              "M",
+              "D"
+            ],
+            "common_actions": []
+          },
+          {
+            "outcome": [
+              "low"
+            ],
+            "worlds": [
+              "R"
+            ],
+            "common_actions": [
+              "lab_review"
+            ]
+          }
+        ]
+      },
+      {
+        "panel": [
+          "flow",
+          "coupon"
+        ],
+        "cost": 5.0,
+        "exact_cost": "5",
+        "sufficient": true,
+        "cells": [
+          {
+            "outcome": [
+              "low",
+              "normal"
+            ],
+            "worlds": [
+              "M"
+            ],
+            "common_actions": [
+              "meter_review"
+            ]
+          },
+          {
+            "outcome": [
+              "normal",
+              "low"
+            ],
+            "worlds": [
+              "R"
+            ],
+            "common_actions": [
+              "lab_review"
+            ]
+          },
+          {
+            "outcome": [
+              "normal",
+              "normal"
+            ],
+            "worlds": [
+              "D"
+            ],
+            "common_actions": [
+              "integrity_review"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "panel_bundle": {
+    "status": "CONDITIONAL_OPTIMUM",
+    "cost": 4.0,
+    "exact_cost": "4",
+    "optimal_panels": [
+      {
+        "panel": [
+          "combined_review"
+        ],
+        "cost": 4.0,
+        "exact_cost": "4",
+        "sufficient": true,
+        "cells": [
+          {
+            "outcome": [
+              "M"
+            ],
+            "worlds": [
+              "M"
+            ],
+            "common_actions": [
+              "meter_review"
+            ]
+          },
+          {
+            "outcome": [
+              "R"
+            ],
+            "worlds": [
+              "R"
+            ],
+            "common_actions": [
+              "lab_review"
+            ]
+          },
+          {
+            "outcome": [
+              "D"
+            ],
+            "worlds": [
+              "D"
+            ],
+            "common_actions": [
+              "integrity_review"
+            ]
+          }
+        ]
+      }
+    ],
+    "evaluated": [
+      {
+        "panel": [],
+        "cost": 0.0,
+        "exact_cost": "0",
+        "sufficient": false,
+        "cells": [
+          {
+            "outcome": [],
+            "worlds": [
+              "M",
+              "R",
+              "D"
+            ],
+            "common_actions": []
+          }
+        ]
+      },
+      {
+        "panel": [
+          "flow"
+        ],
+        "cost": 2.0,
+        "exact_cost": "2",
+        "sufficient": false,
+        "cells": [
+          {
+            "outcome": [
+              "low"
+            ],
+            "worlds": [
+              "M"
+            ],
+            "common_actions": [
+              "meter_review"
+            ]
+          },
+          {
+            "outcome": [
+              "normal"
+            ],
+            "worlds": [
+              "R",
+              "D"
+            ],
+            "common_actions": []
+          }
+        ]
+      },
+      {
+        "panel": [
+          "coupon"
+        ],
+        "cost": 3.0,
+        "exact_cost": "3",
+        "sufficient": false,
+        "cells": [
+          {
+            "outcome": [
+              "normal"
+            ],
+            "worlds": [
+              "M",
+              "D"
+            ],
+            "common_actions": []
+          },
+          {
+            "outcome": [
+              "low"
+            ],
+            "worlds": [
+              "R"
+            ],
+            "common_actions": [
+              "lab_review"
+            ]
+          }
+        ]
+      },
+      {
+        "panel": [
+          "flow",
+          "coupon"
+        ],
+        "cost": 5.0,
+        "exact_cost": "5",
+        "sufficient": true,
+        "cells": [
+          {
+            "outcome": [
+              "low",
+              "normal"
+            ],
+            "worlds": [
+              "M"
+            ],
+            "common_actions": [
+              "meter_review"
+            ]
+          },
+          {
+            "outcome": [
+              "normal",
+              "low"
+            ],
+            "worlds": [
+              "R"
+            ],
+            "common_actions": [
+              "lab_review"
+            ]
+          },
+          {
+            "outcome": [
+              "normal",
+              "normal"
+            ],
+            "worlds": [
+              "D"
+            ],
+            "common_actions": [
+              "integrity_review"
+            ]
+          }
+        ]
+      },
+      {
+        "panel": [
+          "combined_review"
+        ],
+        "cost": 4.0,
+        "exact_cost": "4",
+        "sufficient": true,
+        "cells": [
+          {
+            "outcome": [
+              "M"
+            ],
+            "worlds": [
+              "M"
+            ],
+            "common_actions": [
+              "meter_review"
+            ]
+          },
+          {
+            "outcome": [
+              "R"
+            ],
+            "worlds": [
+              "R"
+            ],
+            "common_actions": [
+              "lab_review"
+            ]
+          },
+          {
+            "outcome": [
+              "D"
+            ],
+            "worlds": [
+              "D"
+            ],
+            "common_actions": [
+              "integrity_review"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

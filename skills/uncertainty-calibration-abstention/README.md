@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Forecasting & Coherent Scenarios](https://github.com/Rave28/FSDP-Skills/blob/main/skills/forecasting-and-coherent-scenarios/README.md)
 - [Human & Social Measurement](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-and-social-measurement/README.md)
-- [Scientific Evidence Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scientific-evidence-synthesis/README.md)
+- [Bayesian Model Construction & Criticism](https://github.com/Rave28/FSDP-Skills/blob/main/skills/bayesian-model-construction-and-criticism/README.md)
 <!-- END GENERATED SKILL GUIDE -->

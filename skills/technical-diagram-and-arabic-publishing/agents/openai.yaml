@@ -1,0 +1,12 @@
+interface:
+  display_name: الرسم التقني والإخراج العربي الاحترافي
+  short_description: رسومات تقنية دقيقة، تشكيل عربي سليم، وإخراج طباعي متحقق منه
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
