@@ -25,7 +25,13 @@ jobs:
           "$RUNNER_TEMP/fsdp-catalog/bin/python" -m pip install -r tools/requirements.txt
       - name: Repository tool regression tests
         run: python3 -B -m unittest discover -s tests -v
-      - name: Validate selected library structure
+      - name: Previously uncovered Skill contract regressions
+        run: |
+          python3 -B -m unittest discover -s skills/bayesian-model-construction-and-criticism/tests -v
+          python3 -B -m unittest discover -s skills/adaptive-interaction-design/scripts -p 'test_*.py' -v
+          python3 -B -m unittest discover -s skills/ci-cd-and-automation/scripts -p 'test_*.py' -v
+          python3 -B -m unittest discover -s skills/representation-escape/scripts -p 'test_*.py' -v
+    - name: Validate selected library structure
         run: python3 -B tools/library.py check
       - name: Validate generated catalog and relative documentation links
         run: |
