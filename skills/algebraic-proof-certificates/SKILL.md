@@ -20,3 +20,7 @@ Return the strongest proved scoped bound/identity, explicit certificate or count
 ## Bounded interval polynomial certificate construction
 
 For a univariate rational polynomial p and target p>=L on [a,b], convert p-L restricted to each leaf interval into Bernstein basis. Nonnegative Bernstein coefficients certify the bound throughout that interval since the basis is nonnegative and sums to one. Construct a complete subdivision, or produce an exact negative point witness; a finite depth limit may leave a genuinely nonnegative polynomial unresolved, especially at a zero not aligned with the subdivision. Never treat a negative coefficient as a counterexample. Verify a proposed leaf certificate by recomputing exact coefficients and checking every adjacent boundary, no gaps/overlaps and complete coverage. Run `python -B scripts/bernstein_interval.py examples/bernstein-square.json` or the negative/unresolved examples. Read [interval certificate contract](references/bernstein-contract.md). This adds a direct polynomial positivity construction, not a general proof-assistant integration. Keep exact declared polynomial and domain binding; use actual external proof tools only if available and authorized.
+
+## Composes with
+
+Verify the certificate by an independent route (expansion, enumeration, or vertex check) before reporting; compose with `optimization-duality-certificates` when the bound is an allocation optimum.

@@ -104,3 +104,7 @@ If an otherwise eligible passive reading can visibly fail to return any value, a
 ## Optional finite precision frontier for complementary knowledge
 
 When a scalar target need not be recovered exactly, and a complete finite list of compatible worlds and deterministic jointly eligible passive measurements is admitted, compute the best guaranteed residual target width at every fixed panel size. For each world pair retain its target gap and the mask of readings that distinguish it; the maximum gap over pairs not split by a selected panel is the exact worst width. Use an all-subset maximum transform and retain an attaining pair. See [finite precision frontier](references/target-design-contract.md#finite-precision-frontier) and `python -B scripts/finite_precision_frontier.py --input input.json`. The optional integer width tolerance can certify a useful partial result even when every offered reading together leaves ambiguity; report the irreducible width and a witness. A plateau at one reading does not rule out a complementary panel. Keep direct target readings eligible and distinguish width from absolute-error radius. No adaptive, stochastic, jointly incompatible or physically unrealized design guarantee; use the matching existing solver if the target or observation law differs.
+
+## Composes with
+
+Consume the ambiguity and witnesses from `target-first-inference`; hand the chosen discriminating measurement to `scientific-experiment-architect` for the complete protocol, or to `robust-intervention-designer` when single-failure behavior matters.

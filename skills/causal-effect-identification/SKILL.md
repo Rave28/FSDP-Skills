@@ -41,3 +41,7 @@ Lead with the target result and the evidence/assumptions that warrant it; includ
 ## Optional finite binary logical support
 
 For fixed finite units with correct available binary factual outcomes (including null missing outcomes), derive the exact logical support of stratum effect totals under consistency/no interference. Read [finite binary support](references/finite-binary-support.md) and optionally run `python -B scripts/finite_binary.py references/examples/finite_binary.json`. Preserve the denominator, all integer values and endpoint schedules; do not call this a confidence set. Under an admitted assignment law, Statistical Design and Randomization owns finite-design confidence inference. Do not infer a direct edge from an effect.
+
+## Composes with
+
+Consume claim verdicts from `evidence-claim-lineage`; hand unresolved effects to `statistical-design-and-randomization` (definitive study) and enrollment/resource numbers to `forecasting-and-coherent-scenarios` for coherence.

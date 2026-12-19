@@ -40,3 +40,7 @@ Provide the forecast law or scenarios, coherence and data-availability scope, ta
 ## Ownership
 
 This Skill owns the combined forecast construction, temporal evaluation, coherent predictive-law relation and target-relevant scenario ambiguity. As-of Evidence Eligibility owns historical source admission; Uncertainty Calibration & Abstention owns coverage/risk guarantees; Target-First Inference owns general compatible-world inference; Scientific Dataset Engineering owns generation/ground truth; Benchmark Integrity Diagnosis owns auditing a contested comparison; Causal Effect Identification owns intervention effects; REFLEX's dedicated skills own its specific rules. Use only a distinct unresolved companion task. No requirement to stack skills, and no claimed improvement in GPT behavior from local helper tests.
+
+## Composes with
+
+Consume study/resource requirements from `statistical-design-and-randomization` or domain owners; return reconciled component/aggregate forecasts, flagging incoherence rather than averaging it away.

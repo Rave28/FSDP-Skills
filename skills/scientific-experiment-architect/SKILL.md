@@ -60,3 +60,7 @@ Return a concrete experimental construction, rival predictions and discriminatin
 ## Optional fixed-probe discrimination under shared failure domains
 
 Use when repetitions may share one calibration, instrument or acquisition failure rather than fail independently. Declare complete rival worlds, the target label (not necessarily world identity), jointly feasible fixed probes, positive acquisition effort, the domain of each probe and at most e arbitrarily corrupted domains per experiment. Include persistent nuisance variation as distinct compatible worlds. For a selected probe set S, require every cross-target pair to differ in at least 2e+1 distinct selected domains. Minimize the declared effort within the menu and budget; if no design exists, exhibit a common corrupted transcript or a bounded exhaustive menu obstruction. Do not infer independence from repeated readings or treat the mathematical guarantee as physical fault tolerance. Use [failure-domain discrimination](references/fault-domain-discrimination.md) and `python -B scripts/fault_domain_design.py examples/fault-domains.json` for the bounded exact finite operation. Prefer the original state-changing or stochastic planner when the model requires those semantics.
+
+## Composes with
+
+Consume the discriminating measurement from `fsdp-observability-design` and causal targets from `causal-effect-identification`; return a feasible protocol with pre-registered decision rules.

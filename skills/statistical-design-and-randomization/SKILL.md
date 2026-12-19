@@ -26,3 +26,7 @@ Use Scientific Experiment Architect for constructing experiments, Causal Effect 
 ## Optional heterogeneous binary finite-design confidence region
 
 For a fixed small finite population with binary potential outcomes, an independently justified explicit weighted assignment law, and possibly missing factual outcomes, use [binary schedule confidence](references/binary-schedule-confidence.md). Optionally run `python -B scripts/binary_schedules.py examples/binary-schedules.json`. Maximize exact sharp-schedule weighted p-values over every factual-compatible schedule; invert on the joint stratum effect-total vector, retaining discrete gaps, witnesses and the fixed denominator. No homogeneous-effect assumption or missing-at-random claim is required within this contract; no inference of the assignment law from data. Preserve actual scope, risk and design/record identity when transferring to evidence synthesis. Use the existing helper for continuous constant-additive effects.
+
+## Composes with
+
+Consume the causal target from `causal-effect-identification`; hand enrollment/resource forecasts to `forecasting-and-coherent-scenarios` for coherence checking.

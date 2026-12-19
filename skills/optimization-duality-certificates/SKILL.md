@@ -19,3 +19,7 @@ Start with the exact objective, variables, units, feasible set, integrality, con
 Read [primal-dual certificate contract](references/certificate-contract.md). Run `python -B scripts/exact_lp.py examples/allocation.json` (SymPy). It enumerates vertices of a small bounded rational continuous polyhedron and produces a matching exact dual certificate or Farkas contradiction. A separate `verify` mode checks a submitted certificate directly without repeating optimization. Supports 1..4 variables and explicit finite box bounds, at most 24 inequalities and bounded enumeration. Does not solve general large LPs, unbounded programs, integer or nonlinear programs. Do not silently add artificial bounds to an unbounded problem and certify the original. The helper rejects unsupported top-level model fields (including integrality and extra constraints) in solve and verify modes instead of silently solving a different model.
 
 Return actual feasible witnesses, certificate with exact sign/orientation, objective/bound/gap, and limitations. Use Collective Constraint Feasibility for domain-specific assignment and shared-resource obstruction, Constraint-Guided Constructive Synthesis for grammar-based construction, Computational Numerical Discovery for rigorous nonlinear enclosures, and Multi-Objective Decision Lens for genuinely noncommensurable alternatives when needed.
+
+## Composes with
+
+Verify primal/dual equality independently before reporting; compose with `algebraic-proof-certificates` when the certificate is polynomial rather than linear.

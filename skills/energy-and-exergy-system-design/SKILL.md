@@ -14,3 +14,7 @@ Bind system boundary, time basis (energy or power), absolute temperatures, heat/
 - For sensible heat streams derive temperature-interval enthalpy balances, latent duties and pinch constraints; for heat pumps, electric/thermal storage and coupled generation use a joint physical model. Do not reuse the isothermal helper for general multicomponent process design or arbitrary heat exchange networks. Design against required useful output rather than a single efficiency ratio.
 
 Read [energy contract](references/contract.md). Run `python -B scripts/energy.py examples/recovery.json`, `examples/reversible.json`, or `examples/cycle.json`. Exact rational isothermal helper, 1..32 reservoirs per list. Return a heat/work ledger, temperature and work limits, cut or attaining ideal construction, losses and realization gaps. Model Composition & Co-Simulation owns coupled dynamics; Stochastic Thermodynamic Reasoning owns path/flux entropy; Optimal Transport & Matching can refine allowed-pair allocation; this Skill owns macroscopic energy/exergy conversion and heat recovery.
+
+## Composes with
+
+Hand sizing under uncertainty to `robust-intervention-designer` for worst-case guarantees and degraded-mode decisions, then validate by measurement before claiming the guarantee.
