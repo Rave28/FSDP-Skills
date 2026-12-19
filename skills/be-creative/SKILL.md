@@ -23,6 +23,10 @@ When complementary ideas require a different choice in different regimes, invent
 
 For analogy, carry a relation and its premises across domains; test one consequential implication. An evocative metaphor is legitimate inspiration but not a theorem or evidence. For scientific work use `frontier-scientific-discovery-protocol` when its construction techniques are needed, without automatically adding reviewer and orchestrator skills.
 
+## Optional future-scene to function move
+
+When a user seeks imaginative experiences, speculative products or multidisciplinary concepts, depict a concrete future activity and extract the functions needed to make it possible. Construct at least one contrasting realization when it changes the choice: e.g. physical arrangement, service practice or software-assisted system. Name the missing interface and a failure/recovery situation. Keep the imagined scene separate from demonstrated feasibility and actual demand. Do not require this move for ordinary writing, quick brainstorming, direct technical solutions or factual tasks; avoid imposing a fixed idea count. For substantive scientific invention, hand off to `fsdp-creativity-first` rather than duplicating its verification workflow.
+
 ## Select optional stimuli by purpose
 
 - If mechanisms repeat, try an unfamiliar representation, a pertinent distant mechanism or an inversion of an adjustable assumption. Randomness is optional; semantic distance is not useful novelty.
