@@ -44,3 +44,7 @@ This skill tracks claim support; it does not approve publication, certify scient
 ## Optional: trace overlapping evidence and selective re-review
 
 When evidence arrives through several copies, mixed ancestry, shared calibration/oracle, or different claim versions, use [scope-bound dependency lineage](references/dependency-lineage.md). With an explicitly normalized target and declared source DAG, `python -B scripts/lineage.py examples/lineage-case.json` propagates original occurrences, shared assumptions and missing ancestry. Keep overlapping multi-parent lineages distinct; do not collapse them by connected component. Distinguish agreement in a declared slice from independently authenticated evidence or claim truth. Use origin/assumption consumer maps and candidate-bound digests to reassess only affected lineages when a premise or source changes, without erasing unaffected evidence. Missing dependencies remain open. Do not require the helper for ordinary citation or invent identities, completeness, or applicability to make it pass.
+
+## Composes with
+
+Hand supported/unsupported claim verdicts to `causal-effect-identification` for causal status, then `statistical-design-and-randomization` for a definitive study and `forecasting-and-coherent-scenarios` for coherent resource forecasts.

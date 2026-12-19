@@ -103,3 +103,7 @@ The shared module `scripts/pkca.py` is an optional deterministic checker, not a 
 ## PKCA-004 effect reconciliation
 
 When consuming a PKCA workfront with EDAR effect records, use the repaired shared helper: explicit unknown or unrecognized effects and task/effect conflicts cannot authorize replay or release dependent tasks. See [PKCA contract](references/pkca-contract.md). Keep legacy records and actual authority separate.
+
+## Composes with
+
+Consume stage outputs from specialist skills (e.g. `debugging-and-error-recovery`, `deprecation-and-migration`, `ci-cd-and-automation`); checkpoint verified state so work survives context loss without replay.

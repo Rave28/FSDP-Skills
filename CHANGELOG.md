@@ -1,3 +1,10 @@
+## Unreleased — integration improvements
+
+- Add `tests/__init__.py` to 130 Skill test directories so standard `unittest discover` finds the suites (previously it silently found zero tests); verified discovery now runs e.g. target-first-inference's 57 tests.
+- Add the first test suite for `bayesian-model-construction-and-criticism` (10 tests: exact fiber envelope, bridge, contrast, and negative cases for zero evidence, prior mass, floats, nonpositive tau/variance).
+- Add explicit "Composes with" handoff sections to 14 flagship Skills (inference-to-design, claim-audit, certificate-verification, software-change, and engineering-sizing chains), reducing dependence on router search alone. Composition-graph evidence: 277 explicit references across 201 Skills, 93 isolated by name reference.
+- Evidence: 313/313 flagship tests passed on actual execution; composition benchmark v3 tied 24/24 direct vs skill-routed with the skill arm shorter; no outcome-uplift claim. Rollback: revert this PR.
+
 # Changelog
 
 ## Unreleased — routing description enhancements

@@ -42,3 +42,7 @@ Deliver the constructed policy and decision rule, its admissibility, supported o
 ## Boundaries
 
 Target-First Inference identifies a target under existing information; Observability Design constructs discriminating measurements; Collective Constraint Feasibility resolves a joint assignment; Multi-Objective Decision Lens compares alternatives. This Skill synthesizes actions or policies. Use these neighboring operations only when they contribute a needed result; do not require them as prerequisites. Do not bypass actual domain constraints, authorization or safety requirements. No mandatory experimental comparison, source ledger or separate review for ordinary mathematical construction.
+
+## Composes with
+
+Consume bounds/witnesses from `target-first-inference` and sizing from domain design skills; return the worst-case guarantee, degraded-mode decision, and validation measurement.
