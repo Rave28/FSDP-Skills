@@ -26,6 +26,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Semantic Transformation Integrity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/semantic-transformation-integrity/README.md)
+- [Long-Horizon Executor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/long-horizon-executor/README.md)
 - [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
-- [skill optimizer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/skill-optimizer/README.md)
 <!-- END GENERATED SKILL GUIDE -->

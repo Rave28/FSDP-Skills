@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Cross-Account Evidence Transfer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-account-evidence-transfer/README.md)
 - [Authorization Scope Ledger](https://github.com/Rave28/FSDP-Skills/blob/main/skills/authorization-scope-ledger/README.md)
+- [Cross-Account Evidence Transfer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-account-evidence-transfer/README.md)
 - [Temporal Attribution Auditor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/temporal-attribution-auditor/README.md)
 <!-- END GENERATED SKILL GUIDE -->

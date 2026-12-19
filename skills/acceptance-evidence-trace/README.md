@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Cross-Artifact Consistency Auditor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-artifact-consistency-auditor/README.md)
+- [Long-Horizon Executor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/long-horizon-executor/README.md)
 - [Operational State Reconciler](https://github.com/Rave28/FSDP-Skills/blob/main/skills/operational-state-reconciler/README.md)
-- [Goal Continuation Sentinel](https://github.com/Rave28/FSDP-Skills/blob/main/skills/goal-continuation-sentinel/README.md)
 <!-- END GENERATED SKILL GUIDE -->

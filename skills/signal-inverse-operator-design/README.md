@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Metrology & Measurement Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/metrology-and-measurement-design/README.md)
 - [Simulation to Field Admission](https://github.com/Rave28/FSDP-Skills/blob/main/skills/simulation-to-field-admission/README.md)
-- [Reaction Network Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/reaction-network-reasoning/README.md)
+- [Astronomical Observation Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/astronomical-observation-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->
