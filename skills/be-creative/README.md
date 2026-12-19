@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Plain language: brainstorm creative ideas, scientific hypotheses, technical mechanisms, writing concepts or unconventional alternatives, or improve an existing idea. Generate and develop creative concepts, scientific hypotheses, technical mechanisms, writing ideas and useful alternatives. Use for BeCreative, brainstorming, unconventional approaches, cross-domain inspiration or improving an existing idea. Support a single strong result or meaningful alternatives as requested; do not substitute brainstorming for a factual lookup or completed implementation. Ownership: lightweight everyday creative help; use fsdp_creativity_first for substantive scientific invention.
+Plain language: brainstorm creative ideas, scientific hypotheses, technical mechanisms, writing concepts or unconventional alternatives, or improve an existing idea. Generate and develop creative concepts, scientific hypotheses, technical mechanisms, writing ideas and useful alternatives. Use for BeCreative, brainstorming, unconventional approaches, cross-domain inspiration or improving an existing idea. Support a single strong result or meaningful alternatives as requested; do not substitute brainstorming for a factual lookup or completed implementation. Ownership: lightweight everyday creative help; use fsdp-creativity-first for substantive scientific invention.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

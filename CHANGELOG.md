@@ -1,3 +1,12 @@
+## Unreleased — CI test coverage and restored routing boundaries
+
+- CI now runs the four Skill suites that shipped tests but were never exercised by `validate.yml`: `bayesian-model-construction-and-criticism` (10 tests), `adaptive-interaction-design` (236), `ci-cd-and-automation` (12) and `representation-escape` (6). `analyse-veille-strategique` was already covered by the imported-contracts job; `scientific-reference-guard` remains intentionally unrun under RM1 owner scope (AGENTS.md).
+- Restore negative boundaries lost when descriptions were trimmed to the 1024-character limit in the routing-description PR: `long-horizon-executor` again says to skip simple requests and ordinary one-off answers, `conversation-context-recovery` again warns not to assume a complete native chat tree, and `technical-diagram-and-arabic-publishing` again forbids inferring topology from an illustration, fabricating measurements, certifying industrial safety or replacing curriculum authority. Orphan sentence fragments left by trimming were removed.
+- Resolve the ownership collision between `context-engineering` (structuring what context an agent receives) and `context-continuity` (recovering prior decisions, results and files across conversations/projects), which previously claimed the same function.
+- Skill references inside descriptions now use real hyphenated names everywhere (18 underscore forms fixed), so literal name search matches them.
+- New static contract tests (`tests/test_routing_contracts.py`): description length limit, hyphenated references, Composes-with references exist, and every Skill shipping tests is exercised by CI (owner-scope exclusion documented in the test).
+- Evidence: the four newly covered suites pass locally (264 tests), library and catalog checks pass, root suite passes. Static/CI evidence only; no routing-behaviour or outcome-uplift claim. Note: two description lines also change in the lived-need PR (#183); whichever merges second may need a trivial rebase on those lines. Rollback: revert this PR.
+
 ## Unreleased — integration improvements
 
 - Add `tests/__init__.py` to 130 Skill test directories so standard `unittest discover` finds the suites (previously it silently found zero tests); verified discovery now runs e.g. target-first-inference's 57 tests.

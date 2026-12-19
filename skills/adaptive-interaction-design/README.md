@@ -26,6 +26,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Multilingual Localization & Terminology](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multilingual-localization-terminology/README.md)
+- [Long-Horizon Executor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/long-horizon-executor/README.md)
 - [Human Writing Craft](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-writing-craft/README.md)
-- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
 <!-- END GENERATED SKILL GUIDE -->

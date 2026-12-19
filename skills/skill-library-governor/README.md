@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Plain language: organize my whole skill library, decide which skill owns what, and merge or retire overlapping duplicate skills. Govern a multi-Skill library only when the user asks to balance and modernize a portfolio, reconcile overlapping capabilities, choose canonical owners, coordinate versions across projects, merge or retire duplicates, or adapt the library after evidence of repeated routing failures. Produce an ownership and change-impact map. Do not trigger for creating/editing one identified Skill, routine use of a specialist, one Skill quality audit, or an ordinary direct answer. Ownership: portfolio ownership, merge and retire decisions; use skill_optimizer for diagnostic evidence first.
+Plain language: organize my whole skill library, decide which skill owns what, and merge or retire overlapping duplicate skills. Govern a multi-Skill library only when the user asks to balance and modernize a portfolio, reconcile overlapping capabilities, choose canonical owners, coordinate versions across projects, merge or retire duplicates, or adapt the library after evidence of repeated routing failures. Produce an ownership and change-impact map. Do not trigger for creating/editing one identified Skill, routine use of a specialist, one Skill quality audit, or an ordinary direct answer. Ownership: portfolio ownership, merge and retire decisions; use skill-optimizer for diagnostic evidence first.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

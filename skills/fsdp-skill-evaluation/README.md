@@ -27,5 +27,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Experiment Comparison Contract](https://github.com/Rave28/FSDP-Skills/blob/main/skills/experiment-comparison-contract/README.md)
 - [Independent Scientific Advisor & Reviewer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/independent-scientific-advisor-reviewer/README.md)
-- [FSDP Creativity First](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-creativity-first/README.md)
+- [Benchmark Integrity Diagnosis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/benchmark-integrity-diagnosis/README.md)
 <!-- END GENERATED SKILL GUIDE -->

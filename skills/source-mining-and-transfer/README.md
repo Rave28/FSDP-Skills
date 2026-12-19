@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Source Coverage Cartographer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-coverage-cartographer/README.md)
-- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
 - [Context Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-engineering/README.md)
+- [Environment Capability Engineer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/environment-capability-engineer/README.md)
 <!-- END GENERATED SKILL GUIDE -->
