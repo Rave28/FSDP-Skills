@@ -1,3 +1,10 @@
+## Unreleased — lived-need and speculative-system construction (five owners)
+
+- Add optional lived-need / speculative future-scene construction to `fsdp-creativity-first` (v3.8: situated activity, scene-to-functions translation, joint-instance check, simulation chosen by disputed claim, simple/non-AI alternative, burden shifting), reconciled into `be-creative` (BC-5.4, future-scene move), `entrepreneurial-product-discovery` (v1.3, lived-need and quality-of-life discovery before offer testing), `gap-to-innovation` (v3.7, multidisciplinary interface ledger and shared-instance stress case) and `source-mining-and-transfer` (v3.19, receiver-need and incumbent naming). Each section is optional with explicit nontriggers; a fictional scene is a design stimulus, never demand or feasibility evidence.
+- Descriptions of all five owners now carry the new trigger vocabulary within the 1024-character limit, and named handoffs point to `human-centered-service-architecture` (lived-journey evidence), `collective-constraint-feasibility` (quantified joint feasibility) and `entrepreneurial-product-discovery` (demand/payment tests) instead of duplicating their contracts.
+- `tools/library.py reindex` accepts several owners and reindexes them atomically; previously a multi-owner change could not be indexed because each single-owner reindex failed the closing check on the remaining owners and rolled back.
+- Evidence: static routing-probe contract in `tests/test_lived_need_routing_probes.py` (5 positive plain-language probes against description vocabulary, 5 negative probes against explicit nontriggers, handoff presence) and a batch-reindex regression test; library and catalog checks pass. Static checks only: no routing-behaviour, novelty, demand or outcome-uplift claim, and no frozen evaluation changed. Rollback: revert this PR.
+
 ## Unreleased — integration improvements
 
 - Add `tests/__init__.py` to 130 Skill test directories so standard `unittest discover` finds the suites (previously it silently found zero tests); verified discovery now runs e.g. target-first-inference's 57 tests.

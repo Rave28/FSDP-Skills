@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Deprecation And Migration](https://github.com/Rave28/FSDP-Skills/blob/main/skills/deprecation-and-migration/README.md)
-- [Security And Hardening](https://github.com/Rave28/FSDP-Skills/blob/main/skills/security-and-hardening/README.md)
 - [Observability And Instrumentation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/observability-and-instrumentation/README.md)
+- [Security And Hardening](https://github.com/Rave28/FSDP-Skills/blob/main/skills/security-and-hardening/README.md)
 <!-- END GENERATED SKILL GUIDE -->

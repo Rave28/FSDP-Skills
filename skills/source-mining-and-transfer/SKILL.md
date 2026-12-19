@@ -1,9 +1,9 @@
 ---
 name: source-mining-and-transfer
-description: 'Plain language: mine papers, patents, repositories, and prior work for reusable methods and ideas I can transfer to my problem. Use for source mining, what can we learn or build from these materials, literature-based discovery, complementary-source synthesis, or missing-function retrieval. Extract evidence-generating units and compose relations with their applicability conditions; discover latent consumers of intermediate results and obstructions. Extract reusable structural modules when selected fragments need intermediate dependencies. Use also for source investigations and lawful alternative acquisition of missing evidence. Not routine summaries, fact lookup, coverage or claim audits alone, open brainstorming without a source-mining objective, proof of an already specified bridge alone, or automatic import or execution.'
+description: 'Plain language: mine papers, patents, repositories, and prior work for reusable methods and ideas I can transfer to my problem. Use for source mining, what can we learn or build from these materials, literature-based discovery, complementary-source synthesis, missing-function retrieval, or two-way function-and-need search across domains. Extract evidence-generating units and compose relations with their applicability conditions; discover latent consumers of intermediate results and obstructions. Extract reusable structural modules when selected fragments need intermediate dependencies. Use also for source investigations and lawful alternative acquisition of missing evidence. Not routine summaries, fact lookup, coverage or claim audits alone, open brainstorming without a source-mining objective, proof of an already specified bridge alone, or automatic import or execution.'
 ---
 
-# Source Mining and Transfer — v3.18-local coalition-emergent functional dependencies (preserves v3.17)
+# Source Mining and Transfer — v3.19-local two-way function-and-need search (preserves v3.18)
 
 Turn sources into usable knowledge: a new question, derivation, method, design, constraint or opportunity. Start with the user's objective and actual access. If no target is named, extract portable consequences and plausible destinations without inventing a mandate. A direct extraction may suffice. Use the following operations selectively; no required search ritual, graph, worksheet, specialist panel or number of sources.
 
@@ -15,7 +15,7 @@ Turn sources into usable knowledge: a new question, derivation, method, design, 
 
 ## Optional two-way function and need search
 
-When seeking opportunities across domains, search in both directions: from a documented unmet function to mechanisms in distant fields, and from a source mechanism or invariant to a new task it could enable. Translate source terminology into roles, inputs, outputs, conservation laws, interfaces and failure conditions before searching. Identify a candidate receiver need and its strongest incumbent; do not infer local market demand from an elegant transfer. For a multi-source composite, specify the missing bridge and test common operating conditions, timing and shared resources; pairwise fit does not prove whole-system feasibility. Preserve original source provenance, novelty limits and a decisive rival or prior-art lead. Skip this extension for a routine citation lookup or sufficient direct extraction.
+Name the candidate receiver need and its strongest incumbent before transferring a mechanism to a new task, and do not infer local market demand from an elegant transfer; demand evidence belongs to `entrepreneurial-product-discovery`. Skip this extension for a routine citation lookup or sufficient direct extraction.
 
 ## Optional investigation and alternative evidence acquisition
 

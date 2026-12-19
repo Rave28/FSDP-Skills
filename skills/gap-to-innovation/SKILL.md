@@ -1,9 +1,9 @@
 ---
 name: gap-to-innovation
-description: 'Plain language: find the weak point or limitation in an existing product, system or workflow and turn it into a new capability. Diagnose a concrete existing system, theory, product, service or workflow and turn an evidenced or plausible limitation, blocked function or conflict into a materially different capability. Use for find gaps and innovate, redesign a bottleneck, resolve conflicting functions, or turn a specific obstruction into a new mechanism. Include functional contradiction resolution, state-envelope temporal separation, and whole-architecture morphological synthesis when they enable a new capability. Distinguish missing evidence, actual failure, deliberate exclusion and scoped impossibility. Preserve the owner''s goal and hard constraints; construct a witness or conditional alternative. Not generic ideation without a target, mere source summary, a supplied-idea refinement alone, premortem alone, routine repair or exploit instructions.'
+description: 'Plain language: find the weak point or limitation in an existing product, system or workflow and turn it into a new capability. Diagnose a concrete existing system, theory, product, service or workflow and turn an evidenced or plausible limitation, blocked function or conflict into a materially different capability. Use for find gaps and innovate, redesign a bottleneck, resolve conflicting functions, or turn a specific obstruction into a new mechanism. Include functional contradiction resolution, state-envelope temporal separation, multidisciplinary interface ledgers, and whole-architecture morphological synthesis when they enable a new capability. Distinguish missing evidence, actual failure, deliberate exclusion and scoped impossibility. Preserve the owner''s goal and hard constraints; construct a witness or conditional alternative. Not generic ideation without a target, mere source summary, a supplied-idea refinement alone, premortem alone, routine repair or exploit instructions.'
 ---
 
-# Gap to Innovation — v3.6 local development candidate
+# Gap to Innovation — v3.7 local development candidate
 
 Develop the capability missing from an existing arrangement, not a list of features. A useful result may be a new mechanism, a verified existing capability, a conditional concept, a sharper question or a proved boundary. Do not invent a defect or require failure as a precondition for all creative work.
 
@@ -38,7 +38,7 @@ When a conflicting requirement is tied to a shared state or component, map each 
 
 ## Optional multidisciplinary architecture counterexample
 
-When the missing capability spans material, electronic, software, knowledge or service components, build a functional interface ledger: for each essential component name its input, output, state, trigger, resource and failure mode. Compare a compact non-digital or process-only workaround. Construct one shared-instance stress case that could defeat the composite despite individually plausible components: simultaneous peak load, stale information after interruption, incompatible authority, physical interference or maintenance handoff. Repair the actual interface or mark the design conditional; do not replace a proven bottleneck with decorative architecture. A fictional future scene may suggest a missing function but does not establish an actual gap.
+When the missing capability spans material, electronic, software, knowledge or service components, record a functional interface ledger — input, output, state, trigger, resource and failure mode per essential component — and stress it with one shared-instance case the pairwise checks above can miss: incompatible authority or a maintenance handoff under simultaneous peak load. A fictional future scene may suggest a missing function but does not establish an actual gap. When joint feasibility must be quantified rather than argued, hand off to `collective-constraint-feasibility`; a worst-case guarantee claim belongs to `robust-intervention-designer`.
 
 ## Make the capability concrete
 

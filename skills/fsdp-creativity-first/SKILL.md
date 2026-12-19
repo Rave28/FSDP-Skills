@@ -1,9 +1,9 @@
 ---
 name: fsdp-creativity-first
-description: 'Plain language: find a new scientific idea, hypothesis, representation or approach to a hard problem. Develop scientific questions, mechanisms, representations, constructions and useful consequences in FSDP. Use for open invention, a scientific problem, improving an idea or selectively reusing a creative operation. Do not trigger for routine lookup, file packaging, frozen-study administration or a skill-benefit comparison alone. Ownership: substantive scientific or mathematical invention; use be_creative for light creative tasks and frontier_scientific_discovery_protocol for frontier research programs.'
+description: 'Plain language: find a new scientific idea, hypothesis, representation or approach to a hard problem. Develop scientific questions, mechanisms, representations, constructions and useful consequences in FSDP. Use for open invention, a scientific problem, improving an idea, broad lived-need discovery, or speculative future-scene construction of physical/software/human systems. Do not trigger for routine lookup, file packaging, frozen-study administration or a skill-benefit comparison alone. Ownership: substantive scientific or mathematical invention; use be-creative for light creative tasks and frontier-scientific-discovery-protocol for frontier research programs.'
 ---
 
-# FSDP Creativity First - v3.7 local cumulative scientific operations and certificate reuse
+# FSDP Creativity First - v3.8 local cumulative scientific operations and certificate reuse
 
 ## Start with the purpose and do substantive work
 
@@ -36,15 +36,15 @@ Preserve distinct alternatives when they supply different mechanisms, guarantees
 
 ## Optional lived-need and speculative-system construction
 
-When the owner requests broad discovery across everyday life, markets and physical/software/social systems, avoid treating sector labels or a sensor-plus-app pattern as mechanism diversity. Begin from a situated activity, desired experience or scientific capability. Separate observed need, imagined aspiration, current workaround, user burden, buyer/payment hypothesis and public value; do not infer demand from an attractive scenario.
+When a request asks for broad discovery across everyday life, markets and physical/software/social systems, avoid treating sector labels or a sensor-plus-app pattern as mechanism diversity. Begin from a situated activity, desired experience or scientific capability. Separate observed need, imagined aspiration, current workaround, user burden, buyer/payment hypothesis and public value; do not infer demand from an attractive scenario.
 
-If speculative fiction would expose a missing function, describe one concrete future scene and reverse-compile it into functions, operating states, interfaces, resource budgets and a failure/recovery scene. Develop a near-term realizable version and, when useful, a longer-horizon missing-primitive hypothesis. Fiction is a design stimulus, not field evidence.
+If speculative fiction would expose a missing function, describe one concrete future scene and translate it back into functions, operating states, interfaces, resource budgets and a failure/recovery scene. Develop a near-term realizable version and, when useful, a longer-horizon missing-primitive hypothesis. Fiction is a design stimulus, not field evidence.
 
 For cross-domain composites, specify what each physical, electronic, software, human or institutional element actually exchanges (matter, energy, signals, state, authority, attention). Check a common joint operating instance, not only compatible pairs. If an interface is missing, turn it into a scoped invention question. Compare a strong simple, non-digital or non-AI alternative when plausible; avoid adding components without a changed capability.
 
 Choose a simulation by the disputed claim: narrative/role simulation for task breakdown, discrete-event models for congestion, physical models for conservation, state-transition models for interruption, and sensitivity analysis for assumption dependence. Every chosen simulation should expose a constraint, counterexample or discriminating next observation. Synthetic user behavior is not observed market demand. For quality-of-life claims ask whose time, autonomy, privacy, learning or maintenance burden changes, including shifted burdens on others.
 
-Use these moves only when they change the task outcome. For ordinary theorem proving, factual lookup, direct feasible construction or already adequate specialist workflow, skip this module. Keep protected FSDP studies and control arms unchanged; method superiority remains untested without a prospective comparison.
+Hand off lived-journey evidence (observed routines, nonuse, accessibility, maintenance burden) to `human-centered-service-architecture`, quantified joint feasibility to `collective-constraint-feasibility`, and demand or payment tests to `entrepreneurial-product-discovery`; this Skill owns the construction, not those evidence contracts. Use these moves only when they change the task outcome. For ordinary theorem proving, factual lookup, direct feasible construction or already adequate specialist workflow, skip this module. Keep protected FSDP studies and control arms unchanged; method superiority remains untested without a prospective comparison.
 
 ## Check the claim, not every imaginable concern
 

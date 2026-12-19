@@ -26,6 +26,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [BeCreative](https://github.com/Rave28/FSDP-Skills/blob/main/skills/be-creative/README.md)
+- [Source Mining and Transfer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-mining-and-transfer/README.md)
 - [FSDP Creativity First](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-creativity-first/README.md)
-- [FSDP Source Provenance](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-source-provenance/README.md)
 <!-- END GENERATED SKILL GUIDE -->
