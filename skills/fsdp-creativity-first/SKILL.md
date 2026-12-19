@@ -34,6 +34,18 @@ For worked constructions, read [construction-patterns.md](references/constructio
 
 Preserve distinct alternatives when they supply different mechanisms, guarantees or failure boundaries. Keep an exposed raw candidate pool separate from the selected answer when selection itself matters; characterize distinct downstream functions rather than lexical or representation differences. Merge cosmetic rewordings. Do not force a winner, invent alternatives to meet a quota or reinterpret every question as an inverse problem. Use `fsdp-observability-design` only when hidden-target inference or measurement design is actually relevant.
 
+## Optional lived-need and speculative-system construction
+
+When the owner requests broad discovery across everyday life, markets and physical/software/social systems, avoid treating sector labels or a sensor-plus-app pattern as mechanism diversity. Begin from a situated activity, desired experience or scientific capability. Separate observed need, imagined aspiration, current workaround, user burden, buyer/payment hypothesis and public value; do not infer demand from an attractive scenario.
+
+If speculative fiction would expose a missing function, describe one concrete future scene and reverse-compile it into functions, operating states, interfaces, resource budgets and a failure/recovery scene. Develop a near-term realizable version and, when useful, a longer-horizon missing-primitive hypothesis. Fiction is a design stimulus, not field evidence.
+
+For cross-domain composites, specify what each physical, electronic, software, human or institutional element actually exchanges (matter, energy, signals, state, authority, attention). Check a common joint operating instance, not only compatible pairs. If an interface is missing, turn it into a scoped invention question. Compare a strong simple, non-digital or non-AI alternative when plausible; avoid adding components without a changed capability.
+
+Choose a simulation by the disputed claim: narrative/role simulation for task breakdown, discrete-event models for congestion, physical models for conservation, state-transition models for interruption, and sensitivity analysis for assumption dependence. Every chosen simulation should expose a constraint, counterexample or discriminating next observation. Synthetic user behavior is not observed market demand. For quality-of-life claims ask whose time, autonomy, privacy, learning or maintenance burden changes, including shifted burdens on others.
+
+Use these moves only when they change the task outcome. For ordinary theorem proving, factual lookup, direct feasible construction or already adequate specialist workflow, skip this module. Keep protected FSDP studies and control arms unchanged; method superiority remains untested without a prospective comparison.
+
 ## Check the claim, not every imaginable concern
 
 Develop an informative derivation, calculation, prototype, source check or counterexample. Define the consequential assumptions and quantifiers before calling a result established. Separate scientific target from proxy; feasibility from elegance; exact identification from noisy estimation; equal optimized guarantees from equal feasible sets. Check units, preparation, regularity, dependence or calibration only where the claim needs them.
