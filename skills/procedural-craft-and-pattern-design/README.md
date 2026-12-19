@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct original modular craft patterns and generative forms when motif grammar, symmetry, adjacency, seams, material inventory or assembly constraints change the design. Use for editable tile, paper, textile-inspired or repeat-pattern templates, contrasting global forms from the same components, constrained repetitions and constructive motif transformations. Distinguish authored design, formal pattern continuity, fabrication tolerances, cultural provenance and aesthetic judgment. Not routine image styling, arbitrary CAD, hazardous fabrication, copying protected artwork, or claims of manufactured conformance or global originality.
+Plain language: create repeating tile, paper, textile, or decorative patterns from modular pieces, symmetry, seams, and available materials. Construct original modular craft patterns and generative forms when motif grammar, symmetry, adjacency, seams, material inventory or assembly constraints change the design. Use for editable tile, paper, textile-inspired or repeat-pattern templates, contrasting global forms from the same components, constrained repetitions and constructive motif transformations. Distinguish authored design, formal pattern continuity, fabrication tolerances, cultural provenance and aesthetic judgment. Not routine image styling, arbitrary CAD, hazardous fabrication, copying protected artwork, or claims of manufactured conformance or global originality.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

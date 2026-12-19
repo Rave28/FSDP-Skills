@@ -1,6 +1,6 @@
 ---
 name: skillcoach
-description: "Evaluate and improve an agent's use of concrete SKILL.md workflows using evidence-grounded rubrics. Use for skill selection failures, skipped procedures, incorrect skill composition, missing final checks, trace audits, rubric calibration, and validation-gated coaching. Adapt SkillCoach research to real skill libraries while keeping outcome verification, rubric evolution, and agent or skill changes separate."
+description: 'Plain language: review how the agent actually used a skill, score the mistakes, and coach it to follow the workflow better. Evaluate and improve an agent''s use of concrete SKILL.md workflows using evidence-grounded rubrics. Use for skill selection failures, skipped procedures, incorrect skill composition, missing final checks, trace audits, rubric calibration, and validation-gated coaching. Adapt SkillCoach research to real skill libraries while keeping outcome verification, rubric evolution, and agent or skill changes separate. Do not use for creating a skill from scratch, catalog governance decisions, or ordinary task execution. Ownership: coaching observed skill use from traces; not catalog governance or skill creation.'
 ---
 
 # SkillCoach — v1.3-local reconciliation evidence and adoption candidate

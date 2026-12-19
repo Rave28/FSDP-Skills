@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Generate and develop creative concepts, scientific hypotheses, technical mechanisms, writing ideas and useful alternatives. Use for BeCreative, brainstorming, unconventional approaches, cross-domain inspiration or improving an existing idea. Support a single strong result or meaningful alternatives as requested; do not substitute brainstorming for a factual lookup or completed implementation.
+Plain language: brainstorm creative ideas, scientific hypotheses, technical mechanisms, writing concepts or unconventional alternatives, or improve an existing idea. Generate and develop creative concepts, scientific hypotheses, technical mechanisms, writing ideas and useful alternatives. Use for BeCreative, brainstorming, unconventional approaches, cross-domain inspiration or improving an existing idea. Support a single strong result or meaningful alternatives as requested; do not substitute brainstorming for a factual lookup or completed implementation. Ownership: lightweight everyday creative help; use fsdp_creativity_first for substantive scientific invention.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [FSDP Creativity First](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-creativity-first/README.md)
 - [Frontier Scientific Discovery Protocol](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontier-scientific-discovery-protocol/README.md)
-- [Project Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/discover-project-ideas/README.md)
+- [FSDP Creativity First](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-creativity-first/README.md)
+- [Idea Refine](https://github.com/Rave28/FSDP-Skills/blob/main/skills/idea-refine/README.md)
 <!-- END GENERATED SKILL GUIDE -->

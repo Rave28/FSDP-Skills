@@ -1,6 +1,6 @@
 ---
 name: deprecation-and-migration
-description: Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when deciding whether to maintain or sunset existing code.
+description: 'Plain language: retire an old system, API, or feature and migrate users or code to the replacement without breaking what still depends on it. Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when deciding whether to maintain or sunset existing code. Do not use for greenfield development or routine dependency updates with no removal or migration.'
 ---
 
 # Deprecation and Migration — v1.1-local (mixed-version write preservation)

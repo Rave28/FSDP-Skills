@@ -1,14 +1,6 @@
 ---
 name: tool-action-preflight
-description: >-
-  Resolve a consequential uncertainty about whether an external tool action can
-  actually be performed in the current host, account, connection, permission and
-  authorization scope. Use before a requested Codex, GitHub, API, connector,
-  browser, local program or automation action when availability, credentials,
-  write scope, resumed pending-call bindings or side effects are unclear. Return a bounded feasibility verdict
-  and the next lawful action. Do not trigger for pure reasoning, harmless
-  clearly available calls, routine code hardening, version-contract comparisons,
-  approval-history reconciliation or claims that a tool action already succeeded.
+description: 'Plain language: check before acting whether a tool, account, or API action is actually available, permitted, and safe to run. Resolve a consequential uncertainty about whether an external tool action can actually be performed in the current host, account, connection, permission and authorization scope. Use before a requested Codex, GitHub, API, connector, browser, local program or automation action when availability, credentials, write scope, resumed pending-call bindings or side effects are unclear. Return a bounded feasibility verdict and the next lawful action. Do not trigger for pure reasoning, harmless clearly available calls, routine code hardening, version-contract comparisons, approval-history reconciliation or claims that a tool action already succeeded.'
 ---
 
 # Tool Action Preflight v1.2

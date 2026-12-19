@@ -1,7 +1,6 @@
 ---
 name: optimal-transport-and-matching
-description: >-
-  Construct finite mass couplings, transport plans, assignment matches and sharp dependence bounds when marginal distributions, forbidden pairs or pair-dependent cost change a result. Use for discrete Kantorovich transport, constrained matching, primal-dual transport certificates, Hall mass deficits, sharp linear functional ranges over couplings and transport-sensitive counterfactual bounds. Distinguish a feasible coupling, chosen optimal coupling, actual historical linkage, causal pairing assumptions and sampled population evidence. Not routine geospatial routing, generic LP alone, market incentive design, or inferring individual trajectories from marginal data. Also use for exact target range over couplings conditioned on a shared rational moment band.
+description: 'Plain language: match supply to demand or pair items at minimum total cost when every pairing has a different cost. Construct finite mass couplings, transport plans, assignment matches and sharp dependence bounds when marginal distributions, forbidden pairs or pair-dependent cost change a result. Use for discrete Kantorovich transport, constrained matching, primal-dual transport certificates, Hall mass deficits, sharp linear functional ranges over couplings and transport-sensitive counterfactual bounds. Distinguish a feasible coupling, chosen optimal coupling, actual historical linkage, causal pairing assumptions and sampled population evidence. Not routine geospatial routing, generic LP alone, market incentive design, or inferring individual trajectories from marginal data. Also use for exact target range over couplings conditioned on a shared rational moment band.'
 ---
 
 # Optimal Transport & Matching v1.0

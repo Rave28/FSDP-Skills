@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Derive effective constitutive properties from an admitted material microstructure or periodic cell when internal fields, interface compatibility, connectivity, anisotropy, or scale separation changes the answer. Use for composite homogenization, anisotropic laminate tensors, periodic scalar-conductance cell problems, corrector and flux witnesses, complementary energy bounds, and comparing different architectures with the same constituent inventory. Also use for ideal two-phase reciprocal scalar-property co-design, exact hierarchical laminate witnesses, minimum directional coupling and boundary-aware robust thresholds. Distinguish discrete-network effective response, ideal continuum homogenization, finite specimen behavior, and measured material properties. Not routine material lookup, ordinary circuit reduction, generic device inverse design alone, or certification of manufactured materials.
+Plain language: predict a composite material's overall stiffness, conductivity or other properties from its internal structure and constituent materials. Use for composite homogenization, anisotropic laminate tensors, periodic scalar-conductance cell problems, corrector and flux witnesses, complementary energy bounds, and comparing different architectures with the same constituent inventory. Also use for ideal two-phase reciprocal scalar-property co-design, exact hierarchical laminate witnesses, minimum directional coupling and boundary-aware robust thresholds. Distinguish discrete-network effective response, ideal continuum homogenization, finite specimen behavior, and measured material properties. Not routine material lookup, ordinary circuit reduction, generic device inverse design alone, or certification of manufactured materials.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Nonlinear Constitutive Mechanics](https://github.com/Rave28/FSDP-Skills/blob/main/skills/nonlinear-constitutive-mechanics/README.md)
 - [Continuum Field & Variational Mechanics](https://github.com/Rave28/FSDP-Skills/blob/main/skills/continuum-field-variational-mechanics/README.md)
-- [Physical Inverse Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/physical-inverse-design/README.md)
+- [Electrical Network & Circuit Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/electrical-network-circuit-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->

@@ -1,6 +1,6 @@
 ---
 name: human-writing-craft
-description: Use when drafting, rewriting, editing, reviewing, or coaching natural, precise, audience-aware prose in Arabic, English, French, and other supported languages. Covers articles, scientific and technical writing, arguments, literary prose, formal correspondence, reports, posts, and RaSeen communications. Choose between finished writing, targeted editing, and author-led feedback; preserve evidence, qualifications, original voice, and idiomatic register. Not an AI-authorship detector, a legal certifier, or permission to publish confidential content.
+description: 'Plain language: write or improve a poem, essay, article, report or letter in Arabic, English or French. Use when drafting, rewriting, editing, reviewing, or coaching natural, precise, audience-aware prose in Arabic, English, French, and other supported languages. Covers articles, scientific and technical writing, arguments, literary prose, formal correspondence, reports, posts, and RaSeen communications. Choose between finished writing, targeted editing, and author-led feedback; preserve evidence, qualifications, original voice, and idiomatic register. Not an AI-authorship detector, a legal certifier, or permission to publish confidential content.'
 ---
 
 # Human Writing Craft - v1.3-local scientific and correction-aware writing candidate

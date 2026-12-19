@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Govern a multi-Skill library only when the user asks to balance and modernize a portfolio, reconcile overlapping capabilities, choose canonical owners, coordinate versions across projects, merge or retire duplicates, or adapt the library after evidence of repeated routing failures. Produce an ownership and change-impact map. Do not trigger for creating/editing one identified Skill, routine use of a specialist, one Skill quality audit, or an ordinary direct answer.
+Plain language: organize my whole skill library, decide which skill owns what, and merge or retire overlapping duplicate skills. Govern a multi-Skill library only when the user asks to balance and modernize a portfolio, reconcile overlapping capabilities, choose canonical owners, coordinate versions across projects, merge or retire duplicates, or adapt the library after evidence of repeated routing failures. Produce an ownership and change-impact map. Do not trigger for creating/editing one identified Skill, routine use of a specialist, one Skill quality audit, or an ordinary direct answer. Ownership: portfolio ownership, merge and retire decisions; use skill_optimizer for diagnostic evidence first.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
+- [skill optimizer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/skill-optimizer/README.md)
 - [Feedback to Method Memory](https://github.com/Rave28/FSDP-Skills/blob/main/skills/feedback-to-method-memory/README.md)
-- [Goal Continuation Sentinel](https://github.com/Rave28/FSDP-Skills/blob/main/skills/goal-continuation-sentinel/README.md)
-- [Authorization Scope Ledger](https://github.com/Rave28/FSDP-Skills/blob/main/skills/authorization-scope-ledger/README.md)
+- [Source Coverage Cartographer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-coverage-cartographer/README.md)
 <!-- END GENERATED SKILL GUIDE -->

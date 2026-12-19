@@ -1,15 +1,6 @@
 ---
 name: obligation-graph-router
-description: >-
-  Represent a substantive decision, proof, implementation or research target
-  whose success depends on nested AND/OR obligations and alternative legitimate
-  routes. Build a typed dependency graph, distinguish evidence from obligation,
-  propagate supported/open/refuted leaf states, and identify viable routes and
-  important blockers without pretending an unchecked condition is satisfied.
-  Use when a simple sequential checklist loses alternative branches or shared
-  prerequisites. Do not trigger for linear task breakdown, routine progress
-  updates, direct solvable proofs, project authority decisions or an automatic
-  certification of a release or experiment.
+description: 'Plain language: map a complex goal with alternative routes and shared prerequisites to see what is proven, blocked or still open. Represent a substantive decision, proof, implementation or research target whose success depends on nested AND/OR obligations and alternative legitimate routes. Build a typed dependency graph, distinguish evidence from obligation, propagate supported/open/refuted leaf states, and identify viable routes and important blockers without pretending an unchecked condition is satisfied. Use when a simple sequential checklist loses alternative branches or shared prerequisites. Do not trigger for linear task breakdown, routine progress updates, direct solvable proofs, project authority decisions or an automatic certification of a release or experiment.'
 ---
 
 # Obligation Graph Router — v1.2-local joint-witness and observation-conditioned candidate

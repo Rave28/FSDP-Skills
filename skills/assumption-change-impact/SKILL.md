@@ -1,6 +1,6 @@
 ---
 name: assumption-change-impact
-description: Analyze a material change to a premise, mathematical assumption, model definition, data schema, measurement convention, or technical constraint after dependent conclusions or artifacts have already been produced. Trace which results survive, require rederivation, fail under the new condition, or remain unresolved in a bounded dependency-impact graph. Do not trigger for a fresh problem, a routine typo, a single contested citation, or a generic task-status update.
+description: 'Plain language: an assumption changed after work was done, so trace which conclusions and artifacts still hold, fail or need redoing. Analyze a material change to a premise, mathematical assumption, model definition, data schema, measurement convention, or technical constraint after dependent conclusions or artifacts have already been produced. Trace which results survive, require rederivation, fail under the new condition, or remain unresolved in a bounded dependency-impact graph. Do not trigger for a fresh problem, a routine typo, a single contested citation, or a generic task-status update.'
 ---
 
 # Assumption Change Impact

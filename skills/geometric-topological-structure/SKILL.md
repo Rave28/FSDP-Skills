@@ -1,14 +1,6 @@
 ---
 name: geometric-topological-structure
-description: Construct geometry- or topology-sensitive invariants, explicit cycles,
-  homology witnesses, and certified transformations when connectivity, holes, orientation,
-  metric distortion, quotient structure or invariance under a map changes a mathematical
-  or scientific result. Use for finite simplicial complexes, induced homology maps,
-  obstruction witnesses, geometric predicates and exact affine simplex transformations.
-  Distinguish combinatorial, metric, embedded and physical structure, homological
-  evidence and stronger equivalence. Not routine CAD, map drawing, generic graph connectivity
-  alone, proof of arbitrary homeomorphism from Betti numbers, or empirical structural
-  certification.
+description: 'Plain language: use shape, connectivity and holes to prove something about a geometric or topological structure or transformation. Construct geometry- or topology-sensitive invariants, explicit cycles, homology witnesses, and certified transformations when connectivity, holes, orientation, metric distortion, quotient structure or invariance under a map changes a mathematical or scientific result. Use for finite simplicial complexes, induced homology maps, obstruction witnesses, geometric predicates and exact affine simplex transformations. Distinguish combinatorial, metric, embedded and physical structure, homological evidence and stronger equivalence. Not routine CAD, map drawing, generic graph connectivity alone, proof of arbitrary homeomorphism from Betti numbers, or empirical structural certification.'
 ---
 
 # Geometric & Topological Structure v1.0

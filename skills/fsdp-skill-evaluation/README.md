@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Evaluate changes to FSDP creativity skills, prompts, routing and measurement-design operations. Use for a proposed improvement, reported experience, regression, adoption decision or fair method-benefit comparison. Distinguish scientific results, behavioral observations and causal uplift; do not impose an experiment on ordinary invention.
+Plain language: evaluate whether a change to an FSDP skill, prompt or routing rule actually helped or caused a regression. Evaluate changes to FSDP creativity skills, prompts, routing and measurement-design operations. Use for a proposed improvement, reported experience, regression, adoption decision or fair method-benefit comparison. Distinguish scientific results, behavioral observations and causal uplift; do not impose an experiment on ordinary invention.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [FSDP Creativity First](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-creativity-first/README.md)
-- [Independent Scientific Advisor & Reviewer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/independent-scientific-advisor-reviewer/README.md)
 - [Experiment Comparison Contract](https://github.com/Rave28/FSDP-Skills/blob/main/skills/experiment-comparison-contract/README.md)
+- [Independent Scientific Advisor & Reviewer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/independent-scientific-advisor-reviewer/README.md)
+- [FSDP Creativity First](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-creativity-first/README.md)
 <!-- END GENERATED SKILL GUIDE -->

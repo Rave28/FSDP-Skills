@@ -1,7 +1,6 @@
 ---
 name: ci-cd-and-automation
-description: >-
-  Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies. Also verify pending/completed GitHub Actions, exact run and attempt, tested revision, required checks, result provenance and CI gates before resuming dependent work.
+description: 'Plain language: set up or fix a CI/CD pipeline, automated tests, quality gates, GitHub Actions checks, or deployment workflow for my project. Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies. Also verify pending/completed GitHub Actions, exact run and attempt, tested revision, required checks, result provenance and CI gates before resuming dependent work. Do not use for local one-off scripts, manual releases with no pipeline, or general task automation outside software delivery.'
 ---
 
 # CI/CD and Automation — v1.1-local exact candidate evidence + EDAR.1 candidate

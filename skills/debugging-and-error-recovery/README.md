@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Guides systematic root-cause debugging. Use when tests fail, builds break, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need a systematic approach to finding and fixing the root cause rather than guessing.
+Plain language: debug a bug, failing test, broken build or unexpected error and find the root cause. Guides systematic root-cause debugging. Use when tests fail, builds break, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need a systematic approach to finding and fixing the root cause rather than guessing. Do not use for designing new features, code review without a failure, or testing a scientific theory.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Frontend UI Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontend-ui-engineering/README.md)
 - [Test Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/test-driven-development/README.md)
-- [API And Interface Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/api-and-interface-design/README.md)
+- [Premortem](https://github.com/Rave28/FSDP-Skills/blob/main/skills/premortem/README.md)
 <!-- END GENERATED SKILL GUIDE -->

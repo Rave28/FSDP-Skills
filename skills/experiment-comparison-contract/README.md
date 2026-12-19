@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Specify a defensible prospective comparison of methods, agents, prompts, tools, products or workflows when a user wants to determine whether an intervention made a difference. Separate opportunity and information exposure, task selection, treatment, raw outcomes, missing runs, negative transfer and uncertainty in a source-linked comparison contract. Use for general cross-domain comparative study design, not routine product recommendation, a single valid scientific proof, ordinary data quality work, or FSDP-specific causal claims already owned by fsdp-skill-evaluation. This Skill does not run the experiment.
+Plain language: plan a fair head-to-head comparison of two methods, tools or prompts to see whether one really works better. Specify a defensible prospective comparison of methods, agents, prompts, tools, products or workflows when a user wants to determine whether an intervention made a difference. Separate opportunity and information exposure, task selection, treatment, raw outcomes, missing runs, negative transfer and uncertainty in a source-linked comparison contract. Use for general cross-domain comparative study design, not routine product recommendation, a single valid scientific proof, ordinary data quality work, or FSDP-specific causal claims already owned by fsdp-skill-evaluation. This Skill does not run the experiment. Ownership: prospective comparison design for methods or interventions; not designing a scientific experiment to reveal a mechanism.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

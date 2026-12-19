@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend.
+Plain language: design a stable API with REST or GraphQL endpoints, module boundaries and contracts between frontend and backend services. Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend. Do not use for internal code structure with no public interface, or for visual UI design.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
+- [Frontend UI Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontend-ui-engineering/README.md)
 - [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
 - [Debugging And Error Recovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/debugging-and-error-recovery/README.md)
-- [Frontend UI Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontend-ui-engineering/README.md)
 <!-- END GENERATED SKILL GUIDE -->

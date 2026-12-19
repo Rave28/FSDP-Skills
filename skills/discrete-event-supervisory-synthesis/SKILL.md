@@ -1,17 +1,6 @@
 ---
 name: discrete-event-supervisory-synthesis
-description: Construct supervisory policies for finite discrete-event plants when
-  uncontrollable events, illegal states, blocking, completion, partial state observation,
-  or coordinated machine/workflow behavior changes admissible execution. Use for maximally
-  permissive nonblocking supervision under full observation, adversarial termination
-  ranks, event-disabling certificates, elimination witnesses, and observation collisions
-  that prevent a proposed state-feedback supervisor from being implemented. Distinguish
-  possible continuation, universal eventual completion, actual timing/fairness, model
-  completeness, and deployed enforcement. Not routine workflow diagrams, ordinary
-  gain control, passive automata learning, generic software testing, or safety certification
-  of a real plant. Also use for sampled scalar hybrid flows/jumps with guard-aware
-  interval abstraction and sound finite-horizon reach-avoid control. Also use for
-  finite one-shot partial-order trace checks and minimum offered precedence repairs.
+description: 'Plain language: design rules that control machines or workflows step by step so forbidden states, deadlocks, and unfinished jobs cannot happen. Use for maximally permissive nonblocking supervision under full observation, adversarial termination ranks, event-disabling certificates, elimination witnesses, and observation collisions that prevent a proposed state-feedback supervisor from being implemented. Distinguish possible continuation, universal eventual completion, actual timing/fairness, model completeness, and deployed enforcement. Not routine workflow diagrams, ordinary gain control, passive automata learning, generic software testing, or safety certification of a real plant. Also use for sampled scalar hybrid flows/jumps with guard-aware interval abstraction and sound finite-horizon reach-avoid control. Also use for finite one-shot partial-order trace checks and minimum offered precedence repairs.'
 ---
 
 # Discrete-Event Supervisory Synthesis v1.3

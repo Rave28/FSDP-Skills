@@ -1,14 +1,6 @@
 ---
 name: economic-choice-and-welfare-reasoning
-description: Construct and challenge economic preference, budget, demand and welfare
-  arguments from explicit choices and feasible alternatives. Use for revealed preference,
-  stable-utility rationalization, affordability-cycle contradictions, ordinal partial
-  welfare comparisons, compensated versus uncompensated choices, and discriminating
-  economic observations when preference or budget ambiguity matters. Separate individual
-  model consistency, identified preference, cardinal utility, interpersonal welfare,
-  causal demand and actual market behavior. Not routine financial arithmetic, investment
-  advice, strategic equilibrium, market-mechanism invention, or normative authority
-  from a utility function.
+description: 'Plain language: analyze what people''s choices and budgets reveal about their preferences, and compare options fairly when welfare or affordability matters. Construct and challenge economic preference, budget, demand and welfare arguments from explicit choices and feasible alternatives. Use for revealed preference, stable-utility rationalization, affordability-cycle contradictions, ordinal partial welfare comparisons, compensated versus uncompensated choices, and discriminating economic observations when preference or budget ambiguity matters. Separate individual model consistency, identified preference, cardinal utility, interpersonal welfare, causal demand and actual market behavior. Not routine financial arithmetic, investment advice, strategic equilibrium, market-mechanism invention, or normative authority from a utility function.'
 ---
 
 # Economic Choice & Welfare Reasoning v1.1

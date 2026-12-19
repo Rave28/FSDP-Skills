@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct and discriminate business offerings from a concrete customer problem when demand, willingness to commit, alternatives, deliverability and evidence quality change investment decisions. Use for rival offer architectures, customer discovery, explicit demand tests, paid-intent versus actual commitment, opportunity-adjusted funnel bounds, commercial validation, staged investment options, and revision-bound acceptance records for delivery/finance handoffs. Distinguish hypotheses, reported behavior, actual transactions, causal effects and profitability. Not generic business brainstorming, market sizing alone, financial advice, automatic outreach or authorization to spend.
+Plain language: test whether customers really want and will pay for a new product or business idea before investing more. Construct and discriminate business offerings from a concrete customer problem when demand, willingness to commit, alternatives, deliverability and evidence quality change investment decisions. Use for rival offer architectures, customer discovery, explicit demand tests, paid-intent versus actual commitment, opportunity-adjusted funnel bounds, commercial validation, staged investment options, and revision-bound acceptance records for delivery/finance handoffs. Distinguish hypotheses, reported behavior, actual transactions, causal effects and profitability. Not generic business brainstorming, market sizing alone, financial advice, automatic outreach or authorization to spend.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Market Mechanism Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/market-mechanism-discovery/README.md)
 - [Procurement & Offer Comparison](https://github.com/Rave28/FSDP-Skills/blob/main/skills/procurement-and-offer-comparison/README.md)
-- [Analyse de veille stratégique](https://github.com/Rave28/FSDP-Skills/blob/main/skills/analyse-veille-strategique/README.md)
+- [Multi-Objective Decision Lens](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multi-objective-decision-lens/README.md)
 <!-- END GENERATED SKILL GUIDE -->

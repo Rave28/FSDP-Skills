@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct exact arithmetic obstructions, counting identities with explicit error bounds, and number-theoretic witnesses when integrality, congruences, divisibility, prime powers, algebraic integer norms, or ideal versus element factorization changes the conclusion. Use for analytic or algebraic number theory where a residue restriction, Mobius inversion, local-to-global gap, arithmetic invariant, or ideal lattice is the decisive mechanism. Distinguish finite verification, asymptotic estimates, necessary local conditions, sufficient global arguments, and ring-specific factorization. Not routine arithmetic, generic polynomial elimination over the reals, cryptographic attack design, or claiming a new theorem from bounded enumeration.
+Plain language: solve a number theory problem using congruences, divisibility, prime powers or counting bounds to prove a result impossible or exact. Construct exact arithmetic obstructions, counting identities with explicit error bounds, and number-theoretic witnesses when integrality, congruences, divisibility, prime powers, algebraic integer norms, or ideal versus element factorization changes the conclusion. Use for analytic or algebraic number theory where a residue restriction, Mobius inversion, local-to-global gap, arithmetic invariant, or ideal lattice is the decisive mechanism. Distinguish finite verification, asymptotic estimates, necessary local conditions, sufficient global arguments, and ring-specific factorization. Not routine arithmetic, generic polynomial elimination over the reals, cryptographic attack design, or claiming a new theorem from bounded enumeration.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Algebraic Structure And Exactness](https://github.com/Rave28/FSDP-Skills/blob/main/skills/algebraic-structure-and-exactness/README.md)
-- [Extremal Combinatorial Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/extremal-combinatorial-reasoning/README.md)
-- [Algebraic Proof Certificates](https://github.com/Rave28/FSDP-Skills/blob/main/skills/algebraic-proof-certificates/README.md)
+- [Functional Analytic Operator Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/functional-analytic-operator-reasoning/README.md)
+- [Model Theoretic Logic Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/model-theoretic-logic-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

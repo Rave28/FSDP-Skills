@@ -1,6 +1,6 @@
 ---
 name: structure-preserving-scientific-learning
-description: Construct data-fitted scientific operators, surrogates and mechanism models when conservation, positivity, equivariance, admissibility or dynamical structure must hold beyond training samples. Use for constrained regression, structure-preserving learning, exact fit certificates, independent validation and conditional rollout error guarantees; separate admissibility, empirical fit, scientific identification and generalization. Not routine generic machine-learning training, dataset labeling alone, model reduction of known dynamics alone, numerical curve discovery without a learning objective or a claim of field accuracy without evidence.
+description: 'Plain language: fit a machine-learning model to scientific data while keeping physical laws like conservation and positivity exactly satisfied. Construct data-fitted scientific operators, surrogates and mechanism models when conservation, positivity, equivariance, admissibility or dynamical structure must hold beyond training samples. Use for constrained regression, structure-preserving learning, exact fit certificates, independent validation and conditional rollout error guarantees; separate admissibility, empirical fit, scientific identification and generalization. Not routine generic machine-learning training, dataset labeling alone, model reduction of known dynamics alone, numerical curve discovery without a learning objective or a claim of field accuracy without evidence.'
 ---
 
 # Structure-Preserving Scientific Learning v1.1-local

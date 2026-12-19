@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct admissible precursor states, shocks, decisions and mechanisms that could produce a specified outcome. Use for backward reachability, reverse scenario construction, jointly feasible causal pathways, outcome-conditioned trajectories, necessary precursors and discriminating early indicators. Preserve forward dynamics, common latent variables, timing and scenario coverage. Do not use merely to forecast forward, attribute an actual historical cause, conduct a generic premortem or design a robust policy unless backward construction is the requested operation.
+Plain language: work backwards from a desired or feared outcome to find what events, decisions, or shocks could produce it. Construct admissible precursor states, shocks, decisions and mechanisms that could produce a specified outcome. Use for backward reachability, reverse scenario construction, jointly feasible causal pathways, outcome-conditioned trajectories, necessary precursors and discriminating early indicators. Preserve forward dynamics, common latent variables, timing and scenario coverage. Do not use merely to forecast forward, attribute an actual historical cause, conduct a generic premortem or design a robust policy unless backward construction is the requested operation.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Robust Intervention Designer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/robust-intervention-designer/README.md)
 - [Forecasting & Coherent Scenarios](https://github.com/Rave28/FSDP-Skills/blob/main/skills/forecasting-and-coherent-scenarios/README.md)
-- [Rare Event & Reliability Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/rare-event-and-reliability-engineering/README.md)
+- [Causal Structure Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/causal-structure-discovery/README.md)
 <!-- END GENERATED SKILL GUIDE -->

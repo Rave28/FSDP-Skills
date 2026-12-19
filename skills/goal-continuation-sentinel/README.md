@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Check consequential next-step recommendations in sustained projects or research before proposing or changing direction, especially when an enabling example or local success risks replacing the parent deliverable, at side-mission entry/exit, nested detours, milestones, repeated deferrals, or when assistant-generated choices may displace the owner goal. Distinguish governing objectives, principal roadmap, temporary missions, enabling work, exploration, repairs and refinements; preserve return obligations and compare the current continuation with a meaningful main-roadmap alternative. Return CONTINUE, SWITCH or HOLD with one justified next action and retained secondary work. Use for material recommendation/return alignment, not every reply, ordinary authorized science, routine execution, proxy-to-impact auditing or selecting a question within an unambiguously authorized research branch. Project independence and explicit return obligations. Consume enabling results in the parent obligation.
+Plain language: check whether my next step still serves the main goal, or whether a side task is quietly taking over. Distinguish governing objectives, principal roadmap, temporary missions, enabling work, exploration, repairs and refinements; preserve return obligations and compare the current continuation with a meaningful main-roadmap alternative. Return CONTINUE, SWITCH or HOLD with one justified next action and retained secondary work. Use for material recommendation/return alignment, not every reply, ordinary authorized science, routine execution, proxy-to-impact auditing or selecting a question within an unambiguously authorized research branch. Project independence and explicit return obligations. Consume enabling results in the parent obligation.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -26,6 +26,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Long-Horizon Executor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/long-horizon-executor/README.md)
-- [Context Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-engineering/README.md)
+- [Cross-Account Evidence Transfer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-account-evidence-transfer/README.md)
 - [Conversation Context Recovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/conversation-context-recovery/README.md)
 <!-- END GENERATED SKILL GUIDE -->

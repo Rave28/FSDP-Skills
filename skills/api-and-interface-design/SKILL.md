@@ -1,6 +1,6 @@
 ---
 name: api-and-interface-design
-description: Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend.
+description: 'Plain language: design a stable API with REST or GraphQL endpoints, module boundaries and contracts between frontend and backend services. Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend. Do not use for internal code structure with no public interface, or for visual UI design.'
 ---
 
 # API and Interface Design — v1.1-local

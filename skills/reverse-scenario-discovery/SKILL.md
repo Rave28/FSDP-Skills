@@ -1,12 +1,6 @@
 ---
 name: reverse-scenario-discovery
-description: Construct admissible precursor states, shocks, decisions and mechanisms
-  that could produce a specified outcome. Use for backward reachability, reverse scenario
-  construction, jointly feasible causal pathways, outcome-conditioned trajectories,
-  necessary precursors and discriminating early indicators. Preserve forward dynamics,
-  common latent variables, timing and scenario coverage. Do not use merely to forecast
-  forward, attribute an actual historical cause, conduct a generic premortem or design
-  a robust policy unless backward construction is the requested operation.
+description: 'Plain language: work backwards from a desired or feared outcome to find what events, decisions, or shocks could produce it. Construct admissible precursor states, shocks, decisions and mechanisms that could produce a specified outcome. Use for backward reachability, reverse scenario construction, jointly feasible causal pathways, outcome-conditioned trajectories, necessary precursors and discriminating early indicators. Preserve forward dynamics, common latent variables, timing and scenario coverage. Do not use merely to forecast forward, attribute an actual historical cause, conduct a generic premortem or design a robust policy unless backward construction is the requested operation.'
 ---
 
 # Reverse Scenario Discovery — v1.2-local

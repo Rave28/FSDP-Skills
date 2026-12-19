@@ -1,7 +1,6 @@
 ---
 name: agent-collaboration-boundary
-description: >-
-  Design a bounded exchange protocol when a user coordinates two or more actual agent sessions, ChatGPT accounts, Codex runs, or connected services that send tasks, instructions, results or acknowledgments to each other. Specify message identity, origin authentication assumptions, permissions, data scope, replay/deduplication, cycle/loop controls and acceptance or refusal semantics. Use for proposed live inter-agent delegation and transport contracts; not for one assistant playing several roles, a static cross-account evidence archive, routine plugin calls, or granting external authorization.
+description: 'Plain language: set safe rules for multiple AI agents, accounts or services exchanging tasks, results and permissions without loops or duplicates. Design a bounded exchange protocol when a user coordinates two or more actual agent sessions, ChatGPT accounts, Codex runs, or connected services that send tasks, instructions, results or acknowledgments to each other. Specify message identity, origin authentication assumptions, permissions, data scope, replay/deduplication, cycle/loop controls and acceptance or refusal semantics. Use for proposed live inter-agent delegation and transport contracts; not for one assistant playing several roles, a static cross-account evidence archive, routine plugin calls, or granting external authorization.'
 ---
 
 # Agent Collaboration Boundary — v1.1

@@ -1,6 +1,6 @@
 ---
 name: browser-testing-with-devtools
-description: Test browser-facing behavior using an actually available, authorized browser inspection or automation interface. Use for runtime DOM, console, request/response, performance, accessibility and visual evidence. Prefer isolated profiles and exact build/attempt binding. If Chrome DevTools MCP is unavailable, use a supported isolated local browser when permitted; distinguish blocked execution, fixture protocol and actual rendered state from live provider validation.
+description: 'Plain language: test a website in a real browser for console, network, performance, accessibility and visual rendering using developer tools evidence. Test browser-facing behavior using an actually available, authorized browser inspection or automation interface. Use for runtime DOM, console, request/response, performance, accessibility and visual evidence. Prefer isolated profiles and exact build/attempt binding. If Chrome DevTools MCP is unavailable, use a supported isolated local browser when permitted; distinguish blocked execution, fixture protocol and actual rendered state from live provider validation. Do not use for unit tests, backend debugging without a browser, or general web browsing.'
 ---
 
 # Browser Testing with DevTools - v1.1-local (runtime evidence identity)

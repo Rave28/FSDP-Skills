@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Decide whether, when, where and how to communicate a consequential message in research, work, business, professional relationships, public or institutional contexts. Use when the audience's decision, common ground, possible misunderstanding, evidence, disclosure, commitments, correction, channel or timing materially changes what should be said or whether to respond. Give a truthful audience-aware communication decision and a natural draft if requested. Not routine writing or translation, mind reading, covert manipulation, automatic sending/publication, legal certification or formal communication-protocol design.
+Plain language: decide whether, when, and how to send a sensitive message so the audience understands and responds well. Decide whether, when, where and how to communicate a consequential message in research, work, business, professional relationships, public or institutional contexts. Use when the audience's decision, common ground, possible misunderstanding, evidence, disclosure, commitments, correction, channel or timing materially changes what should be said or whether to respond. Give a truthful audience-aware communication decision and a natural draft if requested. Not routine writing or translation, mind reading, covert manipulation, automatic sending/publication, legal certification or formal communication-protocol design.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

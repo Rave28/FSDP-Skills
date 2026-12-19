@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Derive functional-analytic conclusions when topology, norm, completeness, weak versus strong convergence, compactness, spectrum, operator ranges, duality, or infinite-dimensional limits determine a result. Use for bounded/unbounded linear operators on declared normed/Hilbert spaces, target-specific stable recovery, nonclosed-range witnesses, bounded-state deterministic minimax target recovery, unbounded affine modes with bounded residuals, observation-conditioned sharp target intervals, and finite approximation versus uniform estimates. Separate injectivity, dense/closed range, continuous inverse, compactness and finite-dimensional evidence. Not routine linear algebra, numerical eigenvalue computation alone, ordinary PDE discretization, statistical estimation without an operator question, or treating a finite truncation as an infinite-dimensional proof.
+Plain language: solve hard problems about operators, norms and infinite-dimensional spaces, including convergence, spectrum and when recovery is stable. Derive functional-analytic conclusions when topology, norm, completeness, weak versus strong convergence, compactness, spectrum, operator ranges, duality, or infinite-dimensional limits determine a result. Use for bounded/unbounded linear operators on declared normed/Hilbert spaces, target-specific stable recovery, nonclosed-range witnesses, bounded-state deterministic minimax target recovery, unbounded affine modes with bounded residuals, observation-conditioned sharp target intervals, and finite approximation versus uniform estimates. Separate injectivity, dense/closed range, continuous inverse, compactness and finite-dimensional evidence. Not routine linear algebra, numerical eigenvalue computation alone, ordinary PDE discretization, statistical estimation without an operator question, or treating a finite truncation as an infinite-dimensional proof.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Certified Numerical Linear Algebra](https://github.com/Rave28/FSDP-Skills/blob/main/skills/certified-numerical-linear-algebra/README.md)
-- [Model Theoretic Logic Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/model-theoretic-logic-reasoning/README.md)
 - [Arithmetic Structure And Obstructions](https://github.com/Rave28/FSDP-Skills/blob/main/skills/arithmetic-structure-and-obstructions/README.md)
+- [Model Theoretic Logic Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/model-theoretic-logic-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

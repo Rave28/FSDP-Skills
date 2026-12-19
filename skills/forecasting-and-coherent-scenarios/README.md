@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct and assess time-indexed probabilistic forecasts and coherent joint scenarios when forecast horizons, delayed or revised observations, component/aggregate consistency, dependence, changing regimes or decision-specific risks matter. Use for rolling-origin vintage-aware comparisons, joint predictive laws, reconciliation, scenario bounds, identifying missing dependence information, adaptive forecast combinations and falsification under shifts. Distinguish coherent forecasts from calibrated or empirically accurate forecasts. Not ordinary business KPI reporting, routine single-series extrapolation, investment advice, operational guarantees, or project-specific data admission authority.
+Plain language: forecast sales, demand or another quantity over time, with coherent scenarios and uncertainty. Construct and assess time-indexed probabilistic forecasts and coherent joint scenarios when forecast horizons, delayed or revised observations, component/aggregate consistency, dependence, changing regimes or decision-specific risks matter. Use for rolling-origin vintage-aware comparisons, joint predictive laws, reconciliation, scenario bounds, identifying missing dependence information, adaptive forecast combinations and falsification under shifts. Distinguish coherent forecasts from calibrated or empirically accurate forecasts. Not ordinary business KPI reporting, routine single-series extrapolation, investment advice, operational guarantees, or project-specific data admission authority.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Uncertainty Calibration & Abstention Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/uncertainty-calibration-abstention/README.md)
 - [Bayesian Model Construction & Criticism](https://github.com/Rave28/FSDP-Skills/blob/main/skills/bayesian-model-construction-and-criticism/README.md)
-- [Stochastic Sequential Decision Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/stochastic-sequential-decision-design/README.md)
+- [Robust Intervention Designer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/robust-intervention-designer/README.md)
 <!-- END GENERATED SKILL GUIDE -->

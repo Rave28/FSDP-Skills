@@ -23,7 +23,7 @@ The package can be structurally valid before any user-facing quality advantage h
 
 ## Use and scope
 
-Use when drafting, rewriting, editing, reviewing, or coaching natural, precise, audience-aware prose in Arabic, English, French, and other supported languages. Covers articles, scientific and technical writing, arguments, literary prose, formal correspondence, reports, posts, and RaSeen communications. Choose between finished writing, targeted editing, and author-led feedback; preserve evidence, qualifications, original voice, and idiomatic register. Not an AI-authorship detector, a legal certifier, or permission to publish confidential content.
+Plain language: write or improve a poem, essay, article, report or letter in Arabic, English or French. Use when drafting, rewriting, editing, reviewing, or coaching natural, precise, audience-aware prose in Arabic, English, French, and other supported languages. Covers articles, scientific and technical writing, arguments, literary prose, formal correspondence, reports, posts, and RaSeen communications. Choose between finished writing, targeted editing, and author-led feedback; preserve evidence, qualifications, original voice, and idiomatic register. Not an AI-authorship detector, a legal certifier, or permission to publish confidential content.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -38,6 +38,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Multilingual Localization & Terminology](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multilingual-localization-terminology/README.md)
+- [Literary, Narrative & Aesthetic Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/literary-narrative-aesthetic-reasoning/README.md)
 - [الرسم التقني والإخراج العربي الاحترافي](https://github.com/Rave28/FSDP-Skills/blob/main/skills/technical-diagram-and-arabic-publishing/README.md)
-- [Visual Explanation & Information Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/visual-explanation-and-info-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->

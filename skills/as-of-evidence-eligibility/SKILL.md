@@ -1,7 +1,6 @@
 ---
 name: as-of-evidence-eligibility
-description: >-
-  Assess whether a particular source claim, dataset value, document revision or observed fact was actually available and semantically usable at a specified historical decision time, outside any one domain's proprietary vintage rules. Track event time, first publication, source version, retrieval or report time, revisions, definitions, units and source identity; return a scoped eligible/hold/late verdict with missing provenance. Use for historical forecasting, backtests, retrospective decisions and leakage-sensitive evidence reuse. Do not use for ordinary date lookup, causal-effect attribution alone, or to override REFLEX's domain-specific vintage admission.
+description: 'Plain language: check whether a source, dataset or document version was actually available and usable at a past decision date, without leakage. Assess whether a particular source claim, dataset value, document revision or observed fact was actually available and semantically usable at a specified historical decision time, outside any one domain''s proprietary vintage rules. Track event time, first publication, source version, retrieval or report time, revisions, definitions, units and source identity; return a scoped eligible/hold/late verdict with missing provenance. Use for historical forecasting, backtests, retrospective decisions and leakage-sensitive evidence reuse. Do not use for ordinary date lookup, causal-effect attribution alone, or to override REFLEX''s domain-specific vintage admission.'
 ---
 
 # As-Of Evidence Eligibility

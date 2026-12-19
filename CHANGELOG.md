@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — routing description enhancements
+
+- Add plain-language alias sentences to 198 Skill descriptions, complete explicit negative triggers, and add ownership disambiguation across collision clusters (continuity, causal, creativity, security, governance, decision, network, experiment). Descriptions trimmed to the 1024-character portable limit where needed, preserving aliases and nontriggers. Skill bodies unchanged; the three owner-scope excluded Skills' descriptions are untouched (only generated related-links refreshed). Catalog and library index regenerated/reindexed. Evidence: plain-language routing probes improved from about 7/15 to 13/15 expected-owner-first (15/15 top three) in the Muse installation; two benchmark routing misses (shared sensor bias, regression to the mean) fixed and reverified. Direct-vs-skill benchmarks tied 20/20 in both rounds, so no outcome-uplift claim. Rollback: revert this PR.
+
 ## Unreleased — full library publication preparation
 
 - Generalize staged mechanism diagnosis and procedural freshness in existing `performance-optimization` and `skill-optimizer`. Apply portable COC-XREF crossed controls, COC-RET property/identity retention and COC-COM common action under rival diagnoses. The synthetic event-loop fixture and finite intersection contrasts passed; 25 existing performance tests passed before/after, and all 21 baseline owner files matched catalog hashes. No source-project rules, new Skill, runtime model claim or production gain. Rollback: revert scoped PR including two catalog rows.

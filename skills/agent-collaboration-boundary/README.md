@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Design a bounded exchange protocol when a user coordinates two or more actual agent sessions, ChatGPT accounts, Codex runs, or connected services that send tasks, instructions, results or acknowledgments to each other. Specify message identity, origin authentication assumptions, permissions, data scope, replay/deduplication, cycle/loop controls and acceptance or refusal semantics. Use for proposed live inter-agent delegation and transport contracts; not for one assistant playing several roles, a static cross-account evidence archive, routine plugin calls, or granting external authorization.
+Plain language: set safe rules for multiple AI agents, accounts or services exchanging tasks, results and permissions without loops or duplicates. Design a bounded exchange protocol when a user coordinates two or more actual agent sessions, ChatGPT accounts, Codex runs, or connected services that send tasks, instructions, results or acknowledgments to each other. Specify message identity, origin authentication assumptions, permissions, data scope, replay/deduplication, cycle/loop controls and acceptance or refusal semantics. Use for proposed live inter-agent delegation and transport contracts; not for one assistant playing several roles, a static cross-account evidence archive, routine plugin calls, or granting external authorization.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
 - [Tool Action Preflight](https://github.com/Rave28/FSDP-Skills/blob/main/skills/tool-action-preflight/README.md)
-- [Cross-Account Evidence Transfer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-account-evidence-transfer/README.md)
+- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
+- [Authorization Scope Ledger](https://github.com/Rave28/FSDP-Skills/blob/main/skills/authorization-scope-ledger/README.md)
 <!-- END GENERATED SKILL GUIDE -->

@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Structures git workflow practices. Use when planning or executing authorized Git commits, branches, worktrees, conflict resolution, or parallel change streams; not routine code edits without a Git decision. Use when cutting a release, choosing a semantic version bump, tagging, or writing a changelog.
+Plain language: plan Git branches, commits, merges, releases, version numbers and changelogs for a software project without conflicts. Structures git workflow practices. Use when planning or executing authorized Git commits, branches, worktrees, conflict resolution, or parallel change streams; not routine code edits without a Git decision. Use when cutting a release, choosing a semantic version bump, tagging, or writing a changelog.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Planning And Task Breakdown](https://github.com/Rave28/FSDP-Skills/blob/main/skills/planning-and-task-breakdown/README.md)
 - [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
-- [Documentation And ADRS](https://github.com/Rave28/FSDP-Skills/blob/main/skills/documentation-and-adrs/README.md)
+- [CI CD And Automation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/ci-cd-and-automation/README.md)
 <!-- END GENERATED SKILL GUIDE -->

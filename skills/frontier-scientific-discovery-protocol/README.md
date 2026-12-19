@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Develop frontier scientific and mathematical questions, unconventional hypotheses, proofs, constructive mechanisms, new representations, hidden invariants and interdisciplinary transfers, particularly in mathematics, quantum physics, gravitation, cosmology and astrophysics. Use for substantive scientific invention, exploring an open problem, changing a consequential assumption, constructing a conditional theorem or transforming an obstruction into a new capability. Choose direct reasoning or problem-specific discovery operations, with claim-appropriate verification. Do not trigger for routine facts, ordinary implementation, independent review of a finished manuscript alone or administration of frozen evaluations.
+Plain language: explore a deep open problem in mathematics or physics and develop a bold new hypothesis, proof or mechanism. Develop frontier scientific and mathematical questions, unconventional hypotheses, proofs, constructive mechanisms, new representations, hidden invariants and interdisciplinary transfers, particularly in mathematics, quantum physics, gravitation, cosmology and astrophysics. Use for substantive scientific invention, exploring an open problem, changing a consequential assumption, constructing a conditional theorem or transforming an obstruction into a new capability. Choose direct reasoning or problem-specific discovery operations, with claim-appropriate verification. Do not trigger for routine facts, ordinary implementation, independent review of a finished manuscript alone or administration of frozen evaluations. Ownership: frontier-level research questions and programs; use fsdp_creativity_first for a single substantive invention task.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Constraint-Guided Constructive Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/constraint-guided-constructive-synthesis/README.md)
-- [Certified Generative Observer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/certified-generative-observer/README.md)
 - [FSDP Creativity First](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-creativity-first/README.md)
+- [BeCreative](https://github.com/Rave28/FSDP-Skills/blob/main/skills/be-creative/README.md)
+- [Recursive Scientific Inquiry](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recursive-scientific-inquiry/README.md)
 <!-- END GENERATED SKILL GUIDE -->

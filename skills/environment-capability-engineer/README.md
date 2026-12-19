@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Discover the actual capabilities, interfaces, prerequisites and limits of the current agent environment, and construct a lawful functional substitute when a needed operation is unavailable. Use for an explicit environment/tool inventory, adapting a substantive workflow to a different host, missing libraries or tools, composing available primitives, or designing and implementing local helpers, adapters, algorithms and alternative methods that recover a blocked capability. Resolve material revision or file-closure mismatch for a named required resource across local trees and packages. Distinguish availability, authorization, execution and evidence; preserve the user's objective and the required semantics. Do not trigger for a routine known tool call, Skill selection alone, a single permission check, historical interface comparison alone, or ordinary implementation with sufficient tools. Qualify isolated browser and connector alternatives by the exact runtime properties they can establish.
+Plain language: check what tools this agent environment actually has, and find a workaround when a needed tool or library is missing. Use for an explicit environment/tool inventory, adapting a substantive workflow to a different host, missing libraries or tools, composing available primitives, or designing and implementing local helpers, adapters, algorithms and alternative methods that recover a blocked capability. Resolve material revision or file-closure mismatch for a named required resource across local trees and packages. Distinguish availability, authorization, execution and evidence; preserve the user's objective and the required semantics. Do not trigger for a routine known tool call, Skill selection alone, a single permission check, historical interface comparison alone, or ordinary implementation with sufficient tools. Qualify isolated browser and connector alternatives by the exact runtime properties they can establish.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Tool Action Preflight](https://github.com/Rave28/FSDP-Skills/blob/main/skills/tool-action-preflight/README.md)
 - [Tool Contract Drift Diff](https://github.com/Rave28/FSDP-Skills/blob/main/skills/tool-contract-drift-diff/README.md)
-- [Preserve First Repair](https://github.com/Rave28/FSDP-Skills/blob/main/skills/preserve-first-repair/README.md)
+- [SkillCoach](https://github.com/Rave28/FSDP-Skills/blob/main/skills/skillcoach/README.md)
 <!-- END GENERATED SKILL GUIDE -->

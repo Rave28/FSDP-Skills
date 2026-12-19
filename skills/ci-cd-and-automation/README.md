@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies. Also verify pending/completed GitHub Actions, exact run and attempt, tested revision, required checks, result provenance and CI gates before resuming dependent work.
+Plain language: set up or fix a CI/CD pipeline, automated tests, quality gates, GitHub Actions checks, or deployment workflow for my project. Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies. Also verify pending/completed GitHub Actions, exact run and attempt, tested revision, required checks, result provenance and CI gates before resuming dependent work. Do not use for local one-off scripts, manual releases with no pipeline, or general task automation outside software delivery.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Browser Testing With Devtools](https://github.com/Rave28/FSDP-Skills/blob/main/skills/browser-testing-with-devtools/README.md)
 - [Frontend UI Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontend-ui-engineering/README.md)
-- [Shipping And Launch](https://github.com/Rave28/FSDP-Skills/blob/main/skills/shipping-and-launch/README.md)
+- [Git Workflow And Versioning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/git-workflow-and-versioning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

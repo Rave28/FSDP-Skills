@@ -1,7 +1,6 @@
 ---
 name: skill-supply-chain-intake
-description: >-
-  Perform a bounded security and provenance intake of a third-party Agent Skill, repository, ZIP package, update, or cross-client Skill import when the user plans to adopt, install, or materially trust it. Inspect origin and version, package structure, executable resources, network and secret access, instruction injection, dependencies, licenses, and unresolved risks; return a pre-adoption decision record. Do not trigger for ordinary trusted use of an installed Skill, writing a new Skill from scratch, a general code security audit, or automatic installation.
+description: 'Plain language: check whether a third-party skill package or repository is safe and trustworthy before I install or adopt it. Perform a bounded security and provenance intake of a third-party Agent Skill, repository, ZIP package, update, or cross-client Skill import when the user plans to adopt, install, or materially trust it. Inspect origin and version, package structure, executable resources, network and secret access, instruction injection, dependencies, licenses, and unresolved risks; return a pre-adoption decision record. Do not trigger for ordinary trusted use of an installed Skill, writing a new Skill from scratch, a general code security audit, or automatic installation. Ownership: pre-adoption intake of a third-party skill or package; not ongoing runtime trust enforcement.'
 ---
 
 # Skill Supply-Chain Intake

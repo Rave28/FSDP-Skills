@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Determine which intervention effects, contrasts of potential outcomes, or causal quantities follow from observational data, natural experiments, randomized encouragement, or complementary causal evidence. Use for causal identification, confounding and selection, adjustment or instrumental-variable assumptions, partial identification, rival causal models with the same observations, or constructing an additional observation or experiment that would identify an unresolved effect. Separate association, identification, estimation, sampling uncertainty and transport. Not routine correlation or prediction, generic experiment planning without a causal target, individual medical or legal attribution, or FSDP-specific method-effect comparisons.
+Plain language: work out whether something actually causes an effect, and what evidence would prove it. Use for causal identification, confounding and selection, adjustment or instrumental-variable assumptions, partial identification, rival causal models with the same observations, or constructing an additional observation or experiment that would identify an unresolved effect. Separate association, identification, estimation, sampling uncertainty and transport. Not routine correlation or prediction, generic experiment planning without a causal target, individual medical or legal attribution, or FSDP-specific method-effect comparisons. Ownership: estimating or bounding an effect when the causal structure is assumed or supplied; use causal_structure_discovery to learn the graph itself. Also use when the worst or best performers improve after an intervention with no control group, where regression to the mean or selection effects may explain the change instead of a real effect.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Causal Structure Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/causal-structure-discovery/README.md)
-- [Statistical Design & Randomization](https://github.com/Rave28/FSDP-Skills/blob/main/skills/statistical-design-and-randomization/README.md)
 - [Human & Social Measurement](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-and-social-measurement/README.md)
+- [Statistical Design & Randomization](https://github.com/Rave28/FSDP-Skills/blob/main/skills/statistical-design-and-randomization/README.md)
 <!-- END GENERATED SKILL GUIDE -->

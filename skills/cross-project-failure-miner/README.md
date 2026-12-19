@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Analyze two or more distinct workflow failures, corrections, or stalled episodes across projects, teams, sessions, or versions, or conduct an explicitly requested historical failure-pattern survey. Recover grounded failure mechanisms, effective or unresolved corrections, recurrence conditions, and safe transfer boundaries in provenance-linked pattern cards. Use when the question is what repeated operational experience teaches across contexts. Do not trigger for debugging one current bug, grading one agent's Skill use, reviewing a single assertion, or merely summarizing history.
+Plain language: compare failures or stalled work across several projects to find the repeated pattern and what to change next time. Analyze two or more distinct workflow failures, corrections, or stalled episodes across projects, teams, sessions, or versions, or conduct an explicitly requested historical failure-pattern survey. Recover grounded failure mechanisms, effective or unresolved corrections, recurrence conditions, and safe transfer boundaries in provenance-linked pattern cards. Use when the question is what repeated operational experience teaches across contexts. Do not trigger for debugging one current bug, grading one agent's Skill use, reviewing a single assertion, or merely summarizing history.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Evidence to Action Translation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/evidence-to-action-translation/README.md)
 - [Adaptive Intellectual Effort](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-intellectual-effort/README.md)
-- [skill optimizer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/skill-optimizer/README.md)
+- [Evidence to Action Translation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/evidence-to-action-translation/README.md)
+- [Epistemic Debt Tracker](https://github.com/Rave28/FSDP-Skills/blob/main/skills/epistemic-debt-tracker/README.md)
 <!-- END GENERATED SKILL GUIDE -->

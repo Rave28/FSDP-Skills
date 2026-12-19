@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Diagnose existing measured comparisons, performance tests, simulations or model evaluations when a claimed gain, regression, scaling limit, bottleneck or real-world advantage may be misleading. Reconstruct the estimand and run evidence, inspect selection, causal comparability, missing outcomes, workload weights, test exposure, shared evaluation dependencies, uncertainty and sensitivity of the ranking. Give the strongest supported claim and a discriminating follow-up measurement. Not prospective study design without runs, routine tuning of an established bottleneck, ordinary arithmetic, or certification of field or production readiness.
+Plain language: check whether a benchmark comparison, performance claim or ranking is fair or misleading due to selection, confounding or measurement problems. Diagnose existing measured comparisons, performance tests, simulations or model evaluations when a claimed gain, regression, scaling limit, bottleneck or real-world advantage may be misleading. Reconstruct the estimand and run evidence, inspect selection, causal comparability, missing outcomes, workload weights, test exposure, shared evaluation dependencies, uncertainty and sensitivity of the ranking. Give the strongest supported claim and a discriminating follow-up measurement. Not prospective study design without runs, routine tuning of an established bottleneck, ordinary arithmetic, or certification of field or production readiness.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

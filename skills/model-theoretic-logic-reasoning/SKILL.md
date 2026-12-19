@@ -1,7 +1,6 @@
 ---
 name: model-theoretic-logic-reasoning
-description: >-
-  Construct model-theoretic witnesses, expressibility limits, interpretations and logical countermodels when signature, quantifier rank, domain size, satisfaction, compactness or elementary equivalence changes a mathematical conclusion. Use for finite/infinite first-order structures, Ehrenfeucht-Fraisse games, language-sensitive definability, and exact countermodels to claimed entailments. Distinguish semantic consequence, syntactic proof, rank-bounded equivalence, finite-only from unrestricted definability and formal kernel acceptance. Not routine propositional truth tables, linguistic interpretation, software SMT verification alone, generic argument analysis, or claiming that finite model search proves arbitrary first-order validity.
+description: 'Plain language: find a logical counterexample or model showing what a formal theory can and cannot express or prove. Construct model-theoretic witnesses, expressibility limits, interpretations and logical countermodels when signature, quantifier rank, domain size, satisfaction, compactness or elementary equivalence changes a mathematical conclusion. Use for finite/infinite first-order structures, Ehrenfeucht-Fraisse games, language-sensitive definability, and exact countermodels to claimed entailments. Distinguish semantic consequence, syntactic proof, rank-bounded equivalence, finite-only from unrestricted definability and formal kernel acceptance. Not routine propositional truth tables, linguistic interpretation, software SMT verification alone, generic argument analysis, or claiming that finite model search proves arbitrary first-order validity.'
 ---
 
 # Model-Theoretic Logic Reasoning v1.0-local

@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Verify an actual multi-file, multi-format, versioned or packaged deliverable, or investigate a disputed final file/link, after artifact creation. Check exact current-session files, promised formats, ZIP members, revisions and download references; return a physical delivery manifest. Do not trigger for text-only answers or routine creation of one file already checked by its PDF, DOCX, spreadsheet, slide or other authoring workflow. Include revision-bound source/export and post-render QA checks across related local deliverables.
+Plain language: verify final delivered files, ZIP contents, formats, versions and download links match exactly what was promised to the recipient. Verify an actual multi-file, multi-format, versioned or packaged deliverable, or investigate a disputed final file/link, after artifact creation. Check exact current-session files, promised formats, ZIP members, revisions and download references; return a physical delivery manifest. Do not trigger for text-only answers or routine creation of one file already checked by its PDF, DOCX, spreadsheet, slide or other authoring workflow. Include revision-bound source/export and post-render QA checks across related local deliverables.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Multi-Format Deliverable Production](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multi-format-deliverable-production/README.md)
 - [Cross-Artifact Consistency Auditor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-artifact-consistency-auditor/README.md)
-- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
+- [Reversible Change Checkpoint](https://github.com/Rave28/FSDP-Skills/blob/main/skills/reversible-change-checkpoint/README.md)
 <!-- END GENERATED SKILL GUIDE -->

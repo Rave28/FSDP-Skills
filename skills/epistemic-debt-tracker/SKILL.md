@@ -1,6 +1,6 @@
 ---
 name: epistemic-debt-tracker
-description: Track consequential unresolved knowledge across an ongoing multi-stage project when missing evidence, uncertain premises, or source gaps affect several downstream decisions. Produce a decision-linked unknowns register with evidence status, affected branches, revisit signals and possible discriminators. Use for accumulated epistemic dependencies that ordinary task tracking obscures. Do not trigger for a single directly answerable question, a basic to-do list, routine speculation, a source-coverage inventory, or one contested claim already owned by a claim-provenance specialist.
+description: 'Plain language: keep track of important unanswered questions and missing evidence that could change decisions later in a long project. Track consequential unresolved knowledge across an ongoing multi-stage project when missing evidence, uncertain premises, or source gaps affect several downstream decisions. Produce a decision-linked unknowns register with evidence status, affected branches, revisit signals and possible discriminators. Use for accumulated epistemic dependencies that ordinary task tracking obscures. Do not trigger for a single directly answerable question, a basic to-do list, routine speculation, a source-coverage inventory, or one contested claim already owned by a claim-provenance specialist.'
 ---
 
 # Epistemic Debt Tracker

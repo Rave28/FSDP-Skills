@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct mathematical objects, formulas, algorithms, rules or mechanisms whose desired properties are known but whose realization is not. Use for grammar-guided invention, counterexample-guided synthesis, constrained symbolic discovery, or constructing a witness or family from a specification. Also use for consequential searches among exactly equivalent mathematical representations when different forms reveal different proof, bound or evaluation properties. Turn failed candidates into necessary constraints, useful repairs or justified changes of representation; distinguish bounded search exhaustion, finite verification, and a general proof. Do not trigger for ordinary coding of a specified design, routine parameter fitting, testing an existing implementation alone, a simple directly solvable problem, or an already completed proof review. Also use for symmetry-aware finite search, orbit counts and valid lifting. Also use for exact minimal linear coordinates of polynomial mechanisms.
+Plain language: invent a formula, algorithm, rule, or mechanism that must satisfy a given list of properties, constraints, and examples. Construct mathematical objects, formulas, algorithms, rules or mechanisms whose desired properties are known but whose realization is not. Use for grammar-guided invention, counterexample-guided synthesis, constrained symbolic discovery, or constructing a witness or family from a specification. Also use for consequential searches among exactly equivalent mathematical representations when different forms reveal different proof, bound or evaluation properties. Do not trigger for ordinary coding of a specified design, routine parameter fitting, testing an existing implementation alone, a simple directly solvable problem, or an already completed proof review. Also use for symmetry-aware finite search, orbit counts and valid lifting. Also use for exact minimal linear coordinates of polynomial mechanisms.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Frontier Scientific Discovery Protocol](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontier-scientific-discovery-protocol/README.md)
-- [Scenario & Oracle Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scenario-oracle-engineering/README.md)
 - [Mechanism Bridge Validator](https://github.com/Rave28/FSDP-Skills/blob/main/skills/mechanism-bridge-validator/README.md)
+- [Certified Generative Observer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/certified-generative-observer/README.md)
 <!-- END GENERATED SKILL GUIDE -->

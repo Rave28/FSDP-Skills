@@ -1,6 +1,6 @@
 ---
 name: using-agent-skills
-description: "Select and apply available Agent Skills by the concrete requested transformation, including explicit named Skill requests and ambiguous cross-domain routing. Use when choosing among overlapping Skills, resolving availability or jointly compatible multi-owner composition, or setting up a task that needs specialized guidance. Do not insert a separate routing pass before an ordinary direct answer or override host-mandated selection, project authority, or a named applicable specialist."
+description: 'Plain language: choose which agent skill to use for a task, or how to combine several skills. Select and apply available Agent Skills by the concrete requested transformation, including explicit named Skill requests and ambiguous cross-domain routing. Use when choosing among overlapping Skills, resolving availability or jointly compatible multi-owner composition, or setting up a task that needs specialized guidance. Do not insert a separate routing pass before an ordinary direct answer or override host-mandated selection, project authority, or a named applicable specialist.'
 ---
 
 # Using Agent Skills — v1.6-local compatible composition candidate

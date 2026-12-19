@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Harden actual software, data and execution trust boundaries. Use for user input, authentication and authorization, sensitive data, external integrations, agent tool calls, retrieved content flowing into executable actions, or security-relevant code changes. Design enforceable least-privilege controls and relevant abuse cases. For read-only third-party Skill intake or classification of retrieved source instructions without implementation, use the corresponding specialist; do not infer authority from a source or documentation.
+Plain language: make software safer against attacks by fixing login, permissions, sensitive data, inputs, integrations, and tool access. Harden actual software, data and execution trust boundaries. Use for user input, authentication and authorization, sensitive data, external integrations, agent tool calls, retrieved content flowing into executable actions, or security-relevant code changes. Design enforceable least-privilege controls and relevant abuse cases. For read-only third-party Skill intake or classification of retrieved source instructions without implementation, use the corresponding specialist; do not infer authority from a source or documentation. Ownership: hardening code and systems; use untrusted_source_boundary for deciding what external content may instruct the agent.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Untrusted Source Boundary](https://github.com/Rave28/FSDP-Skills/blob/main/skills/untrusted-source-boundary/README.md)
-- [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
+- [Human Factors & Usability Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-factors-and-usability-engineering/README.md)
 - [Skill Supply-Chain Intake](https://github.com/Rave28/FSDP-Skills/blob/main/skills/skill-supply-chain-intake/README.md)
 <!-- END GENERATED SKILL GUIDE -->

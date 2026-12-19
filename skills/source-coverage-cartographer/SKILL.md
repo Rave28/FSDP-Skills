@@ -1,12 +1,6 @@
 ---
 name: source-coverage-cartographer
-description: >-
-  Audit coverage of a declared project, account, repository, literature set,
-  Library collection or multi-archive history when the user explicitly requests
-  broad or exhaustive discovery. Map accessible surfaces, discovered hits,
-  actually opened originals, duplicate evidence and unexamined or inaccessible
-  material; state a bounded denominator. Do not trigger for one known file,
-  routine context retrieval, or proving a particular scientific claim.
+description: 'Plain language: search exhaustively across my files, repositories, or literature and report exactly what was covered, missed, or inaccessible. Audit coverage of a declared project, account, repository, literature set, Library collection or multi-archive history when the user explicitly requests broad or exhaustive discovery. Map accessible surfaces, discovered hits, actually opened originals, duplicate evidence and unexamined or inaccessible material; state a bounded denominator. Do not trigger for one known file, routine context retrieval, or proving a particular scientific claim.'
 ---
 
 # Source Coverage Cartographer v1.1

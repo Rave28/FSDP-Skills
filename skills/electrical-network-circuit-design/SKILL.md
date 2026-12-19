@@ -1,16 +1,6 @@
 ---
 name: electrical-network-circuit-design
-description: >-
-  Construct electrical circuit and network mechanisms when interconnection,
-  impedance, source/load interaction, power, frequency or equivalent ports
-  changes a result. Use for passive circuit synthesis, exact nodal balances,
-  Thevenin/Norton equivalents, DC and sinusoidal RLC analysis, impedance matching,
-  electrical power and phase accounting, and measurement-load interactions, including simultaneous coupled port loading
-  and joint power attainability.
-  Separate circuit-model feasibility, transient behavior, component realizability,
-  thermal and safety constraints, and measured electrical performance. Not routine
-  arithmetic, generic field inverse design alone, wiring installation, or certification
-  of energized hardware.
+description: 'Plain language: design or analyze an electrical circuit, resistors, capacitors, inductors, impedance matching, voltage, current, and power across connected components. Construct electrical circuit and network mechanisms when interconnection, impedance, source/load interaction, power, frequency or equivalent ports changes a result. Use for passive circuit synthesis, exact nodal balances, Thevenin/Norton equivalents, DC and sinusoidal RLC analysis, impedance matching, electrical power and phase accounting, and measurement-load interactions, including simultaneous coupled port loading and joint power attainability. Separate circuit-model feasibility, transient behavior, component realizability, thermal and safety constraints, and measured electrical performance. Not routine arithmetic, generic field inverse design alone, wiring installation, or certification of energized hardware.'
 ---
 # Electrical Network & Circuit Design v1.1-local
 

@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Compare an older and a current tool, connector, MCP, API, Codex, browser, or agent capability contract when a previously expected workflow is failing or must migrate across versions or hosts. Produce a source-linked capability/schema/permission delta and impacted-runbook map. Use for material version-to-version tool differences, not for one ordinary tool call, a generic documentation lookup, or granting access. Include bounded adapter checks that preserve omission/null, scope and outcome meaning across changed schemas.
+Plain language: compare old and new versions of a tool or API to see what changed and why my workflow broke. Compare an older and a current tool, connector, MCP, API, Codex, browser, or agent capability contract when a previously expected workflow is failing or must migrate across versions or hosts. Produce a source-linked capability/schema/permission delta and impacted-runbook map. Use for material version-to-version tool differences, not for one ordinary tool call, a generic documentation lookup, or granting access. Include bounded adapter checks that preserve omission/null, scope and outcome meaning across changed schemas.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

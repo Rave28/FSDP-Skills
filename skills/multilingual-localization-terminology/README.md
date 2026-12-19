@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct localized multilingual products, interfaces, technical explanations and creative materials when recurring concept identity, operational states, locale-specific language, layout or terminology consistency materially changes meaning. Use for Arabic/French/English termbanks, context-sensitive localization, protected runtime variables, source-to-target semantic anchors and multilingual release reviews. Distinguish machine-checked token preservation, semantic review, audience legibility and actual usability. Not routine translation, a legal or medical certified translation, or generic writing. Include coordinated locale variants across editable artifacts, captions and timed media with revision-sensitive semantic and layout review. Include localized teaching and assessment variants when meaning, challenge or permissible scaffolding must stay aligned.
+Plain language: localize a product, lesson or document into Arabic, French and English while keeping technical terms consistent everywhere. Construct localized multilingual products, interfaces, technical explanations and creative materials when recurring concept identity, operational states, locale-specific language, layout or terminology consistency materially changes meaning. Use for Arabic/French/English termbanks, context-sensitive localization, protected runtime variables, source-to-target semantic anchors and multilingual release reviews. Distinguish machine-checked token preservation, semantic review, audience legibility and actual usability. Not routine translation, a legal or medical certified translation, or generic writing. Include coordinated locale variants across editable artifacts, captions and timed media with revision-sensitive semantic and layout review. Include localized teaching and assessment variants when meaning, challenge or permissible scaffolding must stay aligned.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Adaptive Diagnostic Learning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-diagnostic-learning/README.md)
 - [Human Writing Craft](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-writing-craft/README.md)
+- [Curriculum and Training Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/curriculum-and-training-design/README.md)
 - [الرسم التقني والإخراج العربي الاحترافي](https://github.com/Rave28/FSDP-Skills/blob/main/skills/technical-diagram-and-arabic-publishing/README.md)
 <!-- END GENERATED SKILL GUIDE -->

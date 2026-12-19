@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct and assess interaction designs when users can misperceive system state, confuse actions or modes, lose context after interruption, or be unable to correct consequential errors. Use for human factors, task analysis, usability engineering, accessible action semantics, error prevention, recovery, and discriminating usability tests, including selective stale-preview commit guards that preserve valid completion. Derive a concrete interaction redesign, scoped information or recovery condition, counterexample trace, and appropriate user-evidence plan. Distinguish system affordances and model-checked properties from observed user behavior and actual accessibility conformance. Do not trigger for routine visual styling, generic frontend implementation, personal psychological diagnosis, or unsupported safety certification. Include asynchronous read-response identity and feedback when changing selections or delayed results can mislead the user.
+Plain language: make an interface, product or process easier and safer for people to use, including elderly and disabled users. Use for human factors, task analysis, usability engineering, accessible action semantics, error prevention, recovery, and discriminating usability tests, including selective stale-preview commit guards that preserve valid completion. Derive a concrete interaction redesign, scoped information or recovery condition, counterexample trace, and appropriate user-evidence plan. Distinguish system affordances and model-checked properties from observed user behavior and actual accessibility conformance. Do not trigger for routine visual styling, generic frontend implementation, personal psychological diagnosis, or unsupported safety certification. Include asynchronous read-response identity and feedback when changing selections or delayed results can mislead the user.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
-- [Recurring Workflow Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recurring-workflow-design/README.md)
-- [Browser Testing With Devtools](https://github.com/Rave28/FSDP-Skills/blob/main/skills/browser-testing-with-devtools/README.md)
+- [Security And Hardening](https://github.com/Rave28/FSDP-Skills/blob/main/skills/security-and-hardening/README.md)
+- [Frontend UI Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontend-ui-engineering/README.md)
+- [Code Simplification](https://github.com/Rave28/FSDP-Skills/blob/main/skills/code-simplification/README.md)
 <!-- END GENERATED SKILL GUIDE -->

@@ -1,6 +1,6 @@
 ---
 name: optimization-duality-certificates
-description: Construct optimization models and globally valid optimality, infeasibility or suboptimality certificates using primal-dual relations, separating inequalities, relaxation, decomposition and exact witnesses. Use when an optimization claim requires an actual attainable optimum, a meaningful lower or upper bound, a shadow-price interpretation, a feasibility alternative, or a certified gap. Covers continuous and discrete mathematical programming with explicit model boundaries. Not routine solver invocation, ranking already specified alternatives, policy-specific dynamic control alone, or unsupported optimality from a numerical status.
+description: 'Plain language: find the best possible allocation or plan and prove that no better solution exists. Construct optimization models and globally valid optimality, infeasibility or suboptimality certificates using primal-dual relations, separating inequalities, relaxation, decomposition and exact witnesses. Use when an optimization claim requires an actual attainable optimum, a meaningful lower or upper bound, a shadow-price interpretation, a feasibility alternative, or a certified gap. Covers continuous and discrete mathematical programming with explicit model boundaries. Not routine solver invocation, ranking already specified alternatives, policy-specific dynamic control alone, or unsupported optimality from a numerical status.'
 ---
 
 # Optimization & Duality Certificates v1.0.1-local

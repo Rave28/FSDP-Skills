@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct scientifically discriminating test scenarios and scoped correctness oracles when full expected answers are unavailable, costly, or insufficient. Use for property-based or metamorphic tests, constrained interaction coverage, counterexample families, fault-model discrimination, oracle adequacy, and generating tests that expose hidden failure mechanisms in theories, algorithms, simulations, or systems. Distinguish a failed property, accepted outputs, sufficient checks for a specified target, fault diagnosis, and actual execution. Do not trigger for routine regression tests alone, dataset labeling alone, comparison protocol design alone, or auditing a completed benchmark without a requested new case or oracle construction.
+Plain language: create revealing test scenarios and checks when the correct answer is unknown, expensive, or incomplete. Construct scientifically discriminating test scenarios and scoped correctness oracles when full expected answers are unavailable, costly, or insufficient. Use for property-based or metamorphic tests, constrained interaction coverage, counterexample families, fault-model discrimination, oracle adequacy, and generating tests that expose hidden failure mechanisms in theories, algorithms, simulations, or systems. Distinguish a failed property, accepted outputs, sufficient checks for a specified target, fault diagnosis, and actual execution. Do not trigger for routine regression tests alone, dataset labeling alone, comparison protocol design alone, or auditing a completed benchmark without a requested new case or oracle construction.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Constraint-Guided Constructive Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/constraint-guided-constructive-synthesis/README.md)
-- [Benchmark Integrity Diagnosis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/benchmark-integrity-diagnosis/README.md)
 - [Scientific Experiment Architect](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scientific-experiment-architect/README.md)
+- [Target First Inference](https://github.com/Rave28/FSDP-Skills/blob/main/skills/target-first-inference/README.md)
+- [Benchmark Integrity Diagnosis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/benchmark-integrity-diagnosis/README.md)
 <!-- END GENERATED SKILL GUIDE -->

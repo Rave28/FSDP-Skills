@@ -1,6 +1,6 @@
 ---
 name: csv-data-summarizer
-description: Profile, summarize, or visualize CSV data for a requested analysis. Use for CSV structure, descriptive statistics, data quality, categories, numeric measures, and quick charts when they answer the user's question. Preserve identifiers, missing-value semantics, units, row grain, and source versions. Do not trigger solely because a CSV is mentioned or attached when the task is unrelated; for a focused lookup or conversion do only that task. For consequential metric definitions, joins, or governed datasets use the corresponding data-quality or analysis owner when needed.
+description: 'Plain language: summarize a CSV file with basic statistics, categories, missing values, data quality checks, and simple charts answering my question. Profile, summarize, or visualize CSV data for a requested analysis. Use for CSV structure, descriptive statistics, data quality, categories, numeric measures, and quick charts when they answer the user''s question. Preserve identifiers, missing-value semantics, units, row grain, and source versions. Do not trigger solely because a CSV is mentioned or attached when the task is unrelated; for a focused lookup or conversion do only that task. For consequential metric definitions, joins, or governed datasets use the corresponding data-quality or analysis owner when needed.'
 ---
 
 # CSV Data Summarizer — v2.3 (explicit unit-label validation)

@@ -1,6 +1,6 @@
 ---
 name: acceptance-evidence-trace
-description: Audit whether a substantial completed or in-progress multi-step deliverable, migration, research milestone, integration, or deployment preparation satisfies explicitly declared acceptance criteria. Build a source-linked requirement-to-observed-evidence matrix and identify missing, partial, contradicted, or merely reported outcomes. Do not trigger for ordinary task execution, brainstorming, a single routine answer, checking physical ZIP existence alone, judging Skill use procedure, or judging whether a proxy measures the user's true goal.
+description: 'Plain language: check whether a big project deliverable or migration actually meets every acceptance criterion, with evidence for each requirement not just claims. Audit whether a substantial completed or in-progress multi-step deliverable, migration, research milestone, integration, or deployment preparation satisfies explicitly declared acceptance criteria. Build a source-linked requirement-to-observed-evidence matrix and identify missing, partial, contradicted, or merely reported outcomes. Do not trigger for ordinary task execution, brainstorming, a single routine answer, checking physical ZIP existence alone, judging Skill use procedure, or judging whether a proxy measures the user''s true goal.'
 ---
 
 # Acceptance Evidence Trace

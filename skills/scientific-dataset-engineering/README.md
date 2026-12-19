@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Design and construct scientific datasets, observation schemas, sampling and collection plans, synthetic data generators, reference-label protocols and evidence partitions from a research or engineering objective. Use for creating new training or evaluation data, designing ground truth for sensors, defining scientific measurements and annotations, recovering missing informative regimes, or making a dataset capable of distinguishing competing mechanisms. Include multi-parent lineage partitioning, anchored quarantine, joint stratum coverage and new-source or changed-regime holdouts when needed. Distinguish observed inputs, reference-only truth, uncertain labels, shared lineage, and generalization targets. Do not trigger for ordinary analysis of existing data, data cleaning alone, experiment-comparison design alone, or claims of physical validation without observations.
+Plain language: design a scientific dataset, labels, sampling plan, synthetic data, or ground truth for training and evaluation. Design and construct scientific datasets, observation schemas, sampling and collection plans, synthetic data generators, reference-label protocols and evidence partitions from a research or engineering objective. Use for creating new training or evaluation data, designing ground truth for sensors, defining scientific measurements and annotations, recovering missing informative regimes, or making a dataset capable of distinguishing competing mechanisms. Include multi-parent lineage partitioning, anchored quarantine, joint stratum coverage and new-source or changed-regime holdouts when needed. Distinguish observed inputs, reference-only truth, uncertain labels, shared lineage, and generalization targets. Do not trigger for ordinary analysis of existing data, data cleaning alone, experiment-comparison design alone, or claims of physical validation without observations.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
+- [Scientific Experiment Architect](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scientific-experiment-architect/README.md)
 - [Multiscale Model Reduction](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multiscale-model-reduction/README.md)
 - [Scenario & Oracle Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scenario-oracle-engineering/README.md)
-- [Scientific Experiment Architect](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scientific-experiment-architect/README.md)
 <!-- END GENERATED SKILL GUIDE -->

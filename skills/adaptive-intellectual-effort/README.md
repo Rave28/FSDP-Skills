@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Select and adapt the next intellectual operation when a consequential task has competing reasoning bottlenecks, repeated unproductive attempts, or uncertain returns from more search, derivation, verification, invention or execution. Use when the user asks to allocate reasoning effort, improve a stalled reasoning trajectory, or compare complementary intellectual operations. Construct an outcome-conditioned next move and carry it out when authorized. Also use when a surprising intermediate result makes the choice between distinct intellectual operations consequential. Do not trigger for routine direct answers, a clear specialist task, ordinary project scheduling, or as a compulsory supervisor; no claim of control over hidden reasoning tokens or model improvement.
+Plain language: decide where to spend reasoning effort when stuck, choosing between searching, deriving, verifying, inventing or executing next. Select and adapt the next intellectual operation when a consequential task has competing reasoning bottlenecks, repeated unproductive attempts, or uncertain returns from more search, derivation, verification, invention or execution. Use when the user asks to allocate reasoning effort, improve a stalled reasoning trajectory, or compare complementary intellectual operations. Construct an outcome-conditioned next move and carry it out when authorized. Also use when a surprising intermediate result makes the choice between distinct intellectual operations consequential. Do not trigger for routine direct answers, a clear specialist task, ordinary project scheduling, or as a compulsory supervisor; no claim of control over hidden reasoning tokens or model improvement.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -26,6 +26,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Cross-Project Failure Miner](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-project-failure-miner/README.md)
+- [Evidence to Action Translation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/evidence-to-action-translation/README.md)
 - [Using Agent Skills](https://github.com/Rave28/FSDP-Skills/blob/main/skills/using-agent-skills/README.md)
-- [Epistemic Debt Tracker](https://github.com/Rave28/FSDP-Skills/blob/main/skills/epistemic-debt-tracker/README.md)
 <!-- END GENERATED SKILL GUIDE -->

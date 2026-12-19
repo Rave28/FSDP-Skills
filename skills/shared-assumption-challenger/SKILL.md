@@ -1,6 +1,6 @@
 ---
 name: shared-assumption-challenger
-description: Identify consequential shared assumptions behind apparently independent agreeing sources, reviewers, implementations, simulations or measurements, and design an admissible challenger that changes the disputed premise. Use when agreement is being treated as corroboration although checks may share an oracle, dataset, model, calibration, generator or unexamined premise, or when asked explicitly to test independence. Produce a dependency map and discriminating counterexample or intervention. Do not use for routine single calculations, generic scientific refereeing, ordinary citation tracing or automatic experimental revalidation.
+description: 'Plain language: check whether agreeing sources, reviewers, or tests are truly independent or secretly share the same assumption. Identify consequential shared assumptions behind apparently independent agreeing sources, reviewers, implementations, simulations or measurements, and design an admissible challenger that changes the disputed premise. Use when agreement is being treated as corroboration although checks may share an oracle, dataset, model, calibration, generator or unexamined premise, or when asked explicitly to test independence. Produce a dependency map and discriminating counterexample or intervention. Do not use for routine single calculations, generic scientific refereeing, ordinary citation tracing or automatic experimental revalidation.'
 ---
 
 # Shared Assumption Challenger

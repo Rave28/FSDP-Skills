@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct benign habitat restoration, land/water stewardship and ecological intervention architectures when seasonal recovery, connectivity, competing functions or shared resources affect feasibility. Use for phased refugia, habitat mosaics, seasonal pond/soil water balances, monitoring and contingency plans, and protected ecological functions. Includes revision-bound field-record admission and replacement measurement routes that preserve a declared decision target and separate direct visit obligations. Distinguish conditional modeled functions and bounds from observed recovery, field accuracy, and actual authority. Not routine biology or landscaping styling, harmful biological optimization, invasive spread design, pathogens, actual release or environmental compliance certification.
+Plain language: plan habitat restoration, land or water stewardship, and monitoring that helps an ecosystem recover without causing new harm. Construct benign habitat restoration, land/water stewardship and ecological intervention architectures when seasonal recovery, connectivity, competing functions or shared resources affect feasibility. Use for phased refugia, habitat mosaics, seasonal pond/soil water balances, monitoring and contingency plans, and protected ecological functions. Includes revision-bound field-record admission and replacement measurement routes that preserve a declared decision target and separate direct visit obligations. Distinguish conditional modeled functions and bounds from observed recovery, field accuracy, and actual authority. Not routine biology or landscaping styling, harmful biological optimization, invasive spread design, pathogens, actual release or environmental compliance certification.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Biological Population Mechanisms](https://github.com/Rave28/FSDP-Skills/blob/main/skills/biological-population-mechanisms/README.md)
 - [Geospatial & Spatiotemporal Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/geospatial-spatiotemporal-reasoning/README.md)
-- [Information Privacy & Disclosure](https://github.com/Rave28/FSDP-Skills/blob/main/skills/information-privacy-and-disclosure/README.md)
+- [Benign Formulation Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/benign-formulation-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->

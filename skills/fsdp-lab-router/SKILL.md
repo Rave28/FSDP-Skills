@@ -1,6 +1,6 @@
 ---
 name: fsdp-lab-router
-description: "Resume FSDP work, reconcile competing handoffs or source versions, select the next consequential research or named development lane, restore a Skill Library development mission after a demonstration detour, or recover an assessed finding when a real capability or input changes. Route authorized skill updates and isolated method experiments to their distinct workflows. Respect named scope, actual authority and frozen studies. Do not trigger for unrelated science, ordinary direct answers or summaries, or a routine step with no routing ambiguity."
+description: 'Plain language: resume my FSDP project, sort out conflicting handoffs or versions, and choose the next research step to take. Resume FSDP work, reconcile competing handoffs or source versions, select the next consequential research or named development lane, restore a Skill Library development mission after a demonstration detour, or recover an assessed finding when a real capability or input changes. Route authorized skill updates and isolated method experiments to their distinct workflows. Respect named scope, actual authority and frozen studies. Do not trigger for unrelated science, ordinary direct answers or summaries, or a routine step with no routing ambiguity.'
 ---
 
 # FSDP Lab Router — v3.5 reconciled candidate, 1 December 2026

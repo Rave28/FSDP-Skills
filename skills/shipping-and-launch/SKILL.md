@@ -1,6 +1,6 @@
 ---
 name: shipping-and-launch
-description: Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.
+description: 'Plain language: prepare my app for production launch with a checklist, monitoring, staged rollout, and a rollback plan if something breaks. Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy. Do not use for development work before release readiness, or for marketing launch planning.'
 ---
 
 # Shipping and Launch — v1.1-local (evidence-bound rollback eligibility)

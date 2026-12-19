@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct, diagnose and revise Bayesian generative models when priors, likelihood, latent structure, identifiability, computation or predictive criticism materially change a scientific or engineering conclusion. Use for prior and posterior predictive checks, simulation-based calibration, prior sensitivity under nonidentification, misspecified likelihoods, calibrated held-out discrepancy design, and principled model alternatives. Distinguish posterior probability under assumptions from physical evidence, computational calibration from model adequacy, and filtering from smoothing. Not routine Bayes-rule arithmetic, generic forecasting, causal identification under a supplied model alone, or clinical diagnosis.
+Plain language: build or check a Bayesian model with priors, posterior uncertainty and predictive tests. Construct, diagnose and revise Bayesian generative models when priors, likelihood, latent structure, identifiability, computation or predictive criticism materially change a scientific or engineering conclusion. Use for prior and posterior predictive checks, simulation-based calibration, prior sensitivity under nonidentification, misspecified likelihoods, calibrated held-out discrepancy design, and principled model alternatives. Distinguish posterior probability under assumptions from physical evidence, computational calibration from model adequacy, and filtering from smoothing. Not routine Bayes-rule arithmetic, generic forecasting, causal identification under a supplied model alone, or clinical diagnosis.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

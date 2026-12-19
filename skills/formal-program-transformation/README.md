@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct and verify semantically equivalent executable transformations when arithmetic width, definedness, evaluation order or bounded grammar changes correctness. Use for translation validation, fixed-width pure expression equivalence, explicit preconditions, undefined-input counterexamples and minimum-operation rewrites in a declared finite grammar. Distinguish exhaustive finite semantics, broader compiler refinement, resource models and observed performance. Not routine code formatting/refactoring, arbitrary untrusted code execution, general program verification without a model, exploit development or a claim of real compiler correctness from a toy language.
+Plain language: rewrite a small program or formula in a simpler form and prove it always gives exactly the same result. Construct and verify semantically equivalent executable transformations when arithmetic width, definedness, evaluation order or bounded grammar changes correctness. Use for translation validation, fixed-width pure expression equivalence, explicit preconditions, undefined-input counterexamples and minimum-operation rewrites in a declared finite grammar. Distinguish exhaustive finite semantics, broader compiler refinement, resource models and observed performance. Not routine code formatting/refactoring, arbitrary untrusted code execution, general program verification without a model, exploit development or a claim of real compiler correctness from a toy language.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
+- [Algebraic Proof Certificates](https://github.com/Rave28/FSDP-Skills/blob/main/skills/algebraic-proof-certificates/README.md)
 - [Algorithmic Design & Complexity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/algorithmic-design-and-complexity/README.md)
-- [Model Theoretic Logic Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/model-theoretic-logic-reasoning/README.md)
 - [Geometric & Topological Structure](https://github.com/Rave28/FSDP-Skills/blob/main/skills/geometric-topological-structure/README.md)
 <!-- END GENERATED SKILL GUIDE -->

@@ -1,6 +1,6 @@
 ---
 name: code-simplification
-description: Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when reviewing code that has accumulated unnecessary complexity.
+description: 'Plain language: simplify or refactor working code so it is clearer, easier to read and maintain, without changing what it does. Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when reviewing code that has accumulated unnecessary complexity. Do not use when behavior must change, for bug fixing, or for performance optimization.'
 ---
 
 # Code Simplification - v1.1-local (observable transition preservation)

@@ -1,6 +1,6 @@
 ---
 name: continuum-field-variational-mechanics
-description: Construct continuum field equations, weak formulations, energy and flux certificates, interface laws, and boundary-dependent wave or modal responses. Use for conservation PDEs, variational mechanics, scalar diffusion or elasticity, natural versus essential boundary conditions, field admissibility, coherent wave scattering, and analytic or verified discretization comparisons. Separate exact continuum solutions, trial-space bounds, mesh solutions and physical evidence. Not routine CAD, inverse geometry design alone, generic numerical fitting, arbitrary dynamical stability, or field safety certification.
+description: 'Plain language: set up equations for heat flow, diffusion, elasticity, waves, or other fields in a material, including boundary conditions and energy balance. Construct continuum field equations, weak formulations, energy and flux certificates, interface laws, and boundary-dependent wave or modal responses. Use for conservation PDEs, variational mechanics, scalar diffusion or elasticity, natural versus essential boundary conditions, field admissibility, coherent wave scattering, and analytic or verified discretization comparisons. Separate exact continuum solutions, trial-space bounds, mesh solutions and physical evidence. Not routine CAD, inverse geometry design alone, generic numerical fitting, arbitrary dynamical stability, or field safety certification.'
 ---
 
 # Continuum Field & Variational Mechanics v1.1-local

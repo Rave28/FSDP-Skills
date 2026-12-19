@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct defensible nonclinical group-level measurement contrasts when a proxy, instrument calibration, response bias or item invariance changes the interpretation. Use for aggregate binary outcome misclassification with shared or group-specific calibration, partial identification of prevalence differences, anchor ambiguity and bounded differential item effects under an explicit group-level odds-factor model. Distinguish construct validity, response process, population proportion, sampling uncertainty, causal inference and actual human experience. Not individual diagnosis, psychometric scoring of people, high-stakes assessment, protected-trait inference, generic survey writing or claims of validated measurement without evidence.
+Plain language: measure differences between groups with surveys or tests while checking for bias, wording effects and faulty instruments. Construct defensible nonclinical group-level measurement contrasts when a proxy, instrument calibration, response bias or item invariance changes the interpretation. Use for aggregate binary outcome misclassification with shared or group-specific calibration, partial identification of prevalence differences, anchor ambiguity and bounded differential item effects under an explicit group-level odds-factor model. Distinguish construct validity, response process, population proportion, sampling uncertainty, causal inference and actual human experience. Not individual diagnosis, psychometric scoring of people, high-stakes assessment, protected-trait inference, generic survey writing or claims of validated measurement without evidence.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Statistical Design & Randomization](https://github.com/Rave28/FSDP-Skills/blob/main/skills/statistical-design-and-randomization/README.md)
 - [Causal Effect Identification](https://github.com/Rave28/FSDP-Skills/blob/main/skills/causal-effect-identification/README.md)
-- [Scientific Evidence Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scientific-evidence-synthesis/README.md)
+- [Statistical Design & Randomization](https://github.com/Rave28/FSDP-Skills/blob/main/skills/statistical-design-and-randomization/README.md)
+- [Uncertainty Calibration & Abstention Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/uncertainty-calibration-abstention/README.md)
 <!-- END GENERATED SKILL GUIDE -->

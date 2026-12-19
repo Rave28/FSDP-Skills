@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Audit whether a substantial completed or in-progress multi-step deliverable, migration, research milestone, integration, or deployment preparation satisfies explicitly declared acceptance criteria. Build a source-linked requirement-to-observed-evidence matrix and identify missing, partial, contradicted, or merely reported outcomes. Do not trigger for ordinary task execution, brainstorming, a single routine answer, checking physical ZIP existence alone, judging Skill use procedure, or judging whether a proxy measures the user's true goal.
+Plain language: check whether a big project deliverable or migration actually meets every acceptance criterion, with evidence for each requirement not just claims. Audit whether a substantial completed or in-progress multi-step deliverable, migration, research milestone, integration, or deployment preparation satisfies explicitly declared acceptance criteria. Build a source-linked requirement-to-observed-evidence matrix and identify missing, partial, contradicted, or merely reported outcomes. Do not trigger for ordinary task execution, brainstorming, a single routine answer, checking physical ZIP existence alone, judging Skill use procedure, or judging whether a proxy measures the user's true goal.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Cross-Artifact Consistency Auditor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-artifact-consistency-auditor/README.md)
-- [Long-Horizon Executor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/long-horizon-executor/README.md)
+- [Operational State Reconciler](https://github.com/Rave28/FSDP-Skills/blob/main/skills/operational-state-reconciler/README.md)
 - [Goal Continuation Sentinel](https://github.com/Rave28/FSDP-Skills/blob/main/skills/goal-continuation-sentinel/README.md)
 <!-- END GENERATED SKILL GUIDE -->

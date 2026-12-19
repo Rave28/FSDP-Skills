@@ -1,6 +1,6 @@
 ---
 name: git-workflow-and-versioning
-description: Structures git workflow practices. Use when planning or executing authorized Git commits, branches, worktrees, conflict resolution, or parallel change streams; not routine code edits without a Git decision. Use when cutting a release, choosing a semantic version bump, tagging, or writing a changelog.
+description: 'Plain language: plan Git branches, commits, merges, releases, version numbers and changelogs for a software project without conflicts. Structures git workflow practices. Use when planning or executing authorized Git commits, branches, worktrees, conflict resolution, or parallel change streams; not routine code edits without a Git decision. Use when cutting a release, choosing a semantic version bump, tagging, or writing a changelog.'
 ---
 
 # Git Workflow and Versioning
