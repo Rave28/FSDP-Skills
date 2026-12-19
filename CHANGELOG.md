@@ -5,6 +5,7 @@
 - Resolve the ownership collision between `context-engineering` (structuring what context an agent receives) and `context-continuity` (recovering prior decisions, results and files across conversations/projects), which previously claimed the same function.
 - Skill references inside descriptions now use real hyphenated names everywhere (18 underscore forms fixed), so literal name search matches them.
 - New static contract tests (`tests/test_routing_contracts.py`): description length limit, hyphenated references, Composes-with references exist, and every Skill shipping tests is exercised by CI (owner-scope exclusion documented in the test).
+- The Bayesian contrast construction no longer needs sympy: exact rational RREF pivot selection and Gauss-Jordan inversion with the standard library only, verified against a sympy oracle on 600 seeded cases including rank-deficient nuisance. This was required for CI, where sympy is not installed.
 - Evidence: the four newly covered suites pass locally (264 tests), library and catalog checks pass, root suite passes. Static/CI evidence only; no routing-behaviour or outcome-uplift claim. Note: two description lines also change in the lived-need PR (#183); whichever merges second may need a trivial rebase on those lines. Rollback: revert this PR.
 
 ## Unreleased — integration improvements

@@ -790,14 +790,14 @@
         "references/sources.md": "31ead29510a97063d17860633cbe2071636a279e804a797e22b2755b25f80ff4",
         "references/tool-contract.md": "e76141f7cedf2cca0738f06a93a55a9cbdec7303a41ce84e8ff7848d734fb623",
         "references/worked-cases.md": "852eff4effe333fe92d4e05013307fd93d07f45e49cf4b05270c170e9bce9c8e",
-        "scripts/bayes_criticism.py": "d10f930bdd40827fd4bd43207f9e1f6d1a88b141c13619603f03248219a4540b",
+        "scripts/bayes_criticism.py": "f06598ed46c2cccf5baf21daf78a31c7152baba7e3a1d9574626859a484ff29f",
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_bayes_criticism.py": "9890f2672f516e7c960f95d1ddeea9a16032804e9042ef3ff9c14813e3f854b3"
       },
-      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
+      "last_change_note": "Stdlib-only exact contrast construction (no sympy) so the suite runs in CI",
       "name": "bayesian-model-construction-and-criticism",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "5294b8a10addc21ffe6ea5bd33218876cf3c3edd1806fa17610628e988e0c57d",
+      "previous_file_map_sha256": "6ebfc193a261b913b5371e7db59c2c00372c3eefefc3b71f9b27fc9ef038cdfd",
       "source": "provenance/reconciliation/bayesian-model-construction-and-criticism.json",
       "status": "ADMITTED",
       "version": "1.0"
