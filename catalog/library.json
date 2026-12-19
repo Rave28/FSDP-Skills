@@ -3,17 +3,17 @@
   "skills": [
     {
       "files": {
-        "README.md": "45c6ef550f21bb4b4298df2b44b86ec35bd97e0453a6aec993f9e3650791ed0d",
+        "README.md": "dbac8e7702a4adf8574926b5e8f01e8887008391d15987f035b4fd2c01799dbc",
         "SKILL.md": "62a60f73c08268063e6c3abfb1ace83d8fcb148b92fddd50719ae8f9ddb23e4a",
         "agents/openai.yaml": "d4d0d07dca194a875077f8bd7ab450ba1efd3a161ed8ad49407607090206a40d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/acceptance-matrix-example.md": "bfd21c31eca3460bea4c9ed5debe51ba323cb7b526b1e93a27721b88a32bd655",
         "references/routing-cases.md": "8b4cde8f384c09e183c5ab6ea5fc0ebf90e87d8ce5ca7011b357dbcf18216772"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
       "name": "acceptance-evidence-trace",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "af07131e30e51a3c93e4ef312d7c4ccd23b70eaa192d7ebfe15577d33f4e390a",
+      "previous_file_map_sha256": "8fec8a2856053445bc3b7a72363f2513e11297d77257784ad2d8919cc49cb460",
       "source": "provenance/reconciliation/acceptance-evidence-trace.json",
       "status": "ADMITTED",
       "version": "unversioned"
@@ -169,7 +169,7 @@
     },
     {
       "files": {
-        "README.md": "91e46cbb7803948e2f055a173cdb73d933b1c210e3ce1f8bd4730ca6b95d163b",
+        "README.md": "2f0bde8a309f9ff63e7718e7b4161636413d09bf882b3be1a39a245c6123af77",
         "SKILL.md": "c7cad66543c7a9b56d4eb6dde403519dd848cbac022cfbbad69767b5cea0e227",
         "agents/openai.yaml": "9ccc864886cf4d8adec2d691d01c9377bde7b9bb721d8be10992201aceb1b3c0",
         "assets/cognitive-studio-template.html": "b9d839f0ccdbad358e0802018775fef875ff0629a7081705fdf606356d725162",
@@ -283,27 +283,27 @@
         "scripts/workbench.py": "c0f9be8f061fd38864794208aa79f9ea21c598d50af6c3b789a84932d8aa61af",
         "scripts/workbench_demo_check.cjs": "4dfda23daca78a062fd28e70116bfc39f0ce83e3d088c0cb9a6b371abe291623"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
       "name": "adaptive-interaction-design",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "397b0ccccfc30fe3129ba03c7d9c5bca79028c4e9399ea3830cd3755d18986dc",
+      "previous_file_map_sha256": "979256b6c9ec2ffe4f28e0393db9cd18a6b2822496a231c4dbecb3fd3414d9c2",
       "source": "provenance/conversation-integrations/PKH_EDAR_AID_20261203.json",
       "status": "ADMITTED",
       "version": "2.18+EDAR.1-KT.R2"
     },
     {
       "files": {
-        "README.md": "f3f49a50fd7d5e0f5c6aefba8382dd9102c149843c23c96fcfaa134e158bbc9f",
+        "README.md": "254e41fa9d3d051a255c307831f1589d55acec7a4864288f25e94d94ac3061dc",
         "SKILL.md": "e64e43464e960980568ab068cd78b7d57361d3be8409cfd49b54c34bcb98a788",
         "agents/openai.yaml": "5cc5d6cc54a52591b1dd02121a95f6db86465a39c36cd5943ae8c36721111173",
         "references/examples-and-tests.md": "ca4e78692214750d354729721e3be62a470851de4ba31ba4f75ee0fd5ade5851",
         "references/knowledge-transfer-operations.md": "d6290c545cd70423feed140d3b5c07cfe2d04e9bfa6cb2585c18d91d82a95760",
         "references/research-and-repository-findings.md": "7e0f0528f6b8fb380153e982fa3c468a65378d6c8901d1986aa91aa6917a3361"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
       "name": "adaptive-reasoning-resource-manager",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "6a08701796a1f518c8c7a770772c10d3e2676420e002f2e1f956d07ad7de90ad",
+      "previous_file_map_sha256": "d85e70aef795efdac5352c6333377496bf8f65176a5021b753ecf2898b5b3151",
       "source": "Owner-authorized 2026-12-18 local skill.zip sha256:2359c99c10ad2ef4c085c2dffc2aed388af235546273a5609d5fed4eb7790d2f",
       "status": "ADMITTED",
       "version": "1.0.0"
@@ -790,14 +790,14 @@
         "references/sources.md": "31ead29510a97063d17860633cbe2071636a279e804a797e22b2755b25f80ff4",
         "references/tool-contract.md": "e76141f7cedf2cca0738f06a93a55a9cbdec7303a41ce84e8ff7848d734fb623",
         "references/worked-cases.md": "852eff4effe333fe92d4e05013307fd93d07f45e49cf4b05270c170e9bce9c8e",
-        "scripts/bayes_criticism.py": "f06598ed46c2cccf5baf21daf78a31c7152baba7e3a1d9574626859a484ff29f",
+        "scripts/bayes_criticism.py": "d10f930bdd40827fd4bd43207f9e1f6d1a88b141c13619603f03248219a4540b",
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_bayes_criticism.py": "9890f2672f516e7c960f95d1ddeea9a16032804e9042ef3ff9c14813e3f854b3"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "bayesian-model-construction-and-criticism",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "6ebfc193a261b913b5371e7db59c2c00372c3eefefc3b71f9b27fc9ef038cdfd",
+      "previous_file_map_sha256": "5294b8a10addc21ffe6ea5bd33218876cf3c3edd1806fa17610628e988e0c57d",
       "source": "provenance/reconciliation/bayesian-model-construction-and-criticism.json",
       "status": "ADMITTED",
       "version": "1.0"
@@ -968,8 +968,8 @@
     },
     {
       "files": {
-        "README.md": "c62da25fcdf546dedac437abe046c6554c30d9d51629c0d88b5ddb25b16059a6",
-        "SKILL.md": "a3de520bfde203747520176e6ec4b454d90288c17fd0633745820e168d348939",
+        "README.md": "a06bf07074219fa8a25818900231d43b7dbac709291189a8c9573d179582a66c",
+        "SKILL.md": "c60b530b32118e0c6cc81db8f80acf4c36d6fbd490f8f22fcc49cf75c8345369",
         "agents/openai.yaml": "23269688cebb8372aea5fb411d4995cbba8db7333ca94db631f9b1de6cc11195",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/causal-bridge.md": "e3775dd46268a383e94fb8d116e851dcb9f0984ef2566c06cf5fa17a0b56f665",
@@ -987,18 +987,18 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_finite_binary.py": "a7826979d4fdf07b75890cfabb70fc93ba8cd63dabba7baa87c5d860cacb5835"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "causal-effect-identification",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "794ec7c8fda72428d626176216ec23b98e95edc8e05f57375e8483c0ee2662fb",
+      "previous_file_map_sha256": "07a401534f3a41c1717fdbbec546a9db6d880762e8bf7286d21de77b59602f93",
       "source": "provenance/reconciliation/causal-effect-identification.json",
       "status": "ADMITTED",
       "version": "1.1-local"
     },
     {
       "files": {
-        "README.md": "7a8894dd57bfc32c484bb496eda25570221e178e9810ff06ed4fdd7d03401ff5",
-        "SKILL.md": "f5cfa2403e91462dd4ba63064b3b59bdbbed81cd28ba5d4f887f203b93843e5f",
+        "README.md": "d7cb24ef66d7339566a467bc45d9943669e5260b45d937501e912be28ee4ca20",
+        "SKILL.md": "ee7baa17599b17dfb5a080873c75d862b90b79c0730fb5c109bba2efc27ef6a5",
         "agents/openai.yaml": "b94bc8fbf10008709515f133472130dbcdcfae19917a9d31ea638a70ee2fa073",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/conditional-deletion-reopening.md": "d6718e673f4fb3f21a94dbb88bf7677daa1d231e6b7609720866371f3e073417",
@@ -1013,10 +1013,10 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_conditional_reopening.py": "6bb182650c80428347e2cb4b5b974b90f04f443bf7e9705ba41899b7e866a5d6"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "causal-structure-discovery",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "4ec734442c13a71deec34cabe8a02f88ce16f5bf4faee93ddf9daad0c077d699",
+      "previous_file_map_sha256": "eaa9cca235b36ef40d4b88c01af2b058a94a28602a06d70d2c97a9cc6f96b792",
       "source": "provenance/reconciliation/causal-structure-discovery.json",
       "status": "ADMITTED",
       "version": "1.1-local"
@@ -1433,8 +1433,8 @@
     },
     {
       "files": {
-        "README.md": "6b6515045c8808eaf1d6ed0fd80583818628464d3f8e615308b7c8db70b980a7",
-        "SKILL.md": "ddd86dff1d9b9b460b9841c77e1c0898f323e1f953a55686e68f5d4fa721e3b8",
+        "README.md": "5c79ba1c4fd0079bbf95a35a7234b3fb74a709a0fd1c0921d424edff293faf7f",
+        "SKILL.md": "bba97e4a4563b9d5505697e8e59122e47f5ff34710c5c34f569a5762bc7edf6a",
         "agents/openai.yaml": "43a7df7d98578dc8f01f2af5ef2ffaef62677ded969c3479cac905a1f484c0fb",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "assets/project-index-templates/CURRENT_STATE.md": "ba46f2019b1397cbe5d0016282f6dcb19c6c311ebe28980c99afa380fdf7b78f",
@@ -1450,10 +1450,10 @@
         "scripts/retrieve_local.py": "866ea45790fc81a796df73a56f852d163e406eb7ab1eec24b739cb609e4fafa1",
         "scripts/test_retrieve_local.py": "c6b55b35306c8644917cb4e1a9969814186ba270bb7350375bc3bbea9ec72bd8"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
       "name": "context-continuity",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "123c487c174a457d4807a1e74588ff0600090aef98da8b2a9319d2e9cd56078f",
+      "previous_file_map_sha256": "78876b82700d1e2e7eea78c4a189afa0a949aa9a6e5a74eb72e1b03a792d2cb7",
       "source": "provenance/reconciliation/context-continuity.json",
       "status": "ADMITTED",
       "version": "1.6"
@@ -1461,8 +1461,8 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "fff3efd0c5c14f12cfb5c93ced5ee5d609359da4ab6807615b3f05f4d585f2cc",
-        "SKILL.md": "f2edf68e78b648c3281bf0b7a47c9317755cec1e0105e54897812fa580090908",
+        "README.md": "53636abea2fa5849ae75072d44af4680372ad2960c3d3913a3b601dabc0610e5",
+        "SKILL.md": "d5dfa95f3a9fd9332b0e2f3d48d2d107dc8524d739539c41fb277cac6d050383",
         "agents/openai.yaml": "125493f7c54af1a638356cc00fe53255ee2a3a160c83edc1fa266a3f6683e66d",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/decision-model.json": "466f82037d2cc96cc3276653a5046fa8e2d4f992dd8f75c3c51ec0a1ada024a7",
@@ -1526,11 +1526,11 @@
         "scripts/test_project_recovered_context.py": "91943ba5009c8c09ac7c1b9d5eacc51374dff1f51346876e3133ff292cac1d9e",
         "scripts/test_retained_support.py": "f45211ae7382169152e5ef421953f316746de3ff3a9c4be8b7c800348364feb6"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
       "last_change_source": "provenance/conversation-integrations/PCC_01_20261212.json",
       "name": "context-engineering",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "98d944155afb2a15cae9845b551829e62e2f072d9f0dffd5f0bbbbc55558e1ed",
+      "previous_file_map_sha256": "38fa20ad35c7916385ff5df2b87181200718794a3ff40d6dad0de51c0e7b2ca1",
       "source": "provenance/reconciliation/context-engineering.json",
       "status": "ADMITTED",
       "version": "2.6-local"
@@ -1564,8 +1564,8 @@
     },
     {
       "files": {
-        "README.md": "274628fa672c3dfa738844293ff2687763cefe1bcf36caf8d44da70f24df74cc",
-        "SKILL.md": "ca5343f9371a1ed9b535d73c652d7932c4cf0741774788b52b1a5f3a202f4215",
+        "README.md": "bf91832423820905e7369765d03dcaa3d5d15c9a45f05eecd02a5adcd9378dfd",
+        "SKILL.md": "7c4c3269613e05cbcb7048ae0bc22006c70c03282008e57a21234e044cb2ba7c",
         "agents/openai.yaml": "aa028d1af040fd31acf4e7bd0f981b7d925260e1476d82ab7fe759a403ac02b8",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/recovery-case.json": "5eb3dc575fe4c880d07a751dfff1ed9e586de53480e28a8e075ff3fbf113d37e",
@@ -1604,18 +1604,18 @@
         "scripts/test_recover_context_publication.py": "cc0542dbbf9b23372f96cadda300b6927b50ae836539209f778c62d351b6d69e",
         "scripts/test_recover_projection.py": "8742ab365ecaf13e70e6ab44ded95b6a288108510aca9be179764bcf630362bf"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
       "last_change_source": "provenance/conversation-integrations/CCR_02_20261212.json",
       "name": "conversation-context-recovery",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "e8c970808aa2233016ce19db32a59c20c9f07de97dd8130423fac8470f44f2c0",
+      "previous_file_map_sha256": "ad41caa992f267abf2418e09a0dc8d520ce4e3aa5a33e0837589fa3cd48da26c",
       "source": "provenance/reconciliation/conversation-context-recovery.json",
       "status": "ADMITTED",
       "version": "1.6-local"
     },
     {
       "files": {
-        "README.md": "b9fd304a4178c6109afe05a13909a47c1dbfa69dea9656802da73faadd20b8ab",
+        "README.md": "dc5898648d5319bfdeaf90c2028a7c04899bc6591fa11751dbe9f587a4979293",
         "SKILL.md": "b841ca40dc33aef72048011f01d80e37f120a81d45aaa805bd59427891ffdadd",
         "agents/openai.yaml": "cefe0fd33b3aaad50f333e34dbb27db91c7edf43d4937685ecc46b3a49467a19",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -1629,11 +1629,11 @@
         "scripts/monitor.py": "cbdf16046f8c91489841513a4f9de7352b6db3faf1aa109b8eda938412fcf393",
         "scripts/test_monitor.py": "1b80eb68bfabc38ea11840b16b9a53fb05c32cc293d98286831bc1f3755af8ae"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
       "last_change_source": "provenance/conversation-integrations/PCC_CONTINUITY_RECONCILE_20261212.json",
       "name": "conversation-continuity-monitor",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "f26691bcc7e1eead36b667c562853590adc3895f99addd894b9800a1f0e2eb75",
+      "previous_file_map_sha256": "15c053f3d155a6f822f49f916edabb224b2e43f2d6f5b91d1089f09de034dba6",
       "source": "provenance/reconciliation/conversation-continuity-monitor.json",
       "status": "ADMITTED",
       "version": "1.0.1-local"
@@ -2288,7 +2288,7 @@
     },
     {
       "files": {
-        "README.md": "c74670afa429cf1777e78da0bb2ed8857b6255098be3bb68c6befac7aa8b56d2",
+        "README.md": "326195b8bc2e31c1bc42d39085e3fc8ae88500acb82757f52c84016054888b32",
         "SKILL.md": "b1d503cf679c1827bded02229654036740c76ad1753a6f86cd5a2387e7e3b969",
         "agents/openai.yaml": "4bfdeb61eb0bf4cb0871b9414749f062a18d9ca6b753d56e24e99571d2944bc9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2299,10 +2299,10 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_lineage.py": "175ceb844b9fbbdc6fe1efbc307ce186bb98a49f49f366d0990e7182457036cd"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "evidence-claim-lineage",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "6e02713aa4093cbd1cdd0becc7633a5b9fc215bed24043fa4a61ab9726220be9",
+      "previous_file_map_sha256": "3ff3e4aeaefb4e16482aecba73874de51fe986a0bc48494cc83671c72ddfe3a1",
       "source": "provenance/reconciliation/evidence-claim-lineage.json",
       "status": "ADMITTED",
       "version": "1.2"
@@ -2541,8 +2541,8 @@
     },
     {
       "files": {
-        "README.md": "79cb8fcd6a3b788b9ed9980d2daf6cbe6674e79482a0f87d948454dbae3b8a38",
-        "SKILL.md": "315277427e8f77595c541ed65804a95655ca14a8efd71403df58cbdab68029ef",
+        "README.md": "a93d4d1dc173c254537264e6976c4da6c22027e27d6be367b32d8ce3a8a4fe48",
+        "SKILL.md": "1105d79a84d0e74d6dcdeadc392cd825e90e3ae3c24e35db459164960e17c0cd",
         "agents/openai.yaml": "24e468b10c74ebce923900f27e0f1fcf37114078d7ab56599e5f2464c61cf0ad",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/adversarial-lessons.md": "c7adbf010ddb875da7b42aa3113af6de4e551089e60e03cef1469c4fcffa42e9",
@@ -2564,10 +2564,10 @@
         "tests/acceptance-prompts.md": "8e41e7aed7c6baaf8d6db98b3c05f1548d5bbfeff3a1357a9010d680272caf27",
         "tests/test_order_probe.py": "b09b457539f990e8e982e764161f8e2ddd856c3a1242e134cbd292e17f287268"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "frontier-scientific-discovery-protocol",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "9a902eb9246e23e67931d05f0daac0c104686db7fdee502907d88a3d1ca279c7",
+      "previous_file_map_sha256": "5e2a7fa3323435aa9de98b6ddba2b63d10d2d090a7e3881dbea13991cc313d45",
       "source": "provenance/reconciliation/frontier-scientific-discovery-protocol.json",
       "status": "ADMITTED",
       "version": "3.2"
@@ -2670,8 +2670,8 @@
     },
     {
       "files": {
-        "README.md": "52b32b456292b8082d6375c30680096cc866911f13c3ad43ac0dbc5f4dac9dbe",
-        "SKILL.md": "6a6560a78e7e05ba0a20465d195c12e7cadc562cb199efceff83964adf70f433",
+        "README.md": "78d86f892f6e270aaf2d091ebf9bb3361af7c0f773fe99e6a3c136fe77beddc8",
+        "SKILL.md": "751cf28d4fa22b7c30c344382dda0eeb96d560912bcc61a0e03917e3978c5ac6",
         "agents/openai.yaml": "b2e7376290f4fd04f92a63119d5a913fac88d40cd047910e1ee18d3789a8d8f2",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/at-boundary.json": "ca8ddee9bcdbc9091ba0e78c8b112ba32ab466e7139fe16d9a619f0b4f6da319",
@@ -2726,17 +2726,17 @@
         "scripts/test_rowspace_target.py": "fb08ca0d4c1d001610c75f97251904ccd68ef81c445e78e236e002e61be6b7b4",
         "scripts/test_shared_calibration.py": "4d781891db4aa5aab5f5166537aa8c1e17ec4502c30fee241d6c4de101306854"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "fsdp-observability-design",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "85f7ef95fa35cb0b733a1cd7c6ca86e806fcf52e2c614621f921ca0176a18bda",
+      "previous_file_map_sha256": "dc07588db9665bc923c9570e01d5e9b58b5ee182dfb1a12852df421412ee91c8",
       "source": "provenance/reconciliation/fsdp-observability-design.json",
       "status": "ADMITTED",
       "version": "2.17"
     },
     {
       "files": {
-        "README.md": "fd8c683c592d5272fc7a07c74966709ff3a79cb4e9e04b6e2cb08b3079f07387",
+        "README.md": "5bd2cc5b25aa2fca6f0a2d8b71667fdccc9e4a8d5a1b8e06b99d1f858b9c87b9",
         "SKILL.md": "6ccdb6024af707abccf9928167412d54e8b0cbfb982f570e43133f8db9819526",
         "agents/openai.yaml": "e2bb917d097955f3f654477165c10f67e65e6d39f1e5d6e34bc8874c74ebd9f0",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2764,10 +2764,10 @@
         "tests/test_planned_contrast_bounds.py": "10138a01473dc2b83ee0b51e9cc655d17ea8566f1ae2dd833b376138ee028961",
         "tests/test_regrade_local_pairs.py": "6530c613152e41e68fafd3c38a3e9f5ecbb2f5740c708833d12559eca5aa7265"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "fsdp-skill-evaluation",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "ab53e522f456eb0e10edeefdd101953cf3a53e0037750d6b3ab09cfab525236f",
+      "previous_file_map_sha256": "82db25f0b57a39a6526630827f57dbba5346056cb053d23bec69bd035e00036d",
       "source": "provenance/reconciliation/fsdp-skill-evaluation.json",
       "status": "ADMITTED",
       "version": "3.5"
@@ -2952,7 +2952,7 @@
     },
     {
       "files": {
-        "README.md": "302b98ffea3e9c5c6c6d5cd4e96153284d2ae1873deee24c2a834e41e005d857",
+        "README.md": "9c3f56c8c72d6a799f67f2655c1321851f0865a22e01f14a7cc1593f401d6b69",
         "SKILL.md": "19797cb030822df0f0d40af14e3cbc607d847b26fbd233a559b9dd77f50c9fac",
         "agents/openai.yaml": "4457bbcbb067a5e4a37b8ce93c7a65306290a5f4ca9f78bc3873647d1cb4a431",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2970,11 +2970,11 @@
         "scripts/pkca.py": "2506dd13bd7369f4931689a7ccf2de5cbf8b50ad887b09dfb652c6094fb762d8",
         "scripts/test_check_return.py": "a16d9be89c4e0260a8731d61016a5b7235197092fa8befebc2d240abdb145a8c"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
       "last_change_source": "provenance/conversation-integrations/PCC_CONTINUITY_RECONCILE_20261212.json",
       "name": "goal-continuation-sentinel",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "f2d4e94002f6b7f378e15867b5700ee7fa20f4fc65c45bc1eca058d190df4a51",
+      "previous_file_map_sha256": "66d88acff675659ff34a20295cc47da1953118e1b222308bdc8d24f1f8341687",
       "source": "provenance/reconciliation/goal-continuation-sentinel.json",
       "status": "ADMITTED",
       "version": "1.5-local"
@@ -3369,8 +3369,8 @@
     },
     {
       "files": {
-        "README.md": "da81bb715ee1d597ccb36733a4034e578ef40840e481a938aec1d2f25fa7b5ce",
-        "SKILL.md": "20bd7e169064c3cb2b672b218174239ec2637edc069b92e5817b02b794dcae43",
+        "README.md": "ddcb71784061bcfa21a797404d0123040c212ef4a003a7f94c6ce9ea5ba4cd5a",
+        "SKILL.md": "75af77dc03521472067963f80d360080f5c4a1f44e10d09b361560aa6fa963b0",
         "agents/openai.yaml": "5f1beb74038351012f288acd531ab3a3c7e786e363c760089cd782dd712322f2",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/captured-result/capture-pin.txt": "ea317ebf4fefe805f4c8f8fae22a35c87fa37830822967049ca94a98c9a9202a",
@@ -3408,11 +3408,11 @@
         "scripts/validate_checkpoint.py": "de5184879d5709e7a58ae58092f8ae552b79b6e3b0303c1807667c88b4c6c7ca",
         "scripts/workfront.py": "2650925cdd2aace0503fd5283249284c5fe3bc64711446ed486a45d575910bbc"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "last_change_source": "provenance/conversation-integrations/PCC_CONTINUITY_RECONCILE_20261212.json",
       "name": "long-horizon-executor",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "175b91704cd3c35702ceb231acbb960dda588503929566b26f38642ca405e80e",
+      "previous_file_map_sha256": "a26a24b0b3c66bcfe359df44d949e74afb4f9e754cb9d933fbded3e1995822f0",
       "source": "provenance/reconciliation/long-horizon-executor.json",
       "status": "ADMITTED",
       "version": "1.10+EDAR.1"
@@ -3776,8 +3776,8 @@
     },
     {
       "files": {
-        "README.md": "648b70eb3d343c85fd8763932076899b7b401db87404639350838bdcc561cbcd",
-        "SKILL.md": "408f62fba9d800f0a1e643584e551e9e0d430a70e7bf5ef56fa36dae000a5826",
+        "README.md": "ec6181821636f008c02f54def72b181b7d30bf414e049db1ffbad4a6119eb369",
+        "SKILL.md": "61cae2c0357710c7143280072c0abe584a83466cf50190391f732866294af19d",
         "agents/openai.yaml": "90ef0b858fe66e236972fbae4d23cd35ba3d8065ce4bf6c65a1e057e1d52fcb9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/insufficient-budget.json": "f527706ae13feb3d80ae11f9598e0fd671cd7f0668e4611df0b6b6f97276ec4e",
@@ -3793,10 +3793,10 @@
         "tests/test_network.py": "21a4ccdca3eae1b713953ba64864683c1c2729b82a77c4c984b8755a861924e2",
         "tests/test_observation_network.py": "032aa7864918a386848a4038407a9f534dd69f5a97503150a1d920f5ba097226"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "network-resilience-and-design",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "492c31cfad1447085c9be3db8e4ffc7de1070d67fb32de133c519dad8efac406",
+      "previous_file_map_sha256": "01c1d8338d261f969f4c13d5079c31a633640c89fd19a8453feaf8d37d0aa9ff",
       "source": "provenance/reconciliation/network-resilience-and-design.json",
       "status": "ADMITTED",
       "version": "1.1-local"
@@ -3892,7 +3892,7 @@
     },
     {
       "files": {
-        "README.md": "d07fe99c1f3177a044f0eb52995cc168dbf5c21feb57904f0cef4ac39e37db9c",
+        "README.md": "8200e8ed1e5e5f64cabbd1fa0cd99a9474d248922a235567bcb59d0b27bfd715",
         "SKILL.md": "9c8b4463dcab94494b74f6d8c04c8d1e4a986bdda6b676beb7d3dde0d7a33679",
         "agents/openai.yaml": "d555ab4bc44a32afad72fe30922a86a616d103499aa2f7796b776dbf75984c5b",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -3904,10 +3904,10 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_projection.py": "4a793612f2af9186e9c2fe9683554a9827c460d8816592459a6f5d351f963484"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "operational-state-reconciler",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "1accc6fd7c2170ea50c7f4a9415630f0268058b3f7ffcfd80b617e2130548f12",
+      "previous_file_map_sha256": "ff0b8b44f7cffcacdf7b996a6612279616cd0bebabe72a2faa98a4c70d7697d4",
       "source": "provenance/reconciliation/operational-state-reconciler.json",
       "status": "ADMITTED",
       "version": "1.1"
@@ -4631,8 +4631,8 @@
     },
     {
       "files": {
-        "README.md": "812b858c0beaf81693d8aa2d676c5c1c8cbb0f2947f5fa2510bd36edaa2179fc",
-        "SKILL.md": "fd59b6de215a0a918e56c8240cc6f201d3e1d201038ffde8c33028ea47c6ece2",
+        "README.md": "d64f647f37f05b1b7e6c3d171b0b3fc75c21b9f7ac9cdac8912e806d5cf78eec",
+        "SKILL.md": "f83c373560a1081d54591614dc311a1d3a082d62f4668f1d44408d06f86a080a",
         "agents/openai.yaml": "f2e3744d0fe341b6b25532c48ead045f2d8c41ea2c9c08e7be6da6229a119902",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/accrued-offsets.json": "c361ff46e46b10dc96e187cb0afe6c78342e42e3f35ee63cd715a6660d766a74",
@@ -4656,10 +4656,10 @@
         "tests/test_multistage_recourse.py": "6205f08b0149a4f6227cfdcdc9c28a6d3b9b7a53a1d86a4142295d60690dbaa5",
         "tests/test_stock_envelope.py": "12de2bab4abf2f0864cb03ff592243208692d05a821023ace00d4c4338d8b241"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "robust-intervention-designer",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "f60bd76172bd968e63d3da4b00143edde1bd79d83f7ed91c62457282ce9e4aea",
+      "previous_file_map_sha256": "78d6a19fdf80dd49eb94af5a1a2ce7b807fd940a3e65db6abb603174b1d1cc6f",
       "source": "provenance/reconciliation/robust-intervention-designer.json",
       "status": "ADMITTED",
       "version": "1.3-local"
@@ -4802,8 +4802,8 @@
     },
     {
       "files": {
-        "README.md": "dd319592393fce2b937e1b08ca8cd1b773f8766bbf8209e50063c986a3176d16",
-        "SKILL.md": "56116668f88d0161aadf91f22436c88a8ba60c851c15ac810c613aa071af812b",
+        "README.md": "d55b217c178cd4b72430cde5481d4b0567d103556b0461c303ebb7afb1e657ab",
+        "SKILL.md": "965c7976489c848d91816f4f0a57c12251922b1bb840b74eabfb6f31de95728b",
         "agents/openai.yaml": "3e9964f8ca85f3014cc3038e305f764ef24f319541819602de947a06914a08af",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/adaptive-routing.json": "f49bc2cd01877ffa1cc5e7cce9b0eeeb5c16bb27962166a313ca436c499e3bd4",
@@ -4848,10 +4848,10 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_fault_domain_design.py": "5e79a8f0c59d012c5886c3f9874b0de76906f6799fd79aa29974b359c5b63242"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "scientific-experiment-architect",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "7230ec68480c5f36d783759c0f7e88efff4c219d9348a695428c47fdf19b81df",
+      "previous_file_map_sha256": "967bb4e8320bff98e4828e1bc5080e89e8530cb539b88382466b6f12800b71c1",
       "source": "provenance/reconciliation/scientific-experiment-architect.json",
       "status": "ADMITTED",
       "version": "1.7-local"
@@ -4878,17 +4878,17 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "6a355937a7b12f648351dbd28f55c9a1e707ce0782515209be2f02f7c9daf36a",
-        "SKILL.md": "b8a1f36c4c395576477f097d4ab31fa50b90d3892f048c479f77b3bcb847efa4",
+        "README.md": "37817ad087be8da534ca73a20751870a9ba9df51d8d60c398c18be6a7bcb87b0",
+        "SKILL.md": "fa287782736679fa72484b86ab43bec0a47afef2e88ea1e8bf4fcda2400e7f6f",
         "agents/openai.yaml": "0a0918e890d63cb11bcb80c309701e585c3544a2cb16c1c34ccc880f5309d1df",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/authority-action-enforcement-w4g.md": "01a592b9faddcd8140a7f8f84c5a3fb371e00e1324d842bd431c8403db6eb392",
         "references/security-checklist.md": "245d90c26eabc65d4a6858a20085f152954e45f9742904193ef849b745a42757"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
       "name": "security-and-hardening",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "c9c54a8319055a659689b70cd4673e5b078bb9453f24672892c69c96b767dcc1",
+      "previous_file_map_sha256": "ad1dea1e259126260988c02dead22e45f39a123dbf277defcc6d4aabeeb273f8",
       "source": "provenance/reconciliation/security-and-hardening.json",
       "status": "ADMITTED",
       "version": "1.2-local"
@@ -4967,7 +4967,7 @@
     },
     {
       "files": {
-        "README.md": "248ae0eb9414c6ab17dd71596f8512bb83052a5cbcf5792156871dccba98edaa",
+        "README.md": "01c96087c80a724310f18a431155a170dd95f4d6058ddf5da360eb146cf1d9d7",
         "SKILL.md": "90561c85327d71e7bf0f78b862c0186cf93a6c966cb51de6364dec6072df50bb",
         "agents/openai.yaml": "6f965304cb5cce9b52d0eeb041fe377ea9c37e0542e6964e010805f0c48597eb",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4984,10 +4984,10 @@
         "tests/test_hard_target.py": "9d8949030411647f54c1992de5765cb1f40fbfaf6ac3344944d77443d1724ebd",
         "tests/test_signal.py": "164acc9a33a5e506b444d1fbf5656dd93e2c763e9cd85d07e202ff376b5b6990"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "signal-inverse-operator-design",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "717a1f3284f4074c5b460151eb45453b2a1ffe81fb469d482f4a0d2222a46b5a",
+      "previous_file_map_sha256": "54a8cae0e7c171e24ba7a933a6c2776b1f407fa95aefdecf4a14c1b0e7d48f38",
       "source": "provenance/reconciliation/signal-inverse-operator-design.json",
       "status": "ADMITTED",
       "version": "1.1-local"
@@ -5017,8 +5017,8 @@
     },
     {
       "files": {
-        "README.md": "fff216e91bf399acf8a570a9a95017f3020f93369ed68cc5512492415aa57913",
-        "SKILL.md": "4858ec514cf40534c7a0746c686c8378f0bd529be744fbf15e023f5efa161637",
+        "README.md": "8b60c93babf8b4eb307c3e6e12a348ac7c070fdc8d783543b9e30b5df2282667",
+        "SKILL.md": "02e0a7f61c6fc15d78d1f9da06943fb193c7d5c9c3c30ae5e0f9f854aedab176",
         "agents/openai.yaml": "e04547587f1c259e32b20c0dbc0ec39ecfdb2bdf5733c9c698e6e24409a863ab",
         "assets/example_capabilities.json": "ce78671316d6517d860649ce5d5f91f983a3104405b48652550e8fce22478e2b",
         "assets/example_event.json": "f40e6af071e43641d5e4bd878f6f1add3d34ba966a1fbbb32825aee7282ada65",
@@ -5040,10 +5040,10 @@
         "tests/test_convergence.py": "59bb892f801b4dabf22200a2f0a2c13965e216d84506ab9c772d7bad01942baa",
         "tests/test_snapshot_reconcile.py": "6d7ee847c26db0e129ed4eebe3c45a3fa2ad41d7babda6a032cb88fb983d4514"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "skill-library-governor",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "4da8a89dc752070256c1869e97ea0ee30d9e8543aa95b3017e779288770c9f7e",
+      "previous_file_map_sha256": "b403e9d458c3e0abae80736edec2e314b9bf20e7e9e4d99d94b867cc5be4baa0",
       "source": "provenance/reconciliation/skill-library-governor.json",
       "status": "ADMITTED",
       "version": "1.4"
@@ -5051,17 +5051,17 @@
     {
       "files": {
         "LICENSE": "293158ad6d8a2b3fefd8483d3b5ec7229529971638c7082a70232aedaf6c7f5f",
-        "README.md": "23e9e33e2c17aba7a5bb7fa9e4db30f9539cd0358e222bb0137025d6e5926ab6",
-        "SKILL.md": "8a33f61a6d83bce373a825e2acea5166562f1e3b28a54e7521ce17e5dc61cdf2",
+        "README.md": "8ec01d9187feef07c70c6f9ad5124d71d99a739f07f78d5ddd24129534e908f7",
+        "SKILL.md": "f95bf685fe5ec0b4e443e58f50e64e3c09fd222d3bc27fbee961c20f9eecdee9",
         "agents/openai.yaml": "4d21993d3035b819bd8f38c4cec88ede05cfcd5ed7dc20638baa8eff4a55eee9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/diagnostic-evidence-w4f.md": "cfdd3e774ae016577a5aad826b3dc77a1c295d371c602c480eee6f0bf6e2ed28",
         "references/diagnostic-methods.md": "9461c1eb2a6b021bb2f5a91bb405b4d6576c1ba632d786b5b761bb08a693405e"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
       "name": "skill-optimizer",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "ae077f8d6ff8f9307dadb6611b954db71c726147c9678d4e530a469470cec40a",
+      "previous_file_map_sha256": "b0c88438a5a3010f63211afceb20dfab87a042c9e80fcff55d2bfe2cf500d408",
       "source": "provenance/reconciliation/skill-optimizer.json",
       "status": "ADMITTED",
       "version": "1.2"
@@ -5201,7 +5201,7 @@
     },
     {
       "files": {
-        "README.md": "e6abfdffcfd6cac077e90c74f279c4a9a0d448901b44726a9598318d5346db48",
+        "README.md": "028582f44838b5acfd7bcc3cd4efcb4f2ba004b056b83cc1ddbf3f33166f6376",
         "SKILL.md": "10501e5bfc6efa62107a2760088d259dbeacca0a8765a7610028c57d9d4d7ad6",
         "agents/openai.yaml": "d5d6c3881f0e93877e6d736b190308a2b7eaea18c122d9ba20a168bea7dcf842",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5256,10 +5256,10 @@
         "tests/test_rewrite_modes.py": "55251fccdb541a0ddca984f86e83414a34e16ef50428d2a39c9b4ec3306ae15f",
         "tests/test_route_projection.py": "f6ff6978848a0f5f6707da23cde13c367d09cb80401a418768072eb265356402"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
       "name": "source-mining-and-transfer",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "c6d8760f347307d398ac6cc1861fa3db5553ef53c1131c8d95b263c26275a4ef",
+      "previous_file_map_sha256": "7707e6762c0a2c31dda930c9e26ca53ffca52386855bb2289d3a60dbf8e80955",
       "source": "provenance/conversation-integrations/ACK-PUBLIC-SUMMARY.md",
       "status": "ADMITTED",
       "version": "3.18-local"
@@ -5295,8 +5295,8 @@
     },
     {
       "files": {
-        "README.md": "d5e4b3d4732d208d14185eb896388bbe7fa9f5a8775a28a0ea5447d10abe6e60",
-        "SKILL.md": "2c0bf09947e760676925c711af117dd9b66adba0367f1cac64fc5b76f110b21c",
+        "README.md": "42c71f55139a46cb73d669ecf5c6965adcf23548acdeab41c76a33456817575a",
+        "SKILL.md": "b78db46d97148e3347e6e86458f2e310422653ae7fbf929bbd2d4af8a452dade",
         "agents/openai.yaml": "fcfc162e75fb8240ec22b115994e3b109a9083a981f826e1a985eed2ef8e896c",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/cycle-augmentation.json": "a6f2adfba98b4f3ef9b8b3f7f75289acde426f5fe69e5e2419831dc40a03ed22",
@@ -5312,10 +5312,10 @@
         "tests/test_mass_robust.py": "7e08f1cee248bf3611d5245abddb232eed354997432b10ba19ddebd4b40ef37a",
         "tests/test_spectral.py": "3f3acd04793e606d044531baf14120b8cbd7594ebbe5155dd7e23f2592282fd8"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "spectral-graph-and-operator-design",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "412f1ca92771dfebe8abc26d91d7eb97164ed683084bba3757d661e9def2a2c0",
+      "previous_file_map_sha256": "c956a7bec7c2413b35364ba10233ae6a679eed14e5848ccd1f13e2c14ecdc09e",
       "source": "provenance/reconciliation/spectral-graph-and-operator-design.json",
       "status": "ADMITTED",
       "version": "1.1-local"
@@ -5348,8 +5348,8 @@
     },
     {
       "files": {
-        "README.md": "aa45823020995001da5adfb3f5ec8e3a0fa43ed5cd3798e0d324eb417f0d80b0",
-        "SKILL.md": "9e80ad5fb51355b7b12e8a362843a6c49a3224d48513b7e4e5872c264081a9c1",
+        "README.md": "65e9ed64d6eea84b34bdaeb96f0832fa70a25399287f8165b5bb7611476b1490",
+        "SKILL.md": "004ecfe81d549ecf369937358a0a9ffd4a4610a1e4dbeb3b11d48a6093fa50a7",
         "agents/openai.yaml": "ee20b67fb9bfc6b6333c20b89128b74116d978f6dfed41d42936553558780153",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/belief-noisy-probe.json": "56d00aa2e39ed64baa3ddb43fda731a15bd43024426347fd71e08f4b97e55eb5",
@@ -5371,10 +5371,10 @@
         "tests/test_conditional_risk.py": "55878c990ab56e2bd669568dac5d5c5cad5f1312077d682e2d7596cbd154f77c",
         "tests/test_policy.py": "1b118a9fcefe4f91f074460e8f8706b457c8895a26e93454e2a51aa0119071c1"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "stochastic-sequential-decision-design",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "1b20128daaf183bed4d150ab70c12b721f0fc8dc0f7682e5b73d1268fc52d1a1",
+      "previous_file_map_sha256": "d328d496f4de0dd328d63a40a38ee414e8b67af620bf19049afc04d1de1608d7",
       "source": "provenance/reconciliation/stochastic-sequential-decision-design.json",
       "status": "ADMITTED",
       "version": "1.2-local"
@@ -5523,8 +5523,8 @@
     },
     {
       "files": {
-        "README.md": "b4075dd99583f82710f1e8876366fdc28494ba1602951dbd2ae9096f08c522ce",
-        "SKILL.md": "e9bd9c772e6730485f6b906587b4a9132a37629174a28e874278a4024e10808a",
+        "README.md": "a4fe999617508f48dc117a7d002a5f7620c936fea795370e0762f4ebaea7d8c4",
+        "SKILL.md": "16c4c2b12e7d60478ca01d18097c33d4d0a2b0e03ec7a48f242e215d03d1bdbf",
         "agents/openai.yaml": "946b1a3b1498275942494f6f1bedad3c4b3480b10f8ca70becd3e2dcab359051",
         "assets/educational-visuals-r18/ASSETS.json": "cfe9c868813d21cdde98b21feb9d7450cb96d0c95486d76a76bce13e0b401d76",
         "assets/educational-visuals-r18/beaker.labels.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -5646,10 +5646,10 @@
         "tests/test_visual_assets18.py": "d40b0efba0728c50601eaafed6089418e355911d4a8575c8b11f68752c4139f0",
         "tests/test_visual_workbench19.py": "5e2885a9212f113051f9f5fc8b74d2da4740212c2f0e5602c5c1eca74d73de36"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "technical-diagram-and-arabic-publishing",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "4056933043e52e694ec7297006d873e2cb1abec3f33ddbaf9206eb3492083d8e",
+      "previous_file_map_sha256": "f08da7f68b787b1d287249c2e6bc49a28c2951cf1f849fe0dbb3970eef8d37a7",
       "source": "provenance/reconciliation/technical-diagram-and-arabic-publishing.json",
       "status": "ADMITTED",
       "version": "V2.5.1/R28.1"
@@ -5696,14 +5696,13 @@
     },
     {
       "files": {
-        "README.md": "3126448b02b1cfcc1e8bed49014137e51754ab121c2ea511034acede4c4e4a33",
+        "README.md": "2b7aeaeec85ea1ecbba5172c861a77ddaf11e04e75e435f0688b6262195d616b",
         "SKILL.md": "29f950cb18759dfe0fd2fb7d428de5e21e2a1ae5b31838b88c6eabdb5349efcd",
         "agents/openai.yaml": "7e389bfda903573476bca667b1db348ff879a706ed312c92f8257b1fabe78927"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Curated source-derived general core only; protected fixtures, unpublished cases and advanced source scripts excluded; no exact source equivalence or runtime benefit claim.",
       "name": "three-layer-semantic-learnability",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "d729eb6e10dbe0ac786a83a099e68f4fb111bdb27b3f76e6b30d176773ae6373",
       "source": "provenance/conversation-integrations/THREE_SKILLS_SELECTIVE_ADMISSION_20261218.md",
       "status": "ADMITTED",
       "version": "unversioned-core-port"
@@ -5787,8 +5786,8 @@
     },
     {
       "files": {
-        "README.md": "52d2c6334749dd918d6f9f473dc3b47d6dd5f1213fff19449cdfe6636f679218",
-        "SKILL.md": "8300c5a23f77b6d9eb42d0fc7195a7036d8d93893e817d8e3554023ab05d2983",
+        "README.md": "464c678a8e70e65f4a0e3de85a426bd42a94a9b25dcc998a1c59fe2a91883981",
+        "SKILL.md": "f294215e0c63583075a6edca1f748359aea5a8c905419c71697ee65547328810",
         "agents/openai.yaml": "e5d4fc5bc9a0c58b0d7e02e3744915aada0d0fab53696d4be7b757822c584b30",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/mixed-source.json": "0748fa6f539e108f9f81b9984d020616d3264d5b2c4f07b98a2c67f7bfa82044",
@@ -5799,10 +5798,10 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_source_projection.py": "f2d3dc3ad31ea9e583dbc59d0505963737078cd18809aeffd4e96e7b943d58ae"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
       "name": "untrusted-source-boundary",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "713fa06e229b8c6771b43d229777f744bc6766ea4313275ae89d077cb5c29ce5",
+      "previous_file_map_sha256": "d526dfbbce2ddf49799cd32f5446205c4721ec068d76b639ac56760528c6c75c",
       "source": "provenance/reconciliation/untrusted-source-boundary.json",
       "status": "ADMITTED",
       "version": "1.1"
