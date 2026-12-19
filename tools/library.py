@@ -155,12 +155,21 @@ def import_seed(root,path,expected):
     check(root);return result
 
 def reindex(root,name,note):
-    root=Path(root); c=load_catalog(root); r=next((x for x in c['skills'] if x['name']==name),None)
-    need(r is not None and r['status']=='ADMITTED' and note.strip(),'explicit admitted owner and reason required')
-    p=root/'skills'/name; new=file_map(p); frontmatter(p,name)
-    for rel in new:
-        if rel.endswith('.py'): ast.parse((p/rel).read_text(encoding='utf-8'))
-    r['previous_file_map_sha256']=sha(json.dumps(r['files'],sort_keys=True).encode());r['files']=new;r['last_change_note']=note
+    # Accept one owner or several: a multi-owner change must reindex atomically,
+    # because the closing check would fail (and roll back) on every owner not yet updated.
+    names=[name] if isinstance(name,str) else list(name)
+    root=Path(root); c=load_catalog(root)
+    need(bool(names) and len(set(names))==len(names) and note.strip(),'explicit admitted owner(s) and reason required')
+    staged=[]
+    for n in names:
+        r=next((x for x in c['skills'] if x['name']==n),None)
+        need(r is not None and r['status']=='ADMITTED','explicit admitted owner and reason required: '+str(n))
+        p=root/'skills'/n; new=file_map(p); frontmatter(p,n)
+        for rel in new:
+            if rel.endswith('.py'): ast.parse((p/rel).read_text(encoding='utf-8'))
+        staged.append((r,new))
+    for r,new in staged:
+        r['previous_file_map_sha256']=sha(json.dumps(r['files'],sort_keys=True).encode());r['files']=new;r['last_change_note']=note
     path=root/'catalog/library.json'; old=path.read_bytes(); path.write_text(json.dumps(c,ensure_ascii=False,indent=2,sort_keys=True)+'\n',encoding='utf-8')
     try: return check(root)
     except Exception: path.write_bytes(old);raise
@@ -169,7 +178,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]); sub=p.add_subparsers(dest='op',required=True)
     sub.add_parser('check'); q=sub.add_parser('package', help='build a scope-eligible adoption package');q.add_argument('skill');q.add_argument('--out',type=Path,default=Path('dist'))
     q=sub.add_parser('import-seed');q.add_argument('archive',type=Path);q.add_argument('--sha256',required=True);q.add_argument('--apply',action='store_true',required=True)
-    q=sub.add_parser('reindex');q.add_argument('skill');q.add_argument('--note',required=True)
+    q=sub.add_parser('reindex');q.add_argument('skill',nargs='+',help='one or more owners, reindexed atomically');q.add_argument('--note',required=True)
     a=p.parse_args()
     try:
         r=check(a.root) if a.op=='check' else {'package':str(package(a.root,a.skill,a.out))} if a.op=='package' else import_seed(a.root,a.archive,a.sha256) if a.op=='import-seed' else reindex(a.root,a.skill,a.note)

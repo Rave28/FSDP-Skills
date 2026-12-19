@@ -6,7 +6,14 @@
 - Skill references inside descriptions now use real hyphenated names everywhere (18 underscore forms fixed), so literal name search matches them.
 - New static contract tests (`tests/test_routing_contracts.py`): description length limit, hyphenated references, Composes-with references exist, and every Skill shipping tests is exercised by CI (owner-scope exclusion documented in the test).
 - The Bayesian contrast construction no longer needs sympy: exact rational RREF pivot selection and Gauss-Jordan inversion with the standard library only, verified against a sympy oracle on 600 seeded cases including rank-deficient nuisance. This was required for CI, where sympy is not installed.
-- Evidence: the four newly covered suites pass locally (264 tests), library and catalog checks pass, root suite passes. Static/CI evidence only; no routing-behaviour or outcome-uplift claim. Note: two description lines also change in the lived-need PR (#183); whichever merges second may need a trivial rebase on those lines. Rollback: revert this PR.
+- Evidence: the four newly covered suites pass locally (264 tests), library and catalog checks pass, root suite passes. Static/CI evidence only; no routing-behaviour or outcome-uplift claim. Rollback: revert this PR.
+
+## Unreleased — lived-need and speculative-system construction (five owners)
+
+- Add optional lived-need / speculative future-scene construction to `fsdp-creativity-first` (v3.8: situated activity, scene-to-functions translation, joint-instance check, simulation chosen by disputed claim, simple/non-AI alternative, burden shifting), reconciled into `be-creative` (BC-5.4, future-scene move), `entrepreneurial-product-discovery` (v1.3, lived-need and quality-of-life discovery before offer testing), `gap-to-innovation` (v3.7, multidisciplinary interface ledger and shared-instance stress case) and `source-mining-and-transfer` (v3.19, receiver-need and incumbent naming). Each section is optional with explicit nontriggers; a fictional scene is a design stimulus, never demand or feasibility evidence.
+- Descriptions of all five owners now carry the new trigger vocabulary within the 1024-character limit, and named handoffs point to `human-centered-service-architecture` (lived-journey evidence), `collective-constraint-feasibility` (quantified joint feasibility) and `entrepreneurial-product-discovery` (demand/payment tests) instead of duplicating their contracts.
+- `tools/library.py reindex` accepts several owners and reindexes them atomically; previously a multi-owner change could not be indexed because each single-owner reindex failed the closing check on the remaining owners and rolled back.
+- Evidence: static routing-probe contract in `tests/test_lived_need_routing_probes.py` (5 positive plain-language probes against description vocabulary, 5 negative probes against explicit nontriggers, handoff presence) and a batch-reindex regression test; library and catalog checks pass. Static checks only: no routing-behaviour, novelty, demand or outcome-uplift claim, and no frozen evaluation changed. Rollback: revert this PR.
 
 ## Unreleased — integration improvements
 

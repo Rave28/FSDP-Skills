@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Mechanism Bridge Validator](https://github.com/Rave28/FSDP-Skills/blob/main/skills/mechanism-bridge-validator/README.md)
-- [FSDP Creativity First](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-creativity-first/README.md)
 - [Constraint-Guided Constructive Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/constraint-guided-constructive-synthesis/README.md)
+- [FSDP Creativity First](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-creativity-first/README.md)
 <!-- END GENERATED SKILL GUIDE -->

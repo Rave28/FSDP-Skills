@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Plain language: find a new scientific idea, hypothesis, representation or approach to a hard problem. Develop scientific questions, mechanisms, representations, constructions and useful consequences in FSDP. Use for open invention, a scientific problem, improving an idea or selectively reusing a creative operation. Do not trigger for routine lookup, file packaging, frozen-study administration or a skill-benefit comparison alone. Ownership: substantive scientific or mathematical invention; use be-creative for light creative tasks and frontier-scientific-discovery-protocol for frontier research programs.
+Plain language: find a new scientific idea, hypothesis, representation or approach to a hard problem. Develop scientific questions, mechanisms, representations, constructions and useful consequences in FSDP. Use for open invention, a scientific problem, improving an idea, broad lived-need discovery, or speculative future-scene construction of physical/software/human systems. Do not trigger for routine lookup, file packaging, frozen-study administration or a skill-benefit comparison alone. Ownership: substantive scientific or mathematical invention; use be-creative for light creative tasks and frontier-scientific-discovery-protocol for frontier research programs.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

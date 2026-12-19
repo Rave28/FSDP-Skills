@@ -1,6 +1,6 @@
 interface:
   display_name: FSDP Creativity First
-  short_description: Develop useful scientific ideas and constructive consequences
+  short_description: Develop scientific ideas, lived-need and speculative-system constructions
   default_prompt: Use $fsdp-creativity-first to develop this question using any useful
     strategy and check its consequential claims.
   icon_small: assets/icon.svg

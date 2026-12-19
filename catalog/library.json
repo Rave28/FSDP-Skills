@@ -10,10 +10,10 @@
         "references/acceptance-matrix-example.md": "bfd21c31eca3460bea4c9ed5debe51ba323cb7b526b1e93a27721b88a32bd655",
         "references/routing-cases.md": "8b4cde8f384c09e183c5ab6ea5fc0ebf90e87d8ce5ca7011b357dbcf18216772"
       },
-      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "acceptance-evidence-trace",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "8fec8a2856053445bc3b7a72363f2513e11297d77257784ad2d8919cc49cb460",
+      "previous_file_map_sha256": "af07131e30e51a3c93e4ef312d7c4ccd23b70eaa192d7ebfe15577d33f4e390a",
       "source": "provenance/reconciliation/acceptance-evidence-trace.json",
       "status": "ADMITTED",
       "version": "unversioned"
@@ -283,10 +283,10 @@
         "scripts/workbench.py": "c0f9be8f061fd38864794208aa79f9ea21c598d50af6c3b789a84932d8aa61af",
         "scripts/workbench_demo_check.cjs": "4dfda23daca78a062fd28e70116bfc39f0ce83e3d088c0cb9a6b371abe291623"
       },
-      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "adaptive-interaction-design",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "979256b6c9ec2ffe4f28e0393db9cd18a6b2822496a231c4dbecb3fd3414d9c2",
+      "previous_file_map_sha256": "397b0ccccfc30fe3129ba03c7d9c5bca79028c4e9399ea3830cd3755d18986dc",
       "source": "provenance/conversation-integrations/PKH_EDAR_AID_20261203.json",
       "status": "ADMITTED",
       "version": "2.18+EDAR.1-KT.R2"
@@ -300,10 +300,10 @@
         "references/knowledge-transfer-operations.md": "d6290c545cd70423feed140d3b5c07cfe2d04e9bfa6cb2585c18d91d82a95760",
         "references/research-and-repository-findings.md": "7e0f0528f6b8fb380153e982fa3c468a65378d6c8901d1986aa91aa6917a3361"
       },
-      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "adaptive-reasoning-resource-manager",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "d85e70aef795efdac5352c6333377496bf8f65176a5021b753ecf2898b5b3151",
+      "previous_file_map_sha256": "6a08701796a1f518c8c7a770772c10d3e2676420e002f2e1f956d07ad7de90ad",
       "source": "Owner-authorized 2026-12-18 local skill.zip sha256:2359c99c10ad2ef4c085c2dffc2aed388af235546273a5609d5fed4eb7790d2f",
       "status": "ADMITTED",
       "version": "1.0.0"
@@ -794,7 +794,7 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_bayes_criticism.py": "9890f2672f516e7c960f95d1ddeea9a16032804e9042ef3ff9c14813e3f854b3"
       },
-      "last_change_note": "Stdlib-only exact contrast construction (no sympy) so the suite runs in CI",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "bayesian-model-construction-and-criticism",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "6ebfc193a261b913b5371e7db59c2c00372c3eefefc3b71f9b27fc9ef038cdfd",
@@ -804,8 +804,8 @@
     },
     {
       "files": {
-        "README.md": "fcfbf0d258b4324e1e0f73ec74d059a08fa9858bd7d4648eb9c6680bc4c921f5",
-        "SKILL.md": "19ce6790fd94b4e79419b73416f4151179658ceaff555be2f5b81b967760652c",
+        "README.md": "1674e55d8bdae717d527cf250145ec6089970c2765fbbcaa1d78259bbe912893",
+        "SKILL.md": "d56443c353d3ee8855e6d9ce79e59dcdf001f2cc73639cd8d6df546b301c9c2b",
         "agents/openai.yaml": "b22944c783e7bdfadd578b6f021ab9dc8742f073da97f862a10aab8c52b565c9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/CHANGELOG-BC4.1.md": "e18713f6b4b75fcc14560f904e82af7545d6a036b52ad6963cb2d92b462083cd",
@@ -861,7 +861,7 @@
         "scripts/test_frontier_audit.py": "922b3a305e41fe768761571230ddc39c6f7a2888f7f65a9294ea261dc782734c",
         "scripts/test_stepping_stone_diagnostics.py": "6873310b4301fea2e3f0284481701af5bc4977746d76109caffbd5e70734cbcc"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
       "name": "be-creative",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "97080aafb107479427cbf1b9674e48033656839978f26740b1add5ee85eed5e1",
@@ -987,7 +987,7 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_finite_binary.py": "a7826979d4fdf07b75890cfabb70fc93ba8cd63dabba7baa87c5d860cacb5835"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "causal-effect-identification",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "794ec7c8fda72428d626176216ec23b98e95edc8e05f57375e8483c0ee2662fb",
@@ -1013,7 +1013,7 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_conditional_reopening.py": "6bb182650c80428347e2cb4b5b974b90f04f443bf7e9705ba41899b7e866a5d6"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "causal-structure-discovery",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "4ec734442c13a71deec34cabe8a02f88ce16f5bf4faee93ddf9daad0c077d699",
@@ -1450,7 +1450,7 @@
         "scripts/retrieve_local.py": "866ea45790fc81a796df73a56f852d163e406eb7ab1eec24b739cb609e4fafa1",
         "scripts/test_retrieve_local.py": "c6b55b35306c8644917cb4e1a9969814186ba270bb7350375bc3bbea9ec72bd8"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "context-continuity",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "123c487c174a457d4807a1e74588ff0600090aef98da8b2a9319d2e9cd56078f",
@@ -1526,7 +1526,7 @@
         "scripts/test_project_recovered_context.py": "91943ba5009c8c09ac7c1b9d5eacc51374dff1f51346876e3133ff292cac1d9e",
         "scripts/test_retained_support.py": "f45211ae7382169152e5ef421953f316746de3ff3a9c4be8b7c800348364feb6"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "last_change_source": "provenance/conversation-integrations/PCC_01_20261212.json",
       "name": "context-engineering",
       "native_installation": "NOT_VERIFIED",
@@ -1604,7 +1604,7 @@
         "scripts/test_recover_context_publication.py": "cc0542dbbf9b23372f96cadda300b6927b50ae836539209f778c62d351b6d69e",
         "scripts/test_recover_projection.py": "8742ab365ecaf13e70e6ab44ded95b6a288108510aca9be179764bcf630362bf"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "last_change_source": "provenance/conversation-integrations/CCR_02_20261212.json",
       "name": "conversation-context-recovery",
       "native_installation": "NOT_VERIFIED",
@@ -1629,11 +1629,11 @@
         "scripts/monitor.py": "cbdf16046f8c91489841513a4f9de7352b6db3faf1aa109b8eda938412fcf393",
         "scripts/test_monitor.py": "1b80eb68bfabc38ea11840b16b9a53fb05c32cc293d98286831bc1f3755af8ae"
       },
-      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "last_change_source": "provenance/conversation-integrations/PCC_CONTINUITY_RECONCILE_20261212.json",
       "name": "conversation-continuity-monitor",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "15c053f3d155a6f822f49f916edabb224b2e43f2d6f5b91d1089f09de034dba6",
+      "previous_file_map_sha256": "f26691bcc7e1eead36b667c562853590adc3895f99addd894b9800a1f0e2eb75",
       "source": "provenance/reconciliation/conversation-continuity-monitor.json",
       "status": "ADMITTED",
       "version": "1.0.1-local"
@@ -1899,7 +1899,7 @@
     },
     {
       "files": {
-        "README.md": "44a9f1ec0ca34fd19bc1e4875ced8be33a2149775a67fdfe15734ce2452c1dcf",
+        "README.md": "967bde88ebc3e825683d925ed3fb8c7635b18805a69553275207382678b1d5de",
         "SKILL.md": "e758c5c19e60c6fd3df76c7c651801f54bb8611ba81e71156230f89d526acbbe",
         "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2211,9 +2211,9 @@
     },
     {
       "files": {
-        "README.md": "64ec537fed47bc364a7ec6478631281eaa0e2aac8c2b6e654d987110918c2aef",
-        "SKILL.md": "f517f5d3cf390d64ffffb524d3a54d791bf9bd4d2e564c02b94d117d82a7c715",
-        "agents/openai.yaml": "d3db2c9a20940a934a67092fbe827b8e29c826e7da3a31c80ca290edc6541b85",
+        "README.md": "65ae9d1e41dbdb988f3c164c39a065faf77b3e8ca485849959e3ce4d5bbb4f44",
+        "SKILL.md": "48f8eed74b41d40725d2106b4da15f232ae859733a588203e440085a3a0d484d",
+        "agents/openai.yaml": "efa79063b8fed19da3997f42cc325137c2a7653afbd6c803968ceae52d5c42c6",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/accepted-orders.json": "55d9fde8d0f53134c00f079fea6f2d0934475596dfdb5d72d5ccb729a80eccdc",
         "examples/synthetic-offers.json": "b589408ecfc99e0dcb9ec6379c6e1f612bf954fc2e796324f15215155be4d6a5",
@@ -2229,10 +2229,10 @@
         "tests/test_offers.py": "7486a152773e8028f1a761cc945dda8648241adff3525deeda1ce4370eba4f84",
         "tests/test_order_admission.py": "5763d4f7972ccbd2b40ed9e1bb8999871ef781908174c622daf56186db89f11b"
       },
-      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
+      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
       "name": "entrepreneurial-product-discovery",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "8a253a6e4b9512e0b88c2d83887d85bfe2f02094439bb9c674d0244e9f041ae4",
+      "previous_file_map_sha256": "45e71a1b1bb8fab027a567c13d0af9231ebd8854a947210c40e0408812f28f91",
       "source": "provenance/reconciliation/entrepreneurial-product-discovery.json",
       "status": "ADMITTED",
       "version": "1.2-local"
@@ -2299,10 +2299,10 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_lineage.py": "175ceb844b9fbbdc6fe1efbc307ce186bb98a49f49f366d0990e7182457036cd"
       },
-      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "evidence-claim-lineage",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "3ff3e4aeaefb4e16482aecba73874de51fe986a0bc48494cc83671c72ddfe3a1",
+      "previous_file_map_sha256": "6e02713aa4093cbd1cdd0becc7633a5b9fc215bed24043fa4a61ab9726220be9",
       "source": "provenance/reconciliation/evidence-claim-lineage.json",
       "status": "ADMITTED",
       "version": "1.2"
@@ -2564,7 +2564,7 @@
         "tests/acceptance-prompts.md": "8e41e7aed7c6baaf8d6db98b3c05f1548d5bbfeff3a1357a9010d680272caf27",
         "tests/test_order_probe.py": "b09b457539f990e8e982e764161f8e2ddd856c3a1242e134cbd292e17f287268"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "frontier-scientific-discovery-protocol",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "9a902eb9246e23e67931d05f0daac0c104686db7fdee502907d88a3d1ca279c7",
@@ -2596,9 +2596,9 @@
     },
     {
       "files": {
-        "README.md": "91dcf17f3e34c302ab90ea0448c55658798b8a0eabffabd8256366d6ca8e3130",
-        "SKILL.md": "01cec75eacad51f4c9d5e98c8239b0ad9b56a6ae2cc87a2a59cd40e90045e767",
-        "agents/openai.yaml": "bb8e07ef1445e57aef58713ae26180c2ee0681bdc446439eee4f1f3f14306c2f",
+        "README.md": "739f3e6dd826907efb61cfd0de34251a2325e46014957742432ba582ed60a3a9",
+        "SKILL.md": "0cd577b545bbab259ee711bb70982f5ed6fef14fc89b2ef7bddcba762e814930",
+        "agents/openai.yaml": "811ec3820620d0a2fb8f59be7f378849178dbf62a1718d14346fc902a267c70f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/adaptive-reference-calibration-v15.md": "ca7eacf03f60cfd327fa028e3c0ff02a1f2b40d8babe5eedf9c3967c63faa138",
         "references/assessed-operations-20261115.md": "bb36610b9b8ac5eff4335375c99031818f5a3f4abfb1b8e0e8e6466018608ef6",
@@ -2635,7 +2635,7 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_moment_slack.py": "6b9dae49a6e2a9d7bc9350d53e68fb69c9fc1043faeb3c46c743cc70fc246fec"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
       "name": "fsdp-creativity-first",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "447c4285d7754e9ec7d505b594de49d8b14cf65d4558da64541fca3ae8286065",
@@ -2726,7 +2726,7 @@
         "scripts/test_rowspace_target.py": "fb08ca0d4c1d001610c75f97251904ccd68ef81c445e78e236e002e61be6b7b4",
         "scripts/test_shared_calibration.py": "4d781891db4aa5aab5f5166537aa8c1e17ec4502c30fee241d6c4de101306854"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "fsdp-observability-design",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "85f7ef95fa35cb0b733a1cd7c6ca86e806fcf52e2c614621f921ca0176a18bda",
@@ -2764,10 +2764,10 @@
         "tests/test_planned_contrast_bounds.py": "10138a01473dc2b83ee0b51e9cc655d17ea8566f1ae2dd833b376138ee028961",
         "tests/test_regrade_local_pairs.py": "6530c613152e41e68fafd3c38a3e9f5ecbb2f5740c708833d12559eca5aa7265"
       },
-      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "fsdp-skill-evaluation",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "82db25f0b57a39a6526630827f57dbba5346056cb053d23bec69bd035e00036d",
+      "previous_file_map_sha256": "ab53e522f456eb0e10edeefdd101953cf3a53e0037750d6b3ab09cfab525236f",
       "source": "provenance/reconciliation/fsdp-skill-evaluation.json",
       "status": "ADMITTED",
       "version": "3.5"
@@ -2852,8 +2852,8 @@
     },
     {
       "files": {
-        "README.md": "f3ef98143baaf68b2e87a68c6b42916544db2706fdeed1608e1c9f9a4bea438f",
-        "SKILL.md": "6c541d51f927c516f8654d019216bd8b8a820e8c45aee9c0dfc2dd537cdca7f3",
+        "README.md": "9dc3d85d3364cfdeab4c72959192bfc878c50f35b5aa339fa5e11b2ca27d2d3d",
+        "SKILL.md": "db9c5a5642013f17f35f98c47edb97ff62ab388d5e2fbedcc943003cd70b6b5b",
         "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/continuous-readiness.json": "827c3ec68af0e726b7fb4609757fc3fecf2b6c6980df9c1f00fecb8f632259c5",
@@ -2867,10 +2867,10 @@
         "references/morphological-composition.md": "c861c336cd50add1f2be413836951ae46d8275199fa9ed0025144d7694f4dbf8",
         "scripts/functional_split.py": "f8ab6501043512f1774d8b9f5aa8f12be940e6bb957e14f50b795b4c27c62b33"
       },
-      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
+      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
       "name": "gap-to-innovation",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "4b2e061d6201938b70569cf524282a04e145d9c9d4a77746d3a242a266fe5c30",
+      "previous_file_map_sha256": "47c57aca7f9c0b67a5889a3d9a8da5eeb92141dc5346fdb9cb637a79a2a8e024",
       "source": "provenance/reconciliation/gap-to-innovation.json",
       "status": "ADMITTED",
       "version": "3.6"
@@ -2970,11 +2970,11 @@
         "scripts/pkca.py": "2506dd13bd7369f4931689a7ccf2de5cbf8b50ad887b09dfb652c6094fb762d8",
         "scripts/test_check_return.py": "a16d9be89c4e0260a8731d61016a5b7235197092fa8befebc2d240abdb145a8c"
       },
-      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "last_change_source": "provenance/conversation-integrations/PCC_CONTINUITY_RECONCILE_20261212.json",
       "name": "goal-continuation-sentinel",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "66d88acff675659ff34a20295cc47da1953118e1b222308bdc8d24f1f8341687",
+      "previous_file_map_sha256": "f2d4e94002f6b7f378e15867b5700ee7fa20f4fc65c45bc1eca058d190df4a51",
       "source": "provenance/reconciliation/goal-continuation-sentinel.json",
       "status": "ADMITTED",
       "version": "1.5-local"
@@ -3408,7 +3408,7 @@
         "scripts/validate_checkpoint.py": "de5184879d5709e7a58ae58092f8ae552b79b6e3b0303c1807667c88b4c6c7ca",
         "scripts/workfront.py": "2650925cdd2aace0503fd5283249284c5fe3bc64711446ed486a45d575910bbc"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "last_change_source": "provenance/conversation-integrations/PCC_CONTINUITY_RECONCILE_20261212.json",
       "name": "long-horizon-executor",
       "native_installation": "NOT_VERIFIED",
@@ -3793,7 +3793,7 @@
         "tests/test_network.py": "21a4ccdca3eae1b713953ba64864683c1c2729b82a77c4c984b8755a861924e2",
         "tests/test_observation_network.py": "032aa7864918a386848a4038407a9f534dd69f5a97503150a1d920f5ba097226"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "network-resilience-and-design",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "492c31cfad1447085c9be3db8e4ffc7de1070d67fb32de133c519dad8efac406",
@@ -3904,17 +3904,17 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_projection.py": "4a793612f2af9186e9c2fe9683554a9827c460d8816592459a6f5d351f963484"
       },
-      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "operational-state-reconciler",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "ff0b8b44f7cffcacdf7b996a6612279616cd0bebabe72a2faa98a4c70d7697d4",
+      "previous_file_map_sha256": "1accc6fd7c2170ea50c7f4a9415630f0268058b3f7ffcfd80b617e2130548f12",
       "source": "provenance/reconciliation/operational-state-reconciler.json",
       "status": "ADMITTED",
       "version": "1.1"
     },
     {
       "files": {
-        "README.md": "56dd26f952250adcf8f48de636f49b21d89669fa1ca6e631f265763f2c5f6337",
+        "README.md": "f884fc6a96a1720288a11fad05b56be62a8c796016a95818788ac72f0fb9f026",
         "SKILL.md": "e6e5f11f6af3b09cbf57aaca61f55b8babdf7551e3b59b3bb904684c4ee3b0f0",
         "agents/openai.yaml": "b5e450aeabcfd960edfbc7468e55bca336a82fe20aa6b34eb94688074edade02",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4014,7 +4014,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "8f58bb45e1718aa926d823d297856c3f2281095221df51c653a6b5dd8885c40e",
+        "README.md": "bde7d40a1b9d732785573de2f2e2ce2be92269707861d7c9e666a1089f758414",
         "SKILL.md": "923166741c3cd0db9c6efcf78d4dcad05eef25d56dd83dec4a13d6ab6025cc10",
         "agents/openai.yaml": "955fa09e8d6f3beb875dfe383f73d84d2176a5364622908f2c1f3fe7bde1ad7f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4500,7 +4500,7 @@
     },
     {
       "files": {
-        "README.md": "c063cb85c2f8b2161b9b2249b6606b578ccce21a78415a96fac369f5982ec8ef",
+        "README.md": "fda5b3a55e74e17bce295bc7dbdd160d710fb8436bf49b7e817faf0a9f9c2bfe",
         "SKILL.md": "d4b31a1e60fae342bafb744578c5688cc7919c35520a48aea38a915445d936cc",
         "agents/openai.yaml": "e8dd537cbf1551071f6892508daf99b5834e127d8afdbf2f355d745c15d16c22",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4656,7 +4656,7 @@
         "tests/test_multistage_recourse.py": "6205f08b0149a4f6227cfdcdc9c28a6d3b9b7a53a1d86a4142295d60690dbaa5",
         "tests/test_stock_envelope.py": "12de2bab4abf2f0864cb03ff592243208692d05a821023ace00d4c4338d8b241"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "robust-intervention-designer",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "f60bd76172bd968e63d3da4b00143edde1bd79d83f7ed91c62457282ce9e4aea",
@@ -4848,7 +4848,7 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_fault_domain_design.py": "5e79a8f0c59d012c5886c3f9874b0de76906f6799fd79aa29974b359c5b63242"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "scientific-experiment-architect",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "7230ec68480c5f36d783759c0f7e88efff4c219d9348a695428c47fdf19b81df",
@@ -4885,7 +4885,7 @@
         "references/authority-action-enforcement-w4g.md": "01a592b9faddcd8140a7f8f84c5a3fb371e00e1324d842bd431c8403db6eb392",
         "references/security-checklist.md": "245d90c26eabc65d4a6858a20085f152954e45f9742904193ef849b745a42757"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "security-and-hardening",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "c9c54a8319055a659689b70cd4673e5b078bb9453f24672892c69c96b767dcc1",
@@ -4984,10 +4984,10 @@
         "tests/test_hard_target.py": "9d8949030411647f54c1992de5765cb1f40fbfaf6ac3344944d77443d1724ebd",
         "tests/test_signal.py": "164acc9a33a5e506b444d1fbf5656dd93e2c763e9cd85d07e202ff376b5b6990"
       },
-      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "signal-inverse-operator-design",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "54a8cae0e7c171e24ba7a933a6c2776b1f407fa95aefdecf4a14c1b0e7d48f38",
+      "previous_file_map_sha256": "717a1f3284f4074c5b460151eb45453b2a1ffe81fb469d482f4a0d2222a46b5a",
       "source": "provenance/reconciliation/signal-inverse-operator-design.json",
       "status": "ADMITTED",
       "version": "1.1-local"
@@ -5040,7 +5040,7 @@
         "tests/test_convergence.py": "59bb892f801b4dabf22200a2f0a2c13965e216d84506ab9c772d7bad01942baa",
         "tests/test_snapshot_reconcile.py": "6d7ee847c26db0e129ed4eebe3c45a3fa2ad41d7babda6a032cb88fb983d4514"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "skill-library-governor",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "4da8a89dc752070256c1869e97ea0ee30d9e8543aa95b3017e779288770c9f7e",
@@ -5058,7 +5058,7 @@
         "references/diagnostic-evidence-w4f.md": "cfdd3e774ae016577a5aad826b3dc77a1c295d371c602c480eee6f0bf6e2ed28",
         "references/diagnostic-methods.md": "9461c1eb2a6b021bb2f5a91bb405b4d6576c1ba632d786b5b761bb08a693405e"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "skill-optimizer",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "ae077f8d6ff8f9307dadb6611b954db71c726147c9678d4e530a469470cec40a",
@@ -5201,8 +5201,8 @@
     },
     {
       "files": {
-        "README.md": "76e17fb3023810ff981ea6e55bf61e5e7fa3e5ad0fa7220aa1dfbbf3c425c595",
-        "SKILL.md": "fbeeea2b127d667bd1bb4979ec1fe96f1fd32c8c62f5cc03e9b509a2da3cd3db",
+        "README.md": "e6abfdffcfd6cac077e90c74f279c4a9a0d448901b44726a9598318d5346db48",
+        "SKILL.md": "10501e5bfc6efa62107a2760088d259dbeacca0a8765a7610028c57d9d4d7ad6",
         "agents/openai.yaml": "d5d6c3881f0e93877e6d736b190308a2b7eaea18c122d9ba20a168bea7dcf842",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/aggregate-compatibility.json": "8c7fc88d211fa9759558bafe846516141e38c58e943eba3ff07bf4dcb42659eb",
@@ -5256,10 +5256,10 @@
         "tests/test_rewrite_modes.py": "55251fccdb541a0ddca984f86e83414a34e16ef50428d2a39c9b4ec3306ae15f",
         "tests/test_route_projection.py": "f6ff6978848a0f5f6707da23cde13c367d09cb80401a418768072eb265356402"
       },
-      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "source-mining-and-transfer",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "0c1613afadc516a29202cc04b29a8ad8fc75a34fb32d3d47521d82cc8778c290",
+      "previous_file_map_sha256": "c6d8760f347307d398ac6cc1861fa3db5553ef53c1131c8d95b263c26275a4ef",
       "source": "provenance/conversation-integrations/ACK-PUBLIC-SUMMARY.md",
       "status": "ADMITTED",
       "version": "3.18-local"
@@ -5312,7 +5312,7 @@
         "tests/test_mass_robust.py": "7e08f1cee248bf3611d5245abddb232eed354997432b10ba19ddebd4b40ef37a",
         "tests/test_spectral.py": "3f3acd04793e606d044531baf14120b8cbd7594ebbe5155dd7e23f2592282fd8"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "spectral-graph-and-operator-design",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "412f1ca92771dfebe8abc26d91d7eb97164ed683084bba3757d661e9def2a2c0",
@@ -5371,7 +5371,7 @@
         "tests/test_conditional_risk.py": "55878c990ab56e2bd669568dac5d5c5cad5f1312077d682e2d7596cbd154f77c",
         "tests/test_policy.py": "1b118a9fcefe4f91f074460e8f8706b457c8895a26e93454e2a51aa0119071c1"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "stochastic-sequential-decision-design",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "1b20128daaf183bed4d150ab70c12b721f0fc8dc0f7682e5b73d1268fc52d1a1",
@@ -5646,7 +5646,7 @@
         "tests/test_visual_assets18.py": "d40b0efba0728c50601eaafed6089418e355911d4a8575c8b11f68752c4139f0",
         "tests/test_visual_workbench19.py": "5e2885a9212f113051f9f5fc8b74d2da4740212c2f0e5602c5c1eca74d73de36"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "technical-diagram-and-arabic-publishing",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "4056933043e52e694ec7297006d873e2cb1abec3f33ddbaf9206eb3492083d8e",
@@ -5700,9 +5700,10 @@
         "SKILL.md": "29f950cb18759dfe0fd2fb7d428de5e21e2a1ae5b31838b88c6eabdb5349efcd",
         "agents/openai.yaml": "7e389bfda903573476bca667b1db348ff879a706ed312c92f8257b1fabe78927"
       },
-      "last_change_note": "Curated source-derived general core only; protected fixtures, unpublished cases and advanced source scripts excluded; no exact source equivalence or runtime benefit claim.",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "three-layer-semantic-learnability",
       "native_installation": "NOT_VERIFIED",
+      "previous_file_map_sha256": "d729eb6e10dbe0ac786a83a099e68f4fb111bdb27b3f76e6b30d176773ae6373",
       "source": "provenance/conversation-integrations/THREE_SKILLS_SELECTIVE_ADMISSION_20261218.md",
       "status": "ADMITTED",
       "version": "unversioned-core-port"
@@ -5798,7 +5799,7 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_source_projection.py": "f2d3dc3ad31ea9e583dbc59d0505963737078cd18809aeffd4e96e7b943d58ae"
       },
-      "last_change_note": "Restored trimmed routing boundaries, hyphenated Skill references, ownership disambiguation",
+      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
       "name": "untrusted-source-boundary",
       "native_installation": "NOT_VERIFIED",
       "previous_file_map_sha256": "713fa06e229b8c6771b43d229777f744bc6766ea4313275ae89d077cb5c29ce5",
