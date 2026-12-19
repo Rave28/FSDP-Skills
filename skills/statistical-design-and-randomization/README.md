@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct statistically valid experimental inference from the actual assignment, sampling or comparison mechanism. Use for randomized or blocked designs, finite randomization tests, assignment-aware null distributions, exact inversion of sharp-effect tests, treatment contrast and uncertainty under restricted allocation, and statistical design-resolution limitations. Distinguish sharp nulls, population effects, finite-sample coverage, statistical power and causal/field interpretation. Not routine descriptive statistics, Bayesian posterior construction, predictive calibration alone, or a causal identification claim from observational association.
+Plain language: design a randomized trial or A/B test whose results support valid statistical conclusions. Construct statistically valid experimental inference from the actual assignment, sampling or comparison mechanism. Use for randomized or blocked designs, finite randomization tests, assignment-aware null distributions, exact inversion of sharp-effect tests, treatment contrast and uncertainty under restricted allocation, and statistical design-resolution limitations. Distinguish sharp nulls, population effects, finite-sample coverage, statistical power and causal/field interpretation. Not routine descriptive statistics, Bayesian posterior construction, predictive calibration alone, or a causal identification claim from observational association.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Causal Effect Identification](https://github.com/Rave28/FSDP-Skills/blob/main/skills/causal-effect-identification/README.md)
 - [Bayesian Model Construction & Criticism](https://github.com/Rave28/FSDP-Skills/blob/main/skills/bayesian-model-construction-and-criticism/README.md)
+- [Causal Structure Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/causal-structure-discovery/README.md)
 - [Human & Social Measurement](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-and-social-measurement/README.md)
 <!-- END GENERATED SKILL GUIDE -->

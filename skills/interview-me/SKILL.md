@@ -1,6 +1,6 @@
 ---
 name: interview-me
-description: Clarify a user's materially uncertain intent, success criteria, preferences or binding constraints before consequential work, or conduct a genuinely requested exploratory interview. Ask one useful question at a time when its answer can change the result. Use existing context, respect scoped delegation and distinguish understanding from authorization. Not for routine factual answers, sufficiently specified work, mechanical edits or autonomous work that can proceed safely under stated assumptions.
+description: 'Plain language: interview me with one question at a time to clarify what I really want before starting important work. Clarify a user''s materially uncertain intent, success criteria, preferences or binding constraints before consequential work, or conduct a genuinely requested exploratory interview. Ask one useful question at a time when its answer can change the result. Use existing context, respect scoped delegation and distinguish understanding from authorization. Not for routine factual answers, sufficiently specified work, mechanical edits or autonomous work that can proceed safely under stated assumptions.'
 ---
 
 # Interview Me — v1.2-local common-progress candidate

@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Audit whether a formally checked or claimed mathematical proof establishes the researcher's intended theorem rather than only a changed, weaker, vacuous, or differently axiomatized statement. Use when the user provides an intended theorem and a Lean/Coq/Isabelle/SMT proof, formal specification, proof-assistant acceptance claim, or mathematical formalization and asks what it actually proves. Produce a scoped statement-to-intent entailment ledger with explicit countermodels and axiom dependencies. Do not trigger for ordinary proof invention, generic source conversion, routine code debugging, or independent scientific refereeing without a formal-versus-intended claim mismatch.
+Plain language: check whether a Lean, Coq or other formal proof really proves the theorem I intended, not a weaker statement. Audit whether a formally checked or claimed mathematical proof establishes the researcher's intended theorem rather than only a changed, weaker, vacuous, or differently axiomatized statement. Use when the user provides an intended theorem and a Lean/Coq/Isabelle/SMT proof, formal specification, proof-assistant acceptance claim, or mathematical formalization and asks what it actually proves. Produce a scoped statement-to-intent entailment ledger with explicit countermodels and axiom dependencies. Do not trigger for ordinary proof invention, generic source conversion, routine code debugging, or independent scientific refereeing without a formal-versus-intended claim mismatch.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Design adaptive conversation interaction for plans, progress, next steps, waits, branching, recovery, decisions, scientific/creative exploration, evidence, revisions, scoped approvals and artifacts. In English, Arabic, French and mixed language, including contextual Proceed/Continue, deliver real native next-step/wait cards at genuine boundaries, verify authored presentation, use text fallback; continue authorized work without routine approvals. Open saved-prompt menus on explicit /prompts, prompts or برومبتات requests; preview, execute and save only in admitted recoverable registries. Use /compose for dynamic typed requests, /workflows for conditional plans and /workbench for selective revision, contextual actions and recoverable workspaces (or unambiguous equivalents). Use /actions for contextual requests and /studio for outcomes, live claims, opportunities and what-if branches. Skip simple answers, routine translation, finished work and protected formats. UI does not prove execution or grant authority.
+Plain language: design a chat conversation flow with next steps, choices, progress, waits and recovery in English, Arabic or French. Design adaptive conversation interaction for plans, progress, next steps, waits, branching, recovery, decisions, scientific/creative exploration, evidence, revisions, scoped approvals and artifacts. Open saved-prompt menus on explicit /prompts, prompts or برومبتات requests; preview, execute and save only in admitted recoverable registries. Use /compose for dynamic typed requests, /workflows for conditional plans and /workbench for selective revision, contextual actions and recoverable workspaces (or unambiguous equivalents). Use /actions for contextual requests and /studio for outcomes, live claims, opportunities and what-if branches. Skip simple answers, routine translation, finished work and protected formats. UI does not prove execution or grant authority.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Long-Horizon Executor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/long-horizon-executor/README.md)
 - [Multilingual Localization & Terminology](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multilingual-localization-terminology/README.md)
-- [Adaptive Reasoning Resource Manager](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-reasoning-resource-manager/README.md)
+- [Human Writing Craft](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-writing-craft/README.md)
+- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
 <!-- END GENERATED SKILL GUIDE -->

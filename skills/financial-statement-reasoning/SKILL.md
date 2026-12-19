@@ -1,15 +1,6 @@
 ---
 name: financial-statement-reasoning
-description: >-
-  Construct financially coherent accrual, cash-flow and balance-sheet reasoning
-  from transactions, stock-flow identities and payment timing. Use when profit,
-  liquidity, working capital, financing, receivables, debt, capital expenditure,
-  reconciliation, uncertain receipt allocation, revision-sensitive settlement, shared delivery/cash feasibility or the sequence of obligations changes a business or investment
-  conclusion. Build checkable double-entry models and funding-gap witnesses,
-  distinguish reported accounting from cash settlement and conditional scenarios.
-  Not routine currency conversion, generic investment advice, automated accounting
-  compliance, tax filings, or spending/transfer authorization.
-  Also use for exact minimum/maximum opening free-cash needs across admitted partial orders of balanced settlement events with protected restricted cash pools.
+description: 'Plain language: check whether a business is truly profitable and has enough cash, using its accounts, bills, debts and payment timing. Construct financially coherent accrual, cash-flow and balance-sheet reasoning from transactions, stock-flow identities and payment timing. Use when profit, liquidity, working capital, financing, receivables, debt, capital expenditure, reconciliation, uncertain receipt allocation, revision-sensitive settlement, shared delivery/cash feasibility or the sequence of obligations changes a business or investment conclusion. Build checkable double-entry models and funding-gap witnesses, distinguish reported accounting from cash settlement and conditional scenarios. Not routine currency conversion, generic investment advice, automated accounting compliance, tax filings, or spending/transfer authorization. Also use for exact minimum/maximum opening free-cash needs across admitted partial orders of balanced settlement events with protected restricted cash pools.'
 ---
 # Financial Statement & Stock-Flow Reasoning v1.4-local (settlement-order liquidity extrema)
 

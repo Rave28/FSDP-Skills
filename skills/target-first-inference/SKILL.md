@@ -1,6 +1,6 @@
 ---
 name: target-first-inference
-description: "Use when a task asks whether an action ranking, fault, scientific quantity, or other target can be determined from incomplete observations or shared hidden variables, or asks for a measurement that would distinguish compatible alternatives. Preserve shared dependencies and uncertainty; report nonidentifiability when warranted. Do not trigger for routine facts, ordinary forecasting, writing, source chronology, or project-specific authority/readiness decisions."
+description: 'Plain language: decide what can be known from incomplete data, whether a decision is already settled, and what evidence is missing. Use when a task asks whether an action ranking, fault, scientific quantity, or other target can be determined from incomplete observations or shared hidden variables, or asks for a measurement that would distinguish compatible alternatives. Preserve shared dependencies and uncertainty; report nonidentifiability when warranted. Do not trigger for routine facts, ordinary forecasting, writing, source chronology, or project-specific authority/readiness decisions. Also use when two readings or measurements share the same unknown sensor bias or nuisance and sharp bounds for their difference or another target are needed; shared errors cancel in the contrast.'
 ---
 
 # Target-First Inference — v1.8-local cyclic target-support composition (preserves v1.7)

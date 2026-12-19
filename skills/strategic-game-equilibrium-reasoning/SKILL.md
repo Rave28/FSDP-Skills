@@ -1,6 +1,6 @@
 ---
 name: strategic-game-equilibrium-reasoning
-description: Construct strategic equilibria, deviation witnesses, information-dependent strategies and conditional interventions in interacting-agent models. Use for normal-form or sequential games, nonmarket coordination, competing incentives, Nash and minimax equilibria, correlated recommendations, equilibrium multiplicity, commitment and credible threats, and mechanism-induced strategic feedback. Separate existence, implementability, selection, welfare and measured behavior. Not generic decision ranking, market mechanism invention alone, routine optimization, moral authority, or claims about actual people from assumed payoffs.
+description: 'Plain language: analyze a strategic game between competing players and find Nash equilibria, credible threats, and stable outcomes. Construct strategic equilibria, deviation witnesses, information-dependent strategies and conditional interventions in interacting-agent models. Use for normal-form or sequential games, nonmarket coordination, competing incentives, Nash and minimax equilibria, correlated recommendations, equilibrium multiplicity, commitment and credible threats, and mechanism-induced strategic feedback. Separate existence, implementability, selection, welfare and measured behavior. Not generic decision ranking, market mechanism invention alone, routine optimization, moral authority, or claims about actual people from assumed payoffs.'
 ---
 
 # Strategic Game & Equilibrium Reasoning v1.1

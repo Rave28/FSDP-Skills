@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Prepare, receive, or reconcile a source-grounded Portable Knowledge Handoff (PKH) within a ChatGPT account or across accounts, chats, disconnected projects, or environments. Use for explicit handoffs for continuation, verification, independent evaluation, advice, knowledge transfer, reproduction, or returning findings from a branch. Select purpose-specific context, preserve lineage and evidence, verify packet bytes and dependencies, separate protected evaluation material, and review return deltas without overwriting authority. Supports multilingual transfer requests. Skip routine summaries, simple same-project resumes/checkpoints without a transfer need, ordinary retrieval, generic file backup, automatic account synchronization, or Skill installation.
+Plain language: package project knowledge and evidence into a handoff I can move to another account, chat, or environment and continue there. Prepare, receive, or reconcile a source-grounded Portable Knowledge Handoff (PKH) within a ChatGPT account or across accounts, chats, disconnected projects, or environments. Use for explicit handoffs for continuation, verification, independent evaluation, advice, knowledge transfer, reproduction, or returning findings from a branch. Select purpose-specific context, preserve lineage and evidence, verify packet bytes and dependencies, separate protected evaluation material, and review return deltas without overwriting authority. Supports multilingual transfer requests. Skip routine summaries, simple same-project resumes/checkpoints without a transfer need, ordinary retrieval, generic file backup, automatic account synchronization, or Skill installation. Ownership: handoffs between accounts or disconnected projects; not same-project resume.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
+- [Conversation Context Recovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/conversation-context-recovery/README.md)
 - [Long-Horizon Executor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/long-horizon-executor/README.md)
-- [Evidence Claim Lineage](https://github.com/Rave28/FSDP-Skills/blob/main/skills/evidence-claim-lineage/README.md)
 <!-- END GENERATED SKILL GUIDE -->

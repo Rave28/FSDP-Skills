@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Develop and assess scientific or technical inventions with local derivations, simulations and executable checks; add venture and financial analysis only for commercial or investment questions. Use for dry-lab research, candidate implementations, benchmark interpretation, research-to-application bridges or explicitly requested business audits. Keep scientific value separate from financial viability.
+Plain language: develop and test a scientific or technical invention with calculations and simulations, and assess its business or investment case if asked. Develop and assess scientific or technical inventions with local derivations, simulations and executable checks; add venture and financial analysis only for commercial or investment questions. Use for dry-lab research, candidate implementations, benchmark interpretation, research-to-application bridges or explicitly requested business audits. Keep scientific value separate from financial viability. Do not use for ordinary financial planning, wet-lab work, or general business advice.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -26,6 +26,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Independent Scientific Advisor & Reviewer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/independent-scientific-advisor-reviewer/README.md)
-- [Scenario & Oracle Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scenario-oracle-engineering/README.md)
 - [Recursive Scientific Inquiry](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recursive-scientific-inquiry/README.md)
+- [Scenario & Oracle Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scenario-oracle-engineering/README.md)
 <!-- END GENERATED SKILL GUIDE -->

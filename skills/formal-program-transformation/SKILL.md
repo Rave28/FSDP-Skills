@@ -1,7 +1,6 @@
 ---
 name: formal-program-transformation
-description: >-
-  Construct and verify semantically equivalent executable transformations when arithmetic width, definedness, evaluation order or bounded grammar changes correctness. Use for translation validation, fixed-width pure expression equivalence, explicit preconditions, undefined-input counterexamples and minimum-operation rewrites in a declared finite grammar. Distinguish exhaustive finite semantics, broader compiler refinement, resource models and observed performance. Not routine code formatting/refactoring, arbitrary untrusted code execution, general program verification without a model, exploit development or a claim of real compiler correctness from a toy language.
+description: 'Plain language: rewrite a small program or formula in a simpler form and prove it always gives exactly the same result. Construct and verify semantically equivalent executable transformations when arithmetic width, definedness, evaluation order or bounded grammar changes correctness. Use for translation validation, fixed-width pure expression equivalence, explicit preconditions, undefined-input counterexamples and minimum-operation rewrites in a declared finite grammar. Distinguish exhaustive finite semantics, broader compiler refinement, resource models and observed performance. Not routine code formatting/refactoring, arbitrary untrusted code execution, general program verification without a model, exploit development or a claim of real compiler correctness from a toy language.'
 ---
 
 # Formal Program Transformation v1.0

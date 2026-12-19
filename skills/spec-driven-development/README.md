@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Specify or audit requirements, acceptance criteria and critical stateful safety, response, fairness and refinement obligations before substantial ambiguous or critical implementation. Use the finite-trace bridge only for a supplied or faithfully derived finite model. Use interview-me for consequential missing intent; do not require a new spec for clear mechanical changes or implement a read-only audit. Preserve actual approval gates.
+Plain language: write clear requirements and acceptance criteria before building something ambiguous, critical, or safety-sensitive. Specify or audit requirements, acceptance criteria and critical stateful safety, response, fairness and refinement obligations before substantial ambiguous or critical implementation. Use the finite-trace bridge only for a supplied or faithfully derived finite model. Use interview-me for consequential missing intent; do not require a new spec for clear mechanical changes or implement a read-only audit. Preserve actual approval gates.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Planning And Task Breakdown](https://github.com/Rave28/FSDP-Skills/blob/main/skills/planning-and-task-breakdown/README.md)
+- [Test Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/test-driven-development/README.md)
 - [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
-- [Doubt Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/doubt-driven-development/README.md)
 <!-- END GENERATED SKILL GUIDE -->

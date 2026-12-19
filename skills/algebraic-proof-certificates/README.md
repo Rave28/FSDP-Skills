@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct and verify exact rational polynomial identities, weighted sum-of-squares and sign-constrained algebraic proof certificates when a mathematical inequality or invariant needs an inspectable executable argument. Use for polynomial nonnegativity under declared real equality/inequality premises, global quadratic certificates and separate domain witnesses. Distinguish valid certificate, nonempty premise set, failed candidate, general theorem proof and actual proof-assistant acceptance. Not routine symbolic simplification, numerical optimization alone, arbitrary theorem proving, proof-assistant installation or a claim of formally checked mathematics without actual checks. Also use for exact Bernstein-subdivision certificates of univariate polynomial bounds on rational intervals.
+Plain language: prove an inequality, or that a polynomial is always nonnegative, with a checkable exact certificate. Construct and verify exact rational polynomial identities, weighted sum-of-squares and sign-constrained algebraic proof certificates when a mathematical inequality or invariant needs an inspectable executable argument. Use for polynomial nonnegativity under declared real equality/inequality premises, global quadratic certificates and separate domain witnesses. Distinguish valid certificate, nonempty premise set, failed candidate, general theorem proof and actual proof-assistant acceptance. Not routine symbolic simplification, numerical optimization alone, arbitrary theorem proving, proof-assistant installation or a claim of formally checked mathematics without actual checks. Also use for exact Bernstein-subdivision certificates of univariate polynomial bounds on rational intervals.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Algebraic Elimination & Invariants](https://github.com/Rave28/FSDP-Skills/blob/main/skills/algebraic-elimination-and-invariants/README.md)
 - [Formal Proof Meaning Auditor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/formal-proof-meaning-auditor/README.md)
-- [Arithmetic Structure And Obstructions](https://github.com/Rave28/FSDP-Skills/blob/main/skills/arithmetic-structure-and-obstructions/README.md)
+- [Formal Program Transformation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/formal-program-transformation/README.md)
 <!-- END GENERATED SKILL GUIDE -->

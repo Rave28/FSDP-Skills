@@ -1,6 +1,6 @@
 ---
 name: fsdp-skill-evaluation
-description: "Evaluate changes to FSDP creativity skills, prompts, routing and measurement-design operations. Use for a proposed improvement, reported experience, regression, adoption decision or fair method-benefit comparison. Distinguish scientific results, behavioral observations and causal uplift; do not impose an experiment on ordinary invention."
+description: 'Plain language: evaluate whether a change to an FSDP skill, prompt or routing rule actually helped or caused a regression. Evaluate changes to FSDP creativity skills, prompts, routing and measurement-design operations. Use for a proposed improvement, reported experience, regression, adoption decision or fair method-benefit comparison. Distinguish scientific results, behavioral observations and causal uplift; do not impose an experiment on ordinary invention.'
 ---
 
 # FSDP Skill Evaluation — v3.5 (2026-12-01)

@@ -1,6 +1,6 @@
 ---
 name: literary-narrative-aesthetic-reasoning
-description: Develop literary interpretations, narrative architectures, poetic and dramatic effects, and aesthetically meaningful creative alternatives. Use when focalization, voice, temporal order, subtext, ambiguity, motif, rhythm, genre, audience expectation, or competing aesthetic aims change a reading or a creative work. Construct and compare revisions that alter the narrative or expressive mechanism, not merely the wording. Not routine copyediting, historical fact lookup, automated literary quality scoring, author identification, or mind reading about real people.
+description: 'Plain language: interpret a story or poem, or reshape its voice, structure, mood and ending for stronger literary effect. Develop literary interpretations, narrative architectures, poetic and dramatic effects, and aesthetically meaningful creative alternatives. Use when focalization, voice, temporal order, subtext, ambiguity, motif, rhythm, genre, audience expectation, or competing aesthetic aims change a reading or a creative work. Construct and compare revisions that alter the narrative or expressive mechanism, not merely the wording. Not routine copyediting, historical fact lookup, automated literary quality scoring, author identification, or mind reading about real people.'
 ---
 
 # Literary, Narrative & Aesthetic Reasoning v1.0

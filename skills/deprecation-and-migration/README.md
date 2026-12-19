@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when deciding whether to maintain or sunset existing code.
+Plain language: retire an old system, API, or feature and migrate users or code to the replacement without breaking what still depends on it. Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when deciding whether to maintain or sunset existing code. Do not use for greenfield development or routine dependency updates with no removal or migration.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Human Factors & Usability Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-factors-and-usability-engineering/README.md)
+- [Debugging And Error Recovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/debugging-and-error-recovery/README.md)
 - [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
-- [Code Simplification](https://github.com/Rave28/FSDP-Skills/blob/main/skills/code-simplification/README.md)
+- [Security And Hardening](https://github.com/Rave28/FSDP-Skills/blob/main/skills/security-and-hardening/README.md)
 <!-- END GENERATED SKILL GUIDE -->

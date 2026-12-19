@@ -1,6 +1,6 @@
 ---
 name: performance-optimization
-description: Measure and improve a specified or observed software or scientific-computing performance bottleneck using matched baselines, profiling and correctness checks. Includes web responsiveness, repeated numerical solves, precision-preserving substitution and vectorization. Use benchmark-integrity-diagnosis for an existing disputed gain without implementation. Do not apply web metrics to non-web work or tune without a performance objective.
+description: 'Plain language: profile software or scientific code, find the real speed bottleneck, and make it faster without breaking correctness. Measure and improve a specified or observed software or scientific-computing performance bottleneck using matched baselines, profiling and correctness checks. Includes web responsiveness, repeated numerical solves, precision-preserving substitution and vectorization. Use benchmark-integrity-diagnosis for an existing disputed gain without implementation. Do not apply web metrics to non-web work or tune without a performance objective.'
 ---
 
 # Performance Optimization - v1.2-local (matched outcome and workload evidence)

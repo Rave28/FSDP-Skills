@@ -1,16 +1,6 @@
 ---
 name: temporal-attribution-auditor
-description: >-
-  Examine consequential event-order claims when a purported intervention,
-  publication, approval, observation or measurement is said to have enabled or
-  caused a later result. Build a source-linked typed timeline, distinguish
-  event, observation, effective, publication, revision and report times, and
-  identify impossible or unresolved attributions. Use for cross-domain temporal
-  attribution or as-of information availability disputes, not a routine date
-  lookup, general chronology summary, specialized REFLEX vintage admission,
-  a full causal-effect experiment or generic conflicting project status. Also use
-  for jointly constrained timestamp windows or exact revision/recipient
-  availability when pairwise order checks may be misleading.
+description: 'Plain language: check whether an earlier event, publication, or approval could really have caused or enabled a later result. Examine consequential event-order claims when a purported intervention, publication, approval, observation or measurement is said to have enabled or caused a later result. Build a source-linked typed timeline, distinguish event, observation, effective, publication, revision and report times, and identify impossible or unresolved attributions. Use for cross-domain temporal attribution or as-of information availability disputes, not a routine date lookup, general chronology summary, specialized REFLEX vintage admission, a full causal-effect experiment or generic conflicting project status. Also use for jointly constrained timestamp windows or exact revision/recipient availability when pairwise order checks may be misleading.'
 ---
 
 # Temporal Attribution Auditor

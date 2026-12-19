@@ -1,6 +1,6 @@
 ---
 name: debugging-and-error-recovery
-description: Guides systematic root-cause debugging. Use when tests fail, builds break, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need a systematic approach to finding and fixing the root cause rather than guessing.
+description: 'Plain language: debug a bug, failing test, broken build or unexpected error and find the root cause. Guides systematic root-cause debugging. Use when tests fail, builds break, behavior doesn''t match expectations, or you encounter any unexpected error. Use when you need a systematic approach to finding and fixing the root cause rather than guessing. Do not use for designing new features, code review without a failure, or testing a scientific theory.'
 ---
 
 # Debugging and Error Recovery — v1.1-local

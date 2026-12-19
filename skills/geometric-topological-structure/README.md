@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct geometry- or topology-sensitive invariants, explicit cycles, homology witnesses, and certified transformations when connectivity, holes, orientation, metric distortion, quotient structure or invariance under a map changes a mathematical or scientific result. Use for finite simplicial complexes, induced homology maps, obstruction witnesses, geometric predicates and exact affine simplex transformations. Distinguish combinatorial, metric, embedded and physical structure, homological evidence and stronger equivalence. Not routine CAD, map drawing, generic graph connectivity alone, proof of arbitrary homeomorphism from Betti numbers, or empirical structural certification.
+Plain language: use shape, connectivity and holes to prove something about a geometric or topological structure or transformation. Construct geometry- or topology-sensitive invariants, explicit cycles, homology witnesses, and certified transformations when connectivity, holes, orientation, metric distortion, quotient structure or invariance under a map changes a mathematical or scientific result. Use for finite simplicial complexes, induced homology maps, obstruction witnesses, geometric predicates and exact affine simplex transformations. Distinguish combinatorial, metric, embedded and physical structure, homological evidence and stronger equivalence. Not routine CAD, map drawing, generic graph connectivity alone, proof of arbitrary homeomorphism from Betti numbers, or empirical structural certification.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Algebraic Structure And Exactness](https://github.com/Rave28/FSDP-Skills/blob/main/skills/algebraic-structure-and-exactness/README.md)
-- [Extremal Combinatorial Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/extremal-combinatorial-reasoning/README.md)
 - [Formal Program Transformation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/formal-program-transformation/README.md)
+- [Extremal Combinatorial Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/extremal-combinatorial-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

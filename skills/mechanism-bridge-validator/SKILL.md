@@ -1,6 +1,6 @@
 ---
 name: mechanism-bridge-validator
-description: Construct and qualify a functional mechanism transfer between distinct systems or disciplines. Use for source-to-target constructions, invariant or theorem transport, actual intervention correspondence, missing-function reconstruction and joint interface repair in a target system, and finite trace-preserving maps with observation-dependent policy-lift certificates or missing-action witnesses. Distinguish useful analogy, structural correspondence, universal property transfer, constructive action lifting and real implementation. Not casual metaphor, ordinary inspiration, formatting, generic proof review or abstraction within one problem alone.
+description: 'Plain language: check whether a method or mechanism from one field can genuinely transfer and work in a different system. Construct and qualify a functional mechanism transfer between distinct systems or disciplines. Use for source-to-target constructions, invariant or theorem transport, actual intervention correspondence, missing-function reconstruction and joint interface repair in a target system, and finite trace-preserving maps with observation-dependent policy-lift certificates or missing-action witnesses. Distinguish useful analogy, structural correspondence, universal property transfer, constructive action lifting and real implementation. Not casual metaphor, ordinary inspiration, formatting, generic proof review or abstraction within one problem alone.'
 ---
 
 # Mechanism Bridge Validator - v1.5-local cumulative direction and FPMR candidate

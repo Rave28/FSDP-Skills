@@ -1,6 +1,6 @@
 ---
 name: adaptive-file-recovery
-description: Recover missing authorized files by adaptive source discovery, exact identity checks, verified bytes and format-aware acceptance. Use for stale links, archives, Library gaps and failed transfers; never bypass access restrictions or claim original bytes from metadata.
+description: 'Plain language: find and recover a missing authorized file from broken links, archives or failed transfers, verifying the exact file contents. Recover missing authorized files by adaptive source discovery, exact identity checks, verified bytes and format-aware acceptance. Use for stale links, archives, Library gaps and failed transfers; never bypass access restrictions or claim original bytes from metadata.'
 ---
 
 # Adaptive File Recovery — curated core

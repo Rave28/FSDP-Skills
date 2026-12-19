@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Select a scientifically consequential next question among several viable research branches when a user asks where to focus after a result, obstruction or open investigation. Compare what is already established, the unresolved formal or empirical distinction, possible discriminators, conceptual generativity and complementary long-horizon paths. Preserve valid secondary questions and theoretical value without inventing novelty or financial ranking for FSDP. Do not trigger for a fixed exact next question, one-off factual lookup, ordinary research brainstorming or project work scheduling.
+Plain language: choose which research direction or next scientific question to pursue after a result, obstacle, or open investigation. Select a scientifically consequential next question among several viable research branches when a user asks where to focus after a result, obstruction or open investigation. Compare what is already established, the unresolved formal or empirical distinction, possible discriminators, conceptual generativity and complementary long-horizon paths. Preserve valid secondary questions and theoretical value without inventing novelty or financial ranking for FSDP. Do not trigger for a fixed exact next question, one-off factual lookup, ordinary research brainstorming or project work scheduling.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Independent Scientific Advisor & Reviewer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/independent-scientific-advisor-reviewer/README.md)
-- [Certified Generative Observer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/certified-generative-observer/README.md)
+- [Frontier Scientific Discovery Protocol](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontier-scientific-discovery-protocol/README.md)
 - [Recursive Scientific Inquiry](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recursive-scientific-inquiry/README.md)
 <!-- END GENERATED SKILL GUIDE -->

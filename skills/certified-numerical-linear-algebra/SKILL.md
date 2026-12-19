@@ -1,7 +1,6 @@
 ---
 name: certified-numerical-linear-algebra
-description: >-
-  Construct rigorous matrix-computation certificates when residuals, ill-conditioning, scaling, preconditioning, uncertain coefficients or a target-specific error changes a scientific or engineering conclusion. Use for exact or interval linear systems, weighted-norm invertibility certificates, componentwise solution enclosures and primal-dual target error bounds. Distinguish the represented exact matrix family, approximate numerical computation, certified errors and measured system validity. Not ordinary matrix multiplication, generic performance tuning, arbitrary eigensolver certification, statistical confidence inference or proof that a physical system is safe.
+description: 'Plain language: solve a matrix or linear system computation with rigorous error bounds for ill conditioning, residuals and guaranteed solution accuracy. Construct rigorous matrix-computation certificates when residuals, ill-conditioning, scaling, preconditioning, uncertain coefficients or a target-specific error changes a scientific or engineering conclusion. Use for exact or interval linear systems, weighted-norm invertibility certificates, componentwise solution enclosures and primal-dual target error bounds. Distinguish the represented exact matrix family, approximate numerical computation, certified errors and measured system validity. Not ordinary matrix multiplication, generic performance tuning, arbitrary eigensolver certification, statistical confidence inference or proof that a physical system is safe.'
 ---
 
 # Certified Numerical Linear Algebra v1.0

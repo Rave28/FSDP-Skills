@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct rigorous matrix-computation certificates when residuals, ill-conditioning, scaling, preconditioning, uncertain coefficients or a target-specific error changes a scientific or engineering conclusion. Use for exact or interval linear systems, weighted-norm invertibility certificates, componentwise solution enclosures and primal-dual target error bounds. Distinguish the represented exact matrix family, approximate numerical computation, certified errors and measured system validity. Not ordinary matrix multiplication, generic performance tuning, arbitrary eigensolver certification, statistical confidence inference or proof that a physical system is safe.
+Plain language: solve a matrix or linear system computation with rigorous error bounds for ill conditioning, residuals and guaranteed solution accuracy. Construct rigorous matrix-computation certificates when residuals, ill-conditioning, scaling, preconditioning, uncertain coefficients or a target-specific error changes a scientific or engineering conclusion. Use for exact or interval linear systems, weighted-norm invertibility certificates, componentwise solution enclosures and primal-dual target error bounds. Distinguish the represented exact matrix family, approximate numerical computation, certified errors and measured system validity. Not ordinary matrix multiplication, generic performance tuning, arbitrary eigensolver certification, statistical confidence inference or proof that a physical system is safe.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Functional Analytic Operator Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/functional-analytic-operator-reasoning/README.md)
-- [Computational Science & Numerical Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/computational-numerical-discovery/README.md)
 - [Algebraic Structure And Exactness](https://github.com/Rave28/FSDP-Skills/blob/main/skills/algebraic-structure-and-exactness/README.md)
+- [Optimization & Duality Certificates](https://github.com/Rave28/FSDP-Skills/blob/main/skills/optimization-duality-certificates/README.md)
 <!-- END GENERATED SKILL GUIDE -->

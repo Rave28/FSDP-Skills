@@ -1,6 +1,6 @@
 ---
 name: goal-proxy-drift-auditor
-description: Audit substantive goal-to-proxy drift when a multi-step project, experiment, automated workflow or report repeatedly claims success using milestones, checklists, passing tests, rankings or surrogate metrics that may not establish the owner's underlying outcome. Use for suspected Goodhart-like substitution, completed deliverables claimed as achieved impact, or scientific progress mistaken for a demonstrated method gain. Produce a goal/proxy/outcome gap map and the smallest consequential correction. Do not trigger for routine KPI design, one unambiguous completed task, normal project tracking, direct scientific inquiry or generic task continuation.
+description: 'Plain language: check whether hitting milestones, tests or metrics actually means the real goal was achieved, or just looks successful. Audit substantive goal-to-proxy drift when a multi-step project, experiment, automated workflow or report repeatedly claims success using milestones, checklists, passing tests, rankings or surrogate metrics that may not establish the owner''s underlying outcome. Use for suspected Goodhart-like substitution, completed deliverables claimed as achieved impact, or scientific progress mistaken for a demonstrated method gain. Produce a goal/proxy/outcome gap map and the smallest consequential correction. Do not trigger for routine KPI design, one unambiguous completed task, normal project tracking, direct scientific inquiry or generic task continuation.'
 ---
 
 # Goal Proxy Drift Auditor

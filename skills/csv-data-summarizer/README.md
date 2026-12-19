@@ -24,7 +24,7 @@ for missingness, exact arithmetic and declared-unit behavior.
 
 ## Use and scope
 
-Profile, summarize, or visualize CSV data for a requested analysis. Use for CSV structure, descriptive statistics, data quality, categories, numeric measures, and quick charts when they answer the user's question. Preserve identifiers, missing-value semantics, units, row grain, and source versions. Do not trigger solely because a CSV is mentioned or attached when the task is unrelated; for a focused lookup or conversion do only that task. For consequential metric definitions, joins, or governed datasets use the corresponding data-quality or analysis owner when needed.
+Plain language: summarize a CSV file with basic statistics, categories, missing values, data quality checks, and simple charts answering my question. Profile, summarize, or visualize CSV data for a requested analysis. Use for CSV structure, descriptive statistics, data quality, categories, numeric measures, and quick charts when they answer the user's question. Preserve identifiers, missing-value semantics, units, row grain, and source versions. Do not trigger solely because a CSV is mentioned or attached when the task is unrelated; for a focused lookup or conversion do only that task. For consequential metric definitions, joins, or governed datasets use the corresponding data-quality or analysis owner when needed.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -39,6 +39,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Data Quality and Integration](https://github.com/Rave28/FSDP-Skills/blob/main/skills/data-quality-and-integration/README.md)
-- [Normative & Institutional Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/normative-institutional-reasoning/README.md)
 - [Multi-Format Deliverable Production](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multi-format-deliverable-production/README.md)
+- [Normative & Institutional Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/normative-institutional-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

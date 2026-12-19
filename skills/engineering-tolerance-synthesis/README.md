@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct manufacturing and assembly tolerance budgets when shared datum errors, stack-up signs, assembly adjustment, joint functional clearances or selectable process tolerances change feasibility. Use for exact affine worst-case tolerance synthesis, common-mode cancellation, nominal adjustment ranges, endpoint witnesses and finite tolerance-tier allocation under hard constraints. Also use for exact observation-conditioned scalar adjustment with partial primitive observations, joint clearance feasibility and an adverse observation witness. Distinguish design-model feasibility, validated geometric/thermal/contact assumptions, statistical yields and manufactured conformance. Not routine CAD rendering, unqualified GD&T interpretation, generic robust optimization alone, fabrication approval or physical safety certification.
+Plain language: work out manufacturing tolerances so parts still fit together when small size errors stack up in the worst case. Construct manufacturing and assembly tolerance budgets when shared datum errors, stack-up signs, assembly adjustment, joint functional clearances or selectable process tolerances change feasibility. Use for exact affine worst-case tolerance synthesis, common-mode cancellation, nominal adjustment ranges, endpoint witnesses and finite tolerance-tier allocation under hard constraints. Also use for exact observation-conditioned scalar adjustment with partial primitive observations, joint clearance feasibility and an adverse observation witness. Distinguish design-model feasibility, validated geometric/thermal/contact assumptions, statistical yields and manufactured conformance. Not routine CAD rendering, unqualified GD&T interpretation, generic robust optimization alone, fabrication approval or physical safety certification.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Computational Geometry Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/computational-geometry-synthesis/README.md)
+- [Nonlinear Constitutive Mechanics](https://github.com/Rave28/FSDP-Skills/blob/main/skills/nonlinear-constitutive-mechanics/README.md)
 - [Physical Inverse Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/physical-inverse-design/README.md)
-- [Functional Spatial Layout Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/functional-spatial-layout-synthesis/README.md)
 <!-- END GENERATED SKILL GUIDE -->

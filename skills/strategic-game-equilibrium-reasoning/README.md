@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct strategic equilibria, deviation witnesses, information-dependent strategies and conditional interventions in interacting-agent models. Use for normal-form or sequential games, nonmarket coordination, competing incentives, Nash and minimax equilibria, correlated recommendations, equilibrium multiplicity, commitment and credible threats, and mechanism-induced strategic feedback. Separate existence, implementability, selection, welfare and measured behavior. Not generic decision ranking, market mechanism invention alone, routine optimization, moral authority, or claims about actual people from assumed payoffs.
+Plain language: analyze a strategic game between competing players and find Nash equilibria, credible threats, and stable outcomes. Construct strategic equilibria, deviation witnesses, information-dependent strategies and conditional interventions in interacting-agent models. Use for normal-form or sequential games, nonmarket coordination, competing incentives, Nash and minimax equilibria, correlated recommendations, equilibrium multiplicity, commitment and credible threats, and mechanism-induced strategic feedback. Separate existence, implementability, selection, welfare and measured behavior. Not generic decision ranking, market mechanism invention alone, routine optimization, moral authority, or claims about actual people from assumed payoffs.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Cooperative Coalition & Bargaining Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cooperative-coalition-and-bargaining-design/README.md)
 - [Economic Choice & Welfare Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/economic-choice-and-welfare-reasoning/README.md)
+- [Cooperative Coalition & Bargaining Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cooperative-coalition-and-bargaining-design/README.md)
 - [Argumentation And Defeasible Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/argumentation-and-defeasible-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

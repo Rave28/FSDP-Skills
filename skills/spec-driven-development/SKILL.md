@@ -1,6 +1,6 @@
 ---
 name: spec-driven-development
-description: Specify or audit requirements, acceptance criteria and critical stateful safety, response, fairness and refinement obligations before substantial ambiguous or critical implementation. Use the finite-trace bridge only for a supplied or faithfully derived finite model. Use interview-me for consequential missing intent; do not require a new spec for clear mechanical changes or implement a read-only audit. Preserve actual approval gates.
+description: 'Plain language: write clear requirements and acceptance criteria before building something ambiguous, critical, or safety-sensitive. Specify or audit requirements, acceptance criteria and critical stateful safety, response, fairness and refinement obligations before substantial ambiguous or critical implementation. Use the finite-trace bridge only for a supplied or faithfully derived finite model. Use interview-me for consequential missing intent; do not require a new spec for clear mechanical changes or implement a read-only audit. Preserve actual approval gates.'
 ---
 
 # Spec-Driven Development

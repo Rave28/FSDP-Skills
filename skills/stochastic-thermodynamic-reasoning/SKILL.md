@@ -1,16 +1,6 @@
 ---
 name: stochastic-thermodynamic-reasoning
-description: Construct finite stochastic-process and thermodynamic relations when
-  probability currents, detailed balance, cycle affinities, path reversal, coarse-graining,
-  entropy production or a physical reversal convention changes the result. Use for
-  stationary Markov fluxes, exact cycle decomposition, declared forward/reverse path
-  laws, hidden circulation and entropy inequalities; extend to thermodynamic models
-  only with independently justified state, reservoir and time-reversal semantics.
-  Distinguish endpoint statistics, path-law irreversibility, microscopic model entropy,
-  physical heat/work, and measured evidence. Not routine probability calculations,
-  protocol spectral inverse design alone, generic stability, or ungrounded physical
-  dissipation claims.
-  Also use for observed path-law irreversibility, sequence-length discriminators and hidden conditional divergence.
+description: 'Plain language: analyze entropy production, irreversibility, and probability currents in a random physical process with cycles and detailed balance. Construct finite stochastic-process and thermodynamic relations when probability currents, detailed balance, cycle affinities, path reversal, coarse-graining, entropy production or a physical reversal convention changes the result. Use for stationary Markov fluxes, exact cycle decomposition, declared forward/reverse path laws, hidden circulation and entropy inequalities; extend to thermodynamic models only with independently justified state, reservoir and time-reversal semantics. Distinguish endpoint statistics, path-law irreversibility, microscopic model entropy, physical heat/work, and measured evidence. Not routine probability calculations, protocol spectral inverse design alone, generic stability, or ungrounded physical dissipation claims. Also use for observed path-law irreversibility, sequence-length discriminators and hidden conditional divergence.'
 ---
 
 # Stochastic Thermodynamic Reasoning v1.0

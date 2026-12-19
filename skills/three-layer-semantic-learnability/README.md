@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Certified Generative Observer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/certified-generative-observer/README.md)
+- [Adaptive Semantic Compiler](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-semantic-compiler/README.md)
 - [Mechanism Bridge Validator](https://github.com/Rave28/FSDP-Skills/blob/main/skills/mechanism-bridge-validator/README.md)
-- [FSDP Observability Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-observability-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->

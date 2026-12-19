@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Design and assess FSDP causal method comparisons when the question is whether a user-controllable change improves creative or cognitive outcomes over strong direct use. Also use for explicitly scoped historical M1 or G-02 checker obligations. Preserve matched opportunities, raw responses, negative outcomes and frozen contracts. Do not trigger for ordinary mathematical or scientific invention, proof review alone, or routine direct reasoning.
+Plain language: test fairly whether an FSDP method or change actually improves creative or thinking outcomes over working directly. Design and assess FSDP causal method comparisons when the question is whether a user-controllable change improves creative or cognitive outcomes over strong direct use. Also use for explicitly scoped historical M1 or G-02 checker obligations. Preserve matched opportunities, raw responses, negative outcomes and frozen contracts. Do not trigger for ordinary mathematical or scientific invention, proof review alone, or routine direct reasoning.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Experiment Comparison Contract](https://github.com/Rave28/FSDP-Skills/blob/main/skills/experiment-comparison-contract/README.md)
 - [Frontier Scientific Discovery Protocol](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontier-scientific-discovery-protocol/README.md)
+- [BeCreative](https://github.com/Rave28/FSDP-Skills/blob/main/skills/be-creative/README.md)
 - [FSDP Creativity First](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-creativity-first/README.md)
 <!-- END GENERATED SKILL GUIDE -->

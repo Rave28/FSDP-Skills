@@ -1,6 +1,6 @@
 ---
 name: adaptive-frontier-orchestrator
-description: Coordinate complementary scientific and engineering capabilities when a substantive research task has distinct dependencies. Bind producer results to consumer intent, preserve assumptions and parent goals, and use actual authorized tools without fictitious agents or performance claims.
+description: 'Plain language: coordinate several specialist skills or tools on a complex research task with dependencies so their results fit together. Coordinate complementary scientific and engineering capabilities when a substantive research task has distinct dependencies. Bind producer results to consumer intent, preserve assumptions and parent goals, and use actual authorized tools without fictitious agents or performance claims. Do not use for a single-skill task, routine work, or as a compulsory supervisor over other skills.'
 ---
 
 # Adaptive Frontier Orchestrator — curated core

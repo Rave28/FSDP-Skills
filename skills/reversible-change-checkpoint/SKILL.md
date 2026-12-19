@@ -1,14 +1,6 @@
 ---
 name: reversible-change-checkpoint
-description: >-
-  Prepare a bounded change-and-rollback capsule before authorized related
-  mutations across files, Skills, configs, documents, accounts or other
-  dependent surfaces where one change may invalidate another. Capture exact
-  baseline identities, impacted dependents, protected exclusions, rollback
-  boundary, post-change observations and recovery actions without claiming
-  that any mutation or restoration occurred. Use for coordinated cross-surface
-  change planning, not a single disposable edit, routine git command, generic
-  task execution, audit-only work or an automatic permission grant.
+description: 'Plain language: plan a risky multi-file or multi-system change with a recorded baseline and a safe rollback path. Prepare a bounded change-and-rollback capsule before authorized related mutations across files, Skills, configs, documents, accounts or other dependent surfaces where one change may invalidate another. Capture exact baseline identities, impacted dependents, protected exclusions, rollback boundary, post-change observations and recovery actions without claiming that any mutation or restoration occurred. Use for coordinated cross-surface change planning, not a single disposable edit, routine git command, generic task execution, audit-only work or an automatic permission grant.'
 ---
 
 # Reversible Change Checkpoint

@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct data-fitted scientific operators, surrogates and mechanism models when conservation, positivity, equivariance, admissibility or dynamical structure must hold beyond training samples. Use for constrained regression, structure-preserving learning, exact fit certificates, independent validation and conditional rollout error guarantees; separate admissibility, empirical fit, scientific identification and generalization. Not routine generic machine-learning training, dataset labeling alone, model reduction of known dynamics alone, numerical curve discovery without a learning objective or a claim of field accuracy without evidence.
+Plain language: fit a machine-learning model to scientific data while keeping physical laws like conservation and positivity exactly satisfied. Construct data-fitted scientific operators, surrogates and mechanism models when conservation, positivity, equivariance, admissibility or dynamical structure must hold beyond training samples. Use for constrained regression, structure-preserving learning, exact fit certificates, independent validation and conditional rollout error guarantees; separate admissibility, empirical fit, scientific identification and generalization. Not routine generic machine-learning training, dataset labeling alone, model reduction of known dynamics alone, numerical curve discovery without a learning objective or a claim of field accuracy without evidence.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Multiscale Model Reduction](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multiscale-model-reduction/README.md)
-- [Active Behavior Model Learning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/active-behavior-model-learning/README.md)
 - [Asymptotic & Perturbation Analysis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/asymptotic-perturbation-analysis/README.md)
+- [Active Behavior Model Learning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/active-behavior-model-learning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

@@ -1,6 +1,6 @@
 ---
 name: artifact-delivery-integrity
-description: Verify an actual multi-file, multi-format, versioned or packaged deliverable, or investigate a disputed final file/link, after artifact creation. Check exact current-session files, promised formats, ZIP members, revisions and download references; return a physical delivery manifest. Do not trigger for text-only answers or routine creation of one file already checked by its PDF, DOCX, spreadsheet, slide or other authoring workflow. Include revision-bound source/export and post-render QA checks across related local deliverables.
+description: 'Plain language: verify final delivered files, ZIP contents, formats, versions and download links match exactly what was promised to the recipient. Verify an actual multi-file, multi-format, versioned or packaged deliverable, or investigate a disputed final file/link, after artifact creation. Check exact current-session files, promised formats, ZIP members, revisions and download references; return a physical delivery manifest. Do not trigger for text-only answers or routine creation of one file already checked by its PDF, DOCX, spreadsheet, slide or other authoring workflow. Include revision-bound source/export and post-render QA checks across related local deliverables.'
 ---
 
 # Artifact Delivery Integrity v1.1 (revision-bound delivery candidate)

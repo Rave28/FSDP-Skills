@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when reviewing code that has accumulated unnecessary complexity.
+Plain language: simplify or refactor working code so it is clearer, easier to read and maintain, without changing what it does. Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when reviewing code that has accumulated unnecessary complexity. Do not use when behavior must change, for bug fixing, or for performance optimization.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
+- [Human Factors & Usability Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-factors-and-usability-engineering/README.md)
 - [Test Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/test-driven-development/README.md)
-- [Observability And Instrumentation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/observability-and-instrumentation/README.md)
 - [Deprecation And Migration](https://github.com/Rave28/FSDP-Skills/blob/main/skills/deprecation-and-migration/README.md)
 <!-- END GENERATED SKILL GUIDE -->

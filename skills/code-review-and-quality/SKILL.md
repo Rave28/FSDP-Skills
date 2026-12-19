@@ -1,6 +1,6 @@
 ---
 name: code-review-and-quality
-description: Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters the main branch.
+description: 'Plain language: review code or a pull request before merging and judge its quality and risks. Conducts multi-axis code review. Use before merging a consequential change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters the main branch. Do not use for writing new code from scratch, scientific manuscript review, or a quick syntax check.'
 ---
 
 # Code Review and Quality — v1.1-local

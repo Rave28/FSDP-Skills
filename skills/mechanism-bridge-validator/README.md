@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct and qualify a functional mechanism transfer between distinct systems or disciplines. Use for source-to-target constructions, invariant or theorem transport, actual intervention correspondence, missing-function reconstruction and joint interface repair in a target system, and finite trace-preserving maps with observation-dependent policy-lift certificates or missing-action witnesses. Distinguish useful analogy, structural correspondence, universal property transfer, constructive action lifting and real implementation. Not casual metaphor, ordinary inspiration, formatting, generic proof review or abstraction within one problem alone.
+Plain language: check whether a method or mechanism from one field can genuinely transfer and work in a different system. Construct and qualify a functional mechanism transfer between distinct systems or disciplines. Use for source-to-target constructions, invariant or theorem transport, actual intervention correspondence, missing-function reconstruction and joint interface repair in a target system, and finite trace-preserving maps with observation-dependent policy-lift certificates or missing-action witnesses. Distinguish useful analogy, structural correspondence, universal property transfer, constructive action lifting and real implementation. Not casual metaphor, ordinary inspiration, formatting, generic proof review or abstraction within one problem alone.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Certified Generative Observer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/certified-generative-observer/README.md)
+- [Representation Escape](https://github.com/Rave28/FSDP-Skills/blob/main/skills/representation-escape/README.md)
 - [Constraint-Guided Constructive Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/constraint-guided-constructive-synthesis/README.md)
-- [BeCreative](https://github.com/Rave28/FSDP-Skills/blob/main/skills/be-creative/README.md)
 <!-- END GENERATED SKILL GUIDE -->

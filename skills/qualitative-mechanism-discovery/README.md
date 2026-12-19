@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct revisable explanatory mechanisms from consented interviews, observations, documents, case histories, or qualitative research findings. Use for abductive analysis, contrasting actor meanings, context-mechanism-outcome patterns, tracing how an action produces a result, negative cases, conflicting accounts, semantic changes across episodes, or designing qualitative and mixed-method evidence that distinguishes rival mechanisms. Distinguish reported experience, participant interpretation, observed behavior, analyst theory, causal inference and missing opportunity to observe. Do not trigger for routine summaries, transcription, sentiment or topic classification alone, personal psychological diagnosis, statistical causal-effect estimation alone, or claiming a systematic synthesis from selected studies.
+Plain language: explain how or why something happens using interviews, observations, documents, and people's own accounts and meanings. Construct revisable explanatory mechanisms from consented interviews, observations, documents, case histories, or qualitative research findings. Use for abductive analysis, contrasting actor meanings, context-mechanism-outcome patterns, tracing how an action produces a result, negative cases, conflicting accounts, semantic changes across episodes, or designing qualitative and mixed-method evidence that distinguishes rival mechanisms. Distinguish reported experience, participant interpretation, observed behavior, analyst theory, causal inference and missing opportunity to observe. Do not trigger for routine summaries, transcription, sentiment or topic classification alone, personal psychological diagnosis, statistical causal-effect estimation alone, or claiming a systematic synthesis from selected studies.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Recursive Scientific Inquiry](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recursive-scientific-inquiry/README.md)
+- [Scientific Experiment Architect](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scientific-experiment-architect/README.md)
+- [Experiment Comparison Contract](https://github.com/Rave28/FSDP-Skills/blob/main/skills/experiment-comparison-contract/README.md)
 - [FSDP Lab Router](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-lab-router/README.md)
-- [Scientific Dataset & Ground Truth Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/scientific-dataset-engineering/README.md)
 <!-- END GENERATED SKILL GUIDE -->

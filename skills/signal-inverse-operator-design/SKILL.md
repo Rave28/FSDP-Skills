@@ -1,15 +1,6 @@
 ---
 name: signal-inverse-operator-design
-description: Construct discrete signal-processing and inverse measurement operators
-  when sampling, convolution, aliasing, frequency response, nuisance rejection or
-  correlated noise changes target recoverability. Use for finite filter synthesis,
-  target-specific deconvolution, spectral ambiguity, unbiased linear reconstruction,
-  covariance-aware optimality certificates, and record-conditioned target intervals
-  under explicitly shared bounded errors. Distinguish noiseless identifiability,
-  unbiased variance, bounded error, regularized bias, numerical stability and measured
-  instrument performance. Not ordinary audio/image editing, generic metrological calibration,
-  abstract observation selection alone, or claims of physical performance from a synthetic
-  model.
+description: 'Plain language: recover a hidden signal from noisy sampled measurements by designing filters that undo blur, echo, or distortion. Construct discrete signal-processing and inverse measurement operators when sampling, convolution, aliasing, frequency response, nuisance rejection or correlated noise changes target recoverability. Use for finite filter synthesis, target-specific deconvolution, spectral ambiguity, unbiased linear reconstruction, covariance-aware optimality certificates, and record-conditioned target intervals under explicitly shared bounded errors. Distinguish noiseless identifiability, unbiased variance, bounded error, regularized bias, numerical stability and measured instrument performance. Not ordinary audio/image editing, generic metrological calibration, abstract observation selection alone, or claims of physical performance from a synthetic model.'
 ---
 
 # Signal & Inverse Operator Design v1.1-local (joint hard-target range)

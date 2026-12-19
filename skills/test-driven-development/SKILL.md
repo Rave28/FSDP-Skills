@@ -1,6 +1,6 @@
 ---
 name: test-driven-development
-description: Drives development with tests. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to modify existing functionality.
+description: 'Plain language: write failing tests first, then implement code test by test to prove the behavior works. Drives development with tests. Use when implementing logic, fixing a bug, or changing behavior where tests should drive the design. Use when you need to prove that code works, when a bug report arrives, or when you''re about to modify existing functionality. Do not use for exploratory prototypes, documentation changes, or tests written only after the fact with no design intent.'
 ---
 
 # Test-Driven Development — v1.1-local

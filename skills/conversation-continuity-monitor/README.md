@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Monitor observable conversation continuity risk, report actual Skill loading and use, preserve critical context, and trigger checkpoints before long-running work becomes difficult to resume. Use for explicit session-health or Skill-trace requests, conversation-limit concerns, substantive multi-turn projects when requested or configured, consequential milestones, signs of context loss, or impending handoff. Distinguish transcript size, actual platform warnings, and unknown remaining capacity. Coordinate existing context, execution, recovery and Skill-review specialists only when needed. Do not run a full diagnostic for routine standalone questions or claim continuous background monitoring, private reasoning access, or automatic activation on every turn. Early preservation and checkpoint-to-handoff routing.
+Plain language: check whether this long conversation risks losing context, report which skills were used, and save a checkpoint before handoff. Use for explicit session-health or Skill-trace requests, conversation-limit concerns, substantive multi-turn projects when requested or configured, consequential milestones, signs of context loss, or impending handoff. Distinguish transcript size, actual platform warnings, and unknown remaining capacity. Coordinate existing context, execution, recovery and Skill-review specialists only when needed. Do not run a full diagnostic for routine standalone questions or claim continuous background monitoring, private reasoning access, or automatic activation on every turn. Early preservation and checkpoint-to-handoff routing. Ownership: monitoring conversation health and checkpoint timing; not recovery of lost content and not task execution.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Long-Horizon Executor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/long-horizon-executor/README.md)
 - [Semantic Transformation Integrity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/semantic-transformation-integrity/README.md)
-- [Goal Proxy Drift Auditor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/goal-proxy-drift-auditor/README.md)
+- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
+- [skill optimizer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/skill-optimizer/README.md)
 <!-- END GENERATED SKILL GUIDE -->

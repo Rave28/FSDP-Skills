@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct voluntary dialogue and mediation procedures when conflicting interests, misunderstanding, representation gaps or competing institutional duties block a shared practical decision. Use for facilitated community problem definition, accountable participation, consent-based option generation, protected dissent, reversible agreements and follow-up repair. Distinguish reported interests, expressed consent, feasible options, actual authorization and observed cooperation. Includes proposal revision, scoped representation, withdrawal and unresolved conflicting accounts. Not covert persuasion, personality inference, forced consensus, legal adjudication, therapy or permission to contact parties.
+Plain language: help a community, team, or institution with conflicting interests talk through a problem and reach a fair voluntary agreement. Construct voluntary dialogue and mediation procedures when conflicting interests, misunderstanding, representation gaps or competing institutional duties block a shared practical decision. Use for facilitated community problem definition, accountable participation, consent-based option generation, protected dissent, reversible agreements and follow-up repair. Distinguish reported interests, expressed consent, feasible options, actual authorization and observed cooperation. Includes proposal revision, scoped representation, withdrawal and unresolved conflicting accounts. Not covert persuasion, personality inference, forced consensus, legal adjudication, therapy or permission to contact parties.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Human-Centered Service Architecture](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-centered-service-architecture/README.md)
-- [Organizational Learning & Change](https://github.com/Rave28/FSDP-Skills/blob/main/skills/organizational-learning-and-change/README.md)
 - [Normative & Institutional Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/normative-institutional-reasoning/README.md)
+- [Organizational Learning & Change](https://github.com/Rave28/FSDP-Skills/blob/main/skills/organizational-learning-and-change/README.md)
+- [Human-Centered Service Architecture](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-centered-service-architecture/README.md)
 <!-- END GENERATED SKILL GUIDE -->

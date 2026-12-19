@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct asymptotic and perturbation arguments when small or large parameters, competing scales, degenerate balances, nonuniform limits, boundary or initial layers, or order-of-limits changes determine a scientific result. Use for distinguished scalings, matched or uniformly valid expansions, singular perturbations, error and remainder certificates, and asymptotic approximations of equations, integrals or fields. Separate formal series, existence of a branch, pointwise and uniform bounds, and actual numerical or physical evidence. Not ordinary numerical curve fitting, routine Taylor expansion, hidden-state model reduction alone, or time-complexity analysis of algorithms.
+Plain language: build an asymptotic approximation or perturbation expansion for small parameters, boundary layers, matched scales and error bounds in equations. Construct asymptotic and perturbation arguments when small or large parameters, competing scales, degenerate balances, nonuniform limits, boundary or initial layers, or order-of-limits changes determine a scientific result. Use for distinguished scalings, matched or uniformly valid expansions, singular perturbations, error and remainder certificates, and asymptotic approximations of equations, integrals or fields. Separate formal series, existence of a branch, pointwise and uniform bounds, and actual numerical or physical evidence. Not ordinary numerical curve fitting, routine Taylor expansion, hidden-state model reduction alone, or time-complexity analysis of algorithms.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
+- [Multiscale Model Reduction](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multiscale-model-reduction/README.md)
 - [Structure-Preserving Scientific Learning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/structure-preserving-scientific-learning/README.md)
 - [Dynamical Stability & Reachability](https://github.com/Rave28/FSDP-Skills/blob/main/skills/dynamical-stability-and-reachability/README.md)
-- [Multiscale Model Reduction](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multiscale-model-reduction/README.md)
 <!-- END GENERATED SKILL GUIDE -->

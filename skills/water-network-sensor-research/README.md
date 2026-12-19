@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Geospatial & Spatiotemporal Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/geospatial-spatiotemporal-reasoning/README.md)
 - [Information Privacy & Disclosure](https://github.com/Rave28/FSDP-Skills/blob/main/skills/information-privacy-and-disclosure/README.md)
+- [Geospatial & Spatiotemporal Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/geospatial-spatiotemporal-reasoning/README.md)
 - [Spectral Graph & Operator Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/spectral-graph-and-operator-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->

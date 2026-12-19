@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct exact geometric intersections and motion certificates when coordinates, convex shape, orientation, contact, or continuous translation change a result. Use for rational planar convex geometry, intersection dimension and area, separating axes, configuration-space obstacles swept collision intervals and exact safe launch-delay sets for two piecewise-linear moving convex bodies. Distinguish collision-free endpoints from collision-free motion, convex models from actual shapes, contact from positive-area overlap, and geometric feasibility from manufacturing or physical safety. Not routine drawings, mesh rendering, geospatial lookup, abstract homology alone, arbitrary CAD or robot safety certification.
+Plain language: work out exact shape intersections, overlap areas, safe paths, or whether moving objects will collide, using coordinates and geometry. Construct exact geometric intersections and motion certificates when coordinates, convex shape, orientation, contact, or continuous translation change a result. Use for rational planar convex geometry, intersection dimension and area, separating axes, configuration-space obstacles swept collision intervals and exact safe launch-delay sets for two piecewise-linear moving convex bodies. Distinguish collision-free endpoints from collision-free motion, convex models from actual shapes, contact from positive-area overlap, and geometric feasibility from manufacturing or physical safety. Not routine drawings, mesh rendering, geospatial lookup, abstract homology alone, arbitrary CAD or robot safety certification.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

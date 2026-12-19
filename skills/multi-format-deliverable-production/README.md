@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct coordinated multi-format deliverables from a shared evidence and content base when editable documents, spreadsheets, slides, exports, visual assets, localized variants or media must remain semantically coherent through production and revision. Use for evidence-to-artifact fan-out, source-derived content models, revision-sensitive dependencies, asset reuse, export regeneration and selective repair across formats. Include distinct audience/phase packets when an instructor key, internal analysis or unreleased content must remain separate. Coordinate actual format authoring and verification owners; preserve independent outputs, qualifications and meaningful editability. Not routine single-file creation, cross-artifact audit alone, general project management, translation alone, media generation itself or permission to publish/send.
+Plain language: produce matching documents, spreadsheets, slides and exports from one source so every format stays consistent through revisions. Construct coordinated multi-format deliverables from a shared evidence and content base when editable documents, spreadsheets, slides, exports, visual assets, localized variants or media must remain semantically coherent through production and revision. Use for evidence-to-artifact fan-out, source-derived content models, revision-sensitive dependencies, asset reuse, export regeneration and selective repair across formats. Include distinct audience/phase packets when an instructor key, internal analysis or unreleased content must remain separate. Coordinate actual format authoring and verification owners; preserve independent outputs, qualifications and meaningful editability. Not routine single-file creation, cross-artifact audit alone, general project management, translation alone, media generation itself or permission to publish/send.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Physical Prototyping & Fabrication](https://github.com/Rave28/FSDP-Skills/blob/main/skills/physical-prototyping-fabrication/README.md)
 - [Artifact Delivery Integrity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/artifact-delivery-integrity/README.md)
-- [Organizational Learning & Change](https://github.com/Rave28/FSDP-Skills/blob/main/skills/organizational-learning-and-change/README.md)
+- [Physical Prototyping & Fabrication](https://github.com/Rave28/FSDP-Skills/blob/main/skills/physical-prototyping-fabrication/README.md)
+- [Multilingual Localization & Terminology](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multilingual-localization-terminology/README.md)
 <!-- END GENERATED SKILL GUIDE -->

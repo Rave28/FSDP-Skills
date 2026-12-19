@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Preserve consequential meaning when a user converts one source into a different representation, such as a scientific statement into executable specification, a model into structured data, a technical report into a contract, or a regulated document into another language or format. Use when the requested output needs an explicit source-to-target semantic anchor and loss ledger. Do not trigger for ordinary prose polishing, independent theorem proving, or comparing two already completed artifacts. For consequential intermediate-to-final projections, preserve claim-bearing context across each inspected transformation and distinguish local fidelity from source-to-final fidelity.
+Plain language: convert research, a model, or a document into another format without losing or changing its important meaning. Preserve consequential meaning when a user converts one source into a different representation, such as a scientific statement into executable specification, a model into structured data, a technical report into a contract, or a regulated document into another language or format. Use when the requested output needs an explicit source-to-target semantic anchor and loss ledger. Do not trigger for ordinary prose polishing, independent theorem proving, or comparing two already completed artifacts. For consequential intermediate-to-final projections, preserve claim-bearing context across each inspected transformation and distinguish local fidelity from source-to-final fidelity.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

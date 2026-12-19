@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-run a premortem on any plan, launch, product, hire, strategy, roadmap, partnership, architecture change, or high-cost decision. use when the user says premortem this, run a premortem, what could kill this, future-proof this, stress test this plan, what am i missing, find blind spots, what could go wrong, poke holes in this, devil's advocate this, where will this break, or when a plan needs failure-first analysis before commitment. do not trigger for simple factual questions, open invention or ordinary feedback without a concrete plan or decision, or standalone mathematical reverse scenario construction.
+Plain language: stress-test a plan or decision by imagining it failed and finding what could kill it beforehand. run a premortem on any plan, launch, product, hire, strategy, roadmap, partnership, architecture change, or high-cost decision. use when the user says premortem this, run a premortem, what could kill this, future-proof this, stress test this plan, what am i missing, find blind spots, what could go wrong, poke holes in this, devil's advocate this, where will this break, or when a plan needs failure-first analysis before commitment. do not trigger for simple factual questions, open invention or ordinary feedback without a concrete plan or decision, or standalone mathematical reverse scenario construction.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

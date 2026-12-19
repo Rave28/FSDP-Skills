@@ -1,7 +1,6 @@
 ---
 name: evidence-to-action-translation
-description: >-
-  Convert a source-grounded finding, scientific result, competitor or market signal, benchmark, incident lesson, or research insight into a bounded decision or action proposal when the user explicitly asks what to do with it. Preserve the original evidence level, rival interpretation, affected objective, permitted destination, missing prerequisites, forbidden inferences and smallest next lawful action. Use also for bounded institutional change proposals when conflicting accounts or mixed evidence leave the mechanism unresolved. Use for finding-to-decision translation across research and project lanes, not for merely summarizing the source, free-form ideation, executing a chosen plan, or treating external information as permission to change a system.
+description: 'Plain language: turn a research finding, benchmark or market signal into a clear decision about what to do next. Convert a source-grounded finding, scientific result, competitor or market signal, benchmark, incident lesson, or research insight into a bounded decision or action proposal when the user explicitly asks what to do with it. Preserve the original evidence level, rival interpretation, affected objective, permitted destination, missing prerequisites, forbidden inferences and smallest next lawful action. Use also for bounded institutional change proposals when conflicting accounts or mixed evidence leave the mechanism unresolved. Use for finding-to-decision translation across research and project lanes, not for merely summarizing the source, free-form ideation, executing a chosen plan, or treating external information as permission to change a system.'
 ---
 
 # Evidence to Action Translation — v1.1 candidate

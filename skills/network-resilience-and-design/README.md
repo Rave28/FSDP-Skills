@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct and certify capacitated network designs when connectivity, capacity bottlenecks, failure scenarios and shared pre-failure augmentations change service. Use for directed single-commodity maximum flows, exact cut witnesses, finite robust capacity augmentation, alternative routes and declared outage scenario service guarantees. Distinguish static rerouting, common investment feasibility, multicommodity or transient capacity, probabilistic reliability and actual infrastructure. Not routine route finding, bipartite marginal transport alone, generic graph description, network attack planning, or physical safety certification. Also use for static robust flow and capacity investment with a declared partial outage observation partition.
+Plain language: design a network that keeps enough capacity and alternative routes working when links or nodes fail. Construct and certify capacitated network designs when connectivity, capacity bottlenecks, failure scenarios and shared pre-failure augmentations change service. Use for directed single-commodity maximum flows, exact cut witnesses, finite robust capacity augmentation, alternative routes and declared outage scenario service guarantees. Distinguish static rerouting, common investment feasibility, multicommodity or transient capacity, probabilistic reliability and actual infrastructure. Not routine route finding, bipartite marginal transport alone, generic graph description, network attack planning, or physical safety certification. Also use for static robust flow and capacity investment with a declared partial outage observation partition. Ownership: flow, capacity and service guarantees in networks; use spectral_graph_and_operator_design for eigenvalue and operator-based design.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Spectral Graph & Operator Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/spectral-graph-and-operator-design/README.md)
 - [Financial Statement Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/financial-statement-reasoning/README.md)
-- [Inventory & Production System Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/inventory-production-system-design/README.md)
+- [Argumentation And Defeasible Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/argumentation-and-defeasible-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

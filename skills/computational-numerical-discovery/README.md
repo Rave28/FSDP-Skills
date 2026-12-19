@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Discover mathematical and scientific structure through numerical exploration, parameter continuation, refinement contrasts, invariant and law conjecture, dimensionally constrained symbolic discovery, and validated bounds. Use when computation should reveal a new relation, transition, stability boundary, hidden invariant, counterexample, scaling law, dimensionless similarity collapse or conflict, or distinguish a numerical artifact from a property of the intended model. Construct informative computations, preserve solver/model distinctions, and lift candidates into proofs or explicitly conditional results. Do not trigger for routine calculation, ordinary plotting, implementation-only simulation, existing benchmark diagnosis alone, or physical validation without observations. Also construct rigorous root and range certificates from numerical candidates.
+Plain language: use numerical experiments and simulations to discover a hidden pattern, formula, transition, counterexample, or law in a mathematical or scientific model. Use when computation should reveal a new relation, transition, stability boundary, hidden invariant, counterexample, scaling law, dimensionless similarity collapse or conflict, or distinguish a numerical artifact from a property of the intended model. Construct informative computations, preserve solver/model distinctions, and lift candidates into proofs or explicitly conditional results. Do not trigger for routine calculation, ordinary plotting, implementation-only simulation, existing benchmark diagnosis alone, or physical validation without observations. Also construct rigorous root and range certificates from numerical candidates.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Certified Numerical Linear Algebra](https://github.com/Rave28/FSDP-Skills/blob/main/skills/certified-numerical-linear-algebra/README.md)
-- [Algebraic Elimination & Invariants](https://github.com/Rave28/FSDP-Skills/blob/main/skills/algebraic-elimination-and-invariants/README.md)
-- [Algebraic Proof Certificates](https://github.com/Rave28/FSDP-Skills/blob/main/skills/algebraic-proof-certificates/README.md)
+- [Extremal Combinatorial Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/extremal-combinatorial-reasoning/README.md)
+- [Functional Analytic Operator Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/functional-analytic-operator-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

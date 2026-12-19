@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Professional strategic intelligence (analyse de veille strategique, intelligence economique, اليقظة الاستراتيجية والذكاء الاقتصادي) for any authorized project, organization, market, product or public service. Use for intelligence plans, scanning and weak signals, competitive/technology/regulatory/customer/reputation watch, foresight, market and opportunity discovery, benchmarking, decision studies, dashboards and academic cases. Discover forward, reverse and evolving needs; construct rival offers and innovations; select decision-changing evidence under shared constraints; qualify technical transfers, sustainable value and cost movement; revise only affected conclusions. Distinguish source claims, observed facts, conditional models, forecasts, real demand and tested outcomes. Not routine news summaries, simple lookups, covert intelligence, automatic market intervention, legal certification or permission to deploy a workflow.
+Plain language: strategic intelligence watch on competitors, technology, regulations, markets, weak signals, opportunities and threats for organization decision making. Professional strategic intelligence (analyse de veille strategique, intelligence economique, اليقظة الاستراتيجية والذكاء الاقتصادي) for any authorized project, organization, market, product or public service. Use for intelligence plans, scanning and weak signals, competitive/technology/regulatory/customer/reputation watch, foresight, market and opportunity discovery, benchmarking, decision studies, dashboards and academic cases. Distinguish source claims, observed facts, conditional models, forecasts, real demand and tested outcomes. Not routine news summaries, simple lookups, covert intelligence, automatic market intervention, legal certification or permission to deploy a workflow.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Strategic Communication Judgment](https://github.com/Rave28/FSDP-Skills/blob/main/skills/strategic-communication-judgment/README.md)
-- [Procurement & Offer Comparison](https://github.com/Rave28/FSDP-Skills/blob/main/skills/procurement-and-offer-comparison/README.md)
+- [Market Mechanism Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/market-mechanism-discovery/README.md)
 - [Evidence-Led Entrepreneurial Product Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/entrepreneurial-product-discovery/README.md)
 <!-- END GENERATED SKILL GUIDE -->

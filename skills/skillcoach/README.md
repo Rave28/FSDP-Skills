@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Evaluate and improve an agent's use of concrete SKILL.md workflows using evidence-grounded rubrics. Use for skill selection failures, skipped procedures, incorrect skill composition, missing final checks, trace audits, rubric calibration, and validation-gated coaching. Adapt SkillCoach research to real skill libraries while keeping outcome verification, rubric evolution, and agent or skill changes separate.
+Plain language: review how the agent actually used a skill, score the mistakes, and coach it to follow the workflow better. Evaluate and improve an agent's use of concrete SKILL.md workflows using evidence-grounded rubrics. Use for skill selection failures, skipped procedures, incorrect skill composition, missing final checks, trace audits, rubric calibration, and validation-gated coaching. Adapt SkillCoach research to real skill libraries while keeping outcome verification, rubric evolution, and agent or skill changes separate. Do not use for creating a skill from scratch, catalog governance decisions, or ordinary task execution. Ownership: coaching observed skill use from traces; not catalog governance or skill creation.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -26,6 +26,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Environment Capability Engineer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/environment-capability-engineer/README.md)
-- [Conversation Context Recovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/conversation-context-recovery/README.md)
 - [Artifact Delivery Integrity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/artifact-delivery-integrity/README.md)
+- [Skill Library Governor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/skill-library-governor/README.md)
 <!-- END GENERATED SKILL GUIDE -->

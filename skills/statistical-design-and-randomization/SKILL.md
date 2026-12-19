@@ -1,14 +1,6 @@
 ---
 name: statistical-design-and-randomization
-description: >-
-  Construct statistically valid experimental inference from the actual assignment,
-  sampling or comparison mechanism. Use for randomized or blocked designs, finite
-  randomization tests, assignment-aware null distributions, exact inversion of
-  sharp-effect tests, treatment contrast and uncertainty under restricted allocation,
-  and statistical design-resolution limitations. Distinguish sharp nulls, population
-  effects, finite-sample coverage, statistical power and causal/field interpretation.
-  Not routine descriptive statistics, Bayesian posterior construction, predictive
-  calibration alone, or a causal identification claim from observational association.
+description: 'Plain language: design a randomized trial or A/B test whose results support valid statistical conclusions. Construct statistically valid experimental inference from the actual assignment, sampling or comparison mechanism. Use for randomized or blocked designs, finite randomization tests, assignment-aware null distributions, exact inversion of sharp-effect tests, treatment contrast and uncertainty under restricted allocation, and statistical design-resolution limitations. Distinguish sharp nulls, population effects, finite-sample coverage, statistical power and causal/field interpretation. Not routine descriptive statistics, Bayesian posterior construction, predictive calibration alone, or a causal identification claim from observational association.'
 ---
 # Statistical Design & Randomization v1.1-local
 

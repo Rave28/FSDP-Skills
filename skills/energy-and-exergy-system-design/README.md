@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct energy-conversion and heat-integration architectures when thermal grade, entropy production, heat/work coupling, reservoir temperatures or recovery constraints change an attainable result. Use for cyclic heat-work balances, exergy destruction relative to a declared environment, ideal reversible work bounds, finite isothermal heat-duty matching, temperature-cut utility certificates, and finite utility-menu feasibility and lexicographic transfer-entropy optimization. Distinguish first-law balance, second-law admissibility, ideal reversible limits, heat exchanger realizability and measured performance. Not routine energy-unit conversions, equipment sizing without data, stochastic path entropy alone, or safety certification.
+Plain language: improve an energy system, recover waste heat, or find the physical efficiency limit of a design. Construct energy-conversion and heat-integration architectures when thermal grade, entropy production, heat/work coupling, reservoir temperatures or recovery constraints change an attainable result. Use for cyclic heat-work balances, exergy destruction relative to a declared environment, ideal reversible work bounds, finite isothermal heat-duty matching, temperature-cut utility certificates, and finite utility-menu feasibility and lexicographic transfer-entropy optimization. Distinguish first-law balance, second-law admissibility, ideal reversible limits, heat exchanger realizability and measured performance. Not routine energy-unit conversions, equipment sizing without data, stochastic path entropy alone, or safety certification.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Stochastic Thermodynamic Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/stochastic-thermodynamic-reasoning/README.md)
 - [Electrical Network & Circuit Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/electrical-network-circuit-design/README.md)
-- [Quantum Information & Channel Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/quantum-information-channel-design/README.md)
+- [Continuum Field & Variational Mechanics](https://github.com/Rave28/FSDP-Skills/blob/main/skills/continuum-field-variational-mechanics/README.md)
+- [Stochastic Thermodynamic Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/stochastic-thermodynamic-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

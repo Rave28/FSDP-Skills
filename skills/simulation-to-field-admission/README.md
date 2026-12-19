@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Translate a mathematical, numerical, synthetic-data, or laboratory simulation result into a bounded real-measurement and field-evidence contract. Use when the user wants to know what field observations, instruments, calibration, ground truth, controls, disturbance models, sampling plan, or feasibility evidence would be required before claiming real-world predictive, sensing, or operational performance. Distinguish model identifiability from stable noisy estimation and field validity, including revision-bound conditional target decisions from admitted measurement packets. Do not trigger for simulation coding alone, generic experimental brainstorming, unrelated scientific proofs, or field certification/production authorization.
+Plain language: check what real-world field tests and measurements I need before trusting a simulation result outside the lab. Translate a mathematical, numerical, synthetic-data, or laboratory simulation result into a bounded real-measurement and field-evidence contract. Use when the user wants to know what field observations, instruments, calibration, ground truth, controls, disturbance models, sampling plan, or feasibility evidence would be required before claiming real-world predictive, sensing, or operational performance. Distinguish model identifiability from stable noisy estimation and field validity, including revision-bound conditional target decisions from admitted measurement packets. Do not trigger for simulation coding alone, generic experimental brainstorming, unrelated scientific proofs, or field certification/production authorization.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Metrology & Measurement Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/metrology-and-measurement-design/README.md)
-- [Geospatial & Spatiotemporal Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/geospatial-spatiotemporal-reasoning/README.md)
 - [Signal & Inverse Operator Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/signal-inverse-operator-design/README.md)
+- [Metrology & Measurement Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/metrology-and-measurement-design/README.md)
+- [Reaction Network Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/reaction-network-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

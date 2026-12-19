@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
+- [FSDP Source Provenance](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-source-provenance/README.md)
 - [Independent Scientific Advisor & Reviewer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/independent-scientific-advisor-reviewer/README.md)
 - [As-Of Evidence Eligibility](https://github.com/Rave28/FSDP-Skills/blob/main/skills/as-of-evidence-eligibility/README.md)
-- [Frontier Scientific Discovery Protocol](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontier-scientific-discovery-protocol/README.md)
 <!-- END GENERATED SKILL GUIDE -->

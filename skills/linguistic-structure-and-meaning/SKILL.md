@@ -1,14 +1,6 @@
 ---
 name: linguistic-structure-and-meaning
-description: >-
-  Construct and discriminate linguistic structures and semantic readings when
-  syntax, attachment, morphology, reference, scope, negation, modality or
-  discourse context changes meaning. Use for explicit grammar analysis,
-  ambiguity witnesses, compositional meaning, quantifier-scope countermodels,
-  language-aware formalization and meaning-preserving alternative phrasings.
-  Separate grammatical possibility, semantic interpretation, pragmatic preference,
-  speaker intent and actual use. Not routine translation, ordinary copyediting,
-  author identification, automated intent diagnosis or a universal language parser.
+description: 'Plain language: analyze why a sentence is ambiguous and work out its possible grammatical structures and meanings precisely. Construct and discriminate linguistic structures and semantic readings when syntax, attachment, morphology, reference, scope, negation, modality or discourse context changes meaning. Use for explicit grammar analysis, ambiguity witnesses, compositional meaning, quantifier-scope countermodels, language-aware formalization and meaning-preserving alternative phrasings. Separate grammatical possibility, semantic interpretation, pragmatic preference, speaker intent and actual use. Not routine translation, ordinary copyediting, author identification, automated intent diagnosis or a universal language parser.'
 ---
 # Linguistic Structure & Meaning v1.0
 

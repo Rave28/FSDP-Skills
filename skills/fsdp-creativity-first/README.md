@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Develop scientific questions, mechanisms, representations, constructions and useful consequences in FSDP. Use for open invention, a scientific problem, improving an idea or selectively reusing a creative operation. Do not trigger for routine lookup, file packaging, frozen-study administration or a skill-benefit comparison alone.
+Plain language: find a new scientific idea, hypothesis, representation or approach to a hard problem. Develop scientific questions, mechanisms, representations, constructions and useful consequences in FSDP. Use for open invention, a scientific problem, improving an idea or selectively reusing a creative operation. Do not trigger for routine lookup, file packaging, frozen-study administration or a skill-benefit comparison alone. Ownership: substantive scientific or mathematical invention; use be_creative for light creative tasks and frontier_scientific_discovery_protocol for frontier research programs.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -27,5 +27,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Frontier Scientific Discovery Protocol](https://github.com/Rave28/FSDP-Skills/blob/main/skills/frontier-scientific-discovery-protocol/README.md)
 - [BeCreative](https://github.com/Rave28/FSDP-Skills/blob/main/skills/be-creative/README.md)
-- [FSDP Skill Evaluation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-skill-evaluation/README.md)
+- [Idea Refine](https://github.com/Rave28/FSDP-Skills/blob/main/skills/idea-refine/README.md)
 <!-- END GENERATED SKILL GUIDE -->

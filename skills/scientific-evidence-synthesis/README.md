@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct scientific conclusions from multiple studies, heterogeneous results and complementary evidence that no individual study establishes, including conditional mixed-evidence bridges, unknown study composition and disconnected target sets. Use for evidence synthesis beyond summarization, meaningful meta-analysis or non-poolable synthesis, effect modification, triangulation across methods, direct versus indirect evidence, shared-source dependence, explaining conflicting estimates, and deriving new cross-study constraints or the next informative study. Distinguish scientific assumptions, estimands, sampling uncertainty, systematic bias, joint compatibility and actual evidence. Do not trigger for routine literature summaries, single-paper review, ordinary data aggregation, citation lineage alone, individual diagnosis, or an unsupported claim of systematic-review completeness.
+Plain language: combine findings from multiple studies to reach a conclusion no single study establishes, including conflicting results. Use for evidence synthesis beyond summarization, meaningful meta-analysis or non-poolable synthesis, effect modification, triangulation across methods, direct versus indirect evidence, shared-source dependence, explaining conflicting estimates, and deriving new cross-study constraints or the next informative study. Distinguish scientific assumptions, estimands, sampling uncertainty, systematic bias, joint compatibility and actual evidence. Do not trigger for routine literature summaries, single-paper review, ordinary data aggregation, citation lineage alone, individual diagnosis, or an unsupported claim of systematic-review completeness.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Human & Social Measurement](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-and-social-measurement/README.md)
-- [Uncertainty Calibration & Abstention Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/uncertainty-calibration-abstention/README.md)
+- [Rare Event & Reliability Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/rare-event-and-reliability-engineering/README.md)
 - [Causal Effect Identification](https://github.com/Rave28/FSDP-Skills/blob/main/skills/causal-effect-identification/README.md)
 <!-- END GENERATED SKILL GUIDE -->

@@ -1,6 +1,6 @@
 ---
 name: dry-lab-breakthrough-and-cfo-auditor
-description: "Develop and assess scientific or technical inventions with local derivations, simulations and executable checks; add venture and financial analysis only for commercial or investment questions. Use for dry-lab research, candidate implementations, benchmark interpretation, research-to-application bridges or explicitly requested business audits. Keep scientific value separate from financial viability."
+description: 'Plain language: develop and test a scientific or technical invention with calculations and simulations, and assess its business or investment case if asked. Develop and assess scientific or technical inventions with local derivations, simulations and executable checks; add venture and financial analysis only for commercial or investment questions. Use for dry-lab research, candidate implementations, benchmark interpretation, research-to-application bridges or explicitly requested business audits. Keep scientific value separate from financial viability. Do not use for ordinary financial planning, wet-lab work, or general business advice.'
 ---
 
 # Dry-Lab Discovery & Commercial Audit — v3.1 candidate, 24 November 2026

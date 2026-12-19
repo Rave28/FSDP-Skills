@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Discover and develop ideas for a project from supplied materials, accessible prior work, or cross-domain analogies. Use for requests such as 'what can we learn from this?', 'find something in my projects that could change our approach', or 'look for a better question'. Supports discovery as a side task across domains and languages. A standalone summary, translation, lookup, or routine edit does not call for a wider search.
+Plain language: look through my projects and materials for a promising new idea, better question, or approach we have not tried yet. Discover and develop ideas for a project from supplied materials, accessible prior work, or cross-domain analogies. Use for requests such as 'what can we learn from this?', 'find something in my projects that could change our approach', or 'look for a better question'. Supports discovery as a side task across domains and languages. A standalone summary, translation, lookup, or routine edit does not call for a wider search.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -26,6 +26,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [BeCreative](https://github.com/Rave28/FSDP-Skills/blob/main/skills/be-creative/README.md)
-- [Gap to Innovation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/gap-to-innovation/README.md)
-- [Recursive Scientific Inquiry](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recursive-scientific-inquiry/README.md)
+- [FSDP Creativity First](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-creativity-first/README.md)
+- [FSDP Source Provenance](https://github.com/Rave28/FSDP-Skills/blob/main/skills/fsdp-source-provenance/README.md)
 <!-- END GENERATED SKILL GUIDE -->

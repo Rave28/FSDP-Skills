@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Recover missing authorized files by adaptive source discovery, exact identity checks, verified bytes and format-aware acceptance. Use for stale links, archives, Library gaps and failed transfers; never bypass access restrictions or claim original bytes from metadata.
+Plain language: find and recover a missing authorized file from broken links, archives or failed transfers, verifying the exact file contents. Recover missing authorized files by adaptive source discovery, exact identity checks, verified bytes and format-aware acceptance. Use for stale links, archives, Library gaps and failed transfers; never bypass access restrictions or claim original bytes from metadata.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
+- [Artifact Delivery Integrity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/artifact-delivery-integrity/README.md)
 - [Adaptive Interaction Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-interaction-design/README.md)
 - [Adaptive Reasoning Resource Manager](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-reasoning-resource-manager/README.md)
-- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
 <!-- END GENERATED SKILL GUIDE -->

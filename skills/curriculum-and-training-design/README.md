@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct usable courses, workshops and training packets when several learning objectives, session limits, available resources, differentiated entry routes, localized materials and independent assessment need to fit one delivery plan. Use for backward-designed curriculum and lesson plans, instructor and learner materials, practical exercises, accessible alternative routes, common competency rubrics, assessment-family allocation delayed transfer opportunities and selective curriculum updates when source rules or knowledge change. Distinguish planned coverage, observed entry evidence, assisted practice and demonstrated transfer. Do not trigger for isolated explanations, live adaptive tutoring alone, routine translation or file authoring, school timetable optimization, grading without a supplied rubric, or high-stakes educational certification.
+Plain language: plan a lesson, course or training program that teaches a topic to a defined audience. Construct usable courses, workshops and training packets when several learning objectives, session limits, available resources, differentiated entry routes, localized materials and independent assessment need to fit one delivery plan. Use for backward-designed curriculum and lesson plans, instructor and learner materials, practical exercises, accessible alternative routes, common competency rubrics, assessment-family allocation delayed transfer opportunities and selective curriculum updates when source rules or knowledge change. Distinguish planned coverage, observed entry evidence, assisted practice and demonstrated transfer. Do not trigger for isolated explanations, live adaptive tutoring alone, routine translation or file authoring, school timetable optimization, grading without a supplied rubric, or high-stakes educational certification.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Adaptive Diagnostic Learning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-diagnostic-learning/README.md)
-- [الرسم التقني والإخراج العربي الاحترافي](https://github.com/Rave28/FSDP-Skills/blob/main/skills/technical-diagram-and-arabic-publishing/README.md)
 - [Multilingual Localization & Terminology](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multilingual-localization-terminology/README.md)
+- [الرسم التقني والإخراج العربي الاحترافي](https://github.com/Rave28/FSDP-Skills/blob/main/skills/technical-diagram-and-arabic-publishing/README.md)
 <!-- END GENERATED SKILL GUIDE -->

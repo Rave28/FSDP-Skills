@@ -1,14 +1,6 @@
 ---
 name: feedback-to-method-memory
-description: >-
-  Convert an attributable user correction or useful observed outcome into a
-  reusable, optional task-operation cue with its trigger, evidence, consequence,
-  failure boundary and responsible Skill or project. Use when the user explicitly
-  asks the agent or Skill portfolio to learn a generalizable method from feedback
-  or repeated experience, or to recover and adapt previously recorded operational lessons to a consequential recurring task. Produce an operation passport or a scoped reuse decision and a proposed destination. Also review optional competing memory cues, applicable exceptions and adverse evidence against the independently established current task,
-  not automatic memory or Skill edits. Do not trigger for a one-off wording edit,
-  general project history, Skill trace scoring, an unrequested persistent save, or
-  a speculative claim that a method improved model performance.
+description: 'Plain language: learn a reusable lesson from my correction or feedback so you apply it correctly in future similar tasks. Convert an attributable user correction or useful observed outcome into a reusable, optional task-operation cue with its trigger, evidence, consequence, failure boundary and responsible Skill or project. Use when the user explicitly asks the agent or Skill portfolio to learn a generalizable method from feedback or repeated experience, or to recover and adapt previously recorded operational lessons to a consequential recurring task. Produce an operation passport or a scoped reuse decision and a proposed destination. Also review optional competing memory cues, applicable exceptions and adverse evidence against the independently established current task, not automatic memory or Skill edits. Do not trigger for a one-off wording edit, general project history, Skill trace scoring, an unrequested persistent save, or a speculative claim that a method improved model performance.'
 ---
 
 # Feedback to Method Memory - v1.4-local assessed-attempt and evidence-bound reuse

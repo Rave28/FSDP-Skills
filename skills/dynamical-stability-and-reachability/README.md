@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct stability, invariance, switching and reachable-set certificates for dynamical systems. Use when equilibrium stability, noncommuting modes, hybrid resets, periodic dynamics, Lyapunov or barrier functions, bifurcations, finite-time safe reachable sets, or an instability witness changes a research or engineering result. Distinguish local asymptotic stability, boundedness, finite-time safety, transient growth, arbitrary switching and a fixed schedule. Not routine forward simulation, control-policy optimization without a stability question, general model reduction, or unsupported physical safety certification.
+Plain language: check whether a system stays stable and safe over time, which states it can reach, and where it could become unstable. Construct stability, invariance, switching and reachable-set certificates for dynamical systems. Use when equilibrium stability, noncommuting modes, hybrid resets, periodic dynamics, Lyapunov or barrier functions, bifurcations, finite-time safe reachable sets, or an instability witness changes a research or engineering result. Distinguish local asymptotic stability, boundedness, finite-time safety, transient growth, arbitrary switching and a fixed schedule. Not routine forward simulation, control-policy optimization without a stability question, general model reduction, or unsupported physical safety certification.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

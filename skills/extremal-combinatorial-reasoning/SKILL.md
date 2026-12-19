@@ -1,7 +1,6 @@
 ---
 name: extremal-combinatorial-reasoning
-description: >-
-  Construct sharp extremal bounds, realizability obstructions and extremal or near-extremal structures for finite set systems, graphs and forbidden configurations when shadows, compression, double counting, incidence or local-to-global combinatorial constraints change what is attainable. Use for extremal combinatorics including antichains, intersection families and exact profile feasibility. Distinguish upper bound, witness attaining it, relaxation feasibility, equality classification and stability. Not routine graph search, generic LP/solver invocation, graph-flow or spectral questions alone, or declaring a general theorem from enumerated small cases.
+description: 'Plain language: find the largest or smallest possible arrangement of sets or graphs that avoids a forbidden pattern, with proof. Construct sharp extremal bounds, realizability obstructions and extremal or near-extremal structures for finite set systems, graphs and forbidden configurations when shadows, compression, double counting, incidence or local-to-global combinatorial constraints change what is attainable. Use for extremal combinatorics including antichains, intersection families and exact profile feasibility. Distinguish upper bound, witness attaining it, relaxation feasibility, equality classification and stability. Not routine graph search, generic LP/solver invocation, graph-flow or spectral questions alone, or declaring a general theorem from enumerated small cases.'
 ---
 
 # Extremal Combinatorial Reasoning v1.0-local

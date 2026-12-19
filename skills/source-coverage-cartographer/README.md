@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Audit coverage of a declared project, account, repository, literature set, Library collection or multi-archive history when the user explicitly requests broad or exhaustive discovery. Map accessible surfaces, discovered hits, actually opened originals, duplicate evidence and unexamined or inaccessible material; state a bounded denominator. Do not trigger for one known file, routine context retrieval, or proving a particular scientific claim.
+Plain language: search exhaustively across my files, repositories, or literature and report exactly what was covered, missed, or inaccessible. Audit coverage of a declared project, account, repository, literature set, Library collection or multi-archive history when the user explicitly requests broad or exhaustive discovery. Map accessible surfaces, discovered hits, actually opened originals, duplicate evidence and unexamined or inaccessible material; state a bounded denominator. Do not trigger for one known file, routine context retrieval, or proving a particular scientific claim.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Agent Collaboration Boundary](https://github.com/Rave28/FSDP-Skills/blob/main/skills/agent-collaboration-boundary/README.md)
-- [Cross-Account Evidence Transfer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-account-evidence-transfer/README.md)
 - [Source Mining and Transfer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-mining-and-transfer/README.md)
+- [Reversible Change Checkpoint](https://github.com/Rave28/FSDP-Skills/blob/main/skills/reversible-change-checkpoint/README.md)
+- [Conversation Context Recovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/conversation-context-recovery/README.md)
 <!-- END GENERATED SKILL GUIDE -->

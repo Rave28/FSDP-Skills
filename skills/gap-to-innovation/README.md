@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Diagnose a concrete existing system, theory, product, service or workflow and turn an evidenced or plausible limitation, blocked function or conflict into a materially different capability. Use for find gaps and innovate, redesign a bottleneck, resolve conflicting functions, or turn a specific obstruction into a new mechanism. Include functional contradiction resolution, state-envelope temporal separation, and whole-architecture morphological synthesis when they enable a new capability. Distinguish missing evidence, actual failure, deliberate exclusion and scoped impossibility. Preserve the owner's goal and hard constraints; construct a witness or conditional alternative. Not generic ideation without a target, mere source summary, a supplied-idea refinement alone, premortem alone, routine repair or exploit instructions.
+Plain language: find the weak point or limitation in an existing product, system or workflow and turn it into a new capability. Diagnose a concrete existing system, theory, product, service or workflow and turn an evidenced or plausible limitation, blocked function or conflict into a materially different capability. Use for find gaps and innovate, redesign a bottleneck, resolve conflicting functions, or turn a specific obstruction into a new mechanism. Include functional contradiction resolution, state-envelope temporal separation, and whole-architecture morphological synthesis when they enable a new capability. Distinguish missing evidence, actual failure, deliberate exclusion and scoped impossibility. Preserve the owner's goal and hard constraints; construct a witness or conditional alternative. Not generic ideation without a target, mere source summary, a supplied-idea refinement alone, premortem alone, routine repair or exploit instructions.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Idea Refine](https://github.com/Rave28/FSDP-Skills/blob/main/skills/idea-refine/README.md)
-- [Constraint-Guided Constructive Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/constraint-guided-constructive-synthesis/README.md)
+- [Mechanism Bridge Validator](https://github.com/Rave28/FSDP-Skills/blob/main/skills/mechanism-bridge-validator/README.md)
 - [Recursive Scientific Inquiry](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recursive-scientific-inquiry/README.md)
 <!-- END GENERATED SKILL GUIDE -->

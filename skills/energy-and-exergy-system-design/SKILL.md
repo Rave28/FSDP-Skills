@@ -1,7 +1,6 @@
 ---
 name: energy-and-exergy-system-design
-description: >-
-  Construct energy-conversion and heat-integration architectures when thermal grade, entropy production, heat/work coupling, reservoir temperatures or recovery constraints change an attainable result. Use for cyclic heat-work balances, exergy destruction relative to a declared environment, ideal reversible work bounds, finite isothermal heat-duty matching, temperature-cut utility certificates, and finite utility-menu feasibility and lexicographic transfer-entropy optimization. Distinguish first-law balance, second-law admissibility, ideal reversible limits, heat exchanger realizability and measured performance. Not routine energy-unit conversions, equipment sizing without data, stochastic path entropy alone, or safety certification.
+description: 'Plain language: improve an energy system, recover waste heat, or find the physical efficiency limit of a design. Construct energy-conversion and heat-integration architectures when thermal grade, entropy production, heat/work coupling, reservoir temperatures or recovery constraints change an attainable result. Use for cyclic heat-work balances, exergy destruction relative to a declared environment, ideal reversible work bounds, finite isothermal heat-duty matching, temperature-cut utility certificates, and finite utility-menu feasibility and lexicographic transfer-entropy optimization. Distinguish first-law balance, second-law admissibility, ideal reversible limits, heat exchanger realizability and measured performance. Not routine energy-unit conversions, equipment sizing without data, stochastic path entropy alone, or safety certification.'
 ---
 
 # Energy & Exergy System Design v1.1-local

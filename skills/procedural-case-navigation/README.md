@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct a usable case-specific path through an existing administrative or institutional procedure when eligibility, official requirements, alternative evidence, deadlines, jurisdiction, missing records, pending decisions or multiple channels affect lawful completion. Use for nonclinical public-service and organizational applications, permits, school or employment administration, reimbursement/claims paperwork, and procedural dossier preparation, including document validity at a future filing window and revised rules. Ground requirements in current official or user-supplied sources; distinguish missing information from denial and submission from decision. Not routine form filling, legal/medical advice, creating policy, fraud, high-stakes adjudication or automatic submission.
+Plain language: find your way through a permit, application, claim, or official paperwork process, including deadlines and required documents. Construct a usable case-specific path through an existing administrative or institutional procedure when eligibility, official requirements, alternative evidence, deadlines, jurisdiction, missing records, pending decisions or multiple channels affect lawful completion. Use for nonclinical public-service and organizational applications, permits, school or employment administration, reimbursement/claims paperwork, and procedural dossier preparation, including document validity at a future filing window and revised rules. Ground requirements in current official or user-supplied sources; distinguish missing information from denial and submission from decision. Not routine form filling, legal/medical advice, creating policy, fraud, high-stakes adjudication or automatic submission.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Normative & Institutional Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/normative-institutional-reasoning/README.md)
 - [Organizational Learning & Change](https://github.com/Rave28/FSDP-Skills/blob/main/skills/organizational-learning-and-change/README.md)
+- [Normative & Institutional Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/normative-institutional-reasoning/README.md)
 - [Commitment-Aware Logistics](https://github.com/Rave28/FSDP-Skills/blob/main/skills/commitment-aware-logistics/README.md)
 <!-- END GENERATED SKILL GUIDE -->

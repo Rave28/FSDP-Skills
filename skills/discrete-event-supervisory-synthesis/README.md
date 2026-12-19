@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct supervisory policies for finite discrete-event plants when uncontrollable events, illegal states, blocking, completion, partial state observation, or coordinated machine/workflow behavior changes admissible execution. Use for maximally permissive nonblocking supervision under full observation, adversarial termination ranks, event-disabling certificates, elimination witnesses, and observation collisions that prevent a proposed state-feedback supervisor from being implemented. Distinguish possible continuation, universal eventual completion, actual timing/fairness, model completeness, and deployed enforcement. Not routine workflow diagrams, ordinary gain control, passive automata learning, generic software testing, or safety certification of a real plant. Also use for sampled scalar hybrid flows/jumps with guard-aware interval abstraction and sound finite-horizon reach-avoid control. Also use for finite one-shot partial-order trace checks and minimum offered precedence repairs.
+Plain language: design rules that control machines or workflows step by step so forbidden states, deadlocks, and unfinished jobs cannot happen. Use for maximally permissive nonblocking supervision under full observation, adversarial termination ranks, event-disabling certificates, elimination witnesses, and observation collisions that prevent a proposed state-feedback supervisor from being implemented. Distinguish possible continuation, universal eventual completion, actual timing/fairness, model completeness, and deployed enforcement. Not routine workflow diagrams, ordinary gain control, passive automata learning, generic software testing, or safety certification of a real plant. Also use for sampled scalar hybrid flows/jumps with guard-aware interval abstraction and sound finite-horizon reach-avoid control. Also use for finite one-shot partial-order trace checks and minimum offered precedence repairs.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Active Behavior Model Learning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/active-behavior-model-learning/README.md)
-- [Model Composition & Co-Simulation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/model-composition-and-co-simulation/README.md)
 - [Dynamical Stability & Reachability](https://github.com/Rave28/FSDP-Skills/blob/main/skills/dynamical-stability-and-reachability/README.md)
+- [Active Behavior Model Learning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/active-behavior-model-learning/README.md)
+- [Feedback Control Synthesis](https://github.com/Rave28/FSDP-Skills/blob/main/skills/feedback-control-synthesis/README.md)
 <!-- END GENERATED SKILL GUIDE -->

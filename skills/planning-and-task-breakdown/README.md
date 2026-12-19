@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Decompose a clear spec or substantial implementation goal into verifiable dependency-aware tasks and safe vertical slices. Use when work is too large to start, order or shared-resource coupling matters, or parallel work could be useful. Keep coupled changes atomic at their actual publication boundary. Do not trigger for obvious mechanical edits, a sufficient existing task list, or simple direct work; preserve actual approval gates.
+Plain language: break a large project or specification into ordered, checkable tasks that show what depends on what. Decompose a clear spec or substantial implementation goal into verifiable dependency-aware tasks and safe vertical slices. Use when work is too large to start, order or shared-resource coupling matters, or parallel work could be useful. Keep coupled changes atomic at their actual publication boundary. Do not trigger for obvious mechanical edits, a sufficient existing task list, or simple direct work; preserve actual approval gates.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

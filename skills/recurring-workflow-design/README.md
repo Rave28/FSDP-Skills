@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Design reliable recurring or event-triggered operational workflows across actual tools, sources and destinations when recurrence, changes since last run, duplicate events, delayed or revised data, partial completion, dependent effect revisions, uncertain side effects or recovery affect the user's outcome. Use for recurring reports, exception reviews, reminders with state, reconciliation and cross-app workflow contracts. Do not trigger for a single reminder or native scheduling action with clear semantics, CI/CD alone, generic project plans, live inter-agent transport design or merely granting connector access. Never claim a schedule or action was created without observed native execution.
+Plain language: design a reliable repeated report, reminder, review, or cross-app workflow that handles changes, duplicates, delays, and failures. Design reliable recurring or event-triggered operational workflows across actual tools, sources and destinations when recurrence, changes since last run, duplicate events, delayed or revised data, partial completion, dependent effect revisions, uncertain side effects or recovery affect the user's outcome. Use for recurring reports, exception reviews, reminders with state, reconciliation and cross-app workflow contracts. Do not trigger for a single reminder or native scheduling action with clear semantics, CI/CD alone, generic project plans, live inter-agent transport design or merely granting connector access. Never claim a schedule or action was created without observed native execution.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
 - [Data Quality and Integration](https://github.com/Rave28/FSDP-Skills/blob/main/skills/data-quality-and-integration/README.md)
-- [Human Factors & Usability Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/human-factors-and-usability-engineering/README.md)
+- [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
+- [Agent Collaboration Boundary](https://github.com/Rave28/FSDP-Skills/blob/main/skills/agent-collaboration-boundary/README.md)
 <!-- END GENERATED SKILL GUIDE -->

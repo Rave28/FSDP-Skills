@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Select and apply available Agent Skills by the concrete requested transformation, including explicit named Skill requests and ambiguous cross-domain routing. Use when choosing among overlapping Skills, resolving availability or jointly compatible multi-owner composition, or setting up a task that needs specialized guidance. Do not insert a separate routing pass before an ordinary direct answer or override host-mandated selection, project authority, or a named applicable specialist.
+Plain language: choose which agent skill to use for a task, or how to combine several skills. Select and apply available Agent Skills by the concrete requested transformation, including explicit named Skill requests and ambiguous cross-domain routing. Use when choosing among overlapping Skills, resolving availability or jointly compatible multi-owner composition, or setting up a task that needs specialized guidance. Do not insert a separate routing pass before an ordinary direct answer or override host-mandated selection, project authority, or a named applicable specialist.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [skill optimizer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/skill-optimizer/README.md)
-- [Semantic Transformation Integrity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/semantic-transformation-integrity/README.md)
 - [Adaptive Intellectual Effort](https://github.com/Rave28/FSDP-Skills/blob/main/skills/adaptive-intellectual-effort/README.md)
+- [skill optimizer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/skill-optimizer/README.md)
+- [Conversation Continuity Monitor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/conversation-continuity-monitor/README.md)
 <!-- END GENERATED SKILL GUIDE -->

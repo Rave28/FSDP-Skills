@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct feasible interventions and nonanticipative policies under uncertainty, including exact finite two-stage robust designs with observation-dependent recourse, worst-case payoffs, infeasibility witnesses and information-value contrasts, and constrained scalar dynamic-control envelopes. Use when admissible mechanisms, disturbances, shared constraints or future information change an attainable decision. Distinguish pathwise feasibility, known probability laws, scenario-conditioned plans and actual authority. Not ordinary ranking, routine scheduling, generic forecasting, measurement design alone or permission to deploy a policy.
+Plain language: choose a policy or intervention that still works in the worst case under uncertainty. Construct feasible interventions and nonanticipative policies under uncertainty, including exact finite two-stage robust designs with observation-dependent recourse, worst-case payoffs, infeasibility witnesses and information-value contrasts, and constrained scalar dynamic-control envelopes. Use when admissible mechanisms, disturbances, shared constraints or future information change an attainable decision. Distinguish pathwise feasibility, known probability laws, scenario-conditioned plans and actual authority. Not ordinary ranking, routine scheduling, generic forecasting, measurement design alone or permission to deploy a policy. Ownership: worst-case robust policies under uncertainty; use stochastic_sequential_decision_design when a probability law is known and expected value governs.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Stochastic Sequential Decision Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/stochastic-sequential-decision-design/README.md)
+- [Inventory & Production System Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/inventory-production-system-design/README.md)
 - [Rare Event & Reliability Engineering](https://github.com/Rave28/FSDP-Skills/blob/main/skills/rare-event-and-reliability-engineering/README.md)
-- [Reverse Scenario Discovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/reverse-scenario-discovery/README.md)
 <!-- END GENERATED SKILL GUIDE -->

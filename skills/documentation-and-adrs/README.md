@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Record consequential architecture, interface, implementation and research/project decisions with source identity, rationale, alternatives, scope and change history. Use for ADRs, public API documentation, release documentation, durable decision records and meaningful context or rollback notes. Preserve implementation and authority distinctions. Do not trigger for routine prose editing or as an automatic approval, release certification or cross-project authority reconciliation.
+Plain language: write an architecture decision record or durable documentation explaining a technical choice, alternatives considered, reasons, and how to roll back. Record consequential architecture, interface, implementation and research/project decisions with source identity, rationale, alternatives, scope and change history. Use for ADRs, public API documentation, release documentation, durable decision records and meaningful context or rollback notes. Preserve implementation and authority distinctions. Do not trigger for routine prose editing or as an automatic approval, release certification or cross-project authority reconciliation.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
 - [Data Quality and Integration](https://github.com/Rave28/FSDP-Skills/blob/main/skills/data-quality-and-integration/README.md)
-- [Security And Hardening](https://github.com/Rave28/FSDP-Skills/blob/main/skills/security-and-hardening/README.md)
+- [Shipping And Launch](https://github.com/Rave28/FSDP-Skills/blob/main/skills/shipping-and-launch/README.md)
 <!-- END GENERATED SKILL GUIDE -->

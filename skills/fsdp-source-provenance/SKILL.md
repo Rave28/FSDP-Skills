@@ -1,6 +1,6 @@
 ---
 name: fsdp-source-provenance
-description: "Use for FSDP lane N paper lookup, citations, source identity, revision dates, bibliographic mismatches, closest-prior mechanism comparison, raw-source hashes, leakage prevention, or provenance audits supporting a named D decision."
+description: 'Plain language: look up an FSDP paper or citation, verify its source, version and date, and check for earlier similar work. Use for FSDP lane N paper lookup, citations, source identity, revision dates, bibliographic mismatches, closest-prior mechanism comparison, raw-source hashes, leakage prevention, or provenance audits supporting a named D decision. Do not use for general literature search outside FSDP sources, or for judging scientific novelty.'
 ---
 
 # FSDP Scientific Source and Provenance Review

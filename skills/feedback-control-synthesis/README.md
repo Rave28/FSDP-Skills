@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct realizable feedback controllers, observers, reference tracking and actuator-feasibility certificates when sensing, actuation, unstable modes or disturbance rejection change an engineering result. Use for state-space control design, controllability and observability, pole assignment, output feedback, equilibrium tracking, feedback redesign and certified unsaturated operating envelopes. Distinguish ideal closed-loop stability, observer convergence, disturbance bounds, command limits and actual plant performance. Not routine forward simulation, controller tuning without a plant/target, general robust policy synthesis alone, or physical safety certification.
+Plain language: design a controller that keeps a machine or system stable and on target despite disturbances and actuator limits. Construct realizable feedback controllers, observers, reference tracking and actuator-feasibility certificates when sensing, actuation, unstable modes or disturbance rejection change an engineering result. Use for state-space control design, controllability and observability, pole assignment, output feedback, equilibrium tracking, feedback redesign and certified unsaturated operating envelopes. Distinguish ideal closed-loop stability, observer convergence, disturbance bounds, command limits and actual plant performance. Not routine forward simulation, controller tuning without a plant/target, general robust policy synthesis alone, or physical safety certification.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

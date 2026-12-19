@@ -1,6 +1,6 @@
 ---
 name: cross-artifact-consistency-auditor
-description: Audit semantic consistency among two or more related documents, spreadsheets, figures, release notes, source specifications, evidence records, or versioned deliverables that describe the same system, study, decision, or result. Compare names, definitions, units, dates, provenance, assumptions, status and claims in a source-linked anchor matrix, distinguish intended variations from contradictions, and identify scoped repairs. Do not use for a single-file visual check, checking ZIP/file existence, general source discovery, or verifying one contested scientific claim in isolation.
+description: 'Plain language: check whether my documents, spreadsheets, figures, and release notes agree with each other on names, numbers, units, dates, and claims. Audit semantic consistency among two or more related documents, spreadsheets, figures, release notes, source specifications, evidence records, or versioned deliverables that describe the same system, study, decision, or result. Compare names, definitions, units, dates, provenance, assumptions, status and claims in a source-linked anchor matrix, distinguish intended variations from contradictions, and identify scoped repairs. Do not use for a single-file visual check, checking ZIP/file existence, general source discovery, or verifying one contested scientific claim in isolation.'
 ---
 
 # Cross-Artifact Consistency Auditor

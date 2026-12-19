@@ -1,6 +1,6 @@
 ---
 name: discover-project-ideas
-description: "Discover and develop ideas for a project from supplied materials, accessible prior work, or cross-domain analogies. Use for requests such as 'what can we learn from this?', 'find something in my projects that could change our approach', or 'look for a better question'. Supports discovery as a side task across domains and languages. A standalone summary, translation, lookup, or routine edit does not call for a wider search."
+description: 'Plain language: look through my projects and materials for a promising new idea, better question, or approach we have not tried yet. Discover and develop ideas for a project from supplied materials, accessible prior work, or cross-domain analogies. Use for requests such as ''what can we learn from this?'', ''find something in my projects that could change our approach'', or ''look for a better question''. Supports discovery as a side task across domains and languages. A standalone summary, translation, lookup, or routine edit does not call for a wider search.'
 ---
 
 # Project Discovery - v1.3-local actionable relational discovery candidate

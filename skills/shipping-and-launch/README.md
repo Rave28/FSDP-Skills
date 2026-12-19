@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.
+Plain language: prepare my app for production launch with a checklist, monitoring, staged rollout, and a rollback plan if something breaks. Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy. Do not use for development work before release readiness, or for marketing launch planning.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Premortem](https://github.com/Rave28/FSDP-Skills/blob/main/skills/premortem/README.md)
 - [Observability And Instrumentation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/observability-and-instrumentation/README.md)
-- [CI CD And Automation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/ci-cd-and-automation/README.md)
+- [Documentation And ADRS](https://github.com/Rave28/FSDP-Skills/blob/main/skills/documentation-and-adrs/README.md)
 <!-- END GENERATED SKILL GUIDE -->

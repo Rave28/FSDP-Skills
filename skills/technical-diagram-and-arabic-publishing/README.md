@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Produce and repair educational and technical illustrations, scientific cutaways, reusable clip art, and source-bound image integration. Use for Algerian examination layouts, industrial drawings, electrical/logic diagrams, SADT/IDEF0, axonometric or exploded views, recognizable components and control panels, Arabic RTL/LTR and mixed notation, shaped-text fit, parametric CAD, orthogonal netlist readback, vector export, diagram legibility and PDF preflight. Choose exact geometry/topology, schematic, documentary image or context illustration according to the learning goal. Verify source and permission for reused images; preserve supplied system, symbols, questions, marks and student/teacher separation. Compose with domain authors such as TEA/ECK; do not infer topology from illustration, fabricate measurements, certify industrial safety or replace curriculum authority. For text-only tasks use direct document authoring.
+Plain language: create or fix technical diagrams, exam layouts, and Arabic right-to-left publishing figures with accurate labels and export. Produce and repair educational and technical illustrations, scientific cutaways, reusable clip art, and source-bound image integration. Use for Algerian examination layouts, industrial drawings, electrical/logic diagrams, SADT/IDEF0, axonometric or exploded views, recognizable components and control panels, Arabic RTL/LTR and mixed notation, shaped-text fit, parametric CAD, orthogonal netlist readback, vector export, diagram legibility and PDF preflight. Choose exact geometry/topology, schematic, documentary image or context illustration according to the learning goal. Verify source and permission for reused images; preserve supplied system, symbols, questions, marks and student/teacher separation. For text-only tasks use direct document authoring.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Curriculum and Training Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/curriculum-and-training-design/README.md)
 - [Visual Explanation & Information Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/visual-explanation-and-info-design/README.md)
 - [Multilingual Localization & Terminology](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multilingual-localization-terminology/README.md)
+- [Curriculum and Training Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/curriculum-and-training-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->

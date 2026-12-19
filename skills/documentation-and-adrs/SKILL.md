@@ -1,6 +1,6 @@
 ---
 name: documentation-and-adrs
-description: Record consequential architecture, interface, implementation and research/project decisions with source identity, rationale, alternatives, scope and change history. Use for ADRs, public API documentation, release documentation, durable decision records and meaningful context or rollback notes. Preserve implementation and authority distinctions. Do not trigger for routine prose editing or as an automatic approval, release certification or cross-project authority reconciliation.
+description: 'Plain language: write an architecture decision record or durable documentation explaining a technical choice, alternatives considered, reasons, and how to roll back. Record consequential architecture, interface, implementation and research/project decisions with source identity, rationale, alternatives, scope and change history. Use for ADRs, public API documentation, release documentation, durable decision records and meaningful context or rollback notes. Preserve implementation and authority distinctions. Do not trigger for routine prose editing or as an automatic approval, release certification or cross-project authority reconciliation.'
 ---
 
 # Documentation and ADRs — v1.1 candidate (2026-11-24)

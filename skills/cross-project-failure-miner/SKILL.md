@@ -1,7 +1,6 @@
 ---
 name: cross-project-failure-miner
-description: >-
-  Analyze two or more distinct workflow failures, corrections, or stalled episodes across projects, teams, sessions, or versions, or conduct an explicitly requested historical failure-pattern survey. Recover grounded failure mechanisms, effective or unresolved corrections, recurrence conditions, and safe transfer boundaries in provenance-linked pattern cards. Use when the question is what repeated operational experience teaches across contexts. Do not trigger for debugging one current bug, grading one agent's Skill use, reviewing a single assertion, or merely summarizing history.
+description: 'Plain language: compare failures or stalled work across several projects to find the repeated pattern and what to change next time. Analyze two or more distinct workflow failures, corrections, or stalled episodes across projects, teams, sessions, or versions, or conduct an explicitly requested historical failure-pattern survey. Recover grounded failure mechanisms, effective or unresolved corrections, recurrence conditions, and safe transfer boundaries in provenance-linked pattern cards. Use when the question is what repeated operational experience teaches across contexts. Do not trigger for debugging one current bug, grading one agent''s Skill use, reviewing a single assertion, or merely summarizing history.'
 ---
 
 # Cross-Project Failure Miner

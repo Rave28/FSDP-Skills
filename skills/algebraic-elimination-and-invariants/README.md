@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct exact polynomial relations when hidden variables, coupled equations, invariants or nonlinear observation histories conceal structure; also construct certified outer parameter and target regions for shared nonlinear polynomial calibration constraints with hard error bands. Use rational elimination ideals, original-generator identities, polynomial-map invariants, paired-history certificates and rational interval subdivision. Distinguish real-domain feasibility, exact identification, disconnected outer regions, stable estimation and statistical coverage. Not routine symbolic simplification, ordinary curve fitting, generic numerical optimization or general real quantifier elimination.
+Plain language: eliminate hidden variables from polynomial equations and find exact relations, invariants or parameters consistent with nonlinear observations. Construct exact polynomial relations when hidden variables, coupled equations, invariants or nonlinear observation histories conceal structure; also construct certified outer parameter and target regions for shared nonlinear polynomial calibration constraints with hard error bands. Use rational elimination ideals, original-generator identities, polynomial-map invariants, paired-history certificates and rational interval subdivision. Distinguish real-domain feasibility, exact identification, disconnected outer regions, stable estimation and statistical coverage. Not routine symbolic simplification, ordinary curve fitting, generic numerical optimization or general real quantifier elimination.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 

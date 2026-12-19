@@ -1,6 +1,6 @@
 ---
 name: incremental-implementation
-description: Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when you're about to write a large amount of code at once, or when a task feels too big to land in one step.
+description: 'Plain language: build a big feature or code change in small safe steps instead of writing everything at once. Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when you''re about to write a large amount of code at once, or when a task feels too big to land in one step. Do not use for a small single-file change that needs no staging, or for project planning alone.'
 ---
 
 # Incremental Implementation — v1.1-local

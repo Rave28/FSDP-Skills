@@ -1,12 +1,6 @@
 ---
 name: evidence-claim-lineage
-description: >-
-  Trace a consequential claim across multiple conflicting, derived, repeated,
-  or versioned sources. Use for disputes over what evidence actually supports,
-  dependencies between propositions, independent corroboration, or status
-  differences between original findings and later summaries. Produce a bounded
-  claim-to-source ledger, not a validity certificate. Skip single-source factual
-  questions that a direct citation answers and ordinary source discovery.
+description: 'Plain language: check whether a citation or source really supports a claim, and trace where the claim came from. Trace a consequential claim across multiple conflicting, derived, repeated, or versioned sources. Use for disputes over what evidence actually supports, dependencies between propositions, independent corroboration, or status differences between original findings and later summaries. Produce a bounded claim-to-source ledger, not a validity certificate. Skip single-source factual questions that a direct citation answers and ordinary source discovery.'
 ---
 
 # Evidence Claim Lineage v1.2

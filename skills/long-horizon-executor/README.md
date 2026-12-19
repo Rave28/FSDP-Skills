@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Execute and resume substantial multi-step work across any project or conversation with dependency-aware tasks, evidence-backed completion, blocker routing, bounded autonomy, and truthful handoffs. Use for long-running development, research, document pipelines, migrations, multi-file changes, cross-session continuations, and requests such as 'carry out all remaining steps', 'continue until complete', 'implement in phases', or 'resume from the last milestone'. Also use for selective workfront repair after changed goals, dependent results, Skill/resource availability or interrupted attempts. Invoke only when execution and continuity materially benefit; skip simple requests, ordinary one-off answers, and unconstrained brainstorming. Project-bound checkpoints and independent continuation. Consume admitted handoffs and return to substantive work. Also use when a dependent step awaits an external run, CI result, long job or user completion signal; checkpoint and resume without replay.
+Plain language: carry a long multi-step project through to completion across sessions without losing track. Use for long-running development, research, document pipelines, migrations, multi-file changes, cross-session continuations, and requests such as 'carry out all remaining steps', 'continue until complete', 'implement in phases', or 'resume from the last milestone'. Also use for selective workfront repair after changed goals, dependent results, Skill/resource availability or interrupted attempts. Project-bound checkpoints and independent continuation. Consume admitted handoffs and return to substantive work. Also use when a dependent step awaits an external run, CI result, long job or user completion signal; checkpoint and resume without replay. Ownership: executing and resuming multi-step work; use conversation_context_recovery first only when the needed context is actually missing.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Conversation Continuity Monitor](https://github.com/Rave28/FSDP-Skills/blob/main/skills/conversation-continuity-monitor/README.md)
 - [Conversation Context Recovery](https://github.com/Rave28/FSDP-Skills/blob/main/skills/conversation-context-recovery/README.md)
-- [Goal Continuation Sentinel](https://github.com/Rave28/FSDP-Skills/blob/main/skills/goal-continuation-sentinel/README.md)
+- [Context Continuity](https://github.com/Rave28/FSDP-Skills/blob/main/skills/context-continuity/README.md)
+- [Cross-Account Evidence Transfer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cross-account-evidence-transfer/README.md)
 <!-- END GENERATED SKILL GUIDE -->

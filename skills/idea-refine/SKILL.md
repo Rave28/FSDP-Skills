@@ -1,6 +1,6 @@
 ---
 name: idea-refine
-description: Refine a supplied idea, hypothesis, mathematical construction, engineering mechanism, process or product concept by improving its actual function, assumptions, representation or structure. Use for "refine this idea", "ideate on this concept", "improve this mechanism", or stress-testing an idea when constructive revision is wanted. Develop a usable consequence or sharper concept, not merely polished presentation. Preserve optional interactive product discovery and complementary alternatives. Do not force this workflow on routine editing, open scientific invention without an initial idea, a stand-alone proof review, or a risk-only premortem.
+description: 'Plain language: improve my existing idea, invention or concept by fixing its weak points and making it work better. Refine a supplied idea, hypothesis, mathematical construction, engineering mechanism, process or product concept by improving its actual function, assumptions, representation or structure. Use for "refine this idea", "ideate on this concept", "improve this mechanism", or stress-testing an idea when constructive revision is wanted. Develop a usable consequence or sharper concept, not merely polished presentation. Preserve optional interactive product discovery and complementary alternatives. Do not force this workflow on routine editing, open scientific invention without an initial idea, a stand-alone proof review, or a risk-only premortem.'
 ---
 
 # Idea Refine - adaptive mechanism development (v2.2 order-sensitive refinement candidate, 28 November 2026)

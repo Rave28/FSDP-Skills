@@ -1,14 +1,6 @@
 ---
 name: research-frontier-selector
-description: >-
-  Select a scientifically consequential next question among several viable
-  research branches when a user asks where to focus after a result, obstruction
-  or open investigation. Compare what is already established, the unresolved
-  formal or empirical distinction, possible discriminators, conceptual
-  generativity and complementary long-horizon paths. Preserve valid secondary
-  questions and theoretical value without inventing novelty or financial
-  ranking for FSDP. Do not trigger for a fixed exact next question, one-off
-  factual lookup, ordinary research brainstorming or project work scheduling.
+description: 'Plain language: choose which research direction or next scientific question to pursue after a result, obstacle, or open investigation. Select a scientifically consequential next question among several viable research branches when a user asks where to focus after a result, obstruction or open investigation. Compare what is already established, the unresolved formal or empirical distinction, possible discriminators, conceptual generativity and complementary long-horizon paths. Preserve valid secondary questions and theoretical value without inventing novelty or financial ranking for FSDP. Do not trigger for a fixed exact next question, one-off factual lookup, ordinary research brainstorming or project work scheduling.'
 ---
 
 # Research Frontier Selector - v1.1 candidate (2026-11-26)

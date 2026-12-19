@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct interpretive exhibits and stewardship architectures for scientific, historical, material, digital and cultural collections when object identity, provenance, uncertain attribution, derivation, community access, preservation or multilingual meaning changes what can be shown and understood. Use for linked catalog records, source-grounded labels, conflicting attributions, differentiated original/representation/model status, authorized preview scopes and thematic collection interpretation. Distinguish catalog statements, evidence, authenticity, curatorial reading and actual display permission. Not routine file organization, object valuation, artifact trafficking, legal title certification, identity inference, or permission to publish restricted heritage or collection data.
+Plain language: organize, label, interpret, preserve, or exhibit scientific, historical, or cultural collection objects with uncertain origins. Construct interpretive exhibits and stewardship architectures for scientific, historical, material, digital and cultural collections when object identity, provenance, uncertain attribution, derivation, community access, preservation or multilingual meaning changes what can be shown and understood. Use for linked catalog records, source-grounded labels, conflicting attributions, differentiated original/representation/model status, authorized preview scopes and thematic collection interpretation. Distinguish catalog statements, evidence, authenticity, curatorial reading and actual display permission. Not routine file organization, object valuation, artifact trafficking, legal title certification, identity inference, or permission to publish restricted heritage or collection data.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -26,6 +26,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Historical & Contextual Interpretation](https://github.com/Rave28/FSDP-Skills/blob/main/skills/historical-contextual-interpretation/README.md)
+- [Literary, Narrative & Aesthetic Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/literary-narrative-aesthetic-reasoning/README.md)
 - [Soundscape & Spatial Listening Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/soundscape-and-spatial-listening-design/README.md)
-- [Cinematic Scene Construction](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cinematic-scene-construction/README.md)
 <!-- END GENERATED SKILL GUIDE -->

@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct discrete signal-processing and inverse measurement operators when sampling, convolution, aliasing, frequency response, nuisance rejection or correlated noise changes target recoverability. Use for finite filter synthesis, target-specific deconvolution, spectral ambiguity, unbiased linear reconstruction, covariance-aware optimality certificates, and record-conditioned target intervals under explicitly shared bounded errors. Distinguish noiseless identifiability, unbiased variance, bounded error, regularized bias, numerical stability and measured instrument performance. Not ordinary audio/image editing, generic metrological calibration, abstract observation selection alone, or claims of physical performance from a synthetic model.
+Plain language: recover a hidden signal from noisy sampled measurements by designing filters that undo blur, echo, or distortion. Construct discrete signal-processing and inverse measurement operators when sampling, convolution, aliasing, frequency response, nuisance rejection or correlated noise changes target recoverability. Use for finite filter synthesis, target-specific deconvolution, spectral ambiguity, unbiased linear reconstruction, covariance-aware optimality certificates, and record-conditioned target intervals under explicitly shared bounded errors. Distinguish noiseless identifiability, unbiased variance, bounded error, regularized bias, numerical stability and measured instrument performance. Not ordinary audio/image editing, generic metrological calibration, abstract observation selection alone, or claims of physical performance from a synthetic model.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -22,6 +22,6 @@ Source status describes repository admission. Consult the Skill and its referenc
 ## Related Skills
 
 - [Metrology & Measurement Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/metrology-and-measurement-design/README.md)
-- [Astronomical Observation Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/astronomical-observation-design/README.md)
-- [Multimodal Evidence Reconstruction](https://github.com/Rave28/FSDP-Skills/blob/main/skills/multimodal-evidence-reconstruction/README.md)
+- [Simulation to Field Admission](https://github.com/Rave28/FSDP-Skills/blob/main/skills/simulation-to-field-admission/README.md)
+- [Reaction Network Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/reaction-network-reasoning/README.md)
 <!-- END GENERATED SKILL GUIDE -->

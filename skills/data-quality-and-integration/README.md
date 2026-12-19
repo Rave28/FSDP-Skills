@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct decision-ready integration of existing operational, business, administrative or research tables when row grain, keys, join cardinality, duplicates, missing values, identity ambiguity, units, revision time or conflicting source fields can change the result. Use for reconciliation, safe joins, deduplication with evidence, source-to-target mappings and metric-safe integrated datasets. Do not trigger for routine CSV summaries, spreadsheet styling, designing a scientific acquisition/labeling experiment, cross-document claim audits, or guessing private identities. Preserve raw source and unresolved alternatives; never silently discard rows or infer source truth. Also use for complete-record revisions, late observations, retractions and as-of operational projections when changes to record identities or evidence can affect downstream decisions. Include revision-bound enrichment when lookup or receipt identity is revision-specific.
+Plain language: clean and join messy tables safely, remove duplicates, fix mismatched records, and reconcile conflicting values before analysis or reporting. Use for reconciliation, safe joins, deduplication with evidence, source-to-target mappings and metric-safe integrated datasets. Do not trigger for routine CSV summaries, spreadsheet styling, designing a scientific acquisition/labeling experiment, cross-document claim audits, or guessing private identities. Preserve raw source and unresolved alternatives; never silently discard rows or infer source truth. Also use for complete-record revisions, late observations, retractions and as-of operational projections when changes to record identities or evidence can affect downstream decisions. Include revision-bound enrichment when lookup or receipt identity is revision-specific.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -25,7 +25,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [csv data summarizer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/csv-data-summarizer/README.md)
 - [Recurring Workflow Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/recurring-workflow-design/README.md)
-- [Source Driven Development](https://github.com/Rave28/FSDP-Skills/blob/main/skills/source-driven-development/README.md)
+- [csv data summarizer](https://github.com/Rave28/FSDP-Skills/blob/main/skills/csv-data-summarizer/README.md)
+- [Documentation And ADRS](https://github.com/Rave28/FSDP-Skills/blob/main/skills/documentation-and-adrs/README.md)
 <!-- END GENERATED SKILL GUIDE -->

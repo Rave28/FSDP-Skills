@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Construct and discriminate interacting argument structures when counterarguments, rebuttal, undercutting evidence, incompatible conclusions, reinstatement or multiple defensible positions change the answer. Use for explicit abstract argumentation graphs, grounded/preferred/stable acceptance, skeptical versus credulous conclusions, minimal admissible defenses, and minimal independently supported additive repairs preserving protected conclusions. Distinguish graph semantics, strength of source evidence, factual truth, normative/legal authority, and actual agreement. Not generic debate writing, personal persuasion, routine proof checking, treating opponents as nodes to defeat, or automatically deciding truth from an attack graph.
+Plain language: analyze arguments and counterarguments to see which conclusions survive when evidence attacks, rebuts or reinstates positions. Construct and discriminate interacting argument structures when counterarguments, rebuttal, undercutting evidence, incompatible conclusions, reinstatement or multiple defensible positions change the answer. Use for explicit abstract argumentation graphs, grounded/preferred/stable acceptance, skeptical versus credulous conclusions, minimal admissible defenses, and minimal independently supported additive repairs preserving protected conclusions. Distinguish graph semantics, strength of source evidence, factual truth, normative/legal authority, and actual agreement. Not generic debate writing, personal persuasion, routine proof checking, treating opponents as nodes to defeat, or automatically deciding truth from an attack graph.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -23,5 +23,5 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 - [Collective Constraint Feasibility](https://github.com/Rave28/FSDP-Skills/blob/main/skills/collective-constraint-feasibility/README.md)
 - [Cooperative Coalition & Bargaining Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/cooperative-coalition-and-bargaining-design/README.md)
-- [Economic Choice & Welfare Reasoning](https://github.com/Rave28/FSDP-Skills/blob/main/skills/economic-choice-and-welfare-reasoning/README.md)
+- [Network Resilience & Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/network-resilience-and-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->

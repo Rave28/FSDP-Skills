@@ -1,7 +1,6 @@
 ---
 name: operational-state-reconciler
-description: >-
-  Reconcile two or more conflicting dated task, milestone, project, experiment, or authorization status records from handoffs, roadmaps, receipts, sources, or owner decisions. Produce a provenance-linked current-versus-historical status ledger, distinguish source authority and observation time, mark unresolved conflicts, and identify only the next permitted action. Use when status disagreements materially affect continuation. Do not trigger for a single unambiguous checkpoint, ordinary task execution, a general history summary, or domain release certification.
+description: 'Plain language: reconcile conflicting project status reports and handoffs into one dated record of what is actually current. Reconcile two or more conflicting dated task, milestone, project, experiment, or authorization status records from handoffs, roadmaps, receipts, sources, or owner decisions. Produce a provenance-linked current-versus-historical status ledger, distinguish source authority and observation time, mark unresolved conflicts, and identify only the next permitted action. Use when status disagreements materially affect continuation. Do not trigger for a single unambiguous checkpoint, ordinary task execution, a general history summary, or domain release certification.'
 ---
 
 # Operational State Reconciler

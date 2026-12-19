@@ -1,6 +1,6 @@
 ---
 name: observability-and-instrumentation
-description: Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production and you need evidence it works. Use when production issues are reported but you can't tell what happened from the available data.
+description: 'Plain language: add logging, metrics, tracing and alerts to production code so failures and behavior are visible and diagnosable. Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping a feature that runs in production and you need evidence it works. Use when production issues are reported but you can''t tell what happened from the available data. Do not use for scientific experiment design, measurement theory, or debugging a known local failure.'
 ---
 
 # Observability and Instrumentation — v1.1-local (attempt and coverage identity)

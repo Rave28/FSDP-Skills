@@ -7,7 +7,7 @@
 
 ## Use and scope
 
-Reconcile the scope of multiple human approvals, amendments, revocations, subdelegations, and exclusions across a consequential multi-step workflow, especially when a later 'proceed' might be confused with broad permission. Produce a source-linked authorization history and next-action boundary, preserving independent supports across partial revocations and binding reviews to the affected action and record revision. Use for repeated or conflicting approval records, not one ordinary request, native app permission settings, permission granting, or a general task-status ledger.
+Plain language: track exactly what approvals and permissions were granted, amended, revoked or excluded before the next consequential workflow step. Reconcile the scope of multiple human approvals, amendments, revocations, subdelegations, and exclusions across a consequential multi-step workflow, especially when a later 'proceed' might be confused with broad permission. Produce a source-linked authorization history and next-action boundary, preserving independent supports across partial revocations and binding reviews to the affected action and record revision. Use for repeated or conflicting approval records, not one ordinary request, native app permission settings, permission granting, or a general task-status ledger.
 
 Use the [Skill instructions](SKILL.md) for the task-specific procedure, applicability, expected deliverables and limitations.
 
@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Evidence Claim Lineage](https://github.com/Rave28/FSDP-Skills/blob/main/skills/evidence-claim-lineage/README.md)
 - [Operational State Reconciler](https://github.com/Rave28/FSDP-Skills/blob/main/skills/operational-state-reconciler/README.md)
-- [Goal Continuation Sentinel](https://github.com/Rave28/FSDP-Skills/blob/main/skills/goal-continuation-sentinel/README.md)
+- [Evidence Claim Lineage](https://github.com/Rave28/FSDP-Skills/blob/main/skills/evidence-claim-lineage/README.md)
+- [Agent Collaboration Boundary](https://github.com/Rave28/FSDP-Skills/blob/main/skills/agent-collaboration-boundary/README.md)
 <!-- END GENERATED SKILL GUIDE -->
