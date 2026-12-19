@@ -38,7 +38,7 @@ When a conflicting requirement is tied to a shared state or component, map each 
 
 ## Optional multidisciplinary architecture counterexample
 
-When the missing capability spans material, electronic, software, knowledge or service components, record a functional interface ledger — input, output, state, trigger, resource and failure mode per essential component — and stress it with one shared-instance case the pairwise checks above can miss: incompatible authority or a maintenance handoff under simultaneous peak load. A fictional future scene may suggest a missing function but does not establish an actual gap. When joint feasibility must be quantified rather than argued, hand off to `collective-constraint-feasibility`; a worst-case guarantee claim belongs to `robust-intervention-designer`.
+When the missing capability spans material, electronic, software, knowledge or service components, record a functional interface ledger — input, output, state, trigger, resource and failure mode per essential component — and stress it with one shared-instance case the pairwise checks above can miss: incompatible authority or a maintenance handoff under simultaneous peak load. A fictional future scene may suggest a missing function but does not establish an actual gap. In a morphological function-by-option matrix, keep an explicit empty slot — function required, no suitable component yet under these conditions — as a standalone invention question rather than silently dropping the function or forcing a known component. When joint feasibility must be quantified rather than argued, hand off to `collective-constraint-feasibility`; a worst-case guarantee claim belongs to `robust-intervention-designer`.
 
 ## Make the capability concrete
 

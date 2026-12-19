@@ -44,6 +44,8 @@ For cross-domain composites, specify what each physical, electronic, software, h
 
 Choose a simulation by the disputed claim: narrative/role simulation for task breakdown, discrete-event models for congestion, physical models for conservation, state-transition models for interruption, and sensitivity analysis for assumption dependence. Every chosen simulation should expose a constraint, counterexample or discriminating next observation. Synthetic user behavior is not observed market demand. For quality-of-life claims ask whose time, autonomy, privacy, learning or maintenance burden changes, including shifted burdens on others.
 
+For the detailed transitions — situated-need representation, four-axis diversity audit, analogy as a complementary set, morphological empty slot, burden accounting, anti-lock-in review, typed originality claims and a worked miniature — read [lived-need-composition.md](references/lived-need-composition.md) only when broad discovery or composition is the actual bottleneck.
+
 Hand off lived-journey evidence (observed routines, nonuse, accessibility, maintenance burden) to `human-centered-service-architecture`, quantified joint feasibility to `collective-constraint-feasibility`, and demand or payment tests to `entrepreneurial-product-discovery`; this Skill owns the construction, not those evidence contracts. Use these moves only when they change the task outcome. For ordinary theorem proving, factual lookup, direct feasible construction or already adequate specialist workflow, skip this module. Keep protected FSDP studies and control arms unchanged; method superiority remains untested without a prospective comparison.
 
 ## Check the claim, not every imaginable concern
