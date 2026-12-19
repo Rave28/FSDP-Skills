@@ -804,8 +804,8 @@
     },
     {
       "files": {
-        "README.md": "61f427ced193c5ceb7eb94a3882de65cbe487ff10cfe63eab2ae208fc027b632",
-        "SKILL.md": "ab452ba6c4e42a71bdcb54a245f4c3d379254ae745e99cb2229763073234e659",
+        "README.md": "1674e55d8bdae717d527cf250145ec6089970c2765fbbcaa1d78259bbe912893",
+        "SKILL.md": "d56443c353d3ee8855e6d9ce79e59dcdf001f2cc73639cd8d6df546b301c9c2b",
         "agents/openai.yaml": "b22944c783e7bdfadd578b6f021ab9dc8742f073da97f862a10aab8c52b565c9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/CHANGELOG-BC4.1.md": "e18713f6b4b75fcc14560f904e82af7545d6a036b52ad6963cb2d92b462083cd",
@@ -861,10 +861,10 @@
         "scripts/test_frontier_audit.py": "922b3a305e41fe768761571230ddc39c6f7a2888f7f65a9294ea261dc782734c",
         "scripts/test_stepping_stone_diagnostics.py": "6873310b4301fea2e3f0284481701af5bc4977746d76109caffbd5e70734cbcc"
       },
-      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
+      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
       "name": "be-creative",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "4764bc0db7e7f403f1a5ae1837702042858b5c419d329c294b2a34318dd8852d",
+      "previous_file_map_sha256": "97080aafb107479427cbf1b9674e48033656839978f26740b1add5ee85eed5e1",
       "source": "provenance/reconciliation/be-creative.json",
       "status": "ADMITTED",
       "version": "5.3"
@@ -1899,7 +1899,7 @@
     },
     {
       "files": {
-        "README.md": "44a9f1ec0ca34fd19bc1e4875ced8be33a2149775a67fdfe15734ce2452c1dcf",
+        "README.md": "967bde88ebc3e825683d925ed3fb8c7635b18805a69553275207382678b1d5de",
         "SKILL.md": "e758c5c19e60c6fd3df76c7c651801f54bb8611ba81e71156230f89d526acbbe",
         "agents/openai.yaml": "a4e1d8e8169c3f4d159731029e22f2361b58df6fbcd5eb3b09419c9b5cb20c6e",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -2211,9 +2211,9 @@
     },
     {
       "files": {
-        "README.md": "64ec537fed47bc364a7ec6478631281eaa0e2aac8c2b6e654d987110918c2aef",
-        "SKILL.md": "f517f5d3cf390d64ffffb524d3a54d791bf9bd4d2e564c02b94d117d82a7c715",
-        "agents/openai.yaml": "d3db2c9a20940a934a67092fbe827b8e29c826e7da3a31c80ca290edc6541b85",
+        "README.md": "65ae9d1e41dbdb988f3c164c39a065faf77b3e8ca485849959e3ce4d5bbb4f44",
+        "SKILL.md": "48f8eed74b41d40725d2106b4da15f232ae859733a588203e440085a3a0d484d",
+        "agents/openai.yaml": "efa79063b8fed19da3997f42cc325137c2a7653afbd6c803968ceae52d5c42c6",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/accepted-orders.json": "55d9fde8d0f53134c00f079fea6f2d0934475596dfdb5d72d5ccb729a80eccdc",
         "examples/synthetic-offers.json": "b589408ecfc99e0dcb9ec6379c6e1f612bf954fc2e796324f15215155be4d6a5",
@@ -2229,10 +2229,10 @@
         "tests/test_offers.py": "7486a152773e8028f1a761cc945dda8648241adff3525deeda1ce4370eba4f84",
         "tests/test_order_admission.py": "5763d4f7972ccbd2b40ed9e1bb8999871ef781908174c622daf56186db89f11b"
       },
-      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
+      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
       "name": "entrepreneurial-product-discovery",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "8a253a6e4b9512e0b88c2d83887d85bfe2f02094439bb9c674d0244e9f041ae4",
+      "previous_file_map_sha256": "45e71a1b1bb8fab027a567c13d0af9231ebd8854a947210c40e0408812f28f91",
       "source": "provenance/reconciliation/entrepreneurial-product-discovery.json",
       "status": "ADMITTED",
       "version": "1.2-local"
@@ -2596,9 +2596,9 @@
     },
     {
       "files": {
-        "README.md": "7b85b768ed2e3b5da25a8170eb54ea6ac0340df9b3727fc5b1d1c559a5b76c2e",
-        "SKILL.md": "a8f34ad905ea751e8cd4dfef09d0419b4607d21c6087aa86124d843f631d7758",
-        "agents/openai.yaml": "bb8e07ef1445e57aef58713ae26180c2ee0681bdc446439eee4f1f3f14306c2f",
+        "README.md": "739f3e6dd826907efb61cfd0de34251a2325e46014957742432ba582ed60a3a9",
+        "SKILL.md": "0cd577b545bbab259ee711bb70982f5ed6fef14fc89b2ef7bddcba762e814930",
+        "agents/openai.yaml": "811ec3820620d0a2fb8f59be7f378849178dbf62a1718d14346fc902a267c70f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/adaptive-reference-calibration-v15.md": "ca7eacf03f60cfd327fa028e3c0ff02a1f2b40d8babe5eedf9c3967c63faa138",
         "references/assessed-operations-20261115.md": "bb36610b9b8ac5eff4335375c99031818f5a3f4abfb1b8e0e8e6466018608ef6",
@@ -2635,10 +2635,10 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_moment_slack.py": "6b9dae49a6e2a9d7bc9350d53e68fb69c9fc1043faeb3c46c743cc70fc246fec"
       },
-      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
+      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
       "name": "fsdp-creativity-first",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "d98cf2b78b69cc9c043866a6dfaa290340d472b8139f7babf33d9b508dbc39d1",
+      "previous_file_map_sha256": "447c4285d7754e9ec7d505b594de49d8b14cf65d4558da64541fca3ae8286065",
       "source": "provenance/reconciliation/fsdp-creativity-first.json",
       "status": "ADMITTED",
       "version": "3.7"
@@ -2852,8 +2852,8 @@
     },
     {
       "files": {
-        "README.md": "f3ef98143baaf68b2e87a68c6b42916544db2706fdeed1608e1c9f9a4bea438f",
-        "SKILL.md": "6c541d51f927c516f8654d019216bd8b8a820e8c45aee9c0dfc2dd537cdca7f3",
+        "README.md": "9dc3d85d3364cfdeab4c72959192bfc878c50f35b5aa339fa5e11b2ca27d2d3d",
+        "SKILL.md": "db9c5a5642013f17f35f98c47edb97ff62ab388d5e2fbedcc943003cd70b6b5b",
         "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/continuous-readiness.json": "827c3ec68af0e726b7fb4609757fc3fecf2b6c6980df9c1f00fecb8f632259c5",
@@ -2867,10 +2867,10 @@
         "references/morphological-composition.md": "c861c336cd50add1f2be413836951ae46d8275199fa9ed0025144d7694f4dbf8",
         "scripts/functional_split.py": "f8ab6501043512f1774d8b9f5aa8f12be940e6bb957e14f50b795b4c27c62b33"
       },
-      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
+      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
       "name": "gap-to-innovation",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "4b2e061d6201938b70569cf524282a04e145d9c9d4a77746d3a242a266fe5c30",
+      "previous_file_map_sha256": "47c57aca7f9c0b67a5889a3d9a8da5eeb92141dc5346fdb9cb637a79a2a8e024",
       "source": "provenance/reconciliation/gap-to-innovation.json",
       "status": "ADMITTED",
       "version": "3.6"
@@ -3914,7 +3914,7 @@
     },
     {
       "files": {
-        "README.md": "56dd26f952250adcf8f48de636f49b21d89669fa1ca6e631f265763f2c5f6337",
+        "README.md": "f884fc6a96a1720288a11fad05b56be62a8c796016a95818788ac72f0fb9f026",
         "SKILL.md": "e6e5f11f6af3b09cbf57aaca61f55b8babdf7551e3b59b3bb904684c4ee3b0f0",
         "agents/openai.yaml": "b5e450aeabcfd960edfbc7468e55bca336a82fe20aa6b34eb94688074edade02",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4014,7 +4014,7 @@
     {
       "files": {
         "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "README.md": "8f58bb45e1718aa926d823d297856c3f2281095221df51c653a6b5dd8885c40e",
+        "README.md": "bde7d40a1b9d732785573de2f2e2ce2be92269707861d7c9e666a1089f758414",
         "SKILL.md": "923166741c3cd0db9c6efcf78d4dcad05eef25d56dd83dec4a13d6ab6025cc10",
         "agents/openai.yaml": "955fa09e8d6f3beb875dfe383f73d84d2176a5364622908f2c1f3fe7bde1ad7f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -4500,7 +4500,7 @@
     },
     {
       "files": {
-        "README.md": "c063cb85c2f8b2161b9b2249b6606b578ccce21a78415a96fac369f5982ec8ef",
+        "README.md": "fda5b3a55e74e17bce295bc7dbdd160d710fb8436bf49b7e817faf0a9f9c2bfe",
         "SKILL.md": "d4b31a1e60fae342bafb744578c5688cc7919c35520a48aea38a915445d936cc",
         "agents/openai.yaml": "e8dd537cbf1551071f6892508daf99b5834e127d8afdbf2f355d745c15d16c22",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
@@ -5201,8 +5201,8 @@
     },
     {
       "files": {
-        "README.md": "853d915c478aeb237e8a901330d2382c8d819bd1f514f7435a19836075324a05",
-        "SKILL.md": "fbeeea2b127d667bd1bb4979ec1fe96f1fd32c8c62f5cc03e9b509a2da3cd3db",
+        "README.md": "028582f44838b5acfd7bcc3cd4efcb4f2ba004b056b83cc1ddbf3f33166f6376",
+        "SKILL.md": "10501e5bfc6efa62107a2760088d259dbeacca0a8765a7610028c57d9d4d7ad6",
         "agents/openai.yaml": "d5d6c3881f0e93877e6d736b190308a2b7eaea18c122d9ba20a168bea7dcf842",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/aggregate-compatibility.json": "8c7fc88d211fa9759558bafe846516141e38c58e943eba3ff07bf4dcb42659eb",
@@ -5256,10 +5256,10 @@
         "tests/test_rewrite_modes.py": "55251fccdb541a0ddca984f86e83414a34e16ef50428d2a39c9b4ec3306ae15f",
         "tests/test_route_projection.py": "f6ff6978848a0f5f6707da23cde13c367d09cb80401a418768072eb265356402"
       },
-      "last_change_note": "Integration improvements: test discovery, bayesian tests, composition handoffs",
+      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
       "name": "source-mining-and-transfer",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "0c1613afadc516a29202cc04b29a8ad8fc75a34fb32d3d47521d82cc8778c290",
+      "previous_file_map_sha256": "7707e6762c0a2c31dda930c9e26ca53ffca52386855bb2289d3a60dbf8e80955",
       "source": "provenance/conversation-integrations/ACK-PUBLIC-SUMMARY.md",
       "status": "ADMITTED",
       "version": "3.18-local"

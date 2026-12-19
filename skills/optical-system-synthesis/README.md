@@ -21,7 +21,7 @@ Source status describes repository admission. Consult the Skill and its referenc
 
 ## Related Skills
 
-- [Continuum Field & Variational Mechanics](https://github.com/Rave28/FSDP-Skills/blob/main/skills/continuum-field-variational-mechanics/README.md)
 - [Physical Inverse Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/physical-inverse-design/README.md)
+- [Continuum Field & Variational Mechanics](https://github.com/Rave28/FSDP-Skills/blob/main/skills/continuum-field-variational-mechanics/README.md)
 - [Signal & Inverse Operator Design](https://github.com/Rave28/FSDP-Skills/blob/main/skills/signal-inverse-operator-design/README.md)
 <!-- END GENERATED SKILL GUIDE -->

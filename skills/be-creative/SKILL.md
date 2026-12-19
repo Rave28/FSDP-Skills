@@ -1,9 +1,9 @@
 ---
 name: be-creative
-description: 'Plain language: brainstorm creative ideas, scientific hypotheses, technical mechanisms, writing concepts or unconventional alternatives, or improve an existing idea. Generate and develop creative concepts, scientific hypotheses, technical mechanisms, writing ideas and useful alternatives. Use for BeCreative, brainstorming, unconventional approaches, cross-domain inspiration or improving an existing idea. Support a single strong result or meaningful alternatives as requested; do not substitute brainstorming for a factual lookup or completed implementation. Ownership: lightweight everyday creative help; use fsdp_creativity_first for substantive scientific invention.'
+description: 'Plain language: brainstorm creative ideas, scientific hypotheses, technical mechanisms, writing concepts, unconventional alternatives or a speculative future scene, or improve an existing idea. Generate and develop creative concepts, scientific hypotheses, technical mechanisms, writing ideas and useful alternatives. Use for BeCreative, brainstorming, unconventional approaches, cross-domain inspiration or improving an existing idea. Support a single strong result or meaningful alternatives as requested; do not substitute brainstorming for a factual lookup or completed implementation. Ownership: lightweight everyday creative help; use fsdp-creativity-first for substantive scientific invention.'
 ---
 
-# BeCreative - BC-5.3-local cumulative constructive candidate
+# BeCreative - BC-5.4-local cumulative constructive candidate
 
 ## Make useful creative moves
 
@@ -22,6 +22,10 @@ When the bottleneck is the operation itself, try changing preparation, eliminati
 When complementary ideas require a different choice in different regimes, invent the **decision interface** rather than another cosmetic variant. Seek a common acceptable action before requesting more information. If none exists, use the incompatible regimes to design a signal or changed preparation that enables the choice without identifying the entire hidden state. Distinguish an informed encoder from a realizable observation; a world with no acceptable action needs a new mechanism, not just a new label. Read [choice-interface construction](references/choice-interface-construction.md) for a finite certificate and worked example only when useful.
 
 For analogy, carry a relation and its premises across domains; test one consequential implication. An evocative metaphor is legitimate inspiration but not a theorem or evidence. For scientific work use `frontier-scientific-discovery-protocol` when its construction techniques are needed, without automatically adding reviewer and orchestrator skills.
+
+## Optional future-scene to function move
+
+When a user seeks imaginative experiences, speculative products or multidisciplinary concepts, depict a concrete future activity and extract the functions needed to make it possible. Construct at least one contrasting realization when it changes the choice: e.g. physical arrangement, service practice or software-assisted system. Name the missing interface and a failure/recovery situation. Keep the imagined scene separate from demonstrated feasibility and actual demand. Do not require this move for ordinary writing, quick brainstorming, direct technical solutions or factual tasks; avoid imposing a fixed idea count. For substantive scientific invention, hand off to `fsdp-creativity-first` rather than duplicating its verification workflow; for a speculative product, hand demand and payment questions to `entrepreneurial-product-discovery` and lived-journey evidence to `human-centered-service-architecture`.
 
 ## Select optional stimuli by purpose
 

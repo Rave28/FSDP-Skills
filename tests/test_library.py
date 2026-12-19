@@ -95,6 +95,26 @@ class LibraryTests(unittest.TestCase):
         )
         scope.write_text(json.dumps({'excluded_rows': [{'name': 'other-skill'}]}), encoding='utf-8')
         self.assertTrue(library.package(self.root, 'demo-skill', out).is_file())
+    def test_batch_reindex_multiple_owners_atomically(self):
+        other = self.root / 'skills' / 'other-skill'
+        (other / 'agents').mkdir(parents=True)
+        (other / 'SKILL.md').write_text('---\nname: other-skill\ndescription: Another fixture.\n---\n# Other\n', encoding='utf-8')
+        (other / 'agents/openai.yaml').write_text('interface:\n  display_name: Other\n', encoding='utf-8')
+        self.catalog['skills'].append({'name':'other-skill','status':'ADMITTED','source':'fixture','files':library.file_map(other)})
+        self.save()
+        # Change both owners: reindexing only one must fail the closing check and roll back.
+        (self.skill/'SKILL.md').write_text('---\nname: demo-skill\ndescription: Changed.\n---\n# Demo\n', encoding='utf-8')
+        (other/'SKILL.md').write_text('---\nname: other-skill\ndescription: Changed too.\n---\n# Other\n', encoding='utf-8')
+        before = (self.root/'catalog/library.json').read_bytes()
+        with self.assertRaises(ValueError): library.reindex(self.root, 'demo-skill', 'single owner')
+        self.assertEqual((self.root/'catalog/library.json').read_bytes(), before)
+        # An unknown owner in the batch must also leave the catalog untouched.
+        with self.assertRaises(ValueError): library.reindex(self.root, ['demo-skill', 'missing-skill'], 'bad batch')
+        self.assertEqual((self.root/'catalog/library.json').read_bytes(), before)
+        result = library.reindex(self.root, ['demo-skill', 'other-skill'], 'batch change')
+        self.assertEqual(result['admitted'], 2)
+        saved = json.loads((self.root/'catalog/library.json').read_text(encoding='utf-8'))
+        self.assertTrue(all(r['last_change_note'] == 'batch change' for r in saved['skills']))
     def test_bad_seed_rejected_before_write(self):
         p=self.root/'bad.zip'
         with zipfile.ZipFile(p,'w') as z: z.writestr('../x','x')
