@@ -1,3 +1,9 @@
+## Unreleased — lived-need composition reference (residual delta)
+
+- Add an optional reference to `fsdp-creativity-first` (`references/lived-need-composition.md`) covering the residual transitions the merged lived-need module left implicit, and elaborating three moves it states only briefly (future-scene classification, joint-instance arithmetic, simulation limits): situated-need representation with rival missing-solution vs access-barrier hypotheses, four-axis diversity audit (need/beneficiary/context/mechanism), analogy retrieved as a complementary set, morphological empty slot, simulation-by-disputed-claim table, burden accounting, anti-lock-in review, typed originality claims, and a worked home-memory miniature with its counter-case.
+- One-line inline moves in `be-creative` (diversity audit and exploratory constraint, naming `fsdp-creativity-first` as owner of the detailed reference), `gap-to-innovation` (explicit empty slot), `source-mining-and-transfer` (two-direction analogy as a set) and `entrepreneurial-product-discovery` (rival hypotheses). Only `fsdp-creativity-first` links the reference file; the other four carry their move inline and stay standalone.
+- Evidence: static contract test `tests/test_lived_need_composition_reference.py`; library and catalog checks pass. Design material only: no routing-behaviour, demand, novelty or outcome-uplift claim; the miniature is a hypothetical exercise, not user evidence. Rollback: revert this PR.
+
 ## Unreleased — CI test coverage and restored routing boundaries
 
 - CI now runs the four Skill suites that shipped tests but were never exercised by `validate.yml`: `bayesian-model-construction-and-criticism` (10 tests), `adaptive-interaction-design` (236), `ci-cd-and-automation` (12) and `representation-escape` (6). `analyse-veille-strategique` was already covered by the imported-contracts job; `scientific-reference-guard` remains intentionally unrun under RM1 owner scope (AGENTS.md).

@@ -805,7 +805,7 @@
     {
       "files": {
         "README.md": "1674e55d8bdae717d527cf250145ec6089970c2765fbbcaa1d78259bbe912893",
-        "SKILL.md": "d56443c353d3ee8855e6d9ce79e59dcdf001f2cc73639cd8d6df546b301c9c2b",
+        "SKILL.md": "d2bc4ee89da6bde6fcfb305c3c4c264ad60cea44aa25a844a1686e6f76162c16",
         "agents/openai.yaml": "b22944c783e7bdfadd578b6f021ab9dc8742f073da97f862a10aab8c52b565c9",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/CHANGELOG-BC4.1.md": "e18713f6b4b75fcc14560f904e82af7545d6a036b52ad6963cb2d92b462083cd",
@@ -861,10 +861,10 @@
         "scripts/test_frontier_audit.py": "922b3a305e41fe768761571230ddc39c6f7a2888f7f65a9294ea261dc782734c",
         "scripts/test_stepping_stone_diagnostics.py": "6873310b4301fea2e3f0284481701af5bc4977746d76109caffbd5e70734cbcc"
       },
-      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
+      "last_change_note": "Lived-need composition reference and residual-delta pointers",
       "name": "be-creative",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "97080aafb107479427cbf1b9674e48033656839978f26740b1add5ee85eed5e1",
+      "previous_file_map_sha256": "ba202103e90ead034b236fd0d3972e6b00797009bf2c957dfcea39e85959790d",
       "source": "provenance/reconciliation/be-creative.json",
       "status": "ADMITTED",
       "version": "5.3"
@@ -2212,7 +2212,7 @@
     {
       "files": {
         "README.md": "65ae9d1e41dbdb988f3c164c39a065faf77b3e8ca485849959e3ce4d5bbb4f44",
-        "SKILL.md": "48f8eed74b41d40725d2106b4da15f232ae859733a588203e440085a3a0d484d",
+        "SKILL.md": "726ba32c348c74c8712e5df4502b1a34fdef9af75589241ae255ed2b93728b2e",
         "agents/openai.yaml": "efa79063b8fed19da3997f42cc325137c2a7653afbd6c803968ceae52d5c42c6",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/accepted-orders.json": "55d9fde8d0f53134c00f079fea6f2d0934475596dfdb5d72d5ccb729a80eccdc",
@@ -2229,10 +2229,10 @@
         "tests/test_offers.py": "7486a152773e8028f1a761cc945dda8648241adff3525deeda1ce4370eba4f84",
         "tests/test_order_admission.py": "5763d4f7972ccbd2b40ed9e1bb8999871ef781908174c622daf56186db89f11b"
       },
-      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
+      "last_change_note": "Lived-need composition reference and residual-delta pointers",
       "name": "entrepreneurial-product-discovery",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "45e71a1b1bb8fab027a567c13d0af9231ebd8854a947210c40e0408812f28f91",
+      "previous_file_map_sha256": "478b7ae9438d2faf7e28af8c8587f010b5f8463b016695531c748cc5c9be5a04",
       "source": "provenance/reconciliation/entrepreneurial-product-discovery.json",
       "status": "ADMITTED",
       "version": "1.2-local"
@@ -2597,7 +2597,7 @@
     {
       "files": {
         "README.md": "739f3e6dd826907efb61cfd0de34251a2325e46014957742432ba582ed60a3a9",
-        "SKILL.md": "0cd577b545bbab259ee711bb70982f5ed6fef14fc89b2ef7bddcba762e814930",
+        "SKILL.md": "4a6c8ee73f20a409e57c1d09679145ef8c38cfb90c9c1c92607212d1efaffc06",
         "agents/openai.yaml": "811ec3820620d0a2fb8f59be7f378849178dbf62a1718d14346fc902a267c70f",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "references/adaptive-reference-calibration-v15.md": "ca7eacf03f60cfd327fa028e3c0ff02a1f2b40d8babe5eedf9c3967c63faa138",
@@ -2619,6 +2619,7 @@
         "references/generative-discovery-cues.md": "261d6d4dc4f4843b41b73901c7f9510a12100b578cb290e218c2346187a273d4",
         "references/generative-interfaces.md": "262548c1cd7b1b3d0be29c25cc1c0b9c76da5900110a4108ee5a441491082b58",
         "references/legacy-v1.0.md": "455d7f8f99eabdb4ddb1f58aa77372ccd9ef3d7072e4027c37a913c1eb8977ba",
+        "references/lived-need-composition.md": "ec48eff135e5be96a7bb1c48b12e3076cc0448233e403d744a56e3acf91e2b31",
         "references/measurement-evidence-operator-v13.md": "c6e1020ef33ebe5bc224a076652189e9806f64c86ac22dd054e74b07b249be69",
         "references/mechanism-and-robustness-v17.md": "4bf6a0d3e7d963c1d3c63e41b956e4e07706f51cdcb2bf9403241be35eb5ab8a",
         "references/operations.md": "283cdb02e472063f0a65a2cc25c46651fa957af25b046e99723f289a7bf764f8",
@@ -2635,10 +2636,10 @@
         "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "tests/test_moment_slack.py": "6b9dae49a6e2a9d7bc9350d53e68fb69c9fc1043faeb3c46c743cc70fc246fec"
       },
-      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
+      "last_change_note": "Lived-need composition reference and residual-delta pointers",
       "name": "fsdp-creativity-first",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "447c4285d7754e9ec7d505b594de49d8b14cf65d4558da64541fca3ae8286065",
+      "previous_file_map_sha256": "eeff00e7f73e33d2a3be2ef0b101a9dc4bb0180c6a910721a0f5850085572312",
       "source": "provenance/reconciliation/fsdp-creativity-first.json",
       "status": "ADMITTED",
       "version": "3.7"
@@ -2853,7 +2854,7 @@
     {
       "files": {
         "README.md": "9dc3d85d3364cfdeab4c72959192bfc878c50f35b5aa339fa5e11b2ca27d2d3d",
-        "SKILL.md": "db9c5a5642013f17f35f98c47edb97ff62ab388d5e2fbedcc943003cd70b6b5b",
+        "SKILL.md": "b70d775758c7c0acd243a1f492a8d53b5b504dcfcca60bd8e330f34128e289ef",
         "agents/openai.yaml": "30fdac0b31f6214c18396809646a10319ba238f2e1cd1957d27ee117955e14ae",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/continuous-readiness.json": "827c3ec68af0e726b7fb4609757fc3fecf2b6c6980df9c1f00fecb8f632259c5",
@@ -2867,10 +2868,10 @@
         "references/morphological-composition.md": "c861c336cd50add1f2be413836951ae46d8275199fa9ed0025144d7694f4dbf8",
         "scripts/functional_split.py": "f8ab6501043512f1774d8b9f5aa8f12be940e6bb957e14f50b795b4c27c62b33"
       },
-      "last_change_note": "Lived-need and speculative-system construction reconciled across five owners; descriptions carry trigger vocabulary and named handoffs",
+      "last_change_note": "Lived-need composition reference and residual-delta pointers",
       "name": "gap-to-innovation",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "47c57aca7f9c0b67a5889a3d9a8da5eeb92141dc5346fdb9cb637a79a2a8e024",
+      "previous_file_map_sha256": "7c2b0ac635ceba8d71265bc11e1facdd25ec42e3ad20be1786fc5ad49e94ae51",
       "source": "provenance/reconciliation/gap-to-innovation.json",
       "status": "ADMITTED",
       "version": "3.6"
@@ -5202,7 +5203,7 @@
     {
       "files": {
         "README.md": "e6abfdffcfd6cac077e90c74f279c4a9a0d448901b44726a9598318d5346db48",
-        "SKILL.md": "10501e5bfc6efa62107a2760088d259dbeacca0a8765a7610028c57d9d4d7ad6",
+        "SKILL.md": "cee090c5478c6028b74a7eedda9ae8fa7a1fc61fa41870ff806bf2a0273f6cb8",
         "agents/openai.yaml": "d5d6c3881f0e93877e6d736b190308a2b7eaea18c122d9ba20a168bea7dcf842",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/aggregate-compatibility.json": "8c7fc88d211fa9759558bafe846516141e38c58e943eba3ff07bf4dcb42659eb",
@@ -5256,10 +5257,10 @@
         "tests/test_rewrite_modes.py": "55251fccdb541a0ddca984f86e83414a34e16ef50428d2a39c9b4ec3306ae15f",
         "tests/test_route_projection.py": "f6ff6978848a0f5f6707da23cde13c367d09cb80401a418768072eb265356402"
       },
-      "last_change_note": "Merge main (#183) into CI-coverage branch; regenerate index after conflict resolution",
+      "last_change_note": "Lived-need composition reference and residual-delta pointers",
       "name": "source-mining-and-transfer",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "c6d8760f347307d398ac6cc1861fa3db5553ef53c1131c8d95b263c26275a4ef",
+      "previous_file_map_sha256": "cba061bdede41aa9a347b005128c6eaea2c32d990bf350e73b867df82c72a3d5",
       "source": "provenance/conversation-integrations/ACK-PUBLIC-SUMMARY.md",
       "status": "ADMITTED",
       "version": "3.18-local"

@@ -15,7 +15,7 @@ Turn sources into usable knowledge: a new question, derivation, method, design, 
 
 ## Optional two-way function and need search
 
-Name the candidate receiver need and its strongest incumbent before transferring a mechanism to a new task, and do not infer local market demand from an elegant transfer; demand evidence belongs to `entrepreneurial-product-discovery`. Skip this extension for a routine citation lookup or sufficient direct extraction.
+Search both directions when composition is the bottleneck: same function with a different mechanism, and same mechanism serving a different function; retrieve a complementary set of relations (for example storage, readout and recovery) and locate the invention in the new interface, stating for each transfer the relation carried over and the hypothesis that would invalidate it. Name the candidate receiver need and its strongest incumbent before transferring a mechanism to a new task, and do not infer local market demand from an elegant transfer; demand evidence belongs to `entrepreneurial-product-discovery`. Skip this extension for a routine citation lookup or sufficient direct extraction.
 
 ## Optional investigation and alternative evidence acquisition
 
