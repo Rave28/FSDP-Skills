@@ -1,0 +1,55 @@
+{
+  "initial": [
+    "a",
+    "b"
+  ],
+  "states": {
+    "a": {
+      "losses": {
+        "direct": 4,
+        "special": 0
+      },
+      "observe": {
+        "test": [
+          [
+            "a",
+            "a"
+          ]
+        ]
+      }
+    },
+    "b": {
+      "losses": {
+        "direct": 0,
+        "special": 9
+      },
+      "observe": {
+        "test": [
+          [
+            "b",
+            "b"
+          ]
+        ]
+      }
+    }
+  },
+  "operations": {
+    "test": {
+      "cost": 1,
+      "time": 1,
+      "load": 1
+    }
+  },
+  "terminals": {
+    "direct": {
+      "time": 1,
+      "load": 1
+    },
+    "special": {
+      "time": 1,
+      "load": 1
+    }
+  },
+  "deadline": 2,
+  "capacity": 2
+}

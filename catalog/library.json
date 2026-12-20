@@ -468,10 +468,11 @@
     },
     {
       "files": {
-        "README.md": "d3718b9aa5f6c677571a8d5f0eb553fcc88b2d39fb806c1e5f34b4120b9a41c4",
-        "SKILL.md": "3476e40cd43639659d497349e8896563206be9a66a3fd2629549f13fca7907e7",
+        "README.md": "bd2decc1d2bc09babe5fce6e6ccd8caadb77e4464c465ba253a5304eb74dd896",
+        "SKILL.md": "2f6109861164ef070dfceafd456dd0554198e7308dec42d36d39471faae2adfe",
         "agents/openai.yaml": "9fc6fef07b8607cee93def2810dea0ed91384ba9272b52db7954f08a6aa2637b",
         "assets/discovery-examples/adaptive-evidence.json": "658ec46f78fc5dbd8d96882c1ea15e5e8d504bf2615f79544b533a491ebfc5e2",
+        "assets/discovery-examples/composed-value.json": "152867e4f58a5f12d9ac0a088ba4648ce1b7510ade1b5d1dfcd3bdb98175d74e",
         "assets/discovery-examples/economics.json": "def143084b26cebbc3f08c7f404ca67ef07962b1973518ed09851996fc058858",
         "assets/discovery-examples/gate.json": "74ca7892e73a878e8081ffaf0317f9bd8a8ac3affd7600d65dc671bda47abfeb",
         "assets/discovery-examples/joint-needs.json": "deece2cc6f8ecc5501738e8deba0c36dbdd4e0c8fb7f5e82f4f7158c683c1d5c",
@@ -517,6 +518,7 @@
         "references/claim-and-transfer.md": "7b314e4fe3ad552d67fa67a87d6ab24bbbde5a15ddb33eed2651dd07732e2f57",
         "references/claim-witness.md": "92d8b37133d0b14399b69a3595fb20ea6f46ae20d0b6bce487d787926e0e76ba",
         "references/competition-and-demand.md": "99a15f0f88ee4606c9e844e0dd1f0d2b12f67bea295252796b5a1bbc7e183e4c",
+        "references/composed-value.md": "34fded1b1b220add677411967dd753d44073e61cc8c1faf085acb5395367b16c",
         "references/decision-intelligence.md": "8aa13605024a590889b073d59f6a93186fd14350fdbfcc889a2c5ddd3d9f773e",
         "references/dynamic-acquisition.md": "efa96f40fa57e5aedb1aa3b6241e3a3607dc58124fab01ea15dd88a2c7564edc",
         "references/dynamic-evidence.md": "5c46b6d79f038d1b4af58ebdd538f10efaa5b4457a017a89b2993fc535e1b489",
@@ -545,6 +547,7 @@
         "scripts/check_register.py": "18450a265a832fc6110772e63276f9bdcb205541b5973142771d52a00f5b566c",
         "scripts/claim_witness.py": "c8101c826f4d0ea4e87bf3f8799c8df2d0b0dfc59fa0e89e91a83a52f707771a",
         "scripts/claim_witness_e4.py": "4f09500cb0c02e8e76927825799c990226032e6c50c6ba754631551ccaa18b02",
+        "scripts/composed_value.py": "6fcd3853d6ef85781757b2fde5631dbe61362428ac375f9562e612866984918e",
         "scripts/decision_math.py": "dbd80a0ea655fa1366135430c513b685372f6c8a845e57a4f65358f55ea94660",
         "scripts/dynamic_policy.py": "60c7d2cbfec1869f421748aee94bdfad802f50bbb0802184bd5975137aeddcd8",
         "scripts/dynamic_policy_e4.py": "05c555c49feb48df667b03ebe8c0ac4d22c31d97a51cd57306ca63117c283ab3",
@@ -559,6 +562,7 @@
         "scripts/test_check_register.py": "f3fc1a6662d4d54ec207b8ba1aa71bc60dd1d917280ab42f7b44a94b59cfaf8d",
         "scripts/test_claim_witness.py": "7cb5dec7aeaf791a3770958564fc731bb99ce757e1a53ccc77fe330645b7e62f",
         "scripts/test_claim_witness_e4.py": "5b294b7f284bda05366eb2fee75400f58fc1b7a44090c10073d6bdc4361e56f3",
+        "scripts/test_composed_value.py": "ae3429224d146cd1a12dbb47bd328c78503dbd90761931e7fed3d6303e763d7a",
         "scripts/test_decision_math.py": "aa53ded3e980b957afda041a50b147608f5ad45a2e13a57f6bf08fb7c309003a",
         "scripts/test_discovery_cli.py": "f7e638571a3dbe76339c60cab5e29683dea8a778c6084ae8c2bf2db3a82881ad",
         "scripts/test_dynamic_policy.py": "001aa84e803839b85c3d2f16329069e6c1e348b73b95ca03b6ebebbdddbae76d",
@@ -574,13 +578,13 @@
         "scripts/test_reconciliation.py": "630f7e292e0562ac6b123aa19f0d4f56763af519b5cac2261d4aac17b9e3734b",
         "scripts/test_source_regressions.py": "2af608464cf71bff9350205a57d57969f89c8d3e1ad19f7a17dfd578cb80fd06"
       },
-      "last_change_note": "Plain-language routing description enhancement: alias, negative triggers, ownership disambiguation",
+      "last_change_note": "Optional RAID v1.5 evidence-selection handoff and Veille v1.6 composed value; stronger fixed-subsequence comparator; independent owners and inherited contracts preserved.",
       "name": "analyse-veille-strategique",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "cd5ce3de8d106b278058bfe21acdedb648f21859ec0ffba2f5bbcc685419f035",
+      "previous_file_map_sha256": "ae83705ed57b24077b32ffb6cc8f0a15f15045bef3290451c310ecfef940bca4",
       "source": "provenance/reconciliation/analyse-veille-strategique.json",
       "status": "ADMITTED",
-      "version": "V1.5"
+      "version": "V1.6-local"
     },
     {
       "files": {
@@ -2211,17 +2215,18 @@
     },
     {
       "files": {
-        "README.md": "a9ceb453239778afd7c92049c1e282a5564cb0a2d3ef83f5828d3ebe7c917654",
-        "SKILL.md": "1c52f0295c04558d3a8c39ed30442e0a1caaba9667c6cfc9af496c0b3157a9dd",
+        "README.md": "7c59dd89bc4592c8d9f661693d2f747a88c9d5fdf4706871b30ff2f5112f57a8",
+        "SKILL.md": "c32823ef96a2326cbe9d150d7fb389c1df451a6980b59492c616503caf40ac2a",
         "agents/openai.yaml": "efa79063b8fed19da3997f42cc325137c2a7653afbd6c803968ceae52d5c42c6",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/accepted-orders.json": "55d9fde8d0f53134c00f079fea6f2d0934475596dfdb5d72d5ccb729a80eccdc",
         "examples/synthetic-offers.json": "b589408ecfc99e0dcb9ec6379c6e1f612bf954fc2e796324f15215155be4d6a5",
         "references/acceptance-projection-contract.md": "12c2ef1cf1aa5dcc6ecfd286fcf23af168ac801dff5f1fca964f87c79cdb37bc",
         "references/accepted-order-handoff.md": "c144b0aa95fdf6277cc79672d7eefb4a7cb11f3832084563963a4afd65003560",
+        "references/adaptive-evidence-selection.md": "6c881673a722a079709a23e354f3e8e915f038bc582de7f8462897b870306eba",
         "references/adversarial-investment-gates.md": "2b7f1ca0defab70c8d1537db5f950ca4448f416aab77eed6ee8cfc3a8663a5e0",
         "references/offer-contract.md": "971a67cc75ed57e8458cea36db5fd1072037207d3f62bbe7a1a8d1d63bee8c05",
-        "references/recursive-adversarial-discovery.md": "82353bc9aaf7d93d160ba6c9afa33458ddcae4781b67098c62d9c05cd308c814",
+        "references/recursive-adversarial-discovery.md": "57f752da35116bde7539d81545af02eb9be41c7e777f688006c59f1bfa9e924e",
         "scripts/acceptance_contract.py": "fb2e4be5382430d80300aa083b0a1e246daed24af378184fa3a5fd8eed0f371d",
         "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
         "scripts/offers.py": "f5a4b40d4570064ad3f12f69f1a09614ce309ebda2b08545d2fe265748a34967",
@@ -2231,13 +2236,13 @@
         "tests/test_offers.py": "7486a152773e8028f1a761cc945dda8648241adff3525deeda1ce4370eba4f84",
         "tests/test_order_admission.py": "5763d4f7972ccbd2b40ed9e1bb8999871ef781908174c622daf56186db89f11b"
       },
-      "last_change_note": "Optional RAID v1.4: failure-to-opportunity progression, noncompensatory gates and timing-value review guard; preserves v1.3 contracts.",
+      "last_change_note": "Optional RAID v1.5 evidence-selection handoff and Veille v1.6 composed value; stronger fixed-subsequence comparator; independent owners and inherited contracts preserved.",
       "name": "entrepreneurial-product-discovery",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "b8abd675e9232adf73cf67538f50c707d82b8c35f21dd1a0d9d5a683effbdf61",
+      "previous_file_map_sha256": "201bb8cf3a11ae23080b3bcc3ee3d8939169560d9873166ef6cbeb7bb02a6f07",
       "source": "provenance/reconciliation/entrepreneurial-product-discovery.json",
       "status": "ADMITTED",
-      "version": "1.4-local"
+      "version": "1.5-local"
     },
     {
       "files": {

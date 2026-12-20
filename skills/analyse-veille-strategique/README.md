@@ -1,7 +1,7 @@
 # Analyse de veille stratégique
 
 <!-- BEGIN GENERATED SKILL GUIDE -->
-**Business and strategy** · V1.5 · Admitted source
+**Business and strategy** · V1.6-local · Admitted source
 
 [Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 

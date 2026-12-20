@@ -1,3 +1,9 @@
+## Unreleased — RAID v1.5 / Veille V1.6-local (independent owners)
+
+- Selectively incorporate composed-value resources from user-authorized Veille V1.6 attachment; retain previous repository-specific files. Add stronger fixed-order-with-skipping comparator and five regressions while preserving original CLI and models.
+- RAID gains optional evidence-selection handoff with costs, time, compatible worlds, hard gates and independent optional Veille/Studio use. Strong direct reasoning remains eligible; no compulsory dependency, duplicated solver or accepted-order schema change.
+- Evidence: 270 Veille tests, 30 RAID owner tests, 9 static RAID integration tests. Finite witnesses show tie with fixed skipping for branch-specific checks, strict adaptive-order advantage for reversed order and direct stopping under adverse time/cost. Direct derivations match all optima. Five-route exposed walkthrough and limitations in docs/raid-adaptive-20261220/RESULTS.md; not a fresh independent behavioral study, external field evaluation or profit claim. Rollback: revert scoped change.
+
 ## Unreleased — optional RAID investment discovery (v1.4-local)
 
 - Enhance only `entrepreneurial-product-discovery` with an explicitly triggered recurring investment search: scope a negative witness, compare repair/changed mechanism/independent opportunity/stop, carry forward only still-applicable evidence, and apply noncompensatory, revision-sensitive commercial gates.

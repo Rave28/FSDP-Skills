@@ -1,7 +1,7 @@
 # Evidence-Led Entrepreneurial Product Discovery
 
 <!-- BEGIN GENERATED SKILL GUIDE -->
-**Business and strategy** · 1.4-local · Reconciled source
+**Business and strategy** · 1.5-local · Reconciled source
 
 [Read the Skill instructions](SKILL.md) · [Browse all Skills](https://github.com/Rave28/FSDP-Skills/blob/main/README.md#all-skills)
 
