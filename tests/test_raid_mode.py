@@ -14,7 +14,7 @@ class RaidModeTests(unittest.TestCase):
 
     def test_narrow_trigger_and_nontriggers(self):
         description = self.skill.split("---", 2)[1]
-        self.assertIn("recursive adversarial investment discovery (RAID)", description)
+        self.assertIn("recursive adversarial investment discovery (RAID, دراسة جدوى عدائية)", description)
         for term in ("market sizing alone", "generic business brainstorming"):
             self.assertIn(term, description)
         for term in ("one-off offer test", "risk-only premortem", "pure scientific inquiry"):

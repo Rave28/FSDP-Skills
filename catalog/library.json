@@ -468,8 +468,8 @@
     },
     {
       "files": {
-        "README.md": "bd2decc1d2bc09babe5fce6e6ccd8caadb77e4464c465ba253a5304eb74dd896",
-        "SKILL.md": "2f6109861164ef070dfceafd456dd0554198e7308dec42d36d39471faae2adfe",
+        "README.md": "06322d05b260a1f468b52130ddbd7f9882bb78c5015c1d91587e5ec4f35bcf36",
+        "SKILL.md": "9c3ae00462b24728c312e521121331c772b93c1a81197c1d32e0ce561f4e62be",
         "agents/openai.yaml": "9fc6fef07b8607cee93def2810dea0ed91384ba9272b52db7954f08a6aa2637b",
         "assets/discovery-examples/adaptive-evidence.json": "658ec46f78fc5dbd8d96882c1ea15e5e8d504bf2615f79544b533a491ebfc5e2",
         "assets/discovery-examples/composed-value.json": "152867e4f58a5f12d9ac0a088ba4648ce1b7510ade1b5d1dfcd3bdb98175d74e",
@@ -578,10 +578,10 @@
         "scripts/test_reconciliation.py": "630f7e292e0562ac6b123aa19f0d4f56763af519b5cac2261d4aac17b9e3734b",
         "scripts/test_source_regressions.py": "2af608464cf71bff9350205a57d57969f89c8d3e1ad19f7a17dfd578cb80fd06"
       },
-      "last_change_note": "Optional RAID v1.5 evidence-selection handoff and Veille v1.6 composed value; stronger fixed-subsequence comparator; independent owners and inherited contracts preserved.",
+      "last_change_note": "RAID Arabic alias, comparison-arm rule, composed-value description trigger",
       "name": "analyse-veille-strategique",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "ae83705ed57b24077b32ffb6cc8f0a15f15045bef3290451c310ecfef940bca4",
+      "previous_file_map_sha256": "a64d626b70559f8d58f09126f0f057c253aa7600e8d38c0e5f49c91928454311",
       "source": "provenance/reconciliation/analyse-veille-strategique.json",
       "status": "ADMITTED",
       "version": "V1.6-local"
@@ -2215,8 +2215,8 @@
     },
     {
       "files": {
-        "README.md": "7c59dd89bc4592c8d9f661693d2f747a88c9d5fdf4706871b30ff2f5112f57a8",
-        "SKILL.md": "c32823ef96a2326cbe9d150d7fb389c1df451a6980b59492c616503caf40ac2a",
+        "README.md": "076f87a8ea66ca903a263eaf707af32250771fcb38bc3e2775f61d03390bb777",
+        "SKILL.md": "6876f7bc2b1072eebdef345363a6ab443b744d938095b0a6c9637012ab8093db",
         "agents/openai.yaml": "efa79063b8fed19da3997f42cc325137c2a7653afbd6c803968ceae52d5c42c6",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/accepted-orders.json": "55d9fde8d0f53134c00f079fea6f2d0934475596dfdb5d72d5ccb729a80eccdc",
@@ -2226,7 +2226,7 @@
         "references/adaptive-evidence-selection.md": "6c881673a722a079709a23e354f3e8e915f038bc582de7f8462897b870306eba",
         "references/adversarial-investment-gates.md": "2b7f1ca0defab70c8d1537db5f950ca4448f416aab77eed6ee8cfc3a8663a5e0",
         "references/offer-contract.md": "971a67cc75ed57e8458cea36db5fd1072037207d3f62bbe7a1a8d1d63bee8c05",
-        "references/recursive-adversarial-discovery.md": "57f752da35116bde7539d81545af02eb9be41c7e777f688006c59f1bfa9e924e",
+        "references/recursive-adversarial-discovery.md": "b2cbfe39c9a31e4e8b7d3860a117c1bb948a45df6115a65c7c21870d5aebcee1",
         "scripts/acceptance_contract.py": "fb2e4be5382430d80300aa083b0a1e246daed24af378184fa3a5fd8eed0f371d",
         "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
         "scripts/offers.py": "f5a4b40d4570064ad3f12f69f1a09614ce309ebda2b08545d2fe265748a34967",
@@ -2236,10 +2236,10 @@
         "tests/test_offers.py": "7486a152773e8028f1a761cc945dda8648241adff3525deeda1ce4370eba4f84",
         "tests/test_order_admission.py": "5763d4f7972ccbd2b40ed9e1bb8999871ef781908174c622daf56186db89f11b"
       },
-      "last_change_note": "Optional RAID v1.5 evidence-selection handoff and Veille v1.6 composed value; stronger fixed-subsequence comparator; independent owners and inherited contracts preserved.",
+      "last_change_note": "RAID Arabic alias, comparison-arm rule, composed-value description trigger",
       "name": "entrepreneurial-product-discovery",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "201bb8cf3a11ae23080b3bcc3ee3d8939169560d9873166ef6cbeb7bb02a6f07",
+      "previous_file_map_sha256": "ce3b38b3b28a8f69f1dd612b3af444d70011afa9a8e0d3c38f398c6fe03d92af",
       "source": "provenance/reconciliation/entrepreneurial-product-discovery.json",
       "status": "ADMITTED",
       "version": "1.5-local"
