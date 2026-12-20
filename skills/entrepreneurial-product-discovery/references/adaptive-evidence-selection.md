@@ -1,0 +1,17 @@
+# RAID v1.5 — adaptive evidence selection
+
+Use only when a material gate or choice between candidates depends on evidence, and acquisition competes for money, time, people, access or expiring options. Otherwise use the simplest decisive direct check. Do not impose a mandatory watch/invention/audit pipeline.
+
+## Optional independent handoffs
+- Strategic signal or rival market explanation: use independently available, authorized `analyse-veille-strategique` for dated source lineage, observation versus inference, actual substitute, alternative explanation, and decision-sensitive evidence. Accept a bounded signal, not an established need or paid demand.
+- Missing delivery mechanism: use the existing optional cross-domain studio or admitted creativity owners when a concrete function is blocked. Require source/target mechanism, interfaces and burden shift. A synthetic scene is not demand.
+- Commercial decision: RAID owns candidate revision, gate status, comparable economics, admissible pivot and return condition. Preserve the accepted-order schema. Each contributor owns its operation and may be absent; derive directly when adequate.
+
+## Select the next operation
+1. Declare the exact decision, candidate/gate revision, remaining compatible worlds, existing evidence, admissible direct action/repair/pivot/hold/stop, deadline, capacity and actual authority. Do not collapse unknown into false or missing into zero. Preserve hard gates separately from commercial loss.
+2. For each proposed observation or reversible preparation, state possible outcomes including missing/noisy data, cost, resource and elapsed time, shared dependencies, and how available options or the state would change. Reject actions outside authority and terminal actions that fail protected gates. HOLD/STOP may be modeled when eligible; an investment with an unknown required gate is not.
+3. Compare the strongest direct action and direct derivation of a conditional policy, a fixed order with early stopping, fixed order with outcome-dependent skipping if feasible, and adaptive acquisition. Use the optional Veille V1.6 composed-value operation only for a complete declared finite model with commensurate exact losses, public additive resources and one-use probes. Never substitute model-optimality for real evidence. If numerical assumptions are missing, use conditional inequalities or qualitative dominance; do not manufacture probabilities or scalar trade-offs.
+4. Execute only the smallest authorized observation if its result can change the decision or materially unlock a legitimate opportunity. Compare its incremental value with its full cost and lost options, not the face value of recovered principal. If direct action dominates or evidence arrives too late, skip the acquisition. If no permitted action can clear the critical gate, park or stop the branch. Preserve independent branches and prior evidence whose premises still hold.
+5. Carry the exact source/time, state changes, remaining resources, outcome (or missing), selected action, losing alternatives and scope to the next RAID transition. Reopen affected gates only. Report model, observation and field status separately.
+
+This is a routing and decision contract, not a new solver or acceptance schema. No installation, compulsory specialist use, external contact, spending or gate weakening. A robust minimax result is conditional on the chosen loss criterion and world menu; it does not establish demand, profit or real-world feasibility.

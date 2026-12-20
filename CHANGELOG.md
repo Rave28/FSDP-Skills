@@ -1,3 +1,16 @@
+## Unreleased — RAID v1.5 / Veille V1.6-local (independent owners)
+
+- Selectively incorporate composed-value resources from user-authorized Veille V1.6 attachment; retain previous repository-specific files. Add stronger fixed-order-with-skipping comparator and five regressions while preserving original CLI and models.
+- RAID gains optional evidence-selection handoff with costs, time, compatible worlds, hard gates and independent optional Veille/Studio use. Strong direct reasoning remains eligible; no compulsory dependency, duplicated solver or accepted-order schema change.
+- Evidence: 270 Veille tests, 30 RAID owner tests, 9 static RAID integration tests. Finite witnesses show tie with fixed skipping for branch-specific checks, strict adaptive-order advantage for reversed order and direct stopping under adverse time/cost. Direct derivations match all optima. Five-route exposed walkthrough and limitations in docs/raid-adaptive-20261220/RESULTS.md; not a fresh independent behavioral study, external field evaluation or profit claim. Rollback: revert scoped change.
+
+## Unreleased — optional RAID investment discovery (v1.4-local)
+
+- Enhance only `entrepreneurial-product-discovery` with an explicitly triggered recurring investment search: scope a negative witness, compare repair/changed mechanism/independent opportunity/stop, carry forward only still-applicable evidence, and apply noncompensatory, revision-sensitive commercial gates.
+- Keep existing offer and accepted-order projection contracts and all other Skill packages intact. Cross-Domain Invention Studio remains an optional independently available source of mechanism operations, not an imported Skill or mandatory dependency.
+- Record a prospective four-arm exploratory comparison on three fresh synthetic cases, with raw outputs and a fixed evaluation contract in `docs/raid-development-20261220/`. All arms obtain the key arithmetic; the additional cross-domain guidance supplies a useful delay counterworld, not proof of superiority or commercial viability. No protected evaluation, native install or field work.
+- Checks: existing owner 30 tests and 5 new static integration tests, library/catalog checks and site staging pass locally. Root discovery: 215 pass, one browser executable error also reproduced on the unmodified base. No code change to mask the browser failure; full CI remains a separate gate. Rollback: revert this scoped PR.
+
 ## Unreleased — lived-need composition reference (residual delta)
 
 - Add an optional reference to `fsdp-creativity-first` (`references/lived-need-composition.md`) covering the residual transitions the merged lived-need module left implicit, and elaborating three moves it states only briefly (future-scene classification, joint-instance arithmetic, simulation limits): situated-need representation with rival missing-solution vs access-barrier hypotheses, four-axis diversity audit (need/beneficiary/context/mechanism), analogy retrieved as a complementary set, morphological empty slot, simulation-by-disputed-claim table, burden accounting, anti-lock-in review, typed originality claims, and a worked home-memory miniature with its counter-case.
