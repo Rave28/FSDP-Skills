@@ -1,3 +1,9 @@
+## Unreleased — RAID routing alias, comparison arm, composed-value trigger
+
+- `entrepreneurial-product-discovery`: Arabic routing alias (دراسة جدوى عدائية) for RAID in the description; RAID reference now requires a comparison arm on the same requests where feasible and treats a cash deposit at a stated price as evidence while stated willingness is not.
+- `analyse-veille-strategique`: description names the composed-decision-value trigger (state-dependent outcomes, costly state-changing evidence, hard time/load limits).
+- Evidence: owner and root suites pass; library/catalog checks pass. No behavioral-superiority claim. Rollback: revert this PR.
+
 ## Unreleased — RAID v1.5 / Veille V1.6-local (independent owners)
 
 - Selectively incorporate composed-value resources from user-authorized Veille V1.6 attachment; retain previous repository-specific files. Add stronger fixed-order-with-skipping comparator and five regressions while preserving original CLI and models.
