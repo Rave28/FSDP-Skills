@@ -2211,15 +2211,17 @@
     },
     {
       "files": {
-        "README.md": "65ae9d1e41dbdb988f3c164c39a065faf77b3e8ca485849959e3ce4d5bbb4f44",
-        "SKILL.md": "726ba32c348c74c8712e5df4502b1a34fdef9af75589241ae255ed2b93728b2e",
+        "README.md": "a9ceb453239778afd7c92049c1e282a5564cb0a2d3ef83f5828d3ebe7c917654",
+        "SKILL.md": "1c52f0295c04558d3a8c39ed30442e0a1caaba9667c6cfc9af496c0b3157a9dd",
         "agents/openai.yaml": "efa79063b8fed19da3997f42cc325137c2a7653afbd6c803968ceae52d5c42c6",
         "assets/icon.svg": "e433e7b22e04f02cae4f76611008fa716516361b19adb912692f58a6c4c1f3f1",
         "examples/accepted-orders.json": "55d9fde8d0f53134c00f079fea6f2d0934475596dfdb5d72d5ccb729a80eccdc",
         "examples/synthetic-offers.json": "b589408ecfc99e0dcb9ec6379c6e1f612bf954fc2e796324f15215155be4d6a5",
         "references/acceptance-projection-contract.md": "12c2ef1cf1aa5dcc6ecfd286fcf23af168ac801dff5f1fca964f87c79cdb37bc",
         "references/accepted-order-handoff.md": "c144b0aa95fdf6277cc79672d7eefb4a7cb11f3832084563963a4afd65003560",
+        "references/adversarial-investment-gates.md": "2b7f1ca0defab70c8d1537db5f950ca4448f416aab77eed6ee8cfc3a8663a5e0",
         "references/offer-contract.md": "971a67cc75ed57e8458cea36db5fd1072037207d3f62bbe7a1a8d1d63bee8c05",
+        "references/recursive-adversarial-discovery.md": "82353bc9aaf7d93d160ba6c9afa33458ddcae4781b67098c62d9c05cd308c814",
         "scripts/acceptance_contract.py": "fb2e4be5382430d80300aa083b0a1e246daed24af378184fa3a5fd8eed0f371d",
         "scripts/exact_io.py": "57c895db620a91332740de30e1cd129951ea1835b0af5b7f963cd678583f25ec",
         "scripts/offers.py": "f5a4b40d4570064ad3f12f69f1a09614ce309ebda2b08545d2fe265748a34967",
@@ -2229,13 +2231,13 @@
         "tests/test_offers.py": "7486a152773e8028f1a761cc945dda8648241adff3525deeda1ce4370eba4f84",
         "tests/test_order_admission.py": "5763d4f7972ccbd2b40ed9e1bb8999871ef781908174c622daf56186db89f11b"
       },
-      "last_change_note": "Lived-need composition reference and residual-delta pointers",
+      "last_change_note": "Optional RAID v1.4: failure-to-opportunity progression, noncompensatory gates and timing-value review guard; preserves v1.3 contracts.",
       "name": "entrepreneurial-product-discovery",
       "native_installation": "NOT_VERIFIED",
-      "previous_file_map_sha256": "478b7ae9438d2faf7e28af8c8587f010b5f8463b016695531c748cc5c9be5a04",
+      "previous_file_map_sha256": "b8abd675e9232adf73cf67538f50c707d82b8c35f21dd1a0d9d5a683effbdf61",
       "source": "provenance/reconciliation/entrepreneurial-product-discovery.json",
       "status": "ADMITTED",
-      "version": "1.2-local"
+      "version": "1.4-local"
     },
     {
       "files": {
